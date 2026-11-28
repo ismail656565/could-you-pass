@@ -941,3 +941,8 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - Reihenfolge der neuen Themen: (1) **Guess the Language** (Schrift-Duell: Thai/Lao, Georgisch/Armenisch …), (2) Real or Fake Country Shape (src/data/truesize.json), (3) Missing Detail in gemeinfreien Gemälden (vor 1929), (4) Real or Fake Constellation, (5) Spelling Duel (Länder/Hauptstädte), (6) Verkehrsschilder der Welt. Nie: Logos, Marken, Geldscheine, Comicfiguren.
 - Bewertung je Thema nach 3 Folgen (Bandit-Regel): Median ≥ 1.500 n. 3 T → bleibt im Wechsel; sonst nächstes Thema. Upside Down Flag (29./30.11.) zählt als erstes Labor-Thema.
 - Technik: `autopilot/make_script_svg.py <name> <NotoFamilie> "<Text>"` erzeugt public/flags/script/<name>.svg (Text als Pfade, Noto OFL; vorher `pip install uharfbuzz fonttools`). In der Queue `"flag": "script/<name>"`, `"ask": "WHICH ONE IS"`. Fertig: el ru he ar ka hy th lo (alle „Hello“, gerendert und geprüft).
+
+## 2026-11-28 19:45 – Fehler (Manager): ungeplanter Ersatz-Short
+- Nach der Umstellung auf 4 Slots (12:00) hat generate_queue um 17:11 bis 4 Shorts aufgefüllt und einen 1-Fragen-Ersatz-Short („Which 1965 film features the von Trapp family?“, 7,9 s, exam) erzeugt. Weil 14:00 schon vorbei war, ging er **sofort öffentlich**; der Besitzer hat ihn auf privat gestellt.
+- Fix: Ersatz-Generator füllt nur noch bis 3 Shorts (Flaggen-Slots). Der 14:00-Labor-Slot läuft nur mit geplanten Queue-Dateien; fehlt die Datei, bleibt 14:00 leer.
+- Lehre: Bei Änderungen an Slot-Zahlen immer prüfen, was der Ersatz-Generator am selben Tag macht.

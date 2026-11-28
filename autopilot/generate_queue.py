@@ -146,8 +146,10 @@ def ensure_queue():
                 used.add(key)
                 queued_keys.add(key)
 
+    # Ersatz nur für die 3 Flaggen-Slots. Der 14:00-Labor-Slot wird NIE mit Ersatz-Shorts gefüllt
+    # (28.11.: Ersatz-Short „Which 1965 film…“ ging 17:12 sofort öffentlich, weil 14:00 vorbei war).
     missing = {
-        "short": max(0, 4 - done_today["short"] - len(queued["short"])),
+        "short": max(0, 3 - done_today["short"] - len(queued["short"])),
         # lange Videos nur Di/Do/Sa (siehe LONG_DAYS in autopilot.py)
         "long": max(0, (1 if today.weekday() in (1, 3, 5) else 0) - done_today["long"] - len(queued["long"])),
     }
