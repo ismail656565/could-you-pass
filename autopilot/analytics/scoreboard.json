@@ -57,9 +57,9 @@
     "subs": 3.0
    },
    "3 Fragen": {
-    "n": 6,
-    "avgViews": 3292,
-    "medianViews": 3625,
+    "n": 7,
+    "avgViews": 3114,
+    "medianViews": 3454,
     "bestViews": 4547,
     "stayed": 57.3,
     "avgPct": 87.3,
@@ -284,9 +284,9 @@
     "subs": 0
    },
    "–": {
-    "n": 14,
-    "avgViews": 1947,
-    "medianViews": 1142,
+    "n": 15,
+    "avgViews": 1953,
+    "medianViews": 1211,
     "bestViews": 4547,
     "stayed": 52.5,
     "avgPct": 81.1,
@@ -466,9 +466,9 @@
     "subs": 0
    },
    "comic": {
-    "n": 14,
-    "avgViews": 1947,
-    "medianViews": 1142,
+    "n": 15,
+    "avgViews": 1953,
+    "medianViews": 1211,
     "bestViews": 4547,
     "stayed": 52.5,
     "avgPct": 81.1,
@@ -513,9 +513,9 @@
     "subs": 3.0
    },
    "game-show.wav": {
-    "n": 35,
-    "avgViews": 1049,
-    "medianViews": 622,
+    "n": 36,
+    "avgViews": 1077,
+    "medianViews": 788,
     "bestViews": 4547,
     "stayed": 50.2,
     "avgPct": 67.5,
@@ -533,9 +533,9 @@
     "subs": 48.0
    },
    "21:00": {
-    "n": 32,
-    "avgViews": 680,
-    "medianViews": 436,
+    "n": 33,
+    "avgViews": 721,
+    "medianViews": 454,
     "bestViews": 3796,
     "stayed": 51.6,
     "avgPct": 69.6,
@@ -786,7 +786,7 @@
    "avgPct": 99.98,
    "subs": 0.0,
    "durationSec": 675,
-   "ageDays": 35.3,
+   "ageDays": 35.4,
    "search": null
   },
   {
@@ -805,7 +805,7 @@
    "avgPct": 114.26,
    "subs": 0.0,
    "durationSec": 19,
-   "ageDays": 35.2,
+   "ageDays": 35.3,
    "search": null
   },
   {
@@ -824,7 +824,7 @@
    "avgPct": 83.22,
    "subs": 0.0,
    "durationSec": 38,
-   "ageDays": 35.0,
+   "ageDays": 35.1,
    "search": null
   },
   {
@@ -1983,7 +1983,7 @@
    "avgPct": 11.5,
    "subs": 0.0,
    "durationSec": 400,
-   "ageDays": 9.1,
+   "ageDays": 9.2,
    "search": null
   },
   {
@@ -2021,7 +2021,7 @@
    "avgPct": 61.91,
    "subs": 0.0,
    "durationSec": 43,
-   "ageDays": 9.1,
+   "ageDays": 9.2,
    "search": null
   },
   {
@@ -2268,7 +2268,7 @@
    "avgPct": 85.28,
    "subs": 0.0,
    "durationSec": 29,
-   "ageDays": 3.0,
+   "ageDays": 3.1,
    "search": 59
   },
   {
@@ -2329,6 +2329,25 @@
    "search": null
   },
   {
+   "file": "2026-11-26-real-fake-flag-2.json",
+   "id": "real-fake-flag-2",
+   "videoId": "A35T3IMDBis",
+   "kind": "short",
+   "title": "Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "game-show.wav",
+   "slot": "21:00",
+   "publicViews": 2044.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 30,
+   "ageDays": 2.0,
+   "search": null
+  },
+  {
    "file": "2026-11-27-flag-duel-5.json",
    "id": "flag-duel-5",
    "videoId": "bLaUQ0g1SZM",
@@ -2363,7 +2382,7 @@
    "avgPct": 3.42,
    "subs": 0.0,
    "durationSec": 674,
-   "ageDays": 31.9,
+   "ageDays": 32.0,
    "search": null
   },
   {
@@ -2439,7 +2458,7 @@
    "avgPct": 99.86,
    "subs": 0.0,
    "durationSec": 652,
-   "ageDays": 30.0,
+   "ageDays": 30.1,
    "search": null
   },
   {

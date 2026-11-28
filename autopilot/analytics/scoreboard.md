@@ -2,13 +2,13 @@
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (67 Videos)
+## Shorts (68 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 6 | 3292 | 3625 | 4547 | 57.3 | 87.3 | 34.0 |
+| 3 Fragen | 7 | 3114 | 3454 | 4547 | 57.3 | 87.3 | 34.0 |
 | Karten-VS (TrueSize) | 8 | 938 | 1018 | 1211 | 50.1 | 78.0 | 3.0 |
 | Ersatz-Generator (1 Frage) | 5 | 700 | 622 | 1208 | 38.1 | 145.1 | 0 |
 | 1-Frage-Ego-Hook | 6 | 481 | 459 | 866 | 42.4 | 89.8 | 2.0 |
@@ -23,9 +23,9 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | TRICKY TRIVIA | 1 | 1556 | 1556 | 1556 | 45.1 | 52.5 | 5.0 |
 | TRIVIA CHALLENGE | 1 | 1223 | 1223 | 1223 | 53.5 | 51.4 | 1.0 |
+| – | 15 | 1953 | 1211 | 4547 | 52.5 | 81.1 | 37.0 |
 | BRAIN QUIZ | 1 | 1208 | 1208 | 1208 | 44.0 | 103.4 | 0 |
 | WHO HAS MORE PEOPLE? | 1 | 1189 | 1189 | 1189 | 61.4 | 60.6 | 2.0 |
-| – | 14 | 1947 | 1142 | 4547 | 52.5 | 81.1 | 37.0 |
 | CAPITAL CITIES | 1 | 1068 | 1068 | 1068 | 56.5 | 54.1 | 1.0 |
 | CAPITALS QUIZ | 1 | 1057 | 1057 | 1057 | 52.8 | 71.3 | 2.0 |
 | GEOGRAPHY TRIVIA | 1 | 1042 | 1042 | 1042 | 46.1 | 61.9 | 0 |
@@ -66,7 +66,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 14 | 1947 | 1142 | 4547 | 52.5 | 81.1 | 37.0 |
+| comic | 15 | 1953 | 1211 | 4547 | 52.5 | 81.1 | 37.0 |
 | tvshow | 31 | 576 | 454 | 1223 | 52.6 | 68.8 | 13.0 |
 | neon | 3 | 409 | 316 | 717 | 35.8 | 166.4 | 0 |
 | stick | 2 | 314 | 314 | 393 | 55.9 | 56.2 | 0 |
@@ -77,7 +77,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| game-show.wav | 35 | 1049 | 622 | 4547 | 50.2 | 67.5 | 48.0 |
+| game-show.wav | 36 | 1077 | 788 | 4547 | 50.2 | 67.5 | 48.0 |
 | world-trip.wav | 21 | 595 | 558 | 1211 | 51.2 | 69.7 | 7.0 |
 | brain-pulse.wav | 11 | 451 | 312 | 1092 | 47.9 | 87.0 | 3.0 |
 
@@ -86,7 +86,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | 16:00 | 34 | 944 | 554 | 4547 | 49.2 | 66.6 | 48.0 |
-| 21:00 | 32 | 680 | 436 | 3796 | 51.6 | 69.6 | 10.0 |
+| 21:00 | 33 | 721 | 454 | 3796 | 51.6 | 69.6 | 10.0 |
 | 10:00 | 1 | 316 | 316 | 316 | 34.5 | 290.6 | 0 |
 
 ### Top 8 Shorts
@@ -96,9 +96,9 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 - 3796 Views · stayed 0.601 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts
 - 3454 Views · stayed – · 3 Fragen · comic · game-show.wav · Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 #shorts
 - 2790 Views · stayed 0.55 · 3 Fragen · comic · game-show.wav · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shorts
+- 2044 Views · stayed – · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts
 - 1556 Views · stayed 0.451 · 6+ Fragen · atlas · game-show.wav · Only Geniuses Get 6/6 🧠 Tricky Trivia Quiz #shorts
 - 1313 Views · stayed 0.582 · 3 Fragen · comic · game-show.wav · Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts
-- 1223 Views · stayed 0.535 · 6+ Fragen · tvshow · game-show.wav · Only Geniuses Get 6/6 🧠 Trivia Challenge Quiz #shorts
 
 ### Flop 5 Shorts
 

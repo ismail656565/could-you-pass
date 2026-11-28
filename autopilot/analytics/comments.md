@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-11-28 19:56
+# Zuschauer-Kommentare – Stand 2026-11-28 20:54
 
-Letzte 21 Tage, ohne unsere eigenen. 62 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 63 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -117,8 +117,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-10 · This Map Is Lying To You 🌍 Which Is REALLY Bigger? · @RageG23 · id `UgwiIuNyUL_iK-DLhIp4AaABAg`  
   „3/4“
 
-## SONSTIGES (27)
+## SONSTIGES (28)
 
+- 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @kabasaloubaidy9870 **[OFFEN]** · id `Ugz1Nlw79g9qlHWI56Z4AaABAg`  
+  „Allllllllll“
 - 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @Nika41263 · id `UgzkJeNuDFSKBuxPYcp4AaABAg`  
   „too easy imo make it harder please“
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @AxelElvano-o9i **[OFFEN]** · id `UgyVRC5V52QleUFI22N4AaABAg`  
