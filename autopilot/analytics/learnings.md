@@ -925,3 +925,13 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - **4 Shorts pro Tag:** SHORT_SLOTS = 12:00 / **14:00** / 16:00 / 21:00 (alter Long-Slot). 14:00 = neue Flaggen-Serie im flagduel-Renderer („Upside Down Flag Quiz #N“, Fake = Flagge umgedreht/gespiegelt; nur Flaggen, deren Umkehrung KEINE echte Flagge ist und deutlich sichtbar ist; verboten: Polen/Indonesien/Monaco, Philippinen (= Kriegsflagge), symmetrische Flaggen).
 - Hebel für die 3 Mio. (Reihenfolge): (1) mehr Versuche im Gewinnerformat, (2) schwerere Runden (< 70 % 4/4 → mehr Rewatch/Kommentare), (3) Land im Titel + Länderwünsche aus Kommentaren, (4) Gewinner innerhalb 24 h nachlegen (gleiche Serie, gleicher Titeltyp), (5) Missing Symbol vor Real or Fake bevorzugen.
 - Abbruchkriterium: Fällt der Median Views/Short über 7 Tage um > 30 % gegenüber der 3-Shorts-Woche (27.–29.11.), zurück auf 3 Slots.
+
+## 2026-11-28 12:30 – STRATEGIE-KORREKTUR (Besitzer: „Lass Longs trotzdem drin, parallel – kann ein Ausreißer kommen. Viele sagen, Missing Symbol ist zu leicht – mach es schwieriger“) – GILT AB SOFORT, ersetzt „Longs pausiert“ von 12:00
+- **Longs laufen weiter Di/Do/Sa 14:00** parallel zu 4 Shorts/Tag (LONG_DAYS wieder {1, 3, 5}). science-quiz-30-1 zurück auf Di 1.12. 14:00. Short-Slot 14:00 läuft auch an Long-Tagen (anderes Publikum: Feed vs. Suche/Startseite).
+- **Missing Symbol schwerer:**
+  1. Nur EASY entfernt das ganze Wappen. MEDIUM/HARD/LEGEND ändern nur ein kleines Detail: einen Stern weg, Symbol eine Farbe falsch, inneres Motiv des Wappens weg, Symbol gespiegelt oder verschoben. Das Ergebnis darf nie eine echte Flagge sein.
+  2. Weniger bekannte Länder ab MEDIUM (keine Top-20-Flaggen).
+  3. Kürzere Denkzeit pro Runde (neu: `round.think`, Code atlas_voice.py): EASY 2.6, MEDIUM 2.3, HARD 2.0, LEGEND 1.8 s.
+  4. Titel/Hook dürfen die Schwierigkeit nennen („The Last One Is Brutal“), aber ohne erfundene Prozente.
+  - Erfolg: weniger als 60 % der gemeldeten Scores sind 4/4, und die Views pro Folge fallen nicht unter #1–#3.
+- Gilt sinngemäß auch für Flag Duel / Real or Fake / Upside Down: LEGEND-Runde immer mit 1,8 s Denkzeit.

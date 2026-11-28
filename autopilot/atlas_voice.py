@@ -56,7 +56,7 @@ def main(path, autopilot_module=None):
         r['start'] = round(t, 2)
         r['qAudio'], r['aAudio'] = f'audio/{sid}/q{i + 1}.mp3', f'audio/{sid}/a{i + 1}.mp3'
         r['thinkStart'] = round(t + dq + 0.1, 2)
-        r['reveal'] = round(r['thinkStart'] + think, 2)
+        r['reveal'] = round(r['thinkStart'] + r.get('think', think), 2)  # optional pro Runde kürzer (schwerer)
         r['moveEnd'] = round(r['reveal'] + move, 2)
         # Antwort wird gesprochen, sobald die Form unterwegs ist
         r['aStart'] = round(r['reveal'] + 0.55, 2)

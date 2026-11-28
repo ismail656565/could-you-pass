@@ -148,8 +148,8 @@ def ensure_queue():
 
     missing = {
         "short": max(0, 4 - done_today["short"] - len(queued["short"])),
-        # lange Videos pausiert seit 28.11. (LONG_DAYS leer in autopilot.py)
-        "long": max(0, 0 - done_today["long"] - len(queued["long"])),
+        # lange Videos nur Di/Do/Sa (siehe LONG_DAYS in autopilot.py)
+        "long": max(0, (1 if today.weekday() in (1, 3, 5) else 0) - done_today["long"] - len(queued["long"])),
     }
     if not any(missing.values()):
         print(

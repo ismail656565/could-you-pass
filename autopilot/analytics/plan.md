@@ -84,3 +84,8 @@ Bandit 28.11.–1.12. (14 Slots): 11 Exploit (Flaggen-Serien), 3 Experiment (Fla
    - `2026-12-01-science-short-1.json` (exam-Hochformat, 4 Fragen, ≤ 30 s): Zuschauer-Wunsch @Jo-wl5fj, Titel „Science Quiz #1: Can You Get 4/4? 🔬 #shorts“, Kommentar „You asked for it – science!“. Einmaliger Wunsch-Slot, danach 14:00 wieder Upside Down.
 2. `queue/2026-12-01-science-quiz-30-1.json` liegt jetzt in queue/backlog/ (Longs pausiert) – nicht zurückholen.
 3. Erfolg 14:00-Serie (E30): Median #1–#3 ≥ 1.500 n. 3 T; sonst 14:00 = zweite Missing-Symbol-Folge.
+
+## NACHTRAG 2 – 28.11. 12:30 (Besitzer-Korrektur, ersetzt Punkt 2 + science-short aus Nachtrag 1)
+1. **Longs bleiben** (Di/Do/Sa 14:00). `2026-12-01-science-quiz-30-1.json` ist wieder in der Queue → **kein** science-short am 1.12.; 1.12. 14:00-Short = `2026-12-01-upside-down-3.json` (Länder selbst wählen nach den Upside-Down-Regeln, keine Wiederholung aus #1/#2).
+2. **Missing Symbol #4 (30.11.) und #5 (1.12.) vor dem Produzieren schwerer machen:** EASY bleibt (ganzes Wappen weg). MEDIUM/HARD/LEGEND bekommen neue Fakes mit nur einem kleinen Detail (Stern weg, Symbol in falscher Farbe, inneres Motiv weg, Symbol gespiegelt). Neue Dateien `fake/<iso2>-detail.svg`; jeden Fake rendern und prüfen, dass es keine echte Flagge ist. Pro Runde `"think"`: 2.6 / 2.3 / 2.0 / 1.8.
+3. Alle anderen Flaggen-Serien: LEGEND-Runde `"think": 1.8`.
