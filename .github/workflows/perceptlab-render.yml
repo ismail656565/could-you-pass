@@ -39,7 +39,6 @@ jobs:
           key: kokoro-v1.0
       - name: Abhängigkeiten
         run: |
-          sudo apt-get install -y -q ffmpeg >/dev/null
           pip install -q kokoro-onnx soundfile numpy requests google-api-python-client google-auth-oauthlib imageio-ffmpeg
           mkdir -p models
           [ -f models/kokoro-v1.0.onnx ] || curl -sSL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
