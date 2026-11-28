@@ -6,7 +6,7 @@
 // weggezogen – darunter liegt der frische Bogen von Frage 1. Kein Schnitt, kein Logo-Gedöns, 4,5 Sekunden.
 // Alles ist eine reine Funktion des Frames (deterministisch). Abschalten pro Video: "intro": false im Story-JSON.
 import React from 'react';
-import {AbsoluteFill, Audio, Freeze, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Freeze, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {QuizStory} from './Quiz';
 import {ExamLongScene, K, P, Sheet, TYPE, noEmoji} from './QuizExam';
 
@@ -218,18 +218,8 @@ export const ExamIntro: React.FC<{story: QuizStory}> = ({story}) => {
         {t < 3.9 ? <RedPen x={wx} y={wy} lift={lift} /> : null}
       </AbsoluteFill>
 
-      {/* Ton: Haken-Blips, Stempel, Wegziehen */}
-      {STROKES.slice(0, 4).map((s, i) => (
-        <Sequence key={i} from={Math.round(s.b * fps) - 2} durationInFrames={Math.round(0.4 * fps)}>
-          <Audio src={staticFile('sfx/blip.wav')} volume={0.22} />
-        </Sequence>
-      ))}
-      <Sequence from={Math.round(DOT_T * fps)} durationInFrames={Math.round(1 * fps)}>
-        <Audio src={staticFile('sfx/wt-boom.wav')} volume={0.3} />
-      </Sequence>
-      <Sequence from={Math.round(3.9 * fps)} durationInFrames={Math.round(0.8 * fps)}>
-        <Audio src={staticFile('sfx/whoosh.wav')} volume={0.35} />
-      </Sequence>
+      {/* Ton: nur echte Tischgeräusche – Stift kratzt, tippt, Blatt wird weggezogen (scripts/make_exam_intro_sfx.py) */}
+      <Audio src={staticFile('sfx/exam-intro.wav')} volume={0.55} />
     </AbsoluteFill>
   );
 };
