@@ -21,3 +21,5 @@ Sichtung 28.11. (alle 7 gerendert):
 - 001 Ames, 003 Lilac Chaser, 005 MIB, 006 Stepping Feet, 007 Shepard: technisch ok.
 - 004 Necker: hintere Fläche war gedimmt (= Tiefenhinweis, zerstört die Kipp-Figur) → gleiche Linienstärke.
 - 002 Silhouette: auf hold – Strichmännchen + flache Stauchung erzeugt keine echte Kipp-Silhouette.
+
+Live seit 28.11. (Besitzer: „start“): Workflow „Percept Lab v2“ täglich 13:37 Berlin → `perceptlab/publish.py` rendert die nächste Folge (ohne hold), QA-Sperre, Upload geplant 20:30 Berlin. Stand: perceptlab/state.json. Die alten Episoden (studio/produce.py, 16:30) laufen unverändert weiter.

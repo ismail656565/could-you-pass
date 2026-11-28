@@ -1,21 +1,28 @@
-# PERCEPT LAB – rendert eine Folge als Test-Video (Artefakt zum Download). Noch KEIN Upload.
-# Nur manuell (workflow_dispatch), damit keine Actions-Minuten automatisch verbraucht werden.
-name: Percept Lab Render
+# PERCEPT LAB v2 – täglich 1 Folge aus perceptlab/queue rendern, prüfen (QA-Sperre) und für 20:30 Berlin planen.
+# Manuell: dry=true → nur rendern, Video als Artefakt.
+name: Percept Lab v2
 
 on:
+  schedule:
+    - cron: '37 12 * * *'   # 13:37 Berlin (Winterzeit) – Upload ≥ 90 min vor 20:30
   workflow_dispatch:
     inputs:
-      episode_id:
-        description: "Queue ID (001-007)"
-        required: true
-        default: "001"
+      dry:
+        description: "nur rendern, nicht hochladen (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perceptlab-v2
+  cancel-in-progress: false
 
 jobs:
-  render:
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env:
-      EP_ID: ${{ github.event.inputs.episode_id }}
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,28 +31,45 @@ jobs:
           cache: "npm"
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-      - name: Kokoro-Modelle (Cache wie im Autopilot)
+          python-version: "3.12"
+      - name: Kokoro-Modelle (Cache)
         uses: actions/cache@v4
         with:
           path: models
           key: kokoro-v1.0
       - name: Abhängigkeiten
         run: |
-          pip install -q kokoro-onnx soundfile numpy requests
+          sudo apt-get install -y -q ffmpeg >/dev/null
+          pip install -q kokoro-onnx soundfile numpy requests google-api-python-client google-auth-oauthlib imageio-ffmpeg
           mkdir -p models
           [ -f models/kokoro-v1.0.onnx ] || curl -sSL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
           [ -f models/voices-v1.0.bin ] || curl -sSL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
           npm ci --no-audit --no-fund
-      - name: Stimme + Timing
-        run: python perceptlab/tts_mix.py "perceptlab/queue/${EP_ID}.json" public/perceptlab/build
-      - name: Rendern (1080x1920)
+      - name: Rendern + QA + Upload
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YT_TOKENS_JSON: ${{ secrets.YT_TOKENS_JSON }}
         run: |
-          mkdir -p out
-          npx remotion render src/perceptlab/index.ts PerceptLabShort "out/perceptlab_${EP_ID}.mp4" \
-            --props="public/perceptlab/build/ep_${EP_ID}_props.json" --codec=h264 --crf=18
-      - uses: actions/upload-artifact@v4
+          ARGS=""; [ "${{ github.event.inputs.dry }}" = "true" ] && ARGS="--dry"
+          python perceptlab/publish.py $ARGS
+      - name: Video behalten (Probelauf)
+        if: github.event.inputs.dry == 'true'
+        uses: actions/upload-artifact@v4
         with:
-          name: perceptlab-short-${{ github.event.inputs.episode_id }}
+          name: perceptlab-v2
           path: out/perceptlab_*.mp4
-          retention-days: 14
+          retention-days: 7
+      - name: Stand speichern
+        if: always()
+        run: |
+          git config user.name "studio-bot"
+          git config user.email "autopilot@users.noreply.github.com"
+          git add perceptlab/state.json 2>/dev/null || true
+          git commit -m "Percept Lab v2: $(date -u +%F)" || { echo "nichts zu speichern"; exit 0; }
+          for i in 1 2 3 4 5 6; do
+            if git push; then exit 0; fi
+            git pull --rebase origin main || { git rebase --abort 2>/dev/null; git pull --no-rebase --no-edit origin main; }
+            sleep $((i * 7))
+          done
+          echo "::error::Push fehlgeschlagen"; exit 1
