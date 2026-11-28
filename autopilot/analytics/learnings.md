@@ -950,3 +950,7 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 ## 2026-11-28 20:30 – YPP-Bewerbung: Aufräumen erst kurz vorher (Besitzer: „Wir machen es dann, wenn es so weit ist“)
 - Wenn COULD YOU PASS? ≈ 450 Abos und ≈ 2,5 Mio. Shorts-Views in 90 T erreicht: Manager erstellt eine Liste schwacher Videos zum Privatstellen (Ersatz-Shorts < 10 s, alte tvshow-/Text-Shorts mit < 200 Views, Text-Longs < 50 Views) und meldet sie dem Besitzer. Vorher nichts privat stellen.
 - Grund: YPP-Prüfer bewerten den ganzen Kanal („inauthentic“/massenproduziert seit 07/2025). Nach einer Ablehnung ist eine neue Bewerbung erst nach 30 Tagen möglich.
+
+## 2026-11-28 23:00 – Kanal-Portfolio (Besitzer: „ok“)
+- HiddenFrontlines: keine Longs nachschieben (1 Abo, Shorts 30–100 Views, Long „Ghost Army“ 1 View); Actions-Minuten lieber für PERCEPT LAB.
+- PERCEPT LAB v2 (Branch perceptlab-v2): 5/7 Folgen fertig (#002 Silhouette auf hold). Upload-Anbindung erst nach ausdrücklichem Start durch den Besitzer.
