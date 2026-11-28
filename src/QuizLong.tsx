@@ -6,6 +6,7 @@ import {QuizMascot} from './components/Mascot';
 import {TvLongScene, TvLongOutro, TvThumb} from './QuizTV';
 import {ExamLongScene, ExamLongOutro, ExamThumb} from './QuizExam';
 import {PopLongScene} from './QuizPop';
+import {ExamIntro, examIntroSeconds} from './ExamIntro';
 
 // Langes Quiz-Video im Querformat (1920x1080), Neon-Look.
 //   oben: Fortschrittsbalken + "TITEL · 7/20" + Level
@@ -436,6 +437,25 @@ const LongScene: React.FC<{q: QuizQuestion; index: number; story: QuizStory}> = 
 };
 
 export const QuizLong: React.FC<QuizStory> = (story) => {
+  const {fps} = useVideoConfig();
+  const intro = examIntroSeconds(story);
+  if (intro > 0) {
+    // Kalt-Opener vorne, das eigentliche Quiz (inkl. Stimme) läuft um `intro` Sekunden versetzt
+    return (
+      <AbsoluteFill style={{overflow: 'hidden'}}>
+        <Sequence durationInFrames={Math.round(intro * fps)} name="Intro">
+          <ExamIntro story={story} />
+        </Sequence>
+        <Sequence from={Math.round(intro * fps)} name="Quiz">
+          <QuizLongBody {...story} />
+        </Sequence>
+      </AbsoluteFill>
+    );
+  }
+  return <QuizLongBody {...story} />;
+};
+
+const QuizLongBody: React.FC<QuizStory> = (story) => {
   const {fps} = useVideoConfig();
   const f = (s: number) => Math.round(s * fps);
   return (

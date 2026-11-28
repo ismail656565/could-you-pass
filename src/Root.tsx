@@ -7,6 +7,7 @@ import type {Story} from './types';
 import beispiel from '../stories/beispiel.json';
 import {Quiz, type QuizStory} from './Quiz';
 import {QuizLong, QuizThumb} from './QuizLong';
+import {examIntroSeconds} from './ExamIntro';
 import quizDemo from '../stories/quiz-demo.json';
 import {TrueSize, TrueSizeThumb, type TrueSizeStory} from './TrueSize';
 import mapLie from '../stories/map-lie-1.json';
@@ -67,7 +68,7 @@ export const RemotionRoot: React.FC = () => {
       durationInFrames={Math.ceil((quizDemo as QuizStory).durationInSeconds! * FPS)}
       defaultProps={quizDemo as QuizStory}
       calculateMetadata={({props}) => ({
-        durationInFrames: Math.ceil(props.durationInSeconds! * FPS),
+        durationInFrames: Math.ceil((props.durationInSeconds! + examIntroSeconds(props)) * FPS),
       })}
     />
     <Composition id="QuizThumb" component={QuizThumb} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={quizDemo as QuizStory} />
