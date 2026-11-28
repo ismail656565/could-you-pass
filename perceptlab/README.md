@@ -16,3 +16,8 @@ Korrekturen gegenüber Geminis Entwurf:
 - Schrift Kalam aus public/fonts (kein Netzabruf beim Rendern).
 
 Offen: Ames-Fenster-Panes mit gemalter Perspektive verfeinern, Upload/QA/Kommentare anbinden, Effekte 002–007 einzeln sichten.
+
+Sichtung 28.11. (alle 7 gerendert):
+- 001 Ames, 003 Lilac Chaser, 005 MIB, 006 Stepping Feet, 007 Shepard: technisch ok.
+- 004 Necker: hintere Fläche war gedimmt (= Tiefenhinweis, zerstört die Kipp-Figur) → gleiche Linienstärke.
+- 002 Silhouette: auf hold – Strichmännchen + flache Stauchung erzeugt keine echte Kipp-Silhouette.

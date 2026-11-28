@@ -207,7 +207,7 @@ const EffectStage: React.FC<{effectType: EffectType; t: number; revealAmount: nu
     ];
     return (
       <svg width={520} height={540} viewBox="0 0 520 540">
-        <polygon points={b.map((p) => p.join(',')).join(' ')} fill="none" stroke={P.chalkDim} strokeWidth={4} />
+        <polygon points={b.map((p) => p.join(',')).join(' ')} fill="none" stroke={P.chalk} strokeWidth={4} />  
         <polygon
           points={f.map((p) => p.join(',')).join(' ')}
           fill={revealAmount > 0.5 ? 'rgba(239, 71, 111, 0.14)' : 'none'}
