@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-11-28 20:54
+# Zuschauer-Kommentare – Stand 2026-11-28 22:10
 
-Letzte 21 Tage, ohne unsere eigenen. 63 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 64 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
 | Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts | 4/4 |
 | Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts | 4/4 |
 | Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts | 4/4 |
-| This Map Is Lying To You 🌍 Which Is REALLY Bigger? #shorts | 3/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -52,9 +52,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-08 · Which Country Has More People? 4 Rounds 90% Fail 👥 · @celynatividad4584 · id `UgyVcJTLmg_-SSuhTKx4AaABAg`  
   „So what’s the point of all the comparison?“
 
-## SCORE (31)
+## SCORE (32)
 
-- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @Emojicat_Generalov **[OFFEN]** · id `Ugzle14lxv7t9FUoasJ4AaABAg`  
+- 2026-11-28 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @bernadinebanda4720 **[OFFEN]** · id `UgzbQ0T3T14oA8AiiEV4AaABAg`  
+  „4/4“
+- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @Emojicat_Generalov · id `Ugzle14lxv7t9FUoasJ4AaABAg`  
   „4/4“
 - 2026-11-28 · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #short · @WildlyTrue65 **[OFFEN]** · id `Ugyl7K3EuLrka8M4V2Z4AaABAg`  
   „4/4❤“
