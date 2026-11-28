@@ -1,12 +1,17 @@
-# Zuschauer-Kommentare – Stand 2026-11-28 16:48
+# Zuschauer-Kommentare – Stand 2026-11-28 17:30
 
-Letzte 21 Tage, ohne unsere eigenen. 57 Kommentare, 3 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 62 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts | 4/4 |
+| Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
+| Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 # | 4/4 |
+| Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts | 4/4 |
+| Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #s | 4/4 |
 | Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts | 4/4 |
 | Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #short | 4/4 |
@@ -46,8 +51,18 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-08 · Which Country Has More People? 4 Rounds 90% Fail 👥 · @celynatividad4584 · id `UgyVcJTLmg_-SSuhTKx4AaABAg`  
   „So what’s the point of all the comparison?“
 
-## SCORE (25)
+## SCORE (30)
 
+- 2026-11-28 · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #short · @WildlyTrue65 **[OFFEN]** · id `Ugyl7K3EuLrka8M4V2Z4AaABAg`  
+  „4/4❤“
+- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @WildlyTrue65 · id `UgyV5_UMs276oUMP6WN4AaABAg`  
+  „4/4❤“
+- 2026-11-28 · Flag Quiz #6: Which One Is Niger? The Last One Is  · @WildlyTrue65 **[OFFEN]** · id `Ugw_7RV37IynCx20MnN4AaABAg`  
+  „4/4“
+- 2026-11-28 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @WildlyTrue65 **[OFFEN]** · id `UgyWSE9o-5bmTUnc0lh4AaABAg`  
+  „4/4❤“
+- 2026-11-28 · Flag Quiz #7: Which One Is Cuba? The Last One Is B · @clayvonnerset9982 · id `UgxgeFsJPsEm_NoJEAd4AaABAg`  
+  „4/4“
 - 2026-11-28 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @БибигульЕлюбаева-г4е · id `UgwBU3TPuzUqKRa6eB54AaABAg`  
   „4/4“
 - 2026-11-28 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @xiavue2786 · id `UgzGy4s0nM2bnJ5SYpt4AaABAg`  
