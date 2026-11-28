@@ -946,3 +946,7 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - Nach der Umstellung auf 4 Slots (12:00) hat generate_queue um 17:11 bis 4 Shorts aufgefüllt und einen 1-Fragen-Ersatz-Short („Which 1965 film features the von Trapp family?“, 7,9 s, exam) erzeugt. Weil 14:00 schon vorbei war, ging er **sofort öffentlich**; der Besitzer hat ihn auf privat gestellt.
 - Fix: Ersatz-Generator füllt nur noch bis 3 Shorts (Flaggen-Slots). Der 14:00-Labor-Slot läuft nur mit geplanten Queue-Dateien; fehlt die Datei, bleibt 14:00 leer.
 - Lehre: Bei Änderungen an Slot-Zahlen immer prüfen, was der Ersatz-Generator am selben Tag macht.
+
+## 2026-11-28 20:30 – YPP-Bewerbung: Aufräumen erst kurz vorher (Besitzer: „Wir machen es dann, wenn es so weit ist“)
+- Wenn COULD YOU PASS? ≈ 450 Abos und ≈ 2,5 Mio. Shorts-Views in 90 T erreicht: Manager erstellt eine Liste schwacher Videos zum Privatstellen (Ersatz-Shorts < 10 s, alte tvshow-/Text-Shorts mit < 200 Views, Text-Longs < 50 Views) und meldet sie dem Besitzer. Vorher nichts privat stellen.
+- Grund: YPP-Prüfer bewerten den ganzen Kanal („inauthentic“/massenproduziert seit 07/2025). Nach einer Ablehnung ist eine neue Bewerbung erst nach 30 Tagen möglich.
