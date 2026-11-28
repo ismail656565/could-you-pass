@@ -1,0 +1,29 @@
+{
+  "id": "007",
+  "series": "Percept Lab #007",
+  "effect_type": "shepard_tone",
+  "duration_sec": 20,
+  "script": {
+    "hook": "Listen closely. When does this rising pitch reach its peak?",
+    "interaction": "The tone keeps climbing step by step without ever hitting a ceiling.",
+    "reveal": "Overlapping octaves fade in at the bottom while upper octaves fade out at the top.",
+    "loop": "Listen from the start again and see if you hear the octave handoff."
+  },
+  "pinned_comment": "Could you hear the hidden octave reset, or did it sound endless?",
+  "fact_check": {
+    "discoverer": "Roger N. Shepard",
+    "year": 1964,
+    "source": "Shepard (1964), JASA 36(12), 2346-2353."
+  },
+  "youtube": {
+    "title": "This Sound Rises Forever. Percept Lab #007 🎧 #shorts",
+    "description": "The Shepard tone: a pitch that keeps climbing but never gets higher. Headphones help.\n\nCould you hear the hidden octave reset, or did it sound endless? 👇\n\nSource: Shepard (1964), JASA 36(12), 2346-2353.\nAnimated with code, narration is synthetic.",
+    "tags": [
+      "shepard tone",
+      "audio illusion",
+      "optical illusion",
+      "brain test",
+      "perception"
+    ]
+  }
+}

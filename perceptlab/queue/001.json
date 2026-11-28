@@ -1,0 +1,29 @@
+{
+  "id": "001",
+  "series": "Percept Lab #001",
+  "effect_type": "ames_window",
+  "duration_sec": 20,
+  "script": {
+    "hook": "Does this window spin in a full circle or swing back and forth?",
+    "interaction": "Watch the longer outer edge closely. Notice how the motion seems to reverse mid-turn.",
+    "reveal": "It rotates continuously in one direction. Perspective shading and a trapezoid shape trick your depth system.",
+    "loop": "Look again and see if you can catch the moment your mind flips the rotation."
+  },
+  "pinned_comment": "Did you see a full 360-degree spin or a back-and-forth swing? Reply SPIN or SWING.",
+  "fact_check": {
+    "discoverer": "Adelbert Ames Jr.",
+    "year": 1951,
+    "source": "Ames, A. Jr. (1951). Visual perception and the rotating trapezoidal window. Psychological Monographs, 65(7)."
+  },
+  "youtube": {
+    "title": "Does This Window Spin or Swing? Percept Lab #001 👁️ #shorts",
+    "description": "The Ames window: a trapezoid that turns in a full circle, but most people see it swing back and forth.\n\nDid you see a full 360-degree spin or a back-and-forth swing? Reply SPIN or SWING. 👇\n\nSource: Ames, A. Jr. (1951). Visual perception and the rotating trapezoidal window. Psychological Monographs, 65(7).\nAnimated with code, narration is synthetic.",
+    "tags": [
+      "ames window",
+      "rotating trapezoid",
+      "optical illusion",
+      "brain test",
+      "perception"
+    ]
+  }
+}

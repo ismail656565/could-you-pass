@@ -1,0 +1,29 @@
+{
+  "id": "002",
+  "series": "Percept Lab #002",
+  "effect_type": "spinning_silhouette",
+  "duration_sec": 20,
+  "script": {
+    "hook": "Is this silhouette spinning clockwise or counterclockwise?",
+    "interaction": "Keep your eye on the supporting foot as the figure turns.",
+    "reveal": "Both directions are valid. Without depth shading, your brain guesses which leg is in front.",
+    "loop": "Shift your focus to the toe and test if the spin direction switches for you."
+  },
+  "pinned_comment": "Clockwise or counterclockwise on your first look?",
+  "fact_check": {
+    "creator": "Nobuyuki Kayahara (2003)",
+    "source": "Troje & McAdam (2010), i-Perception 1(3), 143-148."
+  },
+  "hold": true,
+  "hold_reason": "Strichmännchen mit flacher Stauchung ist keine echte Kipp-Silhouette – eigene gefüllte 3D-Silhouette nötig (Kayahara-Original ist urheberrechtlich geschützt)",
+  "youtube": {
+    "title": "Which Way Is She Spinning? Percept Lab #002 👁️ #shorts",
+    "description": "\n\nClockwise or counterclockwise on your first look? 👇\n\nSource: Troje & McAdam (2010), i-Perception 1(3), 143-148.\nAnimated with code, narration is synthetic.",
+    "tags": [
+      "spinning silhouette",
+      "optical illusion",
+      "brain test",
+      "perception"
+    ]
+  }
+}

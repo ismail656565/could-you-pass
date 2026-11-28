@@ -1,0 +1,28 @@
+{
+  "id": "003",
+  "series": "Percept Lab #003",
+  "effect_type": "lilac_chaser",
+  "duration_sec": 20,
+  "script": {
+    "hook": "Stare at the center cross and try not to move your eyes.",
+    "interaction": "Keep looking at the center as the soft lilac dots seem to fade away.",
+    "reveal": "The dots never leave. Steady fixation lets local adaptation dim peripheral contrast.",
+    "loop": "Blink once to reset your eyes, then hold your gaze on the center again."
+  },
+  "pinned_comment": "How many seconds did it take for the lilac dots to fade for you?",
+  "fact_check": {
+    "creator": "Jeremy Hinton (lilac chaser, ca. 2005)",
+    "source": "Troxler fading; Bach, M. – Lilac Chaser, michaelbach.de/ot"
+  },
+  "youtube": {
+    "title": "Stare at the Cross. Do the Dots Fade? Percept Lab #003 👁️ #shorts",
+    "description": "The lilac chaser: keep your eyes on the cross and watch what happens to the dots.\n\nHow many seconds did it take for the lilac dots to fade for you? 👇\n\nSource: Troxler fading; Bach, M. – Lilac Chaser, michaelbach.de/ot\nAnimated with code, narration is synthetic.",
+    "tags": [
+      "lilac chaser",
+      "troxler fading",
+      "optical illusion",
+      "brain test",
+      "perception"
+    ]
+  }
+}

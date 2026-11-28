@@ -1,0 +1,29 @@
+{
+  "id": "006",
+  "series": "Percept Lab #006",
+  "effect_type": "stepping_feet_illusion",
+  "duration_sec": 20,
+  "script": {
+    "hook": "Which bar moves faster, the light one or the dark one?",
+    "interaction": "Watch them cross the stripes. They look like alternating steps.",
+    "reveal": "Without the stripes, both bars move at the exact same constant speed. Contrast shifts perceived speed.",
+    "loop": "When the stripes return, do the bars look like they step again?"
+  },
+  "pinned_comment": "Did the bars look like they were speeding up and slowing down?",
+  "fact_check": {
+    "discoverer": "Stuart Anstis",
+    "year": 2001,
+    "source": "Anstis (2001), Perception 30(7), 785-794."
+  },
+  "youtube": {
+    "title": "Which Bar Is Faster? Percept Lab #006 👁️ #shorts",
+    "description": "The stepping feet illusion: two bars, one speed – stripes change what you see.\n\nDid the bars look like they were speeding up and slowing down? 👇\n\nSource: Anstis (2001), Perception 30(7), 785-794.\nAnimated with code, narration is synthetic.",
+    "tags": [
+      "stepping feet illusion",
+      "speed illusion",
+      "optical illusion",
+      "brain test",
+      "perception"
+    ]
+  }
+}
