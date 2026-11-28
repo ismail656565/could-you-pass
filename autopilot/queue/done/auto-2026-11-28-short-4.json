@@ -1,0 +1,94 @@
+{
+ "id": "auto-2026-11-28-short-4",
+ "publishAt": "12:00",
+ "timing": {
+  "count": 2.5,
+  "tail": 0.8
+ },
+ "lines": [
+  {
+   "q": "Which nineteen sixty-five film features the von Trapp family?",
+   "a": "The Sound of Music!"
+  }
+ ],
+ "youtube": {
+  "title": "Which 1965 film features the von Trapp family? 🤯 #shorts",
+  "description": "Quick quiz question 🤯 Did you get it?\nComment your answer 👇\n\nFollow for a new quiz every day! 🧠\n\n#quiz #trivia #generalknowledge #quizchallenge #shorts\n\nMusic: original.",
+  "tags": [
+   "quiz",
+   "trivia",
+   "general knowledge quiz",
+   "quiz challenge",
+   "brain test",
+   "trivia questions",
+   "shorts"
+  ],
+  "comment": "What did you answer? Comment below! 👇",
+  "categoryId": "24"
+ },
+ "story": {
+  "type": "quiz",
+  "layout": "exam",
+  "title": "Trivia",
+  "header": "TRIVIA",
+  "hook": "CAN YOU GET THIS? 🤔",
+  "teaser": "DOUBLE TAP TO LOCK IN ❤️",
+  "midLabel": "SCORE SO FAR? 👇",
+  "finalLabel": "",
+  "ctaText": "Follow if you got it ✅",
+  "correctLabel": "CORRECT!",
+  "revealIcon": "",
+  "music": "sfx/game-show.wav",
+  "musicVolume": 0.1,
+  "outroText": "Did you get it?",
+  "outroSub": "Comment 👇",
+  "questions": [
+   {
+    "q": "Which 1965 film features the **von Trapp** family?",
+    "answers": [
+     "The Sound of Music",
+     "Mary Poppins",
+     "My Fair Lady",
+     "Oliver!"
+    ],
+    "correct": 0,
+    "level": "MEDIUM",
+    "start": 0.0,
+    "keywordAt": 2.151,
+    "countdownStart": 3.25,
+    "reveal": 5.75,
+    "end": 7.793,
+    "cardText": "🎶  🏔️"
+   }
+  ],
+  "audio": "audio/auto-2026-11-28-short-4.mp3",
+  "outroStart": 7.793,
+  "durationInSeconds": 7.793,
+  "format": "short"
+ },
+ "qa": {
+  "lufs": -20.3,
+  "truePeak": -2.9,
+  "lra": 5.9,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 173.8,
+  "hasAudio": true,
+  "durationSec": 7.9,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-11-07T16:00+01:00",
+ "tts": "kokoro",
+ "generatedBy": "free-archive-generator",
+ "generatedAt": "2026-11-28T16:10",
+ "playlistAdded": true,
+ "uploaded": {
+  "videoId": "xJjJt2rnFyc",
+  "at": "2026-11-28T16:12"
+ },
+ "linkedLong": "O1JbqPpFWkM"
+}

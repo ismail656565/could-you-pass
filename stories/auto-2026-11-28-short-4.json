@@ -1,0 +1,40 @@
+{
+ "type": "quiz",
+ "layout": "exam",
+ "title": "Trivia",
+ "header": "TRIVIA",
+ "hook": "CAN YOU GET THIS? 🤔",
+ "teaser": "DOUBLE TAP TO LOCK IN ❤️",
+ "midLabel": "SCORE SO FAR? 👇",
+ "finalLabel": "",
+ "ctaText": "Follow if you got it ✅",
+ "correctLabel": "CORRECT!",
+ "revealIcon": "",
+ "music": "sfx/game-show.wav",
+ "musicVolume": 0.1,
+ "outroText": "Did you get it?",
+ "outroSub": "Comment 👇",
+ "questions": [
+  {
+   "q": "Which 1965 film features the **von Trapp** family?",
+   "answers": [
+    "The Sound of Music",
+    "Mary Poppins",
+    "My Fair Lady",
+    "Oliver!"
+   ],
+   "correct": 0,
+   "level": "MEDIUM",
+   "start": 0.0,
+   "keywordAt": 2.151,
+   "countdownStart": 3.25,
+   "reveal": 5.75,
+   "end": 7.793,
+   "cardText": "🎶  🏔️"
+  }
+ ],
+ "audio": "audio/auto-2026-11-28-short-4.mp3",
+ "outroStart": 7.793,
+ "durationInSeconds": 7.793,
+ "format": "short"
+}
