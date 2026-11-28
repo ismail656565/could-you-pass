@@ -1,33 +1,33 @@
 # Eigene Kanäle – Zahlen
 
-Stand: 2026-11-27 23:59 UTC. Stayed = engagedViews/views (≈ „Stayed to watch“). Analytics-Zahlen hängen 1–2 Tage hinterher, Views (live) kommen direkt aus der Data-API.
+Stand: 2026-11-28 13:30 UTC. Stayed = engagedViews/views (≈ „Stayed to watch“). Analytics-Zahlen hängen 1–2 Tage hinterher, Views (live) kommen direkt aus der Data-API.
 
-## COULD YOU PASS? – 82 Abos, 64150 Views
+## COULD YOU PASS? – 118 Abos, 71788 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-11-27 | Short | Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts | 984 | – | – | – | 15 |
-| 2026-11-27 | Short | Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 # | 1754 | – | – | – | 15 |
-| 2026-11-27 | Short | Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #short | 3230 | – | – | – | 47 |
-| 2026-11-26 | Short | Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts | 1831 | – | – | – | 18 |
-| 2026-11-26 | Short | Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 | 2251 | – | – | – | 28 |
-| 2026-11-26 | Short | Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #shorts | 3410 | – | – | – | 32 |
-| 2026-11-26 | Long 11m | Christmas Quiz 2026 🎄 50 Questions – Can You Get 40? | 49 | – | – | – | 0 |
-| 2026-11-25 | Short | Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts | 3395 | 60.1 | 85.3 | 0 | 27 |
+| 2026-11-28 | Long 10m | Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible | 0 | – | – | – | 0 |
+| 2026-11-28 | Short | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 900 | – | – | – | 11 |
+| 2026-11-28 | Short | Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 0 | – | – | – | 0 |
+| 2026-11-28 | Short | Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #s | 0 | – | – | – | 0 |
+| 2026-11-27 | Short | Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts | 1424 | – | – | – | 21 |
+| 2026-11-27 | Short | Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 # | 4371 | – | – | – | 41 |
+| 2026-11-27 | Short | Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #short | 7116 | – | – | – | 137 |
+| 2026-11-26 | Short | Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts | 2024 | – | – | – | 22 |
+| 2026-11-26 | Short | Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 | 3279 | – | – | – | 34 |
+| 2026-11-26 | Short | Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #shorts | 4283 | – | – | – | 36 |
+| 2026-11-26 | Long 11m | Christmas Quiz 2026 🎄 50 Questions – Can You Get 40? | 55 | – | – | – | 0 |
+| 2026-11-25 | Short | Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts | 3752 | 60.1 | 85.3 | 0 | 30 |
 | 2026-11-25 | Short | Thanksgiving True or False 🦃 90% Get #4 Wrong #shorts | 136 | 51.1 | 56.0 | 0 | 5 |
-| 2026-11-24 | Short | This Map Is Lying To You #8 🌍 Which Is REALLY Bigger? #short | 1000 | 50.7 | 83.7 | 0 | 7 |
-| 2026-11-24 | Short | Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts | 1178 | 58.2 | 98.8 | 1 | 14 |
-| 2026-11-24 | Long 4m | Test Your IQ: 12 Hard Riddles – Can You Solve 5? 🧠 | 30 | 74.1 | 24.8 | 0 | 0 |
-| 2026-11-23 | Short | This Map Is Lying To You #7 🌍 Which Is REALLY Bigger? #short | 959 | 49.6 | 84.3 | 1 | 13 |
-| 2026-11-23 | Short | Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shorts | 2773 | 55.0 | 80.8 | 13 | 55 |
-| 2026-11-22 | Short | This Map Is Lying To You #6 🌍 Which Is REALLY Bigger? #short | 1207 | 51.8 | 80.1 | 0 | 14 |
+| 2026-11-24 | Short | This Map Is Lying To You #8 🌍 Which Is REALLY Bigger? #short | 1011 | 50.7 | 83.7 | 0 | 7 |
+| 2026-11-24 | Short | Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts | 1296 | 58.2 | 98.8 | 1 | 14 |
 
-## WILDLY TRUE – 50 Abos, 76573 Views
+## WILDLY TRUE – 50 Abos, 76586 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
 | 2026-11-24 | Short | These Animals Survived 10 Days in Open Space 🐻 #shorts | 175 | 31.2 | 49.9 | 0 | 3 |
-| 2026-11-23 | Short | This Shark Can Live Almost 400 Years 🦈 #shorts | 392 | 46.3 | 53.3 | 1 | 3 |
+| 2026-11-23 | Short | This Shark Can Live Almost 400 Years 🦈 #shorts | 392 | 46.6 | 53.3 | 1 | 3 |
 | 2026-11-01 | Short | Sponge Divers Found a Gear Machine From Ancient Greece #shor | 339 | 34.2 | 58.9 | 0 | 5 |
 | 2026-11-01 | Short | This Bird Collects Blue Objects for an Audience #shorts | 762 | 31.0 | 117.9 | 1 | 13 |
 | 2026-10-15 | Short | This Bridge Collapsed. The Only Victim Was a Dog. #shorts | 75 | 60.5 | 80.7 | 0 | 1 |
@@ -42,27 +42,27 @@ Stand: 2026-11-27 23:59 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-10-07 | Short | One Cartoon Sent 685 People to the Hospital. In One Night. # | 888 | 36.8 | 73.9 | 0 | 16 |
 | 2026-10-06 | Short | They Buried Video Games in the Desert. Then Poured Concrete  | 1182 | 42.1 | 55.2 | 0 | 17 |
 
-## PERCEPT LAB – 8 Abos, 12577 Views
+## PERCEPT LAB – 8 Abos, 12768 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-11-27 | Short | Close Your Left Eye. This Dot Will Disappear 👁️ #shorts | 147 | – | – | – | 4 |
+| 2026-11-28 | Short | Why Can't You Tickle Yourself? Try It 🧠 #shorts | 0 | – | – | – | 0 |
+| 2026-11-27 | Short | Close Your Left Eye. This Dot Will Disappear 👁️ #shorts | 308 | – | – | – | 5 |
 | 2026-11-27 | Short | Which Way Is It Spinning? Now Flip It With Your Mind 🧠 #shor | 0 | – | – | – | 0 |
-| 2026-11-26 | Short | Which Orange Circle Is Bigger? Brain Test #1 🧠 #shorts | 72 | – | – | – | 1 |
+| 2026-11-26 | Short | Which Orange Circle Is Bigger? Brain Test #1 🧠 #shorts | 87 | – | – | – | 2 |
 | 2026-11-24 | Short | Stare at This Flag for 20 Seconds, Then Look at the White 👁️ | 1397 | 57.9 | 70.8 | 0 | 15 |
 | 2026-11-23 | Short | Which Line Is Longer? Your Brain Gets This Wrong #shorts | 6 | 50.0 | 42.5 | 0 | 0 |
 | 2026-11-10 | Short | Why Slow Walkers Make You Furious 🧠 #shorts | 144 | 67.4 | 37.7 | 0 | 7 |
 | 2026-10-31 | Short | 6 Facts Your Brain Hides From You 👁️ #psychology #brain #ill | 1415 | 51.4 | 81.6 | 5 | 17 |
 | 2026-10-31 | Short | 11 Days Without Sleep Broke His Brain | 4 | 100.0 | 24.2 | 0 | 0 |
 | 2026-10-30 | Short | Stare at the Spiral, Then Look at Your Hand 🌀 | 1274 | 44.0 | 71.1 | 0 | 4 |
-| 2026-10-29 | Short | Stare at the Dot, Then Look at the Clock 👁️ | 1098 | 54.2 | 48.4 | 2 | 5 |
+| 2026-10-29 | Short | Stare at the Dot, Then Look at the Clock 👁️ | 1099 | 54.2 | 48.4 | 2 | 5 |
 | 2026-10-04 | Short | 5 Heads in a Row: Is Tails "Due"? We Flipped 1,000,000 Coins | 322 | 33.2 | 65.0 | 0 | 4 |
 | 2026-10-04 | Short | Why Switching Doors Wins 2 Out of 3 Times (Monty Hall) | 1235 | 34.0 | 75.5 | 1 | 19 |
 | 2026-10-04 | Short | Why 23 People Is All It Takes (The Birthday Paradox) | 1159 | 38.2 | 74.9 | 0 | 14 |
 | 2026-09-30 | Short | Something HUGE Disappears… Did You See It? | 655 | 22.0 | 79.2 | 0 | 5 |
-| 2026-09-28 | Short | Stare at the Center… Then Watch What Happens 👁️ #opticalillu | 1065 | 13.9 | 101.4 | 1 | 5 |
 
-## RageLoop Clips – 1 Abos, 758 Views
+## RageLoop Clips – 1 Abos, 760 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
@@ -71,17 +71,19 @@ Stand: 2026-11-27 23:59 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-09-13 | Short | Speed FINALLY Scored at Wembley 😳 | 0 | – | – | – | 0 |
 | 2026-09-12 | Short | Building a Mob Farm and Enchanting Gear: Getting Ready for t | 16 | 31.2 | 37.6 | 0 | 1 |
 | 2026-09-12 | Short | Building a Mob Farm and Enchanting Gear: Getting Ready for t | 8 | 37.5 | 25.8 | 0 | 0 |
-| 2026-09-12 | Short | IShowSpeed Took Over Singapore 😳 | 731 | 48.6 | 123.3 | 1 | 3 |
+| 2026-09-12 | Short | IShowSpeed Took Over Singapore 😳 | 734 | 48.6 | 123.3 | 1 | 3 |
 
-## PlotMelt – 6 Abos, 3806 Views
+## PlotMelt – 6 Abos, 4265 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-11-27 | Short | He Ordered Pizza at 3 AM. He Delivered It. #shorts | 413 | – | – | – | 7 |
+| 2026-11-28 | Short | His Dog Stared at One Wall for a Week. Then He Opened It. #s | 0 | – | – | – | 0 |
+| 2026-11-28 | Short | When the Dragon Has One Weird Weakness #shorts | 0 | – | – | – | 0 |
+| 2026-11-27 | Short | He Ordered Pizza at 3 AM. He Delivered It. #shorts | 497 | – | – | – | 9 |
 | 2026-11-27 | Short | He Found His Face in a 100-Year-Old Photo. #shorts | 0 | – | – | – | 0 |
-| 2026-11-26 | Short | My Robot Vacuum Avoids One Spot. I Finally Checked. #shorts | 1258 | – | – | – | 7 |
-| 2026-11-25 | Short | A Cat Kept Leaving Him Keys. Then He Found the Door. #shorts | 1239 | 40.2 | 82.8 | 2 | 17 |
-| 2026-11-23 | Short | He Bought a $50 Couch. Something Was Living In It. #shorts | 1345 | 43.6 | 102.6 | 1 | 18 |
+| 2026-11-26 | Short | My Robot Vacuum Avoids One Spot. I Finally Checked. #shorts | 1261 | – | – | – | 7 |
+| 2026-11-25 | Short | A Cat Kept Leaving Him Keys. Then He Found the Door. #shorts | 1241 | 40.2 | 82.8 | 2 | 17 |
+| 2026-11-23 | Short | He Bought a $50 Couch. Something Was Living In It. #shorts | 1351 | 43.7 | 79.4 | 1 | 17 |
 | 2026-11-23 | Short | He Bought a Smart Fridge. It Took Over His Life. | 0 | – | – | – | 0 |
 | 2026-08-31 | Short | He Found $10,000 in a $50 Couch... 😳 #shorts | 0 | – | – | – | 0 |
 | 2026-08-31 | Short | He Found $10,000 in a $50 Couch... 😳 #shorts | 9 | 11.1 | 34.9 | 0 | 0 |
@@ -105,12 +107,13 @@ Stand: 2026-11-27 23:59 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-09-06 | Short | This Number Changes The Story | The Future of Humanity in th | 229 | 40.2 | 56.7 | 0 | 6 |
 | 2026-09-06 | Short | The Podcast Cut - Private Upload Test | 0 | – | – | – | 0 |
 
-## HiddenFrontlines – 1 Abos, 623 Views
+## HiddenFrontlines – 1 Abos, 659 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-11-27 | Short | Britain Built a Rocket Wheel Bomb. It Went Out of Control. # | 20 | – | – | – | 0 |
-| 2026-11-26 | Short | The US Trained Pigeons to Steer Missiles. They Were Good. #s | 26 | – | – | – | 2 |
+| 2026-11-28 | Short | The 21-Year-Old Who Played Bagpipes Through the D-Day Landin | 0 | – | – | – | 0 |
+| 2026-11-27 | Short | Britain Built a Rocket Wheel Bomb. It Went Out of Control. # | 81 | – | – | – | 2 |
+| 2026-11-26 | Short | The US Trained Pigeons to Steer Missiles. They Were Good. #s | 34 | – | – | – | 2 |
 | 2026-11-25 | Short | The US Strapped Firebombs to Bats. They Burned Their Own Bas | 61 | 13.2 | 94.1 | 0 | 1 |
 | 2026-11-24 | Short | Britain Tried to Build an Aircraft Carrier Out of Ice #short | 420 | 27.5 | 44.8 | 0 | 5 |
 | 2026-11-23 | Short | The US Army Fought With Rubber Tanks. It Worked. #shorts | 105 | 22.9 | 36.5 | 0 | 1 |
@@ -119,29 +122,31 @@ Stand: 2026-11-27 23:59 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-09-23 | Long 4m | The Fake Army That Fooled Germany Before D-Day | 2 | 50.0 | 7.3 | 0 | 0 |
 | 2026-09-21 | Long 8m | USS Texas Was Out of Range — So Her Crew Flooded the Ship | 15 | 40.0 | 26.8 | 0 | 0 |
 
-## HUMAN LIMIT – 1 Abos, 2402 Views
+## HUMAN LIMIT – 1 Abos, 2596 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-11-27 | Short | Space Makes Your Heart Round. Then It Changes Back. 🚀 #short | 25 | – | – | – | 0 |
-| 2026-11-26 | Short | Above 8,000 m, Your Body Starts Dying 🏔️ #shorts | 695 | – | – | – | 6 |
+| 2026-11-28 | Short | You Get a New Skeleton About Every 10 Years 🦴 #shorts | 0 | – | – | – | 0 |
+| 2026-11-27 | Short | Space Makes Your Heart Round. Then It Changes Back. 🚀 #short | 41 | – | – | – | 0 |
+| 2026-11-26 | Short | Above 8,000 m, Your Body Starts Dying 🏔️ #shorts | 756 | – | – | – | 8 |
 | 2026-11-25 | Short | Her Body Cooled to 13.7 °C. She Survived. 🧊 #shorts | 179 | 30.1 | 43.7 | 0 | 3 |
-| 2026-11-24 | Short | Space Makes You Taller. Then It Hurts. 🚀 #shorts | 1680 | 48.1 | 68.9 | 0 | 17 |
+| 2026-11-24 | Short | Space Makes You Taller. Then It Hurts. 🚀 #shorts | 1756 | 48.1 | 68.9 | 0 | 17 |
 | 2026-11-23 | Short | A 17-Year-Old Stayed Awake for 11 Days. Here's What Happened | 16 | 37.5 | 74.8 | 0 | 0 |
 | 2026-11-23 | Short | The Teenager Who Stayed Awake for 11 Days (Randy Gardner, 19 | 1 | 100.0 | 3.7 | 1 | 0 |
 | 2026-09-23 | Short | What Happens If You Don’t Sleep for 7 Days? 😳 | 1 | 100.0 | 61.5 | 0 | 0 |
 
-## Myth Dug Up – 1 Abos, 1697 Views
+## Myth Dug Up – 1 Abos, 1788 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-11-27 | Short | SpaceX Got Approval for 1 Million Satellites. It Has 11,000. | 46 | – | – | – | 1 |
+| 2026-11-28 | Short | Chile Just Came for Apple's App Store… #shorts | 0 | – | – | – | 0 |
+| 2026-11-28 | Short | Nvidia Will Pay $290 Million Over Crypto. It Admits Nothing. | 0 | – | – | – | 0 |
+| 2026-11-27 | Short | SpaceX Got Approval for 1 Million Satellites. It Has 11,000. | 58 | – | – | – | 1 |
 | 2026-11-27 | Long 10m | Huawei Found Guilty in Brooklyn: The 8-Year Case, the Arrest | 0 | – | – | – | 0 |
-| 2026-11-27 | Short | Nvidia Will Pay $290 Million Over Crypto. It Admits Nothing. | 0 | – | – | – | 0 |
-| 2026-11-27 | Short | Tidal Is Deleting 29 Million AI Songs. Spotify Isn't. #short | 30 | – | – | – | 0 |
-| 2026-11-26 | Short | Huawei Was Just Found Guilty in a U.S. Court. 10 of 12 Count | 47 | – | – | – | 2 |
+| 2026-11-27 | Short | Tidal Is Deleting 29 Million AI Songs. Spotify Isn't. #short | 39 | – | – | – | 0 |
+| 2026-11-26 | Short | Huawei Was Just Found Guilty in a U.S. Court. 10 of 12 Count | 53 | – | – | – | 2 |
 | 2026-11-26 | Long 10m | Nvidia's CEO, an Alleged Chinese Spy, and the 11 Days That S | 0 | – | – | – | 0 |
-| 2026-11-26 | Short | CrowdStrike Is Buying Its Rival Zscaler for $43.9 Billion #s | 11 | – | – | – | 0 |
+| 2026-11-26 | Short | CrowdStrike Is Buying Its Rival Zscaler for $43.9 Billion #s | 12 | – | – | – | 0 |
 | 2026-11-25 | Short | Senegal Lost Its Africa Cup Title. A Court Just Gave It Back | 77 | 21.1 | 47.7 | 0 | 1 |
 | 2026-11-25 | Short | Egypt's Legendary Port Sank Into the Sea. Divers Found It. # | 105 | 38.6 | 56.8 | 0 | 0 |
 | 2026-11-24 | Short | The Vikings Reached America First — and We Can Prove It #sho | 149 | 42.4 | 123.3 | 0 | 3 |
@@ -149,4 +154,3 @@ Stand: 2026-11-27 23:59 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-11-23 | Long 4m | 3 Legends That Turned Out to Be Real (Troy, Pompeii, Vinland | 1 | 100.0 | 25.1 | 0 | 0 |
 | 2026-11-23 | Short | Everyone Said Troy Was a Myth. Then Someone Dug. #shorts | 913 | 48.7 | 91.6 | 0 | 5 |
 | 2026-10-04 | Short | This Eagle Hunted Birds 15x Heavier Than Itself. It Was Real | 327 | 43.7 | 64.9 | 0 | 0 |
-| 2026-10-04 | Short | 5 Myths That Turned Out to Be Real | 13 | 84.6 | 30.0 | 0 | 0 |
