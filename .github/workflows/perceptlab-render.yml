@@ -1,0 +1,51 @@
+# PERCEPT LAB – rendert eine Folge als Test-Video (Artefakt zum Download). Noch KEIN Upload.
+# Nur manuell (workflow_dispatch), damit keine Actions-Minuten automatisch verbraucht werden.
+name: Percept Lab Render
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode_id:
+        description: "Queue ID (001-007)"
+        required: true
+        default: "001"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      EP_ID: ${{ github.event.inputs.episode_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Kokoro-Modelle (Cache wie im Autopilot)
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+      - name: Abhängigkeiten
+        run: |
+          pip install -q kokoro-onnx soundfile numpy requests
+          mkdir -p models
+          [ -f models/kokoro-v1.0.onnx ] || curl -sSL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f models/voices-v1.0.bin ] || curl -sSL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          npm ci --no-audit --no-fund
+      - name: Stimme + Timing
+        run: python perceptlab/tts_mix.py "perceptlab/queue/${EP_ID}.json" public/perceptlab/build
+      - name: Rendern (1080x1920)
+        run: |
+          mkdir -p out
+          npx remotion render src/perceptlab/index.ts PerceptLabShort "out/perceptlab_${EP_ID}.mp4" \
+            --props="public/perceptlab/build/ep_${EP_ID}_props.json" --codec=h264 --crf=18
+      - uses: actions/upload-artifact@v4
+        with:
+          name: perceptlab-short-${{ github.event.inputs.episode_id }}
+          path: out/perceptlab_*.mp4
+          retention-days: 14

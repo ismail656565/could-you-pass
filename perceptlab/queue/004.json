@@ -1,0 +1,18 @@
+{
+  "id": "004",
+  "series": "Percept Lab #004",
+  "effect_type": "necker_cube_ambiguous",
+  "duration_sec": 20,
+  "script": {
+    "hook": "Which face of this wireframe cube is closer to you?",
+    "interaction": "Stay focused on the moving cube and watch for a sudden reversal.",
+    "reveal": "With equal line weights and no depth cues, your brain alternates between two valid 3D interpretations.",
+    "loop": "Try willing the opposite face to the front as the cube keeps moving."
+  },
+  "pinned_comment": "How many times did the cube flip?",
+  "fact_check": {
+    "discoverer": "Louis Albert Necker",
+    "year": 1832,
+    "source": "Necker (1832), Philosophical Magazine 1(5), 329-337."
+  }
+}

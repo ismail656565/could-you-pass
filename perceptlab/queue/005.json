@@ -1,0 +1,18 @@
+{
+  "id": "005",
+  "series": "Percept Lab #005",
+  "effect_type": "motion_induced_blindness",
+  "duration_sec": 20,
+  "script": {
+    "hook": "Keep your eyes on the center dot. Which yellow dots disappear?",
+    "interaction": "Hold your gaze steady while the background grid rotates.",
+    "reveal": "A moving background can temporarily suppress awareness of stationary targets.",
+    "loop": "Look back at the center dot and watch if a target vanishes again."
+  },
+  "pinned_comment": "Did one yellow dot disappear at a time, or more than one?",
+  "fact_check": {
+    "discoverers": "Bonneh, Cooperman, Sagi",
+    "year": 2001,
+    "source": "Nature 411, 798-801 (2001)."
+  }
+}

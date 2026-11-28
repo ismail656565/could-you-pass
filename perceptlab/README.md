@@ -1,0 +1,18 @@
+# PERCEPT LAB v2 (Entwurf, Branch perceptlab-v2)
+
+Interaktive Wahrnehmungs-Shorts im Kreidetafel-Look. Entwurf von Gemini, geprüft und korrigiert vom Kanal-Manager.
+Noch KEIN Upload – nur Test-Render. Nichts hier berührt COULD YOU PASS? (autopilot/, src/FlagDuel.tsx, autopilot.yml).
+
+Lokal testen:
+    python perceptlab/tts_mix.py perceptlab/queue/001.json public/perceptlab/build
+    npx remotion render src/perceptlab/index.ts PerceptLabShort out/perceptlab_001.mp4 --props=public/perceptlab/build/ep_001_props.json
+
+Korrekturen gegenüber Geminis Entwurf:
+- Stimme über die vorhandene kokoro-onnx-Einrichtung (autopilot.kokoro_wav), nicht torch-kokoro.
+- Shepard-Ton: Frequenz folgt derselben umlaufenden Lage wie die Hüllkurve (vorher Oktavsprung bei voller Lautstärke).
+- Segmentzeiten als Props (ep_<id>_props.json, echte Länge aus der Stimme) statt fetch im Render.
+- Motion-Induced Blindness: Punkte werden NICHT künstlich ausgeblendet (das Verschwinden muss im Kopf passieren, sonst ist es keine Täuschung).
+- Lilac Chaser: Quelle korrigiert (Hinton/Troxler statt Bonneh-MIB).
+- Schrift Kalam aus public/fonts (kein Netzabruf beim Rendern).
+
+Offen: Ames-Fenster-Panes mit gemalter Perspektive verfeinern, Upload/QA/Kommentare anbinden, Effekte 002–007 einzeln sichten.
