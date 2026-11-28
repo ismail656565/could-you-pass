@@ -110,6 +110,8 @@ export type QuizStory = {
   thumbPuzzle?: string[];
   thumbTexts?: string[];
   thumbBadge?: string;
+  /** langes Video im exam-Look: false = ohne Kalt-Opener (ExamIntro, 4,5 s) */
+  intro?: boolean;
   /** langes Video: bei welcher Frage (Index) die Abo-Einblendung kommt */
   midCtaIndex?: number;
   midCtaText?: string;

@@ -449,13 +449,18 @@ def with_chapters(item, desc):
     fmt = lambda t: f"{int(t // 60)}:{int(t % 60):02d}"
     ch, last = [], None
     unit = 'Round' if story.get('type') == 'truesize' else 'Flag' if story.get('type') == 'flagblitz' else 'Question'
+    # Kalt-Opener vor langen exam-Videos (src/ExamIntro.tsx, EXAM_INTRO_SEC) verschiebt alles nach hinten
+    off = 4.5 if (story.get('layout') == 'exam' and story.get('type') == 'quiz' and story.get('intro', True) is not False
+                  and len(story.get('questions') or []) >= 3) else 0
     for i, q in enumerate(story.get('questions') or story.get('rounds') or []):
         lv = (q.get('level') or '').strip()
         if lv and lv != last:
-            ch.append((0 if not ch else q.get('start', 0), f"{lv.title()} ({unit} {i + 1})"))
+            ch.append((0 if not ch else q.get('start', 0) + off, f"{lv.title()} ({unit} {i + 1})"))
             last = lv
     outro_at = story.get('outroStart') or (story.get('outro') or {}).get('start')
-    if outro_at and story.get('durationInSeconds', 0) - outro_at > (5 if story.get('type') == 'truesize' else 10):
+    if outro_at:
+        outro_at += off
+    if outro_at and story.get('durationInSeconds', 0) + off - outro_at > (5 if story.get('type') == 'truesize' else 10):
         ch.append((outro_at, 'Your score'))
     ch = [c for j, c in enumerate(ch) if j == 0 or c[0] - ch[j - 1][0] >= 10]
     if len(ch) < 3:

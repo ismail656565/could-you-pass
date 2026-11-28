@@ -14,12 +14,12 @@ import {loadFont as loadSerif} from '@remotion/google-fonts/Fraunces';
 import {loadFont as loadMarker} from '@remotion/google-fonts/PermanentMarker';
 import type {QuizQuestion, QuizStory} from './Quiz';
 
-const TYPE = loadType('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
-const HAND = loadHand('normal', {weights: ['400', '700'], subsets: ['latin']}).fontFamily;
-const SERIF = loadSerif('normal', {weights: ['900'], subsets: ['latin']}).fontFamily;
+export const TYPE = loadType('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
+export const HAND = loadHand('normal', {weights: ['400', '700'], subsets: ['latin']}).fontFamily;
+export const SERIF = loadSerif('normal', {weights: ['900'], subsets: ['latin']}).fontFamily;
 const MARKER = loadMarker('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
 
-const K = {
+export const K = {
   ink: '#1F2533',
   pencil: '#3A3A3E',
   red: '#C62828',
@@ -37,15 +37,15 @@ const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as c
 export const noEmoji = (s?: string) => (s ?? '').replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}\u{1F3FB}-\u{1F3FF}]/gu, '').replace(/\s+/g, ' ').trim();
 
 // Bogen-Geometrie (Bildschirm): Papier links, Tisch-Requisiten rechts
-const P = {x: 96, y: 34, w: 1300, h: 1010, rot: -0.6};
+export const P = {x: 96, y: 34, w: 1300, h: 1010, rot: -0.6};
 const ANS_Y = 440;
 const ROW = 124;
 const BUB = {x: 140, w: 88, h: 62};
 
-const Desk: React.FC = () => <Img src={staticFile('exam/desk.jpg')} style={{position: 'absolute', inset: 0, width: 1920, height: 1080}} />;
+export const Desk: React.FC = () => <Img src={staticFile('exam/desk.jpg')} style={{position: 'absolute', inset: 0, width: 1920, height: 1080}} />;
 
 /** leerer Prüfungsbogen: Papier, Linien, roter Rand, Lochung, Kopf */
-const Sheet: React.FC<{story: QuizStory; children?: React.ReactNode; style?: React.CSSProperties; blank?: boolean}> = ({story, children, style, blank}) => (
+export const Sheet: React.FC<{story: QuizStory; children?: React.ReactNode; style?: React.CSSProperties; blank?: boolean}> = ({story, children, style, blank}) => (
   <div style={{position: 'absolute', left: P.x, top: P.y, width: P.w, height: P.h, transform: `rotate(${P.rot}deg)`, boxShadow: '0 18px 40px rgba(30,15,5,0.45), 0 2px 4px rgba(0,0,0,0.25)', ...style}}>
     <Img src={staticFile('exam/paper.jpg')} style={{position: 'absolute', inset: 0, width: P.w, height: P.h}} />
     <svg width={P.w} height={P.h} style={{position: 'absolute', inset: 0}}>
@@ -122,7 +122,7 @@ export const Pencil: React.FC<{x: number; y: number; angle: number}> = ({x, y, a
 );
 
 /** Stoppuhr: roter Keil = Restzeit, Zeiger läuft einmal rum */
-const Stopwatch: React.FC<{q: QuizQuestion; t: number}> = ({q, t}) => {
+export const Stopwatch: React.FC<{q: QuizQuestion; t: number}> = ({q, t}) => {
   const dur = Math.max(0.1, q.reveal - q.countdownStart);
   const p = interpolate(t, [q.countdownStart, q.reveal], [0, 1], clamp);
   const counting = t >= q.countdownStart && t < q.reveal;
@@ -161,7 +161,7 @@ const Stopwatch: React.FC<{q: QuizQuestion; t: number}> = ({q, t}) => {
 };
 
 /** Gelber Klebezettel mit den Runden, aktuelle Runde rot umkringelt */
-const RoundsNote: React.FC<{story: QuizStory; index: number}> = ({story, index}) => {
+export const RoundsNote: React.FC<{story: QuizStory; index: number}> = ({story, index}) => {
   const qs = story.questions;
   const q = qs[index];
   const levels = [...new Set(qs.map((x) => x.level ?? ''))].filter(Boolean);
@@ -187,7 +187,7 @@ const RoundsNote: React.FC<{story: QuizStory; index: number}> = ({story, index})
   );
 };
 
-const CoffeeRing: React.FC = () => (
+export const CoffeeRing: React.FC = () => (
   <svg width={260} height={260} style={{position: 'absolute', left: 1640, top: 860}}>
     <circle cx={130} cy={130} r={92} fill="none" stroke="rgba(70,35,12,0.33)" strokeWidth={11} strokeDasharray="420 60 90 40" />
     <circle cx={130} cy={130} r={84} fill="none" stroke="rgba(70,35,12,0.14)" strokeWidth={4} />
