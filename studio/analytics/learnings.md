@@ -33,3 +33,9 @@ Owner: "die alten Geschichten interessieren keinen" → Myth Dug Up Shorts AND l
 - Competitors: lists unchanged (all ≥ 3, producing outliers). intel-media still thumbnails only.
 - Adopted: MindWarp pulsing op-art rings (4.8–5.3×) → perceptlab 008 pulse-rings stare test; AAF painted soldier + lower-third card (50–58×) → hiddenfrontlines format B (Wojtek, Stigler); Morbidly Curious dark single-subject frame (668×) → humanlimit dark backgrounds; Logically Answered/ColdFusion curiosity "…" titles → mythdugup title experiment; Rap Underworld red BREAKING bar → mythdugup first frame.
 - Long thumbs: all longs uploaded with thumb true, none queued. No engine change.
+
+## 2026-11-28 – Manager
+- Data: humanlimit round heart 41 day 1 vs. space-taller 1,756 / death zone 756 → reassuring 2nd sentence ("Then It Changes Back") kills stakes; rule: 2nd title sentence must escalate. plotmelt 3 AM pizza 497 day 1 (riddle without repeated behaviour) vs. 3 hits ~1,250 → riddle/time-loop paused until verdict. perceptlab blind spot 308 day 1, Ebbinghaus 87. hiddenfrontlines Weird War Tech 4/5 at/below median (Panjandrum 81, pigeons 34) → format A demoted to 1/week now, format B main. mythdugup news 12–77; SpaceX number-contrast title best (58 day 1); Nvidia long 0 views after 2 days → longs only for the week's biggest story, pause if Huawei long < 30 by 01.12. wildlytrue paused.
+- Competitors: plotmelt −@CasvandePol (no data; Zealot, viralpoly, Haminations remain). intel-media still thumbnails only.
+- Adopted: Fizzyfern "How X Becomes Y" process (27–34×) → humanlimit "How a Cut Becomes a Scar"; Dramatic_science difficulty tags (LEVEL) → perceptlab series cards; AVC quote titles → hiddenfrontlines quote-title option; AAF animal-hero pattern → Smoky the dog; mythdugup title patterns a/b/c rotation.
+- Long thumbs: all longs uploaded with thumb true (humanlimit 001 predates thumb feature), none queued. No engine or slot changes.
