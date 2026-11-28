@@ -1,27 +1,27 @@
 # Studio – Status aller Kanäle
 
-Stand: 2026-11-27 15:37 UTC · verbunden: **9/9**
+Stand: 2026-11-28 14:33 UTC · verbunden: **9/9**
 
 | Kanal | Zugang | Abos | Videos | Views | Pipeline |
 |---|---|---:|---:|---:|---|
-| COULD YOU PASS? | ✅ verbunden | 75 | 118 | 64150 | live (Quiz Autopilot) |
-| WILDLY TRUE | ✅ verbunden | 50 | 129 | 76561 | fertig (wartet nur auf Token) |
-| PERCEPT LAB | ✅ verbunden | 8 | 17 | 12577 | geplant |
-| RageLoop Clips | ✅ verbunden | 1 | 5 | 756 | geplant (Clipping-Kampagnen) |
-| PlotMelt | ✅ verbunden | 6 | 6 | 3806 | geplant |
+| COULD YOU PASS? | ✅ verbunden | 117 | 121 | 71788 | live (Quiz Autopilot) |
+| WILDLY TRUE | ✅ verbunden | 50 | 129 | 76586 | fertig (wartet nur auf Token) |
+| PERCEPT LAB | ✅ verbunden | 8 | 17 | 12768 | geplant |
+| RageLoop Clips | ✅ verbunden | 1 | 5 | 760 | geplant (Clipping-Kampagnen) |
+| PlotMelt | ✅ verbunden | 6 | 7 | 4265 | geplant |
 | The Podcast Cut | ✅ verbunden | 1 | 8 | 2142 | geplant (Clipping-Kampagnen) |
-| HiddenFrontlines | ✅ verbunden | 1 | 8 | 606 | geplant |
-| HUMAN LIMIT | ✅ verbunden | 1 | 6 | 2402 | geplant |
-| Myth Dug Up | ✅ verbunden | 1 | 12 | 1687 | geplant |
+| HiddenFrontlines | ✅ verbunden | 1 | 9 | 659 | geplant |
+| HUMAN LIMIT | ✅ verbunden | 1 | 7 | 2596 | geplant |
+| Myth Dug Up | ✅ verbunden | 1 | 14 | 1788 | geplant |
 
 Token fehlt → einmalig lokal `autopilot/kanaele-anmelden.bat` (Windows) bzw. `kanaele-anmelden.command` (Mac).
 
 ## COULD YOU PASS? 
 Konto: - · Typ: original
 > Think you're smart? Prove it. 🧠  Quick quizzes with real test questions: citizenship tests, IQ puzzles, general knowledge, history, geography and trick questions. 3 seconds per question. No googling.  Count your score and drop it in the com
-- 2026-11-27 · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
-- 2026-11-27 · Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts
-- 2026-11-27 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts
+- 2026-11-28 · Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible
+- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts
+- 2026-11-28 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts
 
 ## WILDLY TRUE @WildlyTrue65
 Konto: isot65isot65@gmail.com · Typ: original
@@ -47,9 +47,9 @@ Konto: isot65isot65@gmail.com · Typ: clips
 ## PlotMelt @Plotmelt-f8b
 Konto: isot65isot65@gmail.com · Typ: original
 > Welcome to PlotMelt 🎬  Funny short stories, awkward moments, unexpected twists and animated chaos — all packed into bite-sized videos.  Expect: 😂 Relatable comedy 🎭 Mini stories with plot twists 🔥 Fast-paced animated Shorts 🤯 Unexpected end
+- 2026-11-28 · He Found His Face in a 100-Year-Old Photo. #shorts
 - 2026-11-27 · He Ordered Pizza at 3 AM. He Delivered It. #shorts
 - 2026-11-26 · My Robot Vacuum Avoids One Spot. I Finally Checked. #shorts
-- 2026-11-25 · A Cat Kept Leaving Him Keys. Then He Found the Door. #shorts
 
 ## The Podcast Cut @ThePodcastCutTV
 Konto: isot65isot65@gmail.com · Typ: clips
@@ -61,20 +61,20 @@ Konto: isot65isot65@gmail.com · Typ: clips
 ## HiddenFrontlines @HiddenFrontlinesHQ
 Konto: isi65isi65@gmail.com · Typ: original
 > Hidden Frontlines tells the true stories history almost forgot. From secret WWII operations and incredible battlefield decisions to survival stories, military engineering, spies, ships, aircraft and Cold War mysteries — we uncover the momen
+- 2026-11-27 · Britain Built a Rocket Wheel Bomb. It Went Out of Control. #shorts
 - 2026-11-26 · The US Trained Pigeons to Steer Missiles. They Were Good. #shorts
 - 2026-11-25 · The US Strapped Firebombs to Bats. They Burned Their Own Base. #shorts
-- 2026-11-24 · Britain Tried to Build an Aircraft Carrier Out of Ice #shorts
 
 ## HUMAN LIMIT @HumanLimitLabb
 Konto: isi65isi65@gmail.com · Typ: original
 > How far can the human body really go? We explore what happens to your brain, body and senses under extreme conditions — from sleep deprivation and freezing temperatures to lightning, deep water and space.   New science-based videos every we
+- 2026-11-27 · Space Makes Your Heart Round. Then It Changes Back. 🚀 #shorts
 - 2026-11-26 · Above 8,000 m, Your Body Starts Dying 🏔️ #shorts
 - 2026-11-25 · Her Body Cooled to 13.7 °C. She Survived. 🧊 #shorts
-- 2026-11-24 · Space Makes You Taller. Then It Hurts. 🚀 #shorts
 
 ## Myth Dug Up @MythDugUp
 Konto: isi65isi65@gmail.com · Typ: original
 > Stories that sounded like myths. Then someone started digging.  Myth Dug Up follows legends, lost cities and vanished civilizations that archaeologists later found to be real: a giant eagle from Māori stories, a Hittite empire once known on
+- 2026-11-28 · Nvidia Will Pay $290 Million Over Crypto. It Admits Nothing. #shorts
+- 2026-11-27 · SpaceX Got Approval for 1 Million Satellites. It Has 11,000. #shorts
 - 2026-11-27 · Tidal Is Deleting 29 Million AI Songs. Spotify Isn't. #shorts
-- 2026-11-26 · Huawei Was Just Found Guilty in a U.S. Court. 10 of 12 Counts. #shorts
-- 2026-11-26 · Nvidia's CEO, an Alleged Chinese Spy, and the 11 Days That Shook a Trillion-Dollar Company
