@@ -935,3 +935,9 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
   4. Titel/Hook dürfen die Schwierigkeit nennen („The Last One Is Brutal“), aber ohne erfundene Prozente.
   - Erfolg: weniger als 60 % der gemeldeten Scores sind 4/4, und die Views pro Folge fallen nicht unter #1–#3.
 - Gilt sinngemäß auch für Flag Duel / Real or Fake / Upside Down: LEGEND-Runde immer mit 1,8 s Denkzeit.
+
+## 2026-11-28 13:00 – STRATEGIE (Besitzer: „Ja, versuche immer wieder neue Themen, aber Flaggen sollen jeden Tag dabei sein“) – GILT AB SOFORT
+- **Jeden Tag mindestens 3 Flaggen-Shorts** (12:00 Missing Symbol, 16:00 Flag Duel, 21:00 Real or Fake). **14:00 = Themen-Labor:** wechselnde neue Themen in derselben Mechanik (2 Karten links/rechts, „Which one is …?“, Bälle, gleicher Look), nie zu leicht (Runde 2–4 echte Doppelgänger, LEGEND think 1.8).
+- Reihenfolge der neuen Themen: (1) **Guess the Language** (Schrift-Duell: Thai/Lao, Georgisch/Armenisch …), (2) Real or Fake Country Shape (src/data/truesize.json), (3) Missing Detail in gemeinfreien Gemälden (vor 1929), (4) Real or Fake Constellation, (5) Spelling Duel (Länder/Hauptstädte), (6) Verkehrsschilder der Welt. Nie: Logos, Marken, Geldscheine, Comicfiguren.
+- Bewertung je Thema nach 3 Folgen (Bandit-Regel): Median ≥ 1.500 n. 3 T → bleibt im Wechsel; sonst nächstes Thema. Upside Down Flag (29./30.11.) zählt als erstes Labor-Thema.
+- Technik: `autopilot/make_script_svg.py <name> <NotoFamilie> "<Text>"` erzeugt public/flags/script/<name>.svg (Text als Pfade, Noto OFL; vorher `pip install uharfbuzz fonttools`). In der Queue `"flag": "script/<name>"`, `"ask": "WHICH ONE IS"`. Fertig: el ru he ar ka hy th lo (alle „Hello“, gerendert und geprüft).

@@ -89,3 +89,10 @@ Bandit 28.11.–1.12. (14 Slots): 11 Exploit (Flaggen-Serien), 3 Experiment (Fla
 1. **Longs bleiben** (Di/Do/Sa 14:00). `2026-12-01-science-quiz-30-1.json` ist wieder in der Queue → **kein** science-short am 1.12.; 1.12. 14:00-Short = `2026-12-01-upside-down-3.json` (Länder selbst wählen nach den Upside-Down-Regeln, keine Wiederholung aus #1/#2).
 2. **Missing Symbol #4 (30.11.) und #5 (1.12.) vor dem Produzieren schwerer machen:** EASY bleibt (ganzes Wappen weg). MEDIUM/HARD/LEGEND bekommen neue Fakes mit nur einem kleinen Detail (Stern weg, Symbol in falscher Farbe, inneres Motiv weg, Symbol gespiegelt). Neue Dateien `fake/<iso2>-detail.svg`; jeden Fake rendern und prüfen, dass es keine echte Flagge ist. Pro Runde `"think"`: 2.6 / 2.3 / 2.0 / 1.8.
 3. Alle anderen Flaggen-Serien: LEGEND-Runde `"think": 1.8`.
+
+## NACHTRAG 3 – 28.11. 13:00 (Besitzer: neue Themen im 14:00-Slot, Flaggen jeden Tag)
+- 29.11./30.11. 14:00 bleiben Upside Down #1/#2. **1.12. 14:00 = `2026-12-01-guess-language-1.json`** statt upside-down-3:
+  - flagduel-Renderer, `ask: "WHICH ONE IS"`, hookLine "", E23-Timing, Like-CTA, Kommentar „Comment your score AND your language 👇 we pick languages from the comments!“.
+  - Runden (Karten-SVGs liegen schon in public/flags/script/, alle „Hello“): EASY **Greek** `script/el` vs Russian `script/ru` (think 2.6) · MEDIUM **Hebrew** `script/he` vs Arabic `script/ar` (2.3) · HARD **Georgian** `script/ka` vs Armenian `script/hy` (2.0) · LEGEND **Lao** `script/lo` vs Thai `script/th` (1.8). Gewinner a/b/b/a (Seiten entsprechend tauschen), Ziel-Name = Sprache in Großbuchstaben.
+  - Titel „Guess the Language #1: Which One Is Lao? 🔤 #shorts“. Antwortzeilen ≤ 3 Wörter („Left! That's Greek.“).
+  - Vor dem Upload ein Standbild der Runde 4 prüfen (Schrift lesbar, Bälle ohne Spoiler).
