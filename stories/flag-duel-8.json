@@ -1,0 +1,128 @@
+{
+ "id": "flag-duel-8",
+ "type": "flagduel",
+ "title": "Who Is IRELAND? Left or Right?",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/game-show.wav",
+ "musicVolume": 0.08,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "Follow for number 9",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "IRELAND",
+   "a": {
+    "flag": "ie",
+    "name": "Ireland"
+   },
+   "b": {
+    "flag": "it",
+    "name": "Italy"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Ireland? Left, or right?",
+    "a": "Left! Orange, not red."
+   },
+   "think": 2.6,
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-8/q1.mp3",
+   "aAudio": "audio/flag-duel-8/a1.mp3",
+   "thinkStart": 1.84,
+   "reveal": 4.44,
+   "moveEnd": 5.14,
+   "aStart": 4.99,
+   "end": 6.94
+  },
+  {
+   "level": "MEDIUM",
+   "target": "SLOVENIA",
+   "a": {
+    "flag": "ru",
+    "name": "Russia"
+   },
+   "b": {
+    "flag": "si",
+    "name": "Slovenia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Slovenia?",
+    "a": "Right! The one with the mountain."
+   },
+   "think": 2.3,
+   "start": 6.94,
+   "qAudio": "audio/flag-duel-8/q2.mp3",
+   "aAudio": "audio/flag-duel-8/a2.mp3",
+   "thinkStart": 8.15,
+   "reveal": 10.45,
+   "moveEnd": 11.15,
+   "aStart": 11.0,
+   "end": 12.95
+  },
+  {
+   "level": "HARD",
+   "target": "VENEZUELA",
+   "a": {
+    "flag": "ve",
+    "name": "Venezuela"
+   },
+   "b": {
+    "flag": "ec",
+    "name": "Ecuador"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Venezuela?",
+    "a": "Left! An arc of eight stars."
+   },
+   "think": 2.0,
+   "start": 12.95,
+   "qAudio": "audio/flag-duel-8/q3.mp3",
+   "aAudio": "audio/flag-duel-8/a3.mp3",
+   "thinkStart": 14.27,
+   "reveal": 16.27,
+   "moveEnd": 16.97,
+   "aStart": 16.82,
+   "end": 18.77
+  },
+  {
+   "level": "LEGEND",
+   "target": "MOLDOVA",
+   "a": {
+    "flag": "ad",
+    "name": "Andorra"
+   },
+   "b": {
+    "flag": "md",
+    "name": "Moldova"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. Who is Moldova?",
+    "a": "Right! Look for the eagle. Got all four? Hit like, and follow!"
+   },
+   "think": 1.8,
+   "start": 18.77,
+   "qAudio": "audio/flag-duel-8/q4.mp3",
+   "aAudio": "audio/flag-duel-8/a4.mp3",
+   "thinkStart": 20.47,
+   "reveal": 22.27,
+   "moveEnd": 22.97,
+   "aStart": 22.82,
+   "end": 26.26
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 26.26
+}
