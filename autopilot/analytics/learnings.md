@@ -1001,3 +1001,7 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - Retention startet > 130 % (Wiederholungen) und hält bis ≈0:26; Absturz erst im Outro. 7,7k engaged Views bei 2,9k Unique Viewers (Karte abgeschnitten, Zeitraum unklar) → Hinweis auf viele Wiederholungen.
 - Manager-Entscheid: E32 „Loop-Ende“ ab Missing Symbol #7 testen: Outro ≤ 0,3 s, letztes Bild = Kartenlayout wie Bild 1, damit der Loop nahtlos wirkt. Erfolg: Ø angesehen ≥ 95 %.
 - Backlog neu, Platz 1: „Missing Symbol: US State Flags“ (47 % der Views aus den USA; Staatsflaggen = Siegel auf Blau, schwer → Kommentare). Braucht gemeinfreie SVGs (Wikimedia, US-Staatsflaggen gemeinfrei prüfen).
+
+## 2026-11-29 18:00 – STRATEGIE (Besitzer: „Ja“ zum Teilen-Aufruf) – GILT AB SOFORT
+- Angepinnter Kommentar aller Flaggen-Shorts endet ab jetzt mit einer zweiten Zeile: **„Send this to a friend who thinks they know flags 👀“** (Guess the Language: „… know languages 👀“). Grund: Teilen ist der stärkste Hebel für den Durchbruch (MS #1: 90,9 % angesehen, 73 % stayed, aber wenig Shares). Queue 30.11.–2.12. bereits angepasst.
+- Erfolg: Shares pro 1.000 Views steigen gegenüber den Folgen bis 29.11. (Besitzer-Screenshots/Studio-KI).
