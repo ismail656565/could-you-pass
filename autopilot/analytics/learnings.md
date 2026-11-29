@@ -995,3 +995,9 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - Alle Flaggen-Shorts (flagduel-Renderer: Flag Duel, Missing Symbol, Real or Fake, Upside Down, Labor): **Musik `sfx/music-tension.wav`, musicVolume 0.10** (eigene Komposition). game-show/brain-pulse nicht mehr für Flaggen-Shorts.
 - Effekte sind jetzt Standard im Code (FlagDuel.tsx): Stoppuhr-Tick `sfx/duel-tick.wav` (0.7), Zwei-Ton-Ding `sfx/duel-ding.wav` (1.0), Whoosh vor Runde 2–4 `sfx/duel-whoosh.wav` (0.3). Quelle: earshot (MIT, gerenderte Sounds frei nutzbar). Abschalten pro Folge: `"sfx": {"whoosh": ""}`.
 - Queue-Dateien 30.11.–2.12. bereits umgestellt. Erfolg: stayed % und Ø angesehen nicht schlechter als die Folgen davor.
+
+## 2026-11-29 17:30 – Missing Symbol #1 n. ≈2,3 T (Besitzer-Screenshot)
+- **13,9k Views, +58 Abos (≈4,2/1.000), Ø 0:27 = 90,9 % angesehen**, stayed 73,1 %, Kurve steigt nach 2 T noch linear (kein Abflachen) → YouTube testet weiter neue Pools.
+- Retention startet > 130 % (Wiederholungen) und hält bis ≈0:26; Absturz erst im Outro. 7,7k engaged Views bei 2,9k Unique Viewers (Karte abgeschnitten, Zeitraum unklar) → Hinweis auf viele Wiederholungen.
+- Manager-Entscheid: E32 „Loop-Ende“ ab Missing Symbol #7 testen: Outro ≤ 0,3 s, letztes Bild = Kartenlayout wie Bild 1, damit der Loop nahtlos wirkt. Erfolg: Ø angesehen ≥ 95 %.
+- Backlog neu, Platz 1: „Missing Symbol: US State Flags“ (47 % der Views aus den USA; Staatsflaggen = Siegel auf Blau, schwer → Kommentare). Braucht gemeinfreie SVGs (Wikimedia, US-Staatsflaggen gemeinfrei prüfen).
