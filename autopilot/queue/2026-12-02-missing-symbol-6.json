@@ -1,0 +1,114 @@
+{
+ "id": "missing-symbol-6",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #6: Spot the Real Brazil 🔍 #shorts",
+  "description": "One flag is real, the other lost its symbol or one tiny detail – pick the real one before the countdown ends 🔍 Brazil, Mozambique, Ethiopia and Turkmenistan.\nComment your score out of 4 👇\n\nFollow – a new Missing Symbol quiz drops every day! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "brazil flag",
+   "mozambique flag",
+   "ethiopia flag",
+   "turkmenistan flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!"
+ },
+ "story": {
+  "id": "missing-symbol-6",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #6",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/brain-pulse.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 7",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "BRAZIL",
+    "think": 2.6,
+    "a": {
+     "flag": "br",
+     "name": "Brazil"
+    },
+    "b": {
+     "flag": "fake/br-noglobe",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which is the real Brazil? Left, or right?",
+     "a": "Left! The starry blue globe."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "MOZAMBIQUE",
+    "think": 2.3,
+    "a": {
+     "flag": "fake/mz-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "mz",
+     "name": "Mozambique"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Mozambique?",
+     "a": "Right! The yellow star behind the book."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "ETHIOPIA",
+    "think": 2.0,
+    "a": {
+     "flag": "et",
+     "name": "Ethiopia"
+    },
+    "b": {
+     "flag": "fake/et-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Ethiopia?",
+     "a": "Left! The star is yellow, not white."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "TURKMENISTAN",
+    "think": 1.8,
+    "a": {
+     "flag": "fake/tm-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "tm",
+     "name": "Turkmenistan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Turkmenistan?",
+     "a": "Right! Five stars, not four. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

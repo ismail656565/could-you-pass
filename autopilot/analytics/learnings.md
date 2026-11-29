@@ -969,3 +969,11 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - Missing Symbol #2 (Uganda) 1.223 n. 8 h vs #1 2.334 → alle 11 gemeldeten Scores 4/4: zu leicht bestätigt. **Nachtrag 2+3 vom 28.11. (round.think, Detail-Fakes, Upside Down, Guess the Language) waren nicht umgesetzt** → Pflicht für Produktion 29.11.; 14:00 bleibt sonst leer.
 - Flag Blitz #1 (Long) 4 Views n. ≈6 h – Long-Publikum fehlt weiter; Verdict 01.12.
 - Konkurrenz: Chauncey Asks „Name the script“ 1,1 Mio (24.11.) bestätigt Guess the Language. vidIQ ohne Credits (4 übrig, Outliers = 5). Kein Faktenfehler, 4 Kommentare beantwortet, @WildlyTrue65 (eigener Kanal) wird nicht beantwortet.
+
+## 2026-11-29 07:20 – Produktion (Labor-Slot + schwerere Runden umgesetzt)
+- Technik: alle Läufe 28.11. grün; 28.11. = Flag Blitz Long + 4 Shorts in done (inkl. ungeplantem Ersatz-Short, bekannt). Kein neuer Code-Fehler. Der Ordner-Klon stand auf „detached HEAD“ → Commit per cherry-pick auf origin/main gebracht (beim Klonen immer `git checkout -B main origin/main`).
+- **14:00-Labor ab heute befüllt:** Upside Down #1 (heute), #2 (30.11.), Guess the Language #1 (1.12.), Upside Down #3 (2.12.) → 4 Shorts/Tag bis 2.12. Fakes: `public/flags/fake/<iso>-flip.svg` (rot = 180°, vflip = nur vertikal → subtiler, mirror = horizontal).
+- Vertikal gespiegelt ist die schwerste Stufe (Mexiko-Adler, Pakistan-Halbmond, Union Jack) → LEGEND; 180°-Drehung tauscht Farben → EASY. Portugal vertikal gespiegelt ist auf dem Handy unsichtbar → nicht verwenden.
+- **round.think jetzt in allen 16 Flaggen-Dateien 29.11.–2.12.** (EASY 2.6 · MEDIUM 2.3 · HARD 2.0 · LEGEND 1.8). Missing Symbol #4/#5 auf Detail-Fakes umgebaut, #6 neu (Brazil/Mozambique/Ethiopia/Turkmenistan).
+- Flag-Duel-Plan-Paare für #11 (AU/NZ, IS/NO, SN/ML, LU/NL) waren alle schon in #1/#2 benutzt → vor jedem Duel per Skript gegen alle done/-Paare prüfen. Noch freie Paare: VE/CO, PL/MC, CM/SN, NL/FR (jetzt #11), HU/IT, RO/MD, BO/GH.
+- Zahlen (report.json 28.11. 18:44, publicViews): Missing Symbol #1 8.896 · Flag Duel #6 5.729 · #4 4.547 · #5 3.454 · Real or Fake #2 2.044 · Missing Symbol #2 1.223 · Flag Blitz Long 4 · Kanal 129 (Screenshot 01:24: 135). Thumbnails: CTR weiter HttpError 400.

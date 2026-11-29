@@ -1,0 +1,115 @@
+{
+ "id": "real-fake-flag-8",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #8 Can You Spot the Real India? 🧐 #shorts",
+  "description": "One flag is real, one is a sneaky fake – pick the real one before the countdown ends 🧐 India, Uruguay, Vietnam and Bangladesh.\nComment your score out of 4 👇\n\nFollow – Real or Fake Flag #9 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), fakes edited by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "fake flag",
+   "spot the fake flag",
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "india flag",
+   "uruguay flag",
+   "vietnam flag",
+   "bangladesh flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!"
+ },
+ "story": {
+  "id": "real-fake-flag-8",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #8",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/game-show.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 9",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "INDIA",
+    "think": 2.6,
+    "a": {
+     "flag": "fake/in-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "in",
+     "name": "India"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which is the real India? Left, or right?",
+     "a": "Right! The wheel is navy blue."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "URUGUAY",
+    "think": 2.3,
+    "a": {
+     "flag": "uy",
+     "name": "Uruguay"
+    },
+    "b": {
+     "flag": "fake/uy-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Uruguay?",
+     "a": "Left! White stripe on top, four blue ones."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "VIETNAM",
+    "think": 2.0,
+    "a": {
+     "flag": "vn",
+     "name": "Vietnam"
+    },
+    "b": {
+     "flag": "fake/vn-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Vietnam?",
+     "a": "Left! The star has five points."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "BANGLADESH",
+    "think": 1.8,
+    "a": {
+     "flag": "fake/bd-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "bd",
+     "name": "Bangladesh"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Bangladesh?",
+     "a": "Right! The red disc sits closer to the pole. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

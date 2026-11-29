@@ -1,0 +1,114 @@
+{
+ "id": "guess-language-1",
+ "publishAt": "14:00",
+ "youtube": {
+  "title": "Guess the Language #1: Which One Is Lao? 🔤 #shorts",
+  "description": "Every card says \"hello\" – but in which language? Pick the right one before the countdown ends 🔤 Greek, Arabic, Armenian and Lao.\nComment your score out of 4 AND your language 👇\n\nFollow for more language duels! 🌍\n\n#languagequiz #guessthelanguage #alphabet #writingsystems #quiz #shorts\n\nText rendered with Noto fonts (SIL Open Font Licence). Music: original.",
+  "tags": [
+   "guess the language",
+   "language quiz",
+   "name the script",
+   "alphabet quiz",
+   "writing systems",
+   "greek alphabet",
+   "arabic script",
+   "armenian alphabet",
+   "lao script",
+   "thai script",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your language 👇 Which alphabet should we do next?"
+ },
+ "story": {
+  "id": "guess-language-1",
+  "type": "flagduel",
+  "title": "Guess the Language #1",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/world-trip.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 2",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "GREEK",
+    "think": 2.6,
+    "a": {
+     "flag": "script/el",
+     "name": "Greek"
+    },
+    "b": {
+     "flag": "script/ru",
+     "name": "Russian"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Both say hello. Which one is Greek? Left, or right?",
+     "a": "Left! Russian uses Cyrillic."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "ARABIC",
+    "think": 2.3,
+    "a": {
+     "flag": "script/he",
+     "name": "Hebrew"
+    },
+    "b": {
+     "flag": "script/ar",
+     "name": "Arabic"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which one is Arabic?",
+     "a": "Right! The Arabic letters join up."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "ARMENIAN",
+    "think": 2.0,
+    "a": {
+     "flag": "script/ka",
+     "name": "Georgian"
+    },
+    "b": {
+     "flag": "script/hy",
+     "name": "Armenian"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which one is Armenian?",
+     "a": "Right! Georgian is the curly one."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "LAO",
+    "think": 1.8,
+    "a": {
+     "flag": "script/lo",
+     "name": "Lao"
+    },
+    "b": {
+     "flag": "script/th",
+     "name": "Thai"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. Which one is Lao?",
+     "a": "Left! Thai is its close cousin. Got all four? Hit like, and follow!"
+    }
+   }
+  ],
+  "ask": "WHICH ONE IS"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "id": "flag-duel-11",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Quiz #11: Which One Is Cameroon? The Last One Is Brutal 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Netherlands, Colombia, Monaco and Cameroon.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow – a new flag duel drops every day! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "netherlands vs france",
+   "colombia vs venezuela",
+   "monaco vs poland",
+   "cameroon vs senegal",
+   "geography quiz",
+   "left or right",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 Play with a friend – first to 4/4 wins!"
+ },
+ "story": {
+  "id": "flag-duel-11",
+  "type": "flagduel",
+  "title": "Who Is NETHERLANDS? Left or Right?",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/game-show.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 12",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "NETHERLANDS",
+    "think": 2.6,
+    "a": {
+     "flag": "nl",
+     "name": "Netherlands"
+    },
+    "b": {
+     "flag": "fr",
+     "name": "France"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is the Netherlands? Left, or right?",
+     "a": "Left! The stripes lie flat."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "COLOMBIA",
+    "think": 2.3,
+    "a": {
+     "flag": "ve",
+     "name": "Venezuela"
+    },
+    "b": {
+     "flag": "co",
+     "name": "Colombia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Colombia?",
+     "a": "Right! The yellow band is double width."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "MONACO",
+    "think": 2.0,
+    "a": {
+     "flag": "pl",
+     "name": "Poland"
+    },
+    "b": {
+     "flag": "mc",
+     "name": "Monaco"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Monaco?",
+     "a": "Right! Red on top, white below."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "CAMEROON",
+    "think": 1.8,
+    "a": {
+     "flag": "cm",
+     "name": "Cameroon"
+    },
+    "b": {
+     "flag": "sn",
+     "name": "Senegal"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. Who is Cameroon?",
+     "a": "Left! A yellow star on red. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}
