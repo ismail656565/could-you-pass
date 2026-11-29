@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-11-29 16:54
+# Zuschauer-Kommentare – Stand 2026-11-29 17:44
 
-Letzte 21 Tage, ohne unsere eigenen. 79 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 81 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -135,8 +135,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-10 · This Map Is Lying To You 🌍 Which Is REALLY Bigger? · @RageG23 · id `UgwiIuNyUL_iK-DLhIp4AaABAg`  
   „3/4“
 
-## SONSTIGES (35)
+## SONSTIGES (37)
 
+- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @OlgaTrubenko **[OFFEN]** · id `UgylLQbcUpsWCEsTUxJ4AaABAg.AdnspscS2hhAdnsrwTfe_Z`  
+  „But not all of them“
+- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @OlgaTrubenko **[OFFEN]** · id `UgylLQbcUpsWCEsTUxJ4AaABAg`  
+  „All of the questions are with symbols“
 - 2026-11-29 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @MarkNelson-d2f · id `Ugy2FpEYnKhg6Zbuipx4AaABAg`  
   „Like“
 - 2026-11-29 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @weiyongcheng-l6w · id `UgyZuYroXq6ZwFBn_5B4AaABAg`  
