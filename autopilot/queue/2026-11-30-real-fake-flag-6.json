@@ -53,7 +53,8 @@
     "lines": {
      "q": "Which is the real Scotland? Left, or right?",
      "a": "Left! The darker blue."
-    }
+    },
+    "think": 2.6
    },
    {
     "level": "MEDIUM",
@@ -70,7 +71,8 @@
     "lines": {
      "q": "The real Kazakhstan?",
      "a": "Right! The pattern hugs the pole."
-    }
+    },
+    "think": 2.3
    },
    {
     "level": "HARD",
@@ -87,7 +89,8 @@
     "lines": {
      "q": "The real Jamaica?",
      "a": "Right! Green on top and bottom."
-    }
+    },
+    "think": 2.0
    },
    {
     "level": "LEGEND",
@@ -104,7 +107,8 @@
     "lines": {
      "q": "Last one. The real Thailand?",
      "a": "Left! The blue band is double width. Got all four? Hit like, and follow!"
-    }
+    },
+    "think": 1.8
    }
   ]
  }

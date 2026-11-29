@@ -52,7 +52,8 @@
     "lines": {
      "q": "Which is the real Bhutan? Left, or right?",
      "a": "Left! The thunder dragon."
-    }
+    },
+    "think": 2.6
    },
    {
     "level": "MEDIUM",
@@ -69,7 +70,8 @@
     "lines": {
      "q": "The real Papua New Guinea?",
      "a": "Right! The bird of paradise."
-    }
+    },
+    "think": 2.3
    },
    {
     "level": "HARD",
@@ -86,7 +88,8 @@
     "lines": {
      "q": "The real Mongolia?",
      "a": "Left! The Soyombo symbol."
-    }
+    },
+    "think": 2.0
    },
    {
     "level": "LEGEND",
@@ -103,7 +106,8 @@
     "lines": {
      "q": "Last one. The real Eswatini?",
      "a": "Right! Shield and spears. Got all four? Hit like, and follow!"
-    }
+    },
+    "think": 1.8
    }
   ]
  }

@@ -1,0 +1,114 @@
+{
+ "id": "upside-down-1",
+ "publishAt": "14:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #1: Spot the Real Canada 🙃 #shorts",
+  "description": "One flag is real, one is flipped upside down – pick the real one before the countdown ends 🙃 Canada, Mexico, Brazil and Pakistan.\nComment your score out of 4 👇\n\nFollow – Upside Down Flag Quiz #2 drops tomorrow! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), flipped versions edited by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "canada flag",
+   "mexico flag",
+   "brazil flag",
+   "pakistan flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!"
+ },
+ "story": {
+  "id": "upside-down-1",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #1",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/game-show.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 2",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "CANADA",
+    "think": 2.6,
+    "a": {
+     "flag": "ca",
+     "name": "Canada"
+    },
+    "b": {
+     "flag": "fake/ca-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which is the real Canada? Left, or right?",
+     "a": "Left! The maple leaf points up."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "MEXICO",
+    "think": 2.3,
+    "a": {
+     "flag": "fake/mx-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "mx",
+     "name": "Mexico"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Mexico?",
+     "a": "Right! The eagle stands on its cactus."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "BRAZIL",
+    "think": 2.0,
+    "a": {
+     "flag": "fake/br-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "br",
+     "name": "Brazil"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Brazil?",
+     "a": "Right! The motto reads the right way up."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "PAKISTAN",
+    "think": 1.8,
+    "a": {
+     "flag": "pk",
+     "name": "Pakistan"
+    },
+    "b": {
+     "flag": "fake/pk-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Pakistan?",
+     "a": "Left! The star sits top right. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

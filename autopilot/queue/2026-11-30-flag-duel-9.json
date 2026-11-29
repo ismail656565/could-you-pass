@@ -50,7 +50,8 @@
     "lines": {
      "q": "Who is Czechia? Left, or right?",
      "a": "Left! No sun, no stars."
-    }
+    },
+    "think": 2.6
    },
    {
     "level": "MEDIUM",
@@ -67,7 +68,8 @@
     "lines": {
      "q": "Who is Malaysia?",
      "a": "Right! A crescent and a star."
-    }
+    },
+    "think": 2.3
    },
    {
     "level": "HARD",
@@ -84,7 +86,8 @@
     "lines": {
      "q": "Who is Paraguay?",
      "a": "Left! The emblem in the middle."
-    }
+    },
+    "think": 2.0
    },
    {
     "level": "LEGEND",
@@ -101,7 +104,8 @@
     "lines": {
      "q": "Last one. Who is Jordan?",
      "a": "Right! Look for the white star. Got all four? Hit like, and follow!"
-    }
+    },
+    "think": 1.8
    }
   ]
  }

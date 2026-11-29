@@ -50,7 +50,8 @@
     "lines": {
      "q": "Who is Romania? Left, or right?",
      "a": "Left! Three equal stripes."
-    }
+    },
+    "think": 2.6
    },
    {
     "level": "MEDIUM",
@@ -67,7 +68,8 @@
     "lines": {
      "q": "Who is Nigeria?",
      "a": "Right! Green, white, green."
-    }
+    },
+    "think": 2.3
    },
    {
     "level": "HARD",
@@ -84,7 +86,8 @@
     "lines": {
      "q": "Who is Cameroon?",
      "a": "Left! The yellow star."
-    }
+    },
+    "think": 2.0
    },
    {
     "level": "LEGEND",
@@ -101,7 +104,8 @@
     "lines": {
      "q": "Last one. Who is El Salvador?",
      "a": "Right! Flags and a laurel wreath. Got all four? Hit like, and follow!"
-    }
+    },
+    "think": 1.8
    }
   ]
  }

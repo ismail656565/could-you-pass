@@ -50,7 +50,8 @@
     "lines": {
      "q": "Who is Ireland? Left, or right?",
      "a": "Left! Orange, not red."
-    }
+    },
+    "think": 2.6
    },
    {
     "level": "MEDIUM",
@@ -67,7 +68,8 @@
     "lines": {
      "q": "Who is Slovenia?",
      "a": "Right! The one with the mountain."
-    }
+    },
+    "think": 2.3
    },
    {
     "level": "HARD",
@@ -84,7 +86,8 @@
     "lines": {
      "q": "Who is Venezuela?",
      "a": "Left! An arc of eight stars."
-    }
+    },
+    "think": 2.0
    },
    {
     "level": "LEGEND",
@@ -101,7 +104,8 @@
     "lines": {
      "q": "Last one. Who is Moldova?",
      "a": "Right! Look for the eagle. Got all four? Hit like, and follow!"
-    }
+    },
+    "think": 1.8
    }
   ]
  }
