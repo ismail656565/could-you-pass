@@ -1,0 +1,622 @@
+{
+ "hookText": "HOTTER THAN LAVA.",
+ "sources": [
+  "https://www.nature.com/articles/35097152",
+  "https://en.wikipedia.org/wiki/Alpheidae"
+ ],
+ "beats": [
+  {
+   "text": "This shrimp can stun a fish without even touching it.",
+   "visual": {
+    "type": "hero",
+    "emoji": "🦐",
+    "label": "Pistol shrimp"
+   },
+   "start": 0.25,
+   "end": 3.18
+  },
+  {
+   "text": "The pistol shrimp snaps its giant claw shut so fast, it fires a jet of water.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🦐",
+     "💨",
+     "🐟"
+    ],
+    "label": "A jet of water"
+   },
+   "start": 3.18,
+   "end": 8.52
+  },
+  {
+   "text": "That jet creates a bubble, and the bubble collapses with a loud bang.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🫧",
+     "💥"
+    ],
+    "label": "Bubble bang"
+   },
+   "start": 8.52,
+   "end": 12.53
+  },
+  {
+   "text": "For a split second, the inside reaches around 4,700 degrees Celsius.",
+   "impact": true,
+   "visual": {
+    "type": "number",
+    "value": 4700,
+    "suffix": "°C",
+    "emoji": "🔥",
+    "label": "Inside the bubble"
+   },
+   "start": 12.53,
+   "end": 17.94
+  },
+  {
+   "text": "That's nearly as hot as the surface of the Sun.",
+   "visual": {
+    "type": "compare",
+    "a": {
+     "emoji": "🫧",
+     "label": "Shrimp bubble",
+     "value": 4700
+    },
+    "b": {
+     "emoji": "☀️",
+     "label": "Sun surface",
+     "value": 5500
+    },
+    "unit": "°C"
+   },
+   "start": 17.94,
+   "end": 20.67
+  },
+  {
+   "text": "It even gives off a tiny flash of light. Scientists call it shrimpoluminescence.",
+   "visual": {
+    "type": "hero",
+    "emoji": "✨",
+    "label": "Shrimpoluminescence"
+   },
+   "start": 20.67,
+   "end": 25.57
+  },
+  {
+   "text": "Whole colonies crackle so loudly, they can mess with submarine sonar.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🦐",
+     "🔊",
+     "📡"
+    ],
+    "label": "Jams submarine sonar"
+   },
+   "start": 25.57,
+   "end": 30.67
+  }
+ ],
+ "look": "motion",
+ "audio": "audio/wt-pistol-shrimp.mp3",
+ "captions": [
+  {
+   "word": "This",
+   "start": 0.25,
+   "end": 0.491
+  },
+  {
+   "word": "shrimp",
+   "start": 0.512,
+   "end": 0.834
+  },
+  {
+   "word": "can",
+   "start": 0.862,
+   "end": 1.063
+  },
+  {
+   "word": "stun",
+   "start": 1.081,
+   "end": 1.322
+  },
+  {
+   "word": "a",
+   "start": 1.343,
+   "end": 1.464
+  },
+  {
+   "word": "fish",
+   "start": 1.474,
+   "end": 1.716
+  },
+  {
+   "word": "without",
+   "start": 1.737,
+   "end": 2.099
+  },
+  {
+   "word": "even",
+   "start": 2.13,
+   "end": 2.371
+  },
+  {
+   "word": "touching",
+   "start": 2.392,
+   "end": 2.795
+  },
+  {
+   "word": "it.",
+   "start": 2.83,
+   "end": 2.991
+  },
+  {
+   "word": "The",
+   "start": 3.185,
+   "end": 3.442
+  },
+  {
+   "word": "pistol",
+   "start": 3.465,
+   "end": 3.877
+  },
+  {
+   "word": "shrimp",
+   "start": 3.913,
+   "end": 4.326
+  },
+  {
+   "word": "snaps",
+   "start": 4.362,
+   "end": 4.723
+  },
+  {
+   "word": "its",
+   "start": 4.754,
+   "end": 5.012
+  },
+  {
+   "word": "giant",
+   "start": 5.034,
+   "end": 5.395
+  },
+  {
+   "word": "claw",
+   "start": 5.427,
+   "end": 5.736
+  },
+  {
+   "word": "shut",
+   "start": 5.763,
+   "end": 6.073
+  },
+  {
+   "word": "so",
+   "start": 6.1,
+   "end": 6.306
+  },
+  {
+   "word": "fast,",
+   "start": 6.324,
+   "end": 6.633
+  },
+  {
+   "word": "it",
+   "start": 6.66,
+   "end": 6.866
+  },
+  {
+   "word": "fires",
+   "start": 6.884,
+   "end": 7.245
+  },
+  {
+   "word": "a",
+   "start": 7.277,
+   "end": 7.431
+  },
+  {
+   "word": "jet",
+   "start": 7.445,
+   "end": 7.703
+  },
+  {
+   "word": "of",
+   "start": 7.725,
+   "end": 7.931
+  },
+  {
+   "word": "water.",
+   "start": 7.949,
+   "end": 8.31
+  },
+  {
+   "word": "That",
+   "start": 8.522,
+   "end": 8.783
+  },
+  {
+   "word": "jet",
+   "start": 8.805,
+   "end": 9.023
+  },
+  {
+   "word": "creates",
+   "start": 9.042,
+   "end": 9.433
+  },
+  {
+   "word": "a",
+   "start": 9.467,
+   "end": 9.598
+  },
+  {
+   "word": "bubble,",
+   "start": 9.609,
+   "end": 9.957
+  },
+  {
+   "word": "and",
+   "start": 9.987,
+   "end": 10.204
+  },
+  {
+   "word": "the",
+   "start": 10.223,
+   "end": 10.441
+  },
+  {
+   "word": "bubble",
+   "start": 10.46,
+   "end": 10.807
+  },
+  {
+   "word": "collapses",
+   "start": 10.838,
+   "end": 11.316
+  },
+  {
+   "word": "with",
+   "start": 11.358,
+   "end": 11.618
+  },
+  {
+   "word": "a",
+   "start": 11.641,
+   "end": 11.772
+  },
+  {
+   "word": "loud",
+   "start": 11.783,
+   "end": 12.044
+  },
+  {
+   "word": "bang.",
+   "start": 12.067,
+   "end": 12.327
+  },
+  {
+   "word": "For",
+   "start": 12.53,
+   "end": 12.842
+  },
+  {
+   "word": "a",
+   "start": 12.87,
+   "end": 13.057
+  },
+  {
+   "word": "split",
+   "start": 13.073,
+   "end": 13.511
+  },
+  {
+   "word": "second,",
+   "start": 13.549,
+   "end": 14.048
+  },
+  {
+   "word": "the",
+   "start": 14.092,
+   "end": 14.404
+  },
+  {
+   "word": "inside",
+   "start": 14.431,
+   "end": 14.931
+  },
+  {
+   "word": "reaches",
+   "start": 14.975,
+   "end": 15.537
+  },
+  {
+   "word": "around",
+   "start": 15.586,
+   "end": 16.086
+  },
+  {
+   "word": "4,700",
+   "start": 16.129,
+   "end": 16.504
+  },
+  {
+   "word": "degrees",
+   "start": 16.536,
+   "end": 17.099
+  },
+  {
+   "word": "Celsius.",
+   "start": 17.148,
+   "end": 17.71
+  },
+  {
+   "word": "That's",
+   "start": 17.939,
+   "end": 18.233
+  },
+  {
+   "word": "nearly",
+   "start": 18.258,
+   "end": 18.594
+  },
+  {
+   "word": "as",
+   "start": 18.623,
+   "end": 18.791
+  },
+  {
+   "word": "hot",
+   "start": 18.806,
+   "end": 19.016
+  },
+  {
+   "word": "as",
+   "start": 19.034,
+   "end": 19.202
+  },
+  {
+   "word": "the",
+   "start": 19.217,
+   "end": 19.426
+  },
+  {
+   "word": "surface",
+   "start": 19.445,
+   "end": 19.823
+  },
+  {
+   "word": "of",
+   "start": 19.855,
+   "end": 20.023
+  },
+  {
+   "word": "the",
+   "start": 20.038,
+   "end": 20.248
+  },
+  {
+   "word": "Sun.",
+   "start": 20.266,
+   "end": 20.476
+  },
+  {
+   "word": "It",
+   "start": 20.674,
+   "end": 20.85
+  },
+  {
+   "word": "even",
+   "start": 20.866,
+   "end": 21.129
+  },
+  {
+   "word": "gives",
+   "start": 21.152,
+   "end": 21.46
+  },
+  {
+   "word": "off",
+   "start": 21.487,
+   "end": 21.706
+  },
+  {
+   "word": "a",
+   "start": 21.725,
+   "end": 21.857
+  },
+  {
+   "word": "tiny",
+   "start": 21.869,
+   "end": 22.132
+  },
+  {
+   "word": "flash",
+   "start": 22.155,
+   "end": 22.463
+  },
+  {
+   "word": "of",
+   "start": 22.49,
+   "end": 22.666
+  },
+  {
+   "word": "light.",
+   "start": 22.681,
+   "end": 22.988
+  },
+  {
+   "word": "Scientists",
+   "start": 23.195,
+   "end": 23.76
+  },
+  {
+   "word": "call",
+   "start": 23.809,
+   "end": 24.091
+  },
+  {
+   "word": "it",
+   "start": 24.116,
+   "end": 24.304
+  },
+  {
+   "word": "shrimpoluminescence.",
+   "start": 24.321,
+   "end": 25.309
+  },
+  {
+   "word": "Whole",
+   "start": 25.575,
+   "end": 25.935
+  },
+  {
+   "word": "colonies",
+   "start": 25.966,
+   "end": 26.481
+  },
+  {
+   "word": "crackle",
+   "start": 26.526,
+   "end": 26.989
+  },
+  {
+   "word": "so",
+   "start": 27.029,
+   "end": 27.235
+  },
+  {
+   "word": "loudly,",
+   "start": 27.253,
+   "end": 27.664
+  },
+  {
+   "word": "they",
+   "start": 27.7,
+   "end": 28.009
+  },
+  {
+   "word": "can",
+   "start": 28.036,
+   "end": 28.293
+  },
+  {
+   "word": "mess",
+   "start": 28.315,
+   "end": 28.624
+  },
+  {
+   "word": "with",
+   "start": 28.651,
+   "end": 28.96
+  },
+  {
+   "word": "submarine",
+   "start": 28.986,
+   "end": 29.552
+  },
+  {
+   "word": "sonar.",
+   "start": 29.602,
+   "end": 29.962
+  }
+ ],
+ "durationInSeconds": 30.67,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.08,
+   "visual": {
+    "type": "hero",
+    "emoji": "🦐",
+    "label": "Pistol shrimp"
+   }
+  },
+  {
+   "start": 3.08,
+   "end": 8.42,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🦐",
+     "💨",
+     "🐟"
+    ],
+    "label": "A jet of water"
+   }
+  },
+  {
+   "start": 8.42,
+   "end": 12.43,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🫧",
+     "💥"
+    ],
+    "label": "Bubble bang"
+   }
+  },
+  {
+   "start": 12.43,
+   "end": 17.84,
+   "visual": {
+    "type": "number",
+    "value": 4700,
+    "suffix": "°C",
+    "emoji": "🔥",
+    "label": "Inside the bubble"
+   }
+  },
+  {
+   "start": 17.84,
+   "end": 20.57,
+   "visual": {
+    "type": "compare",
+    "a": {
+     "emoji": "🫧",
+     "label": "Shrimp bubble",
+     "value": 4700
+    },
+    "b": {
+     "emoji": "☀️",
+     "label": "Sun surface",
+     "value": 5500
+    },
+    "unit": "°C"
+   }
+  },
+  {
+   "start": 20.57,
+   "end": 25.47,
+   "visual": {
+    "type": "hero",
+    "emoji": "✨",
+    "label": "Shrimpoluminescence"
+   }
+  },
+  {
+   "start": 25.47,
+   "end": 30.67,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🦐",
+     "🔊",
+     "📡"
+    ],
+    "label": "Jams submarine sonar"
+   }
+  }
+ ],
+ "music": "sfx/wt-pulse.wav",
+ "title": "This Shrimp's Snap Is Almost as Hot as the Sun 🦐 #shorts",
+ "script": "This shrimp can stun a fish without even touching it. The pistol shrimp snaps its giant claw shut so fast, it fires a jet of water. That jet creates a bubble, and the bubble collapses with a loud bang. For a split second, the inside reaches around 4,700 degrees Celsius. That's nearly as hot as the surface of the Sun. It even gives off a tiny flash of light. Scientists call it shrimpoluminescence. Whole colonies crackle so loudly, they can mess with submarine sonar.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.11
+}
