@@ -91,3 +91,9 @@ Bandit 29.11.–2.12. (16 Shorts + 1 Long): 11 Exploit (Flaggen-Serien), 5 Exper
 3. **Eine Farbe weg** → kein eigenes Format, sondern Rundentyp in Real or Fake/Missing Symbol und im Long aus Punkt 1.
 4. **Bevölkerung: ein Land gegen mehrere** → Backlog Platz 10. Karten-/Bevölkerungs-Shorts sind gekappt (Karten-VS 0,25 Abos/1k). Die True-Size-Longs hatten zwar gute CTR, aber Flaggen haben Vorrang.
 - Do 3.12. 14:00 bleibt Christmas Quiz #2 (mit Bild) oder Flag Blitz #2, je nach Verdict zu Flag Blitz #1 am 01.12.
+
+## NACHTRAG 29.11. (2) – Studio-KI-Daten, Regeln für den Produktions-Agenten
+1. **Long-Thumbnails neu (ab science-quiz-30-1, 1.12.):** Flag Blitz hatte 2.838 Impressionen, aber nur 1,52 % CTR → Problem ist die Verpackung. Regeln: max. 3–4 Wörter, eine große Zahl, ein klares Bildmotiv (bei Flaggen-Longs 2 große Flaggen + „?“), hoher Kontrast, keine Textwände. Science-Long: Motiv = großes Atom/Reagenzglas-Symbol aus image-credits.json, falls vorhanden, sonst nur „20/30?“ riesig.
+2. **Flag Blitz #1 jetzt umbauen:** Thumbnail auf B-Variante oder neu (2 große Flaggen, „3 SEC?“) und Titel prüfen: „Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible“ bleibt (Suchphrase vorn). Nur das Thumbnail tauschen, wenn der Code das erlaubt (update thumbnail), sonst in learnings notieren.
+3. **14:00-Labor nach Upside Down #3:** 3.12. „Which Color Is Missing? #1“ (flagduel-Renderer: echte Flagge vs. Flagge mit 1 Farbe durch Grau/Weiß ersetzt; Ergebnis darf keine echte Flagge sein) statt eines fachfremden Themas.
+4. Long-Erfolgskriterium zusätzlich: **CTR ≥ 3 % in den ersten 24 h**.
