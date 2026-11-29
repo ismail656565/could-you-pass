@@ -25,8 +25,8 @@
   "title": "Guess the Language #1",
   "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
-  "music": "sfx/world-trip.wav",
-  "musicVolume": 0.08,
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
   "timing": {
    "think": 2.6,
    "move": 0.7,

@@ -990,3 +990,8 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - **Flag Blitz #1: Ø Wiedergabedauer 2:59 (27,8 %) = längste Ø-Dauer aller Longs** (vorher bestes: Emoji-Long 1:34). → Wer klickt, bleibt; das Format ist gut, nur die CTR (1,5 %) bremst. **Flag Blitz #2 kommt** (mit neuem Thumbnail), Verdict Flag Blitz #1 am 01.12. nach CTR, nicht nach Views.
 - Shorts 22.–28.11.: 55.637 Views, 94,4 % Shorts-Feed, 3,9 % Suche (2.180), fast alles Flaggen-Titel (MS #1 451, Flag Duel #6 405). → Suchwort „Flag Quiz“ vorn im Titel behalten, auch bei neuen Labor-Serien (z. B. „Flag Quiz: Which Color Is Missing? #1“).
 - Test & Compare gab es noch nie (API kann es nicht) → Besitzer kann 3 Thumbnails am Desktop manuell testen.
+
+## 2026-11-29 14:20 – STRATEGIE (Besitzer: „B gefällt mir mehr“ – neuer Ton) – GILT AB SOFORT
+- Alle Flaggen-Shorts (flagduel-Renderer: Flag Duel, Missing Symbol, Real or Fake, Upside Down, Labor): **Musik `sfx/music-tension.wav`, musicVolume 0.10** (eigene Komposition). game-show/brain-pulse nicht mehr für Flaggen-Shorts.
+- Effekte sind jetzt Standard im Code (FlagDuel.tsx): Stoppuhr-Tick `sfx/duel-tick.wav` (0.7), Zwei-Ton-Ding `sfx/duel-ding.wav` (1.0), Whoosh vor Runde 2–4 `sfx/duel-whoosh.wav` (0.3). Quelle: earshot (MIT, gerenderte Sounds frei nutzbar). Abschalten pro Folge: `"sfx": {"whoosh": ""}`.
+- Queue-Dateien 30.11.–2.12. bereits umgestellt. Erfolg: stayed % und Ø angesehen nicht schlechter als die Folgen davor.

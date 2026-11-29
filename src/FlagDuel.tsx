@@ -339,9 +339,9 @@ export const FlagDuel: React.FC<FlagDuelStory> = (story) => {
       ) : null}
       {rounds.map((rd, i) => (
         <React.Fragment key={i}>
-          {story.sfx?.whoosh && i > 0 ? (
+          {i > 0 && story.sfx?.whoosh !== '' ? (
             <Sequence from={Math.max(0, Math.round(rd.start * fps) - 6)} durationInFrames={Math.round(1 * fps)}>
-              <Audio src={staticFile(story.sfx.whoosh)} volume={story.sfx.whooshVolume ?? 0.35} />
+              <Audio src={staticFile(story.sfx?.whoosh ?? 'sfx/duel-whoosh.wav')} volume={story.sfx?.whooshVolume ?? 0.3} />
             </Sequence>
           ) : null}
           {rd.qAudio ? (
@@ -351,11 +351,11 @@ export const FlagDuel: React.FC<FlagDuelStory> = (story) => {
           ) : null}
           {[0, 1, 2].map((k) => (
             <Sequence key={k} from={Math.round((rd.thinkStart + k) * fps)} durationInFrames={Math.round(0.6 * fps)}>
-              <Audio src={staticFile(story.sfx?.tick ?? 'sfx/tick.wav')} volume={story.sfx?.tickVolume ?? 0.4} />
+              <Audio src={staticFile(story.sfx?.tick ?? 'sfx/duel-tick.wav')} volume={story.sfx?.tickVolume ?? 0.7} />
             </Sequence>
           ))}
           <Sequence from={Math.round(rd.reveal * fps)} durationInFrames={Math.round(1.5 * fps)}>
-            <Audio src={staticFile(story.sfx?.ding ?? 'sfx/ding.wav')} volume={story.sfx?.dingVolume ?? 0.3} />
+            <Audio src={staticFile(story.sfx?.ding ?? 'sfx/duel-ding.wav')} volume={story.sfx?.dingVolume ?? 1.0} />
           </Sequence>
           {rd.aAudio ? (
             <Sequence from={Math.round(rd.aStart * fps)}>
