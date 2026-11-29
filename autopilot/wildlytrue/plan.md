@@ -38,4 +38,4 @@ Competitors: E. FRANK iykYjcSycNg "5 Extinct Animals Scientists Are Bringing Bac
   - `{"type":"flag","iso":"jp","label":"Puck Man, 1980"}` – Flagge aus public/flags
   - `{"type":"text","text":"Be nice to crows","emoji":"🐦"}`
 - Labels max. ~22 Zeichen. Keine echten Personen, keine Marken-Maskottchen als Bild (nur generische Emojis).
-- Produktion ist pausiert (autopilot/wildlytrue/PAUSE), bis der Besitzer den Look freigibt. Alle 4 Queue-Items sind schon umgestellt.
+- Produktion läuft wieder (Besitzer 29.11.: "Ich habe es nicht gestoppt" – PAUSE-Datei gelöscht). Nicht wieder pausieren ohne ausdrückliche Anweisung des Besitzers.
