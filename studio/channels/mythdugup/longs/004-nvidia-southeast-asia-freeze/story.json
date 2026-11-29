@@ -1,0 +1,1776 @@
+{
+ "title": "Nvidia Froze Shipments to 4 Countries: The Chip Loophole Behind It",
+ "mood": "tense",
+ "cast": {
+  "jensen": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1C1B22",
+   "tie": "none",
+   "hair": "short",
+   "hair_col": "#9A9AA2"
+  },
+  "official": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#3B4660",
+   "tie": "#7A1F1F",
+   "hair": "short",
+   "hair_col": "#5A3E2B",
+   "glasses": true
+  },
+  "agent": {
+   "skin": "brown",
+   "outfit": "suit",
+   "color": "#2F6B4E",
+   "tie": "#1C1B22",
+   "hair": "short",
+   "hair_col": "#1C1B22",
+   "hat": "fedora",
+   "hat_col": "#3B2A1E"
+  },
+  "buyer": {
+   "skin": "tan",
+   "outfit": "hoodie",
+   "color": "#3E7CB1",
+   "hair": "curly",
+   "hair_col": "#1C1B22"
+  },
+  "analyst": {
+   "skin": "brown",
+   "outfit": "sweater",
+   "color": "#5B5B66",
+   "hair": "short",
+   "hair_col": "#1C1B22",
+   "beard": true
+  },
+  "analyst2": {
+   "skin": "brown",
+   "outfit": "dress",
+   "color": "#7A1F4E",
+   "hair": "long",
+   "hair_col": "#1C1B22"
+  },
+  "minister": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "shirt": "#E8E8E8",
+   "tie": "#C9822F",
+   "hair": "slick",
+   "hair_col": "#1C1B22",
+   "glasses": true
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "THANKSGIVING",
+     "at": "thanksgiving",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "who": "jensen",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "STOP",
+     "at": "stop",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "NVIDIA",
+    "sub": "WORLD'S TOP CHIPMAKER",
+    "at": "nvidia"
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    2,
+    6
+   ],
+   "places": [
+    {
+     "name": "MALAYSIA"
+    },
+    {
+     "name": "SINGAPORE"
+    },
+    {
+     "name": "THAILAND"
+    },
+    {
+     "name": "INDONESIA"
+    }
+   ],
+   "vehicle": "ship",
+   "at": 0.1
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    7
+   ],
+   "time": "night",
+   "tag": "SOUTHEAST ASIA · DATA CENTERS"
+  },
+  {
+   "kind": "table",
+   "s": [
+    8
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "TO: BUYERS",
+     "text": "YOUR ORDER WILL NOT SHIP",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "REPORTEDLY",
+    "at": "reportedly",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9,
+    10
+   ],
+   "who": "buyer",
+   "set": "office",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "NOT THIS WEEK",
+     "at": "week",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    11
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WHY?",
+     "at": "why",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    12
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "LOOPHOLE",
+     "at": 0.04
+    },
+    {
+     "name": "book",
+     "label": "NEW RULE",
+     "at": 0.29
+    },
+    {
+     "name": "warning",
+     "label": "INVESTIGATION",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    13,
+    15
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "PROVEN",
+     "at": "proven",
+     "color": "lime"
+    },
+    {
+     "text": "DEBATED",
+     "at": "debated",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Loophole",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    16,
+    17
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "official",
+     "x": 620,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "BLOCKED",
+     "at": "blocked",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    18
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "MILITARY",
+     "at": 0.04
+    },
+    {
+     "name": "brain",
+     "label": "AI RACE",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    19
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NO TRAVEL NEEDED",
+     "at": "travel",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    20,
+    21
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "buyer",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "RENT IT",
+     "at": "rent",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    22,
+    23
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "CHIPS STAY",
+     "at": 0.04
+    },
+    {
+     "name": "laptop",
+     "label": "DATA TRAVELS",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    24
+   ],
+   "who": "official",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "REMOTE ACCESS",
+     "at": "remote",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    25,
+    26
+   ],
+   "places": [
+    {
+     "name": "CHINA"
+    },
+    {
+     "name": "MALAYSIA"
+    },
+    {
+     "name": "SINGAPORE"
+    },
+    {
+     "name": "THAILAND"
+    }
+   ],
+   "vehicle": "ship",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    27
+   ],
+   "who": "ava",
+   "set": "void",
+   "time": "night",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE PUZZLE",
+     "at": "puzzle",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    28
+   ],
+   "value": {
+    "from": 0,
+    "to": 22,
+    "at": 0.06,
+    "suffix": "%"
+   },
+   "caption": "OF NVIDIA SALES BOOKED IN SINGAPORE",
+   "icon": "shopping"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    29
+   ],
+   "value": {
+    "from": 0,
+    "to": 1,
+    "at": 0.06,
+    "suffix": "%"
+   },
+   "caption": "PHYSICALLY ARRIVED",
+   "icon": "house"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    30,
+    31
+   ],
+   "left": {
+    "who": "official",
+    "title": "ON PAPER: 22%",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "buyer",
+    "title": "REALITY: 1%",
+    "emotion": "worried",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "THE GAP",
+    "at": "paper",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    32,
+    33
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "WHERE?",
+     "at": "where",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    34,
+    35
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "NOTE",
+     "text": "A GAP IS NOT PROOF",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NOT PROOF",
+    "at": "proof",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    36,
+    37
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "official",
+     "x": 620,
+     "emotion": "worried",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WARNING SIGN",
+     "at": "warning",
+     "color": "red"
+    },
+    {
+     "text": "CRISIS",
+     "at": "crisis",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Rule",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    38
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "CHAOTIC MONTH",
+     "at": 0.04,
+     "top": "NOV",
+     "text": "2026"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    39
+   ],
+   "who": "jensen",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "RESIGNED",
+     "at": "resigned",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "JENSEN HUANG",
+    "sub": "NVIDIA CEO",
+    "at": "jensen"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    40,
+    41
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "REPORTS",
+     "text": "FORMER MEGASPEED EXECUTIVE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "'GROUNDLESS'",
+    "at": "groundless",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    42,
+    43
+   ],
+   "time": "night",
+   "tag": "MEGASPEED · SINGAPORE"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    44
+   ],
+   "who": "official",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "ON THE RADAR",
+     "at": "radar",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    45
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "COMMERCE + JUSTICE",
+     "text": "PROBE SINCE 2024",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "EXPORT CONTROLS",
+    "at": "export",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    46
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "agent",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "INSPECTION",
+     "at": "inspection",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    47
+   ],
+   "who": "agent",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "CRIMINAL PROBE",
+     "at": "criminal",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    48,
+    49
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "STATEMENT",
+     "text": "'FULL EXTENT OF THE LAW'",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NO CHARGES",
+    "at": "charges",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    50
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "WASHINGTON MOVES",
+     "at": 0.04,
+     "top": "NOV",
+     "text": "16"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    51
+   ],
+   "who": "official",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "NEW RULE",
+     "at": "rule",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "COMMERCE DEPARTMENT",
+    "sub": "INDUSTRY AND SECURITY",
+    "at": "bureau"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    52
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "NEW RULE",
+     "text": "'UNACCEPTABLE RISK OF DIVERSION'",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "5 COUNTRIES",
+    "at": "five",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    53,
+    57
+   ],
+   "places": [
+    {
+     "name": "INDONESIA"
+    },
+    {
+     "name": "MALAYSIA"
+    },
+    {
+     "name": "SINGAPORE"
+    },
+    {
+     "name": "THAILAND"
+    },
+    {
+     "name": "BRAZIL"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "icon",
+   "s": [
+    58,
+    59
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "LICENCE NEEDED",
+     "at": 0.04
+    },
+    {
+     "name": "laptop",
+     "label": "DATA CENTER RULES",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    60,
+    61
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "official",
+     "x": 620,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "'LOGICAL EXTENSION'",
+     "at": "logical",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    62,
+    63
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "LOOPHOLE CLOSING",
+     "at": "closing",
+     "color": "red"
+    },
+    {
+     "text": "PANIC",
+     "at": "panicked",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    64
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "MONDAY, NOV 16",
+     "text": "NASDAQ -2.5% · NVIDIA -4.1%",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "SELL-OFF",
+    "at": "nasdaq",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    65,
+    66
+   ],
+   "value": {
+    "from": 0,
+    "to": 30,
+    "prefix": "-",
+    "suffix": "%+",
+    "at": 0.06
+   },
+   "caption": "NVIDIA OVER ONE MONTH",
+   "icon": "warning"
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    67
+   ],
+   "count": 8,
+   "emotion": "worried",
+   "at": 0.05
+  },
+  {
+   "kind": "counter",
+   "s": [
+    68
+   ],
+   "value": {
+    "from": 0,
+    "to": 20,
+    "at": 0.06,
+    "prefix": "-",
+    "suffix": "%"
+   },
+   "caption": "MN HOLDINGS & CRITICAL HOLDINGS",
+   "icon": "warning"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    69
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "YTL POWER",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "NEARLY -10%",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    70,
+    71
+   ],
+   "who": "analyst",
+   "set": "office",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "SMIC +7%",
+     "at": "smic",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    72
+   ],
+   "left": {
+    "who": "official",
+    "title": "RENT CHIPS?",
+    "emotion": "angry",
+    "at": 0.05
+   },
+   "right": {
+    "who": "analyst",
+    "title": "BUILD OWN",
+    "emotion": "confident",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "BET",
+    "at": "bet",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "The Freeze",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    73,
+    74
+   ],
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "10 DAYS",
+     "at": 0.04
+    },
+    {
+     "name": "calendar",
+     "label": "THANKSGIVING",
+     "at": 0.54,
+     "top": "NOV",
+     "text": "26"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    75
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "FINANCIAL TIMES",
+     "text": "NVIDIA HALTS SERVER SHIPMENTS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "FREEZE",
+    "at": "stop",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    76
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "3 SOURCES",
+     "at": "three",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    77
+   ],
+   "left": {
+    "who": "buyer",
+    "title": "BUYERS",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "jensen",
+    "title": "NVIDIA",
+    "emotion": "confident",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "NOT ALLOWED",
+    "at": "allow",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    78,
+    79
+   ],
+   "places": [
+    {
+     "name": "BRAZIL"
+    },
+    {
+     "name": "MALAYSIA"
+    },
+    {
+     "name": "SINGAPORE"
+    },
+    {
+     "name": "THAILAND"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    80,
+    81
+   ],
+   "who": "buyer",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "PERMANENT?",
+     "at": "permanent",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    82
+   ],
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "TEMPORARY?",
+     "at": 0.04
+    },
+    {
+     "name": "book",
+     "label": "COMPLIANCE",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    83
+   ],
+   "who": "jensen",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "SILENCE",
+     "at": "quiet",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    84,
+    85
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "REUTERS",
+     "text": "NO IMMEDIATE COMMENT",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "UNCONFIRMED",
+    "at": "sources",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    86,
+    87
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 520,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NOT A BAN",
+     "at": "ban",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    88,
+    89
+   ],
+   "left": {
+    "who": "official",
+    "title": "LICENCES FAST",
+    "emotion": "happy",
+    "at": 0.05
+   },
+   "right": {
+    "who": "buyer",
+    "title": "STUCK",
+    "emotion": "worried",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "LIMBO",
+    "at": "limbo",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "walk",
+   "s": [
+    90
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen"
+    }
+   ],
+   "tag": "NVIDIA HQ",
+   "labels": [
+    {
+     "text": "BACK",
+     "at": "back",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    91
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "CEO REINSTATED",
+     "at": 0.04,
+     "top": "NOV",
+     "text": "23"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    92
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "LEADER BACK",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "PARTNER PROBE",
+     "at": 0.29
+    },
+    {
+     "name": "warning",
+     "label": "FROZEN",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    93
+   ],
+   "who": "ava",
+   "set": "void",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE LOSERS?",
+     "at": "losers",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "A Hundred Billion Dollar Boom",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    94
+   ],
+   "time": "day",
+   "tag": "FOLLOW THE MONEY"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    95
+   ],
+   "value": {
+    "from": 0,
+    "to": 100,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION+"
+   },
+   "caption": "SOUTHEAST ASIA AI INDUSTRY",
+   "icon": "trophy"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    96
+   ],
+   "value": {
+    "from": 0,
+    "to": 95,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION"
+   },
+   "caption": "MALAYSIA DATA CENTER INVESTMENT",
+   "icon": "shopping"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    97
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "42 DATA CENTERS",
+     "at": 0.04
+    },
+    {
+     "name": "shopping",
+     "label": "$22 BILLION",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    98
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "INDONESIA",
+     "at": 0.04
+    },
+    {
+     "name": "shopping",
+     "label": "$2.8 BILLION",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    99,
+    100
+   ],
+   "who": "minister",
+   "set": "office",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "4.5-5.5%",
+     "at": "forecast",
+     "color": "lime"
+    }
+   ],
+   "lower_third": {
+    "name": "SINGAPORE",
+    "sub": "GROWTH FORECAST",
+    "at": "singapore"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    101,
+    103
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "buyer",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE PROMISE",
+     "at": "promise",
+     "color": "lime"
+    },
+    {
+     "text": "CHINA",
+     "at": "china",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    104,
+    105
+   ],
+   "who": "analyst",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NO BYPASS",
+     "at": "bypass",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "NEIL SHAH",
+    "sub": "COUNTERPOINT",
+    "at": "neil"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    106
+   ],
+   "who": "analyst2",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "PRICING PRESSURE",
+     "at": "pricing",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "CHARU CHANANA",
+    "sub": "SAXO",
+    "at": "charu"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    107,
+    108
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "minister",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "STUDYING",
+     "at": "studying",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    109
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "JOINT STATEMENT",
+     "text": "2 MINISTRIES · ENGAGING COMPANIES",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "ENGAGING",
+    "at": "engaging",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    110,
+    112
+   ],
+   "who": "minister",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "DOES NOT CONDONE",
+     "at": "condone",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    113,
+    114
+   ],
+   "icons": [
+    {
+     "name": "phone",
+     "label": "NO STATEMENTS",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "MARKETS SPEAK",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    115
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 520,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PROVEN",
+     "at": "proven",
+     "color": "lime"
+    },
+    {
+     "text": "DEBATED",
+     "at": "debated",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    116
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "PROVEN",
+     "text": "NOV 16 · LICENCE RULE · 5 COUNTRIES",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    117,
+    118
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "PROVEN",
+     "text": "MEGASPEED PROBE · NO CHARGES",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    119
+   ],
+   "value": {
+    "from": 0,
+    "to": 20,
+    "at": 0.06,
+    "prefix": "-",
+    "suffix": "%"
+   },
+   "caption": "PROVEN: STOCKS FELL",
+   "icon": "warning"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    120,
+    121
+   ],
+   "who": "jensen",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "NOT CONFIRMED",
+     "at": "confirmed",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    122,
+    123
+   ],
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "SHORT PAUSE?",
+     "at": 0.04
+    },
+    {
+     "name": "clock",
+     "label": "LONG DROUGHT?",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    124,
+    127
+   ],
+   "left": {
+    "who": "official",
+    "title": "CLOSES LOOPHOLE",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "analyst",
+    "title": "HURTS ALLIES",
+    "emotion": "worried",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    128,
+    129
+   ],
+   "value": {
+    "from": 0,
+    "to": 22,
+    "at": 0.06,
+    "suffix": "%"
+   },
+   "caption": "VS 1% · THE GAP",
+   "icon": "target"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    130,
+    131
+   ],
+   "who": "agent",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "INVESTIGATORS",
+     "at": "investigators",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    132,
+    134
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "NO ACCIDENT",
+     "at": "accident",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    135,
+    136
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "STILL BEING DUG UP"
+   }
+  }
+ ]
+}
