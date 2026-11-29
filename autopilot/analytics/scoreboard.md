@@ -1,4 +1,4 @@
-# Scoreboard – Stand 2026-11-29T16:15 (170 Abos)
+# Scoreboard – Stand 2026-11-29T19:03 (171 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
@@ -8,7 +8,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 9 | 4981 | 3913 | 13713 | 57.6 | 90.3 | 45.0 |
+| 3 Fragen | 9 | 5005 | 3910 | 13903 | 57.6 | 90.3 | 45.0 |
 | Karten-VS (TrueSize) | 8 | 942 | 1022 | 1213 | 49.9 | 78.9 | 3.0 |
 | Ersatz-Generator (1 Frage) | 5 | 700 | 622 | 1208 | 38.1 | 145.1 | 0 |
 | 1-Frage-Ego-Hook | 5 | 433 | 432 | 866 | 43.4 | 85.0 | 2.0 |
@@ -22,7 +22,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | TRICKY TRIVIA | 1 | 1559 | 1559 | 1559 | 45.1 | 52.5 | 5.0 |
-| – | 17 | 3080 | 1325 | 13713 | 53.5 | 84.2 | 48.0 |
+| – | 17 | 3093 | 1323 | 13903 | 53.5 | 84.2 | 48.0 |
 | TRIVIA CHALLENGE | 1 | 1223 | 1223 | 1223 | 53.5 | 51.4 | 1.0 |
 | BRAIN QUIZ | 1 | 1208 | 1208 | 1208 | 44.0 | 103.4 | 0 |
 | WHO HAS MORE PEOPLE? | 1 | 1189 | 1189 | 1189 | 61.4 | 60.6 | 2.0 |
@@ -66,7 +66,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 17 | 3080 | 1325 | 13713 | 53.5 | 84.2 | 48.0 |
+| comic | 17 | 3093 | 1323 | 13903 | 53.5 | 84.2 | 48.0 |
 | tvshow | 30 | 588 | 470 | 1223 | 52.5 | 68.3 | 13.0 |
 | stick | 2 | 317 | 317 | 396 | 55.9 | 56.2 | 0 |
 | pop | 3 | 505 | 298 | 1059 | 49.5 | 53.6 | 2.0 |
@@ -77,29 +77,29 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| game-show.wav | 37 | 1301 | 958 | 8196 | 50.9 | 69.8 | 59.0 |
+| game-show.wav | 37 | 1302 | 958 | 8190 | 50.9 | 69.8 | 59.0 |
 | world-trip.wav | 20 | 590 | 506 | 1213 | 51.8 | 67.9 | 7.0 |
-| brain-pulse.wav | 11 | 1675 | 316 | 13713 | 47.0 | 87.4 | 3.0 |
+| brain-pulse.wav | 11 | 1693 | 316 | 13903 | 47.0 | 87.4 | 3.0 |
 
 ### Shorts nach Sendezeit
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 12:00 | 1 | 13713 | 13713 | 13713 | – | – | 0 |
-| 16:00 | 34 | 1192 | 554 | 8196 | 50.2 | 66.3 | 53.0 |
-| 21:00 | 32 | 744 | 506 | 3913 | 51.5 | 70.7 | 16.0 |
+| 12:00 | 1 | 13903 | 13903 | 13903 | – | – | 0 |
+| 16:00 | 34 | 1192 | 554 | 8190 | 50.2 | 66.3 | 53.0 |
+| 21:00 | 32 | 745 | 506 | 3910 | 51.5 | 70.7 | 16.0 |
 | 10:00 | 1 | 316 | 316 | 316 | 34.5 | 290.6 | 0 |
 
 ### Top 8 Shorts
 
-- 13713 Views · stayed – · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts
-- 8196 Views · stayed – · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
-- 4868 Views · stayed 0.584 · 3 Fragen · comic · game-show.wav · Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #shorts
-- 4010 Views · stayed 0.585 · 3 Fragen · comic · game-show.wav · Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 #shorts
-- 3913 Views · stayed 0.598 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts
-- 3854 Views · stayed 0.558 · 3 Fragen · comic · game-show.wav · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts
+- 13903 Views · stayed – · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts
+- 8190 Views · stayed – · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
+- 4885 Views · stayed 0.584 · 3 Fragen · comic · game-show.wav · Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #shorts
+- 4015 Views · stayed 0.585 · 3 Fragen · comic · game-show.wav · Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 #shorts
+- 3910 Views · stayed 0.598 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts
+- 3855 Views · stayed 0.558 · 3 Fragen · comic · game-show.wav · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts
 - 2799 Views · stayed 0.553 · 3 Fragen · comic · game-show.wav · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shorts
-- 2150 Views · stayed 0.568 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts
+- 2166 Views · stayed 0.568 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts
 
 ### Flop 5 Shorts
 
