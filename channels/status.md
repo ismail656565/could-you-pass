@@ -1,27 +1,27 @@
 # Studio – Status aller Kanäle
 
-Stand: 2026-11-29 00:25 UTC · verbunden: **9/9**
+Stand: 2026-11-29 14:34 UTC · verbunden: **9/9**
 
 | Kanal | Zugang | Abos | Videos | Views | Pipeline |
 |---|---|---:|---:|---:|---|
-| COULD YOU PASS? | ✅ verbunden | 135 | 123 | 80709 | live (Quiz Autopilot) |
-| WILDLY TRUE | ✅ verbunden | 50 | 129 | 76588 | fertig (wartet nur auf Token) |
-| PERCEPT LAB | ✅ verbunden | 8 | 18 | 12923 | geplant |
-| RageLoop Clips | ✅ verbunden | 1 | 5 | 763 | geplant (Clipping-Kampagnen) |
-| PlotMelt | ✅ verbunden | 6 | 8 | 4346 | geplant |
+| COULD YOU PASS? | ✅ verbunden | 168 | 125 | 92888 | live (Quiz Autopilot) |
+| WILDLY TRUE | ✅ verbunden | 50 | 129 | 76594 | fertig (wartet nur auf Token) |
+| PERCEPT LAB | ✅ verbunden | 8 | 18 | 14185 | geplant |
+| RageLoop Clips | ✅ verbunden | 1 | 5 | 764 | geplant (Clipping-Kampagnen) |
+| PlotMelt | ✅ verbunden | 7 | 9 | 5757 | geplant |
 | The Podcast Cut | ✅ verbunden | 1 | 8 | 2142 | geplant (Clipping-Kampagnen) |
-| HiddenFrontlines | ✅ verbunden | 1 | 10 | 727 | geplant |
-| HUMAN LIMIT | ✅ verbunden | 1 | 8 | 2726 | geplant |
-| Myth Dug Up | ✅ verbunden | 1 | 16 | 1815 | geplant |
+| HiddenFrontlines | ✅ verbunden | 1 | 10 | 1113 | geplant |
+| HUMAN LIMIT | ✅ verbunden | 1 | 8 | 2930 | geplant |
+| Myth Dug Up | ✅ verbunden | 1 | 16 | 1849 | geplant |
 
 Token fehlt → einmalig lokal `autopilot/kanaele-anmelden.bat` (Windows) bzw. `kanaele-anmelden.command` (Mac).
 
 ## COULD YOU PASS? 
 Typ: original
 > Think you're smart? Prove it. 🧠  Quick quizzes with real test questions: citizenship tests, IQ puzzles, general knowledge, history, geography and trick questions. 3 seconds per question. No googling.  Count your score and drop it in the com
-- 2026-11-28 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts
-- 2026-11-28 · Which 1965 film features the von Trapp family? 🤯 #shorts
-- 2026-11-28 · Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #shorts
+- 2026-11-29 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 #shorts
+- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts
+- 2026-11-29 · Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 #shorts
 
 ## WILDLY TRUE @WildlyTrue65
 Typ: original
@@ -47,9 +47,9 @@ Typ: clips
 ## PlotMelt @Plotmelt-f8b
 Typ: original
 > Welcome to PlotMelt 🎬  Funny short stories, awkward moments, unexpected twists and animated chaos — all packed into bite-sized videos.  Expect: 😂 Relatable comedy 🎭 Mini stories with plot twists 🔥 Fast-paced animated Shorts 🤯 Unexpected end
+- 2026-11-29 · His Dog Stared at One Wall for a Week. Then He Opened It. #shorts
 - 2026-11-28 · When the Dragon Has One Weird Weakness #shorts
 - 2026-11-28 · He Found His Face in a 100-Year-Old Photo. #shorts
-- 2026-11-27 · He Ordered Pizza at 3 AM. He Delivered It. #shorts
 
 ## The Podcast Cut @ThePodcastCutTV
 Typ: clips
