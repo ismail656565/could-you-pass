@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-11-29 16:15
+# Zuschauer-Kommentare – Stand 2026-11-29 16:54
 
-Letzte 21 Tage, ohne unsere eigenen. 79 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 79 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -137,7 +137,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (35)
 
-- 2026-11-29 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @MarkNelson-d2f **[OFFEN]** · id `Ugy2FpEYnKhg6Zbuipx4AaABAg`  
+- 2026-11-29 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @MarkNelson-d2f · id `Ugy2FpEYnKhg6Zbuipx4AaABAg`  
   „Like“
 - 2026-11-29 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @weiyongcheng-l6w · id `UgyZuYroXq6ZwFBn_5B4AaABAg`  
   „L r r l“
