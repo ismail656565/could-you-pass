@@ -958,3 +958,8 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 ## 2026-11-29 – Korrektur: Repo ist öffentlich → Actions-Minuten unbegrenzt
 - GitHub-Suche bestätigt: ismail656565/could-you-pass ist **public**. Standard-Runner sind für öffentliche Repos kostenlos und ohne Minutenlimit. Die Annahme „2.000 min/Monat, fast voll“ (learnings 05.11., channels/README) war veraltet; Kanal-Entscheidungen nicht mehr mit dem Minutenbudget begründen.
 - Folge: Alles im Repo ist öffentlich lesbar (Strategie, Analytics, Kommentare, channels/status.md mit Konto-E-Mails). Nie Zugangsdaten ins Repo, nur GitHub Secrets.
+
+## 2026-11-29 01:24 – Besitzer-Screenshots („Heute war ein guter Tag“)
+- 48 h: **32.771 Views** (≈16k/Tag = halbe Strecke zum 3-Mio-Ziel mit 33k/Tag). Kanal **135 Abos** (26.11. abends 61 → +74 in ≈2 T).
+- Top 48 h: Missing Symbol #1 10,2k · Flag Duel #6 7,9k · Flag Duel #4 2,9k · Flag Duel #5 2,5k. Kurve: mehrere Wellen bis ≈1,9k Views/h.
+- **Real or Fake #4 („Can You Spot the Real USA?“, Land im Titel) n. 4 h 24: 1,4k Views, 85,1 % Ø angesehen, 22 Likes (1,6 %)** → klar vor #2 (1.671 n. 1,7 T) → E25 (Land im Titel) früher ✓-Kurs.
