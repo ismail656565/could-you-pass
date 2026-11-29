@@ -57,9 +57,9 @@
     "subs": 3.0
    },
    "3 Fragen": {
-    "n": 9,
-    "avgViews": 5005,
-    "medianViews": 3910,
+    "n": 10,
+    "avgViews": 4737,
+    "medianViews": 3882,
     "bestViews": 13903,
     "stayed": 57.6,
     "avgPct": 90.3,
@@ -275,9 +275,9 @@
     "subs": 0
    },
    "–": {
-    "n": 17,
-    "avgViews": 3093,
-    "medianViews": 1323,
+    "n": 18,
+    "avgViews": 3050,
+    "medianViews": 1744,
     "bestViews": 13903,
     "stayed": 53.5,
     "avgPct": 84.2,
@@ -457,9 +457,9 @@
     "subs": 0
    },
    "comic": {
-    "n": 17,
-    "avgViews": 3093,
-    "medianViews": 1323,
+    "n": 18,
+    "avgViews": 3050,
+    "medianViews": 1744,
     "bestViews": 13903,
     "stayed": 53.5,
     "avgPct": 84.2,
@@ -495,9 +495,9 @@
   },
   "short.music": {
    "game-show.wav": {
-    "n": 37,
-    "avgViews": 1302,
-    "medianViews": 958,
+    "n": 38,
+    "avgViews": 1329,
+    "medianViews": 977,
     "bestViews": 8190,
     "stayed": 50.9,
     "avgPct": 69.8,
@@ -533,9 +533,9 @@
     "subs": 53.0
    },
    "21:00": {
-    "n": 32,
-    "avgViews": 745,
-    "medianViews": 506,
+    "n": 33,
+    "avgViews": 793,
+    "medianViews": 558,
     "bestViews": 3910,
     "stayed": 51.5,
     "avgPct": 70.7,
@@ -2335,7 +2335,26 @@
    "avgPct": null,
    "subs": null,
    "durationSec": 30,
-   "ageDays": 2.3,
+   "ageDays": 2.4,
+   "search": null
+  },
+  {
+   "file": "2026-11-27-real-fake-flag-3.json",
+   "id": "real-fake-flag-3",
+   "videoId": "Jm_p9jv8Dp0",
+   "kind": "short",
+   "title": "Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "game-show.wav",
+   "slot": "21:00",
+   "publicViews": 2328.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 29,
+   "ageDays": 2.0,
    "search": null
   },
   {
@@ -2373,7 +2392,7 @@
    "avgPct": 116.40000000000002,
    "subs": 0.0,
    "durationSec": 9,
-   "ageDays": 32.9,
+   "ageDays": 33.0,
    "search": null
   },
   {
@@ -2430,7 +2449,7 @@
    "avgPct": 99.86,
    "subs": 0.0,
    "durationSec": 652,
-   "ageDays": 31.0,
+   "ageDays": 31.1,
    "search": null
   },
   {

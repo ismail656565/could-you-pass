@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-11-29 19:23
+# Zuschauer-Kommentare – Stand 2026-11-29 20:26
 
-Letzte 21 Tage, ohne unsere eigenen. 82 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 82 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -137,7 +137,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (38)
 
-- 2026-11-29 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @ally-q7k9b **[OFFEN]** · id `Ugz22SQSM3GsNq87-iR4AaABAg`  
+- 2026-11-29 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @ally-q7k9b · id `Ugz22SQSM3GsNq87-iR4AaABAg`  
   „Four out of four I even spot the USA ha ha ha“
 - 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @OlgaTrubenko **[OFFEN]** · id `UgylLQbcUpsWCEsTUxJ4AaABAg.AdnspscS2hhAdnsrwTfe_Z`  
   „But not all of them“
