@@ -63,13 +63,13 @@
      "name": "Belize"
     },
     "b": {
-     "flag": "fake/bz",
+     "flag": "fake/bz-detail",
      "name": "Fake"
     },
     "winner": "a",
     "lines": {
      "q": "The real Belize?",
-     "a": "Left! The coat of arms."
+     "a": "Left! The real one has the leafy wreath."
     },
     "think": 2.3
    },
@@ -81,13 +81,13 @@
      "name": "Zambia"
     },
     "b": {
-     "flag": "fake/zm",
+     "flag": "fake/zm-detail",
      "name": "Fake"
     },
     "winner": "a",
     "lines": {
      "q": "The real Zambia?",
-     "a": "Left! The flying eagle."
+     "a": "Left! The real eagle is orange."
     },
     "think": 2.0
    },
@@ -95,7 +95,7 @@
     "level": "LEGEND",
     "target": "MONTENEGRO",
     "a": {
-     "flag": "fake/me",
+     "flag": "fake/me-detail",
      "name": "Fake"
     },
     "b": {
@@ -105,7 +105,7 @@
     "winner": "b",
     "lines": {
      "q": "Last one. The real Montenegro?",
-     "a": "Right! The golden double eagle. Got all four? Hit like, and follow!"
+     "a": "Right! The real eagle is gold. Got all four? Hit like, and follow!"
     },
     "think": 1.8
    }

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="fake-detail" viewBox="0 0 640 480">
+  <g fill-rule="evenodd" stroke-width="1pt">
+    <path fill="#f41408" d="M0 0h640v480H0z"/>
+    <path fill="#21873b" d="M0 320h640v160H0z"/>
+    <path fill="#000001" d="M0 0h640v160H0z"/>
+    <path fill="#f31509" d="M220.5 141c22.3-49.2 84.5-72.8 138.8-52.5a98.4 98.4 0 0 1 58 52.5z"/>
+    
+    <path d="M129.4 141.5h381.2v12.6H129.4z"/>
+  </g>
+</svg>

@@ -1,0 +1,114 @@
+{
+ "id": "upside-down-3",
+ "publishAt": "14:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #3: Spot the Real Germany 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Germany, Australia, Turkey and Bhutan.\nComment your score out of 4 👇\n\nFollow – Upside Down Flag Quiz #4 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), flipped versions edited by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "germany flag",
+   "australia flag",
+   "turkey flag",
+   "bhutan flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!"
+ },
+ "story": {
+  "id": "upside-down-3",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #3",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/game-show.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 4",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "GERMANY",
+    "think": 2.6,
+    "a": {
+     "flag": "fake/de-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "de",
+     "name": "Germany"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which is the real Germany? Left, or right?",
+     "a": "Right! Black on top, gold at the bottom."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "AUSTRALIA",
+    "think": 2.3,
+    "a": {
+     "flag": "au",
+     "name": "Australia"
+    },
+    "b": {
+     "flag": "fake/au-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Australia?",
+     "a": "Left! The Union Jack sits top left."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "TURKEY",
+    "think": 2.0,
+    "a": {
+     "flag": "fake/tr-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "tr",
+     "name": "Turkey"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Turkey?",
+     "a": "Right! The crescent opens away from the pole."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "BHUTAN",
+    "think": 1.8,
+    "a": {
+     "flag": "bt",
+     "name": "Bhutan"
+    },
+    "b": {
+     "flag": "fake/bt-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Bhutan?",
+     "a": "Left! The dragon faces away from the pole. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

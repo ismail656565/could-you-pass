@@ -1,0 +1,114 @@
+{
+ "id": "upside-down-2",
+ "publishAt": "14:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #2: Spot the Real UK Flag 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 USA, Portugal, Kenya and the United Kingdom.\nComment your score out of 4 👇\n\nFollow – Upside Down Flag Quiz #3 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), flipped versions edited by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "usa flag",
+   "portugal flag",
+   "kenya flag",
+   "union jack upside down",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!"
+ },
+ "story": {
+  "id": "upside-down-2",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #2",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/game-show.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 3",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "USA",
+    "think": 2.6,
+    "a": {
+     "flag": "fake/us-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "us",
+     "name": "Usa"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which is the real USA? Left, or right?",
+     "a": "Right! The stars sit top left."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "PORTUGAL",
+    "think": 2.3,
+    "a": {
+     "flag": "pt",
+     "name": "Portugal"
+    },
+    "b": {
+     "flag": "fake/pt-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Portugal?",
+     "a": "Left! Green goes by the pole."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "KENYA",
+    "think": 2.0,
+    "a": {
+     "flag": "ke",
+     "name": "Kenya"
+    },
+    "b": {
+     "flag": "fake/ke-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Kenya?",
+     "a": "Left! Black stripe on top."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "UNITED KINGDOM",
+    "think": 1.8,
+    "a": {
+     "flag": "fake/gb-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "gb",
+     "name": "United Kingdom"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real United Kingdom?",
+     "a": "Right! The wide white stripe sits on top by the pole. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

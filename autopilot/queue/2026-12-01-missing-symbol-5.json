@@ -59,7 +59,7 @@
     "level": "MEDIUM",
     "target": "VANUATU",
     "a": {
-     "flag": "fake/vu",
+     "flag": "fake/vu-detail",
      "name": "Fake"
     },
     "b": {
@@ -69,7 +69,7 @@
     "winner": "b",
     "lines": {
      "q": "The real Vanuatu?",
-     "a": "Right! The curled boar's tusk."
+     "a": "Right! The two fern leaves are back."
     },
     "think": 2.3
    },
@@ -77,7 +77,7 @@
     "level": "HARD",
     "target": "DOMINICA",
     "a": {
-     "flag": "fake/dm",
+     "flag": "fake/dm-detail",
      "name": "Fake"
     },
     "b": {
@@ -87,7 +87,7 @@
     "winner": "b",
     "lines": {
      "q": "The real Dominica?",
-     "a": "Right! The parrot in the red circle."
+     "a": "Right! Ten stars, not nine."
     },
     "think": 2.0
    },
@@ -99,13 +99,13 @@
      "name": "Malawi"
     },
     "b": {
-     "flag": "fake/mw",
+     "flag": "fake/mw-detail",
      "name": "Fake"
     },
     "winner": "a",
     "lines": {
      "q": "Last one. The real Malawi?",
-     "a": "Left! The rising red sun. Got all four? Hit like, and follow!"
+     "a": "Left! The sun has its rays. Got all four? Hit like, and follow!"
     },
     "think": 1.8
    }
