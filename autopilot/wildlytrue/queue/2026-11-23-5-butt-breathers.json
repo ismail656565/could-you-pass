@@ -1,0 +1,34 @@
+{
+ "id": "5-butt-breathers",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "5 Animals That Breathe Through Their Butts 😳 #shorts",
+  "description": "Five animals that take in oxygen through their rear end:\n5. Dragonfly nymphs pump water over gills inside their rectum – and can shoot it out to jet forward.\n4. Sea cucumbers pull water in through the cloaca into branched \"respiratory trees\".\n3. Weather loaches gulp air at the surface; their gut absorbs the oxygen and the leftover gas leaves through the vent.\n2. Australia's Fitzroy River turtle absorbs oxygen through its cloaca and can stay underwater for days.\n1. Mammals: in a 2021 lab study (Takebe lab, Tokyo Medical and Dental University / Cincinnati Children's), mice and pigs absorbed oxygen delivered through the rectum. Lab research only.\n\n#animals #weirdanimals #biology #science #wildlytrue #shorts\n\nSources:\nhttps://en.wikipedia.org/wiki/Fitzroy_River_turtle\nhttps://www.livescience.com/can-turtles-breathe-through-butts/\nhttps://scienceblog.cincinnatichildrens.org/new-approach-to-managing-respiratory-distress-mammals-can-breathe-through-their-intestines/\nhttps://genent.cals.ncsu.edu/bug-bytes/aquatic-respiration/\nhttps://www.britannica.com/science/respiratory-system/Basic-types-of-respiratory-structures\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC11201251/",
+  "tags": ["butt breathing", "animals that breathe through their butt", "fitzroy river turtle", "sea cucumber", "dragonfly nymph", "weather loach", "weird animals", "animal facts", "biology", "wildly true", "shorts"],
+  "comment": "Which one surprised you most? 👇"
+ },
+ "story": {
+  "hookText": "BUTT BREATHERS.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fitzroy_River_turtle",
+   "https://www.livescience.com/can-turtles-breathe-through-butts/",
+   "https://scienceblog.cincinnatichildrens.org/new-approach-to-managing-respiratory-distress-mammals-can-breathe-through-their-intestines/",
+   "https://genent.cals.ncsu.edu/bug-bytes/aquatic-respiration/",
+   "https://www.britannica.com/science/respiratory-system/Basic-types-of-respiratory-structures",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11201251/"
+  ],
+  "beats": [
+   {"text": "These five animals breathe through their butts.", "visual": {"type": "hero", "emoji": "😳", "label": "Butt breathers"}},
+   {"text": "Number five: baby dragonflies have gills inside their rear end.", "visual": {"type": "hero", "emoji": "🪲", "label": "#5 Dragonfly nymph"}},
+   {"text": "And they can blast the water out to jet away.", "visual": {"type": "emojis", "items": ["💧", "💨", "🚀"], "label": "Butt jet"}},
+   {"text": "Number four: sea cucumbers pump water into lung-like trees through their butt.", "visual": {"type": "hero", "emoji": "🥒", "label": "#4 Sea cucumber"}},
+   {"text": "Number three: the weather loach swallows air and breathes it with its gut.", "visual": {"type": "hero", "emoji": "🐟", "label": "#3 Weather loach"}},
+   {"text": "Number two: this Australian turtle can stay underwater for days, breathing through its butt.", "visual": {"type": "hero", "emoji": "🐢", "label": "#2 Fitzroy turtle"}},
+   {"text": "And number one: mammals.", "impact": true, "visual": {"type": "text", "text": "#1 MAMMALS", "emoji": "🐷"}},
+   {"text": "In a twenty twenty-one lab study, mice and pigs took in oxygen through the rectum.", "visual": {"type": "emojis", "items": ["🐭", "🐷", "🫁"], "label": "Lab study, 2021"}},
+   {"text": "So yes, five animals really breathe through their butts.", "visual": {"type": "hero", "emoji": "😳", "label": "Butt breathers"}}
+  ],
+  "look": "motion"
+ }
+}
