@@ -32,6 +32,6 @@ Einen einzelnen Kanal neu verbinden: `kanaele-anmelden.bat perceptlab`.
 
 ## Grenzen, die wir im Blick behalten
 * **YouTube-API:** Uploads haben ein eigenes Kontingent von 100 pro Tag und Google-Projekt. Ein Projekt reicht für alle Kanäle.
-* **GitHub Actions:** Dieses Repo ist privat, dafür gibt es 2.000 Minuten pro Monat frei. Allein COULD YOU PASS? verbraucht hochgerechnet etwa 1.500.
+* **GitHub Actions:** Das Repo ist öffentlich (Stand 29.11.2026) → Standard-Linux-Runner sind kostenlos und ohne Minutenlimit (Grenzen: max. 6 h pro Job, begrenzte gleichzeitige Jobs). Achtung: Code, Auswertungen und channels/status.md sind damit für jeden sichtbar; Zugangsdaten nur als GitHub Secrets.
   Tägliche Renders für viele Kanäle passen da nicht mehr hinein. Die Render-Jobs der neuen Kanäle kommen deshalb in ein **öffentliches** Repo, dort sind sie unbegrenzt kostenlos. Die Secrets bleiben dabei privat.
 * **Qualität:** YouTube demonetarisiert massenhaft gleichförmige Inhalte. Deshalb bekommt jeder Kanal ein eigenes Format, nichts wird kopiert.

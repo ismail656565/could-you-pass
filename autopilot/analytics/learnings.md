@@ -954,3 +954,7 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 ## 2026-11-28 23:00 – Kanal-Portfolio (Besitzer: „ok“)
 - HiddenFrontlines: keine Longs nachschieben (1 Abo, Shorts 30–100 Views, Long „Ghost Army“ 1 View); Actions-Minuten lieber für PERCEPT LAB.
 - PERCEPT LAB v2 (Branch perceptlab-v2): 5/7 Folgen fertig (#002 Silhouette auf hold). Upload-Anbindung erst nach ausdrücklichem Start durch den Besitzer.
+
+## 2026-11-29 – Korrektur: Repo ist öffentlich → Actions-Minuten unbegrenzt
+- GitHub-Suche bestätigt: ismail656565/could-you-pass ist **public**. Standard-Runner sind für öffentliche Repos kostenlos und ohne Minutenlimit. Die Annahme „2.000 min/Monat, fast voll“ (learnings 05.11., channels/README) war veraltet; Kanal-Entscheidungen nicht mehr mit dem Minutenbudget begründen.
+- Folge: Alles im Repo ist öffentlich lesbar (Strategie, Analytics, Kommentare, channels/status.md mit Konto-E-Mails). Nie Zugangsdaten ins Repo, nur GitHub Secrets.
