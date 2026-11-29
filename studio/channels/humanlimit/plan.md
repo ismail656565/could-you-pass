@@ -1,6 +1,7 @@
-# Plan 2026-11-28
+# Plan 2026-11-29
 
-Data (median ~180): "Space Makes You Taller. Then It Hurts. 🚀" 1,756 (48 % stayed, best), "Above 8,000 m, Your Body Starts Dying 🏔️" 756 after 2 days, "Space Makes Your Heart Round. Then It Changes Back." 41 after 1 day (!), "Her Body Cooled to 13.7 °C" 179, "A 17-Year-Old…" 16.
+UPDATE 29.11.: "You Get a New Skeleton About Every 10 Years" 227 after 1 day (median level – transformation without threat = average), round heart 50 after 2 days (reassuring title confirmed as flop). Space bones (007, threat title "Your Bones Disappear. 1% Every Month.") live 29.11. – test of the exploit rule. No change of rules.
+Previous data (median ~180): "Space Makes You Taller. Then It Hurts. 🚀" 1,756 (48 % stayed, best), "Above 8,000 m, Your Body Starts Dying 🏔️" 756 after 2 days, "Space Makes Your Heart Round. Then It Changes Back." 41 after 1 day (!), "Her Body Cooled to 13.7 °C" 179, "A 17-Year-Old…" 16.
 Cause: "your body" + extreme environment wins ONLY when the payoff is a threat/loss. Round heart's title defuses itself ("Then It Changes Back") = no stakes → swiped. Third-person case titles lose (2 of 2).
 Competitors: Morbidly Curious z11KybjFy_c "This Fish Becomes Part of His Mate's Body" (595×, 5.1M), S6jnIYRWIUE (102×), qOYNrwIcRpA (97×) – dark navy, one subject huge in a soft spotlight. Fizzyfern C2JMHNKs4T4 "How a Mountain Becomes a Nuclear Fortress" (34×, 966k) + vQdqBE_JX2s "How A Hole Becomes A Skyscraper" (27×, 789k) = step-by-step PROCESS build-up (thumbnail checked: cut-away 3D scene, one figure for scale).
 

@@ -1,5 +1,6 @@
-# Plan 2026-11-28
+# Plan 2026-11-29
 
+UPDATE 29.11.: news shorts after 1–2 days: SpaceX (pattern b) 60, Tidal 43, Nvidia 24, Chile (pattern a "…") 12 after 1 day. Huawei long 0 views after 1 day. OpenAI/Apple (pattern c) + Black Friday (b) live 29.11. Still far below the Troy baseline (913) → verdict 02.12. unchanged; until then: only stories that touch the viewer's own apps/money AND carry a big number in the title (pattern b, best so far). No new longs before the verdict.
 NEWS PIVOT TEST (owner decision 25.11.): only current news (24–72 h). Verdict 02.12. vs. Troy short (913 views) – reported to the owner.
 Data: news shorts 12–77 (Senegal 77, SpaceX 1M satellites 58 day 1, Huawei 53, Tidal 39, CrowdStrike 12). First curiosity title "Chile Just Came for Apple's App Store…" + Nvidia crypto live 28.11. News longs: Nvidia/Huang long 0 views after 2 days, Huawei long just published → longs on a 1-sub channel get no traffic yet.
 Cause: headline-style titles, topics without personal stake; SpaceX (a number contrast: "1 Million… It Has 11,000") did best of the new ones → number contrast + big consumer brand is the best signal so far.

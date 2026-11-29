@@ -39,3 +39,12 @@ Owner: "die alten Geschichten interessieren keinen" → Myth Dug Up Shorts AND l
 - Competitors: plotmelt −@CasvandePol (no data; Zealot, viralpoly, Haminations remain). intel-media still thumbnails only.
 - Adopted: Fizzyfern "How X Becomes Y" process (27–34×) → humanlimit "How a Cut Becomes a Scar"; Dramatic_science difficulty tags (LEVEL) → perceptlab series cards; AVC quote titles → hiddenfrontlines quote-title option; AAF animal-hero pattern → Smoky the dog; mythdugup title patterns a/b/c rotation.
 - Long thumbs: all longs uploaded with thumb true (humanlimit 001 predates thumb feature), none queued. No engine or slot changes.
+
+## 2026-11-29 – Manager (6 channels, incremental)
+- perceptlab: Spin short 1,236 after ~1 day → Spin Test series confirmed (009 = #2, 011 = #3). "Why can't you tickle…" 0 views after 25 h → knowledge "Why…" titles stopped. Blind spot 459 (2 days).
+- plotmelt: old photo 1,039 day 1 (uncanny discovery works); "When…" dragon 497 → meme captions paused, 011 = toaster exploit. Dog wall 0 views after 25 h – watch for a channel-level distribution issue.
+- hiddenfrontlines: Panjandrum 81 → 481 (best). Format A partly rehabilitated: absurd giant objects/deceptions win, animal weapons lose → A 3/7, B 4/7. New A: Lockheed fake neighbourhood.
+- humanlimit: skeleton 227, round heart 50 (reassuring titles = flop confirmed). Rules unchanged.
+- mythdugup: news shorts 12–60; verdict 02.12. unchanged; pattern b (number contrast) best so far, no new longs until verdict.
+- wildlytrue: production resumed 29.11.; no new data since 24.11.
+- Competitors: unchanged (all ≥ 3); GoodBoyDaily (perceptlab) off-niche, replacement search found nothing usable – retry next run. intel-media again thumbnails only (no frames/transcripts).
