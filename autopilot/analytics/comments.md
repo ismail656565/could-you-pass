@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-11-28 22:10
+# Zuschauer-Kommentare – Stand 2026-11-29 01:25
 
-Letzte 21 Tage, ohne unsere eigenen. 64 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 64 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #short | 4/4 |
 | Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
 | Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts | 4/4 |
@@ -36,24 +37,23 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts | 3/4 |
 | Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts | 4/4 |
 | Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts | 4/4 |
-| Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
 - 2026-11-25 · This Map Is Lying To You #8 🌍 Which Is REALLY Bigg · @s_1keb · id `UgyqsndOtJeulTqVu1J4AaABAg`  
   „Ohhh , so by the map fools you , you meant the map has bigger proportions for some countries , but a real one would show it actually smaller . Cuz those shi aint bigger“
 
-## FRAGE (3)
+## FRAGE (2)
 
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n **[OFFEN]** · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
-- 2026-11-08 · Which Country Has More People? 4 Rounds 90% Fail 👥 · @celynatividad4584 · id `UgyVcJTLmg_-SSuhTKx4AaABAg`  
-  „So what’s the point of all the comparison?“
 
-## SCORE (32)
+## SCORE (33)
 
+- 2026-11-29 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @preciousmeek6483 **[OFFEN]** · id `UgzL5dLxnIFlcro57Nd4AaABAg`  
+  „4/4“
 - 2026-11-28 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @bernadinebanda4720 **[OFFEN]** · id `UgzbQ0T3T14oA8AiiEV4AaABAg`  
   „4/4“
 - 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @Emojicat_Generalov · id `Ugzle14lxv7t9FUoasJ4AaABAg`  
