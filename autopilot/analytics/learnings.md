@@ -985,3 +985,8 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - **Publikum schaut:** Ballandia, Globee Purple (447k), Map Buzzer, Flag Fight, FlagMix, Globonk, Shape Shock – Themen: gezoomte Flaggen, Flaggen im Nebel, Farbe entfernt, Fake-Flaggen, Flaggen-Mathe, versteckte Flaggen, Countryballs. → **14:00-Labor bevorzugt Flaggen-Varianten** statt fachfremder Themen. Neue Reihenfolge nach Upside Down: (1) Which Color Is Missing? (2) Zoom-In Flag (3) Flag Math („A + B = ?“) (4) Guess the Language (#1 läuft 1.12. trotzdem). Muster übernehmen, nie Inhalte kopieren.
 - Wiederkehrende Zuschauer nur 2,35 % (461 von 19.590), aber steigend (212 → 288/Woche) → feste Serien mit Nummer + „number N+1 drops tomorrow“ beibehalten.
 - Aktivste Zeiten (MEZ): Wochentags 22:00–01:00, Sa 15:00–02:00, So 17–20 + 21–03 Uhr. 21:00-Slot passt; Slots vorerst nicht ändern (Shorts werden über Tage ausgespielt).
+
+## 2026-11-29 – Studio-KI-Daten Teil 2 (Besitzer)
+- **Flag Blitz #1: Ø Wiedergabedauer 2:59 (27,8 %) = längste Ø-Dauer aller Longs** (vorher bestes: Emoji-Long 1:34). → Wer klickt, bleibt; das Format ist gut, nur die CTR (1,5 %) bremst. **Flag Blitz #2 kommt** (mit neuem Thumbnail), Verdict Flag Blitz #1 am 01.12. nach CTR, nicht nach Views.
+- Shorts 22.–28.11.: 55.637 Views, 94,4 % Shorts-Feed, 3,9 % Suche (2.180), fast alles Flaggen-Titel (MS #1 451, Flag Duel #6 405). → Suchwort „Flag Quiz“ vorn im Titel behalten, auch bei neuen Labor-Serien (z. B. „Flag Quiz: Which Color Is Missing? #1“).
+- Test & Compare gab es noch nie (API kann es nicht) → Besitzer kann 3 Thumbnails am Desktop manuell testen.
