@@ -84,3 +84,10 @@ Bandit 29.11.–2.12. (16 Shorts + 1 Long): 11 Exploit (Flaggen-Serien), 5 Exper
 5. **Neu für 2.12.:** `2026-12-02-missing-symbol-6.json`, `2026-12-02-flag-duel-11.json`, `2026-12-02-real-fake-flag-8.json` (+ Upside Down #3 aus Punkt 2). Paare/Fakes nie wiederholen (bisherige Liste learnings 26.–28.11.).
 6. Kazakhstan-Versprechen (Real or Fake #6, 30.11. 21:00) einhalten. Kein Ersatz-Short im 14:00-Slot.
 7. Titel ohne erfundene Prozente; keine Halloween-/Alters-/Politik-Themen; Longs nur Di/Do/Sa 14:00.
+
+## NACHTRAG 29.11. – Besitzer schickt 4 Long-Ideen (YouTube-Studio-Vorschläge), Manager-Entscheid
+1. **Real or Fake Flag – 40 Rounds (Long, Sa 5.12. 14:00, E31)** – nimmt die Short-Mechanik mit dem besten Abo-Ertrag und macht ein Long daraus. Titel: „Real or Fake Flag? 40 Rounds – Can You Spot 30? 🧐“ (≈ 6–7 min, think 4 s, EASY→LEGEND je 10 Runden). Bausteine: alle vorhandenen `fake/*`-Dateien plus die neuen Detail-Fakes, zusätzlich als Rundentyp „eine Farbe fehlt oder ist falsch“ (Idee 3), aber nur, wenn das Ergebnis keine echte Flagge ist. **Technik nötig:** FlagDuel gibt es nur im Hochformat 1080×1920 → für das Long eine 1920×1080-Composition `FlagDuelLong` bauen (gleicher Look, Karten links/rechts). Diese bis Do 3.12. bauen und testweise rendern. Thumbnails: A „REAL OR FAKE?“ mit 2 Flaggen · B rotes „F“ + „CAN YOU SPOT **30**?“ · C „40 ROUNDS“. Erfolg: ≥ 150 Views n. 3 T, Ø angesehen ≥ 30 %, ≥ 2 Abos.
+2. **Zoomed-in Flag Detail** → zuerst als Short-Serie im 14:00-Labor testen (nach Upside Down), weil ein neuer Zoom-Renderer nötig ist. Wenn 3 Folgen ≥ 1.500 n. 3 T erreichen → Long.
+3. **Eine Farbe weg** → kein eigenes Format, sondern Rundentyp in Real or Fake/Missing Symbol und im Long aus Punkt 1.
+4. **Bevölkerung: ein Land gegen mehrere** → Backlog Platz 10. Karten-/Bevölkerungs-Shorts sind gekappt (Karten-VS 0,25 Abos/1k). Die True-Size-Longs hatten zwar gute CTR, aber Flaggen haben Vorrang.
+- Do 3.12. 14:00 bleibt Christmas Quiz #2 (mit Bild) oder Flag Blitz #2, je nach Verdict zu Flag Blitz #1 am 01.12.
