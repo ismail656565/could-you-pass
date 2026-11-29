@@ -271,7 +271,7 @@ def check():
     md += ['', 'Token fehlt → einmalig lokal `autopilot/kanaele-anmelden.bat` (Windows) bzw. `kanaele-anmelden.command` (Mac).', '']
     for r in rows:
         md.append(f"## {r['name']} {r['handle']}")
-        md.append(f"Konto: {r['account']} · Typ: {r.get('kind')}")
+        md.append(f"Typ: {r.get('kind')}")  # Konto-Adresse nicht veröffentlichen (Repo ist öffentlich)
         if r.get('description'):
             md.append(f"> {r['description'].replace(chr(10), ' ')}")
         for v in r.get('latest', []):
