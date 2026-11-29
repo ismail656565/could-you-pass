@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29T14:18",
+ "fetched": "2026-11-29T18:19",
  "channel": "WILDLY TRUE",
  "subscribers": "50",
  "audience": {
@@ -28,17 +28,17 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 1626,
-    "engagedViews": 571
+    "views": 1632,
+    "engagedViews": 574
    },
    {
     "deviceType": "TABLET",
-    "views": 148,
+    "views": 151,
     "engagedViews": 68
    },
    {
     "deviceType": "DESKTOP",
-    "views": 68,
+    "views": 69,
     "engagedViews": 22
    },
    {
@@ -71,6 +71,30 @@
   ]
  },
  "videos": [
+  {
+   "id": "O3_Ve2PUvoE",
+   "title": "This Shrimp's Snap Is Almost as Hot as the Sun 🦐 #shorts",
+   "published": "2026-11-29T17:00:16Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 31,
+   "publicViews": "20",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
   {
    "id": "PidNeOcugUM",
    "title": "These Animals Survived 10 Days in Open Space 🐻 #shorts",
@@ -4935,508 +4959,6 @@
    "likes": 11,
    "comments": 0,
    "subscribersGained": 0,
-   "retention": [
-    [
-     0.01,
-     1.273,
-     0.564
-    ],
-    [
-     0.02,
-     1.273,
-     0.534
-    ],
-    [
-     0.03,
-     1.261,
-     0.504
-    ],
-    [
-     0.04,
-     1.226,
-     0.476
-    ],
-    [
-     0.05,
-     1.197,
-     0.451
-    ],
-    [
-     0.06,
-     1.188,
-     0.431
-    ],
-    [
-     0.07,
-     1.182,
-     0.414
-    ],
-    [
-     0.08,
-     1.167,
-     0.401
-    ],
-    [
-     0.09,
-     1.155,
-     0.389
-    ],
-    [
-     0.1,
-     1.147,
-     0.379
-    ],
-    [
-     0.11,
-     1.129,
-     0.37
-    ],
-    [
-     0.12,
-     1.132,
-     0.362
-    ],
-    [
-     0.13,
-     1.114,
-     0.355
-    ],
-    [
-     0.14,
-     1.073,
-     0.348
-    ],
-    [
-     0.15,
-     1.02,
-     0.342
-    ],
-    [
-     0.16,
-     0.953,
-     0.336
-    ],
-    [
-     0.17,
-     0.924,
-     0.332
-    ],
-    [
-     0.18,
-     0.918,
-     0.328
-    ],
-    [
-     0.19,
-     0.892,
-     0.325
-    ],
-    [
-     0.2,
-     0.862,
-     0.323
-    ],
-    [
-     0.21,
-     0.845,
-     0.321
-    ],
-    [
-     0.22,
-     0.83,
-     0.319
-    ],
-    [
-     0.23,
-     0.801,
-     0.318
-    ],
-    [
-     0.24,
-     0.745,
-     0.318
-    ],
-    [
-     0.25,
-     0.695,
-     0.318
-    ],
-    [
-     0.26,
-     0.636,
-     0.318
-    ],
-    [
-     0.27,
-     0.613,
-     0.318
-    ],
-    [
-     0.28,
-     0.587,
-     0.319
-    ],
-    [
-     0.29,
-     0.563,
-     0.32
-    ],
-    [
-     0.3,
-     0.548,
-     0.322
-    ],
-    [
-     0.31,
-     0.522,
-     0.324
-    ],
-    [
-     0.32,
-     0.498,
-     0.326
-    ],
-    [
-     0.33,
-     0.475,
-     0.329
-    ],
-    [
-     0.34,
-     0.478,
-     0.332
-    ],
-    [
-     0.35,
-     0.469,
-     0.335
-    ],
-    [
-     0.36,
-     0.458,
-     0.338
-    ],
-    [
-     0.37,
-     0.449,
-     0.341
-    ],
-    [
-     0.38,
-     0.443,
-     0.345
-    ],
-    [
-     0.39,
-     0.437,
-     0.348
-    ],
-    [
-     0.4,
-     0.425,
-     0.351
-    ],
-    [
-     0.41,
-     0.422,
-     0.355
-    ],
-    [
-     0.42,
-     0.419,
-     0.358
-    ],
-    [
-     0.43,
-     0.419,
-     0.361
-    ],
-    [
-     0.44,
-     0.419,
-     0.364
-    ],
-    [
-     0.45,
-     0.416,
-     0.367
-    ],
-    [
-     0.46,
-     0.411,
-     0.37
-    ],
-    [
-     0.47,
-     0.408,
-     0.372
-    ],
-    [
-     0.48,
-     0.405,
-     0.374
-    ],
-    [
-     0.49,
-     0.393,
-     0.376
-    ],
-    [
-     0.5,
-     0.384,
-     0.379
-    ],
-    [
-     0.51,
-     0.375,
-     0.381
-    ],
-    [
-     0.52,
-     0.37,
-     0.384
-    ],
-    [
-     0.53,
-     0.358,
-     0.387
-    ],
-    [
-     0.54,
-     0.355,
-     0.392
-    ],
-    [
-     0.55,
-     0.346,
-     0.397
-    ],
-    [
-     0.56,
-     0.343,
-     0.403
-    ],
-    [
-     0.57,
-     0.334,
-     0.41
-    ],
-    [
-     0.58,
-     0.334,
-     0.419
-    ],
-    [
-     0.59,
-     0.337,
-     0.43
-    ],
-    [
-     0.6,
-     0.337,
-     0.443
-    ],
-    [
-     0.61,
-     0.337,
-     0.458
-    ],
-    [
-     0.62,
-     0.334,
-     0.475
-    ],
-    [
-     0.63,
-     0.334,
-     0.494
-    ],
-    [
-     0.64,
-     0.331,
-     0.516
-    ],
-    [
-     0.65,
-     0.331,
-     0.539
-    ],
-    [
-     0.66,
-     0.331,
-     0.563
-    ],
-    [
-     0.67,
-     0.331,
-     0.587
-    ],
-    [
-     0.68,
-     0.328,
-     0.612
-    ],
-    [
-     0.69,
-     0.323,
-     0.635
-    ],
-    [
-     0.7,
-     0.325,
-     0.657
-    ],
-    [
-     0.71,
-     0.323,
-     0.677
-    ],
-    [
-     0.72,
-     0.323,
-     0.695
-    ],
-    [
-     0.73,
-     0.32,
-     0.711
-    ],
-    [
-     0.74,
-     0.317,
-     0.726
-    ],
-    [
-     0.75,
-     0.317,
-     0.738
-    ],
-    [
-     0.76,
-     0.314,
-     0.749
-    ],
-    [
-     0.77,
-     0.311,
-     0.759
-    ],
-    [
-     0.78,
-     0.308,
-     0.767
-    ],
-    [
-     0.79,
-     0.305,
-     0.774
-    ],
-    [
-     0.8,
-     0.305,
-     0.781
-    ],
-    [
-     0.81,
-     0.302,
-     0.786
-    ],
-    [
-     0.82,
-     0.299,
-     0.792
-    ],
-    [
-     0.83,
-     0.299,
-     0.796
-    ],
-    [
-     0.84,
-     0.293,
-     0.8
-    ],
-    [
-     0.85,
-     0.293,
-     0.804
-    ],
-    [
-     0.86,
-     0.29,
-     0.808
-    ],
-    [
-     0.87,
-     0.29,
-     0.812
-    ],
-    [
-     0.88,
-     0.29,
-     0.817
-    ],
-    [
-     0.89,
-     0.29,
-     0.821
-    ],
-    [
-     0.9,
-     0.287,
-     0.826
-    ],
-    [
-     0.91,
-     0.287,
-     0.832
-    ],
-    [
-     0.92,
-     0.279,
-     0.838
-    ],
-    [
-     0.93,
-     0.279,
-     0.845
-    ],
-    [
-     0.94,
-     0.276,
-     0.853
-    ],
-    [
-     0.95,
-     0.276,
-     0.86
-    ],
-    [
-     0.96,
-     0.276,
-     0.868
-    ],
-    [
-     0.97,
-     0.276,
-     0.876
-    ],
-    [
-     0.98,
-     0.261,
-     0.883
-    ],
-    [
-     0.99,
-     0.261,
-     0.889
-    ],
-    [
-     1,
-     0.261,
-     0.894
-    ]
-   ],
    "trafficSources": {
     "SHORTS": 909,
     "YT_OTHER_PAGE": 17,
@@ -5622,14 +5144,6 @@
    "likes": 17,
    "comments": 0,
    "subscribersGained": 0,
-   "trafficSources": {
-    "SHORTS": 1135,
-    "YT_SEARCH": 24,
-    "YT_OTHER_PAGE": 19,
-    "YT_CHANNEL": 2,
-    "EXT_URL": 2,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 31,
    "publicViews": "1182",
    "status": {
@@ -6471,7 +5985,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 28,
-   "publicViews": "1039",
+   "publicViews": "1040",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -6763,7 +6277,7 @@
    "comments": 0,
    "subscribersGained": 1,
    "durationSec": 27,
-   "publicViews": "1207",
+   "publicViews": "1208",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -7437,7 +6951,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 24,
-   "publicViews": "466",
+   "publicViews": "465",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -8136,36 +7650,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.3
-  },
-  {
-   "id": "R5j2Hxhyv8Q",
-   "title": "The Tiny Unit Mistake That Lost a Mars Spacecraft #shorts",
-   "published": "2026-09-11T18:13:48Z",
-   "views": 3,
-   "engagedViews": 2,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 50.09,
-   "likes": 0,
-   "comments": 0,
-   "subscribersGained": 0,
-   "durationSec": 34,
-   "publicViews": "3",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.667
   }
  ]
 }
