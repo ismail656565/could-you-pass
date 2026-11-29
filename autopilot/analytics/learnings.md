@@ -963,3 +963,9 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - 48 h: **32.771 Views** (≈16k/Tag = halbe Strecke zum 3-Mio-Ziel mit 33k/Tag). Kanal **135 Abos** (26.11. abends 61 → +74 in ≈2 T).
 - Top 48 h: Missing Symbol #1 10,2k · Flag Duel #6 7,9k · Flag Duel #4 2,9k · Flag Duel #5 2,5k. Kurve: mehrere Wellen bis ≈1,9k Views/h.
 - **Real or Fake #4 („Can You Spot the Real USA?“, Land im Titel) n. 4 h 24: 1,4k Views, 85,1 % Ø angesehen, 22 Likes (1,6 %)** → klar vor #2 (1.671 n. 1,7 T) → E25 (Land im Titel) früher ✓-Kurs.
+
+## 2026-11-29 – Research
+- Kanal 135 Abos (Screenshot 01:24), +74 in ≈2 T bei ≈30k neuen Views ≈ **2,4 Abos/1.000 live** (Analytics mit Verzug 60/44.249 = 1,36). 48 h 32,8k Views = 50 % des 3-Mio-Tempos.
+- Missing Symbol #2 (Uganda) 1.223 n. 8 h vs #1 2.334 → alle 11 gemeldeten Scores 4/4: zu leicht bestätigt. **Nachtrag 2+3 vom 28.11. (round.think, Detail-Fakes, Upside Down, Guess the Language) waren nicht umgesetzt** → Pflicht für Produktion 29.11.; 14:00 bleibt sonst leer.
+- Flag Blitz #1 (Long) 4 Views n. ≈6 h – Long-Publikum fehlt weiter; Verdict 01.12.
+- Konkurrenz: Chauncey Asks „Name the script“ 1,1 Mio (24.11.) bestätigt Guess the Language. vidIQ ohne Credits (4 übrig, Outliers = 5). Kein Faktenfehler, 4 Kommentare beantwortet, @WildlyTrue65 (eigener Kanal) wird nicht beantwortet.
