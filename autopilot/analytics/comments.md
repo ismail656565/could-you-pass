@@ -1,12 +1,14 @@
-# Zuschauer-Kommentare – Stand 2026-11-29 20:26
+# Zuschauer-Kommentare – Stand 2026-11-29 21:16
 
-Letzte 21 Tage, ohne unsere eigenen. 82 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 84 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 4/4 |
+| Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
 | Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 4/4 |
 | Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #s | 10/10 |
@@ -35,8 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts | 4/4 |
 | Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shorts | 4/4 |
 | Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shorts | 4/4 |
-| Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shorts | 4/4 |
-| Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,8 +54,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (39)
+## SCORE (41)
 
+- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @SemmachSemmach-v7g **[OFFEN]** · id `Ugx0bu6y0Vl2PDlymNx4AaABAg`  
+  „4/4“
+- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @LezjaineOliphant **[OFFEN]** · id `UgwRJ3R4Tgt2FQ9tkhp4AaABAg`  
+  „4/4“
 - 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @МаринДелииванов · id `UgwYXqnNAhMHT13xERx4AaABAg`  
   „4/4“
 - 2026-11-29 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @Csabi-e9p · id `UgwVpkID9Yeg744E7uB4AaABAg`  
