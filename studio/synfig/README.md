@@ -12,3 +12,10 @@ Erkenntnisse:
 - In .sif liegt der **letzte** Layer oben. Zeiten in Waypoints mit Einheit (`1.5s`). Radien als `<real>`.
 - Gelenke = verschachtelte Gruppen mit animiertem Winkel (Schulter → Arm). Für echtes Bone-Rigging/Mundbewegung wäre der nächste Schritt Skeleton-Layer + Lippen-Formen nach Wort-Timing (faster-whisper haben wir schon).
 - Nie bekannte Figuren nachbauen (runde Ohren + rote Hose + weiße Handschuhe = zu nah an einer bekannten Maus → verworfen).
+
+## PlotMelt-Testszene (30.11.2026) – `plotmelt_toaster.py`
+- Geschichte „My Toaster Burns One Word Into My Toast“ (Plan-Idee 011), 19 s, 1080×1920, Stil „inked cartoon“ mit dicken Umrissen.
+- Stimme Kokoro `am_puck` (wie channel.json); **Mund bewegt sich nach der Lautstärke der Stimme** (pro Frame), Augen werden groß bei den Schreck-Momenten, Figur springt, dreht sich um, winkt; Geist schaut hinter dem Brotkasten hervor und winkt; Toast springt mit Wort hoch (Text-Layer), selbst erzeugter Pop-/Ding-Sound.
+- Kamera = animierte Wurzelgruppe (Totale → Toast-Close-up → Brotkasten → Toast), Zeitpunkte hängen an den Satzanfängen → neue Geschichte = neue Zeilen, Timing passt sich an.
+- Renderzeit inkl. Stimme ≈ 2 min für 19 s (lokal) → GitHub-Runner gut machbar.
+- Offen: Untertitel/Hook-Karte, Musik, Figuren-Bibliothek (Pip, Geist, Tiere) als wiederverwendbare Bausteine, Lippen-Formen (A/O/M) statt nur auf/zu.
