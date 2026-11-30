@@ -1012,3 +1012,9 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - @arjenscottsedillo: Malta-Kreuz wirkt größer → flag-icons sind 4:3 statt 3:2 (Malta). Kein Fehler, aber bei Flaggen mit stark abweichendem Seitenverhältnis (Schweiz 1:1, Nepal, Katar 11:28) im Kommentar mit Format-Hinweis rechnen.
 - Scores: 26 gemeldet 4/4, ≈ 4 darunter → weiterhin zu leicht (Ziel < 60 % 4/4).
 - Frage „Are you British?“ → Stimme bf_emma/bf_isabella wird als britisch wahrgenommen; ehrlich als „narrator with a British accent“ beantwortet.
+
+## 2026-11-30 – Research
+- Kanal **171 Abos** (29.11. 19:03; 28.11.: 129) → +42 in 24 h bei 21.178 neuen Views = **2,0 Abos/1.000 live**. Ziel 100 Abos bis 31.12. übertroffen; neues Ziel 300.
+- 24 h: MS #1 +5.007 (13.903) · MS #2 +4.600 (5.823, holt auf) · RoF #4 USA 2.730 n. 1,4 T · FD #6 +2.461 · Upside Down #1 1.235 n. 6 h (Labor-Start ✓-Kurs) · **FD #8 nur 4 Views n. 3 h** (Kannibalisierung durch 3 Flaggen-Shorts in 4 h? → 24-h-Wert prüfen).
+- Regel ab jetzt: an Long-Tagen (Di/Do/Sa) Labor-Short **18:00** statt 14:00 (1.12. Science-Long + Guess the Language kollidierten).
+- Konkurrenz: Math Quiz „missing letter“ 118k/110k (0:55) bestätigt „was fehlt“-Format → Which Color Is Missing? #1 am 3.12.; Quibby „TV Show by a Car“ 62,5k bei 286 Abos (195×) → „erkenne am Detail“-Long.
