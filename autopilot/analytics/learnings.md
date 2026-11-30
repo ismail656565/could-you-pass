@@ -1030,3 +1030,7 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - Lokales Remotion-Rendern im Cloud-Container: `--browser-executable=$(node -e "console.log(require('playwright').chromium.executablePath())")`, sonst Zertifikatsfehler bei Google Fonts.
 - **08:30 Nachtrag – Flag Duel #8 n. ≈14 h: 37 Views** (report 30.11. 06:20) → < 300-Regel greift: Kannibalisierung durch 3 Flaggen-Shorts in 4 h wahrscheinlich. **Ab 3.12. Slots 12:00 / 15:00 / 18:00 / 21:00** (SHORT_SLOTS geändert; FD #12 auf 15:00). Long-Tage: Long 14:00. 1.12./2.12. bleiben wie geplant (Vergleich).
 - Zahlen 30.11. 06:20: Kanal **185 Abos** (+14 seit 29.11. 19:03) · MS #2 6.458 · MS #3 4.094 (n. 1 T, besser als #2 am selben Punkt) · RoF #4 USA 3.694 · RoF #5 Südkorea 2.104 n. 12 h · Upside Down #1 1.401 (Wachstum flacht ab: +166 in 14 h) · Flag Blitz #1 Long 79.
+
+## 2026-11-30 – TikTok-Test gestartet (Besitzer)
+- TikTok @couldyoupass.quiz: 2 Flaggen-Shorts hochgeladen (Who Is Liberia? 220 Views, Who Is Mexico? 205 Views), 3 Follower, 13 Likes (Screenshot 10:44).
+- **Verdict am 05.12.** (Besitzer: „nach 5 Tagen schauen“). Weiter, wenn ein Video ≥ 1.000 Views schafft oder Follower ≥ 1 pro 100 Views; sonst Uploads/Format für TikTok anpassen. Manager fragt am 05.12. im Plan nach TikTok-Zahlen (Screenshot), da kein TikTok-Zugriff im Repo.
