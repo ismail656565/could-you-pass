@@ -7,66 +7,66 @@ Quelle 2: Google Trends, Suchbereich YouTube, letzte 30 Tage (rising = stark wac
 
 | # | Suchbegriff | Score | Treffer |
 |---|---|---|---|
-| 1 | true or false quiz | 11.9 | 16 |
+| 1 | true or false quiz | 16.8 | 22 |
 | 2 | how to make a true or false quiz in scratch | 4.5 | 6 |
-| 3 | true and false quiz | 4.0 | 5 |
-| 4 | question true or false | 3.2 | 4 |
-| 5 | interactive true or false quiz game in ms powerpoint | 2.9 | 4 |
-| 6 | can you pass the jelly | 2.8 | 3 |
-| 7 | true or false quiz game | 2.6 | 3 |
-| 8 | trivia questions | 2.6 | 3 |
-| 9 | can you pass high school quiz | 2.5 | 4 |
-| 10 | geography quiz hard | 2.5 | 3 |
-| 11 | true or false quiz for seniors | 2.5 | 3 |
-| 12 | kpop demon hunters true or false quiz | 2.5 | 3 |
-| 13 | country guess the country | 2.5 | 5 |
-| 14 | history quiz bee | 2.4 | 5 |
-| 15 | history quiz dying light 2 | 2.3 | 3 |
-| 16 | can you pass the us citizenship test | 2.3 | 3 |
-| 17 | geography quiz on the street | 2.2 | 4 |
-| 18 | emoji quiz new | 2.2 | 3 |
-| 19 | geography quiz challenge | 2.1 | 3 |
-| 20 | geography quiz difficult | 2.1 | 3 |
-| 21 | geography quiz no multiple choice | 2.1 | 3 |
-| 22 | quiz game | 2.0 | 3 |
-| 23 | animal quiz lose get wet | 2.0 | 3 |
-| 24 | geography quiz jacksucksatgeography | 2.0 | 2 |
-| 25 | history quiz clash royale | 2.0 | 3 |
-| 26 | guess the song | 2.0 | 2 |
-| 27 | can you pass a driving test roblox | 2.0 | 2 |
-| 28 | memory test for dementia | 2.0 | 3 |
-| 29 | memory test adults | 1.9 | 6 |
-| 30 | general knowledge quiz hard | 1.9 | 2 |
-| 31 | animal quiz for kids | 1.9 | 2 |
-| 32 | geography quiz americans | 1.9 | 4 |
-| 33 | geography quiz high school | 1.9 | 3 |
-| 34 | history quiz game | 1.9 | 2 |
-| 35 | science quiz for grade 5 | 1.9 | 2 |
-| 36 | which is bigger ton 618 or phoenix a | 1.9 | 2 |
-| 37 | guess the logo | 1.9 | 2 |
-| 38 | can you pass science quiz | 1.9 | 2 |
-| 39 | memory test game | 1.9 | 2 |
-| 40 | emoji quiz hard | 1.9 | 2 |
-| 41 | true or false quiz peppa pig | 1.9 | 2 |
-| 42 | country quiz game | 1.9 | 2 |
-| 43 | trivia games | 1.8 | 2 |
-| 44 | general knowledge quiz for kids | 1.8 | 2 |
-| 45 | general knowledge quiz gen z | 1.8 | 2 |
-| 46 | general knowledge quiz jynxzi | 1.8 | 2 |
-| 47 | animal quiz game | 1.8 | 2 |
-| 48 | animal quiz a to z | 1.8 | 2 |
-| 49 | animal quiz for 4 year old | 1.8 | 3 |
-| 50 | geography quiz kids | 1.8 | 2 |
-| 51 | geography quiz us states | 1.8 | 2 |
-| 52 | geography quiz video | 1.8 | 2 |
-| 53 | geography quiz very hard | 1.8 | 2 |
-| 54 | geography quiz year 7 | 1.8 | 2 |
-| 55 | historical quiz | 1.8 | 4 |
-| 56 | guess the movie | 1.8 | 2 |
-| 57 | memory test for kids | 1.8 | 2 |
-| 58 | emoji quiz for kids | 1.8 | 2 |
-| 59 | country quiz for kids | 1.8 | 2 |
-| 60 | science quiz for kids | 1.7 | 2 |
+| 3 | true or false quiz game | 4.1 | 5 |
+| 4 | emoji quiz new | 3.7 | 6 |
+| 5 | geography quiz 8th grade | 3.6 | 7 |
+| 6 | true or false quiz answers | 3.4 | 4 |
+| 7 | history quiz bee | 3.3 | 6 |
+| 8 | country guess the country | 3.3 | 6 |
+| 9 | history quiz | 3.2 | 5 |
+| 10 | memory test adults | 2.9 | 7 |
+| 11 | animal quiz kids | 2.9 | 7 |
+| 12 | history quizzes | 2.9 | 5 |
+| 13 | interactive true or false quiz game in ms powerpoint | 2.9 | 4 |
+| 14 | geography quiz americans | 2.8 | 7 |
+| 15 | can you pass the jelly | 2.8 | 3 |
+| 16 | true and false quiz | 2.6 | 3 |
+| 17 | trivia questions | 2.6 | 3 |
+| 18 | can you pass high school quiz | 2.5 | 4 |
+| 19 | geography quiz hard | 2.5 | 3 |
+| 20 | true or false quiz for seniors | 2.5 | 3 |
+| 21 | kpop demon hunters true or false quiz | 2.5 | 3 |
+| 22 | history quiz dying light 2 | 2.3 | 3 |
+| 23 | can you pass the us citizenship test | 2.3 | 3 |
+| 24 | geography quiz on the street | 2.2 | 4 |
+| 25 | geography quiz challenge | 2.1 | 3 |
+| 26 | geography quiz difficult | 2.1 | 3 |
+| 27 | geography quiz high school | 2.1 | 3 |
+| 28 | country guessing game flag | 2.1 | 4 |
+| 29 | geography quiz no multiple choice | 2.1 | 3 |
+| 30 | quiz game | 2.0 | 3 |
+| 31 | animal quiz lose get wet | 2.0 | 3 |
+| 32 | geography quiz jacksucksatgeography | 2.0 | 2 |
+| 33 | history quiz clash royale | 2.0 | 3 |
+| 34 | guess the song | 2.0 | 2 |
+| 35 | can you pass a driving test roblox | 2.0 | 2 |
+| 36 | memory test for dementia | 2.0 | 3 |
+| 37 | country and flags quiz | 2.0 | 3 |
+| 38 | historical quiz | 1.9 | 4 |
+| 39 | general knowledge quiz hard | 1.9 | 2 |
+| 40 | general knowledge quiz kids | 1.9 | 2 |
+| 41 | animal quiz for kids | 1.9 | 2 |
+| 42 | animal quizzes for kids | 1.9 | 4 |
+| 43 | history quiz game | 1.9 | 2 |
+| 44 | science quiz for grade 5 | 1.9 | 2 |
+| 45 | which is bigger ton 618 or phoenix a | 1.9 | 2 |
+| 46 | guess the logo | 1.9 | 2 |
+| 47 | can you pass science quiz | 1.9 | 2 |
+| 48 | memory test game | 1.9 | 2 |
+| 49 | emoji quiz hard | 1.9 | 2 |
+| 50 | true or false quiz peppa pig | 1.9 | 2 |
+| 51 | country quiz game | 1.9 | 2 |
+| 52 | country guess by flag | 1.9 | 2 |
+| 53 | trivia games | 1.8 | 2 |
+| 54 | general knowledge quiz for kids | 1.8 | 2 |
+| 55 | general knowledge quiz gen z | 1.8 | 2 |
+| 56 | general knowledge quiz jynxzi | 1.8 | 2 |
+| 57 | animal quiz game | 1.8 | 2 |
+| 58 | animal quiz a to z | 1.8 | 2 |
+| 59 | animal quiz for 4 year old | 1.8 | 3 |
+| 60 | geography quiz kids | 1.8 | 2 |
 
 ## Direkte Vorschläge je Seed
 
@@ -87,13 +87,4 @@ Quelle 2: Google Trends, Suchbereich YouTube, letzte 30 Tage (rising = stark wac
 
 ## Google Trends (YouTube) – rising / top
 
-- **quiz** – rising: kerala piravi quiz (+450%), christmas quiz (+200%), quiz genio (+60%), riddles (+40%), riddles quiz (+40%), pub quiz (+40%)
-  - top: game quiz (100), trivia quiz (40), quiz song (36), kids quiz (26), quiz questions (23), hero quiz (23), football quiz (22), music quiz (21), quiz math (21), math (21), quiz kpop (21), general knowledge quiz (20), english quiz (18), anime quiz (17), dino quiz (16)
-- **trivia** – rising: daily trivia fc mobile (+2,800%), thanksgiving trivia (+1,150%), thanksgiving (+1,150%), trivia fc mobile (+350%), christmas trivia (+250%), geography trivia game (+160%), bus stop trivia (+80%), trivia seesaw (+70%), trivia questions multiple choice (+50%), islamic trivia (+40%)
-  - top: trivia quiz (100), trivia questions (23), movie trivia (16), music trivia (13), trivia game (12), general trivia (10), trivia kids (8), song trivia (8), trivia general knowledge (7), trivia challenge (7), trivia games (6), trivia disney (5), trivia fc mobile (5), bible trivia (5), christmas trivia (4)
-- **general knowledge quiz** – rising: general knowledge quiz for kids with answers (Breakout), general knowledge quiz multiple choice (+150%), general knowledge quiz easy (+90%)
-  - top: quiz game (100), general knowledge quiz questions (40), general knowledge trivia quiz (25), kids general knowledge quiz (24), quiz for kids general knowledge (18), general knowledge quiz multiple choice (14), science quiz (13), general knowledge quiz easy (10), pub quiz general knowledge (8), general knowledge quiz music (8), quiz general knowledge questions and answers (7), movie quiz (7), geography quiz (6), general knowledge quiz for kids with answers (1)
-- **guess the** – rising: guess the word in reverse (Breakout), guess the movie by the frame (+1,500%), guess the christmas song (+250%), gothamchess guess the elo (+150%), guess the elo (+100%), guess the animal challenge (+70%), guess the white person (+60%), guess the disney movie (+60%), guess the body part challenge (+50%), guess the youtuber challenge (+50%), guess the language (+40%)
-  - top: guess the song (100), guess the country (33), guess the movie (24), guess the logo (22), guess the emoji (21), guess the player (17), guess the game (17), guess the word (16), guess the animal (13), guess the songs (10), guess the flag (9), guess the character (9), guess the food (8), guess the name (8), the guess who (7)
-- **which is bigger** – rising: which is bigger mb or kb (Breakout), which is bigger earth or moon (+90%)
-  - top: which one is bigger (100), which country is bigger (42), which is bigger earth or moon (14), which fraction is bigger (7), which planet is bigger than sun (2), which is bigger mb or kb (<1)
+_nicht verfügbar (HTTPError: 429 Client Error: unknown for url: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=en-US&tz=0&req=%7B%22restriction%22%3A+%7B%22geo)_
