@@ -1043,3 +1043,11 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - **Ende = offene Frage:** „Whose flag is this? Comment!“ (USA ohne Sterne) → Kommentar-Köder ohne Auflösung, Loop zurück zum Anfang.
 - Nutzt fremde Anime-Bilder (Pokémon, One Piece, Shin-chan) → für uns verboten (Urheberrecht/YPP). Übernehmbar: Struktur, Countryball-Idee mit eigenen Figuren, Wort-Untertitel, Bewegungs-Hintergrund, offenes Ende.
 - Folgerung (Experiment-Vorschlag E34): „Missing Symbol Story“ 45–60 s mit eigenen Countryballs, Wort-für-Wort-Text, bewegtem Hintergrund, letzter Runde ohne Auflösung („Whose flag? Comment 👇“).
+
+## 2026-11-30 – Konkurrenz-Analyse „The Light Moves FAST… Can You Guess the Flag? (countryballs)“ (Besitzer-Video, 45 s)
+- Mechanik „Who's hiding in the dark?“: Flagge in schwarzem Rahmen, **ein Lichtkegel wandert schnell darüber** und zeigt nur Teile (roter Kreis, grüner Rand, Adler) → danach „?“ und Raten.
+- Drei feste Countryballs (USA, UK, Philippines) als „Mitspieler“ raten laut, meist falsch („Japan!“, „Italy?“, „Moon…“) – 1 großes Wort pro Moment über ihnen; Sprecher-Ball wird gelb markiert.
+- Auflösung: Flagge + Ball des Landes + Name-Badge, Hintergrund wechselt von Nacht zu Tag, kurzer Spruch („¡Hola!“). Like/Subscribe-Buttons nach Flagge 1 (~10 s).
+- Zähler „FLAG 1/4 … LAST ONE!“ oben. **Letzte Flagge ohne Auflösung → „COMMENT YOUR ANSWER!“** (Kommentar-Köder + Loop).
+- Keine fremden Bilder, sauber nachbaubar: Lichtkegel = bewegte runde Maske (Remotion), Countryballs = Kreis mit Flagge + Augen (eigene Zeichnung).
+- Vorschlag E35 „Flashlight Flag Quiz“ als 14:00-Labor (neue Remotion-Komposition), 4 Flaggen, ~35–45 s, letzte offen.
