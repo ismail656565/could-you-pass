@@ -1,13 +1,10 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-11-29 22:38 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-11-30 16:02 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
-| Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
-|---|---:|---:|---:|---:|---:|---|
-| Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short | 2338 | 136 | 122 | 87 | 50 | 28.1 s (−4.7) ; 7.2 s (−2.3)  |
-| Flag Quiz #6: Which One Is Niger? The Last One Is  | 8212 | 138 | 118 | 87 | 55 | 27.2 s (−3.1) ; 6.4 s (−2.0)  |
+(noch keine Kurven – Shorts brauchen ≥ 30 Views und 1–2 Tage)
 
 ## WILDLY TRUE
 
@@ -31,20 +28,19 @@ Stand: 2026-11-29 22:38 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Why Slow Walkers Make You Furious 🧠 #shorts | 144 | 107 | 98 | 27 | 6 | 8.3 s (−7.2) ; 19.5 s (−6.2)  |
 | 6 Facts Your Brain Hides From You 👁️ #psychology # | 1415 | 139 | 133 | 76 | 30 | 55.7 s (−7.2) ; 11.0 s (−3.6)  |
 | Stare at the Spiral, Then Look at Your Hand 🌀 | 1276 | 114 | 108 | 83 | 16 | 4.8 s (−3.9) ; 28.9 s (−3.6)  |
-| Stare at the Dot, Then Look at the Clock 👁️ | 1099 | 117 | 116 | 30 | 8 | 7.3 s (−4.7) ; 27.4 s (−4.5)  |
 
 ## RageLoop Clips
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| IShowSpeed Took Over Singapore 😳 | 746 | 135 | 152 | 129 | 85 | 5.4 s (−2.5) ; 8.4 s (−1.7)  |
+| IShowSpeed Took Over Singapore 😳 | 749 | 135 | 152 | 129 | 85 | 5.4 s (−2.5) ; 8.4 s (−1.7)  |
 
 ## PlotMelt
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | He Ordered Pizza at 3 AM. He Delivered It. #shorts | 722 | 186 | 176 | 104 | 88 | 9.1 s (−4.4) Satz 2: „…he walked off into the dark.…“; 4.5 s (−4.4) Satz 1: „…Same shirt. Same voice.…“ |
-| My Robot Vacuum Avoids One Spot. I Finally Checked | 1265 | 164 | 148 | 79 | 68 | 4.7 s (−4.1) Satz 1: „…it cleans the whole room, stops at…“; 9.2 s (−2.2) Satz 2: „…I moved the furniture. It still beeps…“ |
+| My Robot Vacuum Avoids One Spot. I Finally Checked | 1266 | 164 | 148 | 79 | 68 | 4.7 s (−4.1) Satz 1: „…it cleans the whole room, stops at…“; 9.2 s (−2.2) Satz 2: „…I moved the furniture. It still beeps…“ |
 | A Cat Kept Leaving Him Keys. Then He Found the Doo | 1238 | 155 | 135 | 74 | 45 | 21.9 s (−7.4) Satz 4: „…and purred: rent.…“; 5.1 s (−4.4) Satz 1: „…key. Tuesday, another. By Friday, he had…“ |
 | He Bought a $50 Couch. Something Was Living In It. | 1355 | 145 | 122 | 69 | 48 | 6.5 s (−3.9) ; 14.8 s (−1.7)  |
 
@@ -71,16 +67,16 @@ Stand: 2026-11-29 22:38 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | Space Makes Your Heart Round. Then It Changes Back | 50 | 136 | 127 | 73 | 36 | 8.3 s (−18.2) Satz 2: „…their own hearts with ultrasound on the…“; 13.2 s (−9.1) Satz 3: „…Earth, it soon returns to its normal,…“ |
-| Above 8,000 m, Your Body Starts Dying 🏔️ #shorts | 793 | 111 | 106 | 33 | 13 | 7.2 s (−5.7) Satz 1: „…you get at sea level.…“; 12.2 s (−2.4) Satz 3: „…Your heart races, even while…“ |
+| Above 8,000 m, Your Body Starts Dying 🏔️ #shorts | 793 | 111 | 106 | 33 | 13 | 4.5 s (−5.7) Satz 1: „…Each breath brings about a…“; 8.2 s (−3.7) Satz 2: „…Up here, your body…“ |
 | Her Body Cooled to 13.7 °C. She Survived. 🧊 #short | 180 | 130 | 116 | 46 | 30 | 4.5 s (−7.0) Satz 1: „…In nineteen ninety-nine, a young doctor, Anna…“; 8.2 s (−3.5) Satz 1: „…through ice while skiing in Norway.…“ |
-| Space Makes You Taller. Then It Hurts. 🚀 #shorts | 1802 | 137 | 108 | 63 | 46 | 4.6 s (−3.3) Satz 1: „…gravity pressing down, an astronaut's spine stretches…“; 8.7 s (−1.9) Satz 2: „…they can grow up to three percent…“ |
+| Space Makes You Taller. Then It Hurts. 🚀 #shorts | 1802 | 137 | 109 | 63 | 46 | 4.6 s (−3.4) Satz 1: „…gravity pressing down, an astronaut's spine stretches…“; 8.7 s (−1.9) Satz 2: „…they can grow up to three percent…“ |
 
 ## Myth Dug Up
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | SpaceX Got Approval for 1 Million Satellites. It H | 60 | 115 | 104 | 37 | 11 | 4.8 s (−14.8) Satz 1: „…This week, America's FCC cleared SpaceX to…“; 39.7 s (−7.4) Satz 4: „…can really work.…“ |
-| Tidal Is Deleting 29 Million AI Songs. Spotify Isn | 44 | 146 | 131 | 54 | 46 | 4.9 s (−15.4) Satz 1: „…Streaming service Tidal says forty-three percent…“; 22.2 s (−7.7) Satz 3: „…Songs made with AI help…“ |
+| Tidal Is Deleting 29 Million AI Songs. Spotify Isn | 45 | 146 | 131 | 54 | 46 | 4.9 s (−15.4) Satz 1: „…Streaming service Tidal says forty-three percent…“; 22.2 s (−7.7) Satz 3: „…Songs made with AI help…“ |
 | Huawei Was Just Found Guilty in a U.S. Court. 10 o | 53 | 112 | 100 | 42 | 19 | 5.2 s (−7.7) Satz 1: „…A jury in Brooklyn convicted the Chinese…“; 11.7 s (−3.9) Satz 1: „…bank fraud and conspiracy to steal trade…“ |
 | Senegal Lost Its Africa Cup Title. A Court Just Ga | 76 | 116 | 111 | 32 | 11 | 5.6 s (−10.5) Satz 1: „…Senegal won the Africa Cup final, one-nil.…“; 31.0 s (−5.3) Satz 4: „…to fight on, can still overturn it…“ |
 | Egypt's Legendary Port Sank Into the Sea. Divers F | 105 | 140 | 108 | 40 | 40 | 9.0 s (−7.5) Satz 1: „…where Heracles first set foot in Egypt,…“; 4.9 s (−7.5) Satz 1: „…historian Herodotus wrote of a great port…“ |
