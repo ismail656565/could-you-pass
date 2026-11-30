@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-11-29 22:11
+# Zuschauer-Kommentare – Stand 2026-11-30 02:02
 
-Letzte 21 Tage, ohne unsere eigenen. 84 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 83 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -139,7 +139,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-10 · This Map Is Lying To You 🌍 Which Is REALLY Bigger? · @RageG23 · id `UgwiIuNyUL_iK-DLhIp4AaABAg`  
   „3/4“
 
-## SONSTIGES (38)
+## SONSTIGES (37)
 
 - 2026-11-29 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @ally-q7k9b · id `Ugz22SQSM3GsNq87-iR4AaABAg`  
   „Four out of four I even spot the USA ha ha ha“
@@ -215,5 +215,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I have no idea“
 - 2026-11-10 · Only Geniuses Get 6/6 🧠 Tricky Trivia Quiz #shorts · @EileenRyan-v3b · id `UgwXnGJBu4MlF84Ty6F4AaABAg`  
   „C.“
-- 2026-11-09 · Which Is Bigger? Planets & Moons – 90% Get #2 Wron · @MarkFain-o4w · id `Ugzui7eP52ORtcr2TPV4AaABAg`  
-  „Jupiter, I think you could throw the rings in and it would still be bigger; let’s ask Dr . Degrass Tysen“
