@@ -111,7 +111,7 @@ def main():
         print(f'{cid}: deaktiviert'); return
     n = a.shorts if a.shorts is not None else c.get('shorts_per_day', 2)
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
-    if not a.force and any(u.get('uploaded', '').startswith(today) for u in st['uploads'].values()):
+    if not a.force and not a.dry and any(u.get('uploaded', '').startswith(today) for u in st['uploads'].values()):
         print(f'{cid}: heute schon hochgeladen'); return
     if n == 0:
         print(f'{cid}: 0 Shorts angefordert'); return
