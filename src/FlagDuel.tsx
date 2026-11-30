@@ -72,19 +72,19 @@ const BALL_R = 185;
 const BALL_X = [292, 788];
 const CARD = {w: 476, h: 357, y: 540, x: [44, 560]};
 
-const outline = (c: string, w: number) => {
+export const outline = (c: string, w: number) => {
   const s: string[] = [];
   for (let a = 0; a < 16; a++) s.push(`${(Math.cos((a / 16) * Math.PI * 2) * w).toFixed(1)}px ${(Math.sin((a / 16) * Math.PI * 2) * w).toFixed(1)}px 0 ${c}`);
   return s.join(',');
 };
 
 // deterministischer Zufall
-const rnd = (i: number) => {
+export const rnd = (i: number) => {
   const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453;
   return x - Math.floor(x);
 };
 
-const Stars: React.FC = () => (
+export const Stars: React.FC = () => (
   <svg width={W} height={1920} style={{position: 'absolute', inset: 0}}>
     {Array.from({length: 70}).map((_, i) => (
       <circle key={i} cx={rnd(i) * W} cy={rnd(i + 100) * 1150} r={1 + rnd(i + 200) * 2.2} fill={C.paper} opacity={0.12 + rnd(i + 300) * 0.25} />
@@ -92,7 +92,7 @@ const Stars: React.FC = () => (
   </svg>
 );
 
-const Ground: React.FC = () => (
+export const Ground: React.FC = () => (
   <svg width={W} height={1920} style={{position: 'absolute', inset: 0}}>
     <path d={`M0 1215 C 260 1140, 520 1170, 760 1150 C 900 1138, 1000 1155, ${W} 1175 L ${W} 1920 L 0 1920 Z`} fill={C.hill2} />
     <path d={`M0 1300 C 300 1250, 700 1270, ${W} 1240 L ${W} 1920 L 0 1920 Z`} fill={C.hill} />
@@ -102,10 +102,10 @@ const Ground: React.FC = () => (
   </svg>
 );
 
-type Mood = 'calm' | 'angry' | 'happy' | 'sad';
+export type Mood = 'calm' | 'angry' | 'happy' | 'sad';
 
 /** Länder-Ball: Kreis mit Flagge als Haut, schwarze Kontur, Augen je nach Stimmung */
-const Ball: React.FC<{flag: string; mood: Mood; facing: 1 | -1; id: string}> = ({flag, mood, facing, id}) => {
+export const Ball: React.FC<{flag: string; mood: Mood; facing: 1 | -1; id: string}> = ({flag, mood, facing, id}) => {
   const r = BALL_R;
   const s = r * 2 + 24;
   const cx = s / 2;

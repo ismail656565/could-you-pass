@@ -1,0 +1,744 @@
+{
+ "id": "flashlight-test-1",
+ "type": "flashlight",
+ "title": "Flashlight Flag Quiz #1",
+ "header": "WHO'S IN THE DARK?",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.08,
+ "timing": {
+  "sweep": 3.4,
+  "gap": 0.12,
+  "tail": 0.5,
+  "outro": 1.4
+ },
+ "cast": [
+  {
+   "flag": "us",
+   "name": "USA",
+   "voice": "am_michael"
+  },
+  {
+   "flag": "gb",
+   "name": "UK",
+   "voice": "bm_george"
+  },
+  {
+   "flag": "au",
+   "name": "AUSTRALIA",
+   "voice": "af_bella"
+  }
+ ],
+ "rounds": [
+  {
+   "flag": "br",
+   "name": "BRAZIL",
+   "path": [
+    [
+     0.06,
+     0.12
+    ],
+    [
+     0.14,
+     0.5
+    ],
+    [
+     0.42,
+     0.16
+    ],
+    [
+     0.58,
+     0.44
+    ],
+    [
+     0.86,
+     0.86
+    ]
+   ],
+   "lines": {
+    "q": "Quick! Who's hiding in the dark?",
+    "a": "Brazil! That blue globe gives it away."
+   },
+   "guesses": [
+    {
+     "who": 0,
+     "text": "Green and yellow... Jamaica?",
+     "correct": false,
+     "audio": "audio/flashlight-test-1/g1-1.mp3",
+     "start": 5.22,
+     "end": 6.94
+    },
+    {
+     "who": 2,
+     "text": "No way. That's Brazil!",
+     "correct": true,
+     "audio": "audio/flashlight-test-1/g1-2.mp3",
+     "start": 7.06,
+     "end": 8.47
+    }
+   ],
+   "start": 0.0,
+   "qAudio": "audio/flashlight-test-1/q1.mp3",
+   "lightStart": 1.67,
+   "lightEnd": 5.07,
+   "reveal": 8.74,
+   "aAudio": "audio/flashlight-test-1/a1.mp3",
+   "aStart": 9.19,
+   "end": 11.7
+  },
+  {
+   "flag": "ca",
+   "name": "CANADA",
+   "path": [
+    [
+     0.1,
+     0.18
+    ],
+    [
+     0.12,
+     0.82
+    ],
+    [
+     0.36,
+     0.55
+    ],
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.9,
+     0.62
+    ]
+   ],
+   "lines": {
+    "q": "Flag two!",
+    "a": "Canada! Eleven points on that maple leaf."
+   },
+   "guesses": [
+    {
+     "who": 1,
+     "text": "Red and white... Peru?",
+     "correct": false,
+     "audio": "audio/flashlight-test-1/g2-1.mp3",
+     "start": 16.11,
+     "end": 17.6
+    },
+    {
+     "who": 0,
+     "text": "I saw a leaf. Canada!",
+     "correct": true,
+     "audio": "audio/flashlight-test-1/g2-2.mp3",
+     "start": 17.72,
+     "end": 19.05
+    }
+   ],
+   "start": 11.7,
+   "qAudio": "audio/flashlight-test-1/q2.mp3",
+   "lightStart": 12.56,
+   "lightEnd": 15.96,
+   "reveal": 19.32,
+   "aAudio": "audio/flashlight-test-1/a2.mp3",
+   "aStart": 19.77,
+   "end": 22.59
+  },
+  {
+   "flag": "kr",
+   "name": "SOUTH KOREA",
+   "path": [
+    [
+     0.12,
+     0.5
+    ],
+    [
+     0.2,
+     0.24
+    ],
+    [
+     0.45,
+     0.38
+    ],
+    [
+     0.56,
+     0.62
+    ],
+    [
+     0.82,
+     0.8
+    ]
+   ],
+   "lines": {
+    "q": "Flag three. Watch the light!",
+    "a": "South Korea! Four black bars around the circle."
+   },
+   "guesses": [
+    {
+     "who": 2,
+     "text": "White with a red circle. Japan!",
+     "correct": false,
+     "audio": "audio/flashlight-test-1/g3-1.mp3",
+     "start": 27.78,
+     "end": 29.69
+    },
+    {
+     "who": 1,
+     "text": "Japan has no black bars. South Korea!",
+     "correct": true,
+     "audio": "audio/flashlight-test-1/g3-2.mp3",
+     "start": 29.81,
+     "end": 32.61
+    }
+   ],
+   "start": 22.59,
+   "qAudio": "audio/flashlight-test-1/q3.mp3",
+   "lightStart": 24.23,
+   "lightEnd": 27.63,
+   "reveal": 32.88,
+   "aAudio": "audio/flashlight-test-1/a3.mp3",
+   "aStart": 33.33,
+   "end": 36.42
+  },
+  {
+   "flag": "pt",
+   "name": "?",
+   "open": true,
+   "path": [
+    [
+     0.12,
+     0.3
+    ],
+    [
+     0.22,
+     0.82
+    ],
+    [
+     0.39,
+     0.46
+    ],
+    [
+     0.7,
+     0.28
+    ],
+    [
+     0.88,
+     0.78
+    ]
+   ],
+   "lines": {
+    "q": "Last one. Fast!",
+    "a": "Who is it? Comment your answer!"
+   },
+   "guesses": [
+    {
+     "who": 0,
+     "text": "Green and red. Italy?",
+     "audio": "audio/flashlight-test-1/g4-1.mp3",
+     "start": 41.3,
+     "end": 42.53
+    },
+    {
+     "who": 1,
+     "text": "Wait. Something yellow in the middle...",
+     "audio": "audio/flashlight-test-1/g4-2.mp3",
+     "start": 42.65,
+     "end": 44.53
+    },
+    {
+     "who": 2,
+     "text": "No idea, mate!",
+     "audio": "audio/flashlight-test-1/g4-3.mp3",
+     "start": 44.65,
+     "end": 45.49
+    }
+   ],
+   "start": 36.42,
+   "qAudio": "audio/flashlight-test-1/q4.mp3",
+   "lightStart": 37.75,
+   "lightEnd": 41.15,
+   "reveal": 45.76,
+   "aAudio": "audio/flashlight-test-1/a4.mp3",
+   "aStart": 45.86,
+   "end": 48.88
+  }
+ ],
+ "captions": [
+  {
+   "w": "Quick!",
+   "s": 0.0,
+   "e": 0.32
+  },
+  {
+   "w": "Who's",
+   "s": 0.32,
+   "e": 0.6
+  },
+  {
+   "w": "hiding",
+   "s": 0.6,
+   "e": 0.93
+  },
+  {
+   "w": "in",
+   "s": 0.93,
+   "e": 1.09
+  },
+  {
+   "w": "the",
+   "s": 1.09,
+   "e": 1.29
+  },
+  {
+   "w": "dark?",
+   "s": 1.29,
+   "e": 1.57
+  },
+  {
+   "w": "Green",
+   "s": 5.22,
+   "e": 5.58,
+   "who": 0
+  },
+  {
+   "w": "and",
+   "s": 5.58,
+   "e": 5.85,
+   "who": 0
+  },
+  {
+   "w": "yellow...",
+   "s": 5.85,
+   "e": 6.42,
+   "who": 0
+  },
+  {
+   "w": "Jamaica?",
+   "s": 6.42,
+   "e": 6.94,
+   "who": 0
+  },
+  {
+   "w": "No",
+   "s": 7.06,
+   "e": 7.27,
+   "who": 2
+  },
+  {
+   "w": "way.",
+   "s": 7.27,
+   "e": 7.58,
+   "who": 2
+  },
+  {
+   "w": "That's",
+   "s": 7.58,
+   "e": 8.0,
+   "who": 2
+  },
+  {
+   "w": "Brazil!",
+   "s": 8.0,
+   "e": 8.47,
+   "who": 2
+  },
+  {
+   "w": "Brazil!",
+   "s": 9.19,
+   "e": 9.58
+  },
+  {
+   "w": "That",
+   "s": 9.58,
+   "e": 9.85
+  },
+  {
+   "w": "blue",
+   "s": 9.85,
+   "e": 10.11
+  },
+  {
+   "w": "globe",
+   "s": 10.11,
+   "e": 10.41
+  },
+  {
+   "w": "gives",
+   "s": 10.41,
+   "e": 10.72
+  },
+  {
+   "w": "it",
+   "s": 10.72,
+   "e": 10.89
+  },
+  {
+   "w": "away.",
+   "s": 10.89,
+   "e": 11.2
+  },
+  {
+   "w": "Flag",
+   "s": 11.7,
+   "e": 12.08
+  },
+  {
+   "w": "two!",
+   "s": 12.08,
+   "e": 12.46
+  },
+  {
+   "w": "Red",
+   "s": 16.11,
+   "e": 16.39,
+   "who": 1
+  },
+  {
+   "w": "and",
+   "s": 16.39,
+   "e": 16.66,
+   "who": 1
+  },
+  {
+   "w": "white...",
+   "s": 16.66,
+   "e": 17.21,
+   "who": 1
+  },
+  {
+   "w": "Peru?",
+   "s": 17.21,
+   "e": 17.6,
+   "who": 1
+  },
+  {
+   "w": "I",
+   "s": 17.72,
+   "e": 17.87,
+   "who": 0
+  },
+  {
+   "w": "saw",
+   "s": 17.87,
+   "e": 18.11,
+   "who": 0
+  },
+  {
+   "w": "a",
+   "s": 18.11,
+   "e": 18.26,
+   "who": 0
+  },
+  {
+   "w": "leaf.",
+   "s": 18.26,
+   "e": 18.61,
+   "who": 0
+  },
+  {
+   "w": "Canada!",
+   "s": 18.61,
+   "e": 19.05,
+   "who": 0
+  },
+  {
+   "w": "Canada!",
+   "s": 19.77,
+   "e": 20.2
+  },
+  {
+   "w": "Eleven",
+   "s": 20.2,
+   "e": 20.57
+  },
+  {
+   "w": "points",
+   "s": 20.57,
+   "e": 20.95
+  },
+  {
+   "w": "on",
+   "s": 20.95,
+   "e": 21.14
+  },
+  {
+   "w": "that",
+   "s": 21.14,
+   "e": 21.43
+  },
+  {
+   "w": "maple",
+   "s": 21.43,
+   "e": 21.76
+  },
+  {
+   "w": "leaf.",
+   "s": 21.76,
+   "e": 22.09
+  },
+  {
+   "w": "Flag",
+   "s": 22.59,
+   "e": 22.86
+  },
+  {
+   "w": "three.",
+   "s": 22.86,
+   "e": 23.22
+  },
+  {
+   "w": "Watch",
+   "s": 23.22,
+   "e": 23.54
+  },
+  {
+   "w": "the",
+   "s": 23.54,
+   "e": 23.77
+  },
+  {
+   "w": "light!",
+   "s": 23.77,
+   "e": 24.13
+  },
+  {
+   "w": "White",
+   "s": 27.78,
+   "e": 28.13,
+   "who": 2
+  },
+  {
+   "w": "with",
+   "s": 28.13,
+   "e": 28.43,
+   "who": 2
+  },
+  {
+   "w": "a",
+   "s": 28.43,
+   "e": 28.58,
+   "who": 2
+  },
+  {
+   "w": "red",
+   "s": 28.58,
+   "e": 28.84,
+   "who": 2
+  },
+  {
+   "w": "circle.",
+   "s": 28.84,
+   "e": 29.29,
+   "who": 2
+  },
+  {
+   "w": "Japan!",
+   "s": 29.29,
+   "e": 29.69,
+   "who": 2
+  },
+  {
+   "w": "Japan",
+   "s": 29.81,
+   "e": 30.25,
+   "who": 1
+  },
+  {
+   "w": "has",
+   "s": 30.25,
+   "e": 30.56,
+   "who": 1
+  },
+  {
+   "w": "no",
+   "s": 30.56,
+   "e": 30.81,
+   "who": 1
+  },
+  {
+   "w": "black",
+   "s": 30.81,
+   "e": 31.24,
+   "who": 1
+  },
+  {
+   "w": "bars.",
+   "s": 31.24,
+   "e": 31.68,
+   "who": 1
+  },
+  {
+   "w": "South",
+   "s": 31.68,
+   "e": 32.11,
+   "who": 1
+  },
+  {
+   "w": "Korea!",
+   "s": 32.11,
+   "e": 32.61,
+   "who": 1
+  },
+  {
+   "w": "South",
+   "s": 33.33,
+   "e": 33.65
+  },
+  {
+   "w": "Korea!",
+   "s": 33.65,
+   "e": 34.02
+  },
+  {
+   "w": "Four",
+   "s": 34.02,
+   "e": 34.3
+  },
+  {
+   "w": "black",
+   "s": 34.3,
+   "e": 34.62
+  },
+  {
+   "w": "bars",
+   "s": 34.62,
+   "e": 34.9
+  },
+  {
+   "w": "around",
+   "s": 34.9,
+   "e": 35.27
+  },
+  {
+   "w": "the",
+   "s": 35.27,
+   "e": 35.5
+  },
+  {
+   "w": "circle.",
+   "s": 35.5,
+   "e": 35.92
+  },
+  {
+   "w": "Last",
+   "s": 36.42,
+   "e": 36.81
+  },
+  {
+   "w": "one.",
+   "s": 36.81,
+   "e": 37.2
+  },
+  {
+   "w": "Fast!",
+   "s": 37.2,
+   "e": 37.65
+  },
+  {
+   "w": "Green",
+   "s": 41.3,
+   "e": 41.63,
+   "who": 0
+  },
+  {
+   "w": "and",
+   "s": 41.63,
+   "e": 41.87,
+   "who": 0
+  },
+  {
+   "w": "red.",
+   "s": 41.87,
+   "e": 42.15,
+   "who": 0
+  },
+  {
+   "w": "Italy?",
+   "s": 42.15,
+   "e": 42.53,
+   "who": 0
+  },
+  {
+   "w": "Wait.",
+   "s": 42.65,
+   "e": 42.94,
+   "who": 1
+  },
+  {
+   "w": "Something",
+   "s": 42.94,
+   "e": 43.39,
+   "who": 1
+  },
+  {
+   "w": "yellow",
+   "s": 43.39,
+   "e": 43.71,
+   "who": 1
+  },
+  {
+   "w": "in",
+   "s": 43.71,
+   "e": 43.88,
+   "who": 1
+  },
+  {
+   "w": "the",
+   "s": 43.88,
+   "e": 44.08,
+   "who": 1
+  },
+  {
+   "w": "middle...",
+   "s": 44.08,
+   "e": 44.53,
+   "who": 1
+  },
+  {
+   "w": "No",
+   "s": 44.65,
+   "e": 44.84,
+   "who": 2
+  },
+  {
+   "w": "idea,",
+   "s": 44.84,
+   "e": 45.16,
+   "who": 2
+  },
+  {
+   "w": "mate!",
+   "s": 45.16,
+   "e": 45.49,
+   "who": 2
+  },
+  {
+   "w": "Who",
+   "s": 45.86,
+   "e": 46.07
+  },
+  {
+   "w": "is",
+   "s": 46.07,
+   "e": 46.24
+  },
+  {
+   "w": "it?",
+   "s": 46.24,
+   "e": 46.46
+  },
+  {
+   "w": "Comment",
+   "s": 46.46,
+   "e": 46.84
+  },
+  {
+   "w": "your",
+   "s": 46.84,
+   "e": 47.1
+  },
+  {
+   "w": "answer!",
+   "s": 47.1,
+   "e": 47.48
+  }
+ ],
+ "durationInSeconds": 48.88
+}
