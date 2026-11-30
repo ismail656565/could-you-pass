@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-11-30 21:18
+# Zuschauer-Kommentare – Stand 2026-11-30 22:26
 
-Letzte 21 Tage, ohne unsere eigenen. 98 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 99 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #s | 2/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 3/4 |
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts | 4/4 |
 | Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 | 3/4 |
 | Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #shorts | 4/5 |
-| Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,8 +54,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (49)
+## SCORE (50)
 
+- 2026-11-30 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @semiramyjorgealonzo **[OFFEN]** · id `UgzNnwMorKZyv2Rdxrd4AaABAg`  
+  „2/4 bru“
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @praveenkumar-se3be · id `UgzT2JbGYiTGSgHzas14AaABAg`  
   „4/4“
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @kaziabraz. · id `UgyQMngwSc7A6oVY-HN4AaABAg`  
