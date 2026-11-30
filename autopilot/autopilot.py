@@ -1010,6 +1010,11 @@ def produce_one(p):
                 item['_thumb'] = variants[0][1]
                 item['thumbTest'] = {'order': [v for v, _ in variants], 'current': variants[0][0],
                                      'since': dt.date.today().isoformat(), 'results': {}, 'done': False}
+        if item.get('thumbFile') and (ROOT / item['thumbFile']).exists():
+            # eigenes Vorschaubild aus dem Repo (z. B. vom Besitzer geliefert) hat Vorrang vor dem gerenderten
+            item['_thumb'] = str(ROOT / item['thumbFile'])
+            item.pop('thumbTest', None)
+            log(f"Vorschaubild aus Datei: {item['thumbFile']}")
         vid = upload(item, mp4)
         item['uploaded'] = {'videoId': vid, 'at': dt.datetime.now().isoformat(timespec='minutes')}
         DONE.mkdir(exist_ok=True)

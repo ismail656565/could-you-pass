@@ -1062,3 +1062,8 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - Besitzer-Videos/Ideen: Manager bewertet sie selbst (gut/schlecht + warum), entscheidet und plant ein – **keine Rückfragen, keine „Soll ich …?“-Fragen** mehr.
 - Bewährte virale Themen nachbauen (Muster, nie Inhalte kopieren). Grenze bleibt nur dort, wo YouTube Reichweite/Werbung kappt: keine aktuellen Kriege/Parteipolitik, keine NS-Symbole, keine Gewaltverherrlichung. Stattdessen die harmlose, lustige Variante desselben Musters.
 - Erste Anwendung: Countryball-Kriegs-Meme „THEY WOKE UP (GERMANY)“ (≈ 300k Likes) → Serie **„Weirdest Wars in History“** (Countryballs, Sprechblasen, Karte färbt sich um, Quiz-Wende „Who won?“): Great Emu War, Whisky War (Hans Island), Pig War 1859.
+
+## 2026-11-30 23:50 – Long-Thumbnails vom Besitzer (ChatGPT) + Tagesbild Shorts
+- Neu: Queue-Feld `"thumbFile": "autopilot/thumbs_custom/<datei>.jpg"` → der Autopilot setzt dieses Vorschaubild statt des gerenderten (Vorrang, kein Auto-Thumbnail-Test). Flag Blitz #2 (3.12.) nutzt Variante A (Japan vs. Bangladesch, „?“, „3 SEC“); C („100 FLAGS“ + Stoppuhr) liegt daneben für Test & Compare in Studio (Besitzer, Desktop). Variante B: Südkorea/Kenia von der KI vermutlich falsch gezeichnet → nicht verwenden, mit Germany/Italy neu erzeugen.
+- Regel für KI-Thumbnails: nur einfache Flaggen (Japan, Bangladesch, Schweiz, Türkei, Jamaika, Schweden, Kanada, Deutschland, Italien) – komplexe Wappen/Zeichen zeichnet die KI falsch, das Publikum merkt es.
+- Shorts 30.11. (Besitzer: „kein guter Tag“): MS #4 1.171 · FD #9 1.142 · Upside Down #2 982 nach ≈ 8 h (Vortage am selben Punkt ≈ 1,2–1,7k) · RoF #6 Kazakhstan 76 n. ≈ 1 h. FD #8 bleibt Ausreißer nach unten (67 n. 1,3 T). Kanal 201 Abos.
