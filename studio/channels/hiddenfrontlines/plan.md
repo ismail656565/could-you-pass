@@ -37,3 +37,9 @@ Competitor (owner-supplied) XlN1Ms4T6NU "The Stray Bullet That Changed Direction
 
 ## Do not
 - No glorifying violence, no gore, no real-person portraits, no swastikas/banned symbols, no copied AAF/AVC stories (P-38 parachute, B-24 copilot .45, 82nd Airborne gun, Cobra escape, Bismarck Swordfish, Okinawa mortar, P-47 point-blank, P-51 parachute, carrier landing) and no Simple History objects. No backstory lines before the twist.
+
+## 2026-11-30 – Neues Format „Cinematic“ (Besitzer: „geht beides“ – Shorts UND Longs)
+- Engine: studio/cinematic.py + studio/vendor/cinematic (cinematic-film, MIT). Ermittler-Pinnwand: Karte, rekonstruierte Dokumente (RECREATION), Stempel, Karten, Routen, eine Kamerafahrt, Textmarker-Untertitel.
+- Short = `episodes/NNN-slug/cinematic/` (script.json, scene.py, map.json, assets/prep/map_*.json) + `meta.json` (title, description, tags, music). 1080x1920, ~30 s. Erste Folge: **011-mincemeat** (läuft nach 009-smoky).
+- Long = `longs/NNN-slug/cinematic/` + `meta.json` (+ "thumb"), 1920x1080, 3–5 Min., läuft über longform.py um long_time. Erste Long-Folge: noch zu schreiben (Vorschlag: Operation Mincemeat in voller Länge oder Garbo, 27 erfundene Spione).
+- Test: E-CIN – Cinematic-Short vs. gemalte Shorts (Median ~100): Erfolg ≥ 300 Views n. 7 T.

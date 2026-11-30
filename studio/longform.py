@@ -61,16 +61,21 @@ def main():
         projects = [Path(a.project)]
     else:
         d = P.STUDIO / 'channels' / cid / 'longs'
-        projects = sorted(p for p in d.iterdir() if (p / 'story.json').exists() and (p / 'script.txt').exists()) if d.exists() else []
+        # kit projects (story.json + script.txt) and cinematic projects (cinematic/script.json + meta.json)
+        projects = sorted(p for p in d.iterdir() if ((p / 'story.json').exists() and (p / 'script.txt').exists()) or (p / 'cinematic' / 'script.json').exists()) if d.exists() else []
+        if not KIT.exists():
+            projects = [p for p in projects if (p / 'cinematic' / 'script.json').exists()]
         projects = [p for p in projects if p.name not in st['longs_done']]
         if not a.dry:  # meta.json "hold": true = nur Probelauf, kein Upload bis zur Freigabe
             projects = [p for p in projects if not ((p / 'meta.json').exists() and json.loads((p / 'meta.json').read_text()).get('hold'))]
     if not projects:
         print(f'{cid}: kein langes Video in der Warteschlange'); return
-    if not KIT.exists():
-        print('::error::Kit nicht entpackt (studio/kits/unpack.sh, Secret STUDIO_KIT_KEY)'); sys.exit(1)
     src = projects[0]
     meta = json.loads((src / 'meta.json').read_text()) if (src / 'meta.json').exists() else {}
+    if (src / 'cinematic' / 'script.json').exists():
+        return cinematic_long(cid, c, st, src, meta, a.dry)
+    if not KIT.exists():
+        print('::error::Kit nicht entpackt (studio/kits/unpack.sh, Secret STUDIO_KIT_KEY)'); sys.exit(1)
     work = Path(os.environ.get('STUDIO_WORK', '/tmp/studio')) / cid / f'long-{src.name}'
     if work.exists(): shutil.rmtree(work)
     work.mkdir(parents=True)
@@ -96,6 +101,41 @@ def main():
     vid = P.upload(cid, mp4, E, c, when)
     ok = bool(thumb) and T.set_thumbnail(cid, vid, thumb)
     st['longs_done'][src.name] = dict(video_id=vid, publish_at=when.isoformat(), title=E['title'], thumb=ok,
+                                      uploaded=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'))
+    P.save_state(cid, st)
+    print(f'OK langes Video https://youtu.be/{vid}  (öffentlich ab {when:%d.%m. %H:%M})')
+
+
+def schedule(c):
+    now = dt.datetime.now(P.BERLIN)
+    h, m = map(int, c.get('long_time', '17:00').split(':'))
+    when = now.replace(hour=h, minute=m, second=0, microsecond=0)
+    return when + dt.timedelta(days=1) if when < now + dt.timedelta(hours=2) else when
+
+
+def cinematic_long(cid, c, st, src, meta, dry):
+    """Evidence-wall documentary in 16:9 (studio/cinematic.py, cinematic-film engine)."""
+    import cinematic
+    work = Path(os.environ.get('STUDIO_WORK', '/tmp/studio')) / cid / f'long-{src.name}'
+    shutil.rmtree(work, ignore_errors=True)
+    work.mkdir(parents=True)
+    mp4 = work / 'out' / 'final.mp4'
+    print(f'== {cid}: langes Video (cinematic) {src.name}', flush=True)
+    cinematic.build(src / 'cinematic', work, mp4, voice=meta.get('voice') or c.get('voice', 'bm_george'), size='1920x1080', meta=meta)
+    thumb = None
+    try:
+        t = meta.get('thumb') or {}
+        thumb = work / 'out' / 'thumb.jpg'
+        T.make(mp4, t.get('text') or T.default_text(meta.get('title') or 'WATCH THIS'), thumb, t.get('hl', ''), t.get('color', '#FFD400'), t.get('side', 'left'))
+    except Exception as ex:
+        print(f'::warning::Thumbnail fehlgeschlagen: {ex}'); thumb = None
+    if dry:
+        print('fertig (dry):', mp4); return
+    when = schedule(c)
+    E = dict(title=meta['title'], description=meta.get('description', ''), tags=meta.get('tags', []))
+    vid = P.upload(cid, mp4, E, c, when)
+    ok = bool(thumb) and T.set_thumbnail(cid, vid, thumb)
+    st['longs_done'][src.name] = dict(video_id=vid, publish_at=when.isoformat(), title=E['title'], thumb=ok, kind='cinematic',
                                       uploaded=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'))
     P.save_state(cid, st)
     print(f'OK langes Video https://youtu.be/{vid}  (öffentlich ab {when:%d.%m. %H:%M})')

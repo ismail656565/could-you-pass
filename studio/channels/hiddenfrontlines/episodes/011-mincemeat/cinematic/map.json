@@ -1,0 +1,9 @@
+{"maps": [{
+  "name": "med",
+  "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+  "object": "countries",
+  "projection": {"type": "equirect", "lon0": 12, "lat0": 42},
+  "keep": ["Spain", "Portugal", "France", "Italy", "Greece", "Germany", "Switzerland", "Austria", "Albania", "Macedonia", "Bulgaria", "Serbia", "Montenegro", "Bosnia and Herz.", "Croatia", "Slovenia", "Hungary", "Czechia", "Poland", "Belgium", "Netherlands", "Luxembourg", "Denmark", "Morocco", "Algeria", "Tunisia", "Libya", "Turkey", "United Kingdom", "Ireland", "Romania", "Slovakia", "Kosovo", "Andorra"],
+  "frame": [-11, 33, 30, 56],
+  "places": {"Huelva": [37.26, -6.95], "Berlin": [52.52, 13.40], "Athens": [37.98, 23.73], "Cagliari": [39.22, 9.12], "Syracuse": [37.08, 15.29]}
+}]}

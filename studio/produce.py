@@ -36,7 +36,8 @@ def save_state(cid, st):
 
 def episodes(cid):
     d = STUDIO / 'channels' / cid / 'episodes'
-    return sorted(p for p in d.iterdir() if (p / 'episode.py').exists())
+    # episode.py = painted Short (engine/film.py); cinematic/script.json + meta.json = evidence-wall Short (cinematic.py)
+    return sorted(p for p in d.iterdir() if (p / 'episode.py').exists() or (p / 'cinematic' / 'script.json').exists())
 
 
 def next_slots(c, st, n, now=None):
@@ -127,10 +128,17 @@ def main():
         try:
             work = Path(os.environ.get('STUDIO_WORK', '/tmp/studio')) / cid / ep.name
             mp4 = work / 'final.mp4'
-            film = build(ep / 'episode.py', work, mp4, voice=c.get('voice'))
+            if (ep / 'cinematic' / 'script.json').exists():
+                import cinematic
+                meta = json.loads((ep / 'meta.json').read_text())
+                film = cinematic.build(ep / 'cinematic', work, mp4, voice=meta.get('voice') or c.get('voice'), size='1080x1920', meta=meta)
+                E = dict(title=meta['title'], description=meta.get('description', ''), tags=meta.get('tags', []), lines=film.lines)
+            else:
+                film = build(ep / 'episode.py', work, mp4, voice=c.get('voice'))
+                E = None
             if a.dry:
                 print('  (dry) fertig:', mp4); continue
-            E = load_episode(ep / 'episode.py').EPISODE
+            E = E or load_episode(ep / 'episode.py').EPISODE
             vid = upload(cid, mp4, E, c, when)
             st['uploads'][ep.name] = dict(video_id=vid, publish_at=when.isoformat(), kind='short', title=E['title'],
                                           uploaded=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),

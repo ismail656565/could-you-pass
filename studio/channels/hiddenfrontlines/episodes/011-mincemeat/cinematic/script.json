@@ -1,0 +1,72 @@
+{
+ "title": "Operation Mincemeat",
+ "takes": [
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "This officer never existed. Germany moved troops because of him.",
+     "spoken": "This officer never existed. Germany moved troops because of him.",
+     "hero": "ID card, NEVER EXISTED stamp",
+     "typed": "NEVER EXISTED"
+    },
+    {
+     "id": 2,
+     "text": "His body was found floating off Spain, with secret letters chained to him.",
+     "spoken": "His body was found floating off Spain, with secret letters chained to him.",
+     "hero": "map pin Huelva + letter",
+     "typed": "TOP SECRET"
+    },
+    {
+     "id": 3,
+     "text": "They said the Allies would invade Greece and Sardinia.",
+     "spoken": "They said the Allies would invade Greece, and Sardinia.",
+     "hero": "markers Greece, Sardinia",
+     "typed": "GREECE? SARDINIA?"
+    },
+    {
+     "id": 4,
+     "text": "German intelligence read every word, and believed it.",
+     "spoken": "German intelligence read every word, and believed it.",
+     "hero": "route Spain to Berlin",
+     "typed": "BERLIN"
+    }
+   ]
+  },
+  {
+   "take": "T02_twist",
+   "lines": [
+    {
+     "id": 5,
+     "text": "British spies had built him a fake life: a name, love letters, even theatre ticket stubs.",
+     "spoken": "British spies had built him a fake life. A name, love letters, even theatre ticket stubs.",
+     "hero": "three cards",
+     "typed": "LOVE LETTERS · TICKET STUBS"
+    },
+    {
+     "id": 6,
+     "text": "Then the Allies landed somewhere else: Sicily.",
+     "spoken": "Then the Allies landed somewhere else. Sicily.",
+     "hero": "Sicily, IT WORKED stamp",
+     "typed": "IT WORKED",
+     "gap_after": 0.9
+    },
+    {
+     "id": 7,
+     "text": "They called it Operation Mincemeat.",
+     "spoken": "They called it Operation Mincemeat.",
+     "hero": "pull back, title",
+     "typed": "OPERATION MINCEMEAT"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Body released from HMS Seraph off Huelva, 30 April 1943, found by a fisherman – IWM; National WWII Museum.",
+  "Briefcase chained to the body; letters pointed to Greece and Sardinia instead of Sicily – IWM; Wikipedia.",
+  "German intelligence (Abwehr) received copies via Spain and judged them genuine; German forces reinforced Greece and Sardinia – National WWII Museum; Wikipedia.",
+  "Pocket litter incl. love letters and theatre ticket stubs – IWM; Wikipedia William Martin (Royal Marines officer).",
+  "Allied landing in Sicily 10 July 1943 (Operation Husky)."
+ ]
+}
