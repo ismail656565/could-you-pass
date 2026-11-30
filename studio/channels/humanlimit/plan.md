@@ -3,6 +3,13 @@ Data (median ~180): Space taller 1,802 (48 % stayed), Death zone 793, New skelet
 Verdict: "your body" + extreme environment + threat = 3 of 3 above median (taller, death zone, skeleton). Reassuring/third-person titles stay banned.
 Competitors: Morbidly Curious z11KybjFy_c "This Fish Becomes Part of His Mate's Body" (428×, 5.5M), qOYNrwIcRpA (98×), S6jnIYRWIUE "This Bug Becomes A Fish's Tongue" (72×) – thumbnail checked: one grotesque subject huge on dark, no text = "[Thing] Becomes [Body Part]" absorption/transformation; Fizzyfern C2JMHNKs4T4 (33.5×) process build-up.
 
+## VISUAL RULES (owner decision 30.11.: "more motion") – apply to EVERY new episode
+- `punch=0.08` in EPISODE (engine: camera zooms in/out on every new narration line) – always
+- A NEW image every 2–3 s: every line gets its own plate stage or a camera move to a new close-up; frame 0.4 s and frame 5 s must look clearly different.
+- The main subject fills at least HALF of the frame, close-up, bright and high-contrast. No dark silhouettes/blobs, no muddy backgrounds, no collages with many small items.
+- Max ONE text element besides the captions in the first 3 s (either the hook card OR a stamp, never both); keep cards away from the caption zone.
+- Check: render stills at 0.4 and 5 s before committing and Read them.
+
 ## Rules
 - NEW 30.11. (owner-supplied competitor video Morbidly Curious z11KybjFy_c, 5.5M, watched): 41 s, NO intro, sentence 1 = the action itself ("A tiny male anglerfish bites into a giant female and never lets go."), then 6–7 sentences, EACH one a new, worse stage ("Then…", "…until there is no seam left", "so he never eats again"), each stage = a new close-up visual of the inside of the body (cut-away, glowing blood vessels on dark navy), word captions with yellow accent word, final line = a shocking number ("carrying eight of them"). No names, no dates, no "scientists say" until the description. → PROCESS FORMAT for our body topics: 30–40 s allowed (exception to the 20–30 s rule), one stage per sentence, a plate stage change on every line.
 - Exploit: "your body" + space/extreme environment, title "[Extreme] Does X. [Worse consequence]. [emoji] #shorts" or "Your [Part] Becomes [Surprising Thing]". The second sentence must ESCALATE (loss, pain, permanent) – never reassure ("changes back", "it's fine").

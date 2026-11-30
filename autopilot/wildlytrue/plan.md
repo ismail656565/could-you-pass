@@ -7,6 +7,10 @@ Retention: every curve loses most at 4.5–6.7 s = beat 2.
 Status 29.11.: production RESUMED (owner), pistol shrimp rendered; queue still holds crows-faces, gameboy-bomb, pac-man-name → publish gameboy-bomb + pac-man-name first (gaming = proven), then the 3 planned episodes below; crows-faces after them. No new upload since 24.11. → data unchanged. Status 28.11.: still PAUSED (no new uploads, data unchanged). Competitors 28.11.: E. FRANK j7MMYEKv9g4 (16.6×, 5.2M) / 3CRpIIT5Uvs (13.9×) / fSIlQncWQ2k (10×) – "5 Animals That…" list remains the strongest pattern; Facts Retold XBBiHeEjOXk "Why Your Favorite Products Keep Shrinking" (6.7×) = everyday "Why…" explainer (possible later pop-culture test). Status 27.11.: still PAUSED, no new uploads; plan unchanged and ready. New competitor signal: The Wildest Dose dP0-jKtFhzY "What is THAT?!" (19.9×, 1.27M) and E. FRANK fSIlQncWQ2k "5 Animals That Actually Hunt Humans" (9.8×) – thumbnail checked: real animal face (shoebill) huge, centred, one-word label ("HUMAN") → hero visual with one-word label from frame 0.
 Competitors: E. FRANK iykYjcSycNg "5 Extinct Animals Scientists Are Bringing Back 😨" (28×, 8.6M), j7MMYEKv9g4 (17×), 3CRpIIT5Uvs (14×) = LIST of 5 with one huge animal close-up per item; The Wildest Dose dP0-jKtFhzY "What is THAT?!" (18×) = one bizarre creature on plain background (thumbnail checked).
 
+## VISUAL RULES (owner decision 30.11.: "more motion")
+- Every beat a NEW visual (hero/number/compare/emojis), never the same visual twice in a row; beats ≤ 3 s in the first 6 s.
+- Hero subject huge and bright, one clear object; max one text element besides subtitles in the first 3 s.
+
 ## Rules
 - Mix: ~60 % gaming / pop-culture history (proven), ~40 % animal LISTS "5 Animals That…" (new, competitor-proven) – single animal stories only if the claim is extreme.
 - Beat 1 (< 2.5 s): the surprising result / list promise ("Number five breathes through its butt."), hookText ≤ 4 words, all caps.

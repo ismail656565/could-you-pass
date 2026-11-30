@@ -12,6 +12,7 @@ Cues (when something happens) are written relative to the narration:
   'L2:digging#2' second such word       'L3@0.5'  halfway through line 3       'END'  end of the film
   any cue + '+0.3' / '-0.2'
 
+Optional punch=0.08: the camera zooms in/out by that fraction on every new narration line (motion on every sentence).
 Optional sprites (screen-space moving objects, e.g. a projectile the camera chases):
   sprites=[dict(img='bullet.png',                       # RGBA PNG in the work dir (paint it in paint())
                 path=[(cue, x, y, rot, scale), ...],    # 1080x1920 screen coords; visible from first to last cue
@@ -194,6 +195,13 @@ class Film:
                     v = [a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u, math.exp(math.log(a[3]) + (math.log(b[3]) - math.log(a[3])) * u)]
                     break
         br = 6 * math.sin(t * 0.9) + 3 * math.sin(t * 2.3 + 1)
+        p = self.E.get('punch', 0)   # optional: zoom in/out alternately on every new narration line (e.g. 0.08)
+        if p:
+            st = [ln['t0'] for ln in self.L if ln['t0'] <= t]
+            i = len(st)
+            if i:
+                z = lambda j: 1 - p if j % 2 else 1.0
+                v[2] *= z(i - 1) + (z(i) - z(i - 1)) * eo((t - st[-1]) / 0.35)
         return v[0] + br * 0.6, v[1] + br, v[2] * (1 + 0.004 * math.sin(t * 0.7))
 
     def state(self, t):

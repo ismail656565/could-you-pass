@@ -3,6 +3,13 @@ Data (cold channel, 1 sub, median ~100): Panjandrum (A) 517 = best, Habakkuk (A)
 Verdict: absurd giant object/deception (A) = the only types > 400; format B so far 163/59 (above/below median, too early). Animal weapons stay dead. Keep A 3/7 + B 4/7 until B has 3 verdicts (04.12.).
 Competitors: Forgotten Highlights e-UIvOZU1Hc "He flew Air Force One into Baghdad with no lights on Thanksgiving 2003" (17.6×) = ONE secret mission, spoken like a story, text-dense card over photo; American Veterans Center 307B3AuXUNg "He Said 'We're Going To Execute You'" (16.1×) + x_Q7mNi5-wA (12.3×) = THREAT QUOTE titles; AAF NBEf53rva18 "How an American P-47 Pilot Took Point-Blank Fire to His Back" (12.5×) = "How a [role] [survived X]" – thumbnail checked: real plane photo, white caption box "a fast German fighter" lower-third.
 
+## VISUAL RULES (owner decision 30.11.: "more motion") – apply to EVERY new episode
+- `punch=0.08` in EPISODE (engine: camera zooms in/out on every new narration line) – always
+- A NEW image every 2–3 s: every line gets its own plate stage or a camera move to a new close-up; frame 0.4 s and frame 5 s must look clearly different.
+- The main subject fills at least HALF of the frame, close-up, bright and high-contrast. No dark silhouettes/blobs, no muddy backgrounds, no collages with many small items.
+- Max ONE text element besides the captions in the first 3 s (either the hook card OR a stamp, never both); keep cards away from the caption zone.
+- Check: render stills at 0.4 and 5 s before committing and Read them.
+
 ## Rules
 - Weight (29.11.): format B "One Soldier, One Decision" 4 of 7 per week, format A 3 of 7 per week – A only for ABSURD GIANT OBJECTS/DECEPTIONS (no animal weapons).
   B) Title "The [Role] Who [Unbelievable Act] #shorts" or a verified short quote ("'Don't Shoot. Let Them Go.'"). First frame = painted figure (back view/silhouette, no real likeness) in a big landscape with the threat visible behind him + white lower-third card with 2–4 words (AAF look, own art).

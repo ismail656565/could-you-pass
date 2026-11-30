@@ -3,6 +3,13 @@ Data: news shorts 8–76 views (Senegal 76, SpaceX 60, Huawei 53, Tidal 45, Nvid
 Verdict ahead of 02.12.: 10 news shorts all < 10 % of the Troy short. Pattern b (number contrast) still best (SpaceX 60). Huawei long 3 < 30 → LONGS PAUSED NOW (rule from 28.11.; the 30.11. Nvidia long broke the "no new longs" rule).
 Competitors: Rap Underworld NxtE25hhgu0 "T.I. Tried To Warn Yella Beezy. He Didn't Listen..." (49.5×) = warning/consequence narrative around one person; ColdFusion PptRrzYY61w "The NVIDIA Scandal Goes Deeper than You Think" (3.4×, 2.9M); Matt Cullen O6c_UFv_428 "…Rabbit Hole Is So Much Darker Than Anyone Realized…" (3.8×). All winners are LONG deep-dives from big channels – news shorts on a 1-sub channel get no browse traffic.
 
+## VISUAL RULES (owner decision 30.11.: "more motion") – apply to EVERY new episode
+- `punch=0.08` in EPISODE (engine: camera zooms in/out on every new narration line) – always
+- A NEW image every 2–3 s: every line gets its own plate stage or a camera move to a new close-up; frame 0.4 s and frame 5 s must look clearly different.
+- The main subject fills at least HALF of the frame, close-up, bright and high-contrast. No dark silhouettes/blobs, no muddy backgrounds, no collages with many small items.
+- Max ONE text element besides the captions in the first 3 s (either the hook card OR a stamp, never both); keep cards away from the caption zone.
+- Check: render stills at 0.4 and 5 s before committing and Read them.
+
 ## Rules
 - Topic filter (in this order): 1) affects the viewer's apps/money/devices/AI/internet (streaming, phones, social apps, games, prices, AI tools); 2) a big tech/space story with a twist; 3) a court case against a big company. SKIP: B2B mergers, sports rulings, stock moves. ≥ 2 reliable outlets, < 72 h old.
 - Titles: curiosity + consequence, ≤ 60 chars, one concrete brand. Rotate the 3 patterns so we learn which wins: (a) "[Brand] Just Did Something Nobody Expected…", (b) number contrast "[Big number]. [Small reality]." (SpaceX style), (c) question "Why Is [Brand] Suddenly [Doing X]?". Log the pattern letter in the episode description notes.

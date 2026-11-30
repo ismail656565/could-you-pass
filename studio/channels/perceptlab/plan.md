@@ -3,6 +3,13 @@ Data (median ~500 over the last 10): Stare flag 1,396 (57.9 % stayed), Spin sphe
 Verdict: viewer-does-a-test with MOTION or a 20-s stare = only types above 1,000. Knowledge "Why…" titles dead (tickle 32).
 Competitors: Dramatic_science XcS6A7RT55A / e5Kuif7KFeM / KP_1flZscMg / ksc28Vj9e94 (3.4–3.7×, 340–380k each) = the SAME "Can you reverse the spin…?" question with a new object every time → series repetition is what wins, keep Spin Test weekly. GoodBoyDaily "Can You Spot What's Wrong In This Recreated Photo?" (3.7×) = spot-the-difference question → later experiment.
 
+## VISUAL RULES (owner decision 30.11.: "more motion") – apply to EVERY new episode
+- `punch=0.08` in EPISODE (engine: camera zooms in/out on every new narration line) – EXCEPT op-art/spin/stare plates (the camera must stay still there; use punch only on explanation lines via a normal camera move)
+- A NEW image every 2–3 s: every line gets its own plate stage or a camera move to a new close-up; frame 0.4 s and frame 5 s must look clearly different.
+- The main subject fills at least HALF of the frame, close-up, bright and high-contrast. No dark silhouettes/blobs, no muddy backgrounds, no collages with many small items.
+- Max ONE text element besides the captions in the first 3 s (either the hook card OR a stamp, never both); keep cards away from the caption zone.
+- Check: render stills at 0.4 and 5 s before committing and Read them.
+
 ## Rules
 - Every short is a TEST the viewer does: line 1 = instruction or question to "you". Never open with a fact or a name.
 - Something MOVES from frame 0 (rotation, pulsing rings, zoom). Static comparisons are BANNED.

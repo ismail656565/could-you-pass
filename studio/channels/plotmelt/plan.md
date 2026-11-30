@@ -3,6 +3,13 @@ Data (median ~1,115): Couch 1,355, Vacuum 1,266, Cat keys 1,238, Dog wall 1,119 
 Verdict: "[pet/object] does X every night/day. Then…" = 5 of 5 near median → stays the core (≈70 %). Uncanny discovery (old photo 1,112) = second proven type. "When…" meme 623 + riddle 722 = below median.
 Competitors: Zealot 6aqjmI9Mit8 "When the game gives you a super OP NPC…" (3.4×, 864k), kMTl5i3RjOM (3.3×) – still only "When…" game memes; our own "When…" test is at 623 → no more until it hits 1,000.
 
+## VISUAL RULES (owner decision 30.11.: "more motion") – apply to EVERY new episode
+- `punch=0.08` in EPISODE (engine: camera zooms in/out on every new narration line) – always
+- A NEW image every 2–3 s: every line gets its own plate stage or a camera move to a new close-up; frame 0.4 s and frame 5 s must look clearly different.
+- The main subject fills at least HALF of the frame, close-up, bright and high-contrast. No dark silhouettes/blobs, no muddy backgrounds, no collages with many small items.
+- Max ONE text element besides the captions in the first 3 s (either the hook card OR a stamp, never both); keep cards away from the caption zone.
+- Check: render stills at 0.4 and 5 s before committing and Read them.
+
 ## Rules
 - Exploit format (≈70 %): tiny original story, 20–30 s, max ~75 words, one location, one main character (or "I"), a pet or household object doing a strange thing REPEATEDLY in line 1, stranger detail in line 2, cosy-weird twist in the final 5 s, last frame loops to the first. Title: two short sentences, setup + unease (≤ 60 chars), "He…" or "My…".
 - Experiment "When…" meme caption (≈30 %): cards=[dict(at=0, until='END', text='When the dragon\nhas one weakness', font='AlfaSlabOne-400', size=78, paper=(255,255,255), ink=(20,20,20), tape=False, x=540, y=230, rot=0)]; keep the top ~22 % of every plate empty; 15–25 s, gag escalates 3×, punchline stamp.
