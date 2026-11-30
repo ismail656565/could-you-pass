@@ -25,5 +25,7 @@ Competitors: Zealot 6aqjmI9Mit8 "When the game gives you a super OP NPC…" (3.4
 - Running: time-loop/riddle (004 pizza 497) – verdict 7 days after publish; stop a type after 3 below ~1,000.
 - 2 shorts/day since 27.11. – check 04.12. that per-video views don't halve.
 
+- Stored idea (owner-supplied Zealot-style video -ElbjPdIzL8 watched 30.11.: game footage with text LABELS on characters/objects, "When…" situation, 18 s): only usable with OUR OWN characters (labels like "ME", "MY BANK ACCOUNT", "MONDAY"), never game footage/known characters. Test only after a "When…" short reaches 1,000.
+
 ## Do not
 - No horror/gore, no romance drama, no real brands/games/known characters, no copied plots or Zealot gags (nuked hero, NPC beats boss, OP NPC helper, pet power-ups), no captions over painted text, no riddle-only titles without a repeated strange behaviour.
