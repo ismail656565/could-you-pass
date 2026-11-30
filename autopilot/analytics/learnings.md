@@ -1057,3 +1057,8 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - Pro Runde: path = 5 Wegpunkte (0–1) des Lichtkegels, radius (Anteil Breite, 0,08–0,1), guesses mit correct true/false, letzte Runde "open": true (keine Auflösung, „COMMENT YOUR ANSWER!“).
 - Schwierigkeit: KEINE Top-20-Flaggen (Test mit Brasilien/Kanada/Korea war zu leicht). Folge 1 = Kenya / Uruguay / Bosnia, offen: Saint Lucia (Auflösung in Folge 2 nennen!). Lichtkegel nie direkt aufs Hauptsymbol stoppen; sweep 2,9 s.
 - **Fr 4.12. 18:00 Flashlight #1 in der Queue** → der Manager plant für 4.12. nur 12:00 / 15:00 / 21:00 dazu. Erfolg: ≥ 1.500 Views n. 3 T, Kommentare > Flaggen-Short-Median, Ø angesehen ≥ 70 % (Video 49 s).
+
+## 2026-11-30 – STRATEGIE (Besitzer: „Du bist der Manager. Benutze Themen, die schon funktionieren. Frag mich nicht immer – ich gebe dir Videoideen und du bewertest, ob sie gut sind.“) – GILT AB SOFORT
+- Besitzer-Videos/Ideen: Manager bewertet sie selbst (gut/schlecht + warum), entscheidet und plant ein – **keine Rückfragen, keine „Soll ich …?“-Fragen** mehr.
+- Bewährte virale Themen nachbauen (Muster, nie Inhalte kopieren). Grenze bleibt nur dort, wo YouTube Reichweite/Werbung kappt: keine aktuellen Kriege/Parteipolitik, keine NS-Symbole, keine Gewaltverherrlichung. Stattdessen die harmlose, lustige Variante desselben Musters.
+- Erste Anwendung: Countryball-Kriegs-Meme „THEY WOKE UP (GERMANY)“ (≈ 300k Likes) → Serie **„Weirdest Wars in History“** (Countryballs, Sprechblasen, Karte färbt sich um, Quiz-Wende „Who won?“): Great Emu War, Whisky War (Hans Island), Pig War 1859.
