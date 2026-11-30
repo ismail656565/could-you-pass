@@ -48,3 +48,12 @@ Owner: "die alten Geschichten interessieren keinen" → Myth Dug Up Shorts AND l
 - mythdugup: news shorts 12–60; verdict 02.12. unchanged; pattern b (number contrast) best so far, no new longs until verdict.
 - wildlytrue: production resumed 29.11.; no new data since 24.11.
 - Competitors: unchanged (all ≥ 3); GoodBoyDaily (perceptlab) off-niche, replacement search found nothing usable – retry next run. intel-media again thumbnails only (no frames/transcripts).
+
+## 2026-11-30 – Manager
+- plotmelt: Dog wall 0 → 1,119 (late start, no channel issue); 5 of 5 "[pet/object] does X every night. Then…" near median ~1,115 → core stays; uncanny discovery #2 (diary) + mailbox planned. Printer 90 day 1.
+- perceptlab: Spin 1,245, stare flag 1,396; 007/008 too young. Next: Stare #3 (conditional), Spin Test #3 (Necker cube, LEVEL 3), new experiment "find the impossible object" (GoodBoyDaily spot-what's-wrong pattern).
+- hiddenfrontlines: Panjandrum 517, Habakkuk 420 (A) vs piper 163, Wojtek 59 (B, young). A sub-type "deception" added (Mincemeat); B = Garbo 27 fake agents.
+- humanlimit: taller 1,802, death zone 793, skeleton 493 → "your body + threat" confirmed; next space muscles (−20 % in 11 days), stomach acid self-digestion test.
+- mythdugup: 10 news shorts 8–76, 3 news longs 0–3 → longs paused now; owner verdict 02.12. (news pivot clearly under Troy 913).
+- wildlytrue: shrimp (first motion look) 47 day 1; queue unchanged; "What is THIS?" mystery-creature experiment queued after list verdict (Wildest Dose 23×).
+- Competitors: lists unchanged; perceptlab replacement search (2 queries) found nothing usable. intel-media still thumbnails only. No engine/slot changes. All longs uploaded with thumb true.

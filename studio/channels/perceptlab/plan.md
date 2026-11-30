@@ -1,9 +1,7 @@
-# Plan 2026-11-29
-
-UPDATE 29.11.: Spin "Which Way Is It Spinning? Now Flip It With Your Mind" 1,236 after ~1 day = 2nd-best start ever → SPIN SERIES CONFIRMED (009-spin-2 is ON). Blind spot 459 after 2 days (below median). Tickle 006 still 0 views after 25 h (dead start – no distribution; "Why…" knowledge titles without an on-screen test = stop). 007 afterimage photo live 29.11.
-Previous data (median ~1,000): afterimage flag "Stare at This Flag for 20 Seconds…" 1,397 (57.9 % stayed) = best. Blind spot "Close Your Left Eye…" 308 after 1 day (instruction-to-you works, but weaker than stare). Ebbinghaus "Brain Test #1" 87 (static = flop, confirmed). Spin sphere (005) + tickle (006) not live long enough.
-Cause: winners = the viewer DOES something for 20 s and gets a personal payoff on their own screen. Blind spot payoff is smaller (needs closing an eye + distance) → slower start.
-Competitors: Dramatic_science 3j_BH1oT_SE "Can you reverse the spin…" (13.1×, 1.3M) + XcS6A7RT55A/e5Kuif7KFeM/KP_1flZscMg/h70E13OSrnA (3.3–3.7×) = SAME question as a series with a new object each time and "LEVEL – INTERMEDIATE" difficulty tag; MindWarp ZP4wjmfjSw0/b5lFmST1gUE (3.9–4.1×) = full-screen black/white op-art rings + red centre dot (thumbnail checked).
+# Plan 2026-11-30
+Data (median ~500 over the last 10): Stare flag 1,396 (57.9 % stayed), Spin sphere 1,245 (2 days), Blind spot 493, Ebbinghaus 87, Tickle 32. Afterimage photo (007) 16 + pulse rings (008) 0 = < 24 h, no verdict yet.
+Verdict: viewer-does-a-test with MOTION or a 20-s stare = only types above 1,000. Knowledge "Why…" titles dead (tickle 32).
+Competitors: Dramatic_science XcS6A7RT55A / e5Kuif7KFeM / KP_1flZscMg / ksc28Vj9e94 (3.4–3.7×, 340–380k each) = the SAME "Can you reverse the spin…?" question with a new object every time → series repetition is what wins, keep Spin Test weekly. GoodBoyDaily "Can You Spot What's Wrong In This Recreated Photo?" (3.7×) = spot-the-difference question → later experiment.
 
 ## Rules
 - Every short is a TEST the viewer does: line 1 = instruction or question to "you". Never open with a fact or a name.
@@ -15,12 +13,13 @@ Competitors: Dramatic_science 3j_BH1oT_SE "Can you reverse the spin…" (13.1×,
 - ANIMATION TRICK (engine supports it): 16–24 stages of one plate cycled with a long `show` list, e.g. show=[(i/12, i % 24) for i in range(12*30)] → 12 fps loop. Camera static. N ≤ 24.
 - Fact (illusion name + year) only in the last 1–2 lines; all facts verified.
 
-## Next 3 episodes (007-afterimage-photo already written)
-1. 008-pulse-rings – EXPERIMENT (MindWarp pattern, own design): "Stare at the Red Dot. The Rings Will Start to Breathe 🌀 #shorts". Hook: "Stare at the red dot. Only the dot." L2: "Ten seconds. Now the rings start moving – but nothing moves." Visual: 24 stages of concentric black/white rings with a tiny phase shift (pulsing), then from ~10 s a STILL plate – viewers still see motion (motion aftereffect). Reveal: "That last picture was a still image." Explain: "Your motion cells got tired and now fire the other way." Last: "Scroll back. Watch it again." Card frame 0: "STARE TEST #3". (written: 008-pulse-rings)
-2. 009-spin-2 – EXPLOIT (condition met: 005 = 1,236 day 1): "Can You Make the Dots Spin the Other Way? Spin Test #2 🧠 #shorts" (ring of white dots on black, 24-stage trick, card "LEVEL 2"). Otherwise 009 = "What Did You See First? 👇 #1" (own neon vase/faces figure, 10–14 s, 4 lines, last line "Comment what you saw first."). (written: 009-spin-2)
-3. 010-afterimage-3 – EXPLOIT (Stare Test, if 007 ≥ 700 after 2 days; else swap with 009 alternative): "Stare at This Lightbulb for 20 Seconds, Then Look at the Wall 💡 #shorts". Hook: "Stare at the red dot in the bulb. Don't blink." L2: "Twenty seconds. The brighter it burns, the stronger it works." Plate A = bright yellow-white glowing bulb on black (cycled 4-stage glow pulse), countdown 20→0, cut to plain white plate: "A dark bulb is floating on your screen." Explain 1 line: "Bright light tires your receptors – you see the negative." Last: "Look at a wall. It follows you."
+## Next 3 episodes (009-spin-2 written)
+1. 010-afterimage-3 – EXPLOIT Stare Test #3 ONLY if 007 ≥ 700 views by 02.12.; else replace with 010-spin-3 (see 2). "Stare at This Lightbulb for 20 Seconds, Then Look at the Wall 💡 #shorts". Hook: "Stare at the red dot in the bulb. Don't blink." L2: "Twenty seconds. The brighter it burns, the stronger it works." Plate A = glowing bulb (4-stage glow pulse), countdown 20→0, cut to white plate: "A dark bulb is floating on your screen." Explain 1 line. Last: "Look at a wall. It follows you." Card "STARE TEST #3".
+2. 011-spin-3 – EXPLOIT (Dramatic_science series pattern, own object): "Can You Flip This Cube With Your Mind? Spin Test #3 🧠 #shorts". Visual: white wireframe cube (Necker cube) rotating, 24 stages, black background, card "LEVEL 3 – HARD". Hook: "Watch the cube. Now make it spin the other way." L2: "Don't blink. Just decide it." Reveal: "Both directions are in the picture – your brain picks one." Last: "Now flip it back."
+3. 012-spot-wrong – EXPERIMENT (GoodBoyDaily 3ni59xYRkHs pattern, own art): "One Thing in This Room Is Impossible. Find It in 10 Seconds 👀 #shorts". Plate: simple drawn room on black with one impossible object (Penrose-style triangle shelf); countdown 10→0, then highlight circle on it + "Impossible triangle – it can't exist in 3D." 12–18 s, last line "Comment your time." Motion from frame 0 = slow zoom-in on the plate.
 
 ## Experiments
+- 30.11.: 007 + 008 too young for a verdict (judge 02.12.). New: spot-the-impossible test (012).
 - EXPLOIT: Stare Test (afterimage) – #2 = 007, #3 = 010 if 007 holds.
 - EXPLOIT: Spin Test (005 = 1,236 day 1) → #2 = 009, #3 = 011 (new object each time: a dancer-like silhouette is BANNED (copyright-free own shapes only) – use a rotating ring of dots / a spinning wireframe cube / a turning windmill silhouette, card "LEVEL 3").
 - STOPPED 29.11.: "Why can't you…" knowledge titles (006 tickle 0 views after 25 h).

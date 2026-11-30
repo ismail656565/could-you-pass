@@ -1,4 +1,6 @@
-# Plan 2026-11-29
+# Plan 2026-11-30
+
+Status 30.11.: first motion-look upload "This Shrimp's Snap Is Almost as Hot as the Sun" 47 after 1 day (median ~890) → single-animal motion story weak start; verdict 02.12. Queue order stays: gameboy-bomb + pac-man-name (gaming = proven) → 5-butt-breathers (list test) → nintendo-cards → moscow-subway-dogs. Competitors 30.11.: E. FRANK j7MMYEKv9g4 (26×, 5.2M) / 3CRpIIT5Uvs (22×) / fSIlQncWQ2k (16×) – list-of-5 still the strongest; The Wildest Dose dP0-jKtFhzY "What is THAT?!" (23×) – thumbnail checked: bizarre creature huge, plain background, no text → NEW experiment after the list verdict: "What Is THIS? 👀 #shorts" mystery-creature reveal (hero visual from frame 0, name revealed at ~8 s; e.g. a real, verified creature like the sea pig or the glass frog).
 
 Data (median ~890): gaming history still best (tetris 1,932, nintendosony 1,774, gameboy 1,642). Greenland shark 388 (43 % stayed), space animals 175 – single-animal stories below median. Production PAUSED (owner reviewing the new motion look) – plan stays ready.
 Retention: every curve loses most at 4.5–6.7 s = beat 2.

@@ -1,9 +1,7 @@
-# Plan 2026-11-29
-
-UPDATE 29.11.: Old photo "He Found His Face in a 100-Year-Old Photo." 1,039 after 1 day (on track to median) → uncanny-discovery titles work. "When the Dragon Has One Weird Weakness" 497 after ~1 day (= weak like pizza; meme caption < 600 → 011 switches to the exploit fallback). Dog wall 007 still 0 views after 25 h (no distribution at all – keep the format, watch it; if 008 printer also stays at 0 after 24 h, it is a channel-level issue, not the format).
-Previous data (median ~1,240): Couch 1,351, Robot vacuum (first-person) 1,261, Cat keys 1,241 = 3 hits; 3 AM pizza (time-loop twist) 497 after 1 day = weakest start. Old photo, dragon "When…", dog wall: not live long enough (0 at 13:30 UTC).
-Cause: pizza title "He Ordered Pizza at 3 AM. He Delivered It." is a riddle without a strange REPEATED behaviour of a pet/object → less instant curiosity. Proven = pet/household object + odd repeated behaviour + "Then I/he found…".
-Competitors: Zealot kMTl5i3RjOM (3.4×, 810k) "When the game's hero gets nuked from orbit", b4UqwfGEZdg (3.0×, 706k) – white top caption band, bold black "When…" text, flat bright cartoon (thumbnail checked). Our test = 006-dragon-weakness (live 28.11.). @CasvandePol removed (no data).
+# Plan 2026-11-30
+Data (median ~1,115): Couch 1,355, Vacuum 1,266, Cat keys 1,238, Dog wall 1,119 (was 0 after 25 h → late start, NOT a channel issue), Old photo 1,112, Pizza 722, Dragon "When…" 623, Printer 90 (day 1), Parrot just live.
+Verdict: "[pet/object] does X every night/day. Then…" = 5 of 5 near median → stays the core (≈70 %). Uncanny discovery (old photo 1,112) = second proven type. "When…" meme 623 + riddle 722 = below median.
+Competitors: Zealot 6aqjmI9Mit8 "When the game gives you a super OP NPC…" (3.4×, 864k), kMTl5i3RjOM (3.3×) – still only "When…" game memes; our own "When…" test is at 623 → no more until it hits 1,000.
 
 ## Rules
 - Exploit format (≈70 %): tiny original story, 20–30 s, max ~75 words, one location, one main character (or "I"), a pet or household object doing a strange thing REPEATEDLY in line 1, stranger detail in line 2, cosy-weird twist in the final 5 s, last frame loops to the first. Title: two short sentences, setup + unease (≤ 60 chars), "He…" or "My…".
@@ -13,13 +11,14 @@ Competitors: Zealot kMTl5i3RjOM (3.4×, 810k) "When the game's hero gets nuked f
 - Style: inked cartoon, bold outlines, 2–3 colours per scene, big expressions. Stories original; no known characters/brands/games.
 - Long thumbs: meta.json "thumb" 2–4 huge words ≠ title ("IT WAS ALIVE"), shot = face + object close-up.
 
-## Next 4 episodes (2/day; 008-printer-notes already written)
-1. 009-cheap-plumber – "He Hired the Cheapest Plumber in Town. Big Mistake. #shorts". Hook: "The plumber cost five dollars. He brought a spoon." L2: "Then he said: 'Stand back.'" Escalation: water everywhere → fish in the kitchen; twist: leak fixed – the house is now an aquarium. Loop: plumber knocking again. EXPLOIT-adjacent (vidIQ "fix the leak" 1.7M pattern, own story). (written: 009-cheap-plumber)
-2. 010-parrot-doorbell – EXPLOIT first-person: "My Parrot Says One Name Every Night. Nobody Here Has It. #shorts". Hook: "Every night at nine, my parrot says 'Hello, Margaret.'" L2: "Nobody here is called Margaret. Nobody ever was." Then: I check the old house papers – Margaret was the parrot's first owner… and she's coming to visit tomorrow (sweet twist: old lady at the door, parrot goes wild with joy). Loop: "Hello, Margaret." (written: 010-parrot-doorbell)
-3. 011-toaster-message – EXPLOIT (replaces "When…" #2, dragon 497): "My Toaster Burns One Word Into My Toast. Every Morning. #shorts". Hook: "Every morning, my toaster burns one word into my bread." L2: "Monday: 'HELLO.' Tuesday: 'BEHIND.'" Then: I turn around – a tiny, shy kitchen spirit living behind the bread box who just wanted to say good morning; twist: next morning the toast says "THANKS". Loop: toast pops up with "HELLO". Cosy, no horror.
-4. 012-roomba-cat – do NOT repeat vacuum. Instead EXPLOIT: "My Cat Sits in Front of the Fridge at 3 AM. Every Night. #shorts". Hook: "Every night at 3 AM, my cat sits in front of the fridge." L2: "She isn't hungry. She's waiting for someone." Twist: tiny light inside the fridge turns on by itself – a little snowman living in the freezer comes out to play cards with her. Cosy.
+## Next 4 episodes (2/day; 009-cheap-plumber written, 010-parrot live)
+1. 011-toaster-message – EXPLOIT: "My Toaster Burns One Word Into My Toast. Every Morning. #shorts". Hook: "Every morning, my toaster burns one word into my bread." L2: "Monday: 'HELLO.' Tuesday: 'BEHIND.'" Twist: a tiny shy kitchen spirit behind the bread box; next morning the toast says "THANKS". Loop to the toaster popping.
+2. 012-cat-fridge – EXPLOIT: "My Cat Sits in Front of the Fridge at 3 AM. Every Night. #shorts". Hook: "Every night at 3 AM, my cat sits in front of the fridge." L2: "She isn't hungry. She's waiting for someone." Twist: the fridge light turns on by itself – a little snowman from the freezer comes out to play cards with her.
+3. 013-old-diary – EXPLOIT #2 uncanny discovery (old photo 1,112): "She Found Her Own Handwriting in a 1920s Diary. #shorts". Hook: "The diary was a hundred years old. The handwriting was mine." L2: "Same loops. Same crossed sevens. Same spelling mistake." Twist: great-grandmother's diary – last page: "To the girl who writes like me: hello." First frame: diary page close-up + card "MY HANDWRITING?".
+4. 014-mailbox-letters – EXPLOIT: "My Mailbox Gets a Letter Every Day. No Stamp. No Sender. #shorts". Hook: "Every day, one letter in my mailbox. No stamp." L2: "Each one says what I'll eat for dinner. It's always right." Twist: the neighbour's kid, who can see into my kitchen, is practising to be a "fortune teller"; final letter: "Tomorrow: pizza. With me?". Cosy.
 
 ## Experiments
+- 30.11.: Dog wall recovered 0 → 1,119 (late distribution is normal on this channel – judge only after 48 h). Printer 90 day 1 – verdict 02.12.
 - EXPLOIT confirmed: "[pet/thing] kept doing X. Then…" (Couch 1,351, Vacuum 1,261, Cat 1,241).
 - "When…" meme caption: 006 dragon 497 day 1 → paused (1 more only if it reaches 1,000 within 7 days).
 - Uncanny discovery ("He Found His Face in…") 005 = 1,039 day 1 → promising, 1 more in the next batch: "She Found Her Own Handwriting in a 1920s Diary. #shorts" (cosy twist: her great-grandmother had the same handwriting – and wrote a note to her).

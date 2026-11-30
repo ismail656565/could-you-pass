@@ -1,10 +1,7 @@
-# Plan 2026-11-29
-
-UPDATE 29.11.: news shorts after 1–2 days: SpaceX (pattern b) 60, Tidal 43, Nvidia 24, Chile (pattern a "…") 12 after 1 day. Huawei long 0 views after 1 day. OpenAI/Apple (pattern c) + Black Friday (b) live 29.11. Still far below the Troy baseline (913) → verdict 02.12. unchanged; until then: only stories that touch the viewer's own apps/money AND carry a big number in the title (pattern b, best so far). No new longs before the verdict.
-NEWS PIVOT TEST (owner decision 25.11.): only current news (24–72 h). Verdict 02.12. vs. Troy short (913 views) – reported to the owner.
-Data: news shorts 12–77 (Senegal 77, SpaceX 1M satellites 58 day 1, Huawei 53, Tidal 39, CrowdStrike 12). First curiosity title "Chile Just Came for Apple's App Store…" + Nvidia crypto live 28.11. News longs: Nvidia/Huang long 0 views after 2 days, Huawei long just published → longs on a 1-sub channel get no traffic yet.
-Cause: headline-style titles, topics without personal stake; SpaceX (a number contrast: "1 Million… It Has 11,000") did best of the new ones → number contrast + big consumer brand is the best signal so far.
-Competitors: ColdFusion PptRrzYY61w "The NVIDIA Scandal Goes Deeper than You Think" (3.9×, 2.9M), Logically Answered 69ShmwMC8g4 "No One Is Using AI Browsers…" (3.8×) + jnnxDa3-0Ac "How did this happen?" (2.9×) = short opinionated curiosity title with "…" or a question; Rap Underworld NxtE25hhgu0 (49×) = follow-up series on one story (thumbnail checked: red BREAKING bar + quote in white box).
+# Plan 2026-11-30
+Data: news shorts 8–76 views (Senegal 76, SpaceX 60, Huawei 53, Tidal 45, Nvidia 27, OpenAI/Apple 27, Chile 19, Black Friday 8 day 1); news longs 0–3 views (Nvidia 0, Huawei 3, Nvidia freeze 0). Troy baseline 913.
+Verdict ahead of 02.12.: 10 news shorts all < 10 % of the Troy short. Pattern b (number contrast) still best (SpaceX 60). Huawei long 3 < 30 → LONGS PAUSED NOW (rule from 28.11.; the 30.11. Nvidia long broke the "no new longs" rule).
+Competitors: Rap Underworld NxtE25hhgu0 "T.I. Tried To Warn Yella Beezy. He Didn't Listen..." (49.5×) = warning/consequence narrative around one person; ColdFusion PptRrzYY61w "The NVIDIA Scandal Goes Deeper than You Think" (3.4×, 2.9M); Matt Cullen O6c_UFv_428 "…Rabbit Hole Is So Much Darker Than Anyone Realized…" (3.8×). All winners are LONG deep-dives from big channels – news shorts on a 1-sub channel get no browse traffic.
 
 ## Rules
 - Topic filter (in this order): 1) affects the viewer's apps/money/devices/AI/internet (streaming, phones, social apps, games, prices, AI tools); 2) a big tech/space story with a twist; 3) a court case against a big company. SKIP: B2B mergers, sports rulings, stock moves. ≥ 2 reliable outlets, < 72 h old.
@@ -17,9 +14,10 @@ Competitors: ColdFusion PptRrzYY61w "The NVIDIA Scandal Goes Deeper than You Thi
 - Real people: generic figures or text only, never a likeness. "alleged"/"reportedly" for anything unproven.
 
 ## Next 3 episodes
-(news author picks fresh stories each run – < 72 h; apply the topic filter + rotate title patterns a/b/c; at least 1 of the next 3 = update of an already-covered story if there is a real development)
+(news author picks fresh stories < 72 h; topic filter + pattern b preferred (number contrast with a consumer brand); 1 of 3 may use the warning pattern "[Brand] Was Warned. It Didn't Listen…" when a real, sourced warning exists. NO new longs until the owner's verdict on 02.12.)
 
 ## Experiments
+- 30.11.: longs paused (Huawei 3 < 30). Owner verdict 02.12.: recommend going back to "legend → proof" shorts (Troy 913) OR news only with the Troy-style curiosity hook – owner decides.
 - News pivot vs. archaeology: verdict 02.12. (owner decides).
 - Title patterns a/b/c vs. headline titles (12–77): verdict after 2 shorts each.
 - Longs: if Huawei long < 30 views by 01.12., longs pause until the channel has ~100 subs.
