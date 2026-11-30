@@ -53,7 +53,15 @@
      "q": "Which is the real Sri Lanka? Left, or right?",
      "a": "Right! The lion with a sword."
     },
-    "think": 2.6
+    "think": 2.6,
+    "start": 0.0,
+    "qAudio": "audio/missing-symbol-4/q1.mp3",
+    "aAudio": "audio/missing-symbol-4/a1.mp3",
+    "thinkStart": 2.64,
+    "reveal": 5.24,
+    "moveEnd": 5.94,
+    "aStart": 5.79,
+    "end": 7.74
    },
    {
     "level": "MEDIUM",
@@ -71,7 +79,15 @@
      "q": "The real Belize?",
      "a": "Left! The real one has the leafy wreath."
     },
-    "think": 2.3
+    "think": 2.3,
+    "start": 7.74,
+    "qAudio": "audio/missing-symbol-4/q2.mp3",
+    "aAudio": "audio/missing-symbol-4/a2.mp3",
+    "thinkStart": 8.9,
+    "reveal": 11.2,
+    "moveEnd": 11.9,
+    "aStart": 11.75,
+    "end": 13.99
    },
    {
     "level": "HARD",
@@ -89,7 +105,15 @@
      "q": "The real Zambia?",
      "a": "Left! The real eagle is orange."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 13.99,
+    "qAudio": "audio/missing-symbol-4/q3.mp3",
+    "aAudio": "audio/missing-symbol-4/a3.mp3",
+    "thinkStart": 15.11,
+    "reveal": 17.11,
+    "moveEnd": 17.81,
+    "aStart": 17.66,
+    "end": 19.65
    },
    {
     "level": "LEGEND",
@@ -107,8 +131,43 @@
      "q": "Last one. The real Montenegro?",
      "a": "Right! The real eagle is gold. Got all four? Hit like, and follow!"
     },
-    "think": 1.8
+    "think": 1.8,
+    "start": 19.65,
+    "qAudio": "audio/missing-symbol-4/q4.mp3",
+    "aAudio": "audio/missing-symbol-4/a4.mp3",
+    "thinkStart": 21.49,
+    "reveal": 23.29,
+    "moveEnd": 23.99,
+    "aStart": 23.84,
+    "end": 27.89
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 27.89
+ },
+ "qa": {
+  "lufs": -18.3,
+  "truePeak": -0.1,
+  "lra": 5.9,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 84.9,
+  "hasAudio": true,
+  "durationSec": 28.0,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-11-30T12:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "Y5ZxqN6xMfw",
+  "at": "2026-11-30T06:22"
  }
 }

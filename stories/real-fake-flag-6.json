@@ -1,0 +1,129 @@
+{
+ "id": "real-fake-flag-6",
+ "type": "flagduel",
+ "title": "Real or Fake Flag? #6",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "Follow for number 7",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "SCOTLAND",
+   "a": {
+    "flag": "gb-sct",
+    "name": "Scotland"
+   },
+   "b": {
+    "flag": "fake/gb-sct",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Which is the real Scotland? Left, or right?",
+    "a": "Left! The darker blue."
+   },
+   "think": 2.6,
+   "start": 0.0,
+   "qAudio": "audio/real-fake-flag-6/q1.mp3",
+   "aAudio": "audio/real-fake-flag-6/a1.mp3",
+   "thinkStart": 2.62,
+   "reveal": 5.22,
+   "moveEnd": 5.92,
+   "aStart": 5.77,
+   "end": 7.72
+  },
+  {
+   "level": "MEDIUM",
+   "target": "KAZAKHSTAN",
+   "a": {
+    "flag": "fake/kz-mirror",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "kz",
+    "name": "Kazakhstan"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Kazakhstan?",
+    "a": "Right! The pattern hugs the pole."
+   },
+   "think": 2.3,
+   "start": 7.72,
+   "qAudio": "audio/real-fake-flag-6/q2.mp3",
+   "aAudio": "audio/real-fake-flag-6/a2.mp3",
+   "thinkStart": 9.18,
+   "reveal": 11.48,
+   "moveEnd": 12.18,
+   "aStart": 12.03,
+   "end": 13.98
+  },
+  {
+   "level": "HARD",
+   "target": "JAMAICA",
+   "a": {
+    "flag": "fake/jm",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "jm",
+    "name": "Jamaica"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Jamaica?",
+    "a": "Right! Green on top and bottom."
+   },
+   "think": 2.0,
+   "start": 13.98,
+   "qAudio": "audio/real-fake-flag-6/q3.mp3",
+   "aAudio": "audio/real-fake-flag-6/a3.mp3",
+   "thinkStart": 15.25,
+   "reveal": 17.25,
+   "moveEnd": 17.95,
+   "aStart": 17.8,
+   "end": 19.75
+  },
+  {
+   "level": "LEGEND",
+   "target": "THAILAND",
+   "a": {
+    "flag": "th",
+    "name": "Thailand"
+   },
+   "b": {
+    "flag": "fake/th",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. The real Thailand?",
+    "a": "Left! The blue band is double width. Got all four? Hit like, and follow!"
+   },
+   "think": 1.8,
+   "start": 19.75,
+   "qAudio": "audio/real-fake-flag-6/q4.mp3",
+   "aAudio": "audio/real-fake-flag-6/a4.mp3",
+   "thinkStart": 21.44,
+   "reveal": 23.24,
+   "moveEnd": 23.94,
+   "aStart": 23.79,
+   "end": 28.09
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 28.09
+}

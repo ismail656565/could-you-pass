@@ -54,7 +54,15 @@
      "q": "Which is the real Scotland? Left, or right?",
      "a": "Left! The darker blue."
     },
-    "think": 2.6
+    "think": 2.6,
+    "start": 0.0,
+    "qAudio": "audio/real-fake-flag-6/q1.mp3",
+    "aAudio": "audio/real-fake-flag-6/a1.mp3",
+    "thinkStart": 2.62,
+    "reveal": 5.22,
+    "moveEnd": 5.92,
+    "aStart": 5.77,
+    "end": 7.72
    },
    {
     "level": "MEDIUM",
@@ -72,7 +80,15 @@
      "q": "The real Kazakhstan?",
      "a": "Right! The pattern hugs the pole."
     },
-    "think": 2.3
+    "think": 2.3,
+    "start": 7.72,
+    "qAudio": "audio/real-fake-flag-6/q2.mp3",
+    "aAudio": "audio/real-fake-flag-6/a2.mp3",
+    "thinkStart": 9.18,
+    "reveal": 11.48,
+    "moveEnd": 12.18,
+    "aStart": 12.03,
+    "end": 13.98
    },
    {
     "level": "HARD",
@@ -90,7 +106,15 @@
      "q": "The real Jamaica?",
      "a": "Right! Green on top and bottom."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 13.98,
+    "qAudio": "audio/real-fake-flag-6/q3.mp3",
+    "aAudio": "audio/real-fake-flag-6/a3.mp3",
+    "thinkStart": 15.25,
+    "reveal": 17.25,
+    "moveEnd": 17.95,
+    "aStart": 17.8,
+    "end": 19.75
    },
    {
     "level": "LEGEND",
@@ -108,8 +132,43 @@
      "q": "Last one. The real Thailand?",
      "a": "Left! The blue band is double width. Got all four? Hit like, and follow!"
     },
-    "think": 1.8
+    "think": 1.8,
+    "start": 19.75,
+    "qAudio": "audio/real-fake-flag-6/q4.mp3",
+    "aAudio": "audio/real-fake-flag-6/a4.mp3",
+    "thinkStart": 21.44,
+    "reveal": 23.24,
+    "moveEnd": 23.94,
+    "aStart": 23.79,
+    "end": 28.09
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 28.09
+ },
+ "qa": {
+  "lufs": -18.0,
+  "truePeak": -0.1,
+  "lra": 5.5,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 98.5,
+  "hasAudio": true,
+  "durationSec": 28.2,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-11-30T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "r-nHrpMxHqY",
+  "at": "2026-11-30T06:23"
  }
 }

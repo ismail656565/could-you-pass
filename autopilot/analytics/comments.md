@@ -1,12 +1,15 @@
-# Zuschauer-Kommentare – Stand 2026-11-30 02:02
+# Zuschauer-Kommentare – Stand 2026-11-30 06:20
 
-Letzte 21 Tage, ohne unsere eigenen. 83 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 90 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Upside Down Flag Quiz #1: Spot the Real Canada 🙃 #shorts | 4/4 |
+| Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 3/4 |
+| Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 | Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
@@ -34,9 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 | 4/4 |
 | Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts | 4/4 |
 | Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts | 4/4 |
-| Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts | 4/4 |
-| Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shorts | 4/4 |
-| Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -45,20 +45,26 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## FRAGE (4)
 
-- 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @ElsieUrmeneta-y4r **[OFFEN]** · id `UgzXIIN202a2rprg5794AaABAg`  
+- 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @ElsieUrmeneta-y4r · id `UgzXIIN202a2rprg5794AaABAg`  
   „are you British???“
-- 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @arjenscottsedillo **[OFFEN]** · id `UgxYL0qhgTCzMGWrtWJ4AaABAg`  
+- 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @arjenscottsedillo · id `UgxYL0qhgTCzMGWrtWJ4AaABAg`  
   „Why is malta cross is bigger?“
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (41)
+## SCORE (44)
 
-- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @SemmachSemmach-v7g **[OFFEN]** · id `Ugx0bu6y0Vl2PDlymNx4AaABAg`  
+- 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar **[OFFEN]** · id `UgyxmnmlTgsSYsh7hrp4AaABAg`  
+  „Ezzz 4/4“
+- 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @gaurdsolar **[OFFEN]** · id `Ugzhd8I1eJMgoTqH21d4AaABAg`  
+  „3/4“
+- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @gaurdsolar **[OFFEN]** · id `Ugxx9rY82E9C5Gy2kGZ4AaABAg`  
   „4/4“
-- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @LezjaineOliphant **[OFFEN]** · id `UgwRJ3R4Tgt2FQ9tkhp4AaABAg`  
+- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @SemmachSemmach-v7g · id `Ugx0bu6y0Vl2PDlymNx4AaABAg`  
+  „4/4“
+- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @LezjaineOliphant · id `UgwRJ3R4Tgt2FQ9tkhp4AaABAg`  
   „4/4“
 - 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @МаринДелииванов · id `UgwYXqnNAhMHT13xERx4AaABAg`  
   „4/4“
@@ -139,13 +145,21 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-10 · This Map Is Lying To You 🌍 Which Is REALLY Bigger? · @RageG23 · id `UgwiIuNyUL_iK-DLhIp4AaABAg`  
   „3/4“
 
-## SONSTIGES (37)
+## SONSTIGES (41)
 
+- 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar **[OFFEN]** · id `UgwaVWOgKJoCe8cX_qd4AaABAg`  
+  „China next pls“
+- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p **[OFFEN]** · id `UgwUOE1HHqQumxvhGNV4AaABAg`  
+  „cat“
+- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p **[OFFEN]** · id `UgxFmBtQ_Js_K7_n7oZ4AaABAg`  
+  „USA“
+- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p **[OFFEN]** · id `UgycCxDCdD0I5rKWJ4h4AaABAg`  
+  „JAPAN“
 - 2026-11-29 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @ally-q7k9b · id `Ugz22SQSM3GsNq87-iR4AaABAg`  
   „Four out of four I even spot the USA ha ha ha“
-- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @OlgaTrubenko **[OFFEN]** · id `UgylLQbcUpsWCEsTUxJ4AaABAg.AdnspscS2hhAdnsrwTfe_Z`  
+- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @OlgaTrubenko · id `UgylLQbcUpsWCEsTUxJ4AaABAg.AdnspscS2hhAdnsrwTfe_Z`  
   „But not all of them“
-- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @OlgaTrubenko **[OFFEN]** · id `UgylLQbcUpsWCEsTUxJ4AaABAg`  
+- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @OlgaTrubenko · id `UgylLQbcUpsWCEsTUxJ4AaABAg`  
   „All of the questions are with symbols“
 - 2026-11-29 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @MarkNelson-d2f · id `Ugy2FpEYnKhg6Zbuipx4AaABAg`  
   „Like“
@@ -153,13 +167,13 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „L r r l“
 - 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @JaysonLogan-u2t · id `UgwN--Wzxh3sgjDGsw14AaABAg`  
   „1.left 2.right 3.left 4.right Easy bro❤🎉“
-- 2026-11-29 · Flag Quiz #7: Which One Is Cuba? The Last One Is B · @nadirbhuiyan5304 **[OFFEN]** · id `Ugw13Y8Bjbp1Pt2eiVt4AaABAg.AdnAssvliWhAdnHQzoW_kD`  
+- 2026-11-29 · Flag Quiz #7: Which One Is Cuba? The Last One Is B · @nadirbhuiyan5304 · id `Ugw13Y8Bjbp1Pt2eiVt4AaABAg.AdnAssvliWhAdnHQzoW_kD`  
   „Let Surprise“
 - 2026-11-29 · Flag Quiz #5: Which One Is Liberia? The Last One I · @GabrielAtkinskij **[OFFEN]** · id `UgziPR7pEWcpZhZA7U94AaABAg`  
   „Zinai kad tai yra tik vienas kitas klausimas dėl savo kaltės jausmo ir kaip“
 - 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @MassinissaHassaini-c9z · id `UgwyupwySm_jYx46H8B4AaABAg`  
   „44444444/44444444“
-- 2026-11-29 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n **[OFFEN]** · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdmruLI-ten`  
+- 2026-11-29 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdmruLI-ten`  
   „I get all ❤❤​@CouldYouPassIt“
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @kabasaloubaidy9870 · id `Ugz1Nlw79g9qlHWI56Z4AaABAg`  
   „Allllllllll“
