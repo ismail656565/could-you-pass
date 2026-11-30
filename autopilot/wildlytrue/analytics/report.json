@@ -1,72 +1,46 @@
 {
- "fetched": "2026-11-29T20:56",
+ "fetched": "2026-11-30T17:01",
  "channel": "WILDLY TRUE",
  "subscribers": "50",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 853,
-    "engagedViews": 314
+    "views": 278,
+    "engagedViews": 120
    },
    {
     "country": "ID",
     "views": 75,
     "engagedViews": 15
-   },
-   {
-    "country": "GB",
-    "views": 27,
-    "engagedViews": 12
-   },
-   {
-    "country": "NL",
-    "views": 0,
-    "engagedViews": 0
    }
   ],
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 1643,
-    "engagedViews": 578
+    "views": 820,
+    "engagedViews": 311
    },
    {
     "deviceType": "TABLET",
-    "views": 153,
-    "engagedViews": 69
+    "views": 100,
+    "engagedViews": 50
    },
    {
     "deviceType": "DESKTOP",
-    "views": 73,
-    "engagedViews": 23
+    "views": 45,
+    "engagedViews": 17
    },
    {
     "deviceType": "TV",
-    "views": 46,
-    "engagedViews": 28
+    "views": 35,
+    "engagedViews": 21
    }
   ],
   "ageGroups": [
    {
-    "ageGroup": "age25-34",
-    "viewerPercentage": 23.4
-   },
-   {
-    "ageGroup": "age35-44",
-    "viewerPercentage": 27.9
-   },
-   {
     "ageGroup": "age45-54",
-    "viewerPercentage": 25.8
-   },
-   {
-    "ageGroup": "age55-64",
-    "viewerPercentage": 12
-   },
-   {
-    "ageGroup": "age65-",
-    "viewerPercentage": 10.9
+    "viewerPercentage": 100
    }
   ]
  },
@@ -78,7 +52,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 31,
-   "publicViews": "34",
+   "publicViews": "47",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1154,7 +1128,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 30,
-   "publicViews": "392",
+   "publicViews": "393",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -5265,7 +5239,7 @@
    "comments": 0,
    "subscribersGained": 1,
    "durationSec": 33,
-   "publicViews": "1067",
+   "publicViews": "1069",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,

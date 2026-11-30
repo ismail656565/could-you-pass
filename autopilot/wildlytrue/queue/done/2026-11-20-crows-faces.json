@@ -1,0 +1,561 @@
+{
+ "id": "crows-faces",
+ "youtube": {
+  "title": "Crows Remember Your Face and Hold Grudges 🐦‍⬛ #shorts",
+  "description": "In a famous University of Washington study, crows kept scolding a 'dangerous' mask for years – even crows that were never caught learned to hate it.\n\n#crows #birds #animals #facts #wildlytrue #shorts\n\nSources:\nhttps://doi.org/10.1016/j.anbehav.2009.12.022\nhttps://www.washington.edu/news/2010/06/28/crows-remember-faces/",
+  "tags": [
+   "crows remember faces",
+   "crow facts",
+   "smart birds",
+   "animal facts",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Has a crow ever followed you? 👀 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "THEY NEVER FORGET.",
+  "sources": [
+   "https://doi.org/10.1016/j.anbehav.2009.12.022",
+   "https://www.washington.edu/news/2010/06/28/crows-remember-faces/"
+  ],
+  "beats": [
+   {
+    "text": "Scientists in Seattle put on a creepy mask, and caught a few wild crows.",
+    "visual": {
+     "type": "hero",
+     "emoji": "👹",
+     "label": "The creepy mask"
+    },
+    "start": 0.25,
+    "end": 4.9
+   },
+   {
+    "text": "The birds were tagged and released, completely unharmed.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🐦",
+      "🏷️",
+      "🕊️"
+     ],
+     "label": "Tagged & released"
+    },
+    "start": 4.9,
+    "end": 8.25
+   },
+   {
+    "text": "But the crows remembered that face.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🧠",
+     "label": "They remembered"
+    },
+    "start": 8.25,
+    "end": 10.5
+   },
+   {
+    "text": "For years, crows scolded and dive-bombed anyone wearing that mask.",
+    "impact": true,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🐦",
+      "😡",
+      "👹"
+     ],
+     "label": "Dive-bombed for years"
+    },
+    "start": 10.5,
+    "end": 14.65
+   },
+   {
+    "text": "Even crows that were never caught joined in. Young crows learned it from their parents.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🐦",
+      "🐦",
+      "🐣"
+     ],
+     "label": "Even the young ones"
+    },
+    "start": 14.65,
+    "end": 19.71
+   },
+   {
+    "text": "People in a neutral mask? Mostly ignored.",
+    "visual": {
+     "type": "hero",
+     "emoji": "😐",
+     "label": "Neutral mask? Ignored"
+    },
+    "start": 19.71,
+    "end": 22.85
+   },
+   {
+    "text": "So be nice to crows. They're keeping score.",
+    "visual": {
+     "type": "text",
+     "text": "Be nice to crows",
+     "emoji": "🐦"
+    },
+    "start": 22.85,
+    "end": 26.47
+   }
+  ],
+  "look": "motion",
+  "audio": "audio/wt-crows-faces.mp3",
+  "captions": [
+   {
+    "word": "Scientists",
+    "start": 0.25,
+    "end": 0.83
+   },
+   {
+    "word": "in",
+    "start": 0.88,
+    "end": 1.074
+   },
+   {
+    "word": "Seattle",
+    "start": 1.091,
+    "end": 1.525
+   },
+   {
+    "word": "put",
+    "start": 1.563,
+    "end": 1.805
+   },
+   {
+    "word": "on",
+    "start": 1.826,
+    "end": 2.019
+   },
+   {
+    "word": "a",
+    "start": 2.036,
+    "end": 2.181
+   },
+   {
+    "word": "creepy",
+    "start": 2.194,
+    "end": 2.58
+   },
+   {
+    "word": "mask,",
+    "start": 2.614,
+    "end": 2.904
+   },
+   {
+    "word": "and",
+    "start": 2.929,
+    "end": 3.171
+   },
+   {
+    "word": "caught",
+    "start": 3.192,
+    "end": 3.578
+   },
+   {
+    "word": "a",
+    "start": 3.612,
+    "end": 3.757
+   },
+   {
+    "word": "few",
+    "start": 3.77,
+    "end": 4.011
+   },
+   {
+    "word": "wild",
+    "start": 4.032,
+    "end": 4.322
+   },
+   {
+    "word": "crows.",
+    "start": 4.348,
+    "end": 4.686
+   },
+   {
+    "word": "The",
+    "start": 4.895,
+    "end": 5.127
+   },
+   {
+    "word": "birds",
+    "start": 5.147,
+    "end": 5.472
+   },
+   {
+    "word": "were",
+    "start": 5.5,
+    "end": 5.778
+   },
+   {
+    "word": "tagged",
+    "start": 5.802,
+    "end": 6.173
+   },
+   {
+    "word": "and",
+    "start": 6.205,
+    "end": 6.437
+   },
+   {
+    "word": "released,",
+    "start": 6.457,
+    "end": 6.921
+   },
+   {
+    "word": "completely",
+    "start": 6.961,
+    "end": 7.517
+   },
+   {
+    "word": "unharmed.",
+    "start": 7.566,
+    "end": 8.029
+   },
+   {
+    "word": "But",
+    "start": 8.25,
+    "end": 8.481
+   },
+   {
+    "word": "the",
+    "start": 8.502,
+    "end": 8.733
+   },
+   {
+    "word": "crows",
+    "start": 8.754,
+    "end": 9.078
+   },
+   {
+    "word": "remembered",
+    "start": 9.106,
+    "end": 9.663
+   },
+   {
+    "word": "that",
+    "start": 9.711,
+    "end": 9.989
+   },
+   {
+    "word": "face.",
+    "start": 10.013,
+    "end": 10.291
+   },
+   {
+    "word": "For",
+    "start": 10.496,
+    "end": 10.743
+   },
+   {
+    "word": "years,",
+    "start": 10.764,
+    "end": 11.111
+   },
+   {
+    "word": "crows",
+    "start": 11.141,
+    "end": 11.487
+   },
+   {
+    "word": "scolded",
+    "start": 11.517,
+    "end": 11.962
+   },
+   {
+    "word": "and",
+    "start": 12.001,
+    "end": 12.248
+   },
+   {
+    "word": "dive-bombed",
+    "start": 12.27,
+    "end": 12.864
+   },
+   {
+    "word": "anyone",
+    "start": 12.915,
+    "end": 13.311
+   },
+   {
+    "word": "wearing",
+    "start": 13.345,
+    "end": 13.791
+   },
+   {
+    "word": "that",
+    "start": 13.829,
+    "end": 14.126
+   },
+   {
+    "word": "mask.",
+    "start": 14.152,
+    "end": 14.449
+   },
+   {
+    "word": "Even",
+    "start": 14.654,
+    "end": 14.918
+   },
+   {
+    "word": "crows",
+    "start": 14.941,
+    "end": 15.248
+   },
+   {
+    "word": "that",
+    "start": 15.275,
+    "end": 15.538
+   },
+   {
+    "word": "were",
+    "start": 15.561,
+    "end": 15.824
+   },
+   {
+    "word": "never",
+    "start": 15.847,
+    "end": 16.154
+   },
+   {
+    "word": "caught",
+    "start": 16.181,
+    "end": 16.532
+   },
+   {
+    "word": "joined",
+    "start": 16.563,
+    "end": 16.914
+   },
+   {
+    "word": "in.",
+    "start": 16.944,
+    "end": 17.12
+   },
+   {
+    "word": "Young",
+    "start": 17.315,
+    "end": 17.606
+   },
+   {
+    "word": "crows",
+    "start": 17.631,
+    "end": 17.921
+   },
+   {
+    "word": "learned",
+    "start": 17.947,
+    "end": 18.32
+   },
+   {
+    "word": "it",
+    "start": 18.353,
+    "end": 18.519
+   },
+   {
+    "word": "from",
+    "start": 18.533,
+    "end": 18.782
+   },
+   {
+    "word": "their",
+    "start": 18.804,
+    "end": 19.094
+   },
+   {
+    "word": "parents.",
+    "start": 19.119,
+    "end": 19.493
+   },
+   {
+    "word": "People",
+    "start": 19.705,
+    "end": 20.078
+   },
+   {
+    "word": "in",
+    "start": 20.11,
+    "end": 20.296
+   },
+   {
+    "word": "a",
+    "start": 20.312,
+    "end": 20.452
+   },
+   {
+    "word": "neutral",
+    "start": 20.464,
+    "end": 20.882
+   },
+   {
+    "word": "mask?",
+    "start": 20.919,
+    "end": 21.198
+   },
+   {
+    "word": "Mostly",
+    "start": 21.402,
+    "end": 21.949
+   },
+   {
+    "word": "ignored.",
+    "start": 21.997,
+    "end": 22.613
+   },
+   {
+    "word": "So",
+    "start": 22.846,
+    "end": 23.065
+   },
+   {
+    "word": "be",
+    "start": 23.084,
+    "end": 23.303
+   },
+   {
+    "word": "nice",
+    "start": 23.322,
+    "end": 23.651
+   },
+   {
+    "word": "to",
+    "start": 23.679,
+    "end": 23.898
+   },
+   {
+    "word": "crows.",
+    "start": 23.917,
+    "end": 24.3
+   },
+   {
+    "word": "They're",
+    "start": 24.514,
+    "end": 24.906
+   },
+   {
+    "word": "keeping",
+    "start": 24.94,
+    "end": 25.382
+   },
+   {
+    "word": "score.",
+    "start": 25.42,
+    "end": 25.763
+   }
+  ],
+  "durationInSeconds": 26.47,
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 4.8,
+    "visual": {
+     "type": "hero",
+     "emoji": "👹",
+     "label": "The creepy mask"
+    }
+   },
+   {
+    "start": 4.8,
+    "end": 8.15,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🐦",
+      "🏷️",
+      "🕊️"
+     ],
+     "label": "Tagged & released"
+    }
+   },
+   {
+    "start": 8.15,
+    "end": 10.4,
+    "visual": {
+     "type": "hero",
+     "emoji": "🧠",
+     "label": "They remembered"
+    }
+   },
+   {
+    "start": 10.4,
+    "end": 14.55,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🐦",
+      "😡",
+      "👹"
+     ],
+     "label": "Dive-bombed for years"
+    }
+   },
+   {
+    "start": 14.55,
+    "end": 19.61,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🐦",
+      "🐦",
+      "🐣"
+     ],
+     "label": "Even the young ones"
+    }
+   },
+   {
+    "start": 19.61,
+    "end": 22.75,
+    "visual": {
+     "type": "hero",
+     "emoji": "😐",
+     "label": "Neutral mask? Ignored"
+    }
+   },
+   {
+    "start": 22.75,
+    "end": 26.47,
+    "visual": {
+     "type": "text",
+     "text": "Be nice to crows",
+     "emoji": "🐦"
+    }
+   }
+  ],
+  "music": "sfx/wt-pulse.wav",
+  "title": "Crows Remember Your Face and Hold Grudges 🐦‍⬛ #shorts",
+  "script": "Scientists in Seattle put on a creepy mask, and caught a few wild crows. The birds were tagged and released, completely unharmed. But the crows remembered that face. For years, crows scolded and dive-bombed anyone wearing that mask. Even crows that were never caught joined in. Young crows learned it from their parents. People in a neutral mask? Mostly ignored. So be nice to crows. They're keeping score.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "publishAt": "18:00",
+ "qa": {
+  "lufs": -23.4,
+  "truePeak": -7.2,
+  "lra": 2.8,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 45.6,
+  "hasAudio": true,
+  "durationSec": 26.6,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "playlistAdded": true,
+ "uploaded": {
+  "videoId": "sFW2yvXmadI",
+  "at": "2026-11-30T17:02"
+ }
+}
