@@ -1034,3 +1034,12 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 ## 2026-11-30 – TikTok-Test gestartet (Besitzer)
 - TikTok @couldyoupass.quiz: 2 Videos pro Tag, 8 weitere geplant (reicht bis ≈04.12.). Erste 2 Flaggen-Shorts (Who Is Liberia? 220 Views, Who Is Mexico? 205 Views), 3 Follower, 13 Likes (Screenshot 10:44).
 - **Verdict am 05.12.** (Besitzer: „nach 5 Tagen schauen“). Weiter, wenn ein Video ≥ 1.000 Views schafft oder Follower ≥ 1 pro 100 Views; sonst Uploads/Format für TikTok anpassen. Manager fragt am 05.12. im Plan nach TikTok-Zahlen (Screenshot), da kein TikTok-Zugriff im Repo.
+
+## 2026-11-30 – Konkurrenz-Analyse Globee Purple „Guess the Country Flag from the Missing Symbol (countryballs)“ – 4 Mio Views (Besitzer-Video, 59 s, Einzelbilder 1/s)
+- **Kein Quiz mit Timer, sondern eine Mini-Geschichte:** Erzähler-Figur (Erde mit Handy) „löscht“ Symbole, Countryballs streiten, wem die Flagge gehört (Mexiko→Italien, Indonesien/Monaco, Singapur ohne Mond → Malta, Indien ohne Rad, USA ohne Sterne → Liberia). Witz + Drama statt „Left or right?“.
+- **Dauerbewegung im Hintergrund** (Minecraft-Parkour-Kamerafahrt, 59 s ohne Stillstand). Flagge immer oben fix, darunter **1 riesiges Wort pro Moment** (Wort-für-Wort-Untertitel), Figur in der unteren Hälfte.
+- Radierer-Animation macht das „Symbol verschwindet“ sichtbar → Zuschauer sehen den Fake entstehen.
+- **Like/Subscribe-Einblendung in der Mitte (~22 s)**, nicht am Ende.
+- **Ende = offene Frage:** „Whose flag is this? Comment!“ (USA ohne Sterne) → Kommentar-Köder ohne Auflösung, Loop zurück zum Anfang.
+- Nutzt fremde Anime-Bilder (Pokémon, One Piece, Shin-chan) → für uns verboten (Urheberrecht/YPP). Übernehmbar: Struktur, Countryball-Idee mit eigenen Figuren, Wort-Untertitel, Bewegungs-Hintergrund, offenes Ende.
+- Folgerung (Experiment-Vorschlag E34): „Missing Symbol Story“ 45–60 s mit eigenen Countryballs, Wort-für-Wort-Text, bewegtem Hintergrund, letzter Runde ohne Auflösung („Whose flag? Comment 👇“).
