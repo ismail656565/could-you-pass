@@ -1005,3 +1005,10 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 ## 2026-11-29 18:00 – STRATEGIE (Besitzer: „Ja“ zum Teilen-Aufruf) – GILT AB SOFORT
 - Angepinnter Kommentar aller Flaggen-Shorts endet ab jetzt mit einer zweiten Zeile: **„Send this to a friend who thinks they know flags 👀“** (Guess the Language: „… know languages 👀“). Grund: Teilen ist der stärkste Hebel für den Durchbruch (MS #1: 90,9 % angesehen, 73 % stayed, aber wenig Shares). Queue 30.11.–2.12. bereits angepasst.
 - Erfolg: Shares pro 1.000 Views steigen gegenüber den Folgen bis 29.11. (Besitzer-Screenshots/Studio-KI).
+
+## 2026-11-30 – Kommentar-Analyse (Besitzer-Auftrag)
+- 83 Kommentare (21 T), 13 offen → 8 beantwortet, 5 übersprungen (2× Kauderwelsch, 1× litauischer Unsinn, 2× @WildlyTrue65 = eigener Kanal).
+- **Kernkritik Missing Symbol (@OlgaTrubenko):** „Bei allen Fragen hat die richtige Flagge ein Symbol“ → die Lösung ist immer „nimm die mit Symbol“. Bestätigt Detail-Fakes-Regel (28.11. 12:30): ab MEDIUM behält der Fake sein Symbol, nur 1 Detail falsch. Zusätzlich: EASY-Runde darf nicht mehr in jeder Folge „Symbol ganz weg“ sein – mindestens 1 Folge pro Woche ganz ohne Komplett-Entfernung.
+- @arjenscottsedillo: Malta-Kreuz wirkt größer → flag-icons sind 4:3 statt 3:2 (Malta). Kein Fehler, aber bei Flaggen mit stark abweichendem Seitenverhältnis (Schweiz 1:1, Nepal, Katar 11:28) im Kommentar mit Format-Hinweis rechnen.
+- Scores: 26 gemeldet 4/4, ≈ 4 darunter → weiterhin zu leicht (Ziel < 60 % 4/4).
+- Frage „Are you British?“ → Stimme bf_emma/bf_isabella wird als britisch wahrgenommen; ehrlich als „narrator with a British accent“ beantwortet.
