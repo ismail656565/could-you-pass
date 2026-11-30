@@ -35,3 +35,6 @@ Einen einzelnen Kanal neu verbinden: `kanaele-anmelden.bat perceptlab`.
 * **GitHub Actions:** Das Repo ist öffentlich (Stand 29.11.2026) → Standard-Linux-Runner sind kostenlos und ohne Minutenlimit (Grenzen: max. 6 h pro Job, begrenzte gleichzeitige Jobs). Achtung: Code, Auswertungen und channels/status.md sind damit für jeden sichtbar; Zugangsdaten nur als GitHub Secrets.
   Tägliche Renders für viele Kanäle passen da nicht mehr hinein. Die Render-Jobs der neuen Kanäle kommen deshalb in ein **öffentliches** Repo, dort sind sie unbegrenzt kostenlos. Die Secrets bleiben dabei privat.
 * **Qualität:** YouTube demonetarisiert massenhaft gleichförmige Inhalte. Deshalb bekommt jeder Kanal ein eigenes Format, nichts wird kopiert.
+
+## Monetarisierung absichern (Besitzer, 01.12.2026) – gilt für alle Kanäle
+Nicht als „inauthentic content“ (massenproduziert/Schablone) gelten: Abwechslung bei Formaten und Look, sichtbare eigene Leistung pro Folge (eigene Auswahl, Erklärung, Zuschauerwünsche), nur eigene/frei lizenzierte Inhalte mit Quellen, keine erfundenen Zahlen, KI-Label nur bei realistischen KI-Menschen/-Ereignissen, vor jeder YPP-Bewerbung schwache Lückenfüller-Videos aussortieren (Liste an den Besitzer). Details: autopilot/analytics/learnings.md, STRATEGIE 01.12.2026.
