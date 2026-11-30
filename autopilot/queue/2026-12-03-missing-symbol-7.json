@@ -1,0 +1,114 @@
+{
+ "id": "missing-symbol-7",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts",
+  "description": "No symbol vanished this time – every fake changed just ONE detail 🔍 Argentina, Albania, Kiribati and Grenada.\nComment your score out of 4 👇\n\nFollow – a new Missing Symbol quiz drops every day! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "argentina flag",
+   "albania flag",
+   "kiribati flag",
+   "grenada flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-7",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #7",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.3
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 8",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "ARGENTINA",
+    "think": 2.6,
+    "a": {
+     "flag": "ar",
+     "name": "Argentina"
+    },
+    "b": {
+     "flag": "fake/ar-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which is the real Argentina? Left, or right?",
+     "a": "Left! The Sun of May sits right in the middle."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "ALBANIA",
+    "think": 2.3,
+    "a": {
+     "flag": "fake/al-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "al",
+     "name": "Albania"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Albania?",
+     "a": "Right! The double-headed eagle is black."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "KIRIBATI",
+    "think": 2.0,
+    "a": {
+     "flag": "ki",
+     "name": "Kiribati"
+    },
+    "b": {
+     "flag": "fake/ki-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Kiribati?",
+     "a": "Left! The real sun has seventeen rays."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "GRENADA",
+    "think": 1.8,
+    "a": {
+     "flag": "fake/gd-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "gd",
+     "name": "Grenada"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Grenada?",
+     "a": "Right! Six stars around the border, not five. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

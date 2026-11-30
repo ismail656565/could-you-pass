@@ -58,6 +58,9 @@ export type FlagBlitzStory = {
   musicVolume?: number;
   durationInSeconds: number;
   thumbTexts?: string[];
+  // 30.11.: 'duo' = 2 große Flaggen + „?“ + kurzer Text (CTR-Test, Flag Blitz #1 hatte 1,5 % CTR mit Textwand)
+  thumbStyle?: 'collage' | 'duo';
+  thumbFlags?: string[];
 };
 
 const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
@@ -288,6 +291,22 @@ export const FlagBlitzThumb: React.FC<FlagBlitzStory & {variant?: string}> = (st
   const t = story.thumbTexts ?? ['GUESS THE **FLAG**', 'IN **3** SECONDS', 'EASY → IMPOSSIBLE'];
   const pick = story.rounds.filter((r) => r.level === 'IMPOSSIBLE' || r.level === 'HARD').slice(0, 4).map((r) => r.flag);
   const md = (s: string) => s.split(/(\*\*[^*]+\*\*)/).map((p, i) => (p.startsWith('**') ? <span key={i} style={{color: C.gold}}>{p.slice(2, -2)}</span> : <span key={i}>{p}</span>));
+  if (story.thumbStyle === 'duo') {
+    const duo = (story.thumbFlags && story.thumbFlags.length >= 2 ? story.thumbFlags : pick).slice(0, 2);
+    return (
+      <AbsoluteFill style={{background: `radial-gradient(circle at 50% 45%, ${BG[0][1]} 0%, ${BG[0][0]} 80%)`}}>
+        {duo.map((f, i) => (
+          <div key={f} style={{position: 'absolute', left: i ? 680 : 60, top: 110, width: 540, height: 405, background: C.paper, padding: 14, borderRadius: 18, transform: `rotate(${i ? 4 : -4}deg)`, boxShadow: '0 14px 0 rgba(0,0,0,0.35)'}}>
+            <Img src={staticFile(`flags/${f}.svg`)} style={{width: 512, height: 377, objectFit: 'cover', borderRadius: 6}} />
+          </div>
+        ))}
+        <div style={{position: 'absolute', left: 0, right: 0, top: 150, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 300, color: C.gold, textShadow: outline(C.ink, 10)}}>?</div>
+        <div style={{position: 'absolute', left: 0, right: 0, top: 560, textAlign: 'center'}}>
+          <span style={{display: 'inline-block', background: C.red, color: C.white, fontFamily: FONT, fontWeight: 900, fontSize: 96, padding: '6px 40px', borderRadius: 18, border: `6px solid ${C.white}`, transform: 'rotate(-2deg)'}}>{md(t[0])}</span>
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{background: `radial-gradient(circle at 70% 50%, ${BG[0][1]} 0%, ${BG[0][0]} 75%)`}}>
       {pick.map((f, i) => (

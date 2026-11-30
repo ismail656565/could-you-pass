@@ -1,0 +1,115 @@
+{
+ "id": "real-fake-flag-9",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 #shorts",
+  "description": "One flag is real, one is a sneaky fake – pick the real one before the countdown ends 🧐 New Zealand, Nigeria, Panama and Cuba.\nComment your score out of 4 👇\n\nFollow – Real or Fake Flag #10 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), fakes edited by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "fake flag",
+   "spot the fake flag",
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "new zealand flag",
+   "nigeria flag",
+   "panama flag",
+   "cuba flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-9",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #9",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 10",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "NEW ZEALAND",
+    "think": 2.6,
+    "a": {
+     "flag": "nz",
+     "name": "New Zealand"
+    },
+    "b": {
+     "flag": "fake/nz-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which is the real New Zealand? Left, or right?",
+     "a": "Left! Red stars with white borders."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "NIGERIA",
+    "think": 2.3,
+    "a": {
+     "flag": "fake/ng-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ng",
+     "name": "Nigeria"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Nigeria?",
+     "a": "Right! Green on the outside, white in the middle."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "PANAMA",
+    "think": 2.0,
+    "a": {
+     "flag": "fake/pa-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "pa",
+     "name": "Panama"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Panama?",
+     "a": "Right! Blue star on top, red star below."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "CUBA",
+    "think": 1.8,
+    "a": {
+     "flag": "cu",
+     "name": "Cuba"
+    },
+    "b": {
+     "flag": "fake/cu-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Cuba?",
+     "a": "Left! Three blue stripes, two white. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

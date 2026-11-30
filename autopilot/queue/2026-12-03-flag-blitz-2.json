@@ -1,0 +1,950 @@
+{
+ "id": "flag-blitz-2",
+ "publishAt": "14:00",
+ "format": "long",
+ "youtube": {
+  "title": "Flag Quiz: 100 Flags in 3 Seconds – Can You Get 80? 🌍",
+  "description": "Flag quiz: 100 flags, 3 seconds each – from EASY to IMPOSSIBLE 🌍 Can you get 80?\nComment your score out of 100 👇\n\nNew flag quiz every day – subscribe and turn on the bell 🔔\n\n#flagquiz #guesstheflag #geography #flags #quiz #countries\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "guess the flag in 3 seconds",
+   "100 flags quiz",
+   "flags of the world",
+   "geography quiz",
+   "country flags",
+   "flag quiz easy to impossible",
+   "quiz"
+  ],
+  "comment": "What was your score out of 100? Which flag got you? 👇\nSend this to a friend who thinks they know flags 👀",
+  "categoryId": "24"
+ },
+ "story": {
+  "id": "flag-blitz-2",
+  "type": "flagblitz",
+  "format": "long",
+  "title": "Flag Quiz: 100 Flags in 3 Seconds",
+  "hookLine": "One hundred flags. Three seconds each. From easy to impossible. Can you beat eighty? Keep score!",
+  "outroLine": "How many did you get out of 100? Comment your score, and follow for more flag quizzes!",
+  "outroHold": 5.0,
+  "timing": {
+   "think": 3.0,
+   "move": 0.4,
+   "tail": 0.25
+  },
+  "music": "sfx/game-show.wav",
+  "musicVolume": 0.06,
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "nl",
+    "name": "Netherlands",
+    "lines": {
+     "q": "Level one. Easy. Too easy?",
+     "a": "Netherlands."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "au",
+    "name": "Australia",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Australia."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "pt",
+    "name": "Portugal",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Portugal."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "gr",
+    "name": "Greece",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Greece."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "no",
+    "name": "Norway",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Norway."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "se",
+    "name": "Sweden",
+    "lines": {
+     "q": "Quick!",
+     "a": "Sweden."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "us",
+    "name": "USA",
+    "lines": {
+     "q": "What country is this?",
+     "a": "The U S A."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "ch",
+    "name": "Switzerland",
+    "lines": {
+     "q": "Which country?",
+     "a": "Switzerland."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "jm",
+    "name": "Jamaica",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Jamaica."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "za",
+    "name": "South Africa",
+    "lines": {
+     "q": "Got it?",
+     "a": "South Africa."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "in",
+    "name": "India",
+    "lines": {
+     "q": "Quick!",
+     "a": "India."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "mx",
+    "name": "Mexico",
+    "lines": {
+     "q": "Do you know this one?",
+     "a": "Mexico."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "eg",
+    "name": "Egypt",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Egypt."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "cn",
+    "name": "China",
+    "lines": {
+     "q": "Quick!",
+     "a": "China."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "it",
+    "name": "Italy",
+    "lines": {
+     "q": "Think fast!",
+     "a": "Italy."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "kr",
+    "name": "South Korea",
+    "lines": {
+     "q": "Got it?",
+     "a": "South Korea."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "de",
+    "name": "Germany",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Germany."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "es",
+    "name": "Spain",
+    "lines": {
+     "q": "Which country?",
+     "a": "Spain."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "jp",
+    "name": "Japan",
+    "lines": {
+     "q": "Think fast!",
+     "a": "Japan."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "ca",
+    "name": "Canada",
+    "lines": {
+     "q": "Got it?",
+     "a": "Canada."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "ar",
+    "name": "Argentina",
+    "lines": {
+     "q": "Quick!",
+     "a": "Argentina."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "fr",
+    "name": "France",
+    "lines": {
+     "q": "Got it?",
+     "a": "France."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "tr",
+    "name": "Turkey",
+    "lines": {
+     "q": "Got it?",
+     "a": "Turkey."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "ie",
+    "name": "Ireland",
+    "lines": {
+     "q": "Got it?",
+     "a": "Ireland."
+    }
+   },
+   {
+    "level": "EASY",
+    "flag": "gb",
+    "name": "United Kingdom",
+    "lines": {
+     "q": "Got it?",
+     "a": "United Kingdom."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "lb",
+    "name": "Lebanon",
+    "lines": {
+     "q": "Still with us? Subscribe! Level two. Medium. Which flag is this?",
+     "a": "Lebanon."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "pa",
+    "name": "Panama",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Panama."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ve",
+    "name": "Venezuela",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Venezuela."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "cr",
+    "name": "Costa Rica",
+    "lines": {
+     "q": "Think fast!",
+     "a": "Costa Rica."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "do",
+    "name": "Dominican Republic",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Dominican Republic."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "jo",
+    "name": "Jordan",
+    "lines": {
+     "q": "Got it?",
+     "a": "Jordan."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "vn",
+    "name": "Vietnam",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Vietnam."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "cz",
+    "name": "Czechia",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Czechia."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "is",
+    "name": "Iceland",
+    "lines": {
+     "q": "Which country?",
+     "a": "Iceland."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "nz",
+    "name": "New Zealand",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "New Zealand."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ae",
+    "name": "UAE",
+    "lines": {
+     "q": "Got it?",
+     "a": "The U A E."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "hu",
+    "name": "Hungary",
+    "lines": {
+     "q": "Got it?",
+     "a": "Hungary."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "pe",
+    "name": "Peru",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Peru."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "sa",
+    "name": "Saudi Arabia",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Saudi Arabia."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "dk",
+    "name": "Denmark",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Denmark."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ke",
+    "name": "Kenya",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Kenya."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "th",
+    "name": "Thailand",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Thailand."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "cl",
+    "name": "Chile",
+    "lines": {
+     "q": "Got it?",
+     "a": "Chile."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ma",
+    "name": "Morocco",
+    "lines": {
+     "q": "Which country?",
+     "a": "Morocco."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ph",
+    "name": "Philippines",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Philippines."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "id",
+    "name": "Indonesia",
+    "lines": {
+     "q": "Which country?",
+     "a": "Indonesia."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "pk",
+    "name": "Pakistan",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Pakistan."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "cu",
+    "name": "Cuba",
+    "lines": {
+     "q": "Got it?",
+     "a": "Cuba."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "hr",
+    "name": "Croatia",
+    "lines": {
+     "q": "What country is this?",
+     "a": "Croatia."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "at",
+    "name": "Austria",
+    "lines": {
+     "q": "Name this flag.",
+     "a": "Austria."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "zw",
+    "name": "Zimbabwe",
+    "lines": {
+     "q": "Level three. Hard. Think fast!",
+     "a": "Zimbabwe."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "mt",
+    "name": "Malta",
+    "lines": {
+     "q": "Got it?",
+     "a": "Malta."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "zm",
+    "name": "Zambia",
+    "lines": {
+     "q": "Name this flag.",
+     "a": "Zambia."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "rw",
+    "name": "Rwanda",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Rwanda."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "me",
+    "name": "Montenegro",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Montenegro."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "et",
+    "name": "Ethiopia",
+    "lines": {
+     "q": "Do you know this one?",
+     "a": "Ethiopia."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "rs",
+    "name": "Serbia",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Serbia."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "mm",
+    "name": "Myanmar",
+    "lines": {
+     "q": "Name this flag.",
+     "a": "Myanmar."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "bd",
+    "name": "Bangladesh",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Bangladesh."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "bo",
+    "name": "Bolivia",
+    "lines": {
+     "q": "Quick!",
+     "a": "Bolivia."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "ug",
+    "name": "Uganda",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Uganda."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "bw",
+    "name": "Botswana",
+    "lines": {
+     "q": "Think fast!",
+     "a": "Botswana."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "la",
+    "name": "Laos",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Laos."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "ne",
+    "name": "Niger",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Niger."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "cy",
+    "name": "Cyprus",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Cyprus."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "az",
+    "name": "Azerbaijan",
+    "lines": {
+     "q": "Do you know this one?",
+     "a": "Azerbaijan."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "bg",
+    "name": "Bulgaria",
+    "lines": {
+     "q": "Name this flag.",
+     "a": "Bulgaria."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "cm",
+    "name": "Cameroon",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Cameroon."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "na",
+    "name": "Namibia",
+    "lines": {
+     "q": "Got it?",
+     "a": "Namibia."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "kg",
+    "name": "Kyrgyzstan",
+    "lines": {
+     "q": "Do you know this one?",
+     "a": "Kyrgyzstan."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "kh",
+    "name": "Cambodia",
+    "lines": {
+     "q": "Got it?",
+     "a": "Cambodia."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "ml",
+    "name": "Mali",
+    "lines": {
+     "q": "Name this flag.",
+     "a": "Mali."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "td",
+    "name": "Chad",
+    "lines": {
+     "q": "Which country?",
+     "a": "Chad."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "dz",
+    "name": "Algeria",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Algeria."
+    }
+   },
+   {
+    "level": "HARD",
+    "flag": "ec",
+    "name": "Ecuador",
+    "lines": {
+     "q": "What country is this?",
+     "a": "Ecuador."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "mv",
+    "name": "Maldives",
+    "lines": {
+     "q": "Final level. Impossible! Do you know this one?",
+     "a": "Maldives."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "vu",
+    "name": "Vanuatu",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Vanuatu."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "gy",
+    "name": "Guyana",
+    "lines": {
+     "q": "Quick!",
+     "a": "Guyana."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "sm",
+    "name": "San Marino",
+    "lines": {
+     "q": "Which country?",
+     "a": "San Marino."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "gw",
+    "name": "Guinea-Bissau",
+    "lines": {
+     "q": "Name this flag.",
+     "a": "Guinea-Bissau."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "dj",
+    "name": "Djibouti",
+    "lines": {
+     "q": "Quick!",
+     "a": "Djibouti."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "bi",
+    "name": "Burundi",
+    "lines": {
+     "q": "What country is this?",
+     "a": "Burundi."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "ad",
+    "name": "Andorra",
+    "lines": {
+     "q": "Got it?",
+     "a": "Andorra."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "li",
+    "name": "Liechtenstein",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Liechtenstein."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "bz",
+    "name": "Belize",
+    "lines": {
+     "q": "Do you know this one?",
+     "a": "Belize."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "mw",
+    "name": "Malawi",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Malawi."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "sr",
+    "name": "Suriname",
+    "lines": {
+     "q": "Quick!",
+     "a": "Suriname."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "bs",
+    "name": "Bahamas",
+    "lines": {
+     "q": "Got it?",
+     "a": "Bahamas."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "sz",
+    "name": "Eswatini",
+    "lines": {
+     "q": "Look closely.",
+     "a": "Eswatini."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "bn",
+    "name": "Brunei",
+    "lines": {
+     "q": "Too easy?",
+     "a": "Brunei."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "cv",
+    "name": "Cape Verde",
+    "lines": {
+     "q": "Quick!",
+     "a": "Cape Verde."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "tt",
+    "name": "Trinidad and Tobago",
+    "lines": {
+     "q": "Got it?",
+     "a": "Trinidad and Tobago."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "ag",
+    "name": "Antigua and Barbuda",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Antigua and Barbuda."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "pg",
+    "name": "Papua New Guinea",
+    "lines": {
+     "q": "Which country?",
+     "a": "Papua New Guinea."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "fm",
+    "name": "Micronesia",
+    "lines": {
+     "q": "Which flag is this?",
+     "a": "Micronesia."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "er",
+    "name": "Eritrea",
+    "lines": {
+     "q": "Think fast!",
+     "a": "Eritrea."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "gq",
+    "name": "Equatorial Guinea",
+    "lines": {
+     "q": "Which country?",
+     "a": "Equatorial Guinea."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "mh",
+    "name": "Marshall Islands",
+    "lines": {
+     "q": "Which country?",
+     "a": "Marshall Islands."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "lc",
+    "name": "Saint Lucia",
+    "lines": {
+     "q": "What country is this?",
+     "a": "Saint Lucia."
+    }
+   },
+   {
+    "level": "IMPOSSIBLE",
+    "flag": "cf",
+    "name": "Central African Rep.",
+    "lines": {
+     "q": "Do you know this one?",
+     "a": "Central African Republic."
+    }
+   }
+  ],
+  "thumbTexts": [
+   "**3** SEC",
+   "CAN YOU GET **80**?",
+   "100 FLAGS"
+  ],
+  "thumbStyle": "duo",
+  "thumbFlags": [
+   "gy",
+   "mv"
+  ]
+ }
+}

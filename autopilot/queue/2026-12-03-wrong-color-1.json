@@ -1,0 +1,114 @@
+{
+ "id": "wrong-color-1",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts",
+  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 Ireland, South Africa, Mauritius and Seychelles.\nComment your score out of 4 👇\n\nFollow – Wrong Color Flag Quiz #2 drops soon! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), recolored versions by us. Music: original.",
+  "tags": [
+   "flag quiz",
+   "which color is wrong",
+   "flag colors quiz",
+   "guess the flag",
+   "spot the real flag",
+   "ireland flag",
+   "south africa flag",
+   "mauritius flag",
+   "seychelles flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "wrong-color-1",
+  "type": "flagduel",
+  "title": "Wrong Color Flag Quiz #1",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 2",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "IRELAND",
+    "think": 2.6,
+    "a": {
+     "flag": "fake/ie-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ie",
+     "name": "Ireland"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "One color is wrong. Which is the real Ireland?",
+     "a": "Right! Green, white, and orange."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "SOUTH AFRICA",
+    "think": 2.3,
+    "a": {
+     "flag": "za",
+     "name": "South Africa"
+    },
+    "b": {
+     "flag": "fake/za-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real South Africa?",
+     "a": "Left! The thin border is gold, not white."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "MAURITIUS",
+    "think": 2.0,
+    "a": {
+     "flag": "mu",
+     "name": "Mauritius"
+    },
+    "b": {
+     "flag": "fake/mu-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Mauritius?",
+     "a": "Left! Red, blue, yellow, and green."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "SEYCHELLES",
+    "think": 1.8,
+    "a": {
+     "flag": "fake/sc-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "sc",
+     "name": "Seychelles"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Seychelles?",
+     "a": "Right! That ray is red, not orange. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

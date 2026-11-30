@@ -1018,3 +1018,13 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - 24 h: MS #1 +5.007 (13.903) · MS #2 +4.600 (5.823, holt auf) · RoF #4 USA 2.730 n. 1,4 T · FD #6 +2.461 · Upside Down #1 1.235 n. 6 h (Labor-Start ✓-Kurs) · **FD #8 nur 4 Views n. 3 h** (Kannibalisierung durch 3 Flaggen-Shorts in 4 h? → 24-h-Wert prüfen).
 - Regel ab jetzt: an Long-Tagen (Di/Do/Sa) Labor-Short **18:00** statt 14:00 (1.12. Science-Long + Guess the Language kollidierten).
 - Konkurrenz: Math Quiz „missing letter“ 118k/110k (0:55) bestätigt „was fehlt“-Format → Which Color Is Missing? #1 am 3.12.; Quibby „TV Show by a Car“ 62,5k bei 286 Abos (195×) → „erkenne am Detail“-Long.
+
+## 2026-11-30 07:50 – Produktion (Plan 30.11. umgesetzt)
+- Technik: alle Läufe 29.11. grün, 29.11. = 4 Shorts in done (So, kein Long-Tag). Klon stand wieder auf „detached HEAD“ → `git checkout main` vor dem Pull.
+- **Guess the Language #1 → 18:00** (1.12., Long-Tag). 3.12. komplett angelegt: MS #7 12:00 · Flag Blitz #2 Long 14:00 · FD #12 16:00 · Wrong Color #1 18:00 · RoF #9 21:00 → Queue bis 3.12. voll (4 Shorts/Tag, Longs Di + Do).
+- **Abweichungen vom Plan (Duplikat-Prüfung):** Canada (Upside Down #1 = Blatt kopfüber, gleicher Fake) → MS #7 EASY **Argentina** (Sonne verschoben); Argentina ohne Sonne wäre die echte Zierflagge („bandera de ornato“) → nie als „Symbol weg“-Fake. MS #7 ist die Wochen-Folge **ohne Komplett-Entfernung** (Kritik @OlgaTrubenko). RoF #9 Plan-Länder Japan/Sweden/Switzerland schon in RoF #1/#2 → **NZ / Nigeria / Panama / Cuba**. FD #12: IE/CI, GN/ML, TD/RO waren benutzt → **TH/CR** und **TD/AD**.
+- **„Which Color Is Missing?“ → „Which Color Is Wrong?“ (Wrong Color #1):** Grau-Karte gegen Original wäre trivial (Grau = immer Fake – genau die Kritik „Lösung immer sichtbar“). Stattdessen 1 Farbe durch eine plausible falsche Farbe ersetzt (Ireland Grün→Blau, South Africa Gold→Weiß, Mauritius Gelb→Weiß, Seychelles Rot→Orange); keine ergibt eine echte Flagge. Germany nicht genommen (2.12. Upside Down Germany).
+- MS #7 outro 0,3 s (E32b). Schlussbild = Runde-1-Layout kann FlagDuel.tsx nicht → nur Outro gekürzt.
+- Flag Blitz #2: Pools in make_flagblitz.py erweitert (+42 Flaggen) → 51/100 frisch (alle HARD/IMPOSSIBLE bis auf 8). Neues Thumbnail `thumbStyle: "duo"` (FlagBlitz.tsx): 2 große Flaggen + „?“ + „3 SEC“, lokal gerendert und geprüft.
+- Flag Duel #8 n. 24 h: report.json noch vom 29.11. 19:03 (4 Views) → Prüfung im Analytics-Lauf heute; Slot-Umstellung 12/15/18/21 erst nach Datenlage.
+- Lokales Remotion-Rendern im Cloud-Container: `--browser-executable=$(node -e "console.log(require('playwright').chromium.executablePath())")`, sonst Zertifikatsfehler bei Google Fonts.
