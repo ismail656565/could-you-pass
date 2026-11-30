@@ -1,12 +1,14 @@
-# Zuschauer-Kommentare – Stand 2026-11-30 17:51
+# Zuschauer-Kommentare – Stand 2026-11-30 20:17
 
-Letzte 21 Tage, ohne unsere eigenen. 95 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 98 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
+| Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 3/4 |
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 | Upside Down Flag Quiz #1: Spot the Real Canada 🙃 #shorts | 4/4 |
@@ -35,8 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 | 3/4 |
 | Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #shorts | 4/5 |
 | Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 | 4/4 |
-| Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 | 0/4 |
-| Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,8 +54,14 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (46)
+## SCORE (49)
 
+- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @praveenkumar-se3be · id `UgzT2JbGYiTGSgHzas14AaABAg`  
+  „4/4“
+- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @kaziabraz. · id `UgyQMngwSc7A6oVY-HN4AaABAg`  
+  „3/4“
+- 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @rosecaparas9068 · id `UgzvMk-K04y0fPGC6HB4AaABAg`  
+  „I got all of them“
 - 2026-11-30 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @TuanDungNguyen-r9s · id `UgxZIdwdz5kbRzhbTE94AaABAg`  
   „4/4❤“
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @JaysonLogan-u2t · id `UgzpOJUkZtjz5lKMgAN4AaABAg`  
