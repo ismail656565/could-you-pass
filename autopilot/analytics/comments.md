@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-11-30 22:26
+# Zuschauer-Kommentare – Stand 2026-11-30 22:50
 
-Letzte 21 Tage, ohne unsere eigenen. 99 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 99 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -56,7 +56,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (50)
 
-- 2026-11-30 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @semiramyjorgealonzo **[OFFEN]** · id `UgzNnwMorKZyv2Rdxrd4AaABAg`  
+- 2026-11-30 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @semiramyjorgealonzo · id `UgzNnwMorKZyv2Rdxrd4AaABAg`  
   „2/4 bru“
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @praveenkumar-se3be · id `UgzT2JbGYiTGSgHzas14AaABAg`  
   „4/4“
