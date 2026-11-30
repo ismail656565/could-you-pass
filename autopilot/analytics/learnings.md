@@ -1051,3 +1051,9 @@ Quellen: YouTube Help "Viewed vs swiped away", Todd Sherman (Creator Insider), V
 - Zähler „FLAG 1/4 … LAST ONE!“ oben. **Letzte Flagge ohne Auflösung → „COMMENT YOUR ANSWER!“** (Kommentar-Köder + Loop).
 - Keine fremden Bilder, sauber nachbaubar: Lichtkegel = bewegte runde Maske (Remotion), Countryballs = Kreis mit Flagge + Augen (eigene Zeichnung).
 - Vorschlag E35 „Flashlight Flag Quiz“ als 14:00-Labor (neue Remotion-Komposition), 4 Flaggen, ~35–45 s, letzte offen.
+
+## 2026-11-30 19:00 – Neue Serie „Flashlight Flag Quiz“ (Besitzer: „wollen wir es testen? Flaggen sind leicht“) – Labor
+- Vorlage: src/FlashlightFlag.tsx (Komposition FlashlightFlag), Stimmen/Zeiten autopilot/flashlight_voice.py, story.type "flashlight" (autopilot.py produziert es wie flagduel). Cast = 3 Länder-Bälle mit eigenen Kokoro-Stimmen (USA am_michael, UK bm_george, Australia af_bella), Sprecher = Kanalstimme.
+- Pro Runde: path = 5 Wegpunkte (0–1) des Lichtkegels, radius (Anteil Breite, 0,08–0,1), guesses mit correct true/false, letzte Runde "open": true (keine Auflösung, „COMMENT YOUR ANSWER!“).
+- Schwierigkeit: KEINE Top-20-Flaggen (Test mit Brasilien/Kanada/Korea war zu leicht). Folge 1 = Kenya / Uruguay / Bosnia, offen: Saint Lucia (Auflösung in Folge 2 nennen!). Lichtkegel nie direkt aufs Hauptsymbol stoppen; sweep 2,9 s.
+- **Fr 4.12. 18:00 Flashlight #1 in der Queue** → der Manager plant für 4.12. nur 12:00 / 15:00 / 21:00 dazu. Erfolg: ≥ 1.500 Views n. 3 T, Kommentare > Flaggen-Short-Median, Ø angesehen ≥ 70 % (Video 49 s).
