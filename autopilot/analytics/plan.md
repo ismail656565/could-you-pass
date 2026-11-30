@@ -79,3 +79,11 @@ Vorschau 4.12. (Fr): MS #8 12:00 · Which Color Is Missing #2 14:00 (nur wenn #1
 5. MS #7: outro ≤ 0,3 s und Schlussbild = Kartenlayout wie Runde 1 (Loop). Wenn der Renderer das nicht kann: nur outro kürzen und in learnings notieren.
 6. Analytics prüfen: Flag Duel #8 n. 24 h. Wenn < 300 → TECHNIK-Notiz in learnings + ab 3.12. Slots 12:00/15:00/18:00/21:00 (Long-Tage: Long 14:00, Labor 18:00).
 7. Titel ohne erfundene Prozente; keine Halloween-/Alters-/Politik-Themen; Longs nur Di/Do/Sa.
+
+## NACHTRAG 30.11. (Besitzer „ja“) – neues Labor-Format „Hidden Country“ (E34)
+Vorbild: Konkurrenz-Short „Countries Inside Countries Inside COUNTRIES“ (World Ji Ke, 54 s, Countdown 4→1: Lesotho, Fasaneninsel, Baarle, Madha/Nahwa). Muster übernehmen, nichts kopieren (eigene Länder-Auswahl, eigene Sätze, eigener Look, keine Fasaneninsel/Baarle/Madha als Hauptfälle).
+- **Format (Quiz statt Erklärung):** „Flag Quiz: Which Country Is Hiding Inside? #1 🔎 #shorts“. Pro Runde: Satellitenkarte, großes Land als Umriss, darin ein **leuchtender Umriss mit wehender Flagge** des eingeschlossenen Landes; Frage „Which country is hiding inside Italy?“ – 2 Antwortkarten links/rechts (flagduel-Logik), Auflösung mit Namensschild + 1 Satz Fakt.
+- **Runden #1:** EASY Vatican City (in Italy) · MEDIUM Lesotho (in South Africa) · HARD San Marino (in Italy, Fakt: älteste Republik) · LEGEND Gambia (fast ganz von Senegal umschlossen – Antwortkarte Gambia vs Guinea-Bissau). Fakten vor Produktion per WebSearch prüfen.
+- **Termin:** So 6.12. 14:00 (Labor-Slot; 3.12. Wrong Color, 4.12. Flashlight stehen schon). Erfolg: ≥ 1.500 Views n. 3 T, Abos/1.000 ≥ 2,0.
+- **Technik (Produktions-Agent, bis 5.12. fertig):** (1) Länderumrisse aus **Natural Earth** (gemeinfrei, admin-0 1:10m) für it/va/sm/za/ls/sn/gm in src/data ergänzen; (2) Hintergrund **NASA Blue Marble** (gemeinfrei) in image-credits.json eintragen; (3) Flagge als Füllung in den Umriss maskieren + leichtes Wehen (SVG-Displacement oder Sinus-Verschiebung) + gelbes Glühen am Rand; (4) Kamera-Zoom vom Großland auf das kleine Land (1 Bewegung pro Sekunde – Konkurrenz hält so die Leute). Look für alle Folgen gleich lassen.
+- **TikTok-Version (für Creator Rewards, nur Videos ≥ 1 min werden bezahlt):** dieselbe Folge mit 6 Runden, 62–70 s, ohne „#shorts“, Datei zusätzlich als `<id>-tiktok.mp4` ausgeben (Besitzer lädt sie hoch).
