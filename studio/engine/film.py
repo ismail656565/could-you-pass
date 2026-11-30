@@ -11,6 +11,11 @@ Cues (when something happens) are written relative to the narration:
   'L2:digging'   start of the first word of line 2 beginning with "digging"   (prefix match, punctuation ignored)
   'L2:digging#2' second such word       'L3@0.5'  halfway through line 3       'END'  end of the film
   any cue + '+0.3' / '-0.2'
+
+Optional sprites (screen-space moving objects, e.g. a projectile the camera chases):
+  sprites=[dict(img='bullet.png',                       # RGBA PNG in the work dir (paint it in paint())
+                path=[(cue, x, y, rot, scale), ...],    # 1080x1920 screen coords; visible from first to last cue
+                trail=4, streak=(90, 230, 255))]        # optional ghost copies / glowing speed streak behind it
 """
 import importlib.util, json, math, re, subprocess, sys
 from pathlib import Path
@@ -142,6 +147,10 @@ class Film:
                       for i, c in enumerate(ep.get('cards', []))]
         self.stamps = [dict(s, t=self.cue(s['at']), img=stamp(s['text'], s.get('size', 82), tuple(s.get('color', (160, 32, 24))), i + 5))
                        for i, s in enumerate(ep.get('stamps', []))]
+        self.sprites = []
+        for s in ep.get('sprites', []):
+            pth = sorted([(self.cue(k[0]),) + tuple(k[1:]) for k in s['path']], key=lambda k: k[0])
+            self.sprites.append(dict(s, img=Image.open(self.work / s['img']).convert('RGBA'), path=pth))
         self.counter = None
         if ep.get('counter'):
             c = dict(ep['counter']); c['t0'], c['t1'], c['tout'] = self.cue(c['start']), self.cue(c['full']), self.cue(c['until'])
@@ -312,6 +321,39 @@ class Film:
                 ki = back((t - a) / 0.35); ko = 1 - sm((t - b) / 0.3) if t > b else 1
                 paste_rot(im, c['img'], X(c['x']), Y(c['y'] - 60 * (1 - min(1, ki))), c.get('rot', 0) + 6 * (1 - min(1, ki)),
                           (0.7 + 0.3 * ki) * c.get('scale', 1.0) * k_, min(1, ki) * ko)
+        for s in self.sprites:
+            P = s['path']
+            if not (P[0][0] <= t <= P[-1][0]): continue
+            def at(tt, P=P):
+                tt = min(max(tt, P[0][0]), P[-1][0])
+                for a, b in zip(P, P[1:]):
+                    if a[0] <= tt <= b[0]:
+                        u = (tt - a[0]) / max(1e-6, b[0] - a[0])
+                        return [a[i] + (b[i] - a[i]) * u for i in range(1, 5)]
+                return list(P[-1][1:5])
+            x, y, r, sc = at(t)
+            if s.get('streak'):      # glowing tail + pulse rings behind the sprite, opposite to its heading (rot)
+                ov = Image.new('RGBA', im.size, (0, 0, 0, 0)); d_ = ImageDraw.Draw(ov)
+                hx, hy = math.cos(math.radians(r)), -math.sin(math.radians(r))
+                L = s.get('streak_len', 720) * sc / 1.6
+                col = tuple(s['streak'])
+                for k in range(10):
+                    u0, u1 = k / 10, (k + 1) / 10
+                    d_.line([(X(x - hx * L * u0), Y(y - hy * L * u0)), (X(x - hx * L * u1), Y(y - hy * L * u1))],
+                            fill=col + (int(220 * (1 - u0)),), width=max(2, int(26 * (1 - u0) * sc / 1.6 * k_)))
+                ph = (t * 6) % 1
+                for k in range(4):
+                    u = (k + ph) / 4
+                    cx_, cy_ = X(x - hx * L * u * 0.9), Y(y - hy * L * u * 0.9)
+                    rr = (34 + 26 * u) * sc / 1.6 * k_
+                    d_.ellipse((cx_ - rr * 0.45, cy_ - rr, cx_ + rr * 0.45, cy_ + rr), outline=col + (int(230 * (1 - u)),),
+                               width=max(2, int(6 * k_)))
+                ov = ov.rotate(0)
+                im.alpha_composite(ov.filter(ImageFilter.GaussianBlur(2 * k_)))
+            for k in range(s.get('trail', 0), 0, -1):
+                gx, gy, gr, gs = at(t - k * 0.04)
+                paste_rot(im, s['img'], X(gx), Y(gy), gr, gs * k_, 0.35 * (1 - k / (s['trail'] + 1)))
+            paste_rot(im, s['img'], X(x), Y(y), r, sc * k_)
         n9 = self.counter_n(t)
         if n9:
             c = self.counter

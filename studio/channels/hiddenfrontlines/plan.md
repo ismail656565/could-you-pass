@@ -17,6 +17,12 @@ Competitors: Forgotten Highlights e-UIvOZU1Hc "He flew Air Force One into Baghda
 3. 012-how-pilot – FORMAT B (one person + one absurd act; competitor NBEf53rva18 / 307B3AuXUNg pattern): "The Spy Who Invented 27 Fake Agents. Germany Paid Them All. #shorts". Hook: "He ran 27 spies. None of them existed." L2: "Germany paid salaries to every one of them." Facts (2 sources): Juan Pujol García "Garbo", MI5 double agent, fictional network, Iron Cross AND MBE. Name only as small text later.
 4. 013-fake-neighborhood – FORMAT A: "The US Hid an Entire Aircraft Factory Under a Fake Neighborhood. #shorts" (as planned 29.11., verify Lockheed Burbank camouflage, 2 sources).
 
+## NEW FORMAT "PATH" (engine feature added 30.11.: `sprites` in studio/engine/film.py)
+Competitor (owner-supplied) XlN1Ms4T6NU "The Stray Bullet That Changed Direction": 31 s, camera CHASES one object through a chain of obstacles, every sentence = next obstacle ("But instead of…", "Then…", "…until…"), glowing cyan tail + rings behind the object, ending = consequence. We build it 2D: paint the route as stacked plates (map/landscape seen from above or side), the object as an RGBA sprite that stays near screen centre while the camera keyframes move along the route:
+  sprites=[dict(img='car.png', streak=(90, 230, 255), path=[(0.2, -150, 760, 0, 1.4), ('L1', 540, 760, 0, 1.4), ('L3', 540, 760, -30, 1.4), ('END', 540, 760, -90, 1.4)])]
+  (screen coords 1080x1920, rot = heading in degrees, scale; optional trail=N ghost copies, streak_len=px). Paint the sprite PNG in paint().
+5. 014-wrong-turn – PATH FORMAT EXPERIMENT: "The Wrong Turn That Started World War I. #shorts". Hook: "This car took one wrong turn." L2: "The driver stopped to reverse – right in front of the one man with a gun." Chain (verify 2 sources, e.g. IWM, Britannica "Assassination of Archduke Franz Ferdinand"): 28 June 1914 Sarajevo, a bomb earlier missed the car, the route was changed but the driver wasn't told, turned into Franz Joseph Street, stopped next to Moritz Schiller's delicatessen where Gavrilo Princip stood, two shots; a month later the war began. Sprite = open car from above; plates = painted city map seen from above; stamp "WRONG TURN". No real photos/likenesses.
+
 ## Experiments
 - 30.11.: B so far piper 163 / Wojtek 59 (day 1); A deceptions (Mincemeat, Garbo-style fake networks, paradummies) added as the strongest A sub-type.
 - Format B (006 piper, 007 wojtek, 008, 009): verdict 7 days after each; if ≥ 300 → B gets a long video ("The Enemy Pilot Who Let Them Live").
