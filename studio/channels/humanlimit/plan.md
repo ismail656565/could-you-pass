@@ -22,7 +22,7 @@ Competitors: Morbidly Curious z11KybjFy_c (401×, 5.5M), qOYNrwIcRpA (97×), S6j
 009-cut-to-scar, 010-space-muscles.
 
 ## Next 3 episodes
-1. 011-stomach-acid – EXPLOIT + process (self-consumption pattern on YOUR body): "Your Stomach Is Digesting Itself. Right Now. 🔥 #shorts". Hook: "Right now, your stomach is trying to digest itself." L2: "Its acid is strong enough to burn skin." (pH ~1.5–3.5, verify) → mucus shield → cells die anyway → you grow a new lining every few days (verify exact renewal figure, 2 sources) → last line = the number. Counter "DAY {n}" for renewal. Card "ACID".
+1. 011-stomach-acid – EXPLOIT + process (self-consumption pattern on YOUR body): "Your Stomach Is Digesting Itself. Right Now. 🔥 #shorts". Hook: "Right now, your stomach is trying to digest itself." L2: "Its acid is strong enough to burn skin." (pH ~1.5–3.5, verify) → mucus shield → cells die anyway → you grow a new lining every few days (verify exact renewal figure, 2 sources) → last line = the number. Counter "DAY {n}" for renewal. Card "ACID". (written: episodes/011-stomach-acid)
 2. 012-clot-path – PATH format (engine `sprites`): "A Clot Breaks Off in Your Leg. Here's Where It Goes. 🩸 #shorts". Chain: leg vein → bigger veins → right heart → lung arteries → stuck = pulmonary embolism (NHLBI + NHS). Red glowing clot sprite, cyan streak, dark navy cut-away route. Emergency symptoms in the description.
 3. 013-no-water – EXPERIMENT timeline in process format: "No Water for 3 Days. Here's Your Body, Hour by Hour 💧 #shorts". Counter "HOUR {n}" to 72; medical sources only; safety line.
 
