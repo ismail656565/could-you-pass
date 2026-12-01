@@ -1,9 +1,9 @@
 {
  "id": "plotmelt",
  "name": "PlotMelt",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "subs": 7,
- "views": 7379,
+ "views": 7558,
  "videos": [
   {
    "id": "Vp7tXkiKy2o",
@@ -19,8 +19,8 @@
    "title": "My Printer Prints One Page Every Night. I Read It. #shorts",
    "published": "2026-11-29T19:30:20Z",
    "seconds": 19,
-   "views": 90,
-   "likes": 0,
+   "views": 112,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -28,8 +28,8 @@
    "title": "His Dog Stared at One Wall for a Week. Then He Opened It. #shorts",
    "published": "2026-11-29T14:30:03Z",
    "seconds": 21,
-   "views": 1119,
-   "likes": 6,
+   "views": 1210,
+   "likes": 7,
    "comments": 0
   },
   {
@@ -37,33 +37,45 @@
    "title": "When the Dragon Has One Weird Weakness #shorts",
    "published": "2026-11-28T19:30:11Z",
    "seconds": 16,
-   "views": 623,
+   "views": 643,
    "likes": 3,
-   "comments": 0
+   "comments": 0,
+   "a_views": 485,
+   "engaged": 120,
+   "avgPct": 71.8,
+   "avgSec": 11,
+   "subs": 0,
+   "stayed": 24.7
   },
   {
    "id": "uENUief8Xak",
    "title": "He Found His Face in a 100-Year-Old Photo. #shorts",
    "published": "2026-11-28T14:30:02Z",
    "seconds": 20,
-   "views": 1112,
+   "views": 1113,
    "likes": 18,
-   "comments": 0
+   "comments": 0,
+   "a_views": 1037,
+   "engaged": 367,
+   "avgPct": 68.5,
+   "avgSec": 13,
+   "subs": 0,
+   "stayed": 35.4
   },
   {
    "id": "lTN6n96KKGw",
    "title": "He Ordered Pizza at 3 AM. He Delivered It. #shorts",
    "published": "2026-11-27T14:30:30Z",
    "seconds": 24,
-   "views": 722,
+   "views": 723,
    "likes": 12,
    "comments": 0,
-   "a_views": 464,
-   "engaged": 160,
-   "avgPct": 119.4,
-   "avgSec": 28,
+   "a_views": 688,
+   "engaged": 254,
+   "avgPct": 101.9,
+   "avgSec": 24,
    "subs": 1,
-   "stayed": 34.5
+   "stayed": 36.9
   },
   {
    "id": "fTSG3_kS1SQ",
@@ -74,11 +86,11 @@
    "likes": 7,
    "comments": 0,
    "a_views": 1265,
-   "engaged": 540,
-   "avgPct": 94.5,
+   "engaged": 541,
+   "avgPct": 95.0,
    "avgSec": 21,
    "subs": 2,
-   "stayed": 42.7
+   "stayed": 42.8
   },
   {
    "id": "S3xQkO6V9wk",
@@ -88,9 +100,9 @@
    "views": 1238,
    "likes": 17,
    "comments": 1,
-   "a_views": 1240,
-   "engaged": 501,
-   "avgPct": 84.2,
+   "a_views": 1243,
+   "engaged": 502,
+   "avgPct": 84.4,
    "avgSec": 19,
    "subs": 2,
    "stayed": 40.4
@@ -103,12 +115,12 @@
    "views": 1355,
    "likes": 17,
    "comments": 0,
-   "a_views": 1345,
-   "engaged": 588,
-   "avgPct": 79.4,
+   "a_views": 1355,
+   "engaged": 591,
+   "avgPct": 79.8,
    "avgSec": 15,
    "subs": 1,
-   "stayed": 43.7
+   "stayed": 43.6
   },
   {
    "id": "l9zaJ9YEhOE",
@@ -136,12 +148,12 @@
    "views": 10,
    "likes": 0,
    "comments": 0,
-   "a_views": 9,
-   "engaged": 1,
-   "avgPct": 34.9,
-   "avgSec": 23,
+   "a_views": 10,
+   "engaged": 2,
+   "avgPct": 39.1,
+   "avgSec": 26,
    "subs": 0,
-   "stayed": 11.1
+   "stayed": 20.0
   }
  ]
 }
