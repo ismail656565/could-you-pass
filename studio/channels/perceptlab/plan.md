@@ -25,7 +25,7 @@ Competitors: Dramatic_science XcS6A7RT55A / e5Kuif7KFeM / KP_1flZscMg / ksc28Vj9
 009-spin-2 (dots, Spin Test #2), 010-spin-3 (wireframe cube, Spin Test #3).
 
 ## Next 3 episodes
-1. 011-spot-impossible – EXPERIMENT (GoodBoyDaily spot-what's-wrong pattern, own art): "One Thing in This Room Can't Exist. Find It in 10 Seconds 👀 #shorts". Plate: simple bright drawn room on black, one impossible object (Penrose-triangle shelf); slow zoom-in from frame 0, countdown 10→0, then highlight circle + "An impossible triangle – it can't exist in 3D." 12–18 s, last line "Comment your time."
+1. 011-spot-impossible – EXPERIMENT (GoodBoyDaily spot-what's-wrong pattern, own art): "One Thing in This Room Can't Exist. Find It in 10 Seconds 👀 #shorts". Plate: simple bright drawn room on black, one impossible object (Penrose-triangle shelf); slow zoom-in from frame 0, countdown 10→0, then highlight circle + "An impossible triangle – it can't exist in 3D." 12–18 s, last line "Comment your time." (written: episodes/011-spot-impossible)
 2. 012-spin-4 – EXPLOIT Spin Test #4: "Can You Make the Windmill Turn Backwards? Spin Test #4 🧠 #shorts". Own object: white 4-blade windmill silhouette seen exactly side-on (depth-ambiguous rotation), cyan rim, LEVEL 4. Same short-loop format.
 3. 013-stare-or-spin – CONDITIONAL: if 007 (B&W photo) ≥ 500 views by 03.12. → Stare Test #3 "Stare at This Lightbulb for 20 Seconds, Then Look at the Wall 💡 #shorts" (glowing bulb, countdown, dark afterimage); else Spin Test #5 with a rotating ring of 12 neon dots on a tilted ellipse ("Can You Flip This Ring?").
 
