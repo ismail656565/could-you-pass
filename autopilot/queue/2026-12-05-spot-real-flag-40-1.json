@@ -1,0 +1,767 @@
+{
+ "id": "spot-real-flag-40-1",
+ "publishAt": "14:00",
+ "format": "long",
+ "youtube": {
+  "title": "Flag Quiz: Spot the Real Flag 🔍 40 Rounds – Can You Get 30?",
+  "description": "Spot the real flag: one is real, one is fake – missing symbols, wrong colours, flipped and shifted designs 🔍 40 rounds, 3 seconds each, from EASY to LEGEND. Can you get 30?\nComment your score out of 40 👇\n\nThe full version of our Missing Symbol and Real or Fake Flag Shorts – subscribe for a new flag quiz every day 🔔\n\n#flagquiz #spottherealflag #fakeflag #guesstheflag #geography #flags\n\nFlag images: flag-icons by Lipis (MIT licence), fakes edited by us. Music: original.",
+  "tags": [
+   "flag quiz",
+   "spot the real flag",
+   "real or fake flag",
+   "fake flag quiz",
+   "missing symbol flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "geography quiz",
+   "flag quiz easy to impossible",
+   "quiz"
+  ],
+  "comment": "What was your score out of 40? Which fake fooled you? 👇\nSend this to a friend who thinks they know flags 👀",
+  "categoryId": "24"
+ },
+ "thumbFile": "autopilot/thumbs_custom/spot-real-flag-40-1.jpg",
+ "story": {
+  "id": "spot-real-flag-40-1",
+  "type": "flagduel",
+  "format": "long",
+  "title": "Spot the Real Flag – 40 Rounds",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 30/40?",
+  "hookLine": "Spot the real flag. Forty rounds, three seconds each, and it gets harder every ten. Keep score!",
+  "outroLine": "How many did you get out of forty? Comment your score, and subscribe for a new flag quiz every day!",
+  "outroHold": 6.0,
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "think": 3.0,
+   "move": 0.7,
+   "tail": 0.3,
+   "outro": 0.6
+  },
+  "outroText": "HOW MANY DID YOU GET?",
+  "outroSub": "Comment your score /40 👇",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "FRANCE",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/fr",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "fr",
+     "name": "France"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Level one, easy. Which is the real France? Left, or right?",
+     "a": "Right! Blue comes first, by the pole."
+    }
+   },
+   {
+    "level": "EASY",
+    "target": "CANADA",
+    "think": 3.0,
+    "a": {
+     "flag": "ca",
+     "name": "Canada"
+    },
+    "b": {
+     "flag": "fake/ca-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Canada?",
+     "a": "Left! The maple leaf points up. Canada's flag only became official in nineteen sixty-five."
+    }
+   },
+   {
+    "level": "EASY",
+    "target": "USA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/us",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "us",
+     "name": "USA"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real USA?",
+     "a": "Right! Red stripes top and bottom. Thirteen stripes for the first thirteen colonies."
+    }
+   },
+   {
+    "level": "EASY",
+    "target": "PORTUGAL",
+    "think": 3.0,
+    "a": {
+     "flag": "pt",
+     "name": "Portugal"
+    },
+    "b": {
+     "flag": "fake/pt",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Portugal?",
+     "a": "Left! It keeps its shield and the golden sphere."
+    }
+   },
+   {
+    "level": "EASY",
+    "target": "UGANDA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/ug",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ug",
+     "name": "Uganda"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Uganda?",
+     "a": "Right! The grey crowned crane, Uganda's national bird."
+    }
+   },
+   {
+    "level": "EASY",
+    "target": "BHUTAN",
+    "think": 3.0,
+    "a": {
+     "flag": "bt",
+     "name": "Bhutan"
+    },
+    "b": {
+     "flag": "fake/bt",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Nice and easy so far. The real Bhutan?",
+     "a": "Left! The thunder dragon. Bhutan calls itself the Land of the Thunder Dragon."
+    }
+   },
+   {
+    "level": "EASY",
+    "target": "SOUTH KOREA",
+    "think": 3.0,
+    "a": {
+     "flag": "kr",
+     "name": "South Korea"
+    },
+    "b": {
+     "flag": "fake/kr",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real South Korea?",
+     "a": "Left! Red sits on top. The circle stands for yin and yang."
+    }
+   },
+   {
+    "level": "EASY",
+    "target": "SRI LANKA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/lk",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "lk",
+     "name": "Sri Lanka"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Sri Lanka?",
+     "a": "Right! The lion holding a sword."
+    }
+   },
+   {
+    "level": "EASY",
+    "target": "IRELAND",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/ie-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ie",
+     "name": "Ireland"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Ireland?",
+     "a": "Right! Green, white, and orange."
+    }
+   },
+   {
+    "level": "EASY",
+    "target": "INDIA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/in-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "in",
+     "name": "India"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real India?",
+     "a": "Right! The wheel is navy blue, with twenty-four spokes."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "GERMANY",
+    "think": 3.0,
+    "a": {
+     "flag": "de",
+     "name": "Germany"
+    },
+    "b": {
+     "flag": "fake/de",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Level two, medium. The real Germany?",
+     "a": "Left! Black, red, gold, with red in the middle."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "ITALY",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/it",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "it",
+     "name": "Italy"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Italy?",
+     "a": "Right! Green comes first, by the pole."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "KENYA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/ke",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ke",
+     "name": "Kenya"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Kenya?",
+     "a": "Right! The Maasai shield and two spears."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "MEXICO",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/mx-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "mx",
+     "name": "Mexico"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Mexico?",
+     "a": "Right! The eagle stands on its cactus, eating a snake."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "BRAZIL",
+    "think": 3.0,
+    "a": {
+     "flag": "br",
+     "name": "Brazil"
+    },
+    "b": {
+     "flag": "fake/br-noglobe",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Brazil?",
+     "a": "Left! The starry blue globe, one star for each state and the capital district."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "GREECE",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/gr",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "gr",
+     "name": "Greece"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Still with me? The real Greece?",
+     "a": "Right! The cross sits top left, with nine stripes in total."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "LESOTHO",
+    "think": 3.0,
+    "a": {
+     "flag": "ls",
+     "name": "Lesotho"
+    },
+    "b": {
+     "flag": "fake/ls",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Lesotho?",
+     "a": "Left! The Basotho hat, a traditional straw hat."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "GHANA",
+    "think": 3.0,
+    "a": {
+     "flag": "gh",
+     "name": "Ghana"
+    },
+    "b": {
+     "flag": "fake/gh",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Ghana?",
+     "a": "Left! The star is black."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "NIGERIA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/ng-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ng",
+     "name": "Nigeria"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Nigeria?",
+     "a": "Right! Green on the outside, white in the middle."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "AUSTRIA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/at",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "at",
+     "name": "Austria"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Austria?",
+     "a": "Right! Three equal stripes. Halfway there! If you're enjoying this, subscribe!"
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "SWITZERLAND",
+    "think": 3.0,
+    "a": {
+     "flag": "ch",
+     "name": "Switzerland"
+    },
+    "b": {
+     "flag": "fake/ch",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Level three, hard. The real Switzerland?",
+     "a": "Left! Short, thick arms on the cross."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "CAMBODIA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/kh",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "kh",
+     "name": "Cambodia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Cambodia?",
+     "a": "Right! Angkor Wat, the famous temple."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "TURKEY",
+    "think": 3.0,
+    "a": {
+     "flag": "tr",
+     "name": "Turkey"
+    },
+    "b": {
+     "flag": "fake/tr",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Turkey?",
+     "a": "Left! The crescent sits near the pole."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "MONGOLIA",
+    "think": 3.0,
+    "a": {
+     "flag": "mn",
+     "name": "Mongolia"
+    },
+    "b": {
+     "flag": "fake/mn",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Mongolia?",
+     "a": "Left! The Soyombo symbol by the pole."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "JAMAICA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/jm",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "jm",
+     "name": "Jamaica"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Jamaica?",
+     "a": "Right! Green on top and bottom."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "CYPRUS",
+    "think": 3.0,
+    "a": {
+     "flag": "cy",
+     "name": "Cyprus"
+    },
+    "b": {
+     "flag": "fake/cy",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Getting tricky now. The real Cyprus?",
+     "a": "Left! The island itself, in copper colour."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "SPAIN",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/es",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "es",
+     "name": "Spain"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Spain?",
+     "a": "Right! The yellow band is double width."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "LAOS",
+    "think": 3.0,
+    "a": {
+     "flag": "la",
+     "name": "Laos"
+    },
+    "b": {
+     "flag": "fake/la",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Laos?",
+     "a": "Left! The circle is white."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "MOZAMBIQUE",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/mz-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "mz",
+     "name": "Mozambique"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Mozambique?",
+     "a": "Right! The yellow star behind the book."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "VIETNAM",
+    "think": 3.0,
+    "a": {
+     "flag": "vn",
+     "name": "Vietnam"
+    },
+    "b": {
+     "flag": "fake/vn-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Vietnam?",
+     "a": "Left! The star has five points."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "SWEDEN",
+    "think": 3.0,
+    "a": {
+     "flag": "se",
+     "name": "Sweden"
+    },
+    "b": {
+     "flag": "fake/se",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Final level, legend. The real Sweden?",
+     "a": "Left! The cross sits off-centre, toward the pole."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "MALTA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/mt",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "mt",
+     "name": "Malta"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Malta?",
+     "a": "Right! The George Cross, up in the corner."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "ESWATINI",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/sz",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "sz",
+     "name": "Eswatini"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Eswatini?",
+     "a": "Right! Shield and spears."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "CHILE",
+    "think": 3.0,
+    "a": {
+     "flag": "cl",
+     "name": "Chile"
+    },
+    "b": {
+     "flag": "fake/cl",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Chile?",
+     "a": "Left! The star sits by the pole."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "NEPAL",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/np",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "np",
+     "name": "Nepal"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Nepal?",
+     "a": "Right! The moon sits on top. Nepal's is the only national flag that isn't a rectangle."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "KIRIBATI",
+    "think": 3.0,
+    "a": {
+     "flag": "ki",
+     "name": "Kiribati"
+    },
+    "b": {
+     "flag": "fake/ki-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Kiribati?",
+     "a": "Left! The real sun has seventeen rays."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "GRENADA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/gd-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "gd",
+     "name": "Grenada"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Grenada?",
+     "a": "Right! Six stars around the border, not five."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "SEYCHELLES",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/sc-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "sc",
+     "name": "Seychelles"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Three left, stay with me! The real Seychelles?",
+     "a": "Right! That ray is red, not orange."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "THAILAND",
+    "think": 3.0,
+    "a": {
+     "flag": "th",
+     "name": "Thailand"
+    },
+    "b": {
+     "flag": "fake/th",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Thailand?",
+     "a": "Left! The blue band is double width."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "PANAMA",
+    "think": 3.0,
+    "a": {
+     "flag": "fake/pa-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "pa",
+     "name": "Panama"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Panama?",
+     "a": "Right! Blue star on top, red star below."
+    }
+   }
+  ]
+ }
+}

@@ -1105,3 +1105,8 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Studio 18:44: GtL #1 20 Views n. 45 min · FD #10 43 n. 2 h 45 · Science-Long 0 n. 4 h 45. API 17:47: MS #5 (12:00) 1.024 n. ≈ 6 h = normal; Abos 219.
 - Muster bestätigt (wie FD #8): der 1. Short des Tages wird getestet, spätere Shorts am selben Tag (16/18 Uhr, gleicher Look) bekommen kaum Test-Impressionen. Longs bekommen praktisch keine Impressionen (Science 0, Flag Blitz 103 n. 3 T).
 - Regel: Prüfung morgen früh (Hauptlauf 2.12.): bleiben FD #10 UND GtL #1 n. 24 h < 300 Views → ab 3.12. nur 2 Shorts/Tag (12:00 + 21:00), dritter Slot nur für neuen Look (Flashlight/neuer Renderer). Keine Löschung/Re-Uploads (Duplikat-Risiko).
+
+## 2026-12-01 20:00 – Externes Kanal-Audit (Besitzer eingefügt) – Bewertung Manager
+- Kern stimmt mit unseren Daten: Shorts 100 Videos / ≈ 130k Views (Median ≈ 910), Longs 34 / ≈ 1,4k (Median 14). Beste Longs sind Spiegel einer Short-Idee (True Size 133, Flag Blitz 104) → **Umgesetzt:** Long „Spot the Real Flag – 40 Rounds“ Sa 5.12. 14:00 (E38), danach bei Erfolg wöchentlich.
+- „Related video“ an Shorts lässt sich per API nicht setzen → Besitzer stellt es in Studio ein; Short-Beschreibungen verlinkt der Autopilot automatisch (link_short_to_long, gleicher Tag + Vortag).
+- Bereits Regel/erledigt: keine generischen 50-Fragen-Longs, keine erfundenen Prozente, keine Long-Massen-Uploads. Nicht übernommen: „hookscore WEAK“ (Tool laut Audit selbst wenig aussagekräftig).
