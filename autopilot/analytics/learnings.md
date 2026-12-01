@@ -1100,3 +1100,8 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Ursache (Hypothese): seit 29.11. 4 Shorts/Tag im fast gleichen Duell-Look → Kannibalisierung/Ermüdung. Vorab vereinbarte Regel („Median fällt > 30 % → weniger Shorts“) greift.
 - **Ab 2.12. max. 3 Shorts/Tag** (SHORT_SLOTS 12/16/21, Fallback füllt ohnehin nur bis 3). Upside Down nur noch jeden 2. Tag. Umgeplant: UD (Germany) 2.12. → 6.12. als #4; FD #12 Chad 3.12. → 4.12. 12:00; UD China → #3 am 4.12.; RoF #10 Japan 4.12. → 5.12. 21:00; Finland → FD #13 (5.12.), Tuvalu → FD #14 (6.12.).
 - Verdict 5.12.: Median der 2.–4.12.-Shorts n. 1 T ≥ 2.000 → 3/Tag bleibt; sonst Look-Wechsel stärker (Flashlight/neue Renderer) statt mehr Volumen.
+
+## 2026-12-01 18:50 – Zwischenstand (Besitzer: „Neue Videos kriegen kaum Klicks“)
+- Studio 18:44: GtL #1 20 Views n. 45 min · FD #10 43 n. 2 h 45 · Science-Long 0 n. 4 h 45. API 17:47: MS #5 (12:00) 1.024 n. ≈ 6 h = normal; Abos 219.
+- Muster bestätigt (wie FD #8): der 1. Short des Tages wird getestet, spätere Shorts am selben Tag (16/18 Uhr, gleicher Look) bekommen kaum Test-Impressionen. Longs bekommen praktisch keine Impressionen (Science 0, Flag Blitz 103 n. 3 T).
+- Regel: Prüfung morgen früh (Hauptlauf 2.12.): bleiben FD #10 UND GtL #1 n. 24 h < 300 Views → ab 3.12. nur 2 Shorts/Tag (12:00 + 21:00), dritter Slot nur für neuen Look (Flashlight/neuer Renderer). Keine Löschung/Re-Uploads (Duplikat-Risiko).
