@@ -1079,3 +1079,10 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 7. **Nach der Aufnahme:** gelbe Dollar-Symbole (eingeschränkte Werbung) täglich prüfen und melden; advertiser-friendly bleiben (HiddenFrontlines: keine Gewaltverherrlichung, keine verbotenen Symbole, kein Gore).
 8. **Kanäle getrennt halten:** alle Kanäle laufen über EIN AdSense-Konto des Besitzers → jeder Kanal eigener Stil, keine Inhalte zwischen Kanälen wiederverwenden.
 - 01.12. Besitzer: „Ja, kann ich machen“ → nimmt kurze Intros mit eigener Stimme auf (Long-Intro, Kanal-Trailer, optional Short-Outro). Sobald die Dateien da sind: in public/voice/owner/ ablegen und in Longs (vor Q1, max. 1 Satz) + Kanal-Trailer einbauen; Shorts bleiben ohne Begrüßung (Hook in Sekunde 0).
+
+## 2026-12-01 – Research
+- 206 Abos (+35 in ≈29 h) bei 17.632 neuen Views = 2,0 Abos/1.000. Neue Shorts 30.11. nur ≈1,0–1,3k n. 13 h (Vortage 1,7–1,9k) → erstes Ermüdungssignal bei 4× gleichem Duell-Look/Tag; ab 4.12. max. 3 Duell-Looks/Tag + 1 anderer Look.
+- Spätzünder bestätigt: MS #3 Bhutan 1.732 (8 h) → 7.648 (1,6 T); RoF #4 USA 2.730 → 4.724. Nie vor 3 T urteilen.
+- FD #8 Moldova 72 Views n. 1,6 T = tot (3. Duell in 4 h). Kein Re-Upload.
+- Zuschauer-Check: Zambia-Adler ist offiziell **orange** (Wikipedia/CIA) – unser Text war korrekt.
+- Konkurrenz neu: Studio Seven „First To Connect The Words Wins“ 101k (Wettlauf-Muster) → Backlog „First to Name the Flag Wins“.
