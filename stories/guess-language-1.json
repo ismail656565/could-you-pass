@@ -1,0 +1,129 @@
+{
+ "id": "guess-language-1",
+ "type": "flagduel",
+ "title": "Guess the Language #1",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "Follow for number 2",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "GREEK",
+   "think": 2.6,
+   "a": {
+    "flag": "script/el",
+    "name": "Greek"
+   },
+   "b": {
+    "flag": "script/ru",
+    "name": "Russian"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Both say hello. Which one is Greek? Left, or right?",
+    "a": "Left! Russian uses Cyrillic."
+   },
+   "start": 0.0,
+   "qAudio": "audio/guess-language-1/q1.mp3",
+   "aAudio": "audio/guess-language-1/a1.mp3",
+   "thinkStart": 2.9,
+   "reveal": 5.5,
+   "moveEnd": 6.2,
+   "aStart": 6.05,
+   "end": 8.0
+  },
+  {
+   "level": "MEDIUM",
+   "target": "ARABIC",
+   "think": 2.3,
+   "a": {
+    "flag": "script/he",
+    "name": "Hebrew"
+   },
+   "b": {
+    "flag": "script/ar",
+    "name": "Arabic"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Which one is Arabic?",
+    "a": "Right! The Arabic letters join up."
+   },
+   "start": 8.0,
+   "qAudio": "audio/guess-language-1/q2.mp3",
+   "aAudio": "audio/guess-language-1/a2.mp3",
+   "thinkStart": 9.38,
+   "reveal": 11.68,
+   "moveEnd": 12.38,
+   "aStart": 12.23,
+   "end": 14.29
+  },
+  {
+   "level": "HARD",
+   "target": "ARMENIAN",
+   "think": 2.0,
+   "a": {
+    "flag": "script/ka",
+    "name": "Georgian"
+   },
+   "b": {
+    "flag": "script/hy",
+    "name": "Armenian"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Which one is Armenian?",
+    "a": "Right! Georgian is the curly one."
+   },
+   "start": 14.29,
+   "qAudio": "audio/guess-language-1/q3.mp3",
+   "aAudio": "audio/guess-language-1/a3.mp3",
+   "thinkStart": 15.69,
+   "reveal": 17.69,
+   "moveEnd": 18.39,
+   "aStart": 18.24,
+   "end": 20.19
+  },
+  {
+   "level": "LEGEND",
+   "target": "LAO",
+   "think": 1.8,
+   "a": {
+    "flag": "script/lo",
+    "name": "Lao"
+   },
+   "b": {
+    "flag": "script/th",
+    "name": "Thai"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. Which one is Lao?",
+    "a": "Left! Thai is its close cousin. Got all four? Hit like, and follow!"
+   },
+   "start": 20.19,
+   "qAudio": "audio/guess-language-1/q4.mp3",
+   "aAudio": "audio/guess-language-1/a4.mp3",
+   "thinkStart": 21.71,
+   "reveal": 23.51,
+   "moveEnd": 24.21,
+   "aStart": 24.06,
+   "end": 28.09
+  }
+ ],
+ "ask": "WHICH ONE IS",
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 28.09
+}

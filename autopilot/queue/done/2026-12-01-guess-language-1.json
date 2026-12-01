@@ -52,7 +52,15 @@
     "lines": {
      "q": "Both say hello. Which one is Greek? Left, or right?",
      "a": "Left! Russian uses Cyrillic."
-    }
+    },
+    "start": 0.0,
+    "qAudio": "audio/guess-language-1/q1.mp3",
+    "aAudio": "audio/guess-language-1/a1.mp3",
+    "thinkStart": 2.9,
+    "reveal": 5.5,
+    "moveEnd": 6.2,
+    "aStart": 6.05,
+    "end": 8.0
    },
    {
     "level": "MEDIUM",
@@ -70,7 +78,15 @@
     "lines": {
      "q": "Which one is Arabic?",
      "a": "Right! The Arabic letters join up."
-    }
+    },
+    "start": 8.0,
+    "qAudio": "audio/guess-language-1/q2.mp3",
+    "aAudio": "audio/guess-language-1/a2.mp3",
+    "thinkStart": 9.38,
+    "reveal": 11.68,
+    "moveEnd": 12.38,
+    "aStart": 12.23,
+    "end": 14.29
    },
    {
     "level": "HARD",
@@ -88,7 +104,15 @@
     "lines": {
      "q": "Which one is Armenian?",
      "a": "Right! Georgian is the curly one."
-    }
+    },
+    "start": 14.29,
+    "qAudio": "audio/guess-language-1/q3.mp3",
+    "aAudio": "audio/guess-language-1/a3.mp3",
+    "thinkStart": 15.69,
+    "reveal": 17.69,
+    "moveEnd": 18.39,
+    "aStart": 18.24,
+    "end": 20.19
    },
    {
     "level": "LEGEND",
@@ -106,9 +130,45 @@
     "lines": {
      "q": "Last one. Which one is Lao?",
      "a": "Left! Thai is its close cousin. Got all four? Hit like, and follow!"
-    }
+    },
+    "start": 20.19,
+    "qAudio": "audio/guess-language-1/q4.mp3",
+    "aAudio": "audio/guess-language-1/a4.mp3",
+    "thinkStart": 21.71,
+    "reveal": 23.51,
+    "moveEnd": 24.21,
+    "aStart": 24.06,
+    "end": 28.09
    }
   ],
-  "ask": "WHICH ONE IS"
- }
+  "ask": "WHICH ONE IS",
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 28.09
+ },
+ "qa": {
+  "lufs": -18.0,
+  "truePeak": 0.0,
+  "lra": 5.6,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 112.5,
+  "hasAudio": true,
+  "durationSec": 28.2,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-01T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "2ZD1mTERB-I",
+  "at": "2026-12-01T06:17"
+ },
+ "linkedLong": "h1pQb-z0jc0"
 }

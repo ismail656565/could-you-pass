@@ -187,7 +187,12 @@
     ],
     "correct": 1,
     "level": "EASY",
-    "cardText": "💧"
+    "cardText": "💧",
+    "start": 0.0,
+    "keywordAt": 6.656,
+    "countdownStart": 7.302,
+    "reveal": 12.302,
+    "end": 16.103
    },
    {
     "q": "How many **legs** does an insect have?",
@@ -199,7 +204,12 @@
     ],
     "correct": 3,
     "level": "EASY",
-    "cardText": "🐜"
+    "cardText": "🐜",
+    "start": 16.103,
+    "keywordAt": 16.642,
+    "countdownStart": 18.219,
+    "reveal": 23.219,
+    "end": 26.917
    },
    {
     "q": "Which organ pumps **blood** around your body?",
@@ -211,7 +221,12 @@
     ],
     "correct": 0,
     "level": "EASY",
-    "cardText": "🫀"
+    "cardText": "🫀",
+    "start": 26.917,
+    "keywordAt": 27.805,
+    "countdownStart": 29.136,
+    "reveal": 34.136,
+    "end": 37.345
    },
    {
     "q": "What do **caterpillars** turn into?",
@@ -223,7 +238,12 @@
     ],
     "correct": 2,
     "level": "EASY",
-    "cardText": "🐛"
+    "cardText": "🐛",
+    "start": 37.345,
+    "keywordAt": 37.823,
+    "countdownStart": 39.268,
+    "reveal": 44.268,
+    "end": 46.985
    },
    {
     "q": "Which **gas** do we need to breathe in?",
@@ -235,7 +255,12 @@
     ],
     "correct": 0,
     "level": "EASY",
-    "cardText": "🫁"
+    "cardText": "🫁",
+    "start": 46.985,
+    "keywordAt": 47.343,
+    "countdownStart": 48.983,
+    "reveal": 53.983,
+    "end": 57.712
    },
    {
     "q": "Plants make food from **sunlight** by…?",
@@ -247,7 +272,12 @@
     ],
     "correct": 2,
     "level": "EASY",
-    "cardText": "🌿"
+    "cardText": "🌿",
+    "start": 57.712,
+    "keywordAt": 58.937,
+    "countdownStart": 60.537,
+    "reveal": 65.537,
+    "end": 69.998
    },
    {
     "q": "What is the chemical symbol for **sodium**?",
@@ -259,7 +289,12 @@
     ],
     "correct": 3,
     "level": "MEDIUM",
-    "cardText": "🧂"
+    "cardText": "🧂",
+    "start": 69.998,
+    "keywordAt": 72.694,
+    "countdownStart": 73.392,
+    "reveal": 78.392,
+    "end": 81.808
    },
    {
     "q": "Animals that eat only **plants** are called…?",
@@ -271,7 +306,12 @@
     ],
     "correct": 1,
     "level": "MEDIUM",
-    "cardText": "🐄"
+    "cardText": "🐄",
+    "start": 81.808,
+    "keywordAt": 82.996,
+    "countdownStart": 84.455,
+    "reveal": 89.455,
+    "end": 92.785
    },
    {
     "q": "Energy of a **moving** object is called…?",
@@ -283,7 +323,12 @@
     ],
     "correct": 2,
     "level": "MEDIUM",
-    "cardText": "⚽"
+    "cardText": "⚽",
+    "start": 92.785,
+    "keywordAt": 93.661,
+    "countdownStart": 95.405,
+    "reveal": 100.405,
+    "end": 103.81
    },
    {
     "q": "What is the **powerhouse** of the cell?",
@@ -295,7 +340,12 @@
     ],
     "correct": 0,
     "level": "MEDIUM",
-    "cardText": "🔬"
+    "cardText": "🔬",
+    "start": 103.81,
+    "keywordAt": 104.675,
+    "countdownStart": 105.927,
+    "reveal": 110.927,
+    "end": 117.594
    },
    {
     "q": "What is the **pH** of pure water?",
@@ -307,7 +357,12 @@
     ],
     "correct": 3,
     "level": "MEDIUM",
-    "cardText": "🧪"
+    "cardText": "🧪",
+    "start": 117.594,
+    "keywordAt": 118.404,
+    "countdownStart": 119.739,
+    "reveal": 124.739,
+    "end": 127.914
    },
    {
     "q": "Which gas makes party **balloons** float?",
@@ -319,7 +374,12 @@
     ],
     "correct": 1,
     "level": "MEDIUM",
-    "cardText": "🎈"
+    "cardText": "🎈",
+    "start": 127.914,
+    "keywordAt": 129.149,
+    "countdownStart": 130.237,
+    "reveal": 135.237,
+    "end": 138.75
    },
    {
     "q": "What is the chemical symbol for **tin**?",
@@ -331,7 +391,12 @@
     ],
     "correct": 0,
     "level": "HARD",
-    "cardText": "🥫"
+    "cardText": "🥫",
+    "start": 138.75,
+    "keywordAt": 141.004,
+    "countdownStart": 141.502,
+    "reveal": 146.502,
+    "end": 149.448
    },
    {
     "q": "Who made the first **vaccine**, in 1796?",
@@ -343,7 +408,12 @@
     ],
     "correct": 2,
     "level": "HARD",
-    "cardText": "💉"
+    "cardText": "💉",
+    "start": 149.448,
+    "keywordAt": 150.502,
+    "countdownStart": 152.749,
+    "reveal": 157.749,
+    "end": 161.066
    },
    {
     "q": "Electrical **resistance** is measured in…?",
@@ -355,7 +425,12 @@
     ],
     "correct": 3,
     "level": "HARD",
-    "cardText": "⚡"
+    "cardText": "⚡",
+    "start": 161.066,
+    "keywordAt": 161.753,
+    "countdownStart": 163.766,
+    "reveal": 168.766,
+    "end": 171.827
    },
    {
     "q": "How many **chromosomes** do humans usually have?",
@@ -367,7 +442,12 @@
     ],
     "correct": 1,
     "level": "HARD",
-    "cardText": "🧬"
+    "cardText": "🧬",
+    "start": 171.827,
+    "keywordAt": 172.372,
+    "countdownStart": 174.481,
+    "reveal": 179.481,
+    "end": 182.599
    },
    {
     "q": "Who discovered **penicillin** in 1928?",
@@ -379,7 +459,12 @@
     ],
     "correct": 0,
     "level": "HARD",
-    "cardText": "🍄"
+    "cardText": "🍄",
+    "start": 182.599,
+    "keywordAt": 183.37,
+    "countdownStart": 185.329,
+    "reveal": 190.329,
+    "end": 194.107
    },
    {
     "q": "Which **acid** is in your stomach?",
@@ -391,7 +476,12 @@
     ],
     "correct": 2,
     "level": "HARD",
-    "cardText": "🫃"
+    "cardText": "🫃",
+    "start": 194.107,
+    "keywordAt": 194.508,
+    "countdownStart": 196.096,
+    "reveal": 201.096,
+    "end": 205.874
    },
    {
     "q": "Absolute **zero** is about how many °C?",
@@ -403,7 +493,12 @@
     ],
     "correct": 1,
     "level": "VERY HARD",
-    "cardText": "🥶"
+    "cardText": "🥶",
+    "start": 205.874,
+    "keywordAt": 207.547,
+    "countdownStart": 210.237,
+    "reveal": 215.237,
+    "end": 219.596
    },
    {
     "q": "Which element has the symbol **Sb**?",
@@ -415,7 +510,11 @@
     ],
     "correct": 3,
     "level": "VERY HARD",
-    "cardText": "🔤"
+    "cardText": "🔤",
+    "start": 219.596,
+    "countdownStart": 221.83,
+    "reveal": 226.83,
+    "end": 229.85
    },
    {
     "q": "What is the SI unit of **force**?",
@@ -427,7 +526,12 @@
     ],
     "correct": 0,
     "level": "VERY HARD",
-    "cardText": "🍎"
+    "cardText": "🍎",
+    "start": 229.85,
+    "keywordAt": 231.359,
+    "countdownStart": 232.017,
+    "reveal": 237.017,
+    "end": 240.456
    },
    {
     "q": "Most common **protein** in your body?",
@@ -439,7 +543,12 @@
     ],
     "correct": 2,
     "level": "VERY HARD",
-    "cardText": "🦴"
+    "cardText": "🦴",
+    "start": 240.456,
+    "keywordAt": 241.602,
+    "countdownStart": 242.834,
+    "reveal": 247.834,
+    "end": 251.526
    },
    {
     "q": "Who put the **Sun** at the centre, in 1543?",
@@ -451,7 +560,12 @@
     ],
     "correct": 1,
     "level": "VERY HARD",
-    "cardText": "☀️"
+    "cardText": "☀️",
+    "start": 251.526,
+    "keywordAt": 252.152,
+    "countdownStart": 255.092,
+    "reveal": 260.092,
+    "end": 263.299
    },
    {
     "q": "Which **vitamin** helps your blood clot?",
@@ -463,7 +577,12 @@
     ],
     "correct": 3,
     "level": "VERY HARD",
-    "cardText": "🩸"
+    "cardText": "🩸",
+    "start": 263.299,
+    "keywordAt": 263.668,
+    "countdownStart": 265.418,
+    "reveal": 270.418,
+    "end": 275.938
    },
    {
     "q": "How many **elements** are on the periodic table?",
@@ -475,7 +594,12 @@
     ],
     "correct": 2,
     "level": "LEGEND",
-    "cardText": "⚛️"
+    "cardText": "⚛️",
+    "start": 275.938,
+    "keywordAt": 277.282,
+    "countdownStart": 279.505,
+    "reveal": 284.505,
+    "end": 289.184
    },
    {
     "q": "Who measured the **electron's** charge with oil drops?",
@@ -487,7 +611,12 @@
     ],
     "correct": 0,
     "level": "LEGEND",
-    "cardText": "🛢️"
+    "cardText": "🛢️",
+    "start": 289.184,
+    "keywordAt": 290.074,
+    "countdownStart": 291.945,
+    "reveal": 296.945,
+    "end": 301.283
    },
    {
     "q": "Which mineral is **1** on the Mohs scale?",
@@ -499,7 +628,11 @@
     ],
     "correct": 3,
     "level": "LEGEND",
-    "cardText": "🪨"
+    "cardText": "🪨",
+    "start": 301.283,
+    "countdownStart": 304.142,
+    "reveal": 309.142,
+    "end": 314.249
    },
    {
     "q": "Which element is named after **Poland**?",
@@ -511,7 +644,12 @@
     ],
     "correct": 1,
     "level": "LEGEND",
-    "cardText": "📜"
+    "cardText": "📜",
+    "start": 314.249,
+    "keywordAt": 315.9,
+    "countdownStart": 316.579,
+    "reveal": 321.579,
+    "end": 325.696
    },
    {
     "q": "Which element is the most **electronegative**?",
@@ -523,7 +661,12 @@
     ],
     "correct": 0,
     "level": "LEGEND",
-    "cardText": "🧲"
+    "cardText": "🧲",
+    "start": 325.696,
+    "keywordAt": 327.074,
+    "countdownStart": 328.173,
+    "reveal": 333.173,
+    "end": 337.108
    },
    {
     "q": "Carbon-14 **half-life** is about…?",
@@ -535,8 +678,51 @@
     ],
     "correct": 2,
     "level": "LEGEND",
-    "cardText": "⏳"
+    "cardText": "⏳",
+    "start": 337.108,
+    "countdownStart": 340.339,
+    "reveal": 345.339,
+    "end": 350.737
    }
-  ]
+  ],
+  "audio": "audio/science-quiz-30-1.mp3",
+  "outroStart": 350.737,
+  "durationInSeconds": 360.524
+ },
+ "qa": {
+  "lufs": -21.7,
+  "truePeak": -1.9,
+  "lra": 6.7,
+  "normalized": true,
+  "frozenShare": 0.365,
+  "longestFreezeSec": 7.4,
+  "frame0Luma": 208.5,
+  "hasAudio": true,
+  "durationSec": 365.1,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [
+   "Standbild 7.4 s"
+  ],
+  "blocked": []
+ },
+ "_thumb": "/home/runner/work/could-you-pass/could-you-pass/autopilot/thumbs/science-quiz-30-1-B.jpg",
+ "thumbTest": {
+  "order": [
+   "B",
+   "A",
+   "C"
+  ],
+  "current": "B",
+  "since": "2026-12-01",
+  "results": {},
+  "done": false
+ },
+ "scheduledFor": "2026-12-01T14:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "h1pQb-z0jc0",
+  "at": "2026-12-01T06:35"
  }
 }
