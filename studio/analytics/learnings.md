@@ -69,3 +69,6 @@ Owner: "die alten Geschichten interessieren keinen" → Myth Dug Up Shorts AND l
 - mythdugup: 14 news shorts median ~29 (Troy 913) → recommendation to owner for 02.12. verdict; added contrarian title pattern (d) from Logically Answered.
 - wildlytrue: single-animal stories 4/4 below median → stopped, moscow dogs cancelled; next Mario mustache (gaming), freeze-alive list, "What is THIS?" mystery test.
 - Competitors unchanged (all ≥ 3, producing outliers). intel-media still thumbnails only. No engine/slot changes. No queued longs; no "thumb": false.
+
+## 2026-12-01 – SWIPE military history (owner-approved)
+- hiddenfrontlines: 6 military-history channels, 303 videos – all big outliers are Shorts (Operations Room 556×/208×, Simple History 23–36×), longs flat (max 7.6×). Pattern = ONE object/moment + ONE surprising detail shown in the first seconds → confirms format A (absurd single object) within its 2/7 share; B stays main. Own objects only, never Simple History's (bottle-opener rifle, AK/M16 hybrid, Panzer Maus). Details in hiddenfrontlines/plan.md "SWIPE 01.12.".
