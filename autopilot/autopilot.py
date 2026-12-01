@@ -375,7 +375,8 @@ def build_audio(item, out_mp3):
 
 # ---------------------------------------------------------------- Upload
 PUBLISH_AT = {'short': '16:00', 'long': '14:00'}  # deutsche Uhrzeit
-SHORT_SLOTS = ['12:00', '15:00', '18:00', '21:00']  # ab 3.12.: ≥ 3 h Abstand (FD #8 16:00 nur 37 Views n. 14 h, 2 h nach Upside Down 14:00)
+SHORT_SLOTS = ['12:00', '16:00', '21:00']  # ab 2.12.: zurück auf 3 Shorts/Tag (30.11.-Shorts n. 1 T nur 0,9–1,4k = > 30 % unter Vorwoche, Abos +8 in 13 h)
+# alt: SHORT_SLOTS = ['12:00', '15:00', '18:00', '21:00']  # ab 3.12.: ≥ 3 h Abstand (FD #8 16:00 nur 37 Views n. 14 h, 2 h nach Upside Down 14:00)
 # alt:  # 4 Shorts pro Tag – Besitzer 28.11.: Fokus 3 Mio. Shorts-Views; Longs Di/Do/Sa 14:00 parallel
 PER_DAY = {'short': len(SHORT_SLOTS), 'long': 1}
 # Lange Videos nur noch an festen Tagen (0 = Montag): Di, Do, Sa. Grund (09.11.): 20 tägliche Longs seit 22.10.

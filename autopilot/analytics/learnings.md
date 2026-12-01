@@ -1094,3 +1094,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Abos/Video: RoF #3 8 · MS #2 6 · RoF #4 6 · FD #7 3 · Flag-Blitz-Long 0 (90 Views, Ø 26 %) → Longs weiter schwach.
 - Regel neu: Plan-Paare vor Anlage immer gegen queue/done prüfen – 5 von 8 geplanten FD-Paaren (4./5.12.) waren schon gelaufen. Monaco/Indonesien nie als Duell (flag-icons rendert beide 4:3 → identisch).
 - 5.12. noch offen: 12:00 MS #8, 14:00 Long, 18:00 Labor, 21:00 RoF #11 (Achtung: tr- und gr-Fakes schon in RoF #4/#5 benutzt → andere Länder).
+
+## 2026-12-01 13:30 – STRATEGIE (Besitzer-Screenshot: „Die Shorts laufen nicht mehr oder? Abos 214“) – GILT AB 2.12.
+- Befund: Shorts nicht tot, aber klar schwächer. Gleiches Alter (≈ 1 T): 27./28.11. FD #6 8,3k · MS #2 6,6k · RoF #3 2,4k → 30.11. FD #9 1,4k · MS #4 1,3k · UD #2 1,1k · RoF #6 0,9–1,0k (≈ −50 % und mehr). Abos: +35 in 29 h (bis 30.11.) → +8 in 13 h (214). MS #5 heute 230 n. 74 min (FD #8 „tot“ hatte 4 n. 3 h → kein Totalausfall).
+- Ursache (Hypothese): seit 29.11. 4 Shorts/Tag im fast gleichen Duell-Look → Kannibalisierung/Ermüdung. Vorab vereinbarte Regel („Median fällt > 30 % → weniger Shorts“) greift.
+- **Ab 2.12. max. 3 Shorts/Tag** (SHORT_SLOTS 12/16/21, Fallback füllt ohnehin nur bis 3). Upside Down nur noch jeden 2. Tag. Umgeplant: UD (Germany) 2.12. → 6.12. als #4; FD #12 Chad 3.12. → 4.12. 12:00; UD China → #3 am 4.12.; RoF #10 Japan 4.12. → 5.12. 21:00; Finland → FD #13 (5.12.), Tuvalu → FD #14 (6.12.).
+- Verdict 5.12.: Median der 2.–4.12.-Shorts n. 1 T ≥ 2.000 → 3/Tag bleibt; sonst Look-Wechsel stärker (Flashlight/neue Renderer) statt mehr Volumen.
