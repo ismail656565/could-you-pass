@@ -1,0 +1,1919 @@
+{
+ "title": "Musk Wants to Merge SpaceX and Tesla",
+ "mood": "tense",
+ "cast": {
+  "musk": {
+   "skin": "fair",
+   "outfit": "tshirt",
+   "color": "#1C1B22",
+   "hair": "short",
+   "hair_col": "#5A3E2B"
+  },
+  "chair": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#3B4660",
+   "tie": "#7A1F1F",
+   "hair": "short",
+   "hair_col": "#9A9AA2",
+   "glasses": true
+  },
+  "banker": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "shirt": "#E8E8E8",
+   "tie": "#C9822F",
+   "hair": "slick",
+   "hair_col": "#1C1B22"
+  },
+  "investor": {
+   "skin": "brown",
+   "outfit": "hoodie",
+   "color": "#3E7CB1",
+   "hair": "curly",
+   "hair_col": "#1C1B22"
+  },
+  "analyst": {
+   "skin": "olive",
+   "outfit": "dress",
+   "color": "#7A1F4E",
+   "hair": "long",
+   "hair_col": "#3B2A1E",
+   "glasses": true
+  },
+  "judge": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1C1B22",
+   "tie": "#1C1B22",
+   "hair": "short",
+   "hair_col": "#E8E8E8",
+   "beard": true
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "musk",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "2 GIANTS",
+     "at": "valuable",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    1,
+    2
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "ELECTRIC CARS",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "ROCKETS",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    3
+   ],
+   "who": "musk",
+   "set": "office",
+   "time": "night",
+   "emotion": "happy",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "ONE COMPANY",
+     "at": "one",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "ELON MUSK",
+    "sub": "SPACEX & TESLA",
+    "at": "now"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    4
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "COMMITTEES",
+     "at": 0.04,
+     "top": "OCT",
+     "text": "20"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    5,
+    6
+   ],
+   "time": "night",
+   "tag": "WALL STREET"
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    7
+   ],
+   "count": 8,
+   "emotion": "worried",
+   "at": 0.05
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    8
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "BIGGEST EVER?",
+     "at": "biggest",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    9
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "$1 TRILLION",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "HIGH HURDLE",
+     "at": 0.29
+    },
+    {
+     "name": "book",
+     "label": "OLD CASE",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    10,
+    12
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "PROVEN",
+     "at": "proven",
+     "color": "lime"
+    },
+    {
+     "text": "DEBATED",
+     "at": "debated",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Rocket Goes Public",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    13,
+    14
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 520,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SPACEX",
+     "at": "spacex",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    15
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "ROCKETS",
+     "at": 0.04
+    },
+    {
+     "name": "heart",
+     "label": "ASTRONAUTS",
+     "at": 0.29
+    },
+    {
+     "name": "phone",
+     "label": "STARLINK",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    16
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "THE SURPRISE",
+     "at": 0.04,
+     "top": "FEB",
+     "text": "2026"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    17
+   ],
+   "who": "musk",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "+ xAI",
+     "at": "xai",
+     "color": "lime"
+    },
+    {
+     "text": "GROK",
+     "at": "grok",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    18
+   ],
+   "value": {
+    "from": 0,
+    "to": 1,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " TRILLION"
+   },
+   "caption": "SPACEX VALUE AFTER xAI DEAL",
+   "icon": "trophy"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    19
+   ],
+   "who": "analyst",
+   "set": "office",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "MOST VALUABLE",
+     "at": "valuable",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    20,
+    21
+   ],
+   "left": {
+    "who": "musk",
+    "title": "ROCKETS",
+    "emotion": "happy",
+    "at": 0.05
+   },
+   "right": {
+    "who": "analyst",
+    "title": "CHATBOTS",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "WHY?",
+    "at": "why",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    22,
+    23
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "musk",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "DATA CENTERS IN SPACE",
+     "at": "space",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    24,
+    25
+   ],
+   "who": "investor",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "NOT CONVINCED",
+     "at": "convinced",
+     "color": "red"
+    },
+    {
+     "text": "VOTE WITH MONEY",
+     "at": "money",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    26,
+    27
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "SEC FILING",
+     "text": "SPACEX S-1 \u00b7 MAY 2026",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "FILED",
+    "at": "filed",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    28
+   ],
+   "time": "day",
+   "tag": "NASDAQ"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    29
+   ],
+   "value": {
+    "from": 0,
+    "to": 135,
+    "at": 0.06,
+    "prefix": "$"
+   },
+   "caption": "PRICE SET EARLY",
+   "icon": "shopping"
+  },
+  {
+   "kind": "table",
+   "s": [
+    30,
+    31
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "REUTERS",
+     "text": "'TAKE IT OR LEAVE IT'",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NO TEST",
+    "at": "test",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    32,
+    33
+   ],
+   "who": "banker",
+   "set": "office",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "BOLD",
+     "at": "bold",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    34
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "DAY ONE",
+     "at": 0.04,
+     "top": "JUN",
+     "text": "12"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    35
+   ],
+   "value": {
+    "from": 0,
+    "to": 75,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION"
+   },
+   "caption": "RAISED IN THE IPO",
+   "icon": "shopping"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    36
+   ],
+   "who": "banker",
+   "set": "office",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "LARGEST EVER",
+     "at": "largest",
+     "color": "lime"
+    }
+   ],
+   "lower_third": {
+    "name": "RECORD IPO",
+    "sub": "NASDAQ",
+    "at": "offering"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    37
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "$1.77 TRILLION",
+     "at": 0.04
+    },
+    {
+     "name": "shopping",
+     "label": "AT $135",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    38
+   ],
+   "value": {
+    "from": 0,
+    "to": 19,
+    "at": 0.06,
+    "prefix": "+",
+    "suffix": "%"
+   },
+   "caption": "FIRST DAY JUMP",
+   "icon": "trophy"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    39,
+    40
+   ],
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "CLOSE: $161",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "$2.1 TRILLION",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    41
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "musk",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "labels": [
+    {
+     "text": "FIRST TRILLIONAIRE",
+     "at": "trillionaire",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    42,
+    43
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "UNSTOPPABLE?",
+     "at": "unstoppable",
+     "color": "cream"
+    },
+    {
+     "text": "IT WASN'T",
+     "at": "wasn't",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Fall",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    44
+   ],
+   "value": {
+    "from": 0,
+    "to": 5,
+    "at": 0.06,
+    "suffix": "%"
+   },
+   "caption": "OF SHARES SOLD TO THE PUBLIC",
+   "icon": "lock"
+  },
+  {
+   "kind": "table",
+   "s": [
+    45
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "NEW YORK TIMES",
+     "text": "SPECIAL WAIVER FOR TINY FLOAT",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "WAIVER",
+    "at": "waiver",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    46,
+    47
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "SCARCITY",
+     "at": "scarcity",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    48
+   ],
+   "value": {
+    "from": 0,
+    "to": 211,
+    "at": 0.06,
+    "prefix": "$"
+   },
+   "caption": "THE PEAK",
+   "icon": "trophy"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    49
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "investor",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "stressed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "GRAVITY",
+     "at": "gravity",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    50,
+    51
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "$20 BILLION",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "STOCK FELL",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    52
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "FORTUNE \u00b7 JULY",
+     "text": "BELOW THE $135 OFFER PRICE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "BELOW",
+    "at": "below",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    53
+   ],
+   "value": {
+    "from": 0,
+    "to": 40,
+    "at": 0.06,
+    "prefix": "-",
+    "suffix": "%"
+   },
+   "caption": "BELOW THE PEAK",
+   "icon": "warning"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    54,
+    55
+   ],
+   "who": "investor",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "LOSING MONEY",
+     "at": "losing",
+     "color": "red"
+    },
+    {
+     "text": "EVEN MORE",
+     "at": "more",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    56
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "analyst",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WARNED",
+     "at": "warned",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    57,
+    58
+   ],
+   "left": {
+    "who": "analyst",
+    "title": "DAMODARAN: $1.3T",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "banker",
+    "title": "MORNINGSTAR: $780B",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "OVERVALUED?",
+    "at": "morningstar",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    59
+   ],
+   "who": "analyst",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "BEHIND THE CURTAIN",
+     "at": "curtain",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "JIM CHANOS",
+    "sub": "SHORT SELLER",
+    "at": "chanos"
+   }
+  },
+  {
+   "kind": "walk",
+   "s": [
+    60,
+    61
+   ],
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "musk"
+    }
+   ],
+   "tag": "FROM PEAK TO EARTH",
+   "labels": [
+    {
+     "text": "TRILLIONAIRE LOST",
+     "at": "lost",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    62,
+    63
+   ],
+   "who": "ava",
+   "set": "void",
+   "time": "night",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE TWIST",
+     "at": "twist",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    64
+   ],
+   "value": {
+    "from": 0,
+    "to": 40,
+    "at": 0.06,
+    "prefix": "+",
+    "suffix": "%"
+   },
+   "caption": "TESLA SINCE LATE JULY",
+   "icon": "trophy"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    65,
+    67
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "investor",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE BET",
+     "at": "bet",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Merger Idea",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    68,
+    69
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "IT'S OFFICIAL",
+     "at": 0.04,
+     "top": "OCT",
+     "text": "20"
+    },
+    {
+     "name": "lock",
+     "label": "2 COMMITTEES",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    70
+   ],
+   "who": "musk",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "CONFIRMED",
+     "at": "confirmed",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    71
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "SPACEX FILING",
+     "text": "COMMITTEE \u00b7 BOARD \u00b7 CONTROLLING SHAREHOLDER",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "APPROVAL",
+    "at": "approval",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    72
+   ],
+   "who": "chair",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "IT'S MUSK",
+     "at": "musk",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    73
+   ],
+   "value": {
+    "from": 0,
+    "to": 80,
+    "at": 0.06,
+    "suffix": "%+"
+   },
+   "caption": "MUSK'S VOTING POWER AT SPACEX",
+   "icon": "lock"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    74
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WHY MERGE?",
+     "at": "merge",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    75
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "chair",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ONE MACHINE",
+     "at": "machine",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    76,
+    77
+   ],
+   "left": {
+    "who": "musk",
+    "title": "TESLA: CARS, ROBOTS",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "banker",
+    "title": "SPACEX: ROCKETS, AI",
+    "emotion": "confident",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "COMBINED",
+    "at": "starlink",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    78
+   ],
+   "icons": [
+    {
+     "name": "brain",
+     "label": "AI RACE",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "EARTH",
+     "at": 0.29
+    },
+    {
+     "name": "bulb",
+     "label": "SPACE",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    79,
+    81
+   ],
+   "left": {
+    "who": "investor",
+    "title": "SHAREHOLDERS?",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "musk",
+    "title": "MUSK?",
+    "emotion": "confident",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "WHO GAINS?",
+    "at": "gain",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    82,
+    83
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "musk",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NOT QUIET",
+     "at": "quiet",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    84
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "DECRYPT",
+     "text": "'AN ODD KABUKI DANCE'",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "QUOTE",
+    "at": "kabuki",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    85
+   ],
+   "who": "chair",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "A MESS",
+     "at": "mess",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "REUTERS",
+    "sub": "REPORTED",
+    "at": "reuters"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    86,
+    87
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "chair",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ARM'S LENGTH",
+     "at": "length",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    88,
+    89
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "10 YEARS AGO",
+     "at": "ten",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Hurdle",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    90
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "SOLARCITY DEAL",
+     "at": 0.04,
+     "top": "YEAR",
+     "text": "2016"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    91
+   ],
+   "who": "musk",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "COUSINS",
+     "at": "cousins",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    92
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "SOLARCITY DEAL",
+     "text": "ABOUT $2.6 BILLION",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "$2.6 BILLION",
+    "at": "price",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    93
+   ],
+   "count": 8,
+   "emotion": "angry",
+   "at": 0.05
+  },
+  {
+   "kind": "wide",
+   "s": [
+    94,
+    95
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "investor",
+     "x": 960,
+     "emotion": "angry",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "RESCUE?",
+     "at": "rescuing",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    96
+   ],
+   "who": "judge",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "MUSK WINS",
+     "at": "sided",
+     "color": "lime"
+    }
+   ],
+   "lower_third": {
+    "name": "DELAWARE",
+    "sub": "SUPREME COURT",
+    "at": "supreme"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    97,
+    98
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "judge",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WATCHED",
+     "at": "watched",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    99
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE VOTE",
+     "at": "vote",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    100
+   ],
+   "value": {
+    "from": 0,
+    "to": 50,
+    "at": 0.06,
+    "suffix": "%+"
+   },
+   "caption": "OF ALL OUTSTANDING SHARES",
+   "icon": "lock"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    101,
+    102
+   ],
+   "left": {
+    "who": "chair",
+    "title": "VOTES CAST",
+    "emotion": "thinking",
+    "at": 0.05
+   },
+   "right": {
+    "who": "investor",
+    "title": "EVERY SHARE",
+    "emotion": "shocked",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "ALL SHARES",
+    "at": "exists",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    103
+   ],
+   "who": "musk",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "HIGH HURDLE",
+     "at": "hurdle",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    104,
+    105
+   ],
+   "count": 10,
+   "emotion": "worried",
+   "at": 0.05
+  },
+  {
+   "kind": "wide",
+   "s": [
+    106
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 520,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "TURNOUT",
+     "at": "turnout",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    107,
+    108
+   ],
+   "value": {
+    "from": 0,
+    "to": 57,
+    "at": 0.06,
+    "suffix": "%"
+   },
+   "caption": "MUSK'S POWER AFTER MERGER?",
+   "icon": "lock"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    109,
+    110
+   ],
+   "left": {
+    "who": "banker",
+    "title": "GOOD THING",
+    "emotion": "happy",
+    "at": 0.05
+   },
+   "right": {
+    "who": "investor",
+    "title": "THE PROBLEM",
+    "emotion": "worried",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "POWER",
+    "at": "problem",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    111,
+    112
+   ],
+   "icons": [
+    {
+     "name": "gift",
+     "label": "PAY PLAN",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "UP TO $1T",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    113
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "judge",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "REGULATORS",
+     "at": "regulators",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    114,
+    115
+   ],
+   "places": [
+    {
+     "name": "UNITED STATES"
+    },
+    {
+     "name": "EUROPE"
+    },
+    {
+     "name": "CHINA"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    116
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "THURSDAY?",
+     "at": "thursday",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    117
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "TESLA MEETING",
+     "at": 0.04,
+     "top": "DEC",
+     "text": "3"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    118,
+    119
+   ],
+   "who": "chair",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "NO AGREEMENT",
+     "at": "agreement",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    120
+   ],
+   "value": {
+    "from": 0,
+    "to": 50,
+    "at": 0.06,
+    "suffix": "%"
+   },
+   "caption": "CHANCE OF ANNOUNCEMENT",
+   "icon": "hourglass"
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    121
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 520,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "FACTS",
+     "at": "facts",
+     "color": "lime"
+    },
+    {
+     "text": "HYPE",
+     "at": "hype",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    122
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "PROVEN",
+     "text": "xAI MERGER \u00b7 IPO AT $135",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    123
+   ],
+   "value": {
+    "from": 0,
+    "to": 40,
+    "at": 0.06,
+    "prefix": "-",
+    "suffix": "%"
+   },
+   "caption": "PROVEN: BELOW PEAK",
+   "icon": "warning"
+  },
+  {
+   "kind": "table",
+   "s": [
+    124,
+    125
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "PROVEN",
+     "text": "COMMITTEES \u00b7 MEETING DEC 3",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    126,
+    127
+   ],
+   "who": "chair",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "NO DEAL TERMS",
+     "at": "terms",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    128,
+    130
+   ],
+   "left": {
+    "who": "banker",
+    "title": "AI GIANT",
+    "emotion": "happy",
+    "at": 0.05
+   },
+   "right": {
+    "who": "investor",
+    "title": "ANOTHER SOLARCITY",
+    "emotion": "worried",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    131
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "50% YES?",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "REGULATORS",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    132,
+    134
+   ],
+   "left": {
+    "who": "analyst",
+    "title": "WORTH LESS",
+    "emotion": "thinking",
+    "at": 0.05
+   },
+   "right": {
+    "who": "banker",
+    "title": "WORTH MORE",
+    "emotion": "happy",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    135,
+    136
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "BIGGEST MARRIAGE",
+     "at": "marriage",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    137,
+    138
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "STILL BEING DUG UP"
+   }
+  }
+ ]
+}
