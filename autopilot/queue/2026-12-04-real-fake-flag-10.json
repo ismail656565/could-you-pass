@@ -1,0 +1,114 @@
+{
+ "id": "real-fake-flag-10",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #10 Can You Spot the Real Japan? 🧐 #shorts",
+  "description": "From your comments: Japan! One flag is real, one is a sneaky fake – pick the real one before the countdown ends 🧐 Japan, Palau, Niger and Rwanda.\nComment your score out of 4 👇\n\nFollow – Real or Fake Flag #11 drops tomorrow! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), fakes edited by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "fake flag",
+   "spot the fake flag",
+   "flag quiz",
+   "guess the flag",
+   "japan flag",
+   "palau flag",
+   "niger flag",
+   "rwanda flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "From your comments: Japan 🇯🇵 Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-10",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #10",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 11",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "JAPAN",
+    "think": 2.6,
+    "a": {
+     "flag": "jp",
+     "name": "Japan"
+    },
+    "b": {
+     "flag": "fake/jp-offset",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which is the real Japan? Left, or right?",
+     "a": "Left! Japan's red sun sits right in the middle."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "PALAU",
+    "think": 2.3,
+    "a": {
+     "flag": "fake/pw-center",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "pw",
+     "name": "Palau"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Palau?",
+     "a": "Right! Palau's moon sits a little toward the pole."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "NIGER",
+    "think": 2.0,
+    "a": {
+     "flag": "ne",
+     "name": "Niger"
+    },
+    "b": {
+     "flag": "fake/ne-small",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Niger?",
+     "a": "Left! The orange circle is bigger."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "RWANDA",
+    "think": 1.8,
+    "a": {
+     "flag": "fake/rw-hoist",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "rw",
+     "name": "Rwanda"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Rwanda?",
+     "a": "Right! The sun shines on the far side. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

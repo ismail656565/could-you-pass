@@ -1,0 +1,112 @@
+{
+ "id": "flag-duel-13",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #13: Which One Is Tuvalu? The Last One Is Brutal 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Austria, Tunisia, Slovakia and Tuvalu.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow – a new flag duel drops every day! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "austria vs lebanon",
+   "tunisia vs turkey",
+   "slovakia vs serbia",
+   "tuvalu vs fiji",
+   "geography quiz",
+   "left or right",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 Play with a friend – first to 4/4 wins!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-13",
+  "type": "flagduel",
+  "title": "Who Is AUSTRIA? Left or Right?",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 14",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "AUSTRIA",
+    "think": 2.6,
+    "a": {
+     "flag": "at",
+     "name": "Austria"
+    },
+    "b": {
+     "flag": "lb",
+     "name": "Lebanon"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Austria? Left, or right?",
+     "a": "Left! No tree, just red, white, red."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "TUNISIA",
+    "think": 2.3,
+    "a": {
+     "flag": "tr",
+     "name": "Turkey"
+    },
+    "b": {
+     "flag": "tn",
+     "name": "Tunisia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Tunisia?",
+     "a": "Right! Tunisia's moon sits in a white circle."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "SLOVAKIA",
+    "think": 2.0,
+    "a": {
+     "flag": "sk",
+     "name": "Slovakia"
+    },
+    "b": {
+     "flag": "rs",
+     "name": "Serbia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Slovakia?",
+     "a": "Left! White on top. Serbia starts with red."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "TUVALU",
+    "think": 1.8,
+    "a": {
+     "flag": "fj",
+     "name": "Fiji"
+    },
+    "b": {
+     "flag": "tv",
+     "name": "Tuvalu"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Tuvalu?",
+     "a": "Right! Nine stars, one for each island. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

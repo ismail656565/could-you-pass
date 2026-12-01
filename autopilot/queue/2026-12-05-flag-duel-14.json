@@ -1,0 +1,112 @@
+{
+ "id": "flag-duel-14",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Quiz #14: Which One Is Finland? The Last One Is Brutal 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Finland, Norway, Sweden and Liberia. Happy Independence Day tomorrow, Finland! 🇫🇮\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow – a new flag duel drops every day! 🧠\n\n#flagquiz #flags #geography #guesstheflag #finland #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "finland vs iceland",
+   "norway vs denmark",
+   "sweden vs aland",
+   "liberia vs malaysia",
+   "nordic flags",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 Play with a friend – first to 4/4 wins!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-14",
+  "type": "flagduel",
+  "title": "Who Is FINLAND? Left or Right?",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 15",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "FINLAND",
+    "think": 2.6,
+    "a": {
+     "flag": "fi",
+     "name": "Finland"
+    },
+    "b": {
+     "flag": "is",
+     "name": "Iceland"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Finland? Left, or right?",
+     "a": "Left! Blue cross on white, and Independence Day is on Sunday."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "NORWAY",
+    "think": 2.3,
+    "a": {
+     "flag": "dk",
+     "name": "Denmark"
+    },
+    "b": {
+     "flag": "no",
+     "name": "Norway"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Norway?",
+     "a": "Right! Norway adds a blue cross inside the white."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "SWEDEN",
+    "think": 2.0,
+    "a": {
+     "flag": "se",
+     "name": "Sweden"
+    },
+    "b": {
+     "flag": "ax",
+     "name": "Aland Islands"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Sweden?",
+     "a": "Left! Just a gold cross. Aland adds red."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "LIBERIA",
+    "think": 1.8,
+    "a": {
+     "flag": "my",
+     "name": "Malaysia"
+    },
+    "b": {
+     "flag": "lr",
+     "name": "Liberia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Liberia?",
+     "a": "Right! One white star, no moon. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

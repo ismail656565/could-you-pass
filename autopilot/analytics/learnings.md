@@ -1086,3 +1086,11 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - FD #8 Moldova 72 Views n. 1,6 T = tot (3. Duell in 4 h). Kein Re-Upload.
 - Zuschauer-Check: Zambia-Adler ist offiziell **orange** (Wikipedia/CIA) – unser Text war korrekt.
 - Konkurrenz neu: Studio Seven „First To Connect The Words Wins“ 101k (Wettlauf-Muster) → Backlog „First to Name the Flag Wins“.
+
+## 2026-12-01 07:30 – Produktion
+- **Bug behoben:** Workflow-Prüfung „Tagesziel“ lief beim Mitternachtslauf (23:55 UTC Start, Check 00:00 UTC) gegen den NEUEN UTC-Tag ohne Uploads → falscher roter Lauf 46540867555. Fix: Check erst ab 07:00 UTC (Hauptlauf 07:15).
+- Shorts 30.11. n. ≈ 1 T (publicViews): MS #4 1.211 · FD #9 1.261 · UD #2 1.041 · RoF #6 697 → klar unter Flaggen-Median ≈ 4.000; Spätzünder abwarten (MS #3 7.648, MS #2 6.616, RoF #4 4.724).
+- Stayed/Ø angesehen der Flaggen-Duelle stabil hoch: RoF #4 61 % stayed / 84 % Ø, FD #7 56 % / 82 %, MS #2 55 % / 85 %, RoF #3 59 % / 90 % → Format hält, Reichweite schwankt durch Look-Ermüdung, nicht durch Inhalt.
+- Abos/Video: RoF #3 8 · MS #2 6 · RoF #4 6 · FD #7 3 · Flag-Blitz-Long 0 (90 Views, Ø 26 %) → Longs weiter schwach.
+- Regel neu: Plan-Paare vor Anlage immer gegen queue/done prüfen – 5 von 8 geplanten FD-Paaren (4./5.12.) waren schon gelaufen. Monaco/Indonesien nie als Duell (flag-icons rendert beide 4:3 → identisch).
+- 5.12. noch offen: 12:00 MS #8, 14:00 Long, 18:00 Labor, 21:00 RoF #11 (Achtung: tr- und gr-Fakes schon in RoF #4/#5 benutzt → andere Länder).

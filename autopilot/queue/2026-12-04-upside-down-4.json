@@ -1,0 +1,113 @@
+{
+ "id": "upside-down-4",
+ "publishAt": "15:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #4: Spot the Real China 🙃 #shorts",
+  "description": "You asked for China! One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 China, Vietnam, the Philippines and Nepal.\nComment your score out of 4 👇\n\nFollow – Upside Down Flag Quiz #5 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), flipped versions edited by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "china flag",
+   "vietnam flag",
+   "philippines flag",
+   "nepal flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "You asked for it 👀 China 🇨🇳 Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "upside-down-4",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #4",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 5",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "CHINA",
+    "think": 2.6,
+    "a": {
+     "flag": "cn",
+     "name": "China"
+    },
+    "b": {
+     "flag": "fake/cn-flip",
+     "name": "Upside down"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which is the real China? Left, or right?",
+     "a": "Left! The big star sits top left, by the pole."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "VIETNAM",
+    "think": 2.3,
+    "a": {
+     "flag": "fake/vn-flip",
+     "name": "Upside down"
+    },
+    "b": {
+     "flag": "vn",
+     "name": "Vietnam"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Vietnam?",
+     "a": "Right! The star points up."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "PHILIPPINES",
+    "think": 2.0,
+    "a": {
+     "flag": "ph",
+     "name": "Philippines"
+    },
+    "b": {
+     "flag": "fake/ph-flip",
+     "name": "Upside down"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Philippines?",
+     "a": "Left! Blue on top. Red on top only flies in wartime."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "NEPAL",
+    "think": 1.8,
+    "a": {
+     "flag": "fake/np-mirror",
+     "name": "Mirrored"
+    },
+    "b": {
+     "flag": "np",
+     "name": "Nepal"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Nepal?",
+     "a": "Right! The straight edge is by the pole. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

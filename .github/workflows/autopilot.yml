@@ -138,6 +138,10 @@ jobs:
                   continue
           print(f"Today's completed uploads: Shorts={counts['short']}, long={counts['long']}")
           need_long = 1 if datetime.date.today().weekday() in (1, 3, 5) else 0  # lange Videos nur Di/Do/Sa
+          if datetime.datetime.utcnow().hour < 7:
+              # Läufe nach Mitternacht (UTC) vor dem Hauptlauf 07:15 UTC: Tagesproduktion hat noch nicht begonnen
+              print("Vor dem Hauptlauf (07:00 UTC) – Tagesziel wird noch nicht geprüft.")
+              raise SystemExit(0)
           if counts["short"] < 2 or counts["long"] < need_long:
               raise SystemExit(f"DAILY TARGET NOT MET: expected 2 Shorts and {need_long} long video(s). Workflow must stay red.")
           PY
