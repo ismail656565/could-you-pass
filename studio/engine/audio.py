@@ -122,6 +122,21 @@ CHORDS = {
     "G6": [43, 55, 59, 62, 64], "Dm9": [38, 53, 57, 60, 64], "Esus": [40, 52, 57, 59, 64],
 }
 
+_WARNED = set()
+
+
+def _chord(ch):
+    """chord name -> notes; unknown names fall back to a chord with the same root (e.g. 'G' -> 'G6', 'E' -> 'Esus')
+    instead of crashing the whole render"""
+    if ch in CHORDS: return CHORDS[ch]
+    for k in CHORDS:
+        if k[0] == str(ch)[:1]:
+            if ch not in _WARNED: _WARNED.add(ch); print(f'audio: unknown chord {ch!r}, using {k!r}')
+            return CHORDS[k]
+    if ch not in _WARNED: _WARNED.add(ch); print(f'audio: unknown chord {ch!r}, using Am9')
+    return CHORDS['Am9']
+
+
 def render_score(T, sections, events, seed=0):
     """sections: list of dict(t0,t1,chords:[names], bright:(b0,b1), gain:(g0,g1), pulse:bool, plucks:density, ticks:bool)
        events: list of dict(t, kind, ...)"""
@@ -135,13 +150,13 @@ def render_score(T, sections, events, seed=0):
         seglen = (t1 - t0) / len(chords)
         for ci, ch in enumerate(chords):
             c0 = t0 + ci * seglen; dur = seglen + 1.4
-            for k, m in enumerate(CHORDS[ch]):
+            for k, m in enumerate(_chord(ch)):
                 f = mtof(m)
                 e = env_ar(int(dur * SR), 0.9 if ci or si else 0.4, 1.4)
                 v = 0.11 if m < 50 else 0.07
                 for buf, br in ((pad_d, False), (pad_b, True)):
                     x = pad_note(f, dur, br, seed=k + 10 * ci) * e * v
-                    add(buf, pan(x, -0.5 + k / max(1, len(CHORDS[ch]) - 1)), c0)
+                    add(buf, pan(x, -0.5 + k / max(1, len(_chord(ch)) - 1)), c0)
         i0, i1 = int(t0 * SR), int(t1 * SR)
         b0, b1 = s.get("bright", (0.2, 0.2)); g0, g1 = s.get("gain", (1, 1))
         bright_curve[i0:i1] = np.linspace(b0, b1, i1 - i0)
@@ -150,7 +165,7 @@ def render_score(T, sections, events, seed=0):
         tcur = t0; step = 0
         while tcur < t1 - 0.05:
             ch = chords[min(len(chords) - 1, int((tcur - t0) / seglen))]
-            notes = CHORDS[ch]
+            notes = _chord(ch)
             if s.get("pulse") and step % 2 == 0:
                 add(rhythm, pan(bass_pulse(mtof(notes[0] + (12 if notes[0] < 40 else 0))) * 0.22, 0), tcur)
             if s.get("plucks", 0) > 0 and rng.random() < s["plucks"]:

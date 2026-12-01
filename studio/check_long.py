@@ -29,7 +29,7 @@ def main(d):
     script = (d / 'script.txt').read_text()
     st = json.loads((d / 'story.json').read_text())
     meta = json.loads((d / 'meta.json').read_text())
-    for m in re.finditer(r'\b(?:[A-Z]\.){2,}|\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|etc|Inc|Co)\.', script):
+    for m in re.finditer(r'\b(?:[A-Z]\.){2,}|\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|etc|Inc|Co|No|no)\.', script):
         err.append(f'abbreviation with dots breaks sentence split: {m.group()!r}')
     if re.search(r'\d', '\n'.join(l for l in script.splitlines() if not l.startswith('#'))):
         warn.append('digits in script: write numbers as words')

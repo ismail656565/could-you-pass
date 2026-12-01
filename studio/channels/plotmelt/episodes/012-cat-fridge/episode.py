@@ -174,7 +174,7 @@ EPISODE = dict(
     caption=dict(y=0.88),
     stamps=[dict(at='L5:winning', text='WINNING', size=96, color=(200, 40, 30), x=540, y=230, rot=-6)],
     music=dict(sections=[(0, 'L2', ['Am9', 'Fmaj7'], dict(bright=(0.25, 0.35), ticks=True)),
-                         ('L2', 'L4', ['Dm9', 'E'], dict(bright=(0.35, 0.55), pulse=True, ticks=True)),
+                         ('L2', 'L4', ['Dm9', 'Esus'], dict(bright=(0.35, 0.55), pulse=True, ticks=True)),
                          ('L4', 'END', ['Fmaj7', 'Cmaj9'], dict(bright=(0.5, 0.35), gain=(1, 0.0), plucks=0.6))],
                events=[('L2:turned', 'impact', dict(level=0.4))]),
 )
