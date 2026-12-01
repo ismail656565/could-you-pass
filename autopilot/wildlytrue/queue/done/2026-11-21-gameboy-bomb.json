@@ -1,0 +1,581 @@
+{
+ "id": "gameboy-bomb",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "This Game Boy Survived a Bomb. It Still Turns On. 🎮 #shorts",
+  "description": "During the 1991 Gulf War, an explosive hit the barracks where US Army nurse Stephan Scoggins kept his Game Boy. The fire charred and blistered its front – but Nintendo found it still ran Tetris. It was shown, still switched on, at the Nintendo store in New York for years, until it was retired to Nintendo's headquarters in 2023.\n\n#gameboy #nintendo #tetris #gaminghistory #wildlytrue #shorts\n\nSources:\nhttps://www.military.com/off-duty/games/game-boy-survived-iraqi-bombing-during-gulf-war.html\nhttps://www.gamespot.com/articles/the-gulf-war-game-boy-is-finally-being-put-to-rest/1100-6515607/",
+  "tags": [
+   "gulf war game boy",
+   "game boy",
+   "nintendo",
+   "tetris",
+   "gaming history",
+   "retro gaming",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "What's the toughest gadget you've ever owned? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "IT STILL WORKS.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://www.military.com/off-duty/games/game-boy-survived-iraqi-bombing-during-gulf-war.html",
+   "https://www.gamespot.com/articles/the-gulf-war-game-boy-is-finally-being-put-to-rest/1100-6515607/"
+  ],
+  "beats": [
+   {
+    "text": "This Game Boy survived a bomb. And it still worked.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🎮",
+     "label": "Survived a bomb"
+    },
+    "start": 0.25,
+    "end": 3.75
+   },
+   {
+    "text": "In nineteen ninety-one, an army nurse took it to the Gulf War.",
+    "visual": {
+     "type": "number",
+     "value": 1991,
+     "raw": true,
+     "emoji": "🏜️",
+     "label": "Gulf War"
+    },
+    "start": 3.75,
+    "end": 7.59
+   },
+   {
+    "text": "Then an explosive hit his barracks, and a fire destroyed everything.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "💥",
+      "🔥"
+     ],
+     "label": "Barracks destroyed"
+    },
+    "start": 7.59,
+    "end": 11.57
+   },
+   {
+    "text": "The Game Boy came out charred, blistered, its buttons melted.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🫠",
+     "label": "Charred & melted"
+    },
+    "start": 11.57,
+    "end": 15.35
+   },
+   {
+    "text": "Nintendo switched it on. Tetris started playing.",
+    "impact": true,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🎮",
+      "🧱"
+     ],
+     "label": "Tetris still played"
+    },
+    "start": 15.35,
+    "end": 18.71
+   },
+   {
+    "text": "For years it ran nonstop in Nintendo's New York store.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🗽",
+     "label": "Nintendo New York store"
+    },
+    "start": 18.71,
+    "end": 22.17
+   },
+   {
+    "text": "In twenty twenty-three, it finally retired. Its screen had worn out first.",
+    "visual": {
+     "type": "number",
+     "value": 2023,
+     "raw": true,
+     "emoji": "📺",
+     "label": "Finally retired"
+    },
+    "start": 22.17,
+    "end": 27.48
+   }
+  ],
+  "look": "motion",
+  "audio": "audio/wt-gameboy-bomb.mp3",
+  "captions": [
+   {
+    "word": "This",
+    "start": 0.25,
+    "end": 0.544
+   },
+   {
+    "word": "Game",
+    "start": 0.569,
+    "end": 0.863
+   },
+   {
+    "word": "Boy",
+    "start": 0.889,
+    "end": 1.134
+   },
+   {
+    "word": "survived",
+    "start": 1.155,
+    "end": 1.645
+   },
+   {
+    "word": "a",
+    "start": 1.688,
+    "end": 1.835
+   },
+   {
+    "word": "bomb.",
+    "start": 1.847,
+    "end": 2.141
+   },
+   {
+    "word": "And",
+    "start": 2.347,
+    "end": 2.582
+   },
+   {
+    "word": "it",
+    "start": 2.602,
+    "end": 2.79
+   },
+   {
+    "word": "still",
+    "start": 2.807,
+    "end": 3.136
+   },
+   {
+    "word": "worked.",
+    "start": 3.164,
+    "end": 3.54
+   },
+   {
+    "word": "In",
+    "start": 3.753,
+    "end": 3.94
+   },
+   {
+    "word": "nineteen",
+    "start": 3.956,
+    "end": 4.423
+   },
+   {
+    "word": "ninety-one,",
+    "start": 4.463,
+    "end": 4.977
+   },
+   {
+    "word": "an",
+    "start": 5.022,
+    "end": 5.208
+   },
+   {
+    "word": "army",
+    "start": 5.225,
+    "end": 5.505
+   },
+   {
+    "word": "nurse",
+    "start": 5.529,
+    "end": 5.856
+   },
+   {
+    "word": "took",
+    "start": 5.884,
+    "end": 6.164
+   },
+   {
+    "word": "it",
+    "start": 6.189,
+    "end": 6.375
+   },
+   {
+    "word": "to",
+    "start": 6.392,
+    "end": 6.578
+   },
+   {
+    "word": "the",
+    "start": 6.595,
+    "end": 6.828
+   },
+   {
+    "word": "Gulf",
+    "start": 6.848,
+    "end": 7.128
+   },
+   {
+    "word": "War.",
+    "start": 7.153,
+    "end": 7.386
+   },
+   {
+    "word": "Then",
+    "start": 7.587,
+    "end": 7.856
+   },
+   {
+    "word": "an",
+    "start": 7.879,
+    "end": 8.058
+   },
+   {
+    "word": "explosive",
+    "start": 8.074,
+    "end": 8.567
+   },
+   {
+    "word": "hit",
+    "start": 8.61,
+    "end": 8.835
+   },
+   {
+    "word": "his",
+    "start": 8.854,
+    "end": 9.078
+   },
+   {
+    "word": "barracks,",
+    "start": 9.098,
+    "end": 9.546
+   },
+   {
+    "word": "and",
+    "start": 9.585,
+    "end": 9.81
+   },
+   {
+    "word": "a",
+    "start": 9.829,
+    "end": 9.964
+   },
+   {
+    "word": "fire",
+    "start": 9.975,
+    "end": 10.245
+   },
+   {
+    "word": "destroyed",
+    "start": 10.268,
+    "end": 10.761
+   },
+   {
+    "word": "everything.",
+    "start": 10.804,
+    "end": 11.342
+   },
+   {
+    "word": "The",
+    "start": 11.569,
+    "end": 11.809
+   },
+   {
+    "word": "Game",
+    "start": 11.83,
+    "end": 12.118
+   },
+   {
+    "word": "Boy",
+    "start": 12.144,
+    "end": 12.384
+   },
+   {
+    "word": "came",
+    "start": 12.405,
+    "end": 12.693
+   },
+   {
+    "word": "out",
+    "start": 12.718,
+    "end": 12.958
+   },
+   {
+    "word": "charred,",
+    "start": 12.979,
+    "end": 13.411
+   },
+   {
+    "word": "blistered,",
+    "start": 13.449,
+    "end": 13.977
+   },
+   {
+    "word": "its",
+    "start": 14.023,
+    "end": 14.263
+   },
+   {
+    "word": "buttons",
+    "start": 14.284,
+    "end": 14.716
+   },
+   {
+    "word": "melted.",
+    "start": 14.754,
+    "end": 15.138
+   },
+   {
+    "word": "Nintendo",
+    "start": 15.351,
+    "end": 15.88
+   },
+   {
+    "word": "switched",
+    "start": 15.926,
+    "end": 16.454
+   },
+   {
+    "word": "it",
+    "start": 16.5,
+    "end": 16.711
+   },
+   {
+    "word": "on.",
+    "start": 16.729,
+    "end": 16.941
+   },
+   {
+    "word": "Tetris",
+    "start": 17.139,
+    "end": 17.533
+   },
+   {
+    "word": "started",
+    "start": 17.567,
+    "end": 18.011
+   },
+   {
+    "word": "playing.",
+    "start": 18.049,
+    "end": 18.493
+   },
+   {
+    "word": "For",
+    "start": 18.711,
+    "end": 18.951
+   },
+   {
+    "word": "years",
+    "start": 18.971,
+    "end": 19.306
+   },
+   {
+    "word": "it",
+    "start": 19.335,
+    "end": 19.527
+   },
+   {
+    "word": "ran",
+    "start": 19.543,
+    "end": 19.782
+   },
+   {
+    "word": "nonstop",
+    "start": 19.803,
+    "end": 20.234
+   },
+   {
+    "word": "in",
+    "start": 20.271,
+    "end": 20.462
+   },
+   {
+    "word": "Nintendo's",
+    "start": 20.479,
+    "end": 21.005
+   },
+   {
+    "word": "New",
+    "start": 21.051,
+    "end": 21.29
+   },
+   {
+    "word": "York",
+    "start": 21.311,
+    "end": 21.598
+   },
+   {
+    "word": "store.",
+    "start": 21.623,
+    "end": 21.957
+   },
+   {
+    "word": "In",
+    "start": 22.166,
+    "end": 22.372
+   },
+   {
+    "word": "twenty",
+    "start": 22.389,
+    "end": 22.8
+   },
+   {
+    "word": "twenty-three,",
+    "start": 22.835,
+    "end": 23.502
+   },
+   {
+    "word": "it",
+    "start": 23.56,
+    "end": 23.765
+   },
+   {
+    "word": "finally",
+    "start": 23.783,
+    "end": 24.245
+   },
+   {
+    "word": "retired.",
+    "start": 24.285,
+    "end": 24.746
+   },
+   {
+    "word": "Its",
+    "start": 24.966,
+    "end": 25.201
+   },
+   {
+    "word": "screen",
+    "start": 25.221,
+    "end": 25.596
+   },
+   {
+    "word": "had",
+    "start": 25.629,
+    "end": 25.863
+   },
+   {
+    "word": "worn",
+    "start": 25.883,
+    "end": 26.164
+   },
+   {
+    "word": "out",
+    "start": 26.189,
+    "end": 26.423
+   },
+   {
+    "word": "first.",
+    "start": 26.444,
+    "end": 26.772
+   }
+  ],
+  "durationInSeconds": 27.48,
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 3.65,
+    "visual": {
+     "type": "hero",
+     "emoji": "🎮",
+     "label": "Survived a bomb"
+    }
+   },
+   {
+    "start": 3.65,
+    "end": 7.49,
+    "visual": {
+     "type": "number",
+     "value": 1991,
+     "raw": true,
+     "emoji": "🏜️",
+     "label": "Gulf War"
+    }
+   },
+   {
+    "start": 7.49,
+    "end": 11.47,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "💥",
+      "🔥"
+     ],
+     "label": "Barracks destroyed"
+    }
+   },
+   {
+    "start": 11.47,
+    "end": 15.25,
+    "visual": {
+     "type": "hero",
+     "emoji": "🫠",
+     "label": "Charred & melted"
+    }
+   },
+   {
+    "start": 15.25,
+    "end": 18.61,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🎮",
+      "🧱"
+     ],
+     "label": "Tetris still played"
+    }
+   },
+   {
+    "start": 18.61,
+    "end": 22.07,
+    "visual": {
+     "type": "hero",
+     "emoji": "🗽",
+     "label": "Nintendo New York store"
+    }
+   },
+   {
+    "start": 22.07,
+    "end": 27.48,
+    "visual": {
+     "type": "number",
+     "value": 2023,
+     "raw": true,
+     "emoji": "📺",
+     "label": "Finally retired"
+    }
+   }
+  ],
+  "title": "This Game Boy Survived a Bomb. It Still Turns On. 🎮 #shorts",
+  "script": "This Game Boy survived a bomb. And it still worked. In nineteen ninety-one, an army nurse took it to the Gulf War. Then an explosive hit his barracks, and a fire destroyed everything. The Game Boy came out charred, blistered, its buttons melted. Nintendo switched it on. Tetris started playing. For years it ran nonstop in Nintendo's New York store. In twenty twenty-three, it finally retired. Its screen had worn out first.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "qa": {
+  "lufs": -23.4,
+  "truePeak": -6.2,
+  "lra": 2.1,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 41.4,
+  "hasAudio": true,
+  "durationSec": 27.6,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "scheduledFor": "2026-12-01T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "NS7pGNkO5-Y",
+  "at": "2026-12-01T03:16"
+ }
+}

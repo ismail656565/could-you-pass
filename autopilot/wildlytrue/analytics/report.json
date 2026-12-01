@@ -1,40 +1,35 @@
 {
- "fetched": "2026-11-30T22:55",
+ "fetched": "2026-12-01T03:14",
  "channel": "WILDLY TRUE",
  "subscribers": "51",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 278,
-    "engagedViews": 120
-   },
-   {
-    "country": "ID",
-    "views": 75,
-    "engagedViews": 15
+    "views": 251,
+    "engagedViews": 106
    }
   ],
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 824,
-    "engagedViews": 312
+    "views": 674,
+    "engagedViews": 269
    },
    {
     "deviceType": "TABLET",
-    "views": 101,
+    "views": 97,
     "engagedViews": 51
    },
    {
     "deviceType": "DESKTOP",
-    "views": 47,
-    "engagedViews": 17
+    "views": 42,
+    "engagedViews": 15
    },
    {
     "deviceType": "TV",
-    "views": 37,
-    "engagedViews": 22
+    "views": 33,
+    "engagedViews": 19
    }
   ],
   "ageGroups": [
@@ -52,7 +47,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 27,
-   "publicViews": "237",
+   "publicViews": "281",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2221,7 +2216,14 @@
      0.947
     ]
    ],
-   "trafficError": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2020-01-01&endDate=2026-11-30&metric",
+   "trafficSources": {
+    "SHORTS": 728,
+    "YT_SEARCH": 25,
+    "YT_OTHER_PAGE": 7,
+    "EXT_URL": 1,
+    "NOTIFICATION": 1,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 32,
    "publicViews": "762",
    "status": {
@@ -2760,7 +2762,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 27,
-   "publicViews": "80",
+   "publicViews": "83",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -6970,7 +6972,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 36,
-   "publicViews": "927",
+   "publicViews": "931",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
