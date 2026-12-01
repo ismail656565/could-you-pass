@@ -1,4 +1,4 @@
-# Scoreboard – Stand 2026-11-30T22:50 (204 Abos)
+# Scoreboard – Stand 2026-11-30T23:59 (206 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
@@ -8,7 +8,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 13 | 4765 | 3947 | 14131 | 57.5 | 88.7 | 147.0 |
+| 3 Fragen | 13 | 4771 | 3948 | 14131 | 57.5 | 88.7 | 147.0 |
 | Karten-VS (TrueSize) | 8 | 944 | 1024 | 1215 | 49.8 | 78.9 | 3.0 |
 | Ersatz-Generator (1 Frage) | 6 | 584 | 469 | 1208 | 38.1 | 120.9 | 0 |
 | 1-Frage-Ego-Hook | 3 | 366 | 432 | 486 | 42.6 | 85.8 | 2.0 |
@@ -21,7 +21,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 21 | 3309 | 2415 | 14131 | 54.6 | 85.0 | 150.0 |
+| – | 21 | 3313 | 2416 | 14131 | 54.6 | 85.0 | 150.0 |
 | TRICKY TRIVIA | 1 | 1559 | 1559 | 1559 | 45.1 | 52.5 | 5.0 |
 | TRIVIA CHALLENGE | 1 | 1223 | 1223 | 1223 | 53.5 | 51.4 | 1.0 |
 | BRAIN QUIZ | 1 | 1208 | 1208 | 1208 | 44.0 | 103.4 | 0 |
@@ -65,7 +65,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 21 | 3309 | 2415 | 14131 | 54.6 | 85.0 | 150.0 |
+| comic | 21 | 3313 | 2416 | 14131 | 54.6 | 85.0 | 150.0 |
 | tvshow | 27 | 608 | 486 | 1223 | 52.1 | 67.6 | 13.0 |
 | stick | 2 | 317 | 317 | 396 | 55.5 | 56.2 | 0 |
 | pop | 3 | 505 | 298 | 1059 | 49.4 | 53.9 | 2.0 |
@@ -77,29 +77,29 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| game-show.wav | 40 | 1450 | 1012 | 8275 | 51.6 | 69.0 | 101.0 |
+| game-show.wav | 40 | 1452 | 1012 | 8277 | 51.6 | 69.0 | 101.0 |
 | world-trip.wav | 19 | 615 | 558 | 1215 | 50.2 | 68.3 | 7.0 |
-| brain-pulse.wav | 11 | 2235 | 316 | 14131 | 49.2 | 88.8 | 63.0 |
+| brain-pulse.wav | 11 | 2236 | 316 | 14131 | 49.2 | 88.8 | 63.0 |
 
 ### Shorts nach Sendezeit
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 12:00 | 2 | 10368 | 10368 | 14131 | 55.3 | 87.8 | 60.0 |
-| 21:00 | 33 | 936 | 879 | 4660 | 51.2 | 71.9 | 34.0 |
-| 16:00 | 34 | 1245 | 554 | 8275 | 50.8 | 64.6 | 77.0 |
+| 12:00 | 2 | 10374 | 10374 | 14131 | 55.3 | 87.8 | 60.0 |
+| 21:00 | 33 | 938 | 879 | 4724 | 51.2 | 71.9 | 34.0 |
+| 16:00 | 34 | 1245 | 554 | 8277 | 50.8 | 64.6 | 77.0 |
 | 10:00 | 1 | 316 | 316 | 316 | 34.5 | 290.6 | 0 |
 
 ### Top 8 Shorts
 
 - 14131 Views · stayed 0.557 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts
-- 8275 Views · stayed 0.585 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
-- 6605 Views · stayed 0.549 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts
+- 8277 Views · stayed 0.585 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
+- 6616 Views · stayed 0.549 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts
 - 5048 Views · stayed 0.574 · 3 Fragen · comic · game-show.wav · Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #shorts
-- 4660 Views · stayed 0.611 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts
-- 4100 Views · stayed 0.584 · 3 Fragen · comic · game-show.wav · Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 #shorts
-- 3947 Views · stayed 0.602 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts
-- 3863 Views · stayed 0.558 · 3 Fragen · comic · game-show.wav · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts
+- 4724 Views · stayed 0.611 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts
+- 4101 Views · stayed 0.584 · 3 Fragen · comic · game-show.wav · Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 #shorts
+- 3948 Views · stayed 0.602 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts
+- 3864 Views · stayed 0.558 · 3 Fragen · comic · game-show.wav · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts
 
 ### Flop 5 Shorts
 
@@ -115,7 +115,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 0 Fragen | 3 | 88 | 87 | 133 | 59.9 | 30.3 | 2.0 |
+| 0 Fragen | 3 | 89 | 90 | 133 | 59.9 | 30.3 | 2.0 |
 | 12 Fragen | 3 | 90 | 34 | 237 | 72.6 | 19.0 | 0 |
 | 30 Fragen | 5 | 21 | 21 | 33 | 78.1 | 20.7 | 0 |
 | 50 Fragen | 9 | 24 | 5 | 108 | 67.0 | 28.9 | 0 |
@@ -126,8 +126,8 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | IQ-Titel | 2 | 136 | 136 | 237 | 72.6 | 19.0 | 0 |
-| Geografie | 3 | 39 | 25 | 87 | 62.2 | 32.9 | 0 |
-| Sonstiges | 9 | 43 | 21 | 133 | 66.1 | 28.7 | 2.0 |
+| Geografie | 3 | 40 | 25 | 90 | 62.2 | 32.9 | 0 |
+| Sonstiges | 9 | 44 | 21 | 133 | 66.1 | 28.7 | 2.0 |
 | Emoji-Raten | 3 | 18 | 20 | 33 | 88.2 | 11.1 | 0 |
 | Wahr/Falsch | 1 | 3 | 3 | 3 | 100.0 | 33.5 | 0 |
 | Tiere | 1 | 2 | 2 | 2 | 50.0 | 0.0 | 0 |
@@ -137,8 +137,8 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 3 | 88 | 87 | 133 | 59.9 | 30.3 | 2.0 |
-| exam | 2 | 53 | 53 | 72 | 67.6 | 29.0 | 0 |
+| comic | 3 | 89 | 90 | 133 | 59.9 | 30.3 | 2.0 |
+| exam | 2 | 54 | 54 | 74 | 67.6 | 29.0 | 0 |
 | tvshow | 17 | 28 | 5 | 237 | 71.4 | 25.8 | 0 |
 
 ### Lange Videos nach Musik
@@ -146,14 +146,14 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | world-trip.wav | 9 | 32 | 21 | 133 | 58.1 | 32.9 | 2.0 |
-| game-show.wav | 6 | 58 | 12 | 237 | 84.2 | 14.0 | 0 |
+| game-show.wav | 6 | 59 | 12 | 237 | 84.2 | 14.0 | 0 |
 | brain-pulse.wav | 7 | 32 | 4 | 108 | 71.5 | 31.2 | 0 |
 
 ### Lange Videos nach Sendezeit
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 14:00 | 21 | 40 | 20 | 237 | 68.7 | 27.6 | 2.0 |
+| 14:00 | 21 | 41 | 20 | 237 | 68.7 | 27.6 | 2.0 |
 | 19:00 | 1 | 5 | 5 | 5 | 80.0 | 11.4 | 0 |
 
 ### Top 8 Lange Videos
@@ -161,8 +161,8 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 - 237 Views · stayed 0.776 · 12 Fragen · tvshow · game-show.wav · Test Your IQ: 12 Tricky Riddles – Can You Solve 4? 🧠
 - 133 Views · stayed 0.504 · 0 Fragen · comic · world-trip.wav · The True Size of Countries: 20 Maps That Lie to You 🌍 Which Is Really Bigger?
 - 108 Views · stayed 0.556 · 50 Fragen · tvshow · brain-pulse.wav · Thanksgiving Trivia Quiz 🦃 50 Questions – Can You Get 40?
-- 87 Views · stayed 0.826 · 0 Fragen · comic · game-show.wav · Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible
-- 72 Views · stayed 0.676 · 50 Fragen · exam · brain-pulse.wav · Christmas Quiz 2026 🎄 50 Questions – Can You Get 40?
+- 90 Views · stayed 0.826 · 0 Fragen · comic · game-show.wav · Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible
+- 74 Views · stayed 0.676 · 50 Fragen · exam · brain-pulse.wav · Christmas Quiz 2026 🎄 50 Questions – Can You Get 40?
 - 45 Views · stayed 0.467 · 0 Fragen · comic · world-trip.wav · The True Size of US States: 20 Maps That Lie to You 🇺🇸
 - 34 Views · stayed 0.676 · 12 Fragen · exam · brain-pulse.wav · Test Your IQ: 12 Hard Riddles – Can You Solve 5? 🧠
 - 33 Views · stayed 0.697 · 30 Fragen · tvshow · world-trip.wav · Guess the Country by Emoji: 30 Rounds From Easy to Legend 🌍
