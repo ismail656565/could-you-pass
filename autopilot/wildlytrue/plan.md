@@ -21,7 +21,7 @@ Competitors: E. FRANK j7MMYEKv9g4 (26×, 5.2M), 3CRpIIT5Uvs (22×), fSIlQncWQ2k 
 pac-man-name (gaming), 5-butt-breathers (list #1), nintendo-cards (gaming). moscow-subway-dogs CANCELLED (single-animal stop).
 
 ## Next 3 episodes
-1. mario-mustache – EXPLOIT gaming: "Mario Has a Mustache Because of a Pixel Problem 🍄 #shorts". Hook "PIXEL PROBLEM." Beat 2: "In 1981 his mouth was too hard to draw in a few pixels." Facts (Miyamoto interviews, 2 sources): mustache instead of a mouth, cap instead of hair, overalls to show arm movement. Visuals: emojis/number/text only (no Mario image).
+1. mario-mustache – EXPLOIT gaming: "Mario Has a Mustache Because of a Pixel Problem 🍄 #shorts". Hook "PIXEL PROBLEM." Beat 2: "In 1981 his mouth was too hard to draw in a few pixels." Facts (Miyamoto interviews, 2 sources): mustache instead of a mouth, cap instead of hair, overalls to show arm movement. Visuals: emojis/number/text only (no Mario image). (written: queue/2026-11-25-mario-mustache.json)
 2. 5-freeze-alive – LIST #2: "5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts". Candidates (verify each, 2 sources): wood frog, painted turtle hatchlings, Alaskan Upis beetle, Arctic woolly bear caterpillar, #1 = the most extreme verified case. Hook "FROZEN. THEN ALIVE."
 3. what-is-this – EXPERIMENT (Wildest Dose dP0-jKtFhzY pattern, own creature): "What Is THIS? 👀 #shorts" – glass frog (see-through belly, heart visible); hero visual from frame 0 with label "???", name revealed at ~8 s, 3 facts, loop to "???". 20–25 s.
 

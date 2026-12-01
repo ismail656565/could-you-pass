@@ -1,0 +1,62 @@
+{
+ "id": "mario-mustache",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Mario Has a Mustache Because of a Pixel Problem 🍄 #shorts",
+  "description": "Mario's look was a workaround for tiny arcade graphics:\n• He first appeared in Donkey Kong (1981) – back then he was called Jumpman.\n• Shigeru Miyamoto has explained that a mouth was hard to show with so few pixels, so he gave the character a mustache.\n• Hair was hard to draw and animate, so he got a cap.\n• The overalls made his arm movements easy to see.\n\n#mario #nintendo #gaminghistory #retrogaming #wildlytrue #shorts\n\nSources:\nhttps://nintendo.co.uk/Iwata-Asks/Iwata-Asks-New-Super-Mario-Bros-Wii/Volume-1/2-The-Reason-Mario-Wears-Overalls/2-The-Reason-Mario-Wears-Overalls-210759.html\nhttps://www.mariowiki.com/Mario",
+  "tags": [
+   "mario mustache",
+   "why mario has a mustache",
+   "super mario",
+   "donkey kong 1981",
+   "jumpman",
+   "shigeru miyamoto",
+   "pixel art",
+   "gaming history",
+   "retro gaming",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Which game character would look totally different without pixel limits? 👇"
+ },
+ "story": {
+  "hookText": "PIXEL PROBLEM.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://nintendo.co.uk/Iwata-Asks/Iwata-Asks-New-Super-Mario-Bros-Wii/Volume-1/2-The-Reason-Mario-Wears-Overalls/2-The-Reason-Mario-Wears-Overalls-210759.html",
+   "https://www.mariowiki.com/Mario"
+  ],
+  "beats": [
+   {
+    "text": "Mario has a mustache because of a pixel problem.",
+    "visual": {"type": "hero", "emoji": "👾", "label": "A pixel problem"}
+   },
+   {
+    "text": "In nineteen eighty-one, a mouth was too hard to draw with so few pixels.",
+    "visual": {"type": "number", "value": 1981, "raw": true, "emoji": "🕹️", "label": "Arcade, 1981"}
+   },
+   {
+    "text": "So his designer, Shigeru Miyamoto, just drew a mustache instead.",
+    "visual": {"type": "hero", "emoji": "🥸", "label": "Mustache, no mouth"}
+   },
+   {
+    "text": "Hair was hard to draw and animate. So he got a cap.",
+    "visual": {"type": "emojis", "items": ["🧢", "✏️"], "label": "Cap instead of hair"}
+   },
+   {
+    "text": "And the overalls? They made his arms easy to see when he moved.",
+    "visual": {"type": "hero", "emoji": "👖", "label": "Arms easy to see"}
+   },
+   {
+    "text": "Back then, he wasn't even called Mario. His name was Jumpman.",
+    "impact": true,
+    "visual": {"type": "text", "text": "Jumpman", "emoji": "🦘"}
+   },
+   {
+    "text": "So the most famous mustache in gaming started as a pixel problem.",
+    "visual": {"type": "emojis", "items": ["🍄", "👾", "🥸"], "label": "Pixel workaround"}
+   }
+  ],
+  "look": "motion"
+ }
+}
