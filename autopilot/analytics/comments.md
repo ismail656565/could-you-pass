@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-01 03:49
+# Zuschauer-Kommentare – Stand 2026-12-01 05:54
 
-Letzte 21 Tage, ohne unsere eigenen. 99 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 99 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -70,9 +70,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „1.left 2.right 3.left 4.right Easy 4/4“
 - 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar · id `UgyxmnmlTgsSYsh7hrp4AaABAg`  
   „Ezzz 4/4“
-- 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @gaurdsolar **[OFFEN]** · id `Ugzhd8I1eJMgoTqH21d4AaABAg`  
+- 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @gaurdsolar · id `Ugzhd8I1eJMgoTqH21d4AaABAg`  
   „3/4“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @gaurdsolar **[OFFEN]** · id `Ugxx9rY82E9C5Gy2kGZ4AaABAg`  
+- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @gaurdsolar · id `Ugxx9rY82E9C5Gy2kGZ4AaABAg`  
   „4/4“
 - 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @SemmachSemmach-v7g · id `Ugx0bu6y0Vl2PDlymNx4AaABAg`  
   „4/4“
@@ -161,17 +161,17 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 - 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @ツKai · id `UgxidrvSEZNkeSA2MYl4AaABAg`  
   „I love mongolia“
-- 2026-11-30 · Missing Symbol Flag Quiz #4: Spot the Real Sri Lan · @joelramirez4773 **[OFFEN]** · id `UgxwxPEb_HepMa4oYTd4AaABAg`  
+- 2026-11-30 · Missing Symbol Flag Quiz #4: Spot the Real Sri Lan · @joelramirez4773 · id `UgxwxPEb_HepMa4oYTd4AaABAg`  
   „Yellow not orange“
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @TuanDungNguyen-r9s · id `UgyhKC_A3Dd2brLdIlF4AaABAg`  
   „4/444“
-- 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar **[OFFEN]** · id `UgwaVWOgKJoCe8cX_qd4AaABAg`  
+- 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar · id `UgwaVWOgKJoCe8cX_qd4AaABAg`  
   „China next pls“
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p **[OFFEN]** · id `UgwUOE1HHqQumxvhGNV4AaABAg`  
   „cat“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p **[OFFEN]** · id `UgxFmBtQ_Js_K7_n7oZ4AaABAg`  
+- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p · id `UgxFmBtQ_Js_K7_n7oZ4AaABAg`  
   „USA“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p **[OFFEN]** · id `UgycCxDCdD0I5rKWJ4h4AaABAg`  
+- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p · id `UgycCxDCdD0I5rKWJ4h4AaABAg`  
   „JAPAN“
 - 2026-11-29 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @ally-q7k9b · id `Ugz22SQSM3GsNq87-iR4AaABAg`  
   „Four out of four I even spot the USA ha ha ha“
