@@ -104,7 +104,7 @@ B = ['box/00_hiding.png', 'box/01_thanks.png']
 
 EPISODE = dict(
     chapter='The Toaster',
-    title="My Toaster Burns One Word Into My Toast. Every Morning. #shorts",
+    title="My Toaster Wrote 'Behind' on My Toast. So I Looked. #shorts",
     description="Every morning, one burnt word on my toast. Hello. Behind. Bread box. So I looked behind the bread box…\n\n"
                 "An original animated story, drawn with code. Narration is synthetic.",
     tags=['animated story', 'funny story', 'toaster', 'plot twist', 'cartoon', 'short story', 'wholesome', 'shorts'],
