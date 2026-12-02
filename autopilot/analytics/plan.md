@@ -91,3 +91,4 @@ Shorts:
 Longs:
 6. **Last Plane Flag Quiz** (12 Bälle, nur wer erkannt wird, darf an Bord, Überlebenden-Zähler, „Comment your country for Part 2“) – Beleg CtHrEN4RWCI.
 Abgelehnt: Love/Hate-Länderbeziehungen (79dG_2uOmeQ, Politik), Minecraft-/Fremd-Hintergründe (wiederverwendete Inhalte), 3D-Comedy-Sketche (nicht automatisierbar).
+- Zuschauer-Wunsch 02.12. (@Beanstalk-key): **Armenia** in eine der nächsten Real-or-Fake-Folgen (z. B. RoF #12, Fake = Streifen vertauscht), im Kommentar „From your comments: Armenia“.
