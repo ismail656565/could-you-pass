@@ -125,7 +125,7 @@ def main():
             text = ask(vid, is_long)
         except Exception as ex:
             print(f'Gemini-Watch {vid}: {str(ex)[:200]}')
-            if 'HTTP 429' in str(ex):
+            if 'HTTP 429' in str(ex) or 'HTTP 402' in str(ex) or 'HTTP 403' in str(ex):
                 break
             continue
         head = (f"# {title or vid}\n\n- Link: https://youtube.com/watch?v={vid}\n- Kanal: {chan or '–'} · Views: {views:,} · "
