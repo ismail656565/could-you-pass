@@ -80,3 +80,14 @@ Feste Regeln aller Flaggen-Shorts: flagduel-Renderer, `sfx/music-tension.wav` 0.
 3. **Count with Sound** – „Which flag has the MOST stars/rays?“ – jeder Stern/Strahl leuchtet mit Klick auf (546k, 12×).
 4. **Flagments** – Flagge aus 3–4 Puzzleteilen, die nach und nach erscheinen (7,7×).
 5. **Find the Mistake – 10 Flags in 57 s** – Speedrun, 1 Flagge fehlerhaft (9×).
+
+## Beschlossen 02.12. abends (Besitzer-Links via Gemini-Watcher, Bewertung Manager) – Bau-Reihenfolge
+Shorts:
+1. **Flag Ladder – Can You Get All 10?** (Leiter 1–10 grün→rot, ~5 s/Flagge, Ball-Gag in der Mitte, Loop-Ende) – Belege: 2Kj37F2bevY + vidIQ „All 10 Flags“ 66×. Neuer Renderer, 16:00-Labor.
+2. **Zubehör-System für Bälle** (Krone/Sonnenbrille für Gewinner, Schal/Eis, Länder-Hüte) – Belege 2xmWr1wY4Zo, ZRxeeCI0nrA.
+3. **Which Country Got Colder? ❄️** (Duell, Verlierer friert ein, echte Rekord-Tiefstwerte mit Quelle) – 21:00-Slot, Schnee-Hintergrund.
+4. **Which Flag Has the Most Red?** (Duell mit Balken auf echten %-Wert, aus SVG in offiziellen Proportionen berechnet; Serie Rot/Grün/Blau) – Beleg JeIJ_XQIWmY.
+5. Missing Symbol Story (Globee Purple 4 Mio) – danach.
+Longs:
+6. **Last Plane Flag Quiz** (12 Bälle, nur wer erkannt wird, darf an Bord, Überlebenden-Zähler, „Comment your country for Part 2“) – Beleg CtHrEN4RWCI.
+Abgelehnt: Love/Hate-Länderbeziehungen (79dG_2uOmeQ, Politik), Minecraft-/Fremd-Hintergründe (wiederverwendete Inhalte), 3D-Comedy-Sketche (nicht automatisierbar).
