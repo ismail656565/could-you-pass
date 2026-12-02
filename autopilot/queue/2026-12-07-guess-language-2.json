@@ -1,0 +1,114 @@
+{
+ "id": "guess-language-2",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Guess the Language #2: Which One Is Korean? 🔤 #shorts",
+  "description": "Every card says \"hello\" – but in which language? Pick the right one before the countdown ends 🔤 Korean, Hindi, Amharic and Sinhala.\nComment your score out of 4 AND your language 👇\n\nFollow for more language duels! 🌍\n\n#languagequiz #guessthelanguage #alphabet #writingsystems #quiz #shorts\n\nText rendered with Noto fonts (SIL Open Font Licence). Music: original.",
+  "tags": [
+   "guess the language",
+   "language quiz",
+   "name the script",
+   "alphabet quiz",
+   "writing systems",
+   "korean alphabet",
+   "hindi script",
+   "amharic script",
+   "sinhala script",
+   "tamil script",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your language 👇 Which alphabet should we do next?\nSend this to a friend who thinks they know languages 👀"
+ },
+ "story": {
+  "id": "guess-language-2",
+  "type": "flagduel",
+  "title": "Guess the Language #2",
+  "ask": "WHICH ONE IS",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 3",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "KOREAN",
+    "a": {
+     "flag": "script/ko",
+     "name": "Korean"
+    },
+    "b": {
+     "flag": "script/ja",
+     "name": "Japanese"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Both say hello. Which one is Korean? Left, or right?",
+     "a": "Left! Korean letters stack into little blocks with circles."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "HINDI",
+    "a": {
+     "flag": "script/bn",
+     "name": "Bengali"
+    },
+    "b": {
+     "flag": "script/hi",
+     "name": "Hindi"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which one is Hindi?",
+     "a": "Right! Hindi uses Devanagari. Bengali has its own script."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "AMHARIC",
+    "a": {
+     "flag": "script/am",
+     "name": "Amharic"
+    },
+    "b": {
+     "flag": "script/km",
+     "name": "Khmer"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which one is Amharic?",
+     "a": "Left! In Amharic, every letter is a whole syllable."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "LEGEND",
+    "target": "SINHALA",
+    "a": {
+     "flag": "script/ta",
+     "name": "Tamil"
+    },
+    "b": {
+     "flag": "script/si",
+     "name": "Sinhala"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Which one is Sinhala?",
+     "a": "Right! Sinhala is the rounder, curlier one. Got all four? Hit like, and follow!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

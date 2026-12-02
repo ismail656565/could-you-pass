@@ -1,0 +1,133 @@
+{
+ "id": "real-fake-flag-11",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #11 Spot the Real Morocco – Can You Get 5/5? 🧐 #shorts",
+  "description": "One flag is real, one is a sneaky fake – pick the real one before the countdown ends 🧐 Morocco, Colombia, Benin, the Bahamas and Gambia.\nComment your score out of 5 👇\n\nFollow – Real or Fake Flag #12 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "fake flag",
+   "spot the fake flag",
+   "flag quiz",
+   "guess the flag",
+   "morocco flag",
+   "colombia flag",
+   "benin flag",
+   "bahamas flag",
+   "gambia flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /5 AND your country 👇 We pick countries from the comments for the next episodes!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-11",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #11",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "Follow for number 12",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "MOROCCO",
+    "a": {
+     "flag": "fake/ma-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ma",
+     "name": "Morocco"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which is the real Morocco? Left, or right?",
+     "a": "Right! The green star is just an outline."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "COLOMBIA",
+    "a": {
+     "flag": "co",
+     "name": "Colombia"
+    },
+    "b": {
+     "flag": "fake/co-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Colombia?",
+     "a": "Left! Yellow fills the whole top half."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "BENIN",
+    "a": {
+     "flag": "bj",
+     "name": "Benin"
+    },
+    "b": {
+     "flag": "fake/bj-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Benin?",
+     "a": "Left! The green band sits next to the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "BAHAMAS",
+    "a": {
+     "flag": "fake/bs-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "bs",
+     "name": "Bahamas"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Bahamas?",
+     "a": "Right! The triangle is black."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "GAMBIA",
+    "a": {
+     "flag": "gm",
+     "name": "Gambia"
+    },
+    "b": {
+     "flag": "fake/gm-swap",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Gambia?",
+     "a": "Left! Red on top, green at the bottom. Got all five? Hit like, and follow!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

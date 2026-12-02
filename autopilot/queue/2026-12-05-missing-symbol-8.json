@@ -1,0 +1,132 @@
+{
+ "id": "missing-symbol-8",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #8: Spot the Real Croatia – Can You Get 5/5? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Croatia, Guatemala, Zimbabwe, Ecuador and Saint Vincent and the Grenadines.\nComment your score out of 5 👇\n\nFollow – Missing Symbol #9 drops soon! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "croatia flag",
+   "guatemala flag",
+   "zimbabwe flag",
+   "ecuador flag",
+   "saint vincent flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /5 AND your country 👇 We pick countries from the comments for the next episodes!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-8",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #8",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "Follow for number 9",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "CROATIA",
+    "a": {
+     "flag": "hr",
+     "name": "Croatia"
+    },
+    "b": {
+     "flag": "fake/hr-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which is the real Croatia? Left, or right?",
+     "a": "Left! A crown made of five little shields sits on top."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "GUATEMALA",
+    "a": {
+     "flag": "fake/gt-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "gt",
+     "name": "Guatemala"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Guatemala?",
+     "a": "Right! The quetzal bird perches on the scroll."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "ZIMBABWE",
+    "a": {
+     "flag": "zw",
+     "name": "Zimbabwe"
+    },
+    "b": {
+     "flag": "fake/zw-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Zimbabwe?",
+     "a": "Left! The Zimbabwe Bird stands on the red star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "ECUADOR",
+    "a": {
+     "flag": "fake/ec-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ec",
+     "name": "Ecuador"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Ecuador?",
+     "a": "Right! An Andean condor spreads its wings on top."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "ST VINCENT",
+    "a": {
+     "flag": "fake/vc-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "vc",
+     "name": "St Vincent"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Saint Vincent?",
+     "a": "Right! Three green diamonds make a V. Got all five? Hit like, and follow!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

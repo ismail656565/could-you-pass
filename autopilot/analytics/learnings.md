@@ -1128,3 +1128,8 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Prüfregel 1.12. (FD #10 UND GtL #1 < 300 n. 24 h → 2 Shorts/Tag) greift NICHT: GtL #1 601 n. 11,5 h → 3 Shorts/Tag bleiben.
 - Science-Long 1 View n. 15 h → keine Fach-Longs mehr, nur Flaggen-Spiegel-Longs.
 - Abos/1.000 je Folge: MS #1 4,2 · UD #1 4,5 · RoF #3 3,6 · MS #3 2,7 · FD #7 2,3 · FD #6 1,7 → Missing Symbol + Upside Down sind die Abo-Motoren.
+
+## 2026-12-02 07:30 – Produktion
+- Angelegt laut Manager-Plan: MS #8 Croatia (5.12. 16:00, 5 Runden), RoF #11 Morocco (6.12. 21:00, 5 Runden), FD #15 Chad (7.12. 12:00, 5 Runden), Guess the Language #2 Korean (7.12. 16:00 – Odd-One-Out-Renderer noch nicht gebaut), UD #5 Spain (7.12. 21:00, vorbehaltlich E30-Verdict 5.12.). FD #13 Finland publishAt 16:00 → 12:00.
+- Planabweichungen nach Prüfung gegen queue/done: RoF #11 LEGEND Lithuania → **Gambia** (exakt derselbe Lt-Fake lief in RoF #1 am 25.11.). FD #15: Belgium/Germany (27.11.), Austria/Latvia (24.11.), Guinea/Mali (26.11.), Haiti/Liechtenstein (24.11.) < 14 T → ersetzt durch Indonesia/Singapore, Ireland/Côte d'Ivoire, Australia/NZ, Luxembourg/Netherlands, Romania/Chad (alle ≥ 14 T bzw. neu). GtL #2: Hard Amharic vs **Khmer** statt Thai (Thai-Karte schon in GtL #1).
+- Technik: neue Hilfe für Wappen-Fakes – Elemente per Bounding-Box aus dem Original-SVG entfernen (svgelements + lxml, Gradienten bleiben erhalten); so entstanden hr/gt/zw/ec-detail sauber. Koreanisch/Japanisch: Google-Fonts-Variable-TTF auf wght 700 instanziert (sonst dünne Schrift).

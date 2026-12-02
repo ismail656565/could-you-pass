@@ -1,0 +1,114 @@
+{
+ "id": "upside-down-5",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Spain, Oman, Brunei and Eritrea.\nComment your score out of 4 👇\n\nFollow – Upside Down Flag Quiz #6 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "spain flag",
+   "oman flag",
+   "brunei flag",
+   "eritrea flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "upside-down-5",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #5",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 6",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "SPAIN",
+    "a": {
+     "flag": "es",
+     "name": "Spain"
+    },
+    "b": {
+     "flag": "fake/es-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which is the real Spain? Left, or right?",
+     "a": "Left! The coat of arms sits near the pole."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "OMAN",
+    "a": {
+     "flag": "fake/om-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "om",
+     "name": "Oman"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Oman?",
+     "a": "Right! The red band and emblem hug the pole."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "BRUNEI",
+    "a": {
+     "flag": "fake/bn-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "bn",
+     "name": "Brunei"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Brunei?",
+     "a": "Right! The crescent smiles up at the bottom of the crest."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "LEGEND",
+    "target": "ERITREA",
+    "a": {
+     "flag": "er",
+     "name": "Eritrea"
+    },
+    "b": {
+     "flag": "fake/er-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Eritrea?",
+     "a": "Left! The red triangle points away from the pole. Got all four? Hit like, and follow!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

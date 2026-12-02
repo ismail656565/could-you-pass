@@ -1,0 +1,130 @@
+{
+ "id": "flag-duel-15",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #15: Which One Is Chad? Can You Get 5/5? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Indonesia, Ireland, New Zealand, Luxembourg and Chad.\nComment your score out of 5 👇 Play with a friend – first to 5/5 wins!\n\nFollow – a new flag duel drops every day! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "indonesia vs singapore",
+   "ireland vs ivory coast",
+   "australia vs new zealand",
+   "luxembourg vs netherlands",
+   "chad vs romania",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /5 AND your country 👇 Play with a friend – first to 5/5 wins!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-15",
+  "type": "flagduel",
+  "title": "Who Is CHAD? Left or Right?",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "Follow for number 16",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "INDONESIA",
+    "a": {
+     "flag": "sg",
+     "name": "Singapore"
+    },
+    "b": {
+     "flag": "id",
+     "name": "Indonesia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Indonesia? Left, or right?",
+     "a": "Right! Plain red and white. Singapore adds a moon and stars."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "IRELAND",
+    "a": {
+     "flag": "ie",
+     "name": "Ireland"
+    },
+    "b": {
+     "flag": "ci",
+     "name": "Ivory Coast"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Ireland?",
+     "a": "Left! Green sits next to the pole."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "NEW ZEALAND",
+    "a": {
+     "flag": "au",
+     "name": "Australia"
+    },
+    "b": {
+     "flag": "nz",
+     "name": "New Zealand"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is New Zealand?",
+     "a": "Right! Four red stars, no white ones."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "LUXEMBOURG",
+    "a": {
+     "flag": "lu",
+     "name": "Luxembourg"
+    },
+    "b": {
+     "flag": "nl",
+     "name": "Netherlands"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Luxembourg?",
+     "a": "Left! Its blue is lighter, like the sky."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "CHAD",
+    "a": {
+     "flag": "ro",
+     "name": "Romania"
+    },
+    "b": {
+     "flag": "td",
+     "name": "Chad"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Chad?",
+     "a": "Right! Chad's blue is a shade darker. Got all five? Hit like, and follow!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

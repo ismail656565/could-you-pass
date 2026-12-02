@@ -283,3 +283,8 @@ Formate: (a) Trap-Trivia, (b) Emoji, (c) Which is bigger/older, (d) IQ/Logik, (e
 | 2026-12-02 | (Zwischenstand) E29 Science-Long | long | exam | – | exam | – | | | 1 (15 h) | 0 | **✗-Kurs** – keine Fach-Longs mehr |
 | geplant | E41 Flag-Duel-Titel „Can You Get 5/5?“ + 5 Runden (FD #15 Haiti 7.12. 12:00) | short | Titel/Runden | BE/DE · AT/LV · AU/NZ · GN/ML · HT/LI | FlagDuel | "Flag Quiz #15: Which One Is Haiti? Can You Get 5/5? 🌍" | | | | | Plan 2.12. – Erfolg ≥ Median FD #11–#14 n. 3 T |
 | geplant | E42 Missing Symbol im 16:00-Slot (MS #8 Croatia 5.12.) | short | Slot | HR/GT/ZW/EC/VC | FlagDuel | "Missing Symbol Flag Quiz #8: Spot the Real Croatia – Can You Get 5/5? 🔍" | | | | | Plan 2.12. – Erfolg ≥ 1.500 n. 3 T (zeigt, ob 16:00-Slot oder FD-Serie das Problem ist) |
+| 2026-12-05 | MS #8 Croatia 16:00 (5 Runden, E39) | Missing Symbol im 16:00-Slot statt Duell | ≥ 1.500 n. 3 T | offen |
+| 2026-12-06 | RoF #11 Morocco 21:00 (5 Runden) | 5/5-Titel, LEGEND Gambia | ≥ 1.500 n. 3 T | offen |
+| 2026-12-07 | FD #15 Chad 12:00 (E41) | „Can You Get 5/5?“ statt „Last One Is Brutal“ | ≥ 1.500 n. 3 T | offen |
+| 2026-12-07 | GtL #2 Korean 16:00 | 2. Folge Schrift-Duell (Chauncey-Muster) | ≥ 1.500 n. 3 T | offen |
+| 2026-12-07 | UD #5 Spain 21:00 (E30) | nur wenn E30 am 5.12. nicht ✗ – sonst tauschen | ≥ 1.500 n. 3 T | offen |
