@@ -73,3 +73,10 @@ Feste Regeln aller Flaggen-Shorts: flagduel-Renderer, `sfx/music-tension.wav` 0.
 3. Vor jedem Paar/Fake gegen queue/ und done/ prüfen (14 Tage keine Wiederholung, nicht dasselbe Land 2× am selben Tag inkl. Long). Jede Fake-Flagge rendern und ansehen: sie darf keine echte Flagge ergeben (Ecuador ohne Kondor ≠ Kolumbien? → Wappen bleibt, nur Kondor weg; Benin-Fake darf nicht wie eine andere Flagge aussehen). Keine Israel/Palästina-, Russland/Ukraine-, Taiwan-Flaggen.
 4. 5-Runden-Folgen: Titel „… – Can You Get 5/5?“, outroText „GOT 5/5? HIT LIKE“, letzte Zeile „Got all five? Hit like, and follow!“, Kommentar „/5“. Dauer ≤ 32 s, ≤ 80 Wörter.
 5. Abstand ≥ 3 h, nie 2 Folgen derselben Serie am selben Tag, Flag Duel nie im 16:00-Slot. Keine erfundenen Prozente.
+
+## Neue Looks gegen „alles sieht gleich aus“ (vidIQ 02.12. 18:00) – Reihenfolge für Labor-Slot 16:00
+1. **Countryball Duel** – unser Duell mit animierten Code-Bällen (Augen reagieren bei der Auflösung). Beleg QuizVolcano 9–16× bei 648 Abos.
+2. **Black & White Flags** – Flagge in Graustufen, Farbe kommt beim Reveal zurück (76×). Fast ohne neuen Renderer machbar.
+3. **Count with Sound** – „Which flag has the MOST stars/rays?“ – jeder Stern/Strahl leuchtet mit Klick auf (546k, 12×).
+4. **Flagments** – Flagge aus 3–4 Puzzleteilen, die nach und nach erscheinen (7,7×).
+5. **Find the Mistake – 10 Flags in 57 s** – Speedrun, 1 Flagge fehlerhaft (9×).
