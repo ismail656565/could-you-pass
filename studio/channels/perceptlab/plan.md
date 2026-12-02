@@ -25,7 +25,7 @@ Competitors (02.12. scan): Dramatic_science e5Kuif7KFeM / KP_1flZscMg / ksc28Vj9
 009-spin-2 (live), 010-spin-3 (live), 011-spot-impossible (experiment, written).
 
 ## Next 3 episodes
-1. 012-spin-4 – EXPLOIT Spin Test #4: "Can You Make the Windmill Turn Backwards? Spin Test #4 🧠 #shorts". Own object: white 4-blade windmill silhouette seen exactly side-on (depth-ambiguous rotation), cyan rim, LEVEL 4. Short-loop format (13–15 s, tail=9). Why: Dramatic_science series pattern + own 1,249.
+1. 012-spin-4 – EXPLOIT Spin Test #4: "Can You Make the Windmill Turn Backwards? Spin Test #4 🧠 #shorts". Own object: white 4-blade windmill silhouette seen exactly side-on (depth-ambiguous rotation), cyan rim, LEVEL 4. Short-loop format (13–15 s, tail=9). Why: Dramatic_science series pattern + own 1,249. (written: 012-spin-4)
 2. 013-stare-3 – EXPLOIT Stare Test #3: "Stare at This Lightbulb for 20 Seconds, Then Look at the Wall 💡 #shorts". Glowing yellow bulb huge on black, slow pulse from frame 0 (never static), countdown 20→0 top, then the screen goes white → dark afterimage bulb appears for the viewer; last line "Blink. It's gone. Now look again." Fact (negative afterimage, photoreceptor fatigue) only in the description.
 3. 014-spin-5 – EXPLOIT Spin Test #5: "Can You Flip This Ring of Dots? Spin Test #5 🧠 #shorts". 12 neon dots rotating on a tilted ellipse (front/back ambiguous, no size cue), LEVEL 5, same short-loop format.
 (If 011 spot-impossible ≥ median after 7 days → "Find It in 10 Seconds" becomes a second series, 1 in 4.)
