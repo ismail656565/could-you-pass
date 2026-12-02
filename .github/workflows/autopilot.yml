@@ -114,6 +114,13 @@ jobs:
           RENDER_CONCURRENCY: '100%'
         run: python autopilot/autopilot.py $MODE ${{ github.event.inputs.args }}
 
+      - name: Konkurrenz-Videos ansehen (Gemini)
+        if: env.MODE == 'all' || env.MODE == 'competitors'
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python autopilot/gemini_watch.py
+
       - name: Scoreboard für den Research-Agenten
         if: env.MODE == 'all' || env.MODE == 'analytics' || env.MODE == 'comments'
         continue-on-error: true
