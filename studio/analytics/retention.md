@@ -1,6 +1,6 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-01 23:03 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-02 13:55 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
@@ -21,7 +21,7 @@ Stand: 2026-12-01 23:03 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | Why Can't You Tickle Yourself? Try It 🧠 #shorts | 33 | 114 | 114 | 36 | 14 | 7.9 s (−14.3) Satz 1: „…imagine someone else's fingers.…“; 18.5 s (−14.3) Satz 3: „…to the cerebellum.…“ |
-| Which Way Is It Spinning? Now Flip It With Your Mi | 1248 | 138 | 128 | 78 | 38 | 6.4 s (−3.5) Satz 1: „…spin the other way. Only with your…“; 29.7 s (−2.3) Satz 5: „…it spinning now?…“ |
+| Which Way Is It Spinning? Now Flip It With Your Mi | 1249 | 139 | 129 | 79 | 38 | 6.4 s (−3.3) Satz 1: „…spin the other way. Only with your…“; 29.7 s (−2.3) Satz 5: „…it spinning now?…“ |
 | Close Your Left Eye. This Dot Will Disappear 👁️ #s | 496 | 125 | 116 | 77 | 24 | 5.8 s (−4.2) Satz 1: „…Now bring your phone closer. Slowly.…“; 18.8 s (−3.6) Satz 4: „…your blind spot, where the optic nerve…“ |
 | Which Orange Circle Is Bigger? Brain Test #1 🧠 #sh | 87 | 139 | 130 | 84 | 52 | 7.0 s (−9.1) Satz 1: „…Trust your eyes.…“; 14.5 s (−4.5) Satz 4: „…It's called the Ebbinghaus illusion. Your…“ |
 | Stare at This Flag for 20 Seconds, Then Look at th | 1396 | 123 | 112 | 76 | 22 | 30.5 s (−4.2) Satz 4: „…negative afterimage: tired cells in your eyes…“; 4.9 s (−3.6) Satz 1: „…Keep your eyes on…“ |
@@ -30,19 +30,19 @@ Stand: 2026-12-01 23:03 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| IShowSpeed Took Over Singapore 😳 | 755 | 134 | 151 | 129 | 84 | 5.4 s (−2.8) ; 8.4 s (−1.7)  |
+| IShowSpeed Took Over Singapore 😳 | 761 | 134 | 151 | 129 | 84 | 5.4 s (−2.8) ; 8.4 s (−1.7)  |
 
 ## PlotMelt
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | My Printer Prints One Page Every Night. I Read It. | 131 | 126 | 111 | 53 | 26 | 10.5 s (−10.5) Satz 3: „…Page thirty was a perfect drawing of…“; 4.5 s (−10.5) Satz 1: „…Nobody's connected. It's not even plugged in.…“ |
-| His Dog Stared at One Wall for a Week. Then He Ope | 1217 | 129 | 112 | 57 | 28 | 5.5 s (−3.9) Satz 1: „…just sniffed, and wagged.…“; 15.1 s (−1.7) Satz 4: „…lights, fresh bread, and a tiny chef…“ |
-| When the Dragon Has One Weird Weakness #shorts | 643 | 130 | 119 | 63 | 35 | 4.8 s (−5.8) Satz 2: „…Nothing worked. The dragon…“; 8.1 s (−2.6) Satz 3: „…the dragon saw it, and screamed. A…“ |
+| His Dog Stared at One Wall for a Week. Then He Ope | 1221 | 129 | 112 | 57 | 28 | 5.5 s (−3.9) Satz 1: „…just sniffed, and wagged.…“; 15.1 s (−1.7) Satz 4: „…lights, fresh bread, and a tiny chef…“ |
+| When the Dragon Has One Weird Weakness #shorts | 642 | 130 | 119 | 63 | 35 | 4.8 s (−5.8) Satz 2: „…Nothing worked. The dragon…“; 8.1 s (−2.6) Satz 3: „…the dragon saw it, and screamed. A…“ |
 | He Found His Face in a 100-Year-Old Photo. #shorts | 1116 | 131 | 119 | 58 | 32 | 4.7 s (−3.8) Satz 1: „…mole. Same watch. The one on his…“; 9.9 s (−3.0) Satz 2: „…Took you long enough.…“ |
-| He Ordered Pizza at 3 AM. He Delivered It. #shorts | 723 | 174 | 161 | 90 | 75 | 4.5 s (−5.6) Satz 1: „…Same shirt. Same voice.…“; 7.6 s (−3.4) Satz 2: „…said. You'll understand soon. Then he walked…“ |
-| My Robot Vacuum Avoids One Spot. I Finally Checked | 1266 | 165 | 148 | 79 | 68 | 4.3 s (−4.1) Satz 1: „…Every day it cleans the whole room,…“; 9.2 s (−2.2) Satz 2: „…I moved the furniture. It still beeps…“ |
-| A Cat Kept Leaving Him Keys. Then He Found the Doo | 1238 | 153 | 134 | 73 | 46 | 21.9 s (−7.4) Satz 4: „…and purred: rent.…“; 5.1 s (−4.4) Satz 1: „…key. Tuesday, another. By Friday, he had…“ |
+| He Ordered Pizza at 3 AM. He Delivered It. #shorts | 723 | 174 | 161 | 90 | 75 | 4.5 s (−5.7) Satz 1: „…Same shirt. Same voice.…“; 9.1 s (−3.4) Satz 2: „…he walked off into the dark.…“ |
+| My Robot Vacuum Avoids One Spot. I Finally Checked | 1267 | 165 | 148 | 79 | 68 | 4.3 s (−4.1) Satz 1: „…Every day it cleans the whole room,…“; 9.2 s (−2.2) Satz 2: „…I moved the furniture. It still beeps…“ |
+| A Cat Kept Leaving Him Keys. Then He Found the Doo | 1239 | 153 | 134 | 73 | 46 | 21.9 s (−7.4) Satz 4: „…and purred: rent.…“; 5.1 s (−4.4) Satz 1: „…key. Tuesday, another. By Friday, he had…“ |
 
 ## The Podcast Cut
 
@@ -71,7 +71,7 @@ Stand: 2026-12-01 23:03 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | In Space, Your Bones Disappear. 1% Every Month. 🚀  | 368 | 146 | 123 | 77 | 46 | 6.2 s (−8.3) Satz 1: „…your hips and spine.…“; 15.4 s (−6.2) Satz 4: „…And a year after landing, many…“ |
 | You Get a New Skeleton About Every 10 Years 🦴 #sho | 565 | 108 | 104 | 19 | 8 | 9.5 s (−5.8) Satz 2: „…called osteoclasts dissolve old bone. Osteoblasts lay…“; 6.3 s (−4.7) Satz 1: „…it is broken down, and rebuilt.…“ |
 | Space Makes Your Heart Round. Then It Changes Back | 50 | 129 | 121 | 79 | 36 | 8.3 s (−14.3) Satz 2: „…their own hearts with ultrasound on the…“; 12.2 s (−7.2) Satz 3: „…news: back on Earth, it soon returns…“ |
-| Above 8,000 m, Your Body Starts Dying 🏔️ #shorts | 792 | 111 | 106 | 32 | 13 | 7.2 s (−5.8) Satz 1: „…you get at sea level.…“; 12.2 s (−2.3) Satz 3: „…Your heart races, even while…“ |
+| Above 8,000 m, Your Body Starts Dying 🏔️ #shorts | 795 | 111 | 106 | 32 | 13 | 7.2 s (−5.8) Satz 1: „…you get at sea level.…“; 12.2 s (−2.3) Satz 3: „…Your heart races, even while…“ |
 | Her Body Cooled to 13.7 °C. She Survived. 🧊 #short | 180 | 129 | 116 | 47 | 29 | 4.5 s (−6.9) Satz 1: „…In nineteen ninety-nine, a young doctor, Anna…“; 10.0 s (−3.5) Satz 2: „…She found an air pocket.…“ |
 | Space Makes You Taller. Then It Hurts. 🚀 #shorts | 1802 | 138 | 109 | 64 | 46 | 4.6 s (−3.3) Satz 1: „…gravity pressing down, an astronaut's spine stretches…“; 8.0 s (−1.8) Satz 2: „…On long missions, they can grow up…“ |
 
@@ -79,6 +79,7 @@ Stand: 2026-12-01 23:03 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
+| Nvidia Will Pay $290 Million Over Crypto. It Admit | 30 | 136 | 107 | 64 | 50 | 4.6 s (−14.3) Satz 1: „…Investors claimed that in twenty seventeen…“; 18.6 s (−7.2) Satz 2: „…about twenty-eight percent in two days.…“ |
 | SpaceX Got Approval for 1 Million Satellites. It H | 60 | 114 | 103 | 38 | 10 | 4.8 s (−13.8) Satz 1: „…This week, America's FCC cleared SpaceX to…“; 38.5 s (−6.9) Satz 4: „…orbit can really work.…“ |
 | Tidal Is Deleting 29 Million AI Songs. Spotify Isn | 45 | 140 | 127 | 60 | 40 | 4.9 s (−13.3) Satz 1: „…Streaming service Tidal says forty-three percent…“; 29.7 s (−6.7) Satz 3: „…don't remove it.…“ |
 | Huawei Was Just Found Guilty in a U.S. Court. 10 o | 53 | 111 | 100 | 39 | 18 | 5.2 s (−10.7) Satz 1: „…A jury in Brooklyn convicted the Chinese…“; 8.5 s (−7.1) Satz 1: „…giant on ten of twelve counts, including…“ |
@@ -86,4 +87,3 @@ Stand: 2026-12-01 23:03 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Egypt's Legendary Port Sank Into the Sea. Divers F | 105 | 140 | 108 | 40 | 40 | 9.0 s (−7.5) Satz 1: „…where Heracles first set foot in Egypt,…“; 4.9 s (−7.5) Satz 1: „…historian Herodotus wrote of a great port…“ |
 | The Vikings Reached America First — and We Can Pro | 151 | 197 | 180 | 112 | 102 | 4.8 s (−12.5) Satz 0: „…to America. At least, that's what the…“; 10.1 s (−4.7) Satz 1: „…tell of Leif Erikson finding a land…“ |
 | This Dog Has Guarded a Door for 2,000 Years #short | 70 | 119 | 107 | 56 | 22 | 7.3 s (−11.1) ; 24.5 s (−7.4)  |
-| Everyone Said Troy Was a Myth. Then Someone Dug. # | 912 | 167 | 145 | 80 | 73 | 4.6 s (−5.9) ; 7.9 s (−2.9)  |
