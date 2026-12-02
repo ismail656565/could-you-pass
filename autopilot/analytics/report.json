@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-02T06:21",
+ "fetched": "2026-12-02T08:35",
  "channel": "COULD YOU PASS?",
- "subscribers": "226",
+ "subscribers": "228",
  "audience": {
   "countries": [
    {
@@ -83,22 +83,22 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 48220,
-    "engagedViews": 26428
+    "views": 48097,
+    "engagedViews": 26396
    },
    {
     "deviceType": "TV",
-    "views": 22433,
-    "engagedViews": 11445
+    "views": 22400,
+    "engagedViews": 11431
    },
    {
     "deviceType": "TABLET",
-    "views": 18800,
-    "engagedViews": 11616
+    "views": 18777,
+    "engagedViews": 11609
    },
    {
     "deviceType": "DESKTOP",
-    "views": 4126,
+    "views": 4124,
     "engagedViews": 2641
    }
   ],
@@ -213,7 +213,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 28,
-   "publicViews": "1230",
+   "publicViews": "1242",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -237,7 +237,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "697",
+   "publicViews": "792",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -333,7 +333,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "1651",
+   "publicViews": "1728",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -380,7 +380,7 @@
    "published": "2026-11-30T13:00:03Z",
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "1115",
+   "publicViews": "1119",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -403,7 +403,7 @@
    "published": "2026-11-30T11:00:38Z",
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "2153",
+   "publicViews": "2295",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -514,7 +514,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 29,
-   "publicViews": "1980",
+   "publicViews": "1987",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,

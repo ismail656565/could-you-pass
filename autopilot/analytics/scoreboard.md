@@ -1,4 +1,4 @@
-# Scoreboard – Stand 2026-12-02T06:21 (226 Abos)
+# Scoreboard – Stand 2026-12-02T08:35 (228 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
@@ -83,7 +83,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | 12:00 | 3 | 9774 | 8493 | 14156 | 55.5 | 93.4 | 90.0 |
-| 14:00 | 1 | 1980 | 1980 | 1980 | 55.8 | 85.2 | 9.0 |
+| 14:00 | 1 | 1987 | 1987 | 1987 | 55.8 | 85.2 | 9.0 |
 | 21:00 | 31 | 1050 | 879 | 5248 | 52.4 | 71.3 | 42.0 |
 | 16:00 | 33 | 1233 | 432 | 8317 | 51.8 | 62.3 | 80.0 |
 
