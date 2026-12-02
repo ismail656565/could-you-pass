@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-02 19:26
+# Zuschauer-Kommentare – Stand 2026-12-02 19:28
 
-Letzte 21 Tage, ohne unsere eigenen. 112 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 112 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -56,15 +56,15 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (61)
 
-- 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang **[OFFEN]** · id `UgwDr0_Yq_taNEDbLgR4AaABAg`  
+- 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwDr0_Yq_taNEDbLgR4AaABAg`  
   „3/4 bro“
-- 2026-12-02 · Guess the Language #1: Which One Is Lao? 🔤 #shorts · @AlishaMacarimbang **[OFFEN]** · id `UgxIJ9guKdxxFh4VF0Z4AaABAg`  
+- 2026-12-02 · Guess the Language #1: Which One Is Lao? 🔤 #shorts · @AlishaMacarimbang · id `UgxIJ9guKdxxFh4VF0Z4AaABAg`  
   „2/4😅“
-- 2026-12-02 · Missing Symbol Flag Quiz #6: Spot the Real Brazil  · @AlishaMacarimbang **[OFFEN]** · id `UgyRFc4IoKl8TXrFcCh4AaABAg`  
+- 2026-12-02 · Missing Symbol Flag Quiz #6: Spot the Real Brazil  · @AlishaMacarimbang · id `UgyRFc4IoKl8TXrFcCh4AaABAg`  
   „3/4“
-- 2026-12-02 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @AlishaMacarimbang **[OFFEN]** · id `UgyGhofE6iZsH337uiF4AaABAg`  
+- 2026-12-02 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @AlishaMacarimbang · id `UgyGhofE6iZsH337uiF4AaABAg`  
   „I got all!“
-- 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @Beanstalk-key **[OFFEN]** · id `UgyUmbv-dWEhVFEZ8gJ4AaABAg`  
+- 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @Beanstalk-key · id `UgyUmbv-dWEhVFEZ8gJ4AaABAg`  
   „4/4“
 - 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @undraaundraa6072 · id `Ugzx_s6HP-V_8hVjmJB4AaABAg`  
   „4/4“
@@ -181,7 +181,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 - 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang **[OFFEN]** · id `UgwUIpaNyOtB_migoGx4AaABAg`  
   „“
-- 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @Beanstalk-key **[OFFEN]** · id `UgwwMhhnDeNDMiIC6ft4AaABAg.AdqkSMJovqVAdvJBAuwhv0`  
+- 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @Beanstalk-key · id `UgwwMhhnDeNDMiIC6ft4AaABAg.AdqkSMJovqVAdvJBAuwhv0`  
   „Ok can you armenia“
 - 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @undraaundraa6072 **[OFFEN]** · id `UgzAvu8-N82UTBn1TL94AaABAg`  
   „/“
