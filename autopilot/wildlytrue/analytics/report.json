@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01T23:55",
+ "fetched": "2026-12-02T07:17",
  "channel": "WILDLY TRUE",
  "subscribers": "52",
  "audience": {
@@ -13,18 +13,18 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 712,
-    "engagedViews": 283
+    "views": 673,
+    "engagedViews": 270
    },
    {
     "deviceType": "TABLET",
-    "views": 109,
-    "engagedViews": 57
+    "views": 105,
+    "engagedViews": 56
    },
    {
     "deviceType": "DESKTOP",
-    "views": 44,
-    "engagedViews": 15
+    "views": 42,
+    "engagedViews": 14
    },
    {
     "deviceType": "TV",
@@ -47,7 +47,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 28,
-   "publicViews": "75",
+   "publicViews": "77",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -71,7 +71,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "710",
+   "publicViews": "716",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -95,7 +95,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 27,
-   "publicViews": "307",
+   "publicViews": "319",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -4113,7 +4113,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 32,
-   "publicViews": "1213",
+   "publicViews": "1214",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,

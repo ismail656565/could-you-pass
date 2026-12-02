@@ -1,0 +1,594 @@
+{
+ "id": "pac-man-name",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Pac-Man's First Name Had to Be Changed 🟡 #shorts",
+  "description": "Pac-Man launched in Japan in 1980 as \"Puck Man\" – from \"paku paku\", the Japanese sound for munching. When Midway brought it to the US, the name was changed to Pac-Man, because people feared vandals would scratch the P on the cabinets into an F.\n\n#pacman #namco #arcade #gaminghistory #wildlytrue #shorts\n\nSources:\nhttps://www.computerhistory.org/revolution/computer-games/16/192/796\nhttps://en.wikipedia.org/wiki/Pac-Man",
+  "tags": [
+   "pac-man",
+   "puck man",
+   "pac-man name",
+   "arcade history",
+   "namco",
+   "gaming history",
+   "retro gaming",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Did you know Pac-Man's original name? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "WRONG NAME.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://www.computerhistory.org/revolution/computer-games/16/192/796",
+   "https://en.wikipedia.org/wiki/Pac-Man"
+  ],
+  "beats": [
+   {
+    "text": "Pac-Man was not born Pac-Man. His first name was a problem.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🟡",
+     "label": "Wrong name"
+    },
+    "start": 0.25,
+    "end": 4.37
+   },
+   {
+    "text": "One single letter could be scratched into a very rude word.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🔤",
+      "✍️",
+      "😳"
+     ],
+     "label": "One scratch"
+    },
+    "start": 4.37,
+    "end": 7.83
+   },
+   {
+    "text": "In Japan, in nineteen eighty, the game was called Puck Man.",
+    "visual": {
+     "type": "flag",
+     "iso": "jp",
+     "label": "Puck Man, 1980"
+    },
+    "start": 7.83,
+    "end": 11.45
+   },
+   {
+    "text": "It came from paku paku, the Japanese sound of munching.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "😋",
+      "🍒"
+     ],
+     "label": "Paku paku = munch"
+    },
+    "start": 11.45,
+    "end": 15.03
+   },
+   {
+    "text": "But in America, a P turns into an F with one scratch.",
+    "impact": true,
+    "visual": {
+     "type": "text",
+     "text": "P → F",
+     "emoji": "😬"
+    },
+    "start": 15.03,
+    "end": 18.54
+   },
+   {
+    "text": "So before it crossed the ocean, Puck Man became Pac-Man.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🇯🇵",
+      "✈️",
+      "🇺🇸"
+     ],
+     "label": "Puck Man → Pac-Man"
+    },
+    "start": 18.54,
+    "end": 22.14
+   },
+   {
+    "text": "And that is why Pac-Man was not born Pac-Man.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🟡",
+     "label": "Pac-Man"
+    },
+    "start": 22.14,
+    "end": 25.51
+   }
+  ],
+  "look": "motion",
+  "audio": "audio/wt-pac-man-name.mp3",
+  "captions": [
+   {
+    "word": "Pac-Man",
+    "start": 0.25,
+    "end": 0.696
+   },
+   {
+    "word": "was",
+    "start": 0.735,
+    "end": 1.014
+   },
+   {
+    "word": "not",
+    "start": 1.038,
+    "end": 1.317
+   },
+   {
+    "word": "born",
+    "start": 1.341,
+    "end": 1.675
+   },
+   {
+    "word": "Pac-Man.",
+    "start": 1.704,
+    "end": 2.15
+   },
+   {
+    "word": "His",
+    "start": 2.369,
+    "end": 2.609
+   },
+   {
+    "word": "first",
+    "start": 2.63,
+    "end": 2.966
+   },
+   {
+    "word": "name",
+    "start": 2.995,
+    "end": 3.283
+   },
+   {
+    "word": "was",
+    "start": 3.308,
+    "end": 3.548
+   },
+   {
+    "word": "a",
+    "start": 3.569,
+    "end": 3.713
+   },
+   {
+    "word": "problem.",
+    "start": 3.725,
+    "end": 4.157
+   },
+   {
+    "word": "One",
+    "start": 4.374,
+    "end": 4.589
+   },
+   {
+    "word": "single",
+    "start": 4.608,
+    "end": 4.952
+   },
+   {
+    "word": "letter",
+    "start": 4.982,
+    "end": 5.327
+   },
+   {
+    "word": "could",
+    "start": 5.357,
+    "end": 5.658
+   },
+   {
+    "word": "be",
+    "start": 5.684,
+    "end": 5.856
+   },
+   {
+    "word": "scratched",
+    "start": 5.871,
+    "end": 6.344
+   },
+   {
+    "word": "into",
+    "start": 6.385,
+    "end": 6.644
+   },
+   {
+    "word": "a",
+    "start": 6.666,
+    "end": 6.795
+   },
+   {
+    "word": "very",
+    "start": 6.806,
+    "end": 7.065
+   },
+   {
+    "word": "rude",
+    "start": 7.087,
+    "end": 7.345
+   },
+   {
+    "word": "word.",
+    "start": 7.368,
+    "end": 7.626
+   },
+   {
+    "word": "In",
+    "start": 7.828,
+    "end": 8.014
+   },
+   {
+    "word": "Japan,",
+    "start": 8.031,
+    "end": 8.356
+   },
+   {
+    "word": "in",
+    "start": 8.385,
+    "end": 8.571
+   },
+   {
+    "word": "nineteen",
+    "start": 8.587,
+    "end": 9.052
+   },
+   {
+    "word": "eighty,",
+    "start": 9.093,
+    "end": 9.465
+   },
+   {
+    "word": "the",
+    "start": 9.498,
+    "end": 9.73
+   },
+   {
+    "word": "game",
+    "start": 9.751,
+    "end": 10.03
+   },
+   {
+    "word": "was",
+    "start": 10.054,
+    "end": 10.287
+   },
+   {
+    "word": "called",
+    "start": 10.307,
+    "end": 10.679
+   },
+   {
+    "word": "Puck",
+    "start": 10.712,
+    "end": 10.991
+   },
+   {
+    "word": "Man.",
+    "start": 11.015,
+    "end": 11.248
+   },
+   {
+    "word": "It",
+    "start": 11.448,
+    "end": 11.644
+   },
+   {
+    "word": "came",
+    "start": 11.661,
+    "end": 11.955
+   },
+   {
+    "word": "from",
+    "start": 11.98,
+    "end": 12.274
+   },
+   {
+    "word": "paku",
+    "start": 12.3,
+    "end": 12.593
+   },
+   {
+    "word": "paku,",
+    "start": 12.619,
+    "end": 12.913
+   },
+   {
+    "word": "the",
+    "start": 12.938,
+    "end": 13.183
+   },
+   {
+    "word": "Japanese",
+    "start": 13.204,
+    "end": 13.694
+   },
+   {
+    "word": "sound",
+    "start": 13.736,
+    "end": 14.079
+   },
+   {
+    "word": "of",
+    "start": 14.109,
+    "end": 14.305
+   },
+   {
+    "word": "munching.",
+    "start": 14.322,
+    "end": 14.811
+   },
+   {
+    "word": "But",
+    "start": 15.034,
+    "end": 15.273
+   },
+   {
+    "word": "in",
+    "start": 15.294,
+    "end": 15.485
+   },
+   {
+    "word": "America,",
+    "start": 15.502,
+    "end": 15.933
+   },
+   {
+    "word": "a",
+    "start": 15.971,
+    "end": 16.114
+   },
+   {
+    "word": "P",
+    "start": 16.127,
+    "end": 16.27
+   },
+   {
+    "word": "turns",
+    "start": 16.283,
+    "end": 16.618
+   },
+   {
+    "word": "into",
+    "start": 16.647,
+    "end": 16.935
+   },
+   {
+    "word": "an",
+    "start": 16.96,
+    "end": 17.151
+   },
+   {
+    "word": "F",
+    "start": 17.168,
+    "end": 17.311
+   },
+   {
+    "word": "with",
+    "start": 17.324,
+    "end": 17.611
+   },
+   {
+    "word": "one",
+    "start": 17.636,
+    "end": 17.876
+   },
+   {
+    "word": "scratch.",
+    "start": 17.896,
+    "end": 18.327
+   },
+   {
+    "word": "So",
+    "start": 18.545,
+    "end": 18.741
+   },
+   {
+    "word": "before",
+    "start": 18.758,
+    "end": 19.15
+   },
+   {
+    "word": "it",
+    "start": 19.184,
+    "end": 19.38
+   },
+   {
+    "word": "crossed",
+    "start": 19.398,
+    "end": 19.839
+   },
+   {
+    "word": "the",
+    "start": 19.877,
+    "end": 20.122
+   },
+   {
+    "word": "ocean,",
+    "start": 20.144,
+    "end": 20.487
+   },
+   {
+    "word": "Puck",
+    "start": 20.517,
+    "end": 20.811
+   },
+   {
+    "word": "Man",
+    "start": 20.836,
+    "end": 21.081
+   },
+   {
+    "word": "became",
+    "start": 21.103,
+    "end": 21.495
+   },
+   {
+    "word": "Pac-Man.",
+    "start": 21.529,
+    "end": 21.921
+   },
+   {
+    "word": "And",
+    "start": 22.135,
+    "end": 22.374
+   },
+   {
+    "word": "that",
+    "start": 22.395,
+    "end": 22.681
+   },
+   {
+    "word": "is",
+    "start": 22.705,
+    "end": 22.896
+   },
+   {
+    "word": "why",
+    "start": 22.913,
+    "end": 23.151
+   },
+   {
+    "word": "Pac-Man",
+    "start": 23.172,
+    "end": 23.553
+   },
+   {
+    "word": "was",
+    "start": 23.586,
+    "end": 23.825
+   },
+   {
+    "word": "not",
+    "start": 23.845,
+    "end": 24.084
+   },
+   {
+    "word": "born",
+    "start": 24.105,
+    "end": 24.391
+   },
+   {
+    "word": "Pac-Man.",
+    "start": 24.415,
+    "end": 24.797
+   }
+  ],
+  "durationInSeconds": 25.51,
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 4.27,
+    "visual": {
+     "type": "hero",
+     "emoji": "🟡",
+     "label": "Wrong name"
+    }
+   },
+   {
+    "start": 4.27,
+    "end": 7.73,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🔤",
+      "✍️",
+      "😳"
+     ],
+     "label": "One scratch"
+    }
+   },
+   {
+    "start": 7.73,
+    "end": 11.35,
+    "visual": {
+     "type": "flag",
+     "iso": "jp",
+     "label": "Puck Man, 1980"
+    }
+   },
+   {
+    "start": 11.35,
+    "end": 14.93,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "😋",
+      "🍒"
+     ],
+     "label": "Paku paku = munch"
+    }
+   },
+   {
+    "start": 14.93,
+    "end": 18.44,
+    "visual": {
+     "type": "text",
+     "text": "P → F",
+     "emoji": "😬"
+    }
+   },
+   {
+    "start": 18.44,
+    "end": 22.04,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🇯🇵",
+      "✈️",
+      "🇺🇸"
+     ],
+     "label": "Puck Man → Pac-Man"
+    }
+   },
+   {
+    "start": 22.04,
+    "end": 25.51,
+    "visual": {
+     "type": "hero",
+     "emoji": "🟡",
+     "label": "Pac-Man"
+    }
+   }
+  ],
+  "title": "Pac-Man's First Name Had to Be Changed 🟡 #shorts",
+  "script": "Pac-Man was not born Pac-Man. His first name was a problem. One single letter could be scratched into a very rude word. In Japan, in nineteen eighty, the game was called Puck Man. It came from paku paku, the Japanese sound of munching. But in America, a P turns into an F with one scratch. So before it crossed the ocean, Puck Man became Pac-Man. And that is why Pac-Man was not born Pac-Man.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "qa": {
+  "lufs": -23.6,
+  "truePeak": -5.5,
+  "lra": 2.2,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 46.8,
+  "hasAudio": true,
+  "durationSec": 25.6,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "scheduledFor": "2026-12-02T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "OQ-yGhw_CdE",
+  "at": "2026-12-02T07:19"
+ }
+}
