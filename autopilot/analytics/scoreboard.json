@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02T04:27",
+ "fetched": "2026-12-02T06:17",
  "groups": {
   "short.format": {
    "1-Frage-Ego-Hook": {
@@ -33,7 +33,7 @@
     "n": 23,
     "avgViews": 561,
     "medianViews": 298,
-    "bestViews": 1559,
+    "bestViews": 1561,
     "stayed": 50.6,
     "avgPct": 52.8,
     "subs": 13.0
@@ -58,7 +58,7 @@
    },
    "3 Fragen": {
     "n": 17,
-    "avgViews": 4513,
+    "avgViews": 4515,
     "medianViews": 3865,
     "bestViews": 14151,
     "stayed": 57.8,
@@ -66,12 +66,12 @@
     "subs": 197.0
    },
    "Ersatz-Generator (1 Frage)": {
-    "n": 3,
-    "avgViews": 170,
-    "medianViews": 194,
-    "bestViews": 316,
-    "stayed": 35.0,
-    "avgPct": 128.3,
+    "n": 1,
+    "avgViews": 0,
+    "medianViews": 0,
+    "bestViews": 0,
+    "stayed": null,
+    "avgPct": 0.0,
     "subs": 0
    }
   },
@@ -258,8 +258,8 @@
    },
    "–": {
     "n": 25,
-    "avgViews": 3371,
-    "medianViews": 2469,
+    "avgViews": 3372,
+    "medianViews": 2473,
     "bestViews": 14151,
     "stayed": 55.2,
     "avgPct": 85.9,
@@ -267,9 +267,9 @@
    },
    "TRICKY TRIVIA": {
     "n": 1,
-    "avgViews": 1559,
-    "medianViews": 1559,
-    "bestViews": 1559,
+    "avgViews": 1561,
+    "medianViews": 1561,
+    "bestViews": 1561,
     "stayed": 45.0,
     "avgPct": 52.5,
     "subs": 5.0
@@ -400,15 +400,6 @@
     "avgPct": 60.8,
     "subs": 1.0
    },
-   "GENERAL KNOWLEDGE": {
-    "n": 2,
-    "avgViews": 255,
-    "medianViews": 255,
-    "bestViews": 316,
-    "stayed": 35.0,
-    "avgPct": 192.4,
-    "subs": 0
-   },
    "TRIVIA": {
     "n": 1,
     "avgViews": 0,
@@ -440,8 +431,8 @@
    },
    "comic": {
     "n": 25,
-    "avgViews": 3371,
-    "medianViews": 2469,
+    "avgViews": 3372,
+    "medianViews": 2473,
     "bestViews": 14151,
     "stayed": 55.2,
     "avgPct": 85.9,
@@ -451,7 +442,7 @@
     "n": 14,
     "avgViews": 408,
     "medianViews": 195,
-    "bestViews": 1559,
+    "bestViews": 1561,
     "stayed": 44.8,
     "avgPct": 54.9,
     "subs": 6.0
@@ -464,15 +455,6 @@
     "stayed": 49.5,
     "avgPct": 53.9,
     "subs": 2.0
-   },
-   "neon": {
-    "n": 2,
-    "avgViews": 255,
-    "medianViews": 255,
-    "bestViews": 316,
-    "stayed": 35.0,
-    "avgPct": 192.4,
-    "subs": 0
    },
    "exam": {
     "n": 1,
@@ -496,7 +478,7 @@
    },
    "game-show.wav": {
     "n": 40,
-    "avgViews": 1531,
+    "avgViews": 1532,
     "medianViews": 1012,
     "bestViews": 8316,
     "stayed": 53.1,
@@ -504,12 +486,12 @@
     "subs": 121.0
    },
    "brain-pulse.wav": {
-    "n": 11,
-    "avgViews": 2916,
-    "medianViews": 316,
+    "n": 9,
+    "avgViews": 3508,
+    "medianViews": 396,
     "bestViews": 14151,
-    "stayed": 49.9,
-    "avgPct": 94.4,
+    "stayed": 53.2,
+    "avgPct": 72.7,
     "subs": 93.0
    }
   },
@@ -524,17 +506,17 @@
     "subs": 80.0
    },
    "21:00": {
-    "n": 32,
-    "avgViews": 1023,
-    "medianViews": 718,
+    "n": 31,
+    "avgViews": 1050,
+    "medianViews": 879,
     "bestViews": 5244,
-    "stayed": 51.9,
-    "avgPct": 72.0,
+    "stayed": 52.4,
+    "avgPct": 71.3,
     "subs": 42.0
    },
    "12:00": {
     "n": 3,
-    "avgViews": 9769,
+    "avgViews": 9772,
     "medianViews": 8493,
     "bestViews": 14151,
     "stayed": 55.5,
@@ -549,25 +531,16 @@
     "stayed": 55.8,
     "avgPct": 85.2,
     "subs": 9.0
-   },
-   "10:00": {
-    "n": 1,
-    "avgViews": 316,
-    "medianViews": 316,
-    "bestViews": 316,
-    "stayed": 34.5,
-    "avgPct": 290.6,
-    "subs": 0
    }
   },
   "long.format": {
    "50 Fragen": {
-    "n": 8,
-    "avgViews": 26,
-    "medianViews": 4,
+    "n": 7,
+    "avgViews": 29,
+    "medianViews": 5,
     "bestViews": 108,
-    "stayed": 67.5,
-    "avgPct": 32.1,
+    "stayed": 70.1,
+    "avgPct": 22.4,
     "subs": 0
    },
    "12 Fragen": {
@@ -618,12 +591,12 @@
     "subs": 0
    },
    "Allgemeinwissen": {
-    "n": 2,
-    "avgViews": 1,
-    "medianViews": 1,
-    "bestViews": 2,
-    "stayed": 50.0,
-    "avgPct": 99.9,
+    "n": 1,
+    "avgViews": 0,
+    "medianViews": 0,
+    "bestViews": 0,
+    "stayed": null,
+    "avgPct": null,
     "subs": 0
    },
    "Wahr/Falsch": {
@@ -674,12 +647,12 @@
   },
   "long.layout": {
    "tvshow": {
-    "n": 16,
-    "avgViews": 29,
-    "medianViews": 4,
+    "n": 15,
+    "avgViews": 31,
+    "medianViews": 5,
     "bestViews": 238,
-    "stayed": 72.2,
-    "avgPct": 27.4,
+    "stayed": 73.9,
+    "avgPct": 21.9,
     "subs": 0
    },
    "comic": {
@@ -721,23 +694,23 @@
     "subs": 0
    },
    "world-trip.wav": {
-    "n": 8,
-    "avgViews": 34,
-    "medianViews": 23,
+    "n": 7,
+    "avgViews": 38,
+    "medianViews": 25,
     "bestViews": 133,
-    "stayed": 57.8,
-    "avgPct": 36.6,
+    "stayed": 59.0,
+    "avgPct": 27.5,
     "subs": 2.0
    }
   },
   "long.slot": {
    "14:00": {
-    "n": 20,
-    "avgViews": 43,
-    "medianViews": 20,
+    "n": 19,
+    "avgViews": 46,
+    "medianViews": 21,
     "bestViews": 238,
-    "stayed": 68.6,
-    "avgPct": 29.1,
+    "stayed": 69.7,
+    "avgPct": 24.9,
     "subs": 2.0
    },
    "19:00": {
@@ -1447,7 +1420,7 @@
    "layout": "atlas",
    "music": "game-show.wav",
    "slot": "16:00",
-   "publicViews": 1559.0,
+   "publicViews": 1561.0,
    "engagedShare": 0.45,
    "avgPct": 52.51,
    "subs": 5.0,
@@ -1851,7 +1824,7 @@
    "avgPct": 61.96,
    "subs": 0.0,
    "durationSec": 43,
-   "ageDays": 12.5,
+   "ageDays": 12.6,
    "search": null
   },
   {
@@ -2093,8 +2066,8 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "21:00",
-   "publicViews": 3952.0,
-   "engagedShare": 0.601,
+   "publicViews": 3953.0,
+   "engagedShare": 0.602,
    "avgPct": 89.61,
    "subs": 3.0,
    "durationSec": 29,
@@ -2169,7 +2142,7 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "21:00",
-   "publicViews": 2252.0,
+   "publicViews": 2253.0,
    "engagedShare": 0.569,
    "avgPct": 99.69,
    "subs": 8.0,
@@ -2188,7 +2161,7 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "16:00",
-   "publicViews": 4108.0,
+   "publicViews": 4109.0,
    "engagedShare": 0.583,
    "avgPct": 89.23,
    "subs": 6.0,
@@ -2208,7 +2181,7 @@
    "music": "game-show.wav",
    "slot": "16:00",
    "publicViews": 8316.0,
-   "engagedShare": 0.583,
+   "engagedShare": 0.584,
    "avgPct": 93.31,
    "subs": 14.0,
    "durationSec": 28,
@@ -2227,7 +2200,7 @@
    "music": "brain-pulse.wav",
    "slot": "12:00",
    "publicViews": 14151.0,
-   "engagedShare": 0.556,
+   "engagedShare": 0.557,
    "avgPct": 90.74,
    "subs": 59.0,
    "durationSec": 30,
@@ -2245,7 +2218,7 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "21:00",
-   "publicViews": 2469.0,
+   "publicViews": 2473.0,
    "engagedShare": 0.586,
    "avgPct": 90.3,
    "subs": 9.0,
@@ -2302,7 +2275,7 @@
    "layout": "comic",
    "music": "brain-pulse.wav",
    "slot": "12:00",
-   "publicViews": 6662.0,
+   "publicViews": 6672.0,
    "engagedShare": 0.555,
    "avgPct": 87.45,
    "subs": 8.0,
@@ -2327,7 +2300,7 @@
    "subs": 9.0,
    "durationSec": 30,
    "ageDays": 3.4,
-   "search": 119
+   "search": null
   },
   {
    "file": "2026-11-29-flag-duel-8.json",
@@ -2365,7 +2338,7 @@
    "subs": 23.0,
    "durationSec": 28,
    "ageDays": 2.8,
-   "search": 175
+   "search": null
   },
   {
    "file": "2026-11-29-real-fake-flag-5.json",
@@ -2378,7 +2351,7 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "21:00",
-   "publicViews": 3412.0,
+   "publicViews": 3420.0,
    "engagedShare": 0.617,
    "avgPct": 87.78,
    "subs": 3.0,
@@ -2404,63 +2377,6 @@
    "durationSec": 29,
    "ageDays": 2.7,
    "search": 46
-  },
-  {
-   "file": "auto-2026-10-29-long.json",
-   "id": "auto-2026-10-29-long",
-   "videoId": "U8i53jbut9U",
-   "kind": "long",
-   "title": "50 Questions to Test Your General Knowledge 🧠 | Quiz Challenge",
-   "format": "50 Fragen",
-   "topic": "Allgemeinwissen",
-   "layout": "tvshow",
-   "music": "world-trip.wav",
-   "slot": "14:00",
-   "publicViews": 2.0,
-   "engagedShare": 0.5,
-   "avgPct": 99.86,
-   "subs": 0.0,
-   "durationSec": 652,
-   "ageDays": 33.4,
-   "search": null
-  },
-  {
-   "file": "auto-2026-10-29-short-1.json",
-   "id": "auto-2026-10-29-short-1",
-   "videoId": "bG67Q6LHIiw",
-   "kind": "short",
-   "title": "Can You Answer This Quiz Question? 🤯 #1 #shorts",
-   "format": "Ersatz-Generator (1 Frage)",
-   "topic": "GENERAL KNOWLEDGE",
-   "layout": "neon",
-   "music": "brain-pulse.wav",
-   "slot": "10:00",
-   "publicViews": 316.0,
-   "engagedShare": 0.345,
-   "avgPct": 290.59,
-   "subs": 0.0,
-   "durationSec": 7,
-   "ageDays": 33.5,
-   "search": null
-  },
-  {
-   "file": "auto-2026-10-29-short-2.json",
-   "id": "auto-2026-10-29-short-2",
-   "videoId": "CyvjgIYgGs4",
-   "kind": "short",
-   "title": "Can You Answer This Quiz Question? 🤯 #2 #shorts",
-   "format": "Ersatz-Generator (1 Frage)",
-   "topic": "GENERAL KNOWLEDGE",
-   "layout": "neon",
-   "music": "brain-pulse.wav",
-   "slot": "21:00",
-   "publicViews": 194.0,
-   "engagedShare": 0.356,
-   "avgPct": 94.3,
-   "subs": 0.0,
-   "durationSec": 15,
-   "ageDays": 33.4,
-   "search": null
   },
   {
    "file": "auto-2026-11-28-short-4.json",

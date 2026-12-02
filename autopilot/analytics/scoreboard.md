@@ -1,28 +1,28 @@
-# Scoreboard – Stand 2026-12-02T04:27 (226 Abos)
+# Scoreboard – Stand 2026-12-02T06:17 (226 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (70 Videos)
+## Shorts (68 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 17 | 4513 | 3865 | 14151 | 57.8 | 89.2 | 197.0 |
+| 3 Fragen | 17 | 4515 | 3865 | 14151 | 57.8 | 89.2 | 197.0 |
 | Karten-VS (TrueSize) | 8 | 945 | 1025 | 1215 | 49.6 | 78.9 | 3.0 |
 | 1-Frage-Ego-Hook | 3 | 366 | 432 | 486 | 42.6 | 85.8 | 2.0 |
 | VS-Vergleich | 11 | 494 | 396 | 1189 | 49.5 | 62.3 | 5.0 |
-| 6+ Fragen | 23 | 561 | 298 | 1559 | 50.6 | 52.8 | 13.0 |
-| Ersatz-Generator (1 Frage) | 3 | 170 | 194 | 316 | 35.0 | 128.3 | 0 |
+| 6+ Fragen | 23 | 561 | 298 | 1561 | 50.6 | 52.8 | 13.0 |
 | 4-Fragen-Trap | 3 | 168 | 188 | 312 | 63.4 | 59.2 | 1.0 |
 | Wahr/Falsch | 2 | 140 | 140 | 145 | 49.4 | 74.4 | 0 |
+| Ersatz-Generator (1 Frage) | 1 | 0 | 0 | 0 | – | 0.0 | 0 |
 
 ### Shorts nach Thema/Titeltyp
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 25 | 3371 | 2469 | 14151 | 55.2 | 85.9 | 200.0 |
-| TRICKY TRIVIA | 1 | 1559 | 1559 | 1559 | 45.0 | 52.5 | 5.0 |
+| – | 25 | 3372 | 2473 | 14151 | 55.2 | 85.9 | 200.0 |
+| TRICKY TRIVIA | 1 | 1561 | 1561 | 1561 | 45.0 | 52.5 | 5.0 |
 | TRIVIA CHALLENGE | 1 | 1223 | 1223 | 1223 | 53.5 | 51.4 | 1.0 |
 | WHO HAS MORE PEOPLE? | 1 | 1189 | 1189 | 1189 | 61.4 | 60.6 | 2.0 |
 | CAPITAL CITIES | 1 | 1069 | 1069 | 1069 | 56.4 | 54.1 | 1.0 |
@@ -42,7 +42,6 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | FLAG QUIZ | 1 | 305 | 305 | 305 | 58.6 | 55.7 | 0 |
 | USA QUIZ | 1 | 298 | 298 | 298 | 49.0 | 56.6 | 0 |
 | SPACE QUIZ | 1 | 258 | 258 | 258 | 55.8 | 58.4 | 0 |
-| GENERAL KNOWLEDGE | 2 | 255 | 255 | 316 | 35.0 | 192.4 | 0 |
 | BERLIN WALL QUIZ | 1 | 238 | 238 | 238 | 60.1 | 47.5 | 0 |
 | ANIMAL QUIZ | 2 | 192 | 192 | 204 | 46.6 | 61.6 | 1.0 |
 | WHICH IS OLDER? | 1 | 191 | 191 | 191 | 36.6 | 56.7 | 0 |
@@ -64,42 +63,40 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 25 | 3371 | 2469 | 14151 | 55.2 | 85.9 | 200.0 |
+| comic | 25 | 3372 | 2473 | 14151 | 55.2 | 85.9 | 200.0 |
 | tvshow | 23 | 537 | 432 | 1223 | 53.8 | 62.6 | 13.0 |
 | stick | 2 | 317 | 317 | 396 | 55.5 | 56.2 | 0 |
 | pop | 3 | 505 | 298 | 1059 | 49.5 | 53.9 | 2.0 |
-| neon | 2 | 255 | 255 | 316 | 35.0 | 192.4 | 0 |
-| atlas | 14 | 408 | 195 | 1559 | 44.8 | 54.9 | 6.0 |
+| atlas | 14 | 408 | 195 | 1561 | 44.8 | 54.9 | 6.0 |
 | exam | 1 | 0 | 0 | 0 | – | 0.0 | 0 |
 
 ### Shorts nach Musik
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| game-show.wav | 40 | 1531 | 1012 | 8316 | 53.1 | 67.0 | 121.0 |
+| game-show.wav | 40 | 1532 | 1012 | 8316 | 53.1 | 67.0 | 121.0 |
 | world-trip.wav | 19 | 615 | 558 | 1215 | 50.2 | 68.3 | 7.0 |
-| brain-pulse.wav | 11 | 2916 | 316 | 14151 | 49.9 | 94.4 | 93.0 |
+| brain-pulse.wav | 9 | 3508 | 396 | 14151 | 53.2 | 72.7 | 93.0 |
 
 ### Shorts nach Sendezeit
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 12:00 | 3 | 9769 | 8493 | 14151 | 55.5 | 93.4 | 90.0 |
+| 12:00 | 3 | 9772 | 8493 | 14151 | 55.5 | 93.4 | 90.0 |
 | 14:00 | 1 | 1980 | 1980 | 1980 | 55.8 | 85.2 | 9.0 |
-| 21:00 | 32 | 1023 | 718 | 5244 | 51.9 | 72.0 | 42.0 |
+| 21:00 | 31 | 1050 | 879 | 5244 | 52.4 | 71.3 | 42.0 |
 | 16:00 | 33 | 1233 | 432 | 8316 | 51.8 | 62.3 | 80.0 |
-| 10:00 | 1 | 316 | 316 | 316 | 34.5 | 290.6 | 0 |
 
 ### Top 8 Shorts
 
-- 14151 Views · stayed 0.556 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts
+- 14151 Views · stayed 0.557 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts
 - 8493 Views · stayed 0.553 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts
-- 8316 Views · stayed 0.583 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
-- 6662 Views · stayed 0.555 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts
+- 8316 Views · stayed 0.584 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
+- 6672 Views · stayed 0.555 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts
 - 5244 Views · stayed 0.58 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts
 - 5058 Views · stayed 0.57 · 3 Fragen · comic · game-show.wav · Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #shorts
-- 4108 Views · stayed 0.583 · 3 Fragen · comic · game-show.wav · Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 #shorts
-- 3952 Views · stayed 0.601 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts
+- 4109 Views · stayed 0.583 · 3 Fragen · comic · game-show.wav · Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 #shorts
+- 3953 Views · stayed 0.602 · 3 Fragen · comic · game-show.wav · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts
 
 ### Flop 5 Shorts
 
@@ -109,7 +106,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 - 4 Views · 4-Fragen-Trap · 4 Gunpowder Plot Questions – Can You Get 4/4? 💥 #shorts
 - 0 Views · Ersatz-Generator (1 Frage) · Which 1965 film features the von Trapp family? 🤯 #shorts
 
-## Lange Videos (21 Videos)
+## Lange Videos (20 Videos)
 
 ### Lange Videos nach Format
 
@@ -118,7 +115,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | 0 Fragen | 3 | 96 | 109 | 133 | 57.3 | 30.9 | 2.0 |
 | 12 Fragen | 3 | 91 | 35 | 238 | 72.6 | 19.0 | 0 |
 | 30 Fragen | 5 | 21 | 21 | 33 | 78.1 | 20.7 | 0 |
-| 50 Fragen | 8 | 26 | 4 | 108 | 67.5 | 32.1 | 0 |
+| 50 Fragen | 7 | 29 | 5 | 108 | 70.1 | 22.4 | 0 |
 | 15 Fragen | 2 | 2 | 2 | 4 | 66.7 | 43.5 | 0 |
 
 ### Lange Videos nach Thema/Titeltyp
@@ -131,7 +128,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Emoji-Raten | 3 | 18 | 20 | 33 | 88.2 | 11.1 | 0 |
 | Wahr/Falsch | 1 | 3 | 3 | 3 | 100.0 | 33.5 | 0 |
 | Tiere | 1 | 2 | 2 | 2 | 50.0 | 0.0 | 0 |
-| Allgemeinwissen | 2 | 1 | 1 | 2 | 50.0 | 99.9 | 0 |
+| Allgemeinwissen | 1 | 0 | 0 | 0 | – | – | 0 |
 
 ### Lange Videos nach Layout
 
@@ -139,13 +136,13 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | comic | 3 | 96 | 109 | 133 | 57.3 | 30.9 | 2.0 |
 | exam | 2 | 57 | 57 | 79 | 66.2 | 29.0 | 0 |
-| tvshow | 16 | 29 | 4 | 238 | 72.2 | 27.4 | 0 |
+| tvshow | 15 | 31 | 5 | 238 | 73.9 | 21.9 | 0 |
 
 ### Lange Videos nach Musik
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| world-trip.wav | 8 | 34 | 23 | 133 | 57.8 | 36.6 | 2.0 |
+| world-trip.wav | 7 | 38 | 25 | 133 | 59.0 | 27.5 | 2.0 |
 | game-show.wav | 6 | 62 | 12 | 238 | 82.9 | 14.3 | 0 |
 | brain-pulse.wav | 7 | 33 | 4 | 108 | 70.9 | 31.2 | 0 |
 
@@ -153,7 +150,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 14:00 | 20 | 43 | 20 | 238 | 68.6 | 29.1 | 2.0 |
+| 14:00 | 19 | 46 | 21 | 238 | 69.7 | 24.9 | 2.0 |
 | 19:00 | 1 | 5 | 5 | 5 | 80.0 | 11.4 | 0 |
 
 ### Top 8 Lange Videos
@@ -169,8 +166,8 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 ### Flop 5 Lange Videos
 
+- 3 Views · 50 Fragen · True or False Quiz: 50 Facts From Easy to Legend ✅❌
 - 2 Views · 50 Fragen · Animal Quiz: 50 Questions From Easy to Legend 🐾 | How Many Can You Get?
-- 2 Views · 50 Fragen · 50 Questions to Test Your General Knowledge 🧠 | Quiz Challenge
 - 1 Views · 50 Fragen · Emoji Quiz: Guess the Word – 50 Rounds, Easy to Legend 🧩
 - 0 Views · 12 Fragen · General Knowledge Quiz: Can You Score 4/12? 🧠 7-Minute Test
 - 0 Views · 15 Fragen · US Presidents Quiz: Can You Score 5/15? 🏛️ 7-Minute Test
