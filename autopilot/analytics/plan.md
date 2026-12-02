@@ -75,7 +75,7 @@ Feste Regeln aller Flaggen-Shorts: flagduel-Renderer, `sfx/music-tension.wav` 0.
 5. Abstand ≥ 3 h, nie 2 Folgen derselben Serie am selben Tag, Flag Duel nie im 16:00-Slot. Keine erfundenen Prozente.
 
 ## Neue Looks gegen „alles sieht gleich aus“ (vidIQ 02.12. 18:00) – Reihenfolge für Labor-Slot 16:00
-1. **Countryball Duel** – unser Duell mit animierten Code-Bällen (Augen reagieren bei der Auflösung). Beleg QuizVolcano 9–16× bei 648 Abos.
+1. ~~Countryball Duel~~ – KORREKTUR: unser FlagDuel-Renderer zeichnet schon Code-Bälle (src/FlagDuel.tsx, Ball mit Moods) = QuizVolcano-Format läuft bereits. Neuer Look heißt daher: andere Mechanik, nicht andere Figur.
 2. **Black & White Flags** – Flagge in Graustufen, Farbe kommt beim Reveal zurück (76×). Fast ohne neuen Renderer machbar.
 3. **Count with Sound** – „Which flag has the MOST stars/rays?“ – jeder Stern/Strahl leuchtet mit Klick auf (546k, 12×).
 4. **Flagments** – Flagge aus 3–4 Puzzleteilen, die nach und nach erscheinen (7,7×).
