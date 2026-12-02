@@ -1147,3 +1147,7 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - FlagDuel-Renderer: `story.bg` = night | day | sunset | snow | beach (animiert: Wolken ziehen, Schnee fällt, Wellen). Ohne bg Serien-Standard: Flag Duel = day, Missing Symbol = sunset, Real or Fake = snow, Upside Down = beach, Rest = night (GtL, Wrong Color, Long). Gilt sofort für alle Queue-Folgen ab dem nächsten Render.
 - `story.bw: true` = Flaggen-Karten + Bälle grau bis zur Auflösung, dann Farbe (vidIQ-Beleg 76×). Erste Folge: Black and White Flag Quiz #1, 8.12. 16:00 (E43), Erfolg ≥ 1.500 n. 3 T.
 - Lokales Still-Rendern: Remotions eigener Chrome kennt die Proxy-CA nicht → `--browser-executable=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome`.
+
+## 2026-12-02 21:00 – Sounds (Besitzer: „zu robotermäßig“)
+- Neue CC0-Sounds in public/sfx/cc0/ (Kenney + SoundKit, Quellen in SOURCES.md). Standard jetzt in **FlagDuel** (alle Flaggen-Serien): tick-2 (Holz), correct-1 (Glockenspiel), whoosh-2. **FlagLadder**: tick-2, correct-1, pop-1, whoosh-2, Trommelwirbel drumroll-3 in der letzten Runde, cheer-3 am Ende. Alte duel-*.wav nur noch, wenn story.sfx sie ausdrücklich setzt.
+- Reserve: wrong-1..3 (Wah-Wah), freeze-1..3 (für „Which country got colder?“), cheer-1/2 (Applaus).

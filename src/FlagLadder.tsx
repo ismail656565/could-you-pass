@@ -180,18 +180,31 @@ export const FlagLadder: React.FC<LadderStory> = (story) => {
       {story.hook?.audio ? <Audio src={staticFile(story.hook.audio)} /> : null}
       {story.rounds.map((rd, i) => (
         <React.Fragment key={i}>
+          {i === n - 1 ? (
+            <Sequence from={Math.round((ts[i].start + 0.4) * fps)} durationInFrames={Math.round(1.6 * fps)}>
+              <Audio src={staticFile('sfx/cc0/drumroll-3.wav')} volume={0.45} />
+            </Sequence>
+          ) : null}
+          {i === n - 1 ? (
+            <Sequence from={Math.round(ts[i].fly * fps)} durationInFrames={Math.round(1.2 * fps)}>
+              <Audio src={staticFile('sfx/cc0/cheer-3.wav')} volume={0.6} />
+            </Sequence>
+          ) : null}
+          <Sequence from={Math.round(ts[i].start * fps)} durationInFrames={Math.round(0.6 * fps)}>
+            <Audio src={staticFile('sfx/cc0/whoosh-2.wav')} volume={0.3} />
+          </Sequence>
           {rd.qAudio ? (
             <Sequence from={Math.round(ts[i].start * fps)}>
               <Audio src={staticFile(rd.qAudio)} />
             </Sequence>
           ) : null}
-          {[0, 1].map((k) => (
+          {(i === n - 1 ? [] : [0, 1]).map((k) => (
             <Sequence key={k} from={Math.round((ts[i].start + 0.5 + k) * fps)} durationInFrames={Math.round(0.6 * fps)}>
-              <Audio src={staticFile('sfx/ladder-tick.wav')} volume={0.45} />
+              <Audio src={staticFile('sfx/cc0/tick-2.wav')} volume={0.5} />
             </Sequence>
           ))}
           <Sequence from={Math.round(ts[i].reveal * fps)} durationInFrames={Math.round(1.4 * fps)}>
-            <Audio src={staticFile('sfx/ladder-correct.wav')} volume={0.55} />
+            <Audio src={staticFile('sfx/cc0/correct-1.wav')} volume={0.55} />
           </Sequence>
           {rd.aAudio ? (
             <Sequence from={Math.round(ts[i].reveal * fps)}>
@@ -199,7 +212,7 @@ export const FlagLadder: React.FC<LadderStory> = (story) => {
             </Sequence>
           ) : null}
           <Sequence from={Math.round(ts[i].fly * fps)} durationInFrames={Math.round(0.8 * fps)}>
-            <Audio src={staticFile('sfx/ladder-pop.wav')} volume={0.5} />
+            <Audio src={staticFile('sfx/cc0/pop-1.wav')} volume={0.55} />
           </Sequence>
         </React.Fragment>
       ))}
