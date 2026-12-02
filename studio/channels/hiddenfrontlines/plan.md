@@ -1,7 +1,7 @@
-# Plan 2026-12-01
-Data (cold channel, median ~105): Stigler "The German Ace Who Spared a Dying Enemy Bomber" (B) 577 after ~1 day = BEST START EVER; Panjandrum (A) 518, Habakkuk (A) 421, piper (B) 165, rubber tanks 105, Wojtek (B, animal) 70, bats 61, pigeons 37.
-Verdict: format B works when the act is a MORAL SHOCK or ABSURD MISMATCH by one man (mercy to an enemy); animal heroes fail (Wojtek 70, bats, pigeons). Stigler ≥ 300 → rule from 30.11. triggers: B gets a LONG.
-Competitors: AAF 9oQiqdHX4yU "How an American Cub Pilot Attacked a German Plane With Pistols" (15.9×) = absurd mismatch (tiny weapon vs big enemy), thumb: real plane huge + painted words + one-line lower-third; AVC 307B3AuXUNg "He Said 'We're Going To Execute You'" (22×) = threat quote; Forgotten Highlights e-UIvOZU1Hc (17.7×) = holiday-timed secret mission (Thanksgiving) → seasonal hook works.
+# Plan 2026-12-02
+Data (median ~105, cold channel): Stigler "The German Ace Who Spared a Dying Enemy Bomber" (B, moral shock) 965 after 2 days = channel record (+388 since yesterday, still climbing); Panjandrum (A) 518, Habakkuk (A) 421, piper 167, rubber tanks 105, Wojtek 78, bats 61, pigeons 39. Smoky (01.12.) and paradummies (02.12.) too young.
+Verdict: format B moral-shock/absurd-mismatch confirmed (1 hit = 9× median); animal heroes stay stopped. Long 002-stigler stays the priority long.
+Competitors (02.12. scan): AAF 9oQiqdHX4yU (20.9×) pistols-vs-plane mismatch, thumb = real plane huge + painted words "MISS ME?!"; AVC 307B3AuXUNg (18.2×) threat quote as hook "He said: we're going to execute you" over a close face + yellow 1-line caption → our B hooks may open with a short THREAT/ORDER line (no real faces: painted back view). Forgotten Highlights holiday timing (12.2×) → Christmas truce 20–24 Dec.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always (painted episodes)
@@ -12,33 +12,34 @@ Competitors: AAF 9oQiqdHX4yU "How an American Cub Pilot Attacked a German Plane 
 - Monetisation rule (owner 01.12.): every episode visibly own work (own story/selection/explanation), no invented numbers, sources in the description, no reused content from other channels.
 
 ## Rules
-- Weight from 01.12.: format B "One Man, One Unbelievable Act" 5 of 7, format A (absurd giant objects/deceptions) 2 of 7. NO animal heroes (after 009-smoky).
+- Weight: format B "One Man, One Unbelievable Act" 5 of 7, format A (absurd giant objects/deceptions) 2 of 7. NO animal heroes.
   B) Title "The [Role] Who [Moral shock / absurd mismatch] #shorts" ("The German Ace Who Spared a Dying Enemy Bomber") or "He [did X] With [absurdly small thing]." First frame = painted figure (back view, no likeness) + the threat/object big + white lower-third card 2–4 words.
   A) "[Country] [did absurd thing]. [Payoff]. #shorts"; first frame = the absurd object huge.
-- Hook (< 2.5 s) = the act itself. Line 2 = craziest detail/number. NO names/dates/backstory in lines 1–3.
+- Hook (< 2.5 s) = the act itself OR (new 02.12., AVC pattern) a 3–6-word threat/order quote ("“Shoot them down.” He didn't."). Line 2 = craziest detail/number. NO names/dates/backstory in lines 1–3.
 - Length 25–40 s, max ~85 words, stamp at the twist ("SPARED", "IT WORKED").
 - Every fact verified with 2 sources; personal accounts as "he later said". No glorified violence.
 
 ## Queue
-009-smoky (last animal hero), 010-paradummies (A), 011-mincemeat (A, CINEMATIC format – test E-CIN: ≥ 300 views in 7 days).
+009-smoky (live 01.12.), 010-paradummies (live 02.12.), 011-mincemeat (A, CINEMATIC – test E-CIN), 012-garbo (B).
 
 ## Next 4 episodes
-1. 012-garbo – B: "The Spy Who Invented 27 Fake Agents. Germany Paid Them All. #shorts". Hook: "He ran 27 spies. None of them existed." L2: "Germany paid salaries to every one of them." Facts (2 sources, e.g. MI5 history page, IWM): Juan Pujol García "Garbo", fictional network, Iron Cross AND MBE (stamp "BOTH SIDES"). Name only small, late. (written: episodes/012-garbo)
-2. 013-sword-captures – B ABSURD MISMATCH (competitor 9oQiqdHX4yU pattern, own story): "He Captured 42 Soldiers in WWII. With a Sword. #shorts". Hook: "In 1943, one British officer went out at night with a sword." L2: "He came back with 42 prisoners." Facts (verify 2 sources, e.g. National Army Museum / IWM on Lt Col John "Mad Jack" Churchill, Molina/Salerno 1943; also carried bagpipes + longbow): number must match sources exactly, else use the sourced number. Focus on the absurdity, no killing detail. Stamp "WITH A SWORD".
-3. 014-wrong-turn – PATH format (engine `sprites`, see film.py header): "The Wrong Turn That Started World War I. #shorts". Hook: "This car took one wrong turn." L2: "The driver stopped to reverse – right next to the one man with a gun." Sarajevo 28 June 1914 (2 sources). Sprite = open car from above on a painted city map; stamp "WRONG TURN". No likenesses.
-4. 015-christmas-truce – B SEASONAL (Forgotten Highlights holiday-timing pattern) – schedule for publish 20–24 Dec: "Enemies Stopped the War to Play Football. On Christmas. #shorts". Hook: "On Christmas Eve 1914, the shooting just… stopped." L2: "By morning, enemies were swapping cigarettes in no man's land." Facts (2 sources, IWM): unofficial, along parts of the Western Front; football games reported in some places (say "reportedly" for the football). Stamp "TRUCE".
+1. 013-sword-captures – B ABSURD MISMATCH (competitor 9oQiqdHX4yU pattern, own story): "He Captured 42 Soldiers in WWII. With a Sword. #shorts". Hook: "In 1943, one British officer went out at night with a sword." L2: "He came back with 42 prisoners." Facts (2 sources, National Army Museum / IWM on Lt Col John "Mad Jack" Churchill, Molina/Salerno 1943; also carried bagpipes + longbow): use the sourced number exactly. No killing detail. Stamp "WITH A SWORD".
+2. 014-wrong-turn – PATH format (engine `sprites`, see film.py header): "The Wrong Turn That Started World War I. #shorts". Hook: "This car took one wrong turn." L2: "The driver stopped to reverse – right next to the one man with a gun." Sarajevo 28 June 1914 (2 sources). Sprite = open car from above on a painted city map; stamp "WRONG TURN". No likenesses.
+3. 015-onoda – B ABSURD (new 02.12., moral/absurd shock, own pick): "He Kept Fighting World War II for 29 Years. Nobody Told Him. #shorts". Hook: "The war ended in 1945. He didn't stop until 1974." L2: "He only surrendered when his old commander flew in to order it." Facts (2 sources, e.g. Britannica + Smithsonian/BBC): Hiroo Onoda, Lubang (Philippines), leaflets dismissed as tricks; mention that people on the island were killed during those years (one factual line, no glorifying). Painted jungle + rusting rifle + calendar pages flying (counter "YEAR {n}"), stamp "29 YEARS". No portrait.
+4. 016-christmas-truce – B SEASONAL (holiday-timing pattern) – publish 20–24 Dec (writer: put it in the queue so it lands in that window): "Enemies Stopped the War to Play Football. On Christmas. #shorts". Hook: "On Christmas Eve 1914, the shooting just… stopped." L2: "By morning, enemies were swapping cigarettes in no man's land." Facts (2 sources, IWM): unofficial, parts of the Western Front; football "reportedly". Stamp "TRUCE".
 
-## LONG (triggered by Stigler 577)
-- longs/002-stigler – CINEMATIC 16:9, 3–5 min (studio/cinematic.py, see 30.11. notes below): "The Enemy Pilot Who Let Them Live" (Charlie Brown's B-17 "Ye Olde Pub", 20 Dec 1943, Franz Stigler escorted it out; they met again in 1990 – verify 2 sources). meta.json "thumb": {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left"} (+ "shot" = bomber close-up). Publish around 20 Dec (anniversary) if ready, else as soon as possible.
+## LONG (triggered by Stigler, now 965)
+- longs/002-stigler – CINEMATIC 16:9, 3–5 min (studio/cinematic.py): "The Enemy Pilot Who Let Them Live" (Charlie Brown's B-17 "Ye Olde Pub", 20 Dec 1943, Franz Stigler escorted it out; they met again in 1990 – verify 2 sources). meta.json "thumb": {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left", "shot": <bomber close-up index>}. Publish around 20 Dec (anniversary); if Stigler short passes 1,500 before 10 Dec → publish as soon as ready.
 
 ## Experiments
-- 01.12.: B confirmed for moral-shock/mismatch acts (Stigler 577 day 1); animal heroes stopped after Smoky.
-- E-CIN cinematic (011-mincemeat): verdict 7 days after publish.
+- B moral-shock/mismatch: CONFIRMED (Stigler 965). Threat-quote hook variant: test in 015 or 016 (one variable).
+- E-CIN cinematic (011-mincemeat): verdict 7 days after publish (≥ 300 = keep).
 - PATH format (014): verdict 7 days after publish.
-- Format A: absurd giant objects/deceptions only (Panjandrum, Habakkuk > 400).
+- Format A: absurd giant objects/deceptions only (Panjandrum 518, Habakkuk 421); paradummies verdict 05.12.
+- STOPPED: animal heroes (Wojtek 78, bats 61, pigeons 39).
 
 ## Do not
-- No glorifying violence, no gore, no real-person portraits, no swastikas/banned symbols, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (Cub pistols, Air Force One Baghdad, P-47 point-blank, etc.), no Simple History objects, no backstory before the twist.
+- No glorifying violence, no gore, no real-person portraits, no swastikas/banned symbols, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (Cub pistols, Air Force One Baghdad, P-47 point-blank, Ploesti, Carentan bayonet, etc.), no Simple History objects, no backstory before the twist.
 
 ## 2026-11-30 – Format "Cinematic" (owner: shorts AND longs)
 - Engine: studio/cinematic.py + studio/vendor/cinematic (MIT). Investigator board: map, reconstructed documents (RECREATION), stamps, routes, one camera move, highlighter captions.

@@ -1,7 +1,7 @@
-# Plan 2026-12-01
-Data (median ~1,110): Couch 1,355, Vacuum 1,266, Cat keys 1,238, Dog wall 1,210, Old photo 1,113, Pizza 723, Dragon "When…" 643, Printer 112 (2 days = FLOP), Parrot live < 24 h.
-Verdict: every hit ends its title on a PHYSICAL DISCOVERY ("Something Was Living In It", "I Finally Checked", "Then He Opened It", "Found the Door/His Face"). Flops end on a message/riddle (Printer "I Read It", Pizza, "When…" meme). 2/day: total per day ~1,750 vs ~1,250 at 1/day → keep 2/day.
-Competitors: Zealot 6aqjmI9Mit8 / KIB2fuOoP2Y (4–5×) still only "When…" game memes – not adopted (our "When…" = 643).
+# Plan 2026-12-02
+Data (median ~1,110): Couch 1,358, Vacuum 1,267, Cat keys 1,239, Dog wall 1,221, Old photo 1,116, Pizza 723, Dragon "When…" 642, Parrot 230 (1 day, title ends on a mystery, not a discovery), Printer 131 (FLOP). Plumber/toaster (02.12.) and cat-fridge (03.12.) too young.
+Verdict: discovery-ending titles at 15:30 = 5 of 5 hits; the only 20:30 uploads (dragon, printer) are both below median → 2nd slot = experiment slot; parrot confirms "mystery/message endings" underperform.
+Competitors (02.12. scan): Zealot 6aqjmI9Mit8 / T8KdkcT_kqA / qHxpJFly2TU / NGUu7nw7OI8 (3.5–6.4×) – still only "When the game…" memes with a huge white title box on top, simple round characters, 1-word captions. Not adopted (our "When…" = 642); only their TOP TITLE BOX is borrowed as a visual idea: keep the first-frame card big and high, above the action.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
@@ -19,22 +19,24 @@ Competitors: Zealot 6aqjmI9Mit8 / KIB2fuOoP2Y (4–5×) still only "When…" gam
 - Style: inked cartoon, bold outlines, 2–3 colours per scene, big expressions. Original stories only; no known characters/brands/games.
 - Long thumbs: meta.json "thumb" 2–4 huge words ≠ title ("IT WAS ALIVE"), hl = 1 word, shot = face + object close-up.
 
+## Slot rule (new 02.12.)
+- produce.py fills slots in queue order. 012 sits at 03.12. 15:30, so from now on ODD numbers (013, 015, 017 …) land at 20:30 and EVEN numbers at 15:30 (as long as 2 go out per day). Writers: exploits on even numbers, experiments on odd numbers.
+
 ## Queue
-009-cheap-plumber, 011-toaster-message (title changed today by the manager to "My Toaster Wrote 'Behind' on My Toast. So I Looked. #shorts" – discovery rule).
+009-cheap-plumber (live), 011-toaster-message (live), 012-cat-fridge (03.12. 15:30).
 
 ## Next 4 episodes (2/day)
-1. 012-cat-fridge – EXPLOIT: "My Cat Waits at the Fridge Every Night. So I Opened It. #shorts". Hook: "Every night at 3 AM, my cat sits in front of the fridge." L2: "Seven nights in a row. She isn't hungry – she's waiting." Twist: the fridge light turns on by itself – a tiny snowman from the freezer comes out to play cards with her. Loop: cat sitting, fridge glowing. (written: episodes/012-cat-fridge)
-2. 013-old-diary – EXPLOIT uncanny discovery: "She Found Her Own Handwriting in a 100-Year-Old Diary. #shorts". Hook: "The diary was a hundred years old. The handwriting was mine." L2: "Same loops. Same crossed sevens. Same spelling mistake." Twist: great-grandmother's diary; last page: "To the girl who writes like me: hello." First frame: diary page close-up + card "MY HANDWRITING?".
-3. 014-dog-digging – EXPLOIT (replaces the mailbox idea: message payoff = printer flop): "My Dog Digs in the Same Spot Every Night. Tonight I Dug Too. #shorts". Hook: "Every night, my dog digs in the exact same spot." L2: "Thirty nights. Same hole. He never buries anything." Twist: a tin box with the old owner's dog's collar and ball – and a note "Please play with the next one." Cosy, no bones/graves.
-4. 015-word-limit – EXPERIMENT "In This World…" rule story (owner-supplied W6czr9IhAOk pattern, own premise): "In This World, You Only Get 1,000 Words. She Has 3 Left. #shorts". Hook: "In this world, everyone gets one thousand words. For life." L2: "She had three left." Counter cards per number ("WORDS LEFT: 3/2/1"), grandfather gave her a notebook instead of words; 40–55 s allowed.
-(Stored: 016-scared-of-dark role-reversal rant "Why Are We Scared of the Monster Under the Bed?" – only after 015 verdict.)
+1. 013-old-diary – EXPLOIT uncanny discovery (03.12. 20:30 – a strong exploit deliberately tests the late slot): "She Found Her Own Handwriting in a 100-Year-Old Diary. #shorts". Hook: "The diary was a hundred years old. The handwriting was mine." L2: "Same loops. Same crossed sevens. Same spelling mistake." Twist: great-grandmother's diary; last page: "To the girl who writes like me: hello." First frame: diary page close-up + card "MY HANDWRITING?".
+2. 014-dog-digging – EXPLOIT (15:30): "My Dog Digs in the Same Spot Every Night. Tonight I Dug Too. #shorts". Hook: "Every night, my dog digs in the exact same spot." L2: "Thirty nights. Same hole. He never buries anything." Twist: a tin box with the old owner's dog's collar and ball – and a note "Please play with the next one." Cosy, no bones/graves. First frame: dog nose-deep in the hole + card "SAME SPOT."
+3. 015-word-limit – EXPERIMENT (20:30) "In This World…" rule story (owner-supplied W6czr9IhAOk pattern, own premise): "In This World, You Only Get 1,000 Words. She Has 3 Left. #shorts". Hook: "In this world, everyone gets one thousand words. For life." L2: "She had three left." Counter cards ("WORDS LEFT: 3/2/1"), 40–55 s allowed.
+4. 016-attic-footsteps – EXPLOIT (15:30): "I Hear Footsteps in My Attic Every Night. So I Climbed Up. #shorts". Hook: "Every night at midnight, something walks across my attic." L2: "Twelve steps. Always twelve. Then it stops." Twist: an old wind-up toy soldier whose key a family of mice keeps turning to warm themselves by its little lamp. Cosy, no horror.
+(Stored: scared-of-dark role-reversal rant – only after the 015 verdict.)
 
 ## Experiments
-- 01.12.: Printer (message payoff) 112 → message/riddle endings STOPPED; toaster retitled to a discovery ending (test: does the title fix it? verdict 7 days after publish).
-- "When…" meme: 643 → paused (stays paused unless a Zealot-style idea uses ONLY our own characters and the exploit fails 3×).
-- Time-loop/riddle (pizza 723): stopped (2 below median: pizza, printer).
-- Running: "In This World…" (015) – verdict 7 days after publish; ≥ 1,000 = series "#N".
-- 2/day check 04.12.
+- Toaster retitle (message → "So I Looked."): verdict 09.12.
+- Late slot 20:30: verdict 06.12. after 013 old-diary (exploit at 20:30) – if < 50 % of the same day's 15:30 short → shorts_per_day back to 1.
+- "In This World…" (015): verdict 7 days after publish; ≥ 1,000 = series "#N".
+- STOPPED: message/riddle endings (printer 131, parrot 230), time-loop/riddle, "When…" memes.
 
 ## Do not
-- No horror/gore, no romance drama, no real brands/games/known characters, no copied Zealot gags (OP NPC helper, deity, comeback hero), no titles ending on reading/hearing a message, no captions over painted text.
+- No horror/gore, no romance drama, no real brands/games/known characters, no copied Zealot gags (OP NPC helper, deity, comeback hero, princess wedding), no titles ending on reading/hearing a message or on a mystery without a discovery, no captions over painted text.

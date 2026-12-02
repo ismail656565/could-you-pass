@@ -72,3 +72,12 @@ Owner: "die alten Geschichten interessieren keinen" → Myth Dug Up Shorts AND l
 
 ## 2026-12-01 – SWIPE military history (owner-approved)
 - hiddenfrontlines: 6 military-history channels, 303 videos – all big outliers are Shorts (Operations Room 556×/208×, Simple History 23–36×), longs flat (max 7.6×). Pattern = ONE object/moment + ONE surprising detail shown in the first seconds → confirms format A (absurd single object) within its 2/7 share; B stays main. Own objects only, never Simple History's (bottle-opener rifle, AK/M16 hybrid, Panzer Maus). Details in hiddenfrontlines/plan.md "SWIPE 01.12.".
+
+## 2026-12-02 – Manager
+- hiddenfrontlines: Stigler 965 (2 days, 9× median) → B moral-shock/mismatch confirmed; new 015-onoda ("fought 29 years"), truce moved to 016 (20–24 Dec). AVC 307B3AuXUNg threat-quote hook adopted as B hook variant. Long 002-stigler: publish early if the short passes 1,500 before 10 Dec. SWIPE 01.12. carried over unchanged.
+- humanlimit: space fatigue confirmed (1,802 → 368 → 106) → no space until 016. Fizzyfern vQdqBE_JX2s small→huge build-up → 014-kidney-stone (cut-away).
+- perceptlab: Stare #2 recovered 91 → 496 → stare series continues (013 lightbulb); next = Spin #4, Stare #3, Spin #5. GoodBoyDaily tweet-bait not adopted.
+- plotmelt: both 20:30 uploads below median (dragon 642, printer 131), all discovery titles at 15:30 hit; parrot (mystery ending) 230. Slot rule: produce.py fills in queue order, from 013 odd numbers → 20:30; 013 old-diary (exploit) tests the late slot; < 50 % of the 15:30 short → back to 1/day.
+- mythdugup: 16 news shorts median ~29 vs legend median ~128 (Troy 912). Owner hasn't reversed the news pivot → manager adds DISCOVERY NEWS experiment (fresh archaeology/space finds < 72 h, Troy hook) as 1 in 3; verdict after 3. This refines the "no archaeology" rule only for NEW finds (still news).
+- wildlytrue: Hubble "empty patch" 716 day 1 → space-mystery lane (pale-blue-dot); Game Boy bomb 84 → gaming limited to design secrets.
+- Competitors unchanged (all ≥ 3, producing outliers). intel-media still thumbnails only. No engine/slot/channel.json changes. No queued longs; no "thumb": false.
