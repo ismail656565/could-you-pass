@@ -1,0 +1,115 @@
+{
+ "id": "bw-flag-1",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Black and White Flag Quiz #1: Can You Get 4/4? ⚫⚪ #shorts",
+  "description": "All colors gone – can you still spot the right country? Colors come back at the reveal ⚫⚪ Canada, Sweden, Argentina and Japan.\nComment your score out of 4 👇\n\nFollow – Black and White Flag Quiz #2 drops soon! 🌍\n\n#flagquiz #blackandwhite #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "black and white flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "flags in black and white",
+   "flags of the world",
+   "canada flag",
+   "sweden flag",
+   "argentina flag",
+   "japan flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 Which flags should we do in black and white next?\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "bw-flag-1",
+  "type": "flagduel",
+  "title": "Black and White Flag Quiz #1",
+  "kicker": "NO COLORS! GET 4/4?",
+  "hookLine": "",
+  "bw": true,
+  "bg": "day",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "Follow for number 2",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "CANADA",
+    "think": 2.6,
+    "a": {
+     "flag": "ca",
+     "name": "Canada"
+    },
+    "b": {
+     "flag": "lb",
+     "name": "Lebanon"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "No colors this time! Who is Canada? Left, or right?",
+     "a": "Left! A maple leaf, not a cedar tree."
+    }
+   },
+   {
+    "level": "MEDIUM",
+    "target": "SWEDEN",
+    "think": 2.3,
+    "a": {
+     "flag": "fi",
+     "name": "Finland"
+    },
+    "b": {
+     "flag": "se",
+     "name": "Sweden"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Sweden?",
+     "a": "Right! Sweden's cross sits on dark blue."
+    }
+   },
+   {
+    "level": "HARD",
+    "target": "ARGENTINA",
+    "think": 2.0,
+    "a": {
+     "flag": "ar",
+     "name": "Argentina"
+    },
+    "b": {
+     "flag": "gt",
+     "name": "Guatemala"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Argentina?",
+     "a": "Left! Argentina's stripes run sideways."
+    }
+   },
+   {
+    "level": "LEGEND",
+    "target": "JAPAN",
+    "think": 1.8,
+    "a": {
+     "flag": "pw",
+     "name": "Palau"
+    },
+    "b": {
+     "flag": "jp",
+     "name": "Japan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Japan?",
+     "a": "Right! Japan's circle sits dead center. Got all four? Hit like, and follow!"
+    }
+   }
+  ]
+ }
+}

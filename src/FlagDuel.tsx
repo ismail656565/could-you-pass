@@ -64,6 +64,10 @@ export type FlagDuelStory = {
   outroSub: string;
   durationInSeconds: number;
   brand?: string;
+  /** Hintergrund: night | day | sunset | snow | beach (sonst Serien-Standard) */
+  bg?: string;
+  /** Schwarz-Weiß-Runde: Flaggen + Bälle grau bis zur Auflösung */
+  bw?: boolean;
 };
 
 const W = 1080;
@@ -151,14 +155,14 @@ export const Ball: React.FC<{flag: string; mood: Mood; facing: 1 | -1; id: strin
   );
 };
 
-const FlagCard: React.FC<{side: FlagSide; x: number; state: 'idle' | 'right' | 'wrong'; pop: number; label: string; reveal: number}> = ({side, x, state, pop, label, reveal}) => {
+const FlagCard: React.FC<{side: FlagSide; x: number; state: 'idle' | 'right' | 'wrong'; pop: number; label: string; reveal: number; bw?: boolean}> = ({side, x, state, pop, label, reveal, bw}) => {
   const dim = state === 'wrong' ? interpolate(reveal, [0, 1], [1, 0.42]) : 1;
   const scale = state === 'right' ? 1 + 0.06 * Math.sin(Math.min(1, reveal) * Math.PI) : 1;
   const border = state === 'right' ? C.greenLight : state === 'wrong' ? C.red : C.paperDark;
   return (
     <div style={{position: 'absolute', left: x, top: CARD.y, width: CARD.w, transform: `scale(${pop * scale})`, transformOrigin: '50% 60%'}}>
       <div style={{width: CARD.w, height: CARD.h, background: C.paper, borderRadius: 14, padding: 16, boxSizing: 'border-box', border: `6px solid ${reveal > 0 ? border : C.paper}`, boxShadow: '0 14px 0 rgba(0,0,0,0.35)'}}>
-        <Img src={staticFile(`flags/${side.flag}.svg`)} style={{width: '100%', height: '100%', objectFit: 'fill', borderRadius: 4, opacity: dim, filter: state === 'wrong' ? `grayscale(${0.6 * reveal})` : 'none', border: '1px solid rgba(0,0,0,0.15)', boxSizing: 'border-box'}} />
+        <Img src={staticFile(`flags/${side.flag}.svg`)} style={{width: '100%', height: '100%', objectFit: 'fill', borderRadius: 4, opacity: dim, filter: bw ? `grayscale(${state === 'wrong' ? 1 - 0.4 * reveal : 1 - reveal})` : state === 'wrong' ? `grayscale(${0.6 * reveal})` : 'none', border: '1px solid rgba(0,0,0,0.15)', boxSizing: 'border-box'}} />
       </div>
       {/* Haken / X */}
       {reveal > 0 ? (
@@ -175,6 +179,93 @@ const FlagCard: React.FC<{side: FlagSide; x: number; state: 'idle' | 'right' | '
         </div>
       </div>
     </div>
+  );
+};
+
+export type SceneTheme = 'night' | 'day' | 'sunset' | 'snow' | 'beach';
+const THEMES: Record<SceneTheme, {sky: [string, string]; hill: string; hill2: string; brand: string}> = {
+  night: {sky: [C.sky, C.sky2], hill: C.hill, hill2: C.hill2, brand: C.paper},
+  day: {sky: ['#4FA8E8', '#A9DBF7'], hill: '#4CAF50', hill2: '#66C266', brand: C.white},
+  sunset: {sky: ['#3B1E54', '#F28C38'], hill: '#5B2A4A', hill2: '#7A3A5A', brand: C.paper},
+  snow: {sky: ['#2C4A73', '#8FB4D9'], hill: '#E8F1FA', hill2: '#FFFFFF', brand: C.white},
+  beach: {sky: ['#38B6E8', '#BDE9F7'], hill: '#F2D49B', hill2: '#1E90C8', brand: C.white},
+};
+/** Serien-Standard, damit jede Serie einen eigenen Look hat (story.bg überschreibt) */
+export const themeFor = (id: string, bg?: string): SceneTheme => {
+  if (bg && bg in THEMES) return bg as SceneTheme;
+  if (id.startsWith('flag-duel')) return 'day';
+  if (id.startsWith('missing-symbol')) return 'sunset';
+  if (id.startsWith('real-fake')) return 'snow';
+  if (id.startsWith('upside-down')) return 'beach';
+  return 'night';
+};
+
+export const Scene: React.FC<{theme: SceneTheme; t: number}> = ({theme, t}) => {
+  const th = THEMES[theme];
+  return (
+    <AbsoluteFill style={{background: `linear-gradient(${th.sky[0]}, ${th.sky[1]} 62%)`}}>
+      <svg width={W} height={1920} style={{position: 'absolute', inset: 0}}>
+        {theme === 'night' || theme === 'snow'
+          ? Array.from({length: 70}).map((_, i) => (
+              <circle key={i} cx={rnd(i) * W} cy={rnd(i + 100) * 1150} r={1 + rnd(i + 200) * 2.2} fill={C.paper} opacity={(theme === 'snow' ? 0.06 : 0.12) + rnd(i + 300) * 0.25} />
+            ))
+          : null}
+        {theme === 'day' || theme === 'beach' ? (
+          <>
+            <circle cx={120} cy={1090} r={80} fill="#FFE27A" opacity={0.95} />
+            <circle cx={120} cy={1090} r={120} fill="#FFE27A" opacity={0.2} />
+            {Array.from({length: 4}).map((_, i) => {
+              const x = ((rnd(i + 40) * W + t * (18 + i * 6)) % (W + 400)) - 200;
+              const y = 360 + rnd(i + 50) * 520;
+              return (
+                <g key={i} fill="#fff" opacity={0.85}>
+                  <ellipse cx={x} cy={y} rx={110} ry={34} />
+                  <ellipse cx={x - 50} cy={y + 6} rx={60} ry={28} />
+                  <ellipse cx={x + 40} cy={y - 18} rx={62} ry={40} />
+                </g>
+              );
+            })}
+          </>
+        ) : null}
+        {theme === 'sunset' ? (
+          <>
+            <circle cx={W / 2} cy={1180} r={260} fill="#FFB347" opacity={0.9} />
+            <circle cx={W / 2} cy={1180} r={340} fill="#FFB347" opacity={0.15} />
+            {Array.from({length: 5}).map((_, i) => (
+              <path key={i} d={`M${100 + i * 210} ${300 + rnd(i) * 300} q 18 -14 36 0 q 18 -14 36 0`} stroke="#2A1236" strokeWidth={5} fill="none" strokeLinecap="round" transform={`translate(${(t * 25) % 200} 0)`} opacity={0.5} />
+            ))}
+          </>
+        ) : null}
+        {/* Boden */}
+        {theme === 'beach' ? (
+          <>
+            <path d={`M0 1180 L ${W} 1180 L ${W} 1290 L 0 1290 Z`} fill={th.hill2} />
+            <path d={`M0 ${1182 + Math.sin(t * 2) * 6} q 90 -16 180 0 t 180 0 t 180 0 t 180 0 t 180 0 t 180 0`} stroke="#fff" strokeWidth={6} fill="none" opacity={0.7} />
+            <path d={`M0 1290 C 300 1260, 700 1275, ${W} 1255 L ${W} 1920 L 0 1920 Z`} fill={th.hill} />
+            {Array.from({length: 18}).map((_, i) => (
+              <circle key={i} cx={rnd(i + 500) * W} cy={1420 + rnd(i + 600) * 460} r={4} fill="#D9B676" />
+            ))}
+          </>
+        ) : (
+          <>
+            <path d={`M0 1215 C 260 1140, 520 1170, 760 1150 C 900 1138, 1000 1155, ${W} 1175 L ${W} 1920 L 0 1920 Z`} fill={th.hill2} />
+            <path d={`M0 1300 C 300 1250, 700 1270, ${W} 1240 L ${W} 1920 L 0 1920 Z`} fill={th.hill} />
+            {theme !== 'snow'
+              ? Array.from({length: 26}).map((_, i) => (
+                  <path key={i} d={`M${rnd(i + 500) * W} ${1400 + rnd(i + 600) * 480} l 6 -22 l 6 22`} stroke={th.hill2} strokeWidth={5} fill="none" strokeLinecap="round" />
+                ))
+              : null}
+          </>
+        )}
+        {theme === 'snow'
+          ? Array.from({length: 60}).map((_, i) => {
+              const y = (rnd(i + 700) * 1920 + t * (60 + rnd(i + 800) * 90)) % 1920;
+              const x = rnd(i + 900) * W + Math.sin(t * 1.5 + i) * 18;
+              return <circle key={i} cx={x} cy={y} r={3 + rnd(i + 1000) * 5} fill="#fff" opacity={0.85} />;
+            })
+          : null}
+      </svg>
+    </AbsoluteFill>
   );
 };
 
@@ -259,18 +350,19 @@ export const FlagDuel: React.FC<FlagDuelStory> = (story) => {
   const targetSize = header[1].length > 11 ? 112 : header[1].length > 8 ? 132 : 158;
   const countdown = thinking ? Math.max(1, 3 - Math.floor(t - r.thinkStart)) : 0;
   const cdP = thinking ? (t - r.thinkStart) % 1 : 0;
+  const theme = themeFor(story.id, story.bg);
+  const bw = !!story.bw;
   const winX = r.winner === 'a' ? CARD.x[0] + CARD.w / 2 : CARD.x[1] + CARD.w / 2;
 
   return (
-    <AbsoluteFill style={{background: `linear-gradient(${C.sky}, ${C.sky2})`, overflow: 'hidden'}}>
-      <Stars />
-      <Ground />
+    <AbsoluteFill style={{background: C.sky, overflow: 'hidden'}}>
+      <Scene theme={theme} t={t} />
 
       {/* Kopfzeile: Fortschritt + Wortmarke */}
       <div style={{position: 'absolute', left: 48, top: 64, fontFamily: FONT, fontWeight: 900, fontSize: 46, color: C.ink, background: C.gold, padding: '6px 24px', borderRadius: 30}}>
         {idx + 1}/{n}
       </div>
-      <div style={{position: 'absolute', right: 52, top: 70, fontFamily: SERIF, fontSize: 44, color: C.paper}}>{story.brand ?? 'Could You Pass?'}</div>
+      <div style={{position: 'absolute', right: 52, top: 70, fontFamily: SERIF, fontSize: 44, color: C.paper, textShadow: outline('#0B1226', 3)}}>{story.brand ?? 'Could You Pass?'}</div>
 
       {/* Frage */}
       <div style={{position: 'absolute', left: 0, right: 0, top: 170, textAlign: 'center', opacity: fadeOut}}>
@@ -294,6 +386,7 @@ export const FlagDuel: React.FC<FlagDuelStory> = (story) => {
             reveal={rv}
             state={!revealed ? 'idle' : r.winner === s ? 'right' : 'wrong'}
             label={revealed ? r[s].name.toUpperCase() : i === 0 ? 'LEFT' : 'RIGHT'}
+            bw={bw}
           />
         ))}
       </div>
@@ -314,7 +407,7 @@ export const FlagDuel: React.FC<FlagDuelStory> = (story) => {
           return (
             <React.Fragment key={s + idx}>
               <div style={{position: 'absolute', left: b.x - 130, top: BALL_Y + BALL_R - 22, width: 260, height: 44, borderRadius: '50%', background: 'rgba(0,0,0,0.28)', transform: `scale(${interpolate(BALL_Y - b.y, [0, 300], [1, 0.5], {extrapolateRight: 'clamp'})})`}} />
-              <div style={{position: 'absolute', left: b.x - size / 2, top: b.y - size / 2, width: size, height: size, transform: `rotate(${b.rot}deg) scale(${1 / b.sq}, ${b.sq})`, transformOrigin: '50% 100%'}}>
+              <div style={{position: 'absolute', left: b.x - size / 2, top: b.y - size / 2, width: size, height: size, transform: `rotate(${b.rot}deg) scale(${1 / b.sq}, ${b.sq})`, transformOrigin: '50% 100%', filter: bw ? `grayscale(${1 - rv})` : undefined}}>
                 <Ball id={`${s}${idx}`} flag={r[s].flag} mood={b.mood} facing={s === 'a' ? 1 : -1} />
               </div>
             </React.Fragment>

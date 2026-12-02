@@ -1142,3 +1142,8 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Longs: „Guess the CORRECT Flag – Can You Get 50/50?“ 11k = 13× bei 206 Abos; „100 Flags 3 Seconds Each“ 31× → bestätigt Score-Latte + Tempo.
 - Countryball-Memes (Then & Now, Kriege, Teams) 1–1,5 Mio, aber Politik/Krieg → für uns tabu (Monetarisierung).
 - Countryball-Assets: erste Gemini-Bälle freigestellt in public/balls/ (de-angry, de-smug, de-confused). Japan-Bälle unbrauchbar (Augen auf dem Kreis) → Code-Bälle (SVG aus flag-icons) bleiben Plan A, lokaler Generator (Mac M5 Pro, mflux) im Test durch den Besitzer.
+
+## 2026-12-02 19:00 – Neue Hintergründe + Schwarz-Weiß-Modus (Besitzer: „Hintergrund soll geändert werden“)
+- FlagDuel-Renderer: `story.bg` = night | day | sunset | snow | beach (animiert: Wolken ziehen, Schnee fällt, Wellen). Ohne bg Serien-Standard: Flag Duel = day, Missing Symbol = sunset, Real or Fake = snow, Upside Down = beach, Rest = night (GtL, Wrong Color, Long). Gilt sofort für alle Queue-Folgen ab dem nächsten Render.
+- `story.bw: true` = Flaggen-Karten + Bälle grau bis zur Auflösung, dann Farbe (vidIQ-Beleg 76×). Erste Folge: Black and White Flag Quiz #1, 8.12. 16:00 (E43), Erfolg ≥ 1.500 n. 3 T.
+- Lokales Still-Rendern: Remotions eigener Chrome kennt die Proxy-CA nicht → `--browser-executable=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome`.

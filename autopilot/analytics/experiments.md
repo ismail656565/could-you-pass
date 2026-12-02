@@ -288,3 +288,4 @@ Formate: (a) Trap-Trivia, (b) Emoji, (c) Which is bigger/older, (d) IQ/Logik, (e
 | 2026-12-07 | FD #15 Chad 12:00 (E41) | „Can You Get 5/5?“ statt „Last One Is Brutal“ | ≥ 1.500 n. 3 T | offen |
 | 2026-12-07 | GtL #2 Korean 16:00 | 2. Folge Schrift-Duell (Chauncey-Muster) | ≥ 1.500 n. 3 T | offen |
 | 2026-12-07 | UD #5 Spain 21:00 (E30) | nur wenn E30 am 5.12. nicht ✗ – sonst tauschen | ≥ 1.500 n. 3 T | offen |
+| 2026-12-08 | E43 Black and White Flag Quiz #1 (16:00) | short | Flaggen + Bälle grau bis zur Auflösung, bg day | CA/LB · FI/SE · AR/GT · PW/JP | FlagDuel bw | "Black and White Flag Quiz #1: Can You Get 4/4? ⚫⚪" | | | | | vidIQ 02.12.: „flags in black and white“ 76× – Erfolg ≥ 1.500 n. 3 T |
