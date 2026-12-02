@@ -19,6 +19,8 @@ import {MomDad, type MomDadStory} from './MomDad';
 import momDadDemo from '../stories/mom-or-dad-demo.json';
 import {FlashlightFlag, type FlashlightStory} from './FlashlightFlag';
 import flashlightDemo from '../stories/flashlight-test-1.json';
+import {FlagLadder, ladderDuration, type LadderStory} from './FlagLadder';
+import flagLadderDemo from '../stories/flag-ladder-demo.json';
 
 export const FPS = 30;
 
@@ -109,6 +111,18 @@ export const RemotionRoot: React.FC = () => {
       defaultProps={flashlightDemo as unknown as FlashlightStory}
       calculateMetadata={({props}) => ({
         durationInFrames: Math.ceil(props.durationInSeconds * FPS),
+      })}
+    />
+    <Composition
+      id="FlagLadder"
+      component={FlagLadder}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={Math.ceil(ladderDuration(flagLadderDemo as unknown as LadderStory) * FPS)}
+      defaultProps={flagLadderDemo as unknown as LadderStory}
+      calculateMetadata={({props}) => ({
+        durationInFrames: Math.ceil(ladderDuration(props) * FPS),
       })}
     />
     <Composition

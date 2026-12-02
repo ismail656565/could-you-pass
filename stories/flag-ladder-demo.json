@@ -1,0 +1,53 @@
+{
+ "id": "flag-ladder-demo",
+ "type": "flagladder",
+ "title": "Flag Ladder Demo",
+ "bg": "sunset",
+ "host": "gr",
+ "rounds": [
+  {
+   "flag": "jp",
+   "name": "Japan"
+  },
+  {
+   "flag": "br",
+   "name": "Brazil"
+  },
+  {
+   "flag": "it",
+   "name": "Italy"
+  },
+  {
+   "flag": "kr",
+   "name": "South Korea"
+  },
+  {
+   "flag": "ca",
+   "name": "Canada"
+  },
+  {
+   "flag": "gr",
+   "name": "Greece",
+   "bubble": "WAIT… THAT'S ME!"
+  },
+  {
+   "flag": "ke",
+   "name": "Kenya"
+  },
+  {
+   "flag": "pt",
+   "name": "Portugal"
+  },
+  {
+   "flag": "np",
+   "name": "Nepal"
+  },
+  {
+   "flag": "bt",
+   "name": "Bhutan"
+  }
+ ],
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "durationInSeconds": 42.6
+}
