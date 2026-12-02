@@ -1,12 +1,14 @@
-# Zuschauer-Kommentare – Stand 2026-12-02 09:06
+# Zuschauer-Kommentare – Stand 2026-12-02 10:46
 
-Letzte 21 Tage, ohne unsere eigenen. 102 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 105 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #s | 4/4 |
+| Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 4/4 |
 | Guess the Language #1: Which One Is Lao? 🔤 #shorts | 4/4 |
 | Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 3/4 |
 | Flag Quiz #9: Which One Is Jordan? The Last One Is Brutal 🌍  | 4/4 |
@@ -35,8 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
 | Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 # | 4/4 |
 | Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts | 4/4 |
-| Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #s | 4/4 |
-| Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,8 +54,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (54)
+## SCORE (56)
 
+- 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @undraaundraa6072 **[OFFEN]** · id `Ugzx_s6HP-V_8hVjmJB4AaABAg`  
+  „4/4“
+- 2026-12-02 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @AadamMuhammed-u1j · id `UgwX5WV1xW9uTWaqjo14AaABAg`  
+  „4/4 nice“
 - 2026-12-02 · Guess the Language #1: Which One Is Lao? 🔤 #shorts · @gxldexen6514 · id `UgxM2alX4oKdmafl-kJ4AaABAg`  
   „4/4“
 - 2026-12-01 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @kaziabraz. · id `UgyPX2Kb_-_yGPTVJ2R4AaABAg`  
@@ -165,8 +169,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-20 · Only Geniuses Get 6/6 🧠 Capitals Quiz #shorts · @michaelvillegas3878 · id `UgzAXE8f6UC0D56oHJx4AaABAg`  
   „Got all! And first to comment :D“
 
-## SONSTIGES (43)
+## SONSTIGES (44)
 
+- 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @undraaundraa6072 **[OFFEN]** · id `UgzAvu8-N82UTBn1TL94AaABAg`  
+  „/“
 - 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @ツKai · id `UgxidrvSEZNkeSA2MYl4AaABAg`  
   „I love mongolia“
 - 2026-11-30 · Missing Symbol Flag Quiz #4: Spot the Real Sri Lan · @joelramirez4773 · id `UgxwxPEb_HepMa4oYTd4AaABAg`  
