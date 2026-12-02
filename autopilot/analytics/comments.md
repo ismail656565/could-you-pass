@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-02 04:27
+# Zuschauer-Kommentare – Stand 2026-12-02 05:42
 
-Letzte 21 Tage, ohne unsere eigenen. 102 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 102 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -56,7 +56,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (54)
 
-- 2026-12-02 · Guess the Language #1: Which One Is Lao? 🔤 #shorts · @gxldexen6514 **[OFFEN]** · id `UgxM2alX4oKdmafl-kJ4AaABAg`  
+- 2026-12-02 · Guess the Language #1: Which One Is Lao? 🔤 #shorts · @gxldexen6514 · id `UgxM2alX4oKdmafl-kJ4AaABAg`  
   „4/4“
 - 2026-12-01 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @kaziabraz. · id `UgyPX2Kb_-_yGPTVJ2R4AaABAg`  
   „3/4“
