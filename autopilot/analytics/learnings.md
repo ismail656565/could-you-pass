@@ -1121,3 +1121,10 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - **Umgesetzt:** Bestehensgrenze passt zum Kanalnamen „COULD YOU PASS?“ → Long 5.12. umbenannt: „Can You Pass the Flag Test? Spot the Real Flag – 40 Rounds 🔍“, Kicker „30/40 TO PASS“, Hook/Outro mit „thirty to pass“, Thumbnail-Badge „30/40 TO PASS“. KEIN zusätzliches Long diese Woche (Flag Blitz #2 3.12. + Flag Test 5.12. reichen; unsere Longs bekommen kaum Impressionen, Median 14).
 - Vorsicht: Unsere alten „Can You Pass the ___ Test?“-Text-Longs (Okt./Nov.) liefen schlecht → Unterschied jetzt: Flaggen-Thema der Shorts-Zuschauer + Verlinkung aus Shorts.
 - Backlog (nach Flag-Test-Ergebnis): „Guess the Country from Space“ – NUR mit frei lizenzierten Satellitenbildern (NASA = gemeinfrei, Copernicus Sentinel mit Quellenangabe), nie Google-Earth-Screenshots (urheberrechtlich geschützt). Nicht nachbauen: comicnutz (Personen vor der Kamera), Clear Think IQ (andere Nische).
+
+## 2026-12-02 – Research
+- 226 Abos (+20 in ≈28,5 h) bei ≈7.960 neuen Views = **2,5 Abos/1.000** (Ziel ≥ 2,0 erfüllt), aber Views/Tag ≈ halbiert (Vortag ≈17,6k).
+- **Flag Duel im 16:00-Slot zweimal tot:** FD #8 (29.11.) 73 und FD #10 El Salvador (1.12.) 61 Views, jeweils 4 h nach einem 12:00-Duell-Look. Regel: Flag Duel nie mehr um 16:00; FD #13 Finland → 5.12. 12:00; ab FD #15 5 Runden + „Can You Get 5/5?“ statt „The Last One Is Brutal“ (E41).
+- Prüfregel 1.12. (FD #10 UND GtL #1 < 300 n. 24 h → 2 Shorts/Tag) greift NICHT: GtL #1 601 n. 11,5 h → 3 Shorts/Tag bleiben.
+- Science-Long 1 View n. 15 h → keine Fach-Longs mehr, nur Flaggen-Spiegel-Longs.
+- Abos/1.000 je Folge: MS #1 4,2 · UD #1 4,5 · RoF #3 3,6 · MS #3 2,7 · FD #7 2,3 · FD #6 1,7 → Missing Symbol + Upside Down sind die Abo-Motoren.
