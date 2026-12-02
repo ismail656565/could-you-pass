@@ -187,11 +187,11 @@ export const FlagLadder: React.FC<LadderStory> = (story) => {
           ) : null}
           {[0, 1].map((k) => (
             <Sequence key={k} from={Math.round((ts[i].start + 0.5 + k) * fps)} durationInFrames={Math.round(0.6 * fps)}>
-              <Audio src={staticFile('sfx/duel-tick.wav')} volume={0.5} />
+              <Audio src={staticFile('sfx/ladder-tick.wav')} volume={0.45} />
             </Sequence>
           ))}
           <Sequence from={Math.round(ts[i].reveal * fps)} durationInFrames={Math.round(1.4 * fps)}>
-            <Audio src={staticFile('sfx/duel-ding.wav')} volume={0.9} />
+            <Audio src={staticFile('sfx/ladder-correct.wav')} volume={0.55} />
           </Sequence>
           {rd.aAudio ? (
             <Sequence from={Math.round(ts[i].reveal * fps)}>
@@ -199,7 +199,7 @@ export const FlagLadder: React.FC<LadderStory> = (story) => {
             </Sequence>
           ) : null}
           <Sequence from={Math.round(ts[i].fly * fps)} durationInFrames={Math.round(0.8 * fps)}>
-            <Audio src={staticFile('sfx/blip.wav')} volume={0.6} />
+            <Audio src={staticFile('sfx/ladder-pop.wav')} volume={0.5} />
           </Sequence>
         </React.Fragment>
       ))}
