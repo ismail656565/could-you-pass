@@ -1,0 +1,129 @@
+{
+ "id": "missing-symbol-6",
+ "type": "flagduel",
+ "title": "Missing Symbol Flag Quiz #6",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "Follow for number 7",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "BRAZIL",
+   "think": 2.6,
+   "a": {
+    "flag": "br",
+    "name": "Brazil"
+   },
+   "b": {
+    "flag": "fake/br-noglobe",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Which is the real Brazil? Left, or right?",
+    "a": "Left! The starry blue globe."
+   },
+   "start": 0.0,
+   "qAudio": "audio/missing-symbol-6/q1.mp3",
+   "aAudio": "audio/missing-symbol-6/a1.mp3",
+   "thinkStart": 2.47,
+   "reveal": 5.07,
+   "moveEnd": 5.77,
+   "aStart": 5.62,
+   "end": 7.57
+  },
+  {
+   "level": "MEDIUM",
+   "target": "MOZAMBIQUE",
+   "think": 2.3,
+   "a": {
+    "flag": "fake/mz-detail",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "mz",
+    "name": "Mozambique"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Mozambique?",
+    "a": "Right! The yellow star behind the book."
+   },
+   "start": 7.57,
+   "qAudio": "audio/missing-symbol-6/q2.mp3",
+   "aAudio": "audio/missing-symbol-6/a2.mp3",
+   "thinkStart": 8.92,
+   "reveal": 11.22,
+   "moveEnd": 11.92,
+   "aStart": 11.77,
+   "end": 13.85
+  },
+  {
+   "level": "HARD",
+   "target": "ETHIOPIA",
+   "think": 2.0,
+   "a": {
+    "flag": "et",
+    "name": "Ethiopia"
+   },
+   "b": {
+    "flag": "fake/et-detail",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Ethiopia?",
+    "a": "Left! The star is yellow, not white."
+   },
+   "start": 13.85,
+   "qAudio": "audio/missing-symbol-6/q3.mp3",
+   "aAudio": "audio/missing-symbol-6/a3.mp3",
+   "thinkStart": 15.26,
+   "reveal": 17.26,
+   "moveEnd": 17.96,
+   "aStart": 17.81,
+   "end": 19.92
+  },
+  {
+   "level": "LEGEND",
+   "target": "TURKMENISTAN",
+   "think": 1.8,
+   "a": {
+    "flag": "fake/tm-detail",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "tm",
+    "name": "Turkmenistan"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. The real Turkmenistan?",
+    "a": "Right! Five stars, not four. Got all four? Hit like, and follow!"
+   },
+   "start": 19.92,
+   "qAudio": "audio/missing-symbol-6/q4.mp3",
+   "aAudio": "audio/missing-symbol-6/a4.mp3",
+   "thinkStart": 21.91,
+   "reveal": 23.71,
+   "moveEnd": 24.41,
+   "aStart": 24.26,
+   "end": 27.98
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 27.98
+}

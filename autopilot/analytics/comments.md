@@ -1,12 +1,16 @@
-# Zuschauer-Kommentare – Stand 2026-12-01 09:26
+# Zuschauer-Kommentare – Stand 2026-12-02 04:27
 
-Letzte 21 Tage, ohne unsere eigenen. 100 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 102 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Guess the Language #1: Which One Is Lao? 🔤 #shorts | 4/4 |
+| Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 3/4 |
+| Flag Quiz #9: Which One Is Jordan? The Last One Is Brutal 🌍  | 4/4 |
+| Missing Symbol Flag Quiz #5: Spot the Real Lesotho 🔍 #shorts | 4/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 | Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #s | 2/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
@@ -33,10 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts | 4/4 |
 | Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #s | 4/4 |
 | Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts | 4/4 |
-| Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts | 4/4 |
-| Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #short | 4/4 |
-| Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts | 4/4 |
-| Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 | 3/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,9 +54,17 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (51)
+## SCORE (54)
 
-- 2026-12-01 · Real or Fake Flag? #5 Can You Spot the Real South  · @hsajogio4681 **[OFFEN]** · id `UgwGT06ehKNj6WGKjwV4AaABAg`  
+- 2026-12-02 · Guess the Language #1: Which One Is Lao? 🔤 #shorts · @gxldexen6514 **[OFFEN]** · id `UgxM2alX4oKdmafl-kJ4AaABAg`  
+  „4/4“
+- 2026-12-01 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @kaziabraz. · id `UgyPX2Kb_-_yGPTVJ2R4AaABAg`  
+  „3/4“
+- 2026-12-01 · Flag Quiz #9: Which One Is Jordan? The Last One Is · @Imba4kaOo · id `UgxEW4_EQCZIt5Na7tB4AaABAg`  
+  „4/4 yes!“
+- 2026-12-01 · Missing Symbol Flag Quiz #5: Spot the Real Lesotho · @TuanDungNguyen-r9s · id `Ugw3nm1uDXyHiQ95YgB4AaABAg`  
+  „4/4“
+- 2026-12-01 · Real or Fake Flag? #5 Can You Spot the Real South  · @hsajogio4681 · id `UgwGT06ehKNj6WGKjwV4AaABAg`  
   „4/4“
 - 2026-11-30 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @semiramyjorgealonzo · id `UgzNnwMorKZyv2Rdxrd4AaABAg`  
   „2/4 bru“
@@ -156,10 +164,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I got 4/4 it’s easy if you know your countries like I do.“
 - 2026-11-20 · Only Geniuses Get 6/6 🧠 Capitals Quiz #shorts · @michaelvillegas3878 · id `UgzAXE8f6UC0D56oHJx4AaABAg`  
   „Got all! And first to comment :D“
-- 2026-11-10 · This Map Is Lying To You 🌍 Which Is REALLY Bigger? · @RageG23 · id `UgwiIuNyUL_iK-DLhIp4AaABAg`  
-  „3/4“
 
-## SONSTIGES (44)
+## SONSTIGES (43)
 
 - 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @ツKai · id `UgxidrvSEZNkeSA2MYl4AaABAg`  
   „I love mongolia“
@@ -247,5 +253,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Right next to Poland.“
 - 2026-11-16 · The True Size of Countries: 20 Maps That Lie to Yo · @EpicHexagon-z · id `UgysPk8zcE1u37uYKTp4AaABAg`  
   „I have no idea“
-- 2026-11-10 · Only Geniuses Get 6/6 🧠 Tricky Trivia Quiz #shorts · @EileenRyan-v3b · id `UgwXnGJBu4MlF84Ty6F4AaABAg`  
-  „C.“

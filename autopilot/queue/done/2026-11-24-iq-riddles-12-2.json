@@ -327,8 +327,8 @@
    "A",
    "C"
   ],
-  "current": "A",
-  "since": "2026-11-28",
+  "current": "C",
+  "since": "2026-12-02",
   "results": {
    "B": {
     "views": 27,
@@ -336,6 +336,13 @@
     "metric": "views/day",
     "from": "2026-11-24",
     "to": "2026-11-28"
+   },
+   "A": {
+    "views": 4,
+    "ctr": 1.0,
+    "metric": "views/day",
+    "from": "2026-11-28",
+    "to": "2026-12-02"
    }
   },
   "done": false
