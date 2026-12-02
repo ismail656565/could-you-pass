@@ -17,3 +17,8 @@
 | 2026-12-02 | [Test Your IQ  Level in just 8 Min (Part 2) ](p1V2Ty7KsPY.md) | Clear Think  | 331,800 | 246.1 |
 | 2026-12-02 | [Man Trivia with @Needlenuts  #comics #marvel #dc #superhero #guessingg](rtLDDF7AUVc.md) | comicnutz | 3,803,450 | 239.7 |
 | 2026-12-02 | [Guess 25 DISNEY Songs 🎙️🌈🎶 Guess Who's Singing / Inside Out 2, Encanto](fy0UjNIIxDA.md) | Quiz Phoenix | 1,149,954 | 226.3 |
+| 2026-12-02 | [(Besitzer-Link)](JeIJ_XQIWmY.md) | – | 0 | 0 |
+| 2026-12-02 | [Guess a Football Player for Every Letter A–Z! 🧠⚽ / World Cup 2026 🏆 / ](7HoUMbxkjZI.md) | FootyMind Quiz | 694,552 | 138.2 |
+| 2026-12-02 | [Gabby’s Dollhouse Characters as DOGS ~ Guess the Voice Quiz / Gabby, D](TAQ6voRcNGA.md) | Quiz Phoenix | 442,812 | 87.2 |
+| 2026-12-02 | [You’re Not Smart Enough to Solve These 12 Puzzles!](HzruGXs1DN8.md) | Quiz Guy | 86,815 | 74.5 |
+| 2026-12-02 | [Can You Guess the Anime from These Bad Drawings?](Lm_OkyemfsM.md) | Clue Senpai | 728,655 | 74.4 |
