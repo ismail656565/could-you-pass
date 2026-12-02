@@ -23,7 +23,7 @@ Competitors (02.12. scan): E. FRANK j7MMYEKv9g4 (26×), 3CRpIIT5Uvs (22×), fSIl
 5-butt-breathers (list #1), nintendo-cards (gaming), mario-mustache (gaming, written).
 
 ## Next 3 episodes
-1. 5-freeze-alive – LIST #2: "5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts". Candidates (verify each, 2 sources): wood frog, painted turtle hatchlings, Alaskan Upis beetle, Arctic woolly bear caterpillar, #1 = the most extreme verified case. Hook "FROZEN. THEN ALIVE." Why: exploit E. FRANK list pattern (own list).
+1. 5-freeze-alive – LIST #2: "5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts". Candidates (verify each, 2 sources): wood frog, painted turtle hatchlings, Alaskan Upis beetle, Arctic woolly bear caterpillar, #1 = the most extreme verified case. Hook "FROZEN. THEN ALIVE." Why: exploit E. FRANK list pattern (own list). (written: 2026-11-26-5-freeze-alive.json)
 2. pale-blue-dot – EXPERIMENT space mystery (follows own Hubble 716): "Earth Is Smaller Than One Pixel in This Photo 🌍 #shorts". Hook "ONE PIXEL." Beat 2: "Voyager 1 took it in 1990 from about 6 billion km away." Facts (NASA/JPL, 2 sources): Earth = ~0.12 pixel, sunbeam artefact, 14 Feb 1990, part of the "Family Portrait". Visuals: `number` 0.12 px, `compare` distance, `emojis` 🛰️🌍. No NASA logos.
 3. what-is-this – EXPERIMENT (Wildest Dose dP0-jKtFhzY pattern, own creature): "What Is THIS? 👀 #shorts" – glass frog (see-through belly, heart visible); hero visual from frame 0 with label "???", name revealed at ~8 s, 3 facts, loop to "???". 20–25 s.
 
