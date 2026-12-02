@@ -25,7 +25,7 @@ AP = Path(__file__).resolve().parent
 OUT = AP / 'analytics' / 'watched'
 REQ = AP / 'analytics' / 'watch_requests.txt'
 REPORT = AP / 'analytics' / 'competitors-report.json'
-MODEL = os.environ.get('GEMINI_MODEL', 'gemini-2.5-flash')
+MODEL = os.environ.get('GEMINI_MODEL', 'gemini-3.5-flash-lite')
 MAX = int(os.environ.get('GEMINI_WATCH_MAX', '5'))
 
 PROMPT = """Du analysierst ein YouTube-Video für einen kleinen englischsprachigen Quiz-Kanal ("COULD YOU PASS?", Flaggen-Quiz-Shorts mit gezeichneten Länder-Bällen).
