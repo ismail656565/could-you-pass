@@ -22,3 +22,8 @@
 | 2026-12-02 | [Gabby’s Dollhouse Characters as DOGS ~ Guess the Voice Quiz / Gabby, D](TAQ6voRcNGA.md) | Quiz Phoenix | 442,812 | 87.2 |
 | 2026-12-02 | [You’re Not Smart Enough to Solve These 12 Puzzles!](HzruGXs1DN8.md) | Quiz Guy | 86,815 | 74.5 |
 | 2026-12-02 | [Can You Guess the Anime from These Bad Drawings?](Lm_OkyemfsM.md) | Clue Senpai | 728,655 | 74.4 |
+| 2026-12-02 | [(Besitzer-Link)](ZRxeeCI0nrA.md) | – | 0 | 0 |
+| 2026-12-02 | [guess the correct missing latter #quiz](FHF8RtrusYQ.md) | Math Quiz  | 314,462 | 74.4 |
+| 2026-12-02 | [ 🧠 Your Brain Is Ageless! Take This 10-Question IQ Quiz and Test Your ](KnpEj3aAsiM.md) | GK STUDIO PRO  | 47,251 | 58.9 |
+| 2026-12-02 | [7 Brain Exercises to Sharpen your Mind ](9nbqOncpa_Y.md) | Clear Think  | 67,827 | 50.3 |
+| 2026-12-02 | [Your IQ Is Legendary! 🧠 Can You Pass This Ultimate Brain Quiz?](rqEJlwhA_Dc.md) | GK STUDIO PRO  | 39,136 | 48.8 |
