@@ -2,13 +2,13 @@
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (70 Videos)
+## Shorts (71 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 19 | 4221 | 3422 | 14156 | 57.8 | 89.2 | 197.0 |
+| 3 Fragen | 20 | 4108 | 3112 | 14156 | 57.8 | 89.2 | 197.0 |
 | Karten-VS (TrueSize) | 8 | 945 | 1025 | 1215 | 49.6 | 78.9 | 3.0 |
 | 1-Frage-Ego-Hook | 3 | 366 | 432 | 486 | 42.6 | 85.8 | 2.0 |
 | VS-Vergleich | 11 | 494 | 396 | 1189 | 49.5 | 62.3 | 5.0 |
@@ -21,7 +21,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 27 | 3250 | 2295 | 14156 | 55.2 | 85.9 | 200.0 |
+| – | 28 | 3204 | 2274 | 14156 | 55.2 | 85.9 | 200.0 |
 | TRICKY TRIVIA | 1 | 1561 | 1561 | 1561 | 45.0 | 52.5 | 5.0 |
 | TRIVIA CHALLENGE | 1 | 1223 | 1223 | 1223 | 53.5 | 51.4 | 1.0 |
 | WHO HAS MORE PEOPLE? | 1 | 1189 | 1189 | 1189 | 61.4 | 60.6 | 2.0 |
@@ -63,7 +63,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 27 | 3250 | 2295 | 14156 | 55.2 | 85.9 | 200.0 |
+| comic | 28 | 3204 | 2274 | 14156 | 55.2 | 85.9 | 200.0 |
 | tvshow | 23 | 537 | 432 | 1223 | 53.8 | 62.6 | 13.0 |
 | stick | 2 | 317 | 317 | 396 | 55.5 | 56.2 | 0 |
 | pop | 3 | 505 | 298 | 1059 | 49.5 | 53.9 | 2.0 |
@@ -74,7 +74,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| music-tension.wav | 2 | 1707 | 1707 | 2295 | – | – | 0 |
+| music-tension.wav | 3 | 1791 | 1959 | 2295 | – | – | 0 |
 | game-show.wav | 40 | 1532 | 1012 | 8317 | 53.1 | 66.9 | 121.0 |
 | world-trip.wav | 19 | 615 | 558 | 1215 | 50.2 | 68.3 | 7.0 |
 | brain-pulse.wav | 9 | 3509 | 396 | 14156 | 53.2 | 72.7 | 93.0 |
@@ -86,7 +86,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | 12:00 | 4 | 7904 | 7582 | 14156 | 55.5 | 93.4 | 90.0 |
 | 14:00 | 2 | 1553 | 1553 | 1987 | 55.8 | 85.2 | 9.0 |
 | 21:00 | 31 | 1050 | 879 | 5248 | 52.4 | 71.3 | 42.0 |
-| 16:00 | 33 | 1233 | 432 | 8317 | 51.8 | 62.3 | 80.0 |
+| 16:00 | 34 | 1255 | 459 | 8317 | 51.8 | 62.3 | 80.0 |
 
 ### Top 8 Shorts
 
