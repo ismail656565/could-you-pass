@@ -2,6 +2,10 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-03 | [Can You Name F1 Track From Above? — F1 Track Quiz Part 3🏎️🏁](r0CKWpjxxKU.md) | Dopamine Quiz | 31,191 | 44.1 |
+| 2026-12-03 | [Only 1% Can Make These Impossible Choices! 🤔Would You Rather? 🤔 The Ul](wjRKNqRYIV8.md) | Quiz Dolphy | 51,404 | 43.9 |
+| 2026-12-03 | [These 12 Puzzles Will Expose Your Weakness](mYr_WYNMJKo.md) | Quiz Guy | 41,249 | 35.4 |
+| 2026-12-03 | [​🧠🔥 ARE YOU A GENIUS? Prove It By Scoring 5 Out Of 25 On This Extreme ](X8SHqo1hCTI.md) | QuizNova | 22,701 | 35.1 |
 | 2026-12-02 | [(Besitzer-Link)](CtHrEN4RWCI.md) | – | 0 | 0 |
 | 2026-12-02 | [(Besitzer-Link)](79dG_2uOmeQ.md) | – | 0 | 0 |
 | 2026-12-02 | [(Besitzer-Link)](pyraKKAcF7o.md) | – | 0 | 0 |

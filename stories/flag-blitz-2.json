@@ -1,0 +1,1738 @@
+{
+ "id": "flag-blitz-2",
+ "type": "flagblitz",
+ "format": "long",
+ "title": "Flag Quiz: 100 Flags in 3 Seconds",
+ "hookLine": "One hundred flags. Three seconds each. From easy to impossible. Can you beat eighty? Keep score!",
+ "outroLine": "How many did you get out of 100? Comment your score, and follow for more flag quizzes!",
+ "outroHold": 5.0,
+ "timing": {
+  "think": 3.0,
+  "move": 0.4,
+  "tail": 0.25
+ },
+ "music": "sfx/game-show.wav",
+ "musicVolume": 0.06,
+ "rounds": [
+  {
+   "level": "EASY",
+   "flag": "nl",
+   "name": "Netherlands",
+   "lines": {
+    "q": "Level one. Easy. Too easy?",
+    "a": "Netherlands."
+   },
+   "start": 5.26,
+   "qAudio": "audio/flag-blitz-2/q1.mp3",
+   "aAudio": "audio/flag-blitz-2/a1.mp3",
+   "thinkStart": 7.17,
+   "reveal": 10.17,
+   "moveEnd": 10.57,
+   "aStart": 10.72,
+   "end": 12.42
+  },
+  {
+   "level": "EASY",
+   "flag": "au",
+   "name": "Australia",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Australia."
+   },
+   "start": 12.42,
+   "qAudio": "audio/flag-blitz-2/q2.mp3",
+   "aAudio": "audio/flag-blitz-2/a2.mp3",
+   "thinkStart": 13.72,
+   "reveal": 16.72,
+   "moveEnd": 17.12,
+   "aStart": 17.27,
+   "end": 18.97
+  },
+  {
+   "level": "EASY",
+   "flag": "pt",
+   "name": "Portugal",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Portugal."
+   },
+   "start": 18.97,
+   "qAudio": "audio/flag-blitz-2/q3.mp3",
+   "aAudio": "audio/flag-blitz-2/a3.mp3",
+   "thinkStart": 19.85,
+   "reveal": 22.85,
+   "moveEnd": 23.25,
+   "aStart": 23.4,
+   "end": 25.1
+  },
+  {
+   "level": "EASY",
+   "flag": "gr",
+   "name": "Greece",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Greece."
+   },
+   "start": 25.1,
+   "qAudio": "audio/flag-blitz-2/q4.mp3",
+   "aAudio": "audio/flag-blitz-2/a4.mp3",
+   "thinkStart": 26.12,
+   "reveal": 29.12,
+   "moveEnd": 29.52,
+   "aStart": 29.67,
+   "end": 31.37
+  },
+  {
+   "level": "EASY",
+   "flag": "no",
+   "name": "Norway",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Norway."
+   },
+   "start": 31.37,
+   "qAudio": "audio/flag-blitz-2/q5.mp3",
+   "aAudio": "audio/flag-blitz-2/a5.mp3",
+   "thinkStart": 32.25,
+   "reveal": 35.25,
+   "moveEnd": 35.65,
+   "aStart": 35.8,
+   "end": 37.5
+  },
+  {
+   "level": "EASY",
+   "flag": "se",
+   "name": "Sweden",
+   "lines": {
+    "q": "Quick!",
+    "a": "Sweden."
+   },
+   "start": 37.5,
+   "qAudio": "audio/flag-blitz-2/q6.mp3",
+   "aAudio": "audio/flag-blitz-2/a6.mp3",
+   "thinkStart": 38.17,
+   "reveal": 41.17,
+   "moveEnd": 41.57,
+   "aStart": 41.72,
+   "end": 43.42
+  },
+  {
+   "level": "EASY",
+   "flag": "us",
+   "name": "USA",
+   "lines": {
+    "q": "What country is this?",
+    "a": "The U S A."
+   },
+   "start": 43.42,
+   "qAudio": "audio/flag-blitz-2/q7.mp3",
+   "aAudio": "audio/flag-blitz-2/a7.mp3",
+   "thinkStart": 44.74,
+   "reveal": 47.74,
+   "moveEnd": 48.14,
+   "aStart": 48.29,
+   "end": 49.99
+  },
+  {
+   "level": "EASY",
+   "flag": "ch",
+   "name": "Switzerland",
+   "lines": {
+    "q": "Which country?",
+    "a": "Switzerland."
+   },
+   "start": 49.99,
+   "qAudio": "audio/flag-blitz-2/q8.mp3",
+   "aAudio": "audio/flag-blitz-2/a8.mp3",
+   "thinkStart": 51.0,
+   "reveal": 54.0,
+   "moveEnd": 54.4,
+   "aStart": 54.55,
+   "end": 56.25
+  },
+  {
+   "level": "EASY",
+   "flag": "jm",
+   "name": "Jamaica",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Jamaica."
+   },
+   "start": 56.25,
+   "qAudio": "audio/flag-blitz-2/q9.mp3",
+   "aAudio": "audio/flag-blitz-2/a9.mp3",
+   "thinkStart": 57.13,
+   "reveal": 60.13,
+   "moveEnd": 60.53,
+   "aStart": 60.68,
+   "end": 62.38
+  },
+  {
+   "level": "EASY",
+   "flag": "za",
+   "name": "South Africa",
+   "lines": {
+    "q": "Got it?",
+    "a": "South Africa."
+   },
+   "start": 62.38,
+   "qAudio": "audio/flag-blitz-2/q10.mp3",
+   "aAudio": "audio/flag-blitz-2/a10.mp3",
+   "thinkStart": 63.11,
+   "reveal": 66.11,
+   "moveEnd": 66.51,
+   "aStart": 66.66,
+   "end": 68.36
+  },
+  {
+   "level": "EASY",
+   "flag": "in",
+   "name": "India",
+   "lines": {
+    "q": "Quick!",
+    "a": "India."
+   },
+   "start": 68.36,
+   "qAudio": "audio/flag-blitz-2/q11.mp3",
+   "aAudio": "audio/flag-blitz-2/a11.mp3",
+   "thinkStart": 69.03,
+   "reveal": 72.03,
+   "moveEnd": 72.43,
+   "aStart": 72.58,
+   "end": 74.28
+  },
+  {
+   "level": "EASY",
+   "flag": "mx",
+   "name": "Mexico",
+   "lines": {
+    "q": "Do you know this one?",
+    "a": "Mexico."
+   },
+   "start": 74.28,
+   "qAudio": "audio/flag-blitz-2/q12.mp3",
+   "aAudio": "audio/flag-blitz-2/a12.mp3",
+   "thinkStart": 75.37,
+   "reveal": 78.37,
+   "moveEnd": 78.77,
+   "aStart": 78.92,
+   "end": 80.62
+  },
+  {
+   "level": "EASY",
+   "flag": "eg",
+   "name": "Egypt",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Egypt."
+   },
+   "start": 80.62,
+   "qAudio": "audio/flag-blitz-2/q13.mp3",
+   "aAudio": "audio/flag-blitz-2/a13.mp3",
+   "thinkStart": 81.64,
+   "reveal": 84.64,
+   "moveEnd": 85.04,
+   "aStart": 85.19,
+   "end": 86.89
+  },
+  {
+   "level": "EASY",
+   "flag": "cn",
+   "name": "China",
+   "lines": {
+    "q": "Quick!",
+    "a": "China."
+   },
+   "start": 86.89,
+   "qAudio": "audio/flag-blitz-2/q14.mp3",
+   "aAudio": "audio/flag-blitz-2/a14.mp3",
+   "thinkStart": 87.56,
+   "reveal": 90.56,
+   "moveEnd": 90.96,
+   "aStart": 91.11,
+   "end": 92.81
+  },
+  {
+   "level": "EASY",
+   "flag": "it",
+   "name": "Italy",
+   "lines": {
+    "q": "Think fast!",
+    "a": "Italy."
+   },
+   "start": 92.81,
+   "qAudio": "audio/flag-blitz-2/q15.mp3",
+   "aAudio": "audio/flag-blitz-2/a15.mp3",
+   "thinkStart": 93.68,
+   "reveal": 96.68,
+   "moveEnd": 97.08,
+   "aStart": 97.23,
+   "end": 98.93
+  },
+  {
+   "level": "EASY",
+   "flag": "kr",
+   "name": "South Korea",
+   "lines": {
+    "q": "Got it?",
+    "a": "South Korea."
+   },
+   "start": 98.93,
+   "qAudio": "audio/flag-blitz-2/q16.mp3",
+   "aAudio": "audio/flag-blitz-2/a16.mp3",
+   "thinkStart": 99.66,
+   "reveal": 102.66,
+   "moveEnd": 103.06,
+   "aStart": 103.21,
+   "end": 104.91
+  },
+  {
+   "level": "EASY",
+   "flag": "de",
+   "name": "Germany",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Germany."
+   },
+   "start": 104.91,
+   "qAudio": "audio/flag-blitz-2/q17.mp3",
+   "aAudio": "audio/flag-blitz-2/a17.mp3",
+   "thinkStart": 105.79,
+   "reveal": 108.79,
+   "moveEnd": 109.19,
+   "aStart": 109.34,
+   "end": 111.04
+  },
+  {
+   "level": "EASY",
+   "flag": "es",
+   "name": "Spain",
+   "lines": {
+    "q": "Which country?",
+    "a": "Spain."
+   },
+   "start": 111.04,
+   "qAudio": "audio/flag-blitz-2/q18.mp3",
+   "aAudio": "audio/flag-blitz-2/a18.mp3",
+   "thinkStart": 112.05,
+   "reveal": 115.05,
+   "moveEnd": 115.45,
+   "aStart": 115.6,
+   "end": 117.3
+  },
+  {
+   "level": "EASY",
+   "flag": "jp",
+   "name": "Japan",
+   "lines": {
+    "q": "Think fast!",
+    "a": "Japan."
+   },
+   "start": 117.3,
+   "qAudio": "audio/flag-blitz-2/q19.mp3",
+   "aAudio": "audio/flag-blitz-2/a19.mp3",
+   "thinkStart": 118.17,
+   "reveal": 121.17,
+   "moveEnd": 121.57,
+   "aStart": 121.72,
+   "end": 123.42
+  },
+  {
+   "level": "EASY",
+   "flag": "ca",
+   "name": "Canada",
+   "lines": {
+    "q": "Got it?",
+    "a": "Canada."
+   },
+   "start": 123.42,
+   "qAudio": "audio/flag-blitz-2/q20.mp3",
+   "aAudio": "audio/flag-blitz-2/a20.mp3",
+   "thinkStart": 124.15,
+   "reveal": 127.15,
+   "moveEnd": 127.55,
+   "aStart": 127.7,
+   "end": 129.4
+  },
+  {
+   "level": "EASY",
+   "flag": "ar",
+   "name": "Argentina",
+   "lines": {
+    "q": "Quick!",
+    "a": "Argentina."
+   },
+   "start": 129.4,
+   "qAudio": "audio/flag-blitz-2/q21.mp3",
+   "aAudio": "audio/flag-blitz-2/a21.mp3",
+   "thinkStart": 130.07,
+   "reveal": 133.07,
+   "moveEnd": 133.47,
+   "aStart": 133.62,
+   "end": 135.32
+  },
+  {
+   "level": "EASY",
+   "flag": "fr",
+   "name": "France",
+   "lines": {
+    "q": "Got it?",
+    "a": "France."
+   },
+   "start": 135.32,
+   "qAudio": "audio/flag-blitz-2/q22.mp3",
+   "aAudio": "audio/flag-blitz-2/a22.mp3",
+   "thinkStart": 136.05,
+   "reveal": 139.05,
+   "moveEnd": 139.45,
+   "aStart": 139.6,
+   "end": 141.3
+  },
+  {
+   "level": "EASY",
+   "flag": "tr",
+   "name": "Turkey",
+   "lines": {
+    "q": "Got it?",
+    "a": "Turkey."
+   },
+   "start": 141.3,
+   "qAudio": "audio/flag-blitz-2/q23.mp3",
+   "aAudio": "audio/flag-blitz-2/a23.mp3",
+   "thinkStart": 142.03,
+   "reveal": 145.03,
+   "moveEnd": 145.43,
+   "aStart": 145.58,
+   "end": 147.28
+  },
+  {
+   "level": "EASY",
+   "flag": "ie",
+   "name": "Ireland",
+   "lines": {
+    "q": "Got it?",
+    "a": "Ireland."
+   },
+   "start": 147.28,
+   "qAudio": "audio/flag-blitz-2/q24.mp3",
+   "aAudio": "audio/flag-blitz-2/a24.mp3",
+   "thinkStart": 148.01,
+   "reveal": 151.01,
+   "moveEnd": 151.41,
+   "aStart": 151.56,
+   "end": 153.26
+  },
+  {
+   "level": "EASY",
+   "flag": "gb",
+   "name": "United Kingdom",
+   "lines": {
+    "q": "Got it?",
+    "a": "United Kingdom."
+   },
+   "start": 153.26,
+   "qAudio": "audio/flag-blitz-2/q25.mp3",
+   "aAudio": "audio/flag-blitz-2/a25.mp3",
+   "thinkStart": 153.99,
+   "reveal": 156.99,
+   "moveEnd": 157.39,
+   "aStart": 157.54,
+   "end": 159.24
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "lb",
+   "name": "Lebanon",
+   "lines": {
+    "q": "Still with us? Subscribe! Level two. Medium. Which flag is this?",
+    "a": "Lebanon."
+   },
+   "start": 159.24,
+   "qAudio": "audio/flag-blitz-2/q26.mp3",
+   "aAudio": "audio/flag-blitz-2/a26.mp3",
+   "thinkStart": 162.57,
+   "reveal": 165.57,
+   "moveEnd": 165.97,
+   "aStart": 166.12,
+   "end": 167.82
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "pa",
+   "name": "Panama",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Panama."
+   },
+   "start": 167.82,
+   "qAudio": "audio/flag-blitz-2/q27.mp3",
+   "aAudio": "audio/flag-blitz-2/a27.mp3",
+   "thinkStart": 168.84,
+   "reveal": 171.84,
+   "moveEnd": 172.24,
+   "aStart": 172.39,
+   "end": 174.09
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "ve",
+   "name": "Venezuela",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Venezuela."
+   },
+   "start": 174.09,
+   "qAudio": "audio/flag-blitz-2/q28.mp3",
+   "aAudio": "audio/flag-blitz-2/a28.mp3",
+   "thinkStart": 175.11,
+   "reveal": 178.11,
+   "moveEnd": 178.51,
+   "aStart": 178.66,
+   "end": 180.36
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "cr",
+   "name": "Costa Rica",
+   "lines": {
+    "q": "Think fast!",
+    "a": "Costa Rica."
+   },
+   "start": 180.36,
+   "qAudio": "audio/flag-blitz-2/q29.mp3",
+   "aAudio": "audio/flag-blitz-2/a29.mp3",
+   "thinkStart": 181.23,
+   "reveal": 184.23,
+   "moveEnd": 184.63,
+   "aStart": 184.78,
+   "end": 186.48
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "do",
+   "name": "Dominican Republic",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Dominican Republic."
+   },
+   "start": 186.48,
+   "qAudio": "audio/flag-blitz-2/q30.mp3",
+   "aAudio": "audio/flag-blitz-2/a30.mp3",
+   "thinkStart": 187.78,
+   "reveal": 190.78,
+   "moveEnd": 191.18,
+   "aStart": 191.33,
+   "end": 193.03
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "jo",
+   "name": "Jordan",
+   "lines": {
+    "q": "Got it?",
+    "a": "Jordan."
+   },
+   "start": 193.03,
+   "qAudio": "audio/flag-blitz-2/q31.mp3",
+   "aAudio": "audio/flag-blitz-2/a31.mp3",
+   "thinkStart": 193.76,
+   "reveal": 196.76,
+   "moveEnd": 197.16,
+   "aStart": 197.31,
+   "end": 199.01
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "vn",
+   "name": "Vietnam",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Vietnam."
+   },
+   "start": 199.01,
+   "qAudio": "audio/flag-blitz-2/q32.mp3",
+   "aAudio": "audio/flag-blitz-2/a32.mp3",
+   "thinkStart": 200.03,
+   "reveal": 203.03,
+   "moveEnd": 203.43,
+   "aStart": 203.58,
+   "end": 205.28
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "cz",
+   "name": "Czechia",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Czechia."
+   },
+   "start": 205.28,
+   "qAudio": "audio/flag-blitz-2/q33.mp3",
+   "aAudio": "audio/flag-blitz-2/a33.mp3",
+   "thinkStart": 206.58,
+   "reveal": 209.58,
+   "moveEnd": 209.98,
+   "aStart": 210.13,
+   "end": 211.83
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "is",
+   "name": "Iceland",
+   "lines": {
+    "q": "Which country?",
+    "a": "Iceland."
+   },
+   "start": 211.83,
+   "qAudio": "audio/flag-blitz-2/q34.mp3",
+   "aAudio": "audio/flag-blitz-2/a34.mp3",
+   "thinkStart": 212.84,
+   "reveal": 215.84,
+   "moveEnd": 216.24,
+   "aStart": 216.39,
+   "end": 218.09
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "nz",
+   "name": "New Zealand",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "New Zealand."
+   },
+   "start": 218.09,
+   "qAudio": "audio/flag-blitz-2/q35.mp3",
+   "aAudio": "audio/flag-blitz-2/a35.mp3",
+   "thinkStart": 219.39,
+   "reveal": 222.39,
+   "moveEnd": 222.79,
+   "aStart": 222.94,
+   "end": 224.64
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "ae",
+   "name": "UAE",
+   "lines": {
+    "q": "Got it?",
+    "a": "The U A E."
+   },
+   "start": 224.64,
+   "qAudio": "audio/flag-blitz-2/q36.mp3",
+   "aAudio": "audio/flag-blitz-2/a36.mp3",
+   "thinkStart": 225.37,
+   "reveal": 228.37,
+   "moveEnd": 228.77,
+   "aStart": 228.92,
+   "end": 230.62
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "hu",
+   "name": "Hungary",
+   "lines": {
+    "q": "Got it?",
+    "a": "Hungary."
+   },
+   "start": 230.62,
+   "qAudio": "audio/flag-blitz-2/q37.mp3",
+   "aAudio": "audio/flag-blitz-2/a37.mp3",
+   "thinkStart": 231.35,
+   "reveal": 234.35,
+   "moveEnd": 234.75,
+   "aStart": 234.9,
+   "end": 236.6
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "pe",
+   "name": "Peru",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Peru."
+   },
+   "start": 236.6,
+   "qAudio": "audio/flag-blitz-2/q38.mp3",
+   "aAudio": "audio/flag-blitz-2/a38.mp3",
+   "thinkStart": 237.9,
+   "reveal": 240.9,
+   "moveEnd": 241.3,
+   "aStart": 241.45,
+   "end": 243.15
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "sa",
+   "name": "Saudi Arabia",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Saudi Arabia."
+   },
+   "start": 243.15,
+   "qAudio": "audio/flag-blitz-2/q39.mp3",
+   "aAudio": "audio/flag-blitz-2/a39.mp3",
+   "thinkStart": 244.03,
+   "reveal": 247.03,
+   "moveEnd": 247.43,
+   "aStart": 247.58,
+   "end": 249.28
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "dk",
+   "name": "Denmark",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Denmark."
+   },
+   "start": 249.28,
+   "qAudio": "audio/flag-blitz-2/q40.mp3",
+   "aAudio": "audio/flag-blitz-2/a40.mp3",
+   "thinkStart": 250.3,
+   "reveal": 253.3,
+   "moveEnd": 253.7,
+   "aStart": 253.85,
+   "end": 255.55
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "ke",
+   "name": "Kenya",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Kenya."
+   },
+   "start": 255.55,
+   "qAudio": "audio/flag-blitz-2/q41.mp3",
+   "aAudio": "audio/flag-blitz-2/a41.mp3",
+   "thinkStart": 256.85,
+   "reveal": 259.85,
+   "moveEnd": 260.25,
+   "aStart": 260.4,
+   "end": 262.1
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "th",
+   "name": "Thailand",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Thailand."
+   },
+   "start": 262.1,
+   "qAudio": "audio/flag-blitz-2/q42.mp3",
+   "aAudio": "audio/flag-blitz-2/a42.mp3",
+   "thinkStart": 263.4,
+   "reveal": 266.4,
+   "moveEnd": 266.8,
+   "aStart": 266.95,
+   "end": 268.65
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "cl",
+   "name": "Chile",
+   "lines": {
+    "q": "Got it?",
+    "a": "Chile."
+   },
+   "start": 268.65,
+   "qAudio": "audio/flag-blitz-2/q43.mp3",
+   "aAudio": "audio/flag-blitz-2/a43.mp3",
+   "thinkStart": 269.38,
+   "reveal": 272.38,
+   "moveEnd": 272.78,
+   "aStart": 272.93,
+   "end": 274.63
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "ma",
+   "name": "Morocco",
+   "lines": {
+    "q": "Which country?",
+    "a": "Morocco."
+   },
+   "start": 274.63,
+   "qAudio": "audio/flag-blitz-2/q44.mp3",
+   "aAudio": "audio/flag-blitz-2/a44.mp3",
+   "thinkStart": 275.64,
+   "reveal": 278.64,
+   "moveEnd": 279.04,
+   "aStart": 279.19,
+   "end": 280.89
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "ph",
+   "name": "Philippines",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Philippines."
+   },
+   "start": 280.89,
+   "qAudio": "audio/flag-blitz-2/q45.mp3",
+   "aAudio": "audio/flag-blitz-2/a45.mp3",
+   "thinkStart": 282.19,
+   "reveal": 285.19,
+   "moveEnd": 285.59,
+   "aStart": 285.74,
+   "end": 287.44
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "id",
+   "name": "Indonesia",
+   "lines": {
+    "q": "Which country?",
+    "a": "Indonesia."
+   },
+   "start": 287.44,
+   "qAudio": "audio/flag-blitz-2/q46.mp3",
+   "aAudio": "audio/flag-blitz-2/a46.mp3",
+   "thinkStart": 288.45,
+   "reveal": 291.45,
+   "moveEnd": 291.85,
+   "aStart": 292.0,
+   "end": 293.7
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "pk",
+   "name": "Pakistan",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Pakistan."
+   },
+   "start": 293.7,
+   "qAudio": "audio/flag-blitz-2/q47.mp3",
+   "aAudio": "audio/flag-blitz-2/a47.mp3",
+   "thinkStart": 294.58,
+   "reveal": 297.58,
+   "moveEnd": 297.98,
+   "aStart": 298.13,
+   "end": 299.83
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "cu",
+   "name": "Cuba",
+   "lines": {
+    "q": "Got it?",
+    "a": "Cuba."
+   },
+   "start": 299.83,
+   "qAudio": "audio/flag-blitz-2/q48.mp3",
+   "aAudio": "audio/flag-blitz-2/a48.mp3",
+   "thinkStart": 300.56,
+   "reveal": 303.56,
+   "moveEnd": 303.96,
+   "aStart": 304.11,
+   "end": 305.81
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "hr",
+   "name": "Croatia",
+   "lines": {
+    "q": "What country is this?",
+    "a": "Croatia."
+   },
+   "start": 305.81,
+   "qAudio": "audio/flag-blitz-2/q49.mp3",
+   "aAudio": "audio/flag-blitz-2/a49.mp3",
+   "thinkStart": 307.13,
+   "reveal": 310.13,
+   "moveEnd": 310.53,
+   "aStart": 310.68,
+   "end": 312.38
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "at",
+   "name": "Austria",
+   "lines": {
+    "q": "Name this flag.",
+    "a": "Austria."
+   },
+   "start": 312.38,
+   "qAudio": "audio/flag-blitz-2/q50.mp3",
+   "aAudio": "audio/flag-blitz-2/a50.mp3",
+   "thinkStart": 313.49,
+   "reveal": 316.49,
+   "moveEnd": 316.89,
+   "aStart": 317.04,
+   "end": 318.74
+  },
+  {
+   "level": "HARD",
+   "flag": "zw",
+   "name": "Zimbabwe",
+   "lines": {
+    "q": "Level three. Hard. Think fast!",
+    "a": "Zimbabwe."
+   },
+   "start": 318.74,
+   "qAudio": "audio/flag-blitz-2/q51.mp3",
+   "aAudio": "audio/flag-blitz-2/a51.mp3",
+   "thinkStart": 320.58,
+   "reveal": 323.58,
+   "moveEnd": 323.98,
+   "aStart": 324.13,
+   "end": 325.83
+  },
+  {
+   "level": "HARD",
+   "flag": "mt",
+   "name": "Malta",
+   "lines": {
+    "q": "Got it?",
+    "a": "Malta."
+   },
+   "start": 325.83,
+   "qAudio": "audio/flag-blitz-2/q52.mp3",
+   "aAudio": "audio/flag-blitz-2/a52.mp3",
+   "thinkStart": 326.56,
+   "reveal": 329.56,
+   "moveEnd": 329.96,
+   "aStart": 330.11,
+   "end": 331.81
+  },
+  {
+   "level": "HARD",
+   "flag": "zm",
+   "name": "Zambia",
+   "lines": {
+    "q": "Name this flag.",
+    "a": "Zambia."
+   },
+   "start": 331.81,
+   "qAudio": "audio/flag-blitz-2/q53.mp3",
+   "aAudio": "audio/flag-blitz-2/a53.mp3",
+   "thinkStart": 332.92,
+   "reveal": 335.92,
+   "moveEnd": 336.32,
+   "aStart": 336.47,
+   "end": 338.17
+  },
+  {
+   "level": "HARD",
+   "flag": "rw",
+   "name": "Rwanda",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Rwanda."
+   },
+   "start": 338.17,
+   "qAudio": "audio/flag-blitz-2/q54.mp3",
+   "aAudio": "audio/flag-blitz-2/a54.mp3",
+   "thinkStart": 339.47,
+   "reveal": 342.47,
+   "moveEnd": 342.87,
+   "aStart": 343.02,
+   "end": 344.72
+  },
+  {
+   "level": "HARD",
+   "flag": "me",
+   "name": "Montenegro",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Montenegro."
+   },
+   "start": 344.72,
+   "qAudio": "audio/flag-blitz-2/q55.mp3",
+   "aAudio": "audio/flag-blitz-2/a55.mp3",
+   "thinkStart": 345.74,
+   "reveal": 348.74,
+   "moveEnd": 349.14,
+   "aStart": 349.29,
+   "end": 350.99
+  },
+  {
+   "level": "HARD",
+   "flag": "et",
+   "name": "Ethiopia",
+   "lines": {
+    "q": "Do you know this one?",
+    "a": "Ethiopia."
+   },
+   "start": 350.99,
+   "qAudio": "audio/flag-blitz-2/q56.mp3",
+   "aAudio": "audio/flag-blitz-2/a56.mp3",
+   "thinkStart": 352.08,
+   "reveal": 355.08,
+   "moveEnd": 355.48,
+   "aStart": 355.63,
+   "end": 357.33
+  },
+  {
+   "level": "HARD",
+   "flag": "rs",
+   "name": "Serbia",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Serbia."
+   },
+   "start": 357.33,
+   "qAudio": "audio/flag-blitz-2/q57.mp3",
+   "aAudio": "audio/flag-blitz-2/a57.mp3",
+   "thinkStart": 358.63,
+   "reveal": 361.63,
+   "moveEnd": 362.03,
+   "aStart": 362.18,
+   "end": 363.88
+  },
+  {
+   "level": "HARD",
+   "flag": "mm",
+   "name": "Myanmar",
+   "lines": {
+    "q": "Name this flag.",
+    "a": "Myanmar."
+   },
+   "start": 363.88,
+   "qAudio": "audio/flag-blitz-2/q58.mp3",
+   "aAudio": "audio/flag-blitz-2/a58.mp3",
+   "thinkStart": 364.99,
+   "reveal": 367.99,
+   "moveEnd": 368.39,
+   "aStart": 368.54,
+   "end": 370.24
+  },
+  {
+   "level": "HARD",
+   "flag": "bd",
+   "name": "Bangladesh",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Bangladesh."
+   },
+   "start": 370.24,
+   "qAudio": "audio/flag-blitz-2/q59.mp3",
+   "aAudio": "audio/flag-blitz-2/a59.mp3",
+   "thinkStart": 371.12,
+   "reveal": 374.12,
+   "moveEnd": 374.52,
+   "aStart": 374.67,
+   "end": 376.37
+  },
+  {
+   "level": "HARD",
+   "flag": "bo",
+   "name": "Bolivia",
+   "lines": {
+    "q": "Quick!",
+    "a": "Bolivia."
+   },
+   "start": 376.37,
+   "qAudio": "audio/flag-blitz-2/q60.mp3",
+   "aAudio": "audio/flag-blitz-2/a60.mp3",
+   "thinkStart": 377.04,
+   "reveal": 380.04,
+   "moveEnd": 380.44,
+   "aStart": 380.59,
+   "end": 382.29
+  },
+  {
+   "level": "HARD",
+   "flag": "ug",
+   "name": "Uganda",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Uganda."
+   },
+   "start": 382.29,
+   "qAudio": "audio/flag-blitz-2/q61.mp3",
+   "aAudio": "audio/flag-blitz-2/a61.mp3",
+   "thinkStart": 383.17,
+   "reveal": 386.17,
+   "moveEnd": 386.57,
+   "aStart": 386.72,
+   "end": 388.42
+  },
+  {
+   "level": "HARD",
+   "flag": "bw",
+   "name": "Botswana",
+   "lines": {
+    "q": "Think fast!",
+    "a": "Botswana."
+   },
+   "start": 388.42,
+   "qAudio": "audio/flag-blitz-2/q62.mp3",
+   "aAudio": "audio/flag-blitz-2/a62.mp3",
+   "thinkStart": 389.29,
+   "reveal": 392.29,
+   "moveEnd": 392.69,
+   "aStart": 392.84,
+   "end": 394.54
+  },
+  {
+   "level": "HARD",
+   "flag": "la",
+   "name": "Laos",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Laos."
+   },
+   "start": 394.54,
+   "qAudio": "audio/flag-blitz-2/q63.mp3",
+   "aAudio": "audio/flag-blitz-2/a63.mp3",
+   "thinkStart": 395.42,
+   "reveal": 398.42,
+   "moveEnd": 398.82,
+   "aStart": 398.97,
+   "end": 400.67
+  },
+  {
+   "level": "HARD",
+   "flag": "ne",
+   "name": "Niger",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Niger."
+   },
+   "start": 400.67,
+   "qAudio": "audio/flag-blitz-2/q64.mp3",
+   "aAudio": "audio/flag-blitz-2/a64.mp3",
+   "thinkStart": 401.97,
+   "reveal": 404.97,
+   "moveEnd": 405.37,
+   "aStart": 405.52,
+   "end": 407.22
+  },
+  {
+   "level": "HARD",
+   "flag": "cy",
+   "name": "Cyprus",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Cyprus."
+   },
+   "start": 407.22,
+   "qAudio": "audio/flag-blitz-2/q65.mp3",
+   "aAudio": "audio/flag-blitz-2/a65.mp3",
+   "thinkStart": 408.24,
+   "reveal": 411.24,
+   "moveEnd": 411.64,
+   "aStart": 411.79,
+   "end": 413.49
+  },
+  {
+   "level": "HARD",
+   "flag": "az",
+   "name": "Azerbaijan",
+   "lines": {
+    "q": "Do you know this one?",
+    "a": "Azerbaijan."
+   },
+   "start": 413.49,
+   "qAudio": "audio/flag-blitz-2/q66.mp3",
+   "aAudio": "audio/flag-blitz-2/a66.mp3",
+   "thinkStart": 414.58,
+   "reveal": 417.58,
+   "moveEnd": 417.98,
+   "aStart": 418.13,
+   "end": 419.83
+  },
+  {
+   "level": "HARD",
+   "flag": "bg",
+   "name": "Bulgaria",
+   "lines": {
+    "q": "Name this flag.",
+    "a": "Bulgaria."
+   },
+   "start": 419.83,
+   "qAudio": "audio/flag-blitz-2/q67.mp3",
+   "aAudio": "audio/flag-blitz-2/a67.mp3",
+   "thinkStart": 420.94,
+   "reveal": 423.94,
+   "moveEnd": 424.34,
+   "aStart": 424.49,
+   "end": 426.19
+  },
+  {
+   "level": "HARD",
+   "flag": "cm",
+   "name": "Cameroon",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Cameroon."
+   },
+   "start": 426.19,
+   "qAudio": "audio/flag-blitz-2/q68.mp3",
+   "aAudio": "audio/flag-blitz-2/a68.mp3",
+   "thinkStart": 427.07,
+   "reveal": 430.07,
+   "moveEnd": 430.47,
+   "aStart": 430.62,
+   "end": 432.32
+  },
+  {
+   "level": "HARD",
+   "flag": "na",
+   "name": "Namibia",
+   "lines": {
+    "q": "Got it?",
+    "a": "Namibia."
+   },
+   "start": 432.32,
+   "qAudio": "audio/flag-blitz-2/q69.mp3",
+   "aAudio": "audio/flag-blitz-2/a69.mp3",
+   "thinkStart": 433.05,
+   "reveal": 436.05,
+   "moveEnd": 436.45,
+   "aStart": 436.6,
+   "end": 438.3
+  },
+  {
+   "level": "HARD",
+   "flag": "kg",
+   "name": "Kyrgyzstan",
+   "lines": {
+    "q": "Do you know this one?",
+    "a": "Kyrgyzstan."
+   },
+   "start": 438.3,
+   "qAudio": "audio/flag-blitz-2/q70.mp3",
+   "aAudio": "audio/flag-blitz-2/a70.mp3",
+   "thinkStart": 439.39,
+   "reveal": 442.39,
+   "moveEnd": 442.79,
+   "aStart": 442.94,
+   "end": 444.64
+  },
+  {
+   "level": "HARD",
+   "flag": "kh",
+   "name": "Cambodia",
+   "lines": {
+    "q": "Got it?",
+    "a": "Cambodia."
+   },
+   "start": 444.64,
+   "qAudio": "audio/flag-blitz-2/q71.mp3",
+   "aAudio": "audio/flag-blitz-2/a71.mp3",
+   "thinkStart": 445.37,
+   "reveal": 448.37,
+   "moveEnd": 448.77,
+   "aStart": 448.92,
+   "end": 450.62
+  },
+  {
+   "level": "HARD",
+   "flag": "ml",
+   "name": "Mali",
+   "lines": {
+    "q": "Name this flag.",
+    "a": "Mali."
+   },
+   "start": 450.62,
+   "qAudio": "audio/flag-blitz-2/q72.mp3",
+   "aAudio": "audio/flag-blitz-2/a72.mp3",
+   "thinkStart": 451.73,
+   "reveal": 454.73,
+   "moveEnd": 455.13,
+   "aStart": 455.28,
+   "end": 456.98
+  },
+  {
+   "level": "HARD",
+   "flag": "td",
+   "name": "Chad",
+   "lines": {
+    "q": "Which country?",
+    "a": "Chad."
+   },
+   "start": 456.98,
+   "qAudio": "audio/flag-blitz-2/q73.mp3",
+   "aAudio": "audio/flag-blitz-2/a73.mp3",
+   "thinkStart": 457.99,
+   "reveal": 460.99,
+   "moveEnd": 461.39,
+   "aStart": 461.54,
+   "end": 463.24
+  },
+  {
+   "level": "HARD",
+   "flag": "dz",
+   "name": "Algeria",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Algeria."
+   },
+   "start": 463.24,
+   "qAudio": "audio/flag-blitz-2/q74.mp3",
+   "aAudio": "audio/flag-blitz-2/a74.mp3",
+   "thinkStart": 464.26,
+   "reveal": 467.26,
+   "moveEnd": 467.66,
+   "aStart": 467.81,
+   "end": 469.51
+  },
+  {
+   "level": "HARD",
+   "flag": "ec",
+   "name": "Ecuador",
+   "lines": {
+    "q": "What country is this?",
+    "a": "Ecuador."
+   },
+   "start": 469.51,
+   "qAudio": "audio/flag-blitz-2/q75.mp3",
+   "aAudio": "audio/flag-blitz-2/a75.mp3",
+   "thinkStart": 470.83,
+   "reveal": 473.83,
+   "moveEnd": 474.23,
+   "aStart": 474.38,
+   "end": 476.08
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "mv",
+   "name": "Maldives",
+   "lines": {
+    "q": "Final level. Impossible! Do you know this one?",
+    "a": "Maldives."
+   },
+   "start": 476.08,
+   "qAudio": "audio/flag-blitz-2/q76.mp3",
+   "aAudio": "audio/flag-blitz-2/a76.mp3",
+   "thinkStart": 478.51,
+   "reveal": 481.51,
+   "moveEnd": 481.91,
+   "aStart": 482.06,
+   "end": 483.76
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "vu",
+   "name": "Vanuatu",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Vanuatu."
+   },
+   "start": 483.76,
+   "qAudio": "audio/flag-blitz-2/q77.mp3",
+   "aAudio": "audio/flag-blitz-2/a77.mp3",
+   "thinkStart": 484.78,
+   "reveal": 487.78,
+   "moveEnd": 488.18,
+   "aStart": 488.33,
+   "end": 490.03
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "gy",
+   "name": "Guyana",
+   "lines": {
+    "q": "Quick!",
+    "a": "Guyana."
+   },
+   "start": 490.03,
+   "qAudio": "audio/flag-blitz-2/q78.mp3",
+   "aAudio": "audio/flag-blitz-2/a78.mp3",
+   "thinkStart": 490.7,
+   "reveal": 493.7,
+   "moveEnd": 494.1,
+   "aStart": 494.25,
+   "end": 495.95
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "sm",
+   "name": "San Marino",
+   "lines": {
+    "q": "Which country?",
+    "a": "San Marino."
+   },
+   "start": 495.95,
+   "qAudio": "audio/flag-blitz-2/q79.mp3",
+   "aAudio": "audio/flag-blitz-2/a79.mp3",
+   "thinkStart": 496.96,
+   "reveal": 499.96,
+   "moveEnd": 500.36,
+   "aStart": 500.51,
+   "end": 502.21
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "gw",
+   "name": "Guinea-Bissau",
+   "lines": {
+    "q": "Name this flag.",
+    "a": "Guinea-Bissau."
+   },
+   "start": 502.21,
+   "qAudio": "audio/flag-blitz-2/q80.mp3",
+   "aAudio": "audio/flag-blitz-2/a80.mp3",
+   "thinkStart": 503.32,
+   "reveal": 506.32,
+   "moveEnd": 506.72,
+   "aStart": 506.87,
+   "end": 508.57
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "dj",
+   "name": "Djibouti",
+   "lines": {
+    "q": "Quick!",
+    "a": "Djibouti."
+   },
+   "start": 508.57,
+   "qAudio": "audio/flag-blitz-2/q81.mp3",
+   "aAudio": "audio/flag-blitz-2/a81.mp3",
+   "thinkStart": 509.24,
+   "reveal": 512.24,
+   "moveEnd": 512.64,
+   "aStart": 512.79,
+   "end": 514.49
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "bi",
+   "name": "Burundi",
+   "lines": {
+    "q": "What country is this?",
+    "a": "Burundi."
+   },
+   "start": 514.49,
+   "qAudio": "audio/flag-blitz-2/q82.mp3",
+   "aAudio": "audio/flag-blitz-2/a82.mp3",
+   "thinkStart": 515.81,
+   "reveal": 518.81,
+   "moveEnd": 519.21,
+   "aStart": 519.36,
+   "end": 521.06
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "ad",
+   "name": "Andorra",
+   "lines": {
+    "q": "Got it?",
+    "a": "Andorra."
+   },
+   "start": 521.06,
+   "qAudio": "audio/flag-blitz-2/q83.mp3",
+   "aAudio": "audio/flag-blitz-2/a83.mp3",
+   "thinkStart": 521.79,
+   "reveal": 524.79,
+   "moveEnd": 525.19,
+   "aStart": 525.34,
+   "end": 527.04
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "li",
+   "name": "Liechtenstein",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Liechtenstein."
+   },
+   "start": 527.04,
+   "qAudio": "audio/flag-blitz-2/q84.mp3",
+   "aAudio": "audio/flag-blitz-2/a84.mp3",
+   "thinkStart": 528.34,
+   "reveal": 531.34,
+   "moveEnd": 531.74,
+   "aStart": 531.89,
+   "end": 533.59
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "bz",
+   "name": "Belize",
+   "lines": {
+    "q": "Do you know this one?",
+    "a": "Belize."
+   },
+   "start": 533.59,
+   "qAudio": "audio/flag-blitz-2/q85.mp3",
+   "aAudio": "audio/flag-blitz-2/a85.mp3",
+   "thinkStart": 534.68,
+   "reveal": 537.68,
+   "moveEnd": 538.08,
+   "aStart": 538.23,
+   "end": 539.93
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "mw",
+   "name": "Malawi",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Malawi."
+   },
+   "start": 539.93,
+   "qAudio": "audio/flag-blitz-2/q86.mp3",
+   "aAudio": "audio/flag-blitz-2/a86.mp3",
+   "thinkStart": 540.81,
+   "reveal": 543.81,
+   "moveEnd": 544.21,
+   "aStart": 544.36,
+   "end": 546.06
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "sr",
+   "name": "Suriname",
+   "lines": {
+    "q": "Quick!",
+    "a": "Suriname."
+   },
+   "start": 546.06,
+   "qAudio": "audio/flag-blitz-2/q87.mp3",
+   "aAudio": "audio/flag-blitz-2/a87.mp3",
+   "thinkStart": 546.73,
+   "reveal": 549.73,
+   "moveEnd": 550.13,
+   "aStart": 550.28,
+   "end": 551.98
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "bs",
+   "name": "Bahamas",
+   "lines": {
+    "q": "Got it?",
+    "a": "Bahamas."
+   },
+   "start": 551.98,
+   "qAudio": "audio/flag-blitz-2/q88.mp3",
+   "aAudio": "audio/flag-blitz-2/a88.mp3",
+   "thinkStart": 552.71,
+   "reveal": 555.71,
+   "moveEnd": 556.11,
+   "aStart": 556.26,
+   "end": 557.96
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "sz",
+   "name": "Eswatini",
+   "lines": {
+    "q": "Look closely.",
+    "a": "Eswatini."
+   },
+   "start": 557.96,
+   "qAudio": "audio/flag-blitz-2/q89.mp3",
+   "aAudio": "audio/flag-blitz-2/a89.mp3",
+   "thinkStart": 558.98,
+   "reveal": 561.98,
+   "moveEnd": 562.38,
+   "aStart": 562.53,
+   "end": 564.23
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "bn",
+   "name": "Brunei",
+   "lines": {
+    "q": "Too easy?",
+    "a": "Brunei."
+   },
+   "start": 564.23,
+   "qAudio": "audio/flag-blitz-2/q90.mp3",
+   "aAudio": "audio/flag-blitz-2/a90.mp3",
+   "thinkStart": 565.11,
+   "reveal": 568.11,
+   "moveEnd": 568.51,
+   "aStart": 568.66,
+   "end": 570.36
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "cv",
+   "name": "Cape Verde",
+   "lines": {
+    "q": "Quick!",
+    "a": "Cape Verde."
+   },
+   "start": 570.36,
+   "qAudio": "audio/flag-blitz-2/q91.mp3",
+   "aAudio": "audio/flag-blitz-2/a91.mp3",
+   "thinkStart": 571.03,
+   "reveal": 574.03,
+   "moveEnd": 574.43,
+   "aStart": 574.58,
+   "end": 576.28
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "tt",
+   "name": "Trinidad and Tobago",
+   "lines": {
+    "q": "Got it?",
+    "a": "Trinidad and Tobago."
+   },
+   "start": 576.28,
+   "qAudio": "audio/flag-blitz-2/q92.mp3",
+   "aAudio": "audio/flag-blitz-2/a92.mp3",
+   "thinkStart": 577.01,
+   "reveal": 580.01,
+   "moveEnd": 580.41,
+   "aStart": 580.56,
+   "end": 582.26
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "ag",
+   "name": "Antigua and Barbuda",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Antigua and Barbuda."
+   },
+   "start": 582.26,
+   "qAudio": "audio/flag-blitz-2/q93.mp3",
+   "aAudio": "audio/flag-blitz-2/a93.mp3",
+   "thinkStart": 583.56,
+   "reveal": 586.56,
+   "moveEnd": 586.96,
+   "aStart": 587.11,
+   "end": 588.81
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "pg",
+   "name": "Papua New Guinea",
+   "lines": {
+    "q": "Which country?",
+    "a": "Papua New Guinea."
+   },
+   "start": 588.81,
+   "qAudio": "audio/flag-blitz-2/q94.mp3",
+   "aAudio": "audio/flag-blitz-2/a94.mp3",
+   "thinkStart": 589.82,
+   "reveal": 592.82,
+   "moveEnd": 593.22,
+   "aStart": 593.37,
+   "end": 595.07
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "fm",
+   "name": "Micronesia",
+   "lines": {
+    "q": "Which flag is this?",
+    "a": "Micronesia."
+   },
+   "start": 595.07,
+   "qAudio": "audio/flag-blitz-2/q95.mp3",
+   "aAudio": "audio/flag-blitz-2/a95.mp3",
+   "thinkStart": 596.37,
+   "reveal": 599.37,
+   "moveEnd": 599.77,
+   "aStart": 599.92,
+   "end": 601.62
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "er",
+   "name": "Eritrea",
+   "lines": {
+    "q": "Think fast!",
+    "a": "Eritrea."
+   },
+   "start": 601.62,
+   "qAudio": "audio/flag-blitz-2/q96.mp3",
+   "aAudio": "audio/flag-blitz-2/a96.mp3",
+   "thinkStart": 602.49,
+   "reveal": 605.49,
+   "moveEnd": 605.89,
+   "aStart": 606.04,
+   "end": 607.74
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "gq",
+   "name": "Equatorial Guinea",
+   "lines": {
+    "q": "Which country?",
+    "a": "Equatorial Guinea."
+   },
+   "start": 607.74,
+   "qAudio": "audio/flag-blitz-2/q97.mp3",
+   "aAudio": "audio/flag-blitz-2/a97.mp3",
+   "thinkStart": 608.75,
+   "reveal": 611.75,
+   "moveEnd": 612.15,
+   "aStart": 612.3,
+   "end": 614.0
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "mh",
+   "name": "Marshall Islands",
+   "lines": {
+    "q": "Which country?",
+    "a": "Marshall Islands."
+   },
+   "start": 614.0,
+   "qAudio": "audio/flag-blitz-2/q98.mp3",
+   "aAudio": "audio/flag-blitz-2/a98.mp3",
+   "thinkStart": 615.01,
+   "reveal": 618.01,
+   "moveEnd": 618.41,
+   "aStart": 618.56,
+   "end": 620.26
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "lc",
+   "name": "Saint Lucia",
+   "lines": {
+    "q": "What country is this?",
+    "a": "Saint Lucia."
+   },
+   "start": 620.26,
+   "qAudio": "audio/flag-blitz-2/q99.mp3",
+   "aAudio": "audio/flag-blitz-2/a99.mp3",
+   "thinkStart": 621.58,
+   "reveal": 624.58,
+   "moveEnd": 624.98,
+   "aStart": 625.13,
+   "end": 626.83
+  },
+  {
+   "level": "IMPOSSIBLE",
+   "flag": "cf",
+   "name": "Central African Rep.",
+   "lines": {
+    "q": "Do you know this one?",
+    "a": "Central African Republic."
+   },
+   "start": 626.83,
+   "qAudio": "audio/flag-blitz-2/q100.mp3",
+   "aAudio": "audio/flag-blitz-2/a100.mp3",
+   "thinkStart": 627.92,
+   "reveal": 630.92,
+   "moveEnd": 631.32,
+   "aStart": 631.47,
+   "end": 633.27
+  }
+ ],
+ "thumbTexts": [
+  "**3** SEC",
+  "CAN YOU GET **80**?",
+  "100 FLAGS"
+ ],
+ "thumbStyle": "duo",
+ "thumbFlags": [
+  "gy",
+  "mv"
+ ],
+ "hook": {
+  "audio": "audio/flag-blitz-2/hook.mp3",
+  "start": 0.0,
+  "end": 5.26
+ },
+ "outro": {
+  "start": 633.27,
+  "audio": "audio/flag-blitz-2/outro.mp3"
+ },
+ "durationInSeconds": 642.88
+}

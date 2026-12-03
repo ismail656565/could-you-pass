@@ -54,7 +54,15 @@
     "lines": {
      "q": "Which is the real New Zealand? Left, or right?",
      "a": "Left! Red stars with white borders."
-    }
+    },
+    "start": 0.0,
+    "qAudio": "audio/real-fake-flag-9/q1.mp3",
+    "aAudio": "audio/real-fake-flag-9/a1.mp3",
+    "thinkStart": 2.71,
+    "reveal": 5.31,
+    "moveEnd": 6.01,
+    "aStart": 5.86,
+    "end": 8.07
    },
    {
     "level": "MEDIUM",
@@ -72,7 +80,15 @@
     "lines": {
      "q": "The real Nigeria?",
      "a": "Right! Green on the outside, white in the middle."
-    }
+    },
+    "start": 8.07,
+    "qAudio": "audio/real-fake-flag-9/q2.mp3",
+    "aAudio": "audio/real-fake-flag-9/a2.mp3",
+    "thinkStart": 9.39,
+    "reveal": 11.69,
+    "moveEnd": 12.39,
+    "aStart": 12.24,
+    "end": 14.65
    },
    {
     "level": "HARD",
@@ -90,7 +106,15 @@
     "lines": {
      "q": "The real Panama?",
      "a": "Right! Blue star on top, red star below."
-    }
+    },
+    "start": 14.65,
+    "qAudio": "audio/real-fake-flag-9/q3.mp3",
+    "aAudio": "audio/real-fake-flag-9/a3.mp3",
+    "thinkStart": 15.8,
+    "reveal": 17.8,
+    "moveEnd": 18.5,
+    "aStart": 18.35,
+    "end": 20.78
    },
    {
     "level": "LEGEND",
@@ -108,8 +132,44 @@
     "lines": {
      "q": "Last one. The real Cuba?",
      "a": "Left! Three blue stripes, two white. Got all four? Hit like, and follow!"
-    }
+    },
+    "start": 20.78,
+    "qAudio": "audio/real-fake-flag-9/q4.mp3",
+    "aAudio": "audio/real-fake-flag-9/a4.mp3",
+    "thinkStart": 22.33,
+    "reveal": 24.13,
+    "moveEnd": 24.83,
+    "aStart": 24.68,
+    "end": 28.76
    }
-  ]
- }
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 28.76
+ },
+ "qa": {
+  "lufs": -18.1,
+  "truePeak": -3.7,
+  "lra": 6.4,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 146.6,
+  "hasAudio": true,
+  "durationSec": 28.8,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-03T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "tChQfm0xfNE",
+  "at": "2026-12-03T09:04"
+ },
+ "linkedLong": "gBT-go8jH8M"
 }

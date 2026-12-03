@@ -1,0 +1,129 @@
+{
+ "id": "missing-symbol-7",
+ "type": "flagduel",
+ "title": "Missing Symbol Flag Quiz #7",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.3
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "Follow for number 8",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "ARGENTINA",
+   "think": 2.6,
+   "a": {
+    "flag": "ar",
+    "name": "Argentina"
+   },
+   "b": {
+    "flag": "fake/ar-detail",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Which is the real Argentina? Left, or right?",
+    "a": "Left! The Sun of May sits right in the middle."
+   },
+   "start": 0.0,
+   "qAudio": "audio/missing-symbol-7/q1.mp3",
+   "aAudio": "audio/missing-symbol-7/a1.mp3",
+   "thinkStart": 2.89,
+   "reveal": 5.49,
+   "moveEnd": 6.19,
+   "aStart": 6.04,
+   "end": 8.42
+  },
+  {
+   "level": "MEDIUM",
+   "target": "ALBANIA",
+   "think": 2.3,
+   "a": {
+    "flag": "fake/al-detail",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "al",
+    "name": "Albania"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Albania?",
+    "a": "Right! The double-headed eagle is black."
+   },
+   "start": 8.42,
+   "qAudio": "audio/missing-symbol-7/q2.mp3",
+   "aAudio": "audio/missing-symbol-7/a2.mp3",
+   "thinkStart": 9.62,
+   "reveal": 11.92,
+   "moveEnd": 12.62,
+   "aStart": 12.47,
+   "end": 14.62
+  },
+  {
+   "level": "HARD",
+   "target": "KIRIBATI",
+   "think": 2.0,
+   "a": {
+    "flag": "ki",
+    "name": "Kiribati"
+   },
+   "b": {
+    "flag": "fake/ki-detail",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Kiribati?",
+    "a": "Left! The real sun has seventeen rays."
+   },
+   "start": 14.62,
+   "qAudio": "audio/missing-symbol-7/q3.mp3",
+   "aAudio": "audio/missing-symbol-7/a3.mp3",
+   "thinkStart": 15.98,
+   "reveal": 17.98,
+   "moveEnd": 18.68,
+   "aStart": 18.53,
+   "end": 20.92
+  },
+  {
+   "level": "LEGEND",
+   "target": "GRENADA",
+   "think": 1.8,
+   "a": {
+    "flag": "fake/gd-detail",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "gd",
+    "name": "Grenada"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. The real Grenada?",
+    "a": "Right! Six stars around the border, not five. Got all four? Hit like, and follow!"
+   },
+   "start": 20.92,
+   "qAudio": "audio/missing-symbol-7/q4.mp3",
+   "aAudio": "audio/missing-symbol-7/a4.mp3",
+   "thinkStart": 22.64,
+   "reveal": 24.44,
+   "moveEnd": 25.14,
+   "aStart": 24.99,
+   "end": 29.36
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 29.36
+}

@@ -53,7 +53,15 @@
     "lines": {
      "q": "Which is the real Argentina? Left, or right?",
      "a": "Left! The Sun of May sits right in the middle."
-    }
+    },
+    "start": 0.0,
+    "qAudio": "audio/missing-symbol-7/q1.mp3",
+    "aAudio": "audio/missing-symbol-7/a1.mp3",
+    "thinkStart": 2.89,
+    "reveal": 5.49,
+    "moveEnd": 6.19,
+    "aStart": 6.04,
+    "end": 8.42
    },
    {
     "level": "MEDIUM",
@@ -71,7 +79,15 @@
     "lines": {
      "q": "The real Albania?",
      "a": "Right! The double-headed eagle is black."
-    }
+    },
+    "start": 8.42,
+    "qAudio": "audio/missing-symbol-7/q2.mp3",
+    "aAudio": "audio/missing-symbol-7/a2.mp3",
+    "thinkStart": 9.62,
+    "reveal": 11.92,
+    "moveEnd": 12.62,
+    "aStart": 12.47,
+    "end": 14.62
    },
    {
     "level": "HARD",
@@ -89,7 +105,15 @@
     "lines": {
      "q": "The real Kiribati?",
      "a": "Left! The real sun has seventeen rays."
-    }
+    },
+    "start": 14.62,
+    "qAudio": "audio/missing-symbol-7/q3.mp3",
+    "aAudio": "audio/missing-symbol-7/a3.mp3",
+    "thinkStart": 15.98,
+    "reveal": 17.98,
+    "moveEnd": 18.68,
+    "aStart": 18.53,
+    "end": 20.92
    },
    {
     "level": "LEGEND",
@@ -107,8 +131,44 @@
     "lines": {
      "q": "Last one. The real Grenada?",
      "a": "Right! Six stars around the border, not five. Got all four? Hit like, and follow!"
-    }
+    },
+    "start": 20.92,
+    "qAudio": "audio/missing-symbol-7/q4.mp3",
+    "aAudio": "audio/missing-symbol-7/a4.mp3",
+    "thinkStart": 22.64,
+    "reveal": 24.44,
+    "moveEnd": 25.14,
+    "aStart": 24.99,
+    "end": 29.36
    }
-  ]
- }
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 29.36
+ },
+ "qa": {
+  "lufs": -18.5,
+  "truePeak": -3.5,
+  "lra": 6.8,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 118.4,
+  "hasAudio": true,
+  "durationSec": 29.4,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-03T12:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "OWqjZvc-uUY",
+  "at": "2026-12-03T09:03"
+ },
+ "linkedLong": "gBT-go8jH8M"
 }

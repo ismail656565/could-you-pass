@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-02 19:28
+# Zuschauer-Kommentare – Stand 2026-12-03 09:02
 
-Letzte 21 Tage, ohne unsere eigenen. 112 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 113 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 4/4 |
 | Flag Quiz #10: Which One Is El Salvador? The Last One Is Bru | 3/4 |
 | Guess the Language #1: Which One Is Lao? 🔤 #shorts | 2/4 |
 | Missing Symbol Flag Quiz #6: Spot the Real Brazil 🔍 #shorts | 3/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 3/4 |
 | Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #short | 4/4 |
 | Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 4/4 |
-| Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,8 +54,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (61)
+## SCORE (62)
 
+- 2026-12-03 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @Parham-p8r3z **[OFFEN]** · id `UgysEGxzszjQjQi_kKh4AaABAg`  
+  „4/4 noice“
 - 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwDr0_Yq_taNEDbLgR4AaABAg`  
   „3/4 bro“
 - 2026-12-02 · Guess the Language #1: Which One Is Lao? 🔤 #shorts · @AlishaMacarimbang · id `UgxIJ9guKdxxFh4VF0Z4AaABAg`  
@@ -174,12 +176,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-22 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @thecomedycoolofficial · id `Ugwj_PPtl82jX3Fb8ix4AaABAg`  
   „4/4 Team Got Correct For Everyone“
-- 2026-11-22 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @glowentertainmentllc4554 · id `UgwlJeS1R0fIHN7K2iF4AaABAg.AdWbv5lpSroAdWcGPFRoEn`  
-  „I got 4/4 it’s easy if you know your countries like I do.“
 
 ## SONSTIGES (46)
 
-- 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang **[OFFEN]** · id `UgwUIpaNyOtB_migoGx4AaABAg`  
+- 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwUIpaNyOtB_migoGx4AaABAg`  
   „“
 - 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @Beanstalk-key · id `UgwwMhhnDeNDMiIC6ft4AaABAg.AdqkSMJovqVAdvJBAuwhv0`  
   „Ok can you armenia“
