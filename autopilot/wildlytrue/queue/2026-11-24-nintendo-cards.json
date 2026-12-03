@@ -4,7 +4,19 @@
  "youtube": {
   "title": "Nintendo Was Founded in 1889. It Sold Playing Cards. 🃏 #shorts",
   "description": "Nintendo is older than the airplane:\n• On 23 September 1889, Fusajiro Yamauchi opened a small shop in Kyoto making handmade hanafuda – Japanese flower playing cards.\n• Cards stayed the core business for decades; a licensing deal for Disney-themed cards became a hit.\n• In the 1960s, Nintendo tried other businesses: a taxi company called Daiya and instant rice (it failed fast). A chain of 'love hotels' is often claimed, but that one is unconfirmed.\n• In 1979 it even sold a little remote-controlled vacuum cleaner, the Chiritory.\n• In the 1970s it moved into electronic games – later the Game & Watch and the NES.\n\n#nintendo #gaminghistory #videogames #history #wildlytrue #shorts\n\nSources:\nhttps://en.wikipedia.org/wiki/Fusajiro_Yamauchi\nhttps://www.techradar.com/news/nintendo-before-the-nes-a-history-of-play\nhttps://www.inc.com/sarah-sicard/nintendo-used-to-operate-a-taxi-company-and-allegedly-a-love-hotel/91109471",
-  "tags": ["nintendo history", "nintendo 1889", "hanafuda", "nintendo playing cards", "fusajiro yamauchi", "nintendo taxi", "gaming history", "video game history", "fun facts", "wildly true", "shorts"],
+  "tags": [
+   "nintendo history",
+   "nintendo 1889",
+   "hanafuda",
+   "nintendo playing cards",
+   "fusajiro yamauchi",
+   "nintendo taxi",
+   "gaming history",
+   "video game history",
+   "fun facts",
+   "wildly true",
+   "shorts"
+  ],
   "comment": "Which Nintendo side business would you have bought? 👇"
  },
  "story": {
@@ -16,16 +28,117 @@
    "https://www.inc.com/sarah-sicard/nintendo-used-to-operate-a-taxi-company-and-allegedly-a-love-hotel/91109471"
   ],
   "beats": [
-   {"text": "Nintendo is older than the airplane.", "visual": {"type": "number", "value": 1889, "raw": true, "emoji": "🃏", "label": "Nintendo founded"}},
-   {"text": "Before Mario, it made handmade playing cards in Kyoto.", "visual": {"type": "flag", "iso": "jp", "label": "Kyoto, 1889"}},
-   {"text": "They were called hanafuda, Japanese flower cards.", "visual": {"type": "emojis", "items": ["🃏", "🌸", "🍁"], "label": "Hanafuda"}},
-   {"text": "For decades, cards were its big business.", "visual": {"type": "number", "value": 1960, "raw": true, "emoji": "🃏", "label": "Still cards"}},
-   {"text": "Then Nintendo got weird. It ran a taxi company.", "impact": true, "visual": {"type": "hero", "emoji": "🚕", "label": "Nintendo taxis"}},
-   {"text": "It sold instant rice. That failed fast.", "visual": {"type": "hero", "emoji": "🍚", "label": "Instant rice"}},
-   {"text": "It even sold a tiny remote-control vacuum cleaner.", "visual": {"type": "emojis", "items": ["🧹", "📡", "🏠"], "label": "Robot vacuum, 1979"}},
-   {"text": "And then it tried something new: video games.", "visual": {"type": "hero", "emoji": "🎮", "label": "Finally: games"}},
-   {"text": "So the oldest name in gaming started with a deck of cards.", "visual": {"type": "hero", "emoji": "🃏", "label": "Since 1889"}}
+   {
+    "text": "Nintendo is older than the airplane.",
+    "visual": {
+     "type": "number",
+     "value": 1889,
+     "raw": true,
+     "emoji": "🃏",
+     "label": "Nintendo founded"
+    }
+   },
+   {
+    "text": "Before Mario, it made handmade playing cards in Kyoto.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Nintendo old HQ.jpg",
+     "label": "Kyoto, 1889",
+     "focusY": 40,
+     "fallback": {
+      "type": "flag",
+      "iso": "jp",
+      "label": "Kyoto, 1889"
+     }
+    }
+   },
+   {
+    "text": "They were called hanafuda, Japanese flower cards.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Nintendo Hanafuda.jpg",
+     "label": "Hanafuda",
+     "focusY": 55,
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🃏",
+       "🌸",
+       "🍁"
+      ],
+      "label": "Hanafuda"
+     }
+    }
+   },
+   {
+    "text": "For decades, cards were its big business.",
+    "visual": {
+     "type": "number",
+     "value": 1960,
+     "raw": true,
+     "emoji": "🃏",
+     "label": "Still cards"
+    }
+   },
+   {
+    "text": "Then Nintendo got weird. It ran a taxi company.",
+    "impact": true,
+    "visual": {
+     "type": "hero",
+     "emoji": "🚕",
+     "label": "Nintendo taxis"
+    }
+   },
+   {
+    "text": "It sold instant rice. That failed fast.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🍚",
+     "label": "Instant rice"
+    }
+   },
+   {
+    "text": "It even sold a tiny remote-control vacuum cleaner.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🧹",
+      "📡",
+      "🏠"
+     ],
+     "label": "Robot vacuum, 1979"
+    }
+   },
+   {
+    "text": "And then it tried something new: video games.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Nintendo-Famicom-Console-FL.jpg",
+     "label": "Finally: games",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🎮",
+      "label": "Finally: games"
+     }
+    }
+   },
+   {
+    "text": "So the oldest name in gaming started with a deck of cards.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Hanafuda Koi-Koi Setup 1.jpg",
+     "label": "Since 1889",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🃏",
+      "label": "Since 1889"
+     }
+    }
+   }
   ],
-  "look": "motion"
+  "look": "motion",
+  "theme": "retro"
  }
 }

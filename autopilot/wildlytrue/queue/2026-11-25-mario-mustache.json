@@ -29,34 +29,78 @@
   "beats": [
    {
     "text": "Mario has a mustache because of a pixel problem.",
-    "visual": {"type": "hero", "emoji": "👾", "label": "A pixel problem"}
+    "visual": {
+     "type": "hero",
+     "emoji": "👾",
+     "label": "A pixel problem"
+    }
    },
    {
     "text": "In nineteen eighty-one, a mouth was too hard to draw with so few pixels.",
-    "visual": {"type": "number", "value": 1981, "raw": true, "emoji": "🕹️", "label": "Arcade, 1981"}
+    "visual": {
+     "type": "photo",
+     "commons": "File:Donkey Kong arcade - zapwizard 34102189.jpg",
+     "label": "Arcade, 1981",
+     "focusY": 35,
+     "fallback": {
+      "type": "number",
+      "value": 1981,
+      "raw": true,
+      "emoji": "🕹️",
+      "label": "Arcade, 1981"
+     }
+    }
    },
    {
     "text": "So his designer, Shigeru Miyamoto, just drew a mustache instead.",
-    "visual": {"type": "hero", "emoji": "🥸", "label": "Mustache, no mouth"}
+    "visual": {
+     "type": "hero",
+     "emoji": "🥸",
+     "label": "Mustache, no mouth"
+    }
    },
    {
     "text": "Hair was hard to draw and animate. So he got a cap.",
-    "visual": {"type": "emojis", "items": ["🧢", "✏️"], "label": "Cap instead of hair"}
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🧢",
+      "✏️"
+     ],
+     "label": "Cap instead of hair"
+    }
    },
    {
     "text": "And the overalls? They made his arms easy to see when he moved.",
-    "visual": {"type": "hero", "emoji": "👖", "label": "Arms easy to see"}
+    "visual": {
+     "type": "hero",
+     "emoji": "👖",
+     "label": "Arms easy to see"
+    }
    },
    {
     "text": "Back then, he wasn't even called Mario. His name was Jumpman.",
     "impact": true,
-    "visual": {"type": "text", "text": "Jumpman", "emoji": "🦘"}
+    "visual": {
+     "type": "text",
+     "text": "Jumpman",
+     "emoji": "🦘"
+    }
    },
    {
     "text": "So the most famous mustache in gaming started as a pixel problem.",
-    "visual": {"type": "emojis", "items": ["🍄", "👾", "🥸"], "label": "Pixel workaround"}
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🍄",
+      "👾",
+      "🥸"
+     ],
+     "label": "Pixel workaround"
+    }
    }
   ],
-  "look": "motion"
+  "look": "motion",
+  "theme": "retro"
  }
 }

@@ -4,7 +4,19 @@
  "youtube": {
   "title": "5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts",
   "description": "Five animals that freeze and survive:\n5. Arctic woolly bear caterpillars freeze every winter and can need up to about seven years to become a moth.\n4. Alaska's Upis beetle survives around minus 60 °C, helped by a sugar-based antifreeze (xylomannan, described in 2009).\n3. Wood frogs freeze with roughly two thirds of their body water turned to ice – heart and breathing stop – and thaw in spring.\n2. The Siberian salamander survives being frozen at about minus 35 °C.\n1. A roundworm (Panagrolaimus kolymaensis) frozen in Siberian permafrost for about 46,000 years was revived in the lab (PLOS Genetics, 2023).\n\n#animals #weirdanimals #biology #science #wildlytrue #shorts\n\nSources:\nhttps://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm\nhttps://www.audubon.org/news/frogs-freeze-survive-alaskan-winter\nhttps://www.gi.alaska.edu/alaska-science-forum/alaska-beetles-survive-unearthly-temperatures\nhttps://uaf.edu/news/archives/news-archives-2002-2010/a_news/20091215125432.php\nhttps://en.wikipedia.org/wiki/Gynaephora_groenlandica\nhttps://www.guinnessworldrecords.com/world-records/73803-most-cold-resistant-amphibian\nhttps://amphibiaweb.org/species/3913\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10374039/\nhttps://www.npr.org/2023/07/30/1190950660/nematode-worm-permafrost-discovery-frozen",
-  "tags": ["animals that freeze", "frozen animals come back to life", "wood frog", "siberian salamander", "nematode 46000 years", "upis beetle", "woolly bear caterpillar", "weird animals", "animal facts", "wildly true", "shorts"],
+  "tags": [
+   "animals that freeze",
+   "frozen animals come back to life",
+   "wood frog",
+   "siberian salamander",
+   "nematode 46000 years",
+   "upis beetle",
+   "woolly bear caterpillar",
+   "weird animals",
+   "animal facts",
+   "wildly true",
+   "shorts"
+  ],
   "comment": "Which one would you want to be? 🧊👇"
  },
  "story": {
@@ -19,16 +31,123 @@
    "https://www.npr.org/2023/07/30/1190950660/nematode-worm-permafrost-discovery-frozen"
   ],
   "beats": [
-   {"text": "These five animals freeze solid and come back to life.", "visual": {"type": "hero", "emoji": "🧊", "label": "Frozen. Then alive."}},
-   {"text": "Number five: the Arctic woolly bear caterpillar freezes every single winter.", "visual": {"type": "hero", "emoji": "🐛", "label": "#5 Woolly bear"}},
-   {"text": "It can take up to seven years to finally become a moth.", "visual": {"type": "number", "value": 7, "suffix": " years", "emoji": "🦋", "label": "Caterpillar to moth"}},
-   {"text": "Number four: an Alaskan beetle survives minus sixty degrees.", "visual": {"type": "number", "value": -60, "suffix": "°C", "emoji": "🪲", "label": "#4 Upis beetle"}},
-   {"text": "Number three: the wood frog. Its heart stops and two thirds of its water turns to ice.", "visual": {"type": "hero", "emoji": "🐸", "label": "#3 Wood frog"}},
-   {"text": "In spring, it thaws and hops away.", "visual": {"type": "emojis", "items": ["🧊", "☀️", "🐸"], "label": "Spring thaw"}},
-   {"text": "Number two: the Siberian salamander survives being frozen at minus thirty-five.", "visual": {"type": "number", "value": -35, "suffix": "°C", "emoji": "🦎", "label": "#2 Siberian salamander"}},
-   {"text": "And number one: a tiny worm frozen in Siberian permafrost.", "impact": true, "visual": {"type": "hero", "emoji": "🪱", "label": "#1 Permafrost worm"}},
-   {"text": "Scientists woke it up after about forty-six thousand years.", "visual": {"type": "number", "value": 46000, "suffix": " years", "emoji": "🧊", "label": "Frozen, then revived"}},
-   {"text": "So yes, these five animals freeze solid and come back.", "visual": {"type": "hero", "emoji": "🧊", "label": "Frozen. Then alive."}}
+   {
+    "text": "These five animals freeze solid and come back to life.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🧊",
+     "label": "Frozen. Then alive."
+    }
+   },
+   {
+    "text": "Number five: the Arctic woolly bear caterpillar freezes every single winter.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Gynaephora groenlandica 5917592.jpg",
+     "label": "#5 Woolly bear",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐛",
+      "label": "#5 Woolly bear"
+     }
+    }
+   },
+   {
+    "text": "It can take up to seven years to finally become a moth.",
+    "visual": {
+     "type": "number",
+     "value": 7,
+     "suffix": " years",
+     "emoji": "🦋",
+     "label": "Caterpillar to moth"
+    }
+   },
+   {
+    "text": "Number four: an Alaskan beetle survives minus sixty degrees.",
+    "visual": {
+     "type": "number",
+     "value": -60,
+     "suffix": "°C",
+     "emoji": "🪲",
+     "label": "#4 Upis beetle"
+    }
+   },
+   {
+    "text": "Number three: the wood frog. Its heart stops and two thirds of its water turns to ice.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Lithobates sylvaticus - Wood Frog 01.jpg",
+     "label": "#3 Wood frog",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐸",
+      "label": "#3 Wood frog"
+     }
+    }
+   },
+   {
+    "text": "In spring, it thaws and hops away.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🧊",
+      "☀️",
+      "🐸"
+     ],
+     "label": "Spring thaw"
+    }
+   },
+   {
+    "text": "Number two: the Siberian salamander survives being frozen at minus thirty-five.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Salamandrella keyserlingii on moss.jpg",
+     "label": "#2 Siberian salamander",
+     "focusY": 50,
+     "fallback": {
+      "type": "number",
+      "value": -35,
+      "suffix": "°C",
+      "emoji": "🦎",
+      "label": "#2 Siberian salamander"
+     }
+    }
+   },
+   {
+    "text": "And number one: a tiny worm frozen in Siberian permafrost.",
+    "impact": true,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Permafrost-core hg.jpg",
+     "label": "#1 Permafrost worm",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🪱",
+      "label": "#1 Permafrost worm"
+     }
+    }
+   },
+   {
+    "text": "Scientists woke it up after about forty-six thousand years.",
+    "visual": {
+     "type": "number",
+     "value": 46000,
+     "suffix": " years",
+     "emoji": "🧊",
+     "label": "Frozen, then revived"
+    }
+   },
+   {
+    "text": "So yes, these five animals freeze solid and come back.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🧊",
+     "label": "Frozen. Then alive."
+    }
+   }
   ],
   "look": "motion"
  }

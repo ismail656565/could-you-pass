@@ -17,10 +17,12 @@ export type MotionVisual =
   | {type: 'compare'; a: {emoji: string; label: string; value: number}; b: {emoji: string; label: string; value: number}; unit?: string}
   | {type: 'emojis'; items: string[]; label?: string}
   | {type: 'flag'; iso: string; label?: string}
-  | {type: 'text'; text: string; emoji?: string};
+  | {type: 'text'; text: string; emoji?: string}
+  /** echtes Foto (Wikimedia Commons, von autopilot/wildlytrue.py nach public/wt/ geladen) – Ken-Burns-Zoom, füllt das obere Bild */
+  | {type: 'photo'; src: string; label?: string; focusX?: number; focusY?: number; fallback?: MotionVisual};
 
 export type MotionScene = {start: number; end: number; visual?: MotionVisual};
-export type MotionStory = Omit<Story, 'scenes'> & {scenes: MotionScene[]};
+export type MotionStory = Omit<Story, 'scenes'> & {scenes: MotionScene[]; /** 'retro' = Scanlines/Pixel-Raster (Gaming), 'space' = Sternenfeld */ theme?: 'retro' | 'space'; /** Whoosh bei jedem Bildwechsel (Standard an) */ cutSfx?: boolean};
 
 // feste Markenpalette: [Hintergrund oben, unten, Akzent]
 const PALETTE: [string, string, string][] = [
@@ -34,18 +36,10 @@ const EMOJI_FONT = '"Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", s
 const fmt = (v: number, d = 0, raw = false) => v.toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: !raw});
 
 const Background: React.FC<{idx: number; t: number}> = ({idx, t}) => {
-  const [top, bottom, accent] = PALETTE[idx % PALETTE.length];
-  const blobs = [0, 1, 2].map((i) => ({
-    x: 540 + Math.sin(t * 0.35 + i * 2.1) * 380,
-    y: 500 + i * 520 + Math.cos(t * 0.28 + i * 1.3) * 160,
-    r: 420 - i * 60,
-  }));
+  const [top, bottom] = PALETTE[idx % PALETTE.length];
+  // Hallmark-Regel (Besitzer 03.12.): keine schwebenden Glow-Blobs → ruhige Fläche mit Korn
   return (
     <AbsoluteFill style={{background: `linear-gradient(180deg, ${top} 0%, ${bottom} 100%)`}}>
-      {blobs.map((b, i) => (
-        <div key={i} style={{position: 'absolute', left: b.x - b.r, top: b.y - b.r, width: b.r * 2, height: b.r * 2, borderRadius: '50%',
-          background: `radial-gradient(circle, ${i === 0 ? accent : '#ffffff'}${i === 0 ? '33' : '10'} 0%, transparent 70%)`}} />
-      ))}
       {/* feines Punktraster, langsam nach oben */}
       <AbsoluteFill style={{opacity: 0.12, backgroundImage: 'radial-gradient(#ffffff 1.6px, transparent 1.6px)', backgroundSize: '44px 44px',
         backgroundPosition: `0px ${-(t * 18) % 44}px`}} />
@@ -68,15 +62,6 @@ const Label: React.FC<{text?: string; color: string; delay?: number}> = ({text, 
   );
 };
 
-const Glow: React.FC<{color: string; size: number}> = ({color, size}) => {
-  const frame = useCurrentFrame();
-  return (
-    <div style={{position: 'absolute', width: size, height: size, borderRadius: '50%', border: `6px solid ${color}`,
-      opacity: 0.35 + 0.15 * Math.sin(frame / 6), transform: `scale(${1 + 0.04 * Math.sin(frame / 9)}) rotate(${frame}deg)`,
-      borderStyle: 'dashed'}} />
-  );
-};
-
 const Emoji: React.FC<{e: string; size: number; float?: boolean}> = ({e, size, float = true}) => {
   const frame = useCurrentFrame();
   const y = float ? Math.sin(frame / 14) * 14 : 0;
@@ -92,9 +77,8 @@ const Visual: React.FC<{v: MotionVisual; accent: string; dur: number}> = ({v, ac
   if (v.type === 'hero') {
     return (
       <div style={center}>
-        <div style={{...center, width: 470, height: 470}}>
-          <Glow color={accent} size={470} />
-          <Emoji e={v.emoji} size={290} />
+        <div style={{...center, width: 600, height: 600}}>
+          <Emoji e={v.emoji} size={380} />
         </div>
         <Label text={v.label} color={accent} />
       </div>
@@ -141,7 +125,7 @@ const Visual: React.FC<{v: MotionVisual; accent: string; dur: number}> = ({v, ac
         <div style={{display: 'flex', gap: 40, flexWrap: 'wrap', justifyContent: 'center', maxWidth: 980}}>
           {v.items.slice(0, 4).map((e, i) => {
             const p = spring({frame: frame - i * 7, fps, config: {damping: 10, stiffness: 200}});
-            return <div key={i} style={{transform: `scale(${p}) rotate(${(1 - p) * -30}deg)`}}><Emoji e={e} size={v.items.length > 2 ? 210 : 260} /></div>;
+            return <div key={i} style={{transform: `scale(${p}) rotate(${(1 - p) * -30}deg)`}}><Emoji e={e} size={v.items.length > 2 ? 250 : 320} /></div>;
           })}
         </div>
         <Label text={v.label} color={accent} delay={v.items.length * 7} />
@@ -159,19 +143,53 @@ const Visual: React.FC<{v: MotionVisual; accent: string; dur: number}> = ({v, ac
       </div>
     );
   }
+  if (v.type === 'photo') return null; // wird in SceneView als PhotoView gezeichnet
   // text
   return (
     <div style={center}>
       {v.emoji ? <Emoji e={v.emoji} size={220} /> : null}
-      <div style={{fontFamily: theme.display, fontSize: 120, color: theme.white, textAlign: 'center', textTransform: 'uppercase', lineHeight: 1,
+      <div style={{fontFamily: theme.display, fontSize: Math.max(120, Math.min(260, Math.floor(1900 / Math.max(6, v.text.length)))), color: theme.white, textAlign: 'center', textTransform: 'uppercase', lineHeight: 1,
         maxWidth: 960, WebkitTextStroke: '9px #000', paintOrder: 'stroke fill', marginTop: 20}}>{v.text}</div>
     </div>
+  );
+};
+
+const PhotoView: React.FC<{v: Extract<MotionVisual, {type: 'photo'}>; accent: string; dur: number; idx: number}> = ({v, accent, dur, idx}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const total = Math.max(1, dur * fps);
+  const p = frame / total;
+  // Ken Burns: langsamer Zoom + leichter Schwenk, in der Mitte ein harter Punch-in (wirkt wie ein Schnitt)
+  const half = total / 2;
+  const punch = dur > 2.4 ? spring({frame: frame - half, fps, config: {damping: 20, stiffness: 260}}) : 0;
+  const scale = 1.06 + 0.1 * p + 0.14 * punch;
+  const dir = idx % 2 === 0 ? 1 : -1;
+  const fx = v.focusX ?? 50;
+  const fy = v.focusY ?? 45;
+  return (
+    <AbsoluteFill>
+      <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, overflow: 'hidden'}}>
+        <Img src={staticFile(v.src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${fx}% ${fy}%`,
+          transform: `scale(${scale}) translateX(${dir * (p - 0.5) * 30}px)`, transformOrigin: `${fx}% ${fy}%`}} />
+        <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 18%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.55) 60%, rgba(0,0,0,0.55) 72%, rgba(0,0,0,0.25) 85%, rgba(0,0,0,0.6) 100%)'}} />
+      </div>
+      {v.label ? (
+        <div style={{position: 'absolute', left: 0, right: 0, top: 1010, display: 'flex', justifyContent: 'center'}}>
+          <Label text={v.label} color={accent} />
+        </div>
+      ) : null}
+    </AbsoluteFill>
   );
 };
 
 const SceneView: React.FC<{scene: MotionScene; idx: number; dur: number; first: boolean}> = ({scene, idx, dur, first}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
+  if (scene.visual?.type === 'photo') {
+    const accentP = PALETTE[idx % PALETTE.length][2];
+    const enterP = first ? 1 : interpolate(frame, [0, 6], [0, 1], {extrapolateRight: 'clamp'});
+    return <AbsoluteFill style={{opacity: enterP}}><PhotoView v={scene.visual} accent={accentP} dur={dur} idx={idx} /></AbsoluteFill>;
+  }
   const accent = PALETTE[idx % PALETTE.length][2];
   // Frame 0 des Videos: voll sichtbar (kein Einblenden), sonst Pop-in mit kleinem Dreh
   const enter = first ? 1 : spring({frame, fps, config: {damping: 13, stiffness: 190}});
@@ -179,9 +197,11 @@ const SceneView: React.FC<{scene: MotionScene; idx: number; dur: number; first: 
   const exit = interpolate(frame, [exitStart, exitStart + 5], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const dir = idx % 2 === 0 ? 1 : -1;
   const v = scene.visual ?? {type: 'text', text: ''};
+  // Punch-in in der Beat-Mitte: alle ~1,7 s passiert etwas im Bild
+  const punch = dur > 2.4 ? spring({frame: frame - (dur * fps) / 2, fps, config: {damping: 16, stiffness: 240}}) : 0;
   return (
-    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', paddingBottom: 260}}>
-      <div style={{transform: `translateX(${(1 - enter) * 300 * dir - exit * 200 * dir}px) scale(${0.7 + 0.3 * enter - exit * 0.15}) rotate(${(1 - enter) * 8 * dir}deg)`,
+    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', paddingBottom: 380}}>
+      <div style={{transform: `translateX(${(1 - enter) * 300 * dir - exit * 200 * dir}px) scale(${(0.7 + 0.3 * enter - exit * 0.15) * (1 + 0.12 * punch)}) rotate(${(1 - enter) * 8 * dir + punch * 2 * dir}deg)`,
         opacity: 1 - exit * 0.6}}>
         <Visual v={v} accent={accent} dur={dur} />
       </div>
@@ -212,6 +232,12 @@ export const WildlyTrueMotion: React.FC<MotionStory> = (story) => {
   return (
     <AbsoluteFill style={{backgroundColor: theme.black, overflow: 'hidden'}}>
       <Background idx={idx} t={t} />
+      {story.theme === 'space' ? <AbsoluteFill style={{background: '#02030a'}}>
+        {[...Array(120)].map((_, i) => (
+          <div key={i} style={{position: 'absolute', left: random(`sx-${i}`) * 1080, top: (random(`sy-${i}`) * 1920 + t * (4 + random(`sv-${i}`) * 10)) % 1920,
+            width: 2 + random(`ss-${i}`) * 3, height: 2 + random(`ss-${i}`) * 3, borderRadius: 3, background: '#fff', opacity: 0.3 + 0.5 * Math.abs(Math.sin(t * 2 + i))}} />
+        ))}
+      </AbsoluteFill> : null}
       {scenes.map((s, i) => (
         <Sequence key={i} from={f(s.start)} durationInFrames={Math.max(1, f(s.end) - f(s.start))} name={`Beat ${i + 1} (${s.visual?.type ?? '-'})`}>
           <SceneView scene={s} idx={i} dur={s.end - s.start} first={i === 0} />
@@ -242,6 +268,15 @@ export const WildlyTrueMotion: React.FC<MotionStory> = (story) => {
         return <div key={i} style={{position: 'absolute', left: x, top: y, width: 6, height: 6, borderRadius: 3, background: '#ffffff', opacity: 0.25}} />;
       })}
 
+      {story.theme === 'retro' ? (
+        <AbsoluteFill style={{pointerEvents: 'none', backgroundImage: 'repeating-linear-gradient(0deg, rgba(0,0,0,0.28) 0px, rgba(0,0,0,0.28) 2px, transparent 2px, transparent 6px)',
+          boxShadow: 'inset 0 0 220px rgba(0,0,0,0.85)'}} />
+      ) : null}
+      {story.cutSfx !== false ? scenes.slice(1).map((s, i) => (
+        <Sequence key={`sfx-${i}`} from={Math.max(0, f(s.start) - 3)} durationInFrames={f(0.8)} name="Whoosh">
+          <Audio src={staticFile(i % 2 ? 'sfx/cc0/whoosh-1.wav' : 'sfx/cc0/whoosh-2.wav')} volume={0.22} />
+        </Sequence>
+      )) : null}
       {story.audio ? <Audio src={staticFile(story.audio)} /> : null}
       {story.music ? <Audio src={staticFile(story.music)} volume={story.musicVolume ?? 0.1} loop /> : null}
     </AbsoluteFill>

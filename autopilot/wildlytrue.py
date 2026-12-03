@@ -337,10 +337,84 @@ def build_motion_scenes(item, name):
     log(f"Szenen (motion): {len(scenes)} Grafik-Beats ({', '.join(s['visual']['type'] for s in scenes)})")
 
 
+def _wm_get(sess, url, **kw):
+    """GET mit Rücksicht auf Wikimedias Rate-Limit (429 + Retry-After)."""
+    import time
+    for attempt in range(5):
+        r = sess.get(url, timeout=60, **kw)
+        if r.status_code != 429:
+            return r
+        time.sleep(min(60, int(r.headers.get('retry-after') or 10) + 2))
+    return r
+
+
+def fetch_photos(item, name):
+    """Visual {"type": "photo", "commons": "File:….jpg"} → lädt das Bild (1280 px breit) aus Wikimedia Commons nach
+    public/wt/<name>-<i>.jpg, setzt visual.src und sammelt die Bildnachweise für die Beschreibung.
+    Nur CC0/PD/CC BY/CC BY-SA. Fehlschlag → visual.fallback (oder Text-Visual), das Video wird trotzdem gebaut."""
+    import requests, time
+    beats = item['story']['beats']
+    want = sorted({(b.get('visual') or {}).get('commons', '') for b in beats
+                   if (b.get('visual') or {}).get('type') == 'photo' and not (b.get('visual') or {}).get('src')} - {''})
+    if not any((b.get('visual') or {}).get('type') == 'photo' for b in beats):
+        return
+    sess = requests.Session()
+    sess.headers['User-Agent'] = 'WildlyTrueBot/1.0 (YouTube channel WILDLY TRUE; contact via GitHub ismail656565)'
+    outdir = A.ROOT / 'public' / 'wt'
+    outdir.mkdir(parents=True, exist_ok=True)
+    infos = {}
+    try:
+        if want:  # EINE Abfrage für alle Dateien (schont das Rate-Limit)
+            r = _wm_get(sess, 'https://commons.wikimedia.org/w/api.php', params={
+                'action': 'query', 'format': 'json', 'titles': '|'.join(want), 'prop': 'imageinfo',
+                'iiprop': 'url|extmetadata', 'iiurlwidth': 1280})  # Standard-Thumbnailgröße (Wikimedia drosselt Sondergrößen)
+            r.raise_for_status()
+            q = r.json()['query']
+            norm = {n['to']: n['from'] for n in q.get('normalized', [])}
+            for pg in q['pages'].values():
+                if pg.get('imageinfo'):
+                    infos[norm.get(pg['title'], pg['title'])] = pg['imageinfo'][0]
+    except Exception as ex:
+        log('Commons-Abfrage fehlgeschlagen', str(ex)[:160])
+    credits, files = [], {}
+    for i, b in enumerate(beats):
+        v = b.get('visual') or {}
+        if v.get('type') != 'photo' or v.get('src'):
+            continue
+        title = v.get('commons', '')
+        try:
+            ii = infos.get(title)
+            if not ii:
+                raise ValueError('nicht gefunden')
+            meta = ii.get('extmetadata') or {}
+            lic = A._strip_html(meta.get('LicenseShortName', {}).get('value', ''))
+            if not A._OK_LICENSE.match(lic):
+                raise ValueError(f'Lizenz nicht erlaubt: {lic}')
+            if title not in files:
+                time.sleep(1.5)
+                img = _wm_get(sess, ii.get('thumburl') or ii['url'])
+                img.raise_for_status()
+                out = outdir / f'{name}-{len(files)}.jpg'
+                out.write_bytes(img.content)
+                files[title] = f'wt/{out.name}'
+                artist = A._strip_html(meta.get('Artist', {}).get('value', ''))[:60] or 'unknown'
+                credits.append(f"{title.replace('File:', '', 1).rsplit('.', 1)[0][:70]} – {artist} ({lic})")
+            v['src'] = files[title]
+        except Exception as ex:
+            log('Foto fehlgeschlagen', title, str(ex)[:160])
+            b['visual'] = v.get('fallback') or {'type': 'text', 'text': v.get('label') or item['story'].get('hookText', '')}
+    if credits:
+        log(f'Fotos: {len(credits)} aus Wikimedia Commons')
+        desc = item['youtube'].get('description', '')
+        if 'Photos via Wikimedia Commons' not in desc:
+            item['youtube']['description'] = desc.rstrip() + '\n\nPhotos via Wikimedia Commons: ' + '; '.join(credits)
+
+
 def make_video(item):
     name = 'wt-' + item['id']
     build_voice(item, name)
     if item['story'].get('look') == 'motion':
+        fetch_photos(item, name)
         build_motion_scenes(item, name)
     else:
         build_scenes(item, name)
