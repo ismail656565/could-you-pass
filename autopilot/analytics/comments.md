@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-03 13:34
+# Zuschauer-Kommentare – Stand 2026-12-03 15:00
 
-Letzte 21 Tage, ohne unsere eigenen. 114 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 115 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -177,8 +177,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-22 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @thecomedycoolofficial · id `Ugwj_PPtl82jX3Fb8ix4AaABAg`  
   „4/4 Team Got Correct For Everyone“
 
-## SONSTIGES (47)
+## SONSTIGES (48)
 
+- 2026-12-03 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @Cantonball_easalarmchannel **[OFFEN]** · id `Ugwjjj4YB3fawn7Kgfp4AaABAg`  
+  „Son“
 - 2026-12-03 · Missing Symbol Flag Quiz #6: Spot the Real Brazil  · @CasielynYoriApolonio · id `UgzfqgMqKz3uqTm3TlR4AaABAg`  
   „4“
 - 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwUIpaNyOtB_migoGx4AaABAg`  
