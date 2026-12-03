@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-03 11:26
+# Zuschauer-Kommentare – Stand 2026-12-03 13:10
 
-Letzte 21 Tage, ohne unsere eigenen. 114 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 114 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -179,7 +179,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (47)
 
-- 2026-12-03 · Missing Symbol Flag Quiz #6: Spot the Real Brazil  · @CasielynYoriApolonio **[OFFEN]** · id `UgzfqgMqKz3uqTm3TlR4AaABAg`  
+- 2026-12-03 · Missing Symbol Flag Quiz #6: Spot the Real Brazil  · @CasielynYoriApolonio · id `UgzfqgMqKz3uqTm3TlR4AaABAg`  
   „4“
 - 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwUIpaNyOtB_migoGx4AaABAg`  
   „“

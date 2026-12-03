@@ -6,6 +6,11 @@
 | 2026-12-03 | [Only 1% Can Make These Impossible Choices! 🤔Would You Rather? 🤔 The Ul](wjRKNqRYIV8.md) | Quiz Dolphy | 51,404 | 43.9 |
 | 2026-12-03 | [These 12 Puzzles Will Expose Your Weakness](mYr_WYNMJKo.md) | Quiz Guy | 41,249 | 35.4 |
 | 2026-12-03 | [​🧠🔥 ARE YOU A GENIUS? Prove It By Scoring 5 Out Of 25 On This Extreme ](X8SHqo1hCTI.md) | QuizNova | 22,701 | 35.1 |
+| 2026-12-03 | [English Quizz IQ test time #quiz #learnanewwordtoday](yq8BuOAJjSY.md) | Math Quiz  | 153,677 | 37.2 |
+| 2026-12-03 | [12 Puzzles That Expose How Easily You Get Tricked!](hYXzSBtFRc0.md) | Quiz Guy | 37,988 | 32.6 |
+| 2026-12-03 | [correct missing latter #quiz #learnanewwordtoday](TifeCDv-RVM.md) | Math Quiz  | 129,176 | 31.2 |
+| 2026-12-03 | [English QuizZ iq test time #quiz #learnanewwordtoday](1c-uhNYhOwk.md) | Math Quiz  | 123,614 | 29.9 |
+| 2026-12-03 | [Smarty pants #smart #korean #testandlearn #school #generalknowledge #l](poiTlJse5Dk.md) | Your.bummy.quizzes | 1,058,471 | 25.7 |
 | 2026-12-02 | [(Besitzer-Link)](CtHrEN4RWCI.md) | – | 0 | 0 |
 | 2026-12-02 | [(Besitzer-Link)](79dG_2uOmeQ.md) | – | 0 | 0 |
 | 2026-12-02 | [(Besitzer-Link)](pyraKKAcF7o.md) | – | 0 | 0 |
