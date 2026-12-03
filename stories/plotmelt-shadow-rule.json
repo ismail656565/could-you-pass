@@ -1,0 +1,547 @@
+{
+ "id": "plotmelt-shadow-rule",
+ "title": "In My Town, Every Shadow Has a Color. Mine Just Turned Grey.",
+ "voice": "am_puck",
+ "speed": 1.0,
+ "tail": 1.6,
+ "beats": [
+  {
+   "scene": "street",
+   "text": "In my town, every shadow has a color.",
+   "start": 0.25,
+   "end": 2.16
+  },
+  {
+   "scene": "family",
+   "text": "Mine is yellow. My mom's is blue. Even my dog's is green.",
+   "start": 2.41,
+   "end": 5.739
+  },
+  {
+   "scene": "rule",
+   "text": "And there is only one rule.",
+   "pause": 0.4,
+   "start": 5.989,
+   "end": 7.203
+  },
+  {
+   "scene": "rule",
+   "text": "If you ever see a shadow with no color, you run.",
+   "start": 7.603,
+   "end": 9.861
+  },
+  {
+   "scene": "bedroom",
+   "text": "Last night, I woke up at three a.m.",
+   "start": 10.111,
+   "end": 11.931
+  },
+  {
+   "scene": "creep",
+   "text": "Something grey was sliding under my door.",
+   "start": 12.181,
+   "end": 14.091
+  },
+  {
+   "scene": "look",
+   "text": "I backed away. And then I looked down.",
+   "pause": 0.5,
+   "start": 14.341,
+   "end": 16.09
+  },
+  {
+   "scene": "look",
+   "text": "My shadow wasn't yellow anymore.",
+   "pause": 0.5,
+   "start": 16.59,
+   "end": 18.173
+  },
+  {
+   "scene": "door",
+   "text": "Downstairs, the front door clicked open.",
+   "start": 18.673,
+   "end": 20.537
+  },
+  {
+   "scene": "walkaway",
+   "text": "And out on the street, my yellow shadow was walking away. Without me.",
+   "start": 20.787,
+   "end": 24.309
+  },
+  {
+   "scene": "end",
+   "text": "Should I follow it? Comment yellow for part two.",
+   "start": 24.559,
+   "end": 27.021
+  }
+ ],
+ "captions": [
+  {
+   "word": "In",
+   "start": 0.25,
+   "end": 0.429
+  },
+  {
+   "word": "my",
+   "start": 0.429,
+   "end": 0.609
+  },
+  {
+   "word": "town,",
+   "start": 0.609,
+   "end": 0.956
+  },
+  {
+   "word": "every",
+   "start": 0.956,
+   "end": 1.187
+  },
+  {
+   "word": "shadow",
+   "start": 1.187,
+   "end": 1.436
+  },
+  {
+   "word": "has",
+   "start": 1.436,
+   "end": 1.633
+  },
+  {
+   "word": "a",
+   "start": 1.633,
+   "end": 1.795
+  },
+  {
+   "word": "color.",
+   "start": 1.795,
+   "end": 2.16
+  },
+  {
+   "word": "Mine",
+   "start": 2.41,
+   "end": 2.657
+  },
+  {
+   "word": "is",
+   "start": 2.657,
+   "end": 2.864
+  },
+  {
+   "word": "yellow.",
+   "start": 2.864,
+   "end": 3.305
+  },
+  {
+   "word": "My",
+   "start": 3.305,
+   "end": 3.513
+  },
+  {
+   "word": "mom's",
+   "start": 3.513,
+   "end": 3.78
+  },
+  {
+   "word": "is",
+   "start": 3.78,
+   "end": 3.987
+  },
+  {
+   "word": "blue.",
+   "start": 3.987,
+   "end": 4.388
+  },
+  {
+   "word": "Even",
+   "start": 4.388,
+   "end": 4.636
+  },
+  {
+   "word": "my",
+   "start": 4.636,
+   "end": 4.843
+  },
+  {
+   "word": "dog's",
+   "start": 4.843,
+   "end": 5.11
+  },
+  {
+   "word": "is",
+   "start": 5.11,
+   "end": 5.317
+  },
+  {
+   "word": "green.",
+   "start": 5.317,
+   "end": 5.738
+  },
+  {
+   "word": "And",
+   "start": 5.989,
+   "end": 6.163
+  },
+  {
+   "word": "there",
+   "start": 6.163,
+   "end": 6.369
+  },
+  {
+   "word": "is",
+   "start": 6.369,
+   "end": 6.529
+  },
+  {
+   "word": "only",
+   "start": 6.529,
+   "end": 6.719
+  },
+  {
+   "word": "one",
+   "start": 6.719,
+   "end": 6.894
+  },
+  {
+   "word": "rule.",
+   "start": 6.894,
+   "end": 7.203
+  },
+  {
+   "word": "If",
+   "start": 7.603,
+   "end": 7.766
+  },
+  {
+   "word": "you",
+   "start": 7.766,
+   "end": 7.945
+  },
+  {
+   "word": "ever",
+   "start": 7.945,
+   "end": 8.14
+  },
+  {
+   "word": "see",
+   "start": 8.14,
+   "end": 8.319
+  },
+  {
+   "word": "a",
+   "start": 8.319,
+   "end": 8.466
+  },
+  {
+   "word": "shadow",
+   "start": 8.466,
+   "end": 8.693
+  },
+  {
+   "word": "with",
+   "start": 8.693,
+   "end": 8.887
+  },
+  {
+   "word": "no",
+   "start": 8.887,
+   "end": 9.051
+  },
+  {
+   "word": "color,",
+   "start": 9.051,
+   "end": 9.382
+  },
+  {
+   "word": "you",
+   "start": 9.382,
+   "end": 9.561
+  },
+  {
+   "word": "run.",
+   "start": 9.561,
+   "end": 9.861
+  },
+  {
+   "word": "Last",
+   "start": 10.111,
+   "end": 10.319
+  },
+  {
+   "word": "night,",
+   "start": 10.319,
+   "end": 10.673
+  },
+  {
+   "word": "I",
+   "start": 10.673,
+   "end": 10.83
+  },
+  {
+   "word": "woke",
+   "start": 10.83,
+   "end": 11.038
+  },
+  {
+   "word": "up",
+   "start": 11.038,
+   "end": 11.212
+  },
+  {
+   "word": "at",
+   "start": 11.212,
+   "end": 11.386
+  },
+  {
+   "word": "three",
+   "start": 11.386,
+   "end": 11.611
+  },
+  {
+   "word": "a.m.",
+   "start": 11.611,
+   "end": 11.931
+  },
+  {
+   "word": "Something",
+   "start": 12.181,
+   "end": 12.512
+  },
+  {
+   "word": "grey",
+   "start": 12.512,
+   "end": 12.748
+  },
+  {
+   "word": "was",
+   "start": 12.748,
+   "end": 12.964
+  },
+  {
+   "word": "sliding",
+   "start": 12.964,
+   "end": 13.257
+  },
+  {
+   "word": "under",
+   "start": 13.257,
+   "end": 13.511
+  },
+  {
+   "word": "my",
+   "start": 13.511,
+   "end": 13.709
+  },
+  {
+   "word": "door.",
+   "start": 13.709,
+   "end": 14.091
+  },
+  {
+   "word": "I",
+   "start": 14.341,
+   "end": 14.488
+  },
+  {
+   "word": "backed",
+   "start": 14.488,
+   "end": 14.714
+  },
+  {
+   "word": "away.",
+   "start": 14.714,
+   "end": 15.029
+  },
+  {
+   "word": "And",
+   "start": 15.029,
+   "end": 15.207
+  },
+  {
+   "word": "then",
+   "start": 15.207,
+   "end": 15.402
+  },
+  {
+   "word": "I",
+   "start": 15.402,
+   "end": 15.549
+  },
+  {
+   "word": "looked",
+   "start": 15.549,
+   "end": 15.775
+  },
+  {
+   "word": "down.",
+   "start": 15.775,
+   "end": 16.09
+  },
+  {
+   "word": "My",
+   "start": 16.59,
+   "end": 16.804
+  },
+  {
+   "word": "shadow",
+   "start": 16.804,
+   "end": 17.101
+  },
+  {
+   "word": "wasn't",
+   "start": 17.101,
+   "end": 17.398
+  },
+  {
+   "word": "yellow",
+   "start": 17.398,
+   "end": 17.696
+  },
+  {
+   "word": "anymore.",
+   "start": 17.696,
+   "end": 18.173
+  },
+  {
+   "word": "Downstairs,",
+   "start": 18.673,
+   "end": 19.166
+  },
+  {
+   "word": "the",
+   "start": 19.166,
+   "end": 19.38
+  },
+  {
+   "word": "front",
+   "start": 19.38,
+   "end": 19.633
+  },
+  {
+   "word": "door",
+   "start": 19.633,
+   "end": 19.867
+  },
+  {
+   "word": "clicked",
+   "start": 19.867,
+   "end": 20.158
+  },
+  {
+   "word": "open.",
+   "start": 20.158,
+   "end": 20.537
+  },
+  {
+   "word": "And",
+   "start": 20.787,
+   "end": 21.002
+  },
+  {
+   "word": "out",
+   "start": 21.002,
+   "end": 21.218
+  },
+  {
+   "word": "on",
+   "start": 21.218,
+   "end": 21.414
+  },
+  {
+   "word": "the",
+   "start": 21.414,
+   "end": 21.629
+  },
+  {
+   "word": "street,",
+   "start": 21.629,
+   "end": 22.047
+  },
+  {
+   "word": "my",
+   "start": 22.047,
+   "end": 22.244
+  },
+  {
+   "word": "yellow",
+   "start": 22.244,
+   "end": 22.516
+  },
+  {
+   "word": "shadow",
+   "start": 22.516,
+   "end": 22.789
+  },
+  {
+   "word": "was",
+   "start": 22.789,
+   "end": 23.004
+  },
+  {
+   "word": "walking",
+   "start": 23.004,
+   "end": 23.295
+  },
+  {
+   "word": "away.",
+   "start": 23.295,
+   "end": 23.675
+  },
+  {
+   "word": "Without",
+   "start": 23.675,
+   "end": 23.967
+  },
+  {
+   "word": "me.",
+   "start": 23.967,
+   "end": 24.309
+  },
+  {
+   "word": "Should",
+   "start": 24.559,
+   "end": 24.834
+  },
+  {
+   "word": "I",
+   "start": 24.834,
+   "end": 25.013
+  },
+  {
+   "word": "follow",
+   "start": 25.013,
+   "end": 25.288
+  },
+  {
+   "word": "it?",
+   "start": 25.288,
+   "end": 25.633
+  },
+  {
+   "word": "Comment",
+   "start": 25.633,
+   "end": 25.927
+  },
+  {
+   "word": "yellow",
+   "start": 25.927,
+   "end": 26.202
+  },
+  {
+   "word": "for",
+   "start": 26.202,
+   "end": 26.42
+  },
+  {
+   "word": "part",
+   "start": 26.42,
+   "end": 26.656
+  },
+  {
+   "word": "two.",
+   "start": 26.656,
+   "end": 27.021
+  }
+ ],
+ "audio": "audio/plotmelt-shadow-rule.mp3",
+ "durationInSeconds": 28.87
+}

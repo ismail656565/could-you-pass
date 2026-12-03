@@ -1,0 +1,20 @@
+{
+ "id": "plotmelt-shadow-rule",
+ "title": "In My Town, Every Shadow Has a Color. Mine Just Turned Grey.",
+ "voice": "am_puck",
+ "speed": 1.0,
+ "tail": 1.6,
+ "beats": [
+  {"scene": "street", "text": "In my town, every shadow has a color."},
+  {"scene": "family", "text": "Mine is yellow. My mom's is blue. Even my dog's is green."},
+  {"scene": "rule", "text": "And there is only one rule.", "pause": 0.4},
+  {"scene": "rule", "text": "If you ever see a shadow with no color, you run."},
+  {"scene": "bedroom", "text": "Last night, I woke up at three a.m."},
+  {"scene": "creep", "text": "Something grey was sliding under my door."},
+  {"scene": "look", "text": "I backed away. And then I looked down.", "pause": 0.5},
+  {"scene": "look", "text": "My shadow wasn't yellow anymore.", "pause": 0.5},
+  {"scene": "door", "text": "Downstairs, the front door clicked open."},
+  {"scene": "walkaway", "text": "And out on the street, my yellow shadow was walking away. Without me."},
+  {"scene": "end", "text": "Should I follow it? Comment yellow for part two."}
+ ]
+}

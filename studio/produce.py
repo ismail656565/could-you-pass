@@ -37,7 +37,7 @@ def save_state(cid, st):
 def episodes(cid):
     d = STUDIO / 'channels' / cid / 'episodes'
     # episode.py = painted Short (engine/film.py); cinematic/script.json + meta.json = evidence-wall Short (cinematic.py)
-    return sorted(p for p in d.iterdir() if (p / 'episode.py').exists() or (p / 'cinematic' / 'script.json').exists())
+    return sorted(p for p in d.iterdir() if (p / 'episode.py').exists() or (p / 'cinematic' / 'script.json').exists() or (p / 'final.mp4').exists())
 
 
 def next_slots(c, st, n, now=None):
@@ -128,7 +128,14 @@ def main():
         try:
             work = Path(os.environ.get('STUDIO_WORK', '/tmp/studio')) / cid / ep.name
             mp4 = work / 'final.mp4'
-            if (ep / 'cinematic' / 'script.json').exists():
+            if (ep / 'final.mp4').exists() and (ep / 'meta.json').exists():
+                # fertig gerendertes Video (z. B. 3D-Komposition ShadowRule3D) – nur hochladen
+                from types import SimpleNamespace
+                meta = json.loads((ep / 'meta.json').read_text())
+                mp4 = ep / 'final.mp4'
+                film = SimpleNamespace(T=meta['duration'], L=[dict(t0=b['start'], t1=b['end']) for b in meta['beats']])
+                E = dict(title=meta['title'], description=meta.get('description', ''), tags=meta.get('tags', []), lines=[b['text'] for b in meta['beats']])
+            elif (ep / 'cinematic' / 'script.json').exists():
                 import cinematic
                 meta = json.loads((ep / 'meta.json').read_text())
                 film = cinematic.build(ep / 'cinematic', work, mp4, voice=meta.get('voice') or c.get('voice'), size='1080x1920', meta=meta)

@@ -21,6 +21,10 @@ on:
         description: 'nur rendern, nicht hochladen (true/false)'
         required: false
         default: 'false'
+      force:
+        description: 'auch wenn heute schon hochgeladen wurde (true/false)'
+        required: false
+        default: 'false'
       retro_thumbs:
         description: 'nur Thumbnails für schon hochgeladene lange Videos nachreichen (true/false)'
         required: false
@@ -94,6 +98,7 @@ jobs:
           ARGS=""
           [ -n "${{ github.event.inputs.shorts }}" ] && ARGS="$ARGS --shorts ${{ github.event.inputs.shorts }}"
           [ "${{ github.event.inputs.dry }}" = "true" ] && ARGS="$ARGS --dry"
+          [ "${{ github.event.inputs.force }}" = "true" ] && ARGS="$ARGS --force"
           python studio/produce.py ${{ matrix.channel }} $ARGS
 
       - name: Langes Video (falls eins in der Warteschlange ist)

@@ -23,6 +23,8 @@ import {FlagLadder, ladderDuration, type LadderStory} from './FlagLadder';
 import flagLadderDemo from '../stories/flag-ladder-demo.json';
 import {WhatIf3D, type WhatIfStory} from './WhatIf3D';
 import whatIfDemo from '../stories/whatif-earth-stops.json';
+import {ShadowRule3D, type RuleStory} from './ShadowRule3D';
+import shadowRule from '../stories/plotmelt-shadow-rule.json';
 
 export const FPS = 30;
 
@@ -37,6 +39,16 @@ export const RemotionRoot: React.FC = () => {
       fps={FPS}
       durationInFrames={Math.ceil((whatIfDemo as unknown as WhatIfStory).durationInSeconds * FPS)}
       defaultProps={whatIfDemo as unknown as WhatIfStory}
+      calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationInSeconds * FPS)})}
+    />
+    <Composition
+      id="ShadowRule3D"
+      component={ShadowRule3D}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={Math.ceil((shadowRule as unknown as RuleStory).durationInSeconds * FPS)}
+      defaultProps={shadowRule as unknown as RuleStory}
       calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationInSeconds * FPS)})}
     />
     <Composition

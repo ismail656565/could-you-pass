@@ -412,6 +412,12 @@ def fetch_photos(item, name):
 
 def make_video(item):
     name = 'wt-' + item['id']
+    if item.get('video'):  # fertig gerendertes Video (z. B. 3D-Komposition WhatIf3D, lokal gerendert)
+        mp4 = A.ROOT / item['video']
+        if not mp4.exists():
+            raise RuntimeError(f'Vorgerendertes Video fehlt: {mp4}')
+        log(f'Vorgerendertes Video: {item["video"]}')
+        return mp4
     build_voice(item, name)
     if item['story'].get('look') == 'motion':
         fetch_photos(item, name)
@@ -468,7 +474,8 @@ def produce():
         log('PAUSE: ' + (pause.read_text(encoding='utf-8').strip().splitlines() or ['Produktion angehalten'])[0])
         return
     items = sorted(QUEUE.glob('*.json'))
-    if uploaded_today() >= PER_DAY:
+    force = bool(items) and json.loads(items[0].read_text(encoding='utf-8')).get('force')  # einmalig zusätzlich (Besitzer-Wunsch)
+    if uploaded_today() >= PER_DAY and not force:
         log('Heute schon hochgeladen – nächstes morgen.')
         return
     if not items:
