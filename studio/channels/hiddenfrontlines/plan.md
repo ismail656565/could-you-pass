@@ -1,7 +1,7 @@
-# Plan 2026-12-02
-Data (median ~105, cold channel): Stigler "The German Ace Who Spared a Dying Enemy Bomber" (B, moral shock) 965 after 2 days = channel record (+388 since yesterday, still climbing); Panjandrum (A) 518, Habakkuk (A) 421, piper 167, rubber tanks 105, Wojtek 78, bats 61, pigeons 39. Smoky (01.12.) and paradummies (02.12.) too young.
-Verdict: format B moral-shock/absurd-mismatch confirmed (1 hit = 9× median); animal heroes stay stopped. Long 002-stigler stays the priority long.
-Competitors (02.12. scan): AAF 9oQiqdHX4yU (20.9×) pistols-vs-plane mismatch, thumb = real plane huge + painted words "MISS ME?!"; AVC 307B3AuXUNg (18.2×) threat quote as hook "He said: we're going to execute you" over a close face + yellow 1-line caption → our B hooks may open with a short THREAT/ORDER line (no real faces: painted back view). Forgotten Highlights holiday timing (12.2×) → Christmas truce 20–24 Dec.
+# Plan 2026-12-03
+Data (median ~105, cold channel): Stigler (B, moral shock) 975 (plateau, +10 in a day) = record; NEW Smoky "The 4-Pound Dog Who Saved Soldiers 3 Days of Digging" 665 after 1 day (2nd best start ever); Panjandrum (A) 518, Habakkuk (A) 421, piper 168, rubber tanks 105, Wojtek 78, bats 61, pigeons 39. Paradummies (02.12.) and Mincemeat (03.12.) still at 0 in the live count – too young.
+Verdict: B "absurd mismatch" confirmed twice (Stigler 975, Smoky 665). Smoky shows animals work ONLY when framed as tiny-vs-huge mismatch with a number ("4-pound dog … 3 days") – the old "animal soldier" stories (Wojtek, bats, pigeons) stay stopped.
+Competitors (03.12. scan): AAF 9oQiqdHX4yU (22.5×) pistols vs. plane – mismatch confirmed again; AVC 307B3AuXUNg (17.7×) threat-quote hook; AVC hCcdtM4Prps / Ktnl413gPxA = real veterans' faces/interviews (not reproducible, not adopted).
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always (painted episodes)
@@ -20,23 +20,24 @@ Competitors (02.12. scan): AAF 9oQiqdHX4yU (20.9×) pistols-vs-plane mismatch, t
 - Every fact verified with 2 sources; personal accounts as "he later said". No glorified violence.
 
 ## Queue
-009-smoky (live 01.12.), 010-paradummies (live 02.12.), 011-mincemeat (A, CINEMATIC – test E-CIN), 012-garbo (B).
+011-mincemeat (A, CINEMATIC – E-CIN), 012-garbo (B), 013-sword-captures (B mismatch, written).
 
-## Next 4 episodes
-1. 013-sword-captures – B ABSURD MISMATCH (competitor 9oQiqdHX4yU pattern, own story): "He Captured 42 Soldiers in WWII. With a Sword. #shorts". Hook: "In 1943, one British officer went out at night with a sword." L2: "He came back with 42 prisoners." Facts (2 sources, National Army Museum / IWM on Lt Col John "Mad Jack" Churchill, Molina/Salerno 1943; also carried bagpipes + longbow): use the sourced number exactly. No killing detail. Stamp "WITH A SWORD". (written: 013-sword-captures)
-2. 014-wrong-turn – PATH format (engine `sprites`, see film.py header): "The Wrong Turn That Started World War I. #shorts". Hook: "This car took one wrong turn." L2: "The driver stopped to reverse – right next to the one man with a gun." Sarajevo 28 June 1914 (2 sources). Sprite = open car from above on a painted city map; stamp "WRONG TURN". No likenesses.
-3. 015-onoda – B ABSURD (new 02.12., moral/absurd shock, own pick): "He Kept Fighting World War II for 29 Years. Nobody Told Him. #shorts". Hook: "The war ended in 1945. He didn't stop until 1974." L2: "He only surrendered when his old commander flew in to order it." Facts (2 sources, e.g. Britannica + Smithsonian/BBC): Hiroo Onoda, Lubang (Philippines), leaflets dismissed as tricks; mention that people on the island were killed during those years (one factual line, no glorifying). Painted jungle + rusting rifle + calendar pages flying (counter "YEAR {n}"), stamp "29 YEARS". No portrait.
-4. 016-christmas-truce – B SEASONAL (holiday-timing pattern) – publish 20–24 Dec (writer: put it in the queue so it lands in that window): "Enemies Stopped the War to Play Football. On Christmas. #shorts". Hook: "On Christmas Eve 1914, the shooting just… stopped." L2: "By morning, enemies were swapping cigarettes in no man's land." Facts (2 sources, IWM): unofficial, parts of the Western Front; football "reportedly". Stamp "TRUCE".
+## Next 3 episodes
+1. 014-wrong-turn – PATH format (engine `sprites`, see film.py header): "The Wrong Turn That Started World War I. #shorts". Hook: "This car took one wrong turn." L2: "The driver stopped to reverse – right next to the one man with a gun." Sarajevo 28 June 1914 (2 sources). Sprite = open car from above on a painted city map; stamp "WRONG TURN". No likenesses. Why: PATH experiment.
+2. 015-onoda – B ABSURD MISMATCH + THREAT/ORDER hook variant (one variable): "He Kept Fighting World War II for 29 Years. Nobody Told Him. #shorts". Hook (order quote): "“Never surrender.” He obeyed – for 29 years." L2: "He only stopped when his old commander flew in to order it." Facts (2 sources, Britannica + Smithsonian/BBC): Hiroo Onoda, Lubang, leaflets dismissed as tricks; one factual line that people on the island were killed in those years (no glorifying). Painted jungle + rusting rifle + calendar counter "YEAR {n}", stamp "29 YEARS". No portrait.
+3. 016-christmas-truce – B SEASONAL – must publish 20–24 Dec (writer: place it in the queue so it lands in that window; write it now and add the file episodes/016-christmas-truce/hold_until containing "2026-12-20" – produce.py (new 03.12.) skips it until 19.12., later episodes go out first): "Enemies Stopped the War to Play Football. On Christmas. #shorts". Hook: "On Christmas Eve 1914, the shooting just… stopped." L2: "By morning, enemies were swapping gifts in no man's land." Facts (2 sources, IWM): unofficial, parts of the Western Front; football "reportedly". Stamp "TRUCE".
+Next free slot after these: 017 = B mismatch with a small ANIMAL + number (Smoky pattern), writer picks a verified, non-weapon case (e.g. a messenger/rescue animal), title "The [Tiny Animal] Who [Huge Result]. #shorts".
 
 ## LONG (triggered by Stigler, now 965)
 - longs/002-stigler – CINEMATIC 16:9, 3–5 min (studio/cinematic.py): "The Enemy Pilot Who Let Them Live" (Charlie Brown's B-17 "Ye Olde Pub", 20 Dec 1943, Franz Stigler escorted it out; they met again in 1990 – verify 2 sources). meta.json "thumb": {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left", "shot": <bomber close-up index>}. Publish around 20 Dec (anniversary); if Stigler short passes 1,500 before 10 Dec → publish as soon as ready.
 
 ## Experiments
-- B moral-shock/mismatch: CONFIRMED (Stigler 965). Threat-quote hook variant: test in 015 or 016 (one variable).
-- E-CIN cinematic (011-mincemeat): verdict 7 days after publish (≥ 300 = keep).
+- B moral-shock/mismatch: CONFIRMED (Stigler 975, Smoky 665). Threat-quote hook variant: test in 015 (one variable).
+- Tiny-animal mismatch (Smoky): 665 day 1 → one more (017); ≥ median twice → back in rotation 1 in 5.
+- E-CIN cinematic (011-mincemeat): verdict 10.12. (≥ 300 = keep).
 - PATH format (014): verdict 7 days after publish.
-- Format A: absurd giant objects/deceptions only (Panjandrum 518, Habakkuk 421); paradummies verdict 05.12.
-- STOPPED: animal heroes (Wojtek 78, bats 61, pigeons 39).
+- Format A: absurd giant objects/deceptions only; paradummies verdict 05.12.
+- STOPPED: animal-soldier/weapon stories (Wojtek 78, bats 61, pigeons 39).
 
 ## Do not
 - No glorifying violence, no gore, no real-person portraits, no swastikas/banned symbols, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (Cub pistols, Air Force One Baghdad, P-47 point-blank, Ploesti, Carentan bayonet, etc.), no Simple History objects, no backstory before the twist.

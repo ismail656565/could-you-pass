@@ -103,6 +103,11 @@ def main():
     cid = a.channel
     c, st = cfg(cid), load_state(cid)
     eps = [e for e in episodes(cid) if e.name not in st['uploads']]
+    # optional episodes/<ep>/hold_until (YYYY-MM-DD): seasonal episode waits until 1 day before that date
+    soon = (dt.datetime.now(BERLIN) + dt.timedelta(days=1)).date().isoformat()
+    held = [e for e in eps if (e / 'hold_until').exists() and (e / 'hold_until').read_text().strip()[:10] > soon]
+    for e in held: print(f'  {e.name}: wartet bis {(e / "hold_until").read_text().strip()[:10]}')
+    eps = [e for e in eps if e not in held]
     if a.list:
         for k, u in st['uploads'].items(): print('  hochgeladen', k, u)
         for e in eps: print('  wartet     ', e.name)

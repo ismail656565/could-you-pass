@@ -1,7 +1,7 @@
-# Plan 2026-12-02
-Data (median ~1,110): Couch 1,358, Vacuum 1,267, Cat keys 1,239, Dog wall 1,221, Old photo 1,116, Pizza 723, Dragon "When…" 642, Parrot 230 (1 day, title ends on a mystery, not a discovery), Printer 131 (FLOP). Plumber/toaster (02.12.) and cat-fridge (03.12.) too young.
-Verdict: discovery-ending titles at 15:30 = 5 of 5 hits; the only 20:30 uploads (dragon, printer) are both below median → 2nd slot = experiment slot; parrot confirms "mystery/message endings" underperform.
-Competitors (02.12. scan): Zealot 6aqjmI9Mit8 / T8KdkcT_kqA / qHxpJFly2TU / NGUu7nw7OI8 (3.5–6.4×) – still only "When the game…" memes with a huge white title box on top, simple round characters, 1-word captions. Not adopted (our "When…" = 642); only their TOP TITLE BOX is borrowed as a visual idea: keep the first-frame card big and high, above the action.
+# Plan 2026-12-03
+Data (median ~1,110): Couch 1,359, Vacuum 1,267, Cat keys 1,239, Dog wall 1,222, Old photo 1,116, Pizza 723, Dragon "When…" 642, Parrot 308 (2 days), Printer 131 (FLOP). Plumber 88 (1 day), toaster/cat-fridge/old-diary/dog-digging too young (stats lag 1–2 days).
+Verdict: unchanged – discovery-ending titles at 15:30 = 5 of 5 hits; message/mystery endings (printer, parrot) stay stopped. New: owner uploaded RULE-HORROR #1 "In My Town, Every Shadow Has a Color…" (015-shadow-rule, EuwTsgLIsyE, public 04.12. 20:30, 3D blocky, rendered outside the studio engine) = the channel's "In This World…" rule test, so 015-word-limit is POSTPONED (one variable at a time).
+Competitors (03.12. scan): Zealot T8KdkcT_kqA / NGUu7nw7OI8 / osu8b3fRV-U / XNrc0oUi_Ho (3.3–5.4×) – thumbnails checked: white title box on the top third, simple round-faced characters, one huge 1-word caption mid-frame ("We"). Same "When you…" game memes as before → still not adopted (our "When…" = 642); keep only the big top title card idea.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
@@ -23,20 +23,19 @@ Competitors (02.12. scan): Zealot 6aqjmI9Mit8 / T8KdkcT_kqA / qHxpJFly2TU / NGUu
 - produce.py fills slots in queue order. 012 sits at 03.12. 15:30, so from now on ODD numbers (013, 015, 017 …) land at 20:30 and EVEN numbers at 15:30 (as long as 2 go out per day). Writers: exploits on even numbers, experiments on odd numbers.
 
 ## Queue
-009-cheap-plumber (live), 011-toaster-message (live), 012-cat-fridge (03.12. 15:30).
+012-cat-fridge (live 03.12.), 013-old-diary (03.12. 20:30), 014-dog-digging, 015-shadow-rule (owner upload, 04.12. 20:30, pre-rendered final.mp4). Next writer number = 016 (EVEN → 15:30).
 
-## Next 4 episodes (2/day)
-1. 013-old-diary – EXPLOIT uncanny discovery (03.12. 20:30 – a strong exploit deliberately tests the late slot): "She Found Her Own Handwriting in a 100-Year-Old Diary. #shorts". Hook: "The diary was a hundred years old. The handwriting was mine." L2: "Same loops. Same crossed sevens. Same spelling mistake." Twist: great-grandmother's diary; last page: "To the girl who writes like me: hello." First frame: diary page close-up + card "MY HANDWRITING?". (written: 013-old-diary)
-2. 014-dog-digging – EXPLOIT (15:30): "My Dog Digs in the Same Spot Every Night. Tonight I Dug Too. #shorts". Hook: "Every night, my dog digs in the exact same spot." L2: "Thirty nights. Same hole. He never buries anything." Twist: a tin box with the old owner's dog's collar and ball – and a note "Please play with the next one." Cosy, no bones/graves. First frame: dog nose-deep in the hole + card "SAME SPOT." (written: 014-dog-digging)
-3. 015-word-limit – EXPERIMENT (20:30) "In This World…" rule story (owner-supplied W6czr9IhAOk pattern, own premise): "In This World, You Only Get 1,000 Words. She Has 3 Left. #shorts". Hook: "In this world, everyone gets one thousand words. For life." L2: "She had three left." Counter cards ("WORDS LEFT: 3/2/1"), 40–55 s allowed.
-4. 016-attic-footsteps – EXPLOIT (15:30): "I Hear Footsteps in My Attic Every Night. So I Climbed Up. #shorts". Hook: "Every night at midnight, something walks across my attic." L2: "Twelve steps. Always twelve. Then it stops." Twist: an old wind-up toy soldier whose key a family of mice keeps turning to warm themselves by its little lamp. Cosy, no horror.
-(Stored: scared-of-dark role-reversal rant – only after the 015 verdict.)
+## Next 3 episodes
+1. 016-attic-footsteps – EXPLOIT (15:30): "I Hear Footsteps in My Attic Every Night. So I Climbed Up. #shorts". Hook: "Every night at midnight, something walks across my attic." L2: "Twelve steps. Always twelve. Then it stops." Twist: an old wind-up toy soldier whose key a family of mice keeps turning to warm themselves by its little lamp. Cosy, no horror. First frame: shocked face looking up at the ceiling hatch + card "12 STEPS." Why: exploit (household + repeated behaviour + discovery).
+2. 017-clock-stops – EXPLOIT on the late slot (20:30, keeps testing 20:30 with a strong format): "Grandpa's Clock Stops at 3:17 Every Night. So I Opened It. #shorts". Hook: "Every night, Grandpa's clock stops at exactly 3:17." L2: "New batteries. New spring. Still 3:17." Twist: behind the face a tiny folded paper, his handwriting: "3:17 – the minute your grandma said yes." + a tiny pressed flower jammed in the gear. Cosy, warm, no ghosts. First frame: clock face huge + card "3:17. AGAIN." Why: exploit; object + number + discovery.
+3. 018-sock-thief – EXPLOIT (15:30): "My Cat Steals One Sock Every Night. Today I Followed Her. #shorts". Hook: "Every night, one of my socks disappears." L2: "Forty-one socks. Always the left one." Twist: behind the washing machine, a sock nest with three kittens she has been keeping warm. First frame: cat with a sock in her mouth, close-up + card "41 SOCKS." Why: exploit; pets + repeated behaviour (cat keys 1,239).
+(Postponed: 015-word-limit "In This World…" → becomes 019+ only if shadow-rule ≥ 1,000 after 7 days; then "Rule Story #2" in the studio engine, painted, not 3D.)
 
 ## Experiments
+- Late slot 20:30: verdict 06.12. after 013 old-diary – if < 50 % of the same day's 15:30 short → shorts_per_day back to 1 (017 then moves to 15:30 next day).
+- Rule horror (015-shadow-rule, owner upload): verdict 11.12. – ≥ 1,000 → "Rule Story" series 1 in 4 (word-limit = #2).
 - Toaster retitle (message → "So I Looked."): verdict 09.12.
-- Late slot 20:30: verdict 06.12. after 013 old-diary (exploit at 20:30) – if < 50 % of the same day's 15:30 short → shorts_per_day back to 1.
-- "In This World…" (015): verdict 7 days after publish; ≥ 1,000 = series "#N".
-- STOPPED: message/riddle endings (printer 131, parrot 230), time-loop/riddle, "When…" memes.
+- STOPPED: message/riddle endings (printer 131, parrot 308), time-loop/riddle, "When…" memes.
 
 ## Do not
 - No horror/gore, no romance drama, no real brands/games/known characters, no copied Zealot gags (OP NPC helper, deity, comeback hero, princess wedding), no titles ending on reading/hearing a message or on a mystery without a discovery, no captions over painted text.

@@ -1,7 +1,7 @@
-# Plan 2026-12-02
-Data (median ~370): 6 Facts 1,415, Stare flag 1,396 (57.9 % stayed), Spin sphere 1,249, Stare #2 B&W photo 496 (recovered from 91 → stare series lives), Blind spot 496, Pulse rings 367 (1 day, at median), Ebbinghaus 87, v2 #001 Ames window 84, Tickle 33. Spin #2/#3 too young.
-Verdict: motion tests that the viewer DOES (spin, stare) are the only repeatable hits; knowledge/static = dead. Stare condition (≥ 500 by 03.12.) treated as met → 013 = Stare Test #3.
-Competitors (02.12. scan): Dramatic_science e5Kuif7KFeM / KP_1flZscMg / ksc28Vj9e94 / h70E13OSrnA (3.3–3.7×, 335–374k each) – the SAME question "Can you reverse the spin…" + LEVEL tag, wireframe on black, tiny serif top text; GoodBoyDaily (4–7×) = tweet-screenshot opinion bait, off-niche (not adopted); MindWarp 3D (3.3×, 3 near-identical "This Visual Trick Will Leave You Speechless!") = pure loop, no voice → confirms short silent loops.
+# Plan 2026-12-03
+Data (median ~370): 6 Facts 1,415, Stare flag 1,399 (57.9 % stayed), Spin sphere 1,249, Stare #2 B&W 505, Blind spot 496, Pulse rings 483 (2 days, above median), Ebbinghaus 87, Ames window 84, Tickle 34. Spin #2 72 and dots-fade #003 99 after 1 day; Spin #3 + spot-impossible (03.12.) 0 – too young.
+Verdict: STARE tests (fixate → your eyes change: flag 1,399, B&W 505, pulse rings 483) are now the most reliable type (3/3 ≥ median); Spin #2 starts weak – Spin verdict 05.12. stays. Plan shifts weight to Stare.
+Competitors (03.12. scan): Dramatic_science e5Kuif7KFeM (3.7×, 374k) "Can you reverse the spin…" + LEVEL tag still the only on-niche outlier; GoodBoyDaily (7×) opinion bait off-niche; MindWarp 3D silent loops. Nothing new to adopt.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – EXCEPT spin/stare/op-art plates (camera must stay still there)
@@ -22,18 +22,17 @@ Competitors (02.12. scan): Dramatic_science e5Kuif7KFeM / KP_1flZscMg / ksc28Vj9
 - Fact (illusion name + year) only in the description or the last line; verified.
 
 ## Queue
-009-spin-2 (live), 010-spin-3 (live), 011-spot-impossible (experiment, written).
+009-spin-2, 010-spin-3, 011-spot-impossible (live), 012-spin-4 (written).
 
 ## Next 3 episodes
-1. 012-spin-4 – EXPLOIT Spin Test #4: "Can You Make the Windmill Turn Backwards? Spin Test #4 🧠 #shorts". Own object: white 4-blade windmill silhouette seen exactly side-on (depth-ambiguous rotation), cyan rim, LEVEL 4. Short-loop format (13–15 s, tail=9). Why: Dramatic_science series pattern + own 1,249. (written: 012-spin-4)
-2. 013-stare-3 – EXPLOIT Stare Test #3: "Stare at This Lightbulb for 20 Seconds, Then Look at the Wall 💡 #shorts". Glowing yellow bulb huge on black, slow pulse from frame 0 (never static), countdown 20→0 top, then the screen goes white → dark afterimage bulb appears for the viewer; last line "Blink. It's gone. Now look again." Fact (negative afterimage, photoreceptor fatigue) only in the description.
-3. 014-spin-5 – EXPLOIT Spin Test #5: "Can You Flip This Ring of Dots? Spin Test #5 🧠 #shorts". 12 neon dots rotating on a tilted ellipse (front/back ambiguous, no size cue), LEVEL 5, same short-loop format.
-(If 011 spot-impossible ≥ median after 7 days → "Find It in 10 Seconds" becomes a second series, 1 in 4.)
+1. 013-stare-3 – EXPLOIT Stare Test #3: "Stare at This Lightbulb for 20 Seconds, Then Look at the Wall 💡 #shorts". Glowing yellow bulb huge on black, slow pulse from frame 0 (never static), countdown 20→0 top, then the screen goes white → the viewer sees a dark afterimage bulb; last line "Blink. It's gone. Now look again." Fact (negative afterimage, photoreceptor fatigue) only in the description. Why: exploit stare flag 1,399.
+2. 014-stare-4 – EXPLOIT Stare Test #4 (motion aftereffect, own design): "Stare at the Spiral for 20 Seconds. Then Look at Your Hand 🌀 #shorts". Neon cyan/white spiral rotating inward from frame 0 (no camera punch), countdown 20→0, then the spiral stops on black with "LOOK AT YOUR HAND" – the viewer's hand seems to swell/move. Fact (motion aftereffect / "waterfall illusion", described by Robert Addams 1834 – verify 2 sources) only in the description. Why: pulse rings 483 = same mechanism family.
+3. 015-spin-5 – Spin Test #5 ONLY if Spin #2 + #3 ≥ 700 combined on 05.12.: "Can You Flip This Ring of Dots? Spin Test #5 🧠 #shorts" (12 neon dots on a tilted ellipse, LEVEL 5, short-loop format). If the condition fails → 015 = Stare Test #5 instead: "Stare at the Red Dot for 20 Seconds. The Colours Will Swap 🔴 #shorts" (a cyan/red split square, afterimage colour swap, own design).
 
 ## Experiments
-- Spin Test: verdict 05.12.: if #2 + #3 ≥ 700 combined → every 2nd studio short is a Spin Test (now planned anyway: 2 of next 3).
-- Stare Test: #1 1,396, #2 496 → CONTINUES (#3 planned).
-- Pulse rings (008) 367 day 1 – verdict 08.12.; spot-impossible (011): verdict 7 days after publish; stop a type after 3 below the median.
+- Spin Test: verdict 05.12. – #2 + #3 ≥ 700 combined → keep 1 in 3; else stop after #4 (3 below median).
+- Stare Test: 3/3 ≥ median → PROVEN, main format (≥ 1 in 2).
+- Spot-impossible (011): verdict 10.12.; dots-fade #003: verdict 05.12.
 - STOPPED: "Why can't you…" knowledge titles, static comparisons, probability paradoxes, opinion topics.
 
 ## Do not
