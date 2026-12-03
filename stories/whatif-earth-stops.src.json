@@ -1,0 +1,18 @@
+{
+ "id": "whatif-earth-stops",
+ "title": "What if Earth stopped spinning for 5 seconds?",
+ "hookText": "EARTH STOPS FOR 5 SECONDS",
+ "beats": [
+  {"scene": "globe", "text": "What if Earth stopped spinning for five seconds?"},
+  {"scene": "speed", "text": "Right now, the ground at the equator moves at about one thousand six hundred seventy kilometers per hour."},
+  {"scene": "speed", "text": "You don't feel it, because everything moves with you."},
+  {"scene": "stop", "text": "Now the planet stops. You don't.", "pause": 0.15},
+  {"scene": "street", "text": "People, cars, oceans. Everything not bolted down keeps flying east."},
+  {"scene": "street", "text": "In five seconds, that's more than two kilometers."},
+  {"scene": "wind", "text": "The air keeps going too. Winds faster than the speed of sound."},
+  {"scene": "poles", "text": "Only near the poles, almost nothing happens. The ground there barely moves."},
+  {"scene": "restart", "text": "Five seconds later, Earth spins again. Too late."},
+  {"scene": "end", "text": "Which planet stops next? Follow for the next what if."}
+ ],
+ "sources": ["https://www.space.com/what-would-happen-if-earth-stopped-spinning", "https://www.livescience.com/what-if-earth-stopped-spinning.html"]
+}

@@ -21,12 +21,24 @@ import {FlashlightFlag, type FlashlightStory} from './FlashlightFlag';
 import flashlightDemo from '../stories/flashlight-test-1.json';
 import {FlagLadder, ladderDuration, type LadderStory} from './FlagLadder';
 import flagLadderDemo from '../stories/flag-ladder-demo.json';
+import {WhatIf3D, type WhatIfStory} from './WhatIf3D';
+import whatIfDemo from '../stories/whatif-earth-stops.json';
 
 export const FPS = 30;
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+    <Composition
+      id="WhatIf3D"
+      component={WhatIf3D}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={Math.ceil((whatIfDemo as unknown as WhatIfStory).durationInSeconds * FPS)}
+      defaultProps={whatIfDemo as unknown as WhatIfStory}
+      calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationInSeconds * FPS)})}
+    />
     <Composition
       id="WildlyTrue"
       component={WildlyTrue}
