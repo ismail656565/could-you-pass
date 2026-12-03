@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-03 10:10
+# Zuschauer-Kommentare – Stand 2026-12-03 11:26
 
-Letzte 21 Tage, ohne unsere eigenen. 113 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 114 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -56,7 +56,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (62)
 
-- 2026-12-03 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @Parham-p8r3z **[OFFEN]** · id `UgysEGxzszjQjQi_kKh4AaABAg`  
+- 2026-12-03 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @Parham-p8r3z · id `UgysEGxzszjQjQi_kKh4AaABAg`  
   „4/4 noice“
 - 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwDr0_Yq_taNEDbLgR4AaABAg`  
   „3/4 bro“
@@ -177,8 +177,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-22 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @thecomedycoolofficial · id `Ugwj_PPtl82jX3Fb8ix4AaABAg`  
   „4/4 Team Got Correct For Everyone“
 
-## SONSTIGES (46)
+## SONSTIGES (47)
 
+- 2026-12-03 · Missing Symbol Flag Quiz #6: Spot the Real Brazil  · @CasielynYoriApolonio **[OFFEN]** · id `UgzfqgMqKz3uqTm3TlR4AaABAg`  
+  „4“
 - 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwUIpaNyOtB_migoGx4AaABAg`  
   „“
 - 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @Beanstalk-key · id `UgwwMhhnDeNDMiIC6ft4AaABAg.AdqkSMJovqVAdvJBAuwhv0`  
