@@ -1,0 +1,686 @@
+{
+ "hookText": "BUTT BREATHERS.",
+ "music": "sfx/wt-pulse.wav",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fitzroy_River_turtle",
+  "https://www.livescience.com/can-turtles-breathe-through-butts/",
+  "https://scienceblog.cincinnatichildrens.org/new-approach-to-managing-respiratory-distress-mammals-can-breathe-through-their-intestines/",
+  "https://genent.cals.ncsu.edu/bug-bytes/aquatic-respiration/",
+  "https://www.britannica.com/science/respiratory-system/Basic-types-of-respiratory-structures",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11201251/"
+ ],
+ "beats": [
+  {
+   "text": "These five animals breathe through their butts.",
+   "visual": {
+    "type": "hero",
+    "emoji": "😳",
+    "label": "Butt breathers"
+   },
+   "start": 0.25,
+   "end": 2.73
+  },
+  {
+   "text": "Number five: baby dragonflies have gills inside their rear end.",
+   "visual": {
+    "type": "hero",
+    "emoji": "🪲",
+    "label": "#5 Dragonfly nymph"
+   },
+   "start": 2.73,
+   "end": 6.82
+  },
+  {
+   "text": "And they can blast the water out to jet away.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "💧",
+     "💨",
+     "🚀"
+    ],
+    "label": "Butt jet"
+   },
+   "start": 6.82,
+   "end": 9.29
+  },
+  {
+   "text": "Number four: sea cucumbers pump water into lung-like trees through their butt.",
+   "visual": {
+    "type": "hero",
+    "emoji": "🥒",
+    "label": "#4 Sea cucumber"
+   },
+   "start": 9.29,
+   "end": 13.74
+  },
+  {
+   "text": "Number three: the weather loach swallows air and breathes it with its gut.",
+   "visual": {
+    "type": "hero",
+    "emoji": "🐟",
+    "label": "#3 Weather loach"
+   },
+   "start": 13.74,
+   "end": 17.48
+  },
+  {
+   "text": "Number two: this Australian turtle can stay underwater for days, breathing through its butt.",
+   "visual": {
+    "type": "hero",
+    "emoji": "🐢",
+    "label": "#2 Fitzroy turtle"
+   },
+   "start": 17.48,
+   "end": 22.78
+  },
+  {
+   "text": "And number one: mammals.",
+   "impact": true,
+   "visual": {
+    "type": "text",
+    "text": "#1 MAMMALS",
+    "emoji": "🐷"
+   },
+   "start": 22.78,
+   "end": 24.47
+  },
+  {
+   "text": "In a twenty twenty-one lab study, mice and pigs took in oxygen through the rectum.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🐭",
+     "🐷",
+     "🫁"
+    ],
+    "label": "Lab study, 2021"
+   },
+   "start": 24.47,
+   "end": 29.49
+  },
+  {
+   "text": "So yes, five animals really breathe through their butts.",
+   "visual": {
+    "type": "hero",
+    "emoji": "😳",
+    "label": "Butt breathers"
+   },
+   "start": 29.49,
+   "end": 33.25
+  }
+ ],
+ "look": "motion",
+ "audio": "audio/wt-5-butt-breathers.mp3",
+ "captions": [
+  {
+   "word": "These",
+   "start": 0.25,
+   "end": 0.524
+  },
+  {
+   "word": "five",
+   "start": 0.548,
+   "end": 0.784
+  },
+  {
+   "word": "animals",
+   "start": 0.804,
+   "end": 1.157
+  },
+  {
+   "word": "breathe",
+   "start": 1.187,
+   "end": 1.54
+  },
+  {
+   "word": "through",
+   "start": 1.571,
+   "end": 1.924
+  },
+  {
+   "word": "their",
+   "start": 1.955,
+   "end": 2.229
+  },
+  {
+   "word": "butts.",
+   "start": 2.253,
+   "end": 2.527
+  },
+  {
+   "word": "Number",
+   "start": 2.731,
+   "end": 3.13
+  },
+  {
+   "word": "five:",
+   "start": 3.165,
+   "end": 3.465
+  },
+  {
+   "word": "baby",
+   "start": 3.491,
+   "end": 3.79
+  },
+  {
+   "word": "dragonflies",
+   "start": 3.816,
+   "end": 4.465
+  },
+  {
+   "word": "have",
+   "start": 4.521,
+   "end": 4.821
+  },
+  {
+   "word": "gills",
+   "start": 4.847,
+   "end": 5.196
+  },
+  {
+   "word": "inside",
+   "start": 5.227,
+   "end": 5.626
+  },
+  {
+   "word": "their",
+   "start": 5.661,
+   "end": 6.01
+  },
+  {
+   "word": "rear",
+   "start": 6.04,
+   "end": 6.34
+  },
+  {
+   "word": "end.",
+   "start": 6.366,
+   "end": 6.615
+  },
+  {
+   "word": "And",
+   "start": 6.817,
+   "end": 7.009
+  },
+  {
+   "word": "they",
+   "start": 7.026,
+   "end": 7.256
+  },
+  {
+   "word": "can",
+   "start": 7.276,
+   "end": 7.468
+  },
+  {
+   "word": "blast",
+   "start": 7.485,
+   "end": 7.754
+  },
+  {
+   "word": "the",
+   "start": 7.777,
+   "end": 7.969
+  },
+  {
+   "word": "water",
+   "start": 7.986,
+   "end": 8.254
+  },
+  {
+   "word": "out",
+   "start": 8.278,
+   "end": 8.47
+  },
+  {
+   "word": "to",
+   "start": 8.486,
+   "end": 8.64
+  },
+  {
+   "word": "jet",
+   "start": 8.653,
+   "end": 8.845
+  },
+  {
+   "word": "away.",
+   "start": 8.862,
+   "end": 9.092
+  },
+  {
+   "word": "Number",
+   "start": 9.292,
+   "end": 9.649
+  },
+  {
+   "word": "four:",
+   "start": 9.68,
+   "end": 9.948
+  },
+  {
+   "word": "sea",
+   "start": 9.971,
+   "end": 10.194
+  },
+  {
+   "word": "cucumbers",
+   "start": 10.213,
+   "end": 10.704
+  },
+  {
+   "word": "pump",
+   "start": 10.747,
+   "end": 11.014
+  },
+  {
+   "word": "water",
+   "start": 11.038,
+   "end": 11.35
+  },
+  {
+   "word": "into",
+   "start": 11.377,
+   "end": 11.644
+  },
+  {
+   "word": "lung-like",
+   "start": 11.668,
+   "end": 12.114
+  },
+  {
+   "word": "trees",
+   "start": 12.152,
+   "end": 12.465
+  },
+  {
+   "word": "through",
+   "start": 12.492,
+   "end": 12.893
+  },
+  {
+   "word": "their",
+   "start": 12.928,
+   "end": 13.24
+  },
+  {
+   "word": "butt.",
+   "start": 13.267,
+   "end": 13.535
+  },
+  {
+   "word": "Number",
+   "start": 13.738,
+   "end": 14.043
+  },
+  {
+   "word": "three:",
+   "start": 14.069,
+   "end": 14.336
+  },
+  {
+   "word": "the",
+   "start": 14.359,
+   "end": 14.549
+  },
+  {
+   "word": "weather",
+   "start": 14.566,
+   "end": 14.909
+  },
+  {
+   "word": "loach",
+   "start": 14.939,
+   "end": 15.205
+  },
+  {
+   "word": "swallows",
+   "start": 15.228,
+   "end": 15.609
+  },
+  {
+   "word": "air",
+   "start": 15.642,
+   "end": 15.833
+  },
+  {
+   "word": "and",
+   "start": 15.849,
+   "end": 16.04
+  },
+  {
+   "word": "breathes",
+   "start": 16.056,
+   "end": 16.437
+  },
+  {
+   "word": "it",
+   "start": 16.47,
+   "end": 16.622
+  },
+  {
+   "word": "with",
+   "start": 16.636,
+   "end": 16.864
+  },
+  {
+   "word": "its",
+   "start": 16.884,
+   "end": 17.074
+  },
+  {
+   "word": "gut.",
+   "start": 17.091,
+   "end": 17.281
+  },
+  {
+   "word": "Number",
+   "start": 17.478,
+   "end": 17.84
+  },
+  {
+   "word": "two:",
+   "start": 17.872,
+   "end": 18.098
+  },
+  {
+   "word": "this",
+   "start": 18.118,
+   "end": 18.389
+  },
+  {
+   "word": "Australian",
+   "start": 18.413,
+   "end": 18.956
+  },
+  {
+   "word": "turtle",
+   "start": 19.003,
+   "end": 19.365
+  },
+  {
+   "word": "can",
+   "start": 19.397,
+   "end": 19.623
+  },
+  {
+   "word": "stay",
+   "start": 19.643,
+   "end": 19.914
+  },
+  {
+   "word": "underwater",
+   "start": 19.938,
+   "end": 20.481
+  },
+  {
+   "word": "for",
+   "start": 20.529,
+   "end": 20.755
+  },
+  {
+   "word": "days,",
+   "start": 20.775,
+   "end": 21.046
+  },
+  {
+   "word": "breathing",
+   "start": 21.07,
+   "end": 21.568
+  },
+  {
+   "word": "through",
+   "start": 21.611,
+   "end": 22.018
+  },
+  {
+   "word": "its",
+   "start": 22.054,
+   "end": 22.28
+  },
+  {
+   "word": "butt.",
+   "start": 22.3,
+   "end": 22.571
+  },
+  {
+   "word": "And",
+   "start": 22.775,
+   "end": 23.033
+  },
+  {
+   "word": "number",
+   "start": 23.055,
+   "end": 23.468
+  },
+  {
+   "word": "one:",
+   "start": 23.504,
+   "end": 23.762
+  },
+  {
+   "word": "mammals.",
+   "start": 23.784,
+   "end": 24.249
+  },
+  {
+   "word": "In",
+   "start": 24.469,
+   "end": 24.657
+  },
+  {
+   "word": "a",
+   "start": 24.673,
+   "end": 24.814
+  },
+  {
+   "word": "twenty",
+   "start": 24.826,
+   "end": 25.201
+  },
+  {
+   "word": "twenty-one",
+   "start": 25.233,
+   "end": 25.749
+  },
+  {
+   "word": "lab",
+   "start": 25.794,
+   "end": 26.028
+  },
+  {
+   "word": "study,",
+   "start": 26.049,
+   "end": 26.377
+  },
+  {
+   "word": "mice",
+   "start": 26.405,
+   "end": 26.687
+  },
+  {
+   "word": "and",
+   "start": 26.711,
+   "end": 26.945
+  },
+  {
+   "word": "pigs",
+   "start": 26.966,
+   "end": 27.247
+  },
+  {
+   "word": "took",
+   "start": 27.271,
+   "end": 27.553
+  },
+  {
+   "word": "in",
+   "start": 27.577,
+   "end": 27.765
+  },
+  {
+   "word": "oxygen",
+   "start": 27.781,
+   "end": 28.156
+  },
+  {
+   "word": "through",
+   "start": 28.189,
+   "end": 28.61
+  },
+  {
+   "word": "the",
+   "start": 28.647,
+   "end": 28.882
+  },
+  {
+   "word": "rectum.",
+   "start": 28.902,
+   "end": 29.277
+  },
+  {
+   "word": "So",
+   "start": 29.49,
+   "end": 29.667
+  },
+  {
+   "word": "yes,",
+   "start": 29.682,
+   "end": 29.904
+  },
+  {
+   "word": "five",
+   "start": 29.923,
+   "end": 30.189
+  },
+  {
+   "word": "animals",
+   "start": 30.212,
+   "end": 30.611
+  },
+  {
+   "word": "really",
+   "start": 30.646,
+   "end": 31.001
+  },
+  {
+   "word": "breathe",
+   "start": 31.031,
+   "end": 31.43
+  },
+  {
+   "word": "through",
+   "start": 31.465,
+   "end": 31.864
+  },
+  {
+   "word": "their",
+   "start": 31.899,
+   "end": 32.209
+  },
+  {
+   "word": "butts.",
+   "start": 32.236,
+   "end": 32.546
+  }
+ ],
+ "durationInSeconds": 33.25,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.63,
+   "visual": {
+    "type": "hero",
+    "emoji": "😳",
+    "label": "Butt breathers"
+   }
+  },
+  {
+   "start": 2.63,
+   "end": 6.72,
+   "visual": {
+    "type": "hero",
+    "emoji": "🪲",
+    "label": "#5 Dragonfly nymph"
+   }
+  },
+  {
+   "start": 6.72,
+   "end": 9.19,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "💧",
+     "💨",
+     "🚀"
+    ],
+    "label": "Butt jet"
+   }
+  },
+  {
+   "start": 9.19,
+   "end": 13.64,
+   "visual": {
+    "type": "hero",
+    "emoji": "🥒",
+    "label": "#4 Sea cucumber"
+   }
+  },
+  {
+   "start": 13.64,
+   "end": 17.38,
+   "visual": {
+    "type": "hero",
+    "emoji": "🐟",
+    "label": "#3 Weather loach"
+   }
+  },
+  {
+   "start": 17.38,
+   "end": 22.68,
+   "visual": {
+    "type": "hero",
+    "emoji": "🐢",
+    "label": "#2 Fitzroy turtle"
+   }
+  },
+  {
+   "start": 22.68,
+   "end": 24.37,
+   "visual": {
+    "type": "text",
+    "text": "#1 MAMMALS",
+    "emoji": "🐷"
+   }
+  },
+  {
+   "start": 24.37,
+   "end": 29.39,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🐭",
+     "🐷",
+     "🫁"
+    ],
+    "label": "Lab study, 2021"
+   }
+  },
+  {
+   "start": 29.39,
+   "end": 33.25,
+   "visual": {
+    "type": "hero",
+    "emoji": "😳",
+    "label": "Butt breathers"
+   }
+  }
+ ],
+ "title": "5 Animals That Breathe Through Their Butts 😳 #shorts",
+ "script": "These five animals breathe through their butts. Number five: baby dragonflies have gills inside their rear end. And they can blast the water out to jet away. Number four: sea cucumbers pump water into lung-like trees through their butt. Number three: the weather loach swallows air and breathes it with its gut. Number two: this Australian turtle can stay underwater for days, breathing through its butt. And number one: mammals. In a twenty twenty-one lab study, mice and pigs took in oxygen through the rectum. So yes, five animals really breathe through their butts.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.11
+}
