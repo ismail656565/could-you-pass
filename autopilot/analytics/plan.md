@@ -64,7 +64,11 @@ Feste Regeln aller Flaggen-Shorts: flagduel-Renderer (Serien-Hintergrund automat
 9. **Hidden Country #1** (E34) – Länder in Ländern.
 10. **2026 Year-in-Review Flaggen-Long** (ab 20.12.).
 
-## Besitzer-Ideen 03.12. 19:00 (YouTube-Studio „Brainstorm“) – Bewertung Manager
+## LONG-OFFENSIVE ab 03.12. (Besitzer: Anforderung schneller über Longs) – Details learnings.md STRATEGIE 03.12. 19:30
+- 3 Longs/Woche Mo/Mi/Sa 14:00, 15–25 Min., nur Flaggen-Spiegel-Formate, Kapitel, Titel beginnt mit „Flag Quiz“.
+- Nächste Longs: **Sa 5.12.** Flag Test 40 (liegt) · **Mo 7.12.** „Flag Quiz HARD: 100 Flags From Easy to Impossible – Can You Get 70?“ (Flag-Blitz-Renderer, 4 s/Flagge, ≈ 15 Min.) · **Mi 9.12.** „Missing Symbol Flag Quiz: 50 Rounds – Can You Pass?“ (statt 10.12.) · **Sa 12.12.** „Real or Fake Flag Quiz: 50 Rounds“.
+- Shorts verlinken das jeweils neueste Long; Besitzer setzt „Related video“ in Studio (Erinnerung in der Tagesmeldung).
+ 19:00 (YouTube-Studio „Brainstorm“) – Bewertung Manager
 - **Zoomed-In Flag Quiz „Can You Guess From 5 %?“ → GUT, einplanen.** Beleg: vidIQ „Hidden Flag“ 12×, „Flagments“ 7,7× (02.12.); Kommentare wollen schwerer; neuer Look für die YPP-Abwechslung. Umsetzung: Ausschnitt 5 % → 15 % → 40 % → ganze Flagge (Zoom-out pro Runde, 5 Runden, Name einblenden), am besten als Modus im FlashlightFlag-Renderer (`story.reveal = "zoom"`). Erst nach Flashlight-#1-Verdict (4.12. + 3 T = **7.12.**): ist Flashlight ≥ 1.500 → Zoom als 2. Variante; sonst Zoom statt Flashlight. Erste Folge frühestens **11.12. 16:00** (Labor-Slot). Titel: „Zoomed-In Flag Quiz #1: Can You Guess From 5%? 🔍 #shorts“ (5 % = echter Ausschnitt, keine erfundene Statistik).
 - **Asian Flags Only – Real or Fake → GUT, einplanen** als **RoF #13 „Asia Edition (from your comments)“ am 13.12. 21:00** (Mongolia ist ab 13.12. wieder frei). Länder: China · Japan · South Korea · Mongolia · Bhutan oder Sri Lanka (je nach Sperre, MS #3 Bhutan hatte 95,8 % Ø angesehen). Fakes vor Anlage rendern und prüfen. Im Titel/Kommentar „from your comments“ nennen (YPP-Regel 2: eigene Leistung, Zuschauer wählen Länder). Keine Taiwan-Flagge.
 - Spiegel-Long-Idee aus demselben Brainstorm (Missing Symbol + 3-Sekunden-Tempo) = schon geplant (10.12. MS-Long mit Vorbehalt E38).
