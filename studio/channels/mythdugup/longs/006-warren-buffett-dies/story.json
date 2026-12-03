@@ -1,0 +1,1748 @@
+{
+ "title": "Warren Buffett Dies at 96",
+ "mood": "mystery",
+ "cast": {
+  "buffett": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "tie": "#7A1F1F",
+   "hair": "short",
+   "hair_col": "#E8E8E8",
+   "glasses": true
+  },
+  "abel": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#3B4660",
+   "tie": "#3E7CB1",
+   "hair": "short",
+   "hair_col": "#9A9AA2",
+   "glasses": true
+  },
+  "howard": {
+   "skin": "fair",
+   "outfit": "sweater",
+   "color": "#4A5D3A",
+   "hair": "short",
+   "hair_col": "#B8B8B8"
+  },
+  "munger": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1C1B22",
+   "tie": "#1C1B22",
+   "hair": "slick",
+   "hair_col": "#E8E8E8",
+   "glasses": true
+  },
+  "investor": {
+   "skin": "brown",
+   "outfit": "hoodie",
+   "color": "#3E7CB1",
+   "hair": "curly",
+   "hair_col": "#1C1B22"
+  },
+  "analyst": {
+   "skin": "olive",
+   "outfit": "dress",
+   "color": "#7A1F4E",
+   "hair": "long",
+   "hair_col": "#3B2A1E",
+   "glasses": true
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "buffett",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "1930 TO 2026",
+     "at": "died",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    1,
+    2
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "AGE 96",
+     "at": 0.04,
+     "top": "AGE",
+     "text": "96"
+    },
+    {
+     "name": "heart",
+     "label": "PEACEFULLY",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    3
+   ],
+   "who": "buffett",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "TEXTILE MILL",
+     "at": "textile",
+     "color": "cream"
+    }
+   ],
+   "lower_third": {
+    "name": "WARREN BUFFETT",
+    "sub": "1930 TO 2026",
+    "at": "started"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    4
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "$1.2 TRILLION",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "BERKSHIRE",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    5
+   ],
+   "value": {
+    "from": 0,
+    "to": 150,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION"
+   },
+   "caption": "HIS PERSONAL FORTUNE",
+   "icon": "shopping"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "NOT FAMILY?",
+     "at": "family",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    7,
+    8
+   ],
+   "icons": [
+    {
+     "name": "gift",
+     "label": "WHO GETS IT?",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "WHO RUNS IT?",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    9
+   ],
+   "time": "night",
+   "tag": "$300B+ IN CASH"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    10,
+    12
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "PROVEN",
+     "at": "proven",
+     "color": "lime"
+    },
+    {
+     "text": "DEBATED",
+     "at": "debated",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Boy from Omaha",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "map",
+   "s": [
+    13,
+    14
+   ],
+   "places": [
+    {
+     "name": "OMAHA"
+    },
+    {
+     "name": "NEBRASKA"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "icon",
+   "s": [
+    15,
+    16
+   ],
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "GUM AND SODA",
+     "at": 0.04
+    },
+    {
+     "name": "book",
+     "label": "FIRST STOCK: 11",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    17
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "GRADUATED",
+     "at": 0.04,
+     "top": "YEAR",
+     "text": "1950"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    18,
+    19
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "HARVARD",
+     "text": "APPLICATION REJECTED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "REJECTED",
+    "at": "rejection",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    20
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "munger",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "COLUMBIA",
+     "at": "columbia",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    21,
+    22
+   ],
+   "who": "buffett",
+   "set": "office",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "BUY CHEAP",
+     "at": "worth",
+     "color": "lime"
+    },
+    {
+     "text": "WAIT",
+     "at": "wait",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    23
+   ],
+   "value": {
+    "from": 0,
+    "to": 105000,
+    "at": 0.06,
+    "prefix": "$"
+   },
+   "caption": "FROM FAMILY AND FRIENDS",
+   "icon": "gift"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    24,
+    25
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "buffett",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "AGE 25",
+     "at": "twenty-five",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    26,
+    27
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "A MISTAKE?",
+     "at": "mistake",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Mistake That Made History",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    28
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "FIRST SHARES",
+     "at": 0.04,
+     "top": "YEAR",
+     "text": "1962"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    29
+   ],
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "$7.60 A SHARE",
+     "at": 0.04
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    30
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "TEXTILE MILL",
+     "text": "BERKSHIRE HATHAWAY",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "BERKSHIRE",
+    "at": "berkshire",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    31,
+    32
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "IN CONTROL",
+     "at": 0.04,
+     "top": "YEAR",
+     "text": "1965"
+    },
+    {
+     "name": "warning",
+     "label": "STILL LOSING",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    33,
+    34
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "buffett",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "A VEHICLE",
+     "at": "vehicle",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    35,
+    36
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "INSURANCE",
+     "at": 0.04
+    },
+    {
+     "name": "hourglass",
+     "label": "THE FLOAT",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    37
+   ],
+   "icons": [
+    {
+     "name": "gift",
+     "label": "CANDY",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "FURNITURE",
+     "at": 0.29
+    },
+    {
+     "name": "target",
+     "label": "RAILROADS",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    38,
+    39
+   ],
+   "left": {
+    "who": "buffett",
+    "title": "BUFFETT",
+    "emotion": "happy",
+    "at": 0.05
+   },
+   "right": {
+    "who": "munger",
+    "title": "MUNGER",
+    "emotion": "smug",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "PARTNERS",
+    "at": "partner",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    40
+   ],
+   "who": "munger",
+   "set": "office",
+   "time": "night",
+   "emotion": "sad",
+   "pose": "idle",
+   "labels": [
+    {
+     "text": "1924 TO 2023",
+     "at": "died",
+     "color": "cream"
+    }
+   ],
+   "lower_third": {
+    "name": "CHARLIE MUNGER",
+    "sub": "VICE CHAIRMAN",
+    "at": "munger"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    41,
+    43
+   ],
+   "left": {
+    "who": "buffett",
+    "title": "BERKSHIRE: 20%",
+    "emotion": "happy",
+    "at": 0.05
+   },
+   "right": {
+    "who": "analyst",
+    "title": "S&P 500: 10%",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "LEGEND",
+    "at": "legend",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    44,
+    45
+   ],
+   "who": "analyst",
+   "set": "office",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "COMPOUNDING",
+     "at": "compounded",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    46
+   ],
+   "value": {
+    "from": 0,
+    "to": 1,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " TRILLION"
+   },
+   "caption": "FIRST NON-TECH GIANT",
+   "icon": "trophy"
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    47,
+    48
+   ],
+   "count": 10,
+   "emotion": "worried",
+   "at": 0.05
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    49,
+    50
+   ],
+   "who": "buffett",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "BE GREEDY",
+     "at": "greedy",
+     "color": "lime"
+    },
+    {
+     "text": "BE FEARFUL",
+     "at": "fearful",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    51,
+    52
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "MISTAKES",
+     "text": "TEXTILES · AIRLINES",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NOT PERFECT",
+    "at": "perfect",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    53
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "SHAREHOLDER LETTER",
+     "text": "WRITTEN IN PLAIN ENGLISH",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PLAIN ENGLISH",
+    "at": "plain",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    54,
+    55
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "buffett",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "wave"
+    }
+   ],
+   "labels": [
+    {
+     "text": "LETTING GO",
+     "at": "letting",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Long Goodbye",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    56
+   ],
+   "count": 10,
+   "emotion": "shocked",
+   "at": 0.05
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    57
+   ],
+   "who": "buffett",
+   "set": "office",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "STEPPING DOWN",
+     "at": "step",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    58
+   ],
+   "who": "abel",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "SUCCESSOR",
+     "at": "successor",
+     "color": "lime"
+    }
+   ],
+   "lower_third": {
+    "name": "GREG ABEL",
+    "sub": "NEW CEO",
+    "at": "abel"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    59
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "ABEL TAKES OVER",
+     "at": 0.04,
+     "top": "JAN",
+     "text": "1"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    60,
+    61
+   ],
+   "time": "day",
+   "tag": "BERKSHIRE FALLS"
+  },
+  {
+   "kind": "table",
+   "s": [
+    62,
+    63
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "THANKSGIVING LETTER",
+     "text": "GOING QUIET",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "GOING QUIET",
+    "at": "quiet",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    64
+   ],
+   "who": "buffett",
+   "set": "home",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "LIVE IT",
+     "at": "deserve",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    65,
+    66
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "CHAIRMAN EXIT",
+     "at": 0.04,
+     "top": "SEP",
+     "text": "18"
+    },
+    {
+     "name": "clock",
+     "label": "SINCE 1970",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    67
+   ],
+   "who": "howard",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "NEW CHAIRMAN",
+     "at": "chairman",
+     "color": "lime"
+    }
+   ],
+   "lower_third": {
+    "name": "HOWARD BUFFETT",
+    "sub": "CHAIRMAN",
+    "at": "howard"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    68
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "buffett",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "EMERITUS",
+     "at": "emeritus",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    69,
+    70
+   ],
+   "left": {
+    "who": "abel",
+    "title": "GREG: COMPANY",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "howard",
+    "title": "HOWARD: CULTURE",
+    "emotion": "confident",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "THE SPLIT",
+    "at": "split",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    71,
+    72
+   ],
+   "who": "investor",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "PREPARATION",
+     "at": "preparation",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    73
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "BERKSHIRE",
+     "text": "NO HEALTH ISSUES DISCLOSED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NONE",
+    "at": "health",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    74
+   ],
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 520,
+     "emotion": "sad",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "10 WEEKS",
+     "at": "weeks",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The $150 Billion Question",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    75,
+    76
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "99% AWAY",
+     "at": "ninety-nine",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    77
+   ],
+   "value": {
+    "from": 0,
+    "to": 66,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION"
+   },
+   "caption": "GIVEN AWAY SINCE 2006",
+   "icon": "gift"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    78,
+    79
+   ],
+   "icons": [
+    {
+     "name": "heart",
+     "label": "GATES FOUNDATION",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "4 FAMILY FUNDS",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    80,
+    81
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "BUFFETT LETTER · 2024",
+     "text": "GATES GIFTS END AT DEATH",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "CHANGED",
+    "at": "changed",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    82
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "howard",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "3 CHILDREN",
+     "at": "children",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    83,
+    84
+   ],
+   "value": {
+    "from": 0,
+    "to": 182000,
+    "at": 0.06
+   },
+   "caption": "CLASS A SHARES (ABOUT)",
+   "icon": "lock"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    85
+   ],
+   "value": {
+    "from": 0,
+    "to": 157,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION"
+   },
+   "caption": "VALUE AT TUESDAY'S CLOSE",
+   "icon": "trophy"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    86,
+    87
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "SUSIE",
+     "at": 0.04,
+     "top": "AGE",
+     "text": "71"
+    },
+    {
+     "name": "calendar",
+     "label": "HOWARD",
+     "at": 0.29,
+     "top": "AGE",
+     "text": "69"
+    },
+    {
+     "name": "calendar",
+     "label": "PETER",
+     "at": 0.54,
+     "top": "AGE",
+     "text": "66"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    88
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "BACKUPS",
+     "at": "backup",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    89,
+    90
+   ],
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "ABOUT 10 YEARS",
+     "at": 0.04
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    91,
+    92
+   ],
+   "left": {
+    "who": "analyst",
+    "title": "BLOOMBERG: 2034",
+    "emotion": "thinking",
+    "at": 0.05
+   },
+   "right": {
+    "who": "investor",
+    "title": "OTHERS: 2035",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "DEADLINE?",
+    "at": "thirty-four",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    93,
+    94
+   ],
+   "who": "investor",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WHY NOT KIDS?",
+     "at": "kids",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    95
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "buffett",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NOT NOTHING",
+     "at": "nothing",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    96,
+    97
+   ],
+   "who": "howard",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "WHICH CAUSES?",
+     "at": "causes",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Berkshire Without Buffett",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    98,
+    99
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "abel",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "BUSINESS AS USUAL",
+     "at": "paper",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    100
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "ABEL IN CHARGE",
+     "at": 0.04,
+     "top": "MONTHS",
+     "text": "11"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    101,
+    102
+   ],
+   "who": "abel",
+   "set": "office",
+   "time": "night",
+   "emotion": "sad",
+   "pose": "idle",
+   "labels": [
+    {
+     "text": "27 YEARS",
+     "at": "twenty-seven",
+     "color": "lime"
+    },
+    {
+     "text": "DILLY BAR",
+     "at": "dilly",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    103,
+    105
+   ],
+   "who": "abel",
+   "set": "office",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "TEACHER",
+     "at": "teacher",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    106,
+    107
+   ],
+   "who": "investor",
+   "set": "office",
+   "time": "day",
+   "emotion": "sad",
+   "pose": "idle",
+   "labels": [
+    {
+     "text": "TRIBUTE",
+     "at": "tributes",
+     "color": "lime"
+    }
+   ],
+   "lower_third": {
+    "name": "MICHAEL BURRY",
+    "sub": "INVESTOR",
+    "at": "burry"
+   }
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    108,
+    109
+   ],
+   "time": "night",
+   "tag": "CALM MARKETS"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    110
+   ],
+   "who": "ava",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE REAL QUESTION",
+     "at": "question",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    111
+   ],
+   "value": {
+    "from": 0,
+    "to": 380,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION"
+   },
+   "caption": "CASH PILE, END OF 2025",
+   "icon": "lock"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    112,
+    113
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "analyst",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NO GOOD DEALS",
+     "at": "deals",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    114,
+    115
+   ],
+   "who": "abel",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "EXECUTION RISK",
+     "at": "risk",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    116
+   ],
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "BUY",
+     "at": 0.04
+    },
+    {
+     "name": "gift",
+     "label": "DIVIDEND",
+     "at": 0.29
+    },
+    {
+     "name": "hourglass",
+     "label": "WAIT",
+     "at": 0.54
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    117,
+    119
+   ],
+   "count": 10,
+   "emotion": "worried",
+   "at": 0.05
+  },
+  {
+   "kind": "wide",
+   "s": [
+    120,
+    121
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "howard",
+     "x": 960,
+     "emotion": "sad",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "FIRST WITHOUT HIM",
+     "at": "without",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER SIX"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    122
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 520,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "FACTS",
+     "at": "know",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    123
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "PROVEN",
+     "text": "DIED DEC 1, 2026 · AGE 96",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    124
+   ],
+   "left": {
+    "who": "abel",
+    "title": "CEO: ABEL",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "howard",
+    "title": "CHAIR: HOWARD",
+    "emotion": "confident",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    125
+   ],
+   "value": {
+    "from": 0,
+    "to": 99,
+    "at": 0.06,
+    "suffix": "%+"
+   },
+   "caption": "PLEDGED TO CHARITY",
+   "icon": "heart"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    126,
+    127
+   ],
+   "who": "investor",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "NO LIST",
+     "at": "list",
+     "color": "red"
+    },
+    {
+     "text": "DEBATED",
+     "at": "debated",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    128
+   ],
+   "left": {
+    "who": "abel",
+    "title": "MATCH BUFFETT?",
+    "emotion": "thinking",
+    "at": 0.05
+   },
+   "right": {
+    "who": "analyst",
+    "title": "THE CASH?",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    129,
+    130
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "STILL UNKNOWN",
+     "text": "CAUSE OF DEATH NOT PUBLIC",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    131,
+    132
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "LOVED",
+     "at": "love",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    133,
+    134
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "STILL BEING DUG UP"
+   }
+  }
+ ]
+}
