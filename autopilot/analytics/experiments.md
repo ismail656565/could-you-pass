@@ -289,3 +289,5 @@ Formate: (a) Trap-Trivia, (b) Emoji, (c) Which is bigger/older, (d) IQ/Logik, (e
 | 2026-12-07 | GtL #2 Korean 16:00 | 2. Folge Schrift-Duell (Chauncey-Muster) | ≥ 1.500 n. 3 T | offen |
 | 2026-12-07 | UD #5 Spain 21:00 (E30) | nur wenn E30 am 5.12. nicht ✗ – sonst tauschen | ≥ 1.500 n. 3 T | offen |
 | 2026-12-08 | E43 Black and White Flag Quiz #1 (16:00) | short | Flaggen + Bälle grau bis zur Auflösung, bg day | CA/LB · FI/SE · AR/GT · PW/JP | FlagDuel bw | "Black and White Flag Quiz #1: Can You Get 4/4? ⚫⚪" | | | | | vidIQ 02.12.: „flags in black and white“ 76× – Erfolg ≥ 1.500 n. 3 T |
+| geplant | E44 Flag Ladder #1 „Can You Name All 10 Flags?“ (9.12. 16:00) | short | neuer Renderer FlagLadder, 10 Flaggen, ~55 s | JP · BR · CA · SE · AR · PT · NP · KG · MZ · KI | FlagLadder | vidIQ 03.12.: DailyMindsetHQ „All 10 Flags“ 66×/31×/17×/9× | ≥ 1.500 n. 3 T, stayed ≥ 50 % | offen |
+| 2026-12-03 | (Zwischenstand) alle laufenden E30/E37/E38/E39/E41/E43 | – | kein neuer Analytics-Report seit 02.12. 08:35 → keine Verdicts heute; Fälligkeiten unverändert (E30/E37 5.12., E38 12.12.) | – | – | – | – | offen |

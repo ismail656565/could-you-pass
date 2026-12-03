@@ -1151,3 +1151,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 ## 2026-12-02 21:00 – Sounds (Besitzer: „zu robotermäßig“)
 - Neue CC0-Sounds in public/sfx/cc0/ (Kenney + SoundKit, Quellen in SOURCES.md). Standard jetzt in **FlagDuel** (alle Flaggen-Serien): tick-2 (Holz), correct-1 (Glockenspiel), whoosh-2. **FlagLadder**: tick-2, correct-1, pop-1, whoosh-2, Trommelwirbel drumroll-3 in der letzten Runde, cheer-3 am Ende. Alte duel-*.wav nur noch, wenn story.sfx sie ausdrücklich setzt.
 - Reserve: wrong-1..3 (Wah-Wah), freeze-1..3 (für „Which country got colder?“), cheer-1/2 (Applaus).
+
+## 2026-12-03 – Research
+- Kein neuer Report seit 02.12. 08:35: 228 Abos (+22 in ≈ 32 h), ≈ 2,5 Abos/1.000 → Ziel gehalten; Views/Tag weiter ≈ halbiert ggü. Vorwoche. Keine Verdicts heute.
+- vidIQ-Outliers „flag quiz“ Shorts (Monat, ≤ 50k Abos): DailyMindsetHQ (2,5k Abos) „All 10 Flags“ 326k = 66×, 50k = 31×, 31k = 17×, 60k = 9× (alle 0:57) → **Flag Ladder #1 am 9.12.** (Renderer existiert, nie veröffentlicht). QuizVolcano „Which one is MEXICO?“ 25k = 16× bestätigt „Which One Is X?“-Titel. FlagVault „Part 24“ 8,9× bestätigt Serien-Nummern.
+- vidIQ-Konto yaso65… hat keinen YouTube-Kanal autorisiert → eigene Zahlen nur über report.json.
+- Zuschauerwünsche: Armenia → RoF #12 (8.12.), Mongolia → frühestens 13.12. (MS #3 am 29.11.). Events: Tansania 9.12. (FD #16), Kenia 12.12. (MS #9 8.12., FD #17 10.12.).

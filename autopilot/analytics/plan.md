@@ -1,94 +1,72 @@
-# Plan – 2026-12-02 (Mi)
+# Plan – 2026-12-03 (Do)
 
-Kanal **226 Abos** (report.json 02.12. 04:27; 30.11. 23:59: 206) → **+20 in ≈28,5 h** bei **≈7.960 neuen Views** = **2,5 Abos/1.000** (Ziel ≥ 2,0 erfüllt; 100-Abo-Ziel 31.12. längst erreicht). Aber: Views/Tag halbiert (Vortag ≈17,6k).
-Shorts 1.12.: MS #5 Lesotho 1.104 (17 h) · **FD #10 El Salvador 61 (13,5 h) = tot** · GtL #1 Lao 601 (11,5 h) · RoF #7 UAE 1.214 (8,5 h, bester Start des Tages). Science-Long 1 View n. 15 h.
-Kommentare: 102 (21 T), 1 neu offen → **1 beantwortet** (6 alte bewusst übersprungen). Kein neuer Fehler-Hinweis.
-**Änderungen:** Queue-Lücken gefüllt (5.12. 12:00/16:00-Tausch, 6.12. 21:00, 7.12. komplett). Flag Duel raus aus dem 16:00-Slot (2 von 4 dort tot), alle Flaggen-Duelle ab #15 mit 5 Runden + „Can You Get 5/5?“. Regel „2 Shorts/Tag“ greift NICHT (GtL #1 601 > 300) → 3 Shorts/Tag bleiben.
+Kein neuer Analytics-Report seit 02.12. 08:35 (nächster Hauptlauf heute 07:15) → Zahlen = Stand gestern: **228 Abos**, +22 seit 30.11. 23:59 (≈ 32 h), **≈ 2,5 Abos/1.000 Views** (Ziel ≥ 2,0 erfüllt, 100-Abo-Ziel längst erreicht). Views/Tag weiter ≈ halbiert gegenüber der Vorwoche.
+Kommentare: 112 (21 T), 8 [OFFEN] – alle Spam/leer/eigener Kanal → **0 neue Antworten nötig** (gestern 6 gepostet). Kein neuer Fehler-Hinweis.
+**Änderungen heute:** Queue bis 7.12. voll (nur 4.12. ohne 21:00 = gewollt, Labor 18:00). Neu geplant: **8.–10.12.** – erstmals **Flag Ladder #1 „All 10 Flags“** (Renderer existiert, vidIQ heute: 10-Flaggen-Speedruns 9–66× bei 2,5k-Abo-Kanal), **Armenia (Zuschauerwunsch)** in RoF #12, Event-Folgen **Tansania (9.12.)** und **Kenia (12.12.)**, 2 Flaggen-Spiegel-Longs.
 
 ## TECHNIK-PROBLEM
-- Keine fehlgeschlagenen Läufe; Upload 02.12. (FD #11, MS #6, RoF #8) ok, Kommentare gepostet, Konkurrenz-Lauf ok.
-- Bekannt: CTR per API HttpError 400 (Thumbnail-Test fällt auf Views/Tag zurück) – kein Fix möglich per API.
-- **Queue-Lücken:** 5.12. ohne 12:00-Short, 6.12. ohne 21:00, 7.12. leer → Produktion legt heute an (Tabelle).
-- FD #10 + FD #8 jeweils 16:00 und < 100 Views: kein Bug (Upload/Status öffentlich), sondern kein Test-Traffic. Kein Re-Upload (Duplikat-Risiko).
+- Keine fehlgeschlagenen Läufe im Log. Uploads 02.12. (FD #11, MS #6, RoF #8) ok, Pin-Kommentare gepostet, 6 Antworten gepostet.
+- vidIQ: neues Konto (yaso65…) hat **keinen YouTube-Kanal autorisiert** → eigene Live-Zahlen per vidIQ nicht abrufbar (nur Recherche). Kein Code-Problem; Besitzer kann bei Gelegenheit vidiq_connect_youtube_channel ausführen.
+- Bekannt, unverändert: CTR per API HttpError 400 (Thumbnail-Test fällt auf Views/Tag zurück).
 
 ## Zuschauer
-- Beantwortet: @gxldexen6514 „4/4“ (GtL #1) → Lob + Frage nach dem nächsten Alphabet (replies.json jetzt 53).
-- Weiter übersprungen: @WildlyTrue65 ×2 (eigener Kanal), „cat“, @GabrielAtkinskij, @AxelElvano, @michaeltomassi (Spam/Unsinn).
-- Fehler-Hinweis @s_1keb (Map #8, 25.11.) ist alt und beantwortet; kein Faktenfehler.
-- Wünsche im Plan: China (UD #3, 4.12.), Japan (RoF #10, 5.12.) – liegen in der Queue, Kommentar „You asked for it“/„From your comments“ gesetzt.
-- Scores: 4/4 dominiert weiter (GtL #1 4/4, FD #9 4/4, MS #5 4/4) → LEGEND-Runden noch härter, 5. Runde einführen.
+- Beantwortet: 0 (keine echten offenen Kommentare). Übersprungen wie gestern: @WildlyTrue65 ×2 (eigener Kanal), „cat“, „/“, leerer Kommentar, @GabrielAtkinskij, @AxelElvano, @michaeltomassi (Spam/Unsinn).
+- Fehler-Hinweise: nur der alte Map-#8-Hinweis (25.11., beantwortet, kein Faktenfehler).
+- Wünsche im Plan: **Armenia** (@Beanstalk-key → RoF #12, 8.12. 21:00, Kommentar „From your comments: Armenia 🇦🇲“). **Mongolia** (@ツKai „I love mongolia“) → erst ab 13.12. (lief in MS #3 am 29.11., 14-Tage-Regel) → Backlog. China/Japan liegen schon in der Queue (4./5.12.).
+- Score-Meldungen: 4/4 dominiert weiter → 5-Runden-Format + härtere LEGEND-Runden bleiben richtig.
 
-## Diagnose (Videos ≥ 3 T bzw. klare Ausreißer; Flaggen-Short-Median ≈ 2.500 aktuell, Long-Median ≈ 14)
-| Video | Views | Ursache | Fix |
+## Diagnose (Videos ≥ 3 T; Flaggen-Short-Median ≈ 2.300)
+| Video | Views (02.12.) | Ursache | Fix |
 |---|---|---|---|
-| FD #10 El Salvador (1.12. 16:00) | 61 n. 13,5 h | 2. Duell-Look des Tages 4 h nach MS #5; wie FD #8 (29.11. 16:00, 73). Serie mit 10 identischen Titel-Mustern „The Last One Is Brutal“ → Feed testet kaum | FD nie mehr um 16:00 nach einem 12:00-Duell; FD bekommt 12:00 (5.12. Tausch mit MS #8). Ab FD #15: 5 Runden + „Can You Get 5/5?“ (Swipe-Muster 109×) |
-| Science-Long (1.12.) | 1 n. 15 h | Thema fremd für Flaggen-Publikum, Long ohne Short-Verknüpfung → 0 Impressionen | Longs nur noch Flaggen-Spiegel (Flag Blitz #2 3.12., Flag Test 40 5.12.); keine Fach-Quiz-Longs |
-| MS #4 Sri Lanka / UD #2 / FD #9 (30.11.) | 2.158 / 1.113 / 1.933 n. 2 T | Look-Ermüdung 4 Shorts/Tag (seit 2.12. auf 3 reduziert) | E37 läuft, Verdict 5.12. |
-| Flag Blitz #1 Long (28.11.) | 109 | CTR schwach | #2 mit Besitzer-Thumbnail 3.12. |
-- **KPI Abos/1.000:** gesamt 2,5 (Tag) · MS #1 4,2 (59/14,2k) · MS #3 2,7 · UD #1 4,5 (9/2,0k) · RoF #3 3,6 · FD #6 1,7 · RoF #4 1,7 · FD #7 2,3 · Karten-VS 0,25 (eingestellt) · Longs 0. Kein laufendes Format < 0,5 nach ≥ 5 Videos.
-- Upside Down hat die beste Abo-Rate pro View → bleibt, Verdict E30 am 5.12.
+| FD #8 Moldova (29.11. 16:00) | 73 | 2. Duell-Look am Tag, 16:00 ohne Test-Traffic | erledigt: FD nie mehr 16:00 |
+| UD #2 UK (30.11. 13:00) | 1.119 | 4 Shorts/Tag gleicher Look (Kannibalisierung) | erledigt: 3/Tag; E30-Verdict 5.12. |
+| MS #4 Sri Lanka (30.11.) | 2.295 | knapp unter Median, Look-Ermüdung (s. o.) | Spätzünder abwarten; 5 Runden ab MS #8 |
+| FD #10 El Salvador (1.12. 16:00, < 3 T) | 66 | wie FD #8 | Regel greift ab 5.12. |
+- **KPI Abos/1.000** (letzte Analytics-Werte): gesamt ≈ 2,5 · Missing Symbol 4,2 (MS #1) / 2,7 (MS #3) · Upside Down 4,5 (UD #1) · Real or Fake 3,6 (#3) / 1,7–2,3 (#4) · Flag Duel 1,7–2,3 · Longs 0 · Karten-VS 0,25 (eingestellt). Kein laufendes Format < 0,5 nach ≥ 5 Videos.
+- Hauptproblem bleibt **Reichweite, nicht Bindung** (stayed 55–61 %, Ø angesehen 82–90 %) → Lösung = mehr unterschiedliche Looks (Flashlight 4.12., Black & White 8.12., Flag Ladder 9.12.), nicht mehr Volumen.
 
-## Konkurrenz-Gewinner heute (competitors.md 02.12., letzte 30 T)
-| # | Video (Kanal) | Views / × | Länge | Muster | → unser Slot |
+## Konkurrenz-Gewinner heute (vidIQ-Outliers „flag quiz“ Shorts, dieser Monat, ≤ 50k Abos + competitors.md)
+| # | Video (Kanal, Abos) | Views / × | Länge | Muster | → unser Slot |
 |---|---|---|---|---|---|
-| 1 | „Name the script“ (Chauncey Asks) | 1,74 Mio / 16× | 2:58 | Schrift erkennen, 1 Bild/Frage | Guess the Language #2 (7.12. 16:00 Fallback) |
-| 2 | „Smarty pants“ (Your.bummy.quizzes) | 948k / 23× | 1:05 | Prüfungsheft-Look | exam-Look bleibt für Longs |
-| 3 | „guess the correct missing latter“ ×2 (Math Quiz) | 296k / 70× + 126k / 30× | 0:55–1:21 | „Was fehlt?“ | Missing Symbol #8 (5.12.) + #9 (7.12.) |
-| 4 | „First To Connect The Words Wins“ (Studio Seven) | 101k / 19× | 1:57 | Wettlauf „wer zuerst“ | Backlog #1 „First to Name the Flag Wins“ |
-| 5 | „Can You Name The TV Show By a Car?“ (Quibby, 296 Abos) | 82k / 253× | 8:00 | Erkennen an einem Detail | Long-Backlog „Name the Country by One Flag Detail“ |
-- Events: Thailand Vatertag 5.12., **Finnland Unabhängigkeitstag 6.12.** (FD #13 Finland jetzt 5.12. 12:00), Burkina Faso 11.12., **Kenia Jamhuri Day 12.12.** (FD Kenya planen), Katar 18.12.
+| 1 | „Can You Guess All 10 Country Flags?“ (DailyMindsetHQ, 2,5k) | 326k / 66× | 0:57 | 10 Flaggen, Tempo, Score-Latte „All 10“ | **Flag Ladder #1, 9.12. 16:00** |
+| 2 | „Only Noobs Can't Guess These 10 Flags!“ (DailyMindsetHQ) | 50k / 31× | 0:57 | gleiches Muster, Ego-Titel | Titel-Variante für Flag Ladder #2 |
+| 3 | „Which one is MEXICO? Left or right?“ (QuizVolcano, 652) | 25k / 16× | 0:19 | 1 Duell, Countryballs, Land im Titel | bestätigt unsere FD-Titel „Which One Is X?“ |
+| 4 | „Can You Pick the Correct Flag? (99% Fail) Part 24“ (FlagVault, 422) | 25k / 8,9× | 0:13 | Serie mit Teil-Nummer, extrem kurz | bestätigt Serien-Nummern; „99 %“ NICHT übernehmen (keine erfundenen Prozente) |
+| 5 | „Guess the Flag by Its Sound 🔊 Part 3“ (Ballandia, 38k) | 127k / 3× (199 Views/h) | 0:54 | Ton als Spielmechanik | Backlog „Count with Sound“ |
+- Events: 5.12. Thailand · **6.12. Finnland** (FD #13 5.12.) · **9.12. Tansania Unabhängigkeitstag** (FD #16) · 11.12. Burkina Faso · **12.12. Kenia Jamhuri Day** (MS #9 8.12. + FD #17 10.12.) · 18.12. Katar.
 
-## 3-Tage-Plan (3.–7.12.)
-Feste Regeln aller Flaggen-Shorts: flagduel-Renderer, `sfx/music-tension.wav` 0.10, round.think 2.6/2.3/2.0/1.9/1.8, ≤ 30 s / ≤ 80 Wörter, gesprochene Kurz-Erklärung pro Runde, letzte Zeile „Got all five? Hit like, and follow!“, outroSub „Follow for number N+1“, Kommentar „Comment your score /5 AND your country 👇 …“ + „Send this to a friend who thinks they know flags 👀“. cardColors = Standard des Renderers.
+## 3-Tage-Plan (neu: 8.–10.12.; 3.–7.12. liegt komplett in der Queue)
+Feste Regeln aller Flaggen-Shorts: flagduel-Renderer (Serien-Hintergrund automatisch), Musik `sfx/music-tension.wav` 0.10 wie bisher, neue CC0-Sounds (Standard), think 2.6/2.3/2.0/1.9/1.8, ≤ 32 s / ≤ 80 Wörter, gesprochene Kurz-Erklärung pro Runde, letzte Zeile „Got all five? Hit like, and follow!“, outroText „GOT 5/5? HIT LIKE“, outroSub „Follow for number N+1“, Pin-Kommentar „Comment your score /5 AND your country 👇“ + „Send this to a friend who thinks they know flags 👀“. cardColors = Renderer-Standard.
 
-| Datum / Slot | Format | Thema | Titel (YouTube) | Fragen + timing | Hook / Gewinner | Warum | Erfolg |
-|---|---|---|---|---|---|---|---|
-| 3.12. 12 / 14L / 18 / 21 | Queue | MS #7 Argentina · Flag Blitz #2 · Wrong Color #1 · RoF #9 NZ | Queue | Queue | Queue | Exploit / E26b / E33 | Shorts ≥ 1.500 n. 3 T; Long CTR ≥ 3 % |
-| 4.12. 12 / 15 / 18 | Queue | FD #12 Chad · UD #3 China (Wunsch) · Flashlight #1 | Queue | Queue | Queue | Exploit / Wunsch / E35 | ≥ 1.500 n. 3 T |
-| **5.12. 12:00 (Tausch)** | Flag Duel #13 Finland (Queue, nur publishAt 16:00 → 12:00) | unverändert | unverändert | unverändert | unverändert | FD nie 16:00 nach Duell (Diagnose) + Event 6.12. | ≥ 1.500 n. 3 T |
-| 5.12. 14:00 Long | Queue: Spot the Real Flag 40 (E38) | – | Queue | – | – | E38 | > 133 n. 7 T |
-| **5.12. 16:00 NEU** | Missing Symbol #8 (**5 Runden**, E39) | EASY **Croatia** (Krone aus 5 Wappen über dem Schachbrett fehlt) · MEDIUM **Guatemala** (Quetzal fehlt im Wappen) · HARD **Zimbabwe** (Simbabwe-Vogel fehlt im weißen Dreieck) · HARD **Ecuador** (Kondor fehlt über dem Wappen) · LEGEND **Saint Vincent and the Grenadines** (2 statt 3 grüne Rauten) | Missing Symbol Flag Quiz #8: Spot the Real Croatia – Can You Get 5/5? 🔍 #shorts | 5 Runden, think 2.6/2.3/2.0/1.9/1.8 | Q1 „Which is the real Croatia? Left, or right?“ · Gewinner a/b/a/b/b | Exploit (MS Abo-Motor 4,2/1k) + Slot-Test 16:00 | ≥ 1.500 n. 3 T, < 70 % 5/5 |
-| 5.12. 21:00 | Queue RoF #10 Japan (Wunsch, E39) | – | Queue | – | – | Wunsch | ≥ Ø RoF #4–#9 |
-| 6.12. 12 / 15 | Queue | FD #14 Tuvalu · UD #4 Germany | Queue | Queue | Queue | Exploit / E30 | ≥ 1.500 n. 3 T |
-| **6.12. 21:00 NEU** | Real or Fake #11 (5 Runden) | EASY **Morocco** (Stern gefüllt grün statt Umriss-Pentagramm) · MEDIUM **Colombia** (3 gleich breite Streifen statt Gelb = halbe Höhe) · HARD **Benin** (grünes Band rechts statt am Mast) · HARD **Bahamas** (Dreieck gelb statt schwarz) · LEGEND **Lithuania** (Reihenfolge Gelb-Rot-Grün statt Gelb-Grün-Rot) | Real or Fake Flag? #11 Spot the Real Morocco – Can You Get 5/5? 🧐 #shorts | 5 Runden | Q1 „Which is the real Morocco? Left, or right?“ · Gewinner b/a/a/b/a | Exploit + Swipe-Muster (WonderQ Lithuania 109×) | ≥ 1.500 n. 3 T, < 70 % 5/5 |
-| **7.12. 12:00 NEU** | Flag Duel #15 (5 Runden, neuer Titel E41) | EASY **Belgium/Germany** · MEDIUM **Austria/Latvia** · HARD **Australia/New Zealand** (FD #1 vor 15 T → frei) · HARD **Guinea/Mali** (falls Mali zu frisch: **Ghana/Bolivia**-Check, sonst **Ireland/Côte d'Ivoire**) · LEGEND **Haiti/Liechtenstein** (1936 identisch – Fun Fact sprechen: „They only found out at the 1936 Olympics!“) – Produktion prüft jedes Paar gegen queue/done | Flag Quiz #15: Which One Is Haiti? Can You Get 5/5? 🌍 #shorts | 5 Runden, think 2.6/2.3/2.0/1.9/1.8 | Q1 „Who is Belgium? Left, or right?“ · Gewinner b/a/a/b/a | Exploit + E41 Titel-Test (Score statt „Brutal“) | ≥ 1.500 n. 3 T |
-| **7.12. 16:00 NEU** | Labor: **Odd One Out #1 (E40)** wenn Renderer fertig und geprüft, sonst **Guess the Language #2** | OOO: 2×2-Raster, 3× Slovakia + 1× Slovenia, 3× Romania + 1× Chad, 3× Indonesia + 1× Monaco NUR mit sichtbar anderem Seitenverhältnis (sonst raus), 3× Luxembourg + 1× Netherlands. GtL #2: Korean/Japanese, Hindi/Bengali, Amharic/Thai, Tamil/Sinhala („Hello“, make_script_svg.py) | OOO: „Find the Odd Flag Out #1: Slovakia or Slovenia? 🔍 #shorts“ · GtL: „Guess the Language #2: Which One Is Korean? 🔤 #shorts“ | 4 Runden | OOO Q1 „One flag is different. Which one?“ / GtL Q1 „Which one is Korean? Left, or right?“ | Neuer Look für YPP-Abwechslung (ab 7.12. Pflicht) + Chauncey 1,74 Mio | ≥ 1.500 n. 3 T |
-| **7.12. 21:00 NEU** | Upside Down #5 | EASY **Spain** (gespiegelt: Wappen an der Flugseite) · MEDIUM **Oman** (gespiegelt: rotes Band rechts) · HARD **Brunei** (180° gedreht: Halbmond oben) · LEGEND **Eritrea** (gespiegelt: Dreieck zeigt zum Mast) | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4 Runden, think 2.6/2.3/2.0/1.8 | Q1 „Which is the real Spain? Left, or right?“ · Gewinner a/b/b/a | E30-Fortsetzung, beste Abo-Rate (UD #1 4,5/1k) – nur falls E30-Verdict 5.12. nicht ✗, sonst RoF #12 | ≥ 1.500 n. 3 T |
+| Datum / Slot | Format | Thema / Runden | Titel (YouTube) | Hook / Gewinner | Warum | Erfolg |
+|---|---|---|---|---|---|---|
+| **8.12. (Di) 12:00** | Missing Symbol #9 (5 Runden) | EASY **Kenya** (Massai-Schild + Speere fehlen) · MEDIUM **Cyprus** (Olivenzweige fehlen) · HARD **Dominica** (Sisserou-Papagei fehlt in der roten Scheibe) · HARD **Papua New Guinea** (Paradiesvogel fehlt) · LEGEND **Turkmenistan** (1 der 5 Teppich-Göls fehlt) | Missing Symbol Flag Quiz #9: Spot the Real Kenya – Can You Get 5/5? 🔍 #shorts | „Which is the real Kenya? Left, or right?“ · Gewinner b/a/b/a/b | Exploit (MS = Abo-Motor 4,2/1k) + Kenia-Tag 12.12. | ≥ 1.500 n. 3 T |
+| **8.12. 14:00 Long** | Flaggen-Spiegel-Long (Renderer/Layout wie spot-real-flag-40-1) – **nur wenn E38 (5.12.) nach 48 h ≥ 60 Views**, sonst Slot frei lassen | 40 Runden Schwarz-Weiß-Flaggen, Farbe beim Reveal; 10 easy/10 medium/10 hard/10 legend aus veröffentlichten + neuen Ländern | Black and White Flag Test: Can You Pass? 30/40 to Pass 🏁 | Kicker „30/40 TO PASS“; thumbTexts ["BLACK & WHITE FLAGS", "CAN YOU GET **30**?"], Badge „30/40 TO PASS“ | Spiegel des BW-Shorts am selben Tag (Short → Long-Link); Swipe „black and white“ 76× | > 133 n. 7 T |
+| 8.12. 16:00 | Queue: Black and White #1 (E43) | – | Queue | – | Experiment neuer Look | ≥ 1.500 n. 3 T |
+| **8.12. 21:00** | Real or Fake #12 (5 Runden) – **You asked for it** | EASY **Armenia** (Blau und Orange vertauscht: Rot-Orange-Blau) · MEDIUM **Jamaica** (Dreiecke vertauscht: Schwarz oben/unten, Grün seitlich) · HARD **Gabon** (Gelb und Blau vertauscht) · HARD **Mauritius** (Rot-Gelb-Blau-Grün statt Rot-Blau-Gelb-Grün) · LEGEND **Seychelles** (Rot und Gelb in den Strahlen vertauscht) | Real or Fake Flag? #12 Spot the Real Armenia – Can You Get 5/5? 🧐 #shorts | „Which is the real Armenia? Left, or right?“ · Gewinner a/b/a/b/a | Zuschauerwunsch @Beanstalk-key + Exploit; Kommentar „From your comments: Armenia 🇦🇲“ | ≥ 1.500 n. 3 T |
+| **9.12. (Mi) 12:00** | Flag Duel #16 (5 Runden, E41-Titel) | EASY **Senegal/Mali** · MEDIUM **Norway/Iceland** · HARD **Slovakia/Slovenia** · HARD **Indonesia/Poland** · LEGEND **Tanzania/Saint Kitts and Nevis** (beide diagonales Band; Fun Fact „Tanzania became independent on December 9th, 1961“ – Produktion per Quelle prüfen: Tanganjika 9.12.1961) | Flag Quiz #16: Which One Is Tanzania? Can You Get 5/5? 🌍 #shorts | „Who is Senegal? Left, or right?“ · Gewinner a/b/a/b/a | Exploit + Event 9.12. + E41 | ≥ 1.500 n. 3 T |
+| **9.12. 16:00** | **Flag Ladder #1 (E44, neuer Look)** – FlagLadder.tsx, 10 Flaggen grün→rot, ~5 s/Flagge, drumroll in Runde 10, cheer am Ende, Loop-Ende | 1 Japan · 2 Brazil · 3 Canada · 4 Sweden · 5 Argentina · 6 Portugal · 7 Nepal · 8 Kyrgyzstan · 9 Mozambique · 10 Kiribati (Name-the-flag, Antwort eingeblendet; Brazil/Nepal dürfen hier vorkommen, weil anderes Format – aber nicht am selben Tag wie UD #6 → in UD #6 Brazil durch **Uruguay** ersetzen, Titel dann „Spot the Real Uruguay“) | Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts | Zeile 0 s: „Ten flags. Each one harder. How far can you climb?“ · Ende „Got all ten? Comment your number!“ | vidIQ heute: DailyMindsetHQ 66×/31×/17×/9× (0:57) | ≥ 1.500 n. 3 T, stayed ≥ 50 % |
+| **9.12. 21:00** | Upside Down #6 – **nur wenn E30 (5.12.) nicht ✗**, sonst Missing Symbol #10 (Tabelle 10.12. vorziehen) | EASY **Uruguay** (gespiegelt: Sonne an der Flugseite) · MEDIUM **Kuwait** (gespiegelt: Trapez an der Flugseite) · HARD **Saudi Arabia** (gespiegelt: Schrift + Schwert spiegelverkehrt) · LEGEND **Nepal** (gespiegelt: Spitzen zeigen nach links) | Upside Down Flag Quiz #6: Spot the Real Uruguay 🙃 #shorts | „Which is the real Uruguay? Left, or right?“ · Gewinner b/a/b/a | E30-Fortsetzung (UD #1 4,5 Abos/1k) | ≥ 1.500 n. 3 T |
+| **10.12. (Do) 12:00** | Flag Duel #17 (5 Runden) | EASY **Ireland/Italy** · MEDIUM **Peru/Canada** · HARD **Venezuela/Ecuador** · HARD **Qatar/Bahrain** · LEGEND **Kenya/South Sudan** (Fun Fact: Jamhuri Day 12.12.) | Flag Quiz #17: Which One Is Kenya? Can You Get 5/5? 🌍 #shorts | „Who is Ireland? Left, or right?“ · Gewinner a/b/a/b/a | Exploit + Kenia-Tag 12.12. | ≥ 1.500 n. 3 T |
+| **10.12. 14:00 Long** | Flaggen-Spiegel-Long Missing Symbol (nur wenn E38 nach 5 T ≥ 100 Views; sonst frei) | 30 Runden „Which flag is missing something?“ | Missing Symbol Flag Test: Can You Pass? 20/30 to Pass 🔍 | thumbTexts ["SPOT THE MISSING SYMBOL", "CAN YOU GET **20**?"] | Spiegel des stärksten Abo-Formats | > 133 n. 7 T |
+| **10.12. 16:00** | Black & White #2 wenn E43 n. 48 h ≥ 1.000, sonst **Guess the Language #3** (Greek/Cyrillic, Hebrew/Arabic, Georgian/Armenian, Gujarati/Hindi) | – | „Black and White Flag Quiz #2: Spot the Real Germany 🎨 #shorts“ / „Guess the Language #3: Which One Is Georgian? 🔤 #shorts“ | – | Labor-Slot neuer Look | ≥ 1.500 n. 3 T |
+| **10.12. 21:00** | Missing Symbol #10 (5 Runden) – falls nicht am 9.12. gebraucht, sonst Real or Fake #13 | EASY **Lebanon** (Zeder fehlt) · MEDIUM **Mexico** (Schlange im Schnabel fehlt) · HARD **Fiji** (Wappenschild fehlt) · HARD **Belize** (Mahagonibaum fehlt) · LEGEND **Grenada** (Muskatnuss fehlt) | Missing Symbol Flag Quiz #10: Spot the Real Lebanon – Can You Get 5/5? 🔍 #shorts | Gewinner a/b/b/a/b | Exploit | ≥ 1.500 n. 3 T |
 
 ## Ideen-Backlog (gerankt)
-1. **Odd One Out** (2×2, ThinkBop 24×) – neuer Look, wichtig für YPP-Abwechslung.
-2. **„First to Name the Flag Wins“** – 2 Countryballs rennen (Studio Seven 101k).
-3. **Kenya / Jamhuri Day 12.12.** – FD „Which One Is Kenya?“ (Kenya/Malawi, South Sudan/Kenya).
-4. **Guess the Language #2/#3** (Chauncey 1,74 Mio „Name the script“; GtL #1 601 n. 11 h, Abo-Daten abwarten).
-5. **Spot the Real Flag 40 → wöchentlich**, wenn E38 > 133 n. 7 T.
-6. **„Name the Country by One Flag Detail“** Zoom-Long (Quibby 253× bei 296 Abos).
-7. **Hidden Country #1** (E34) – Länder in Ländern (Vatikan, Lesotho, San Marino, Gambia).
-8. **Flags from your comments** – monatliche Folge nur mit Kommentar-Ländern.
-9. **Weirdest Wars in History** (Emu War, Whisky War, Pig War) – neuer Look.
-10. **Christmas Flags around the world** (ab 15.12.) / **2026 Year-in-Review exam-Long** (ab 20.12.).
+1. **Flag Ladder als Serie** (ab #2 „Only Noobs Can't Name These 10 Flags“) – wenn E44 ≥ 1.500.
+2. **Mongolia-Folge „from your comments“** ab 13.12. (@ツKai) – z. B. Missing Symbol Soyombo.
+3. **Odd One Out** (2×2, ThinkBop 24×) – neuer Look für YPP-Abwechslung, Renderer noch offen.
+4. **Count with Sound** („Which flag has the MOST stars?“, Klick pro Stern; Ballandia/SoundOfEverything 3–12×).
+5. **Which Country Got Colder? ❄️** – Duell mit echten Rekord-Tiefstwerten (Quelle), Schnee-Hintergrund, passt zur Saison.
+6. **Christmas Flags around the world** (ab 15.12.).
+7. **„First to Name the Flag Wins“** – 2 Bälle rennen (Studio Seven 101k).
+8. **Spot the Real Flag 40 → wöchentlich**, wenn E38 > 133 n. 7 T.
+9. **Hidden Country #1** (E34) – Länder in Ländern.
+10. **2026 Year-in-Review Flaggen-Long** (ab 20.12.).
 
 ## Für den Produktions-Agenten (heute)
-1. Anlegen: **5.12. 16:00 MS #8 Croatia** (5 Runden) · **6.12. 21:00 RoF #11 Morocco** (5 Runden) · **7.12. 12:00 FD #15 Haiti** (5 Runden) · **7.12. 16:00 Odd One Out #1** (nur wenn Renderer gebaut + Testrender visuell geprüft, sonst GtL #2) · **7.12. 21:00 UD #5 Spain** (nur wenn E30 nicht ✗).
-2. In der bestehenden Queue nur **2026-12-05-flag-duel-13.json publishAt 16:00 → 12:00** ändern (Finnland-Duell zuerst am Tag).
-3. Vor jedem Paar/Fake gegen queue/ und done/ prüfen (14 Tage keine Wiederholung, nicht dasselbe Land 2× am selben Tag inkl. Long). Jede Fake-Flagge rendern und ansehen: sie darf keine echte Flagge ergeben (Ecuador ohne Kondor ≠ Kolumbien? → Wappen bleibt, nur Kondor weg; Benin-Fake darf nicht wie eine andere Flagge aussehen). Keine Israel/Palästina-, Russland/Ukraine-, Taiwan-Flaggen.
-4. 5-Runden-Folgen: Titel „… – Can You Get 5/5?“, outroText „GOT 5/5? HIT LIKE“, letzte Zeile „Got all five? Hit like, and follow!“, Kommentar „/5“. Dauer ≤ 32 s, ≤ 80 Wörter.
-5. Abstand ≥ 3 h, nie 2 Folgen derselben Serie am selben Tag, Flag Duel nie im 16:00-Slot. Keine erfundenen Prozente.
-
-## Neue Looks gegen „alles sieht gleich aus“ (vidIQ 02.12. 18:00) – Reihenfolge für Labor-Slot 16:00
-1. ~~Countryball Duel~~ – KORREKTUR: unser FlagDuel-Renderer zeichnet schon Code-Bälle (src/FlagDuel.tsx, Ball mit Moods) = QuizVolcano-Format läuft bereits. Neuer Look heißt daher: andere Mechanik, nicht andere Figur.
-2. **Black & White Flags** – Flagge in Graustufen, Farbe kommt beim Reveal zurück (76×). Fast ohne neuen Renderer machbar.
-3. **Count with Sound** – „Which flag has the MOST stars/rays?“ – jeder Stern/Strahl leuchtet mit Klick auf (546k, 12×).
-4. **Flagments** – Flagge aus 3–4 Puzzleteilen, die nach und nach erscheinen (7,7×).
-5. **Find the Mistake – 10 Flags in 57 s** – Speedrun, 1 Flagge fehlerhaft (9×).
-
-## Beschlossen 02.12. abends (Besitzer-Links via Gemini-Watcher, Bewertung Manager) – Bau-Reihenfolge
-Shorts:
-1. **Flag Ladder – Can You Get All 10?** (Leiter 1–10 grün→rot, ~5 s/Flagge, Ball-Gag in der Mitte, Loop-Ende) – Belege: 2Kj37F2bevY + vidIQ „All 10 Flags“ 66×. Neuer Renderer, 16:00-Labor.
-2. **Zubehör-System für Bälle** (Krone/Sonnenbrille für Gewinner, Schal/Eis, Länder-Hüte) – Belege 2xmWr1wY4Zo, ZRxeeCI0nrA.
-3. **Which Country Got Colder? ❄️** (Duell, Verlierer friert ein, echte Rekord-Tiefstwerte mit Quelle) – 21:00-Slot, Schnee-Hintergrund.
-4. **Which Flag Has the Most Red?** (Duell mit Balken auf echten %-Wert, aus SVG in offiziellen Proportionen berechnet; Serie Rot/Grün/Blau) – Beleg JeIJ_XQIWmY.
-5. Missing Symbol Story (Globee Purple 4 Mio) – danach.
-Longs:
-6. **Last Plane Flag Quiz** (12 Bälle, nur wer erkannt wird, darf an Bord, Überlebenden-Zähler, „Comment your country for Part 2“) – Beleg CtHrEN4RWCI.
-Abgelehnt: Love/Hate-Länderbeziehungen (79dG_2uOmeQ, Politik), Minecraft-/Fremd-Hintergründe (wiederverwendete Inhalte), 3D-Comedy-Sketche (nicht automatisierbar).
-- Zuschauer-Wunsch 02.12. (@Beanstalk-key): **Armenia** in eine der nächsten Real-or-Fake-Folgen (z. B. RoF #12, Fake = Streifen vertauscht), im Kommentar „From your comments: Armenia“.
+1. Queue 3.–8.12. nicht anfassen (bis auf echte Fehler). Neu anlegen: **8.12. 12:00 MS #9 Kenya · 8.12. 21:00 RoF #12 Armenia · 9.12. 12:00 FD #16 Tanzania · 9.12. 16:00 Flag Ladder #1 · 9.12. 21:00 UD #6 Uruguay** (UD mit Vorbehalt E30). 10.12. erst im morgigen Lauf (Verdicts abwarten).
+2. Longs 8.12./10.12. NICHT heute anlegen – erst nach E38-Daten (5.12.); Entscheidung im Plan vom 7.12.
+3. Jedes Paar/jeden Fake gegen queue/ und done/ prüfen (14 Tage keine Wiederholung, kein Land 2× am selben Tag inkl. Long). Mongolia/Bhutan/Eswatini/Sri Lanka gesperrt bis 13.12. Jede Fake-Flagge rendern und ansehen: sie darf keine andere echte Flagge ergeben (Gabon-Fake Grün-Blau-Gelb, Armenia-Fake Rot-Orange-Blau, Mauritius-Fake prüfen). Keine Israel/Palästina-, Russland/Ukraine-, Taiwan-Flaggen.
+4. Flag Ladder #1: vorher Testrender (Still + 3 Frames) ansehen; ≤ 60 s, ≤ 80 Wörter; Länder mit Namen einblenden; falls der Renderer Fehler zeigt → Slot mit GtL #3 füllen und im Log vermerken.
+5. Abstand ≥ 3 h, nie 2 Folgen derselben Serie am selben Tag, Flag Duel nie um 16:00, keine erfundenen Prozente („99 % fail“ verboten).
