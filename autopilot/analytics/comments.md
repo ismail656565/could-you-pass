@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-03 15:00
+# Zuschauer-Kommentare – Stand 2026-12-03 15:50
 
-Letzte 21 Tage, ohne unsere eigenen. 115 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 115 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -179,7 +179,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (48)
 
-- 2026-12-03 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @Cantonball_easalarmchannel **[OFFEN]** · id `Ugwjjj4YB3fawn7Kgfp4AaABAg`  
+- 2026-12-03 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @Cantonball_easalarmchannel · id `Ugwjjj4YB3fawn7Kgfp4AaABAg`  
   „Son“
 - 2026-12-03 · Missing Symbol Flag Quiz #6: Spot the Real Brazil  · @CasielynYoriApolonio · id `UgzfqgMqKz3uqTm3TlR4AaABAg`  
   „4“
