@@ -1157,3 +1157,8 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - vidIQ-Outliers „flag quiz“ Shorts (Monat, ≤ 50k Abos): DailyMindsetHQ (2,5k Abos) „All 10 Flags“ 326k = 66×, 50k = 31×, 31k = 17×, 60k = 9× (alle 0:57) → **Flag Ladder #1 am 9.12.** (Renderer existiert, nie veröffentlicht). QuizVolcano „Which one is MEXICO?“ 25k = 16× bestätigt „Which One Is X?“-Titel. FlagVault „Part 24“ 8,9× bestätigt Serien-Nummern.
 - vidIQ-Konto yaso65… hat keinen YouTube-Kanal autorisiert → eigene Zahlen nur über report.json.
 - Zuschauerwünsche: Armenia → RoF #12 (8.12.), Mongolia → frühestens 13.12. (MS #3 am 29.11.). Events: Tansania 9.12. (FD #16), Kenia 12.12. (MS #9 8.12., FD #17 10.12.).
+
+## 2026-12-03 09:00 – vidIQ (Besitzer: „Benutz vidIQ für alle meine Channels“)
+- Keyword „flag quiz“ (trending): **„quiz flag“ ≈ 308k Suchen/Monat**, „guess the flag quiz“ ≈ 86k (−38 %), „country flag quiz“ ≈ 59k, „flag quiz hard“ ≈ 26k bei **Konkurrenz nur 31** (bester Wert) → Long-Titel mit „Flag Quiz“ am Anfang + „Hard“ testen (z. B. nächster Flag Test). „flag quiz game“ +97 % Nachfrage. „hidden flag quiz“ −48 % → Hidden-Flag-Idee niedriger priorisieren.
+- Rising-Modus (week/month) lieferte für „flag“/„flag quiz geography“ keine Daten (kein Kanal mit vidIQ verbunden) → künftig matching_terms statt rising nutzen.
+- Outlier-Ergebnisse der anderen 8 Kanäle stehen in studio/analytics/learnings.md (03.12.). Credits: 85 übrig bis 02.01.27 → montags max. 1 Flaggen-Scan (5 Credits) + 1 Keyword-Abfrage.
