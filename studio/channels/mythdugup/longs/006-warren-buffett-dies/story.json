@@ -1367,16 +1367,21 @@
    ]
   },
   {
-   "kind": "closeup",
+   "kind": "wide",
    "s": [
     103,
     105
    ],
-   "who": "abel",
-   "set": "office",
+   "set": "board",
    "time": "night",
-   "emotion": "smile",
-   "pose": "present",
+   "chars": [
+    {
+     "id": "abel",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "present"
+    }
+   ],
    "labels": [
     {
      "text": "TEACHER",
