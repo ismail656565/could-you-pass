@@ -107,3 +107,9 @@ Outlier scan, Shorts, last 30 days, channels ≤ 100k subs, engagement ≥ 2 %. 
 - Owner shared Nutlope/hallmark (an anti-AI-slop design skill). It is built for web pages, not video; we adopted the principles that transfer: real photos over drawings, no glow/blob/aurora backgrounds, no emoji standing in for an illustration, credit every photo. Use it for any landing page or channel artwork later.
 - Queue items nintendo-cards, mario-mustache and 5-freeze-alive now carry 4/1/4 Commons photos plus theme retro where it fits. Verdict: average % viewed for the next 3 shorts vs. Pac-Man's 78.9 %, and views after 3 days vs. the channel median.
 - Wikimedia limits non-standard thumbnail sizes (429) → always request the standard 1280 px width; never request each file separately.
+
+## 2026-12-03 13:00 – Owner video analysis: TikTok @whatif.sim, "Claude made this" (67 s)
+- What it is: a promo for a tutorial. The format it sells is **"What if…?" simulations**, 3D worlds built in code, e.g. "What if Earth hit absolute zero for 5 seconds?" at 2.6M views; the video claims 56 videos / ~35M views.
+- Why it pulls: (1) pain hook in second 0 ("6 views", 3:12 AM), (2) proof with a number counting up (994k → 35M), (3) "nobody shows you how" plus five numbered steps, each with a UI overlay (terminal, sources, code, frame check, render progress), (4) a new picture every ~1 s, captions word by word, blocky 3D mascots, (5) "$0, 7 prompts" plus "link in bio". Trend topic: AI/Claude.
+- For us: the meta tutorial is off-niche; the **underlying format** fits WILDLY TRUE / HUMAN LIMIT. Their workflow (premise check → a source for every number → code-built 3D scene → self-check of the frames → local render) maps 1:1 onto our pipeline (Remotion + @remotion/three, verified facts, QA).
+- Rules: our own style and characters (no copy of their voxel guy or box mascot), every number sourced, title as an honest hypothetical ("What if… for 5 seconds?"), no fake view claims.
