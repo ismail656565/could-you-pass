@@ -1,0 +1,132 @@
+{
+ "id": "space-invaders-speed",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Space Invaders Got Faster Because of a Hardware Limit 👾 #shorts",
+  "description": "Why do the invaders speed up as you shoot them? It was never programmed:\n• Space Invaders came out in Japan in 1978 and ran on an Intel 8080 processor.\n• At the start the chip had to move and redraw all 55 invaders.\n• Every invader you destroy means less work per step, so the survivors move faster.\n• The source code has no routine that raises the speed – it is a side effect of the hardware.\n• The marching sound plays with every step, so it speeds up too.\n\n#spaceinvaders #retrogaming #gaminghistory #arcade #wildlytrue #shorts\n\nSources:\nhttps://spectrum.ieee.org/space-invaders/particle-1\nhttps://www.tomshardware.com/video-games/retro-gaming/space-invaders-arcade-game-ran-faster-as-enemies-died-due-to-intel-8080-bottleneck-expert-coder-asserts-hardware-accident-to-blame",
+  "tags": [
+   "space invaders",
+   "space invaders speed",
+   "why space invaders speeds up",
+   "intel 8080",
+   "arcade history",
+   "retro gaming",
+   "gaming history",
+   "1978",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Which game feature do you think was actually an accident? 👇"
+ },
+ "story": {
+  "hookText": "IT WASN'T PLANNED.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://spectrum.ieee.org/space-invaders/particle-1",
+   "https://www.tomshardware.com/video-games/retro-gaming/space-invaders-arcade-game-ran-faster-as-enemies-died-due-to-intel-8080-bottleneck-expert-coder-asserts-hardware-accident-to-blame"
+  ],
+  "beats": [
+   {
+    "text": "Space Invaders got harder because of a hardware accident.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Space Invaders - Midway's.JPG",
+     "label": "Arcade, 1978",
+     "focusY": 40,
+     "fallback": {
+      "type": "hero",
+      "emoji": "👾",
+      "label": "A hardware accident"
+     }
+    }
+   },
+   {
+    "text": "The fewer aliens left on screen, the faster the rest moved.",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "emoji": "👾",
+      "label": "Start",
+      "value": 55
+     },
+     "b": {
+      "emoji": "👾",
+      "label": "Last one",
+      "value": 1
+     },
+     "unit": " aliens"
+    }
+   },
+   {
+    "text": "In nineteen seventy-eight, one small Intel chip had to move all fifty-five invaders.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Intel 8080 in Intel Museum.jpg",
+     "label": "Intel 8080 chip",
+     "focusY": 50,
+     "fallback": {
+      "type": "number",
+      "value": 55,
+      "emoji": "👾",
+      "label": "Invaders to move"
+     }
+    }
+   },
+   {
+    "text": "Every alien you shot meant less work, so the survivors sped up.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Space Invader Cabinet.jpg",
+     "label": "Less work, more speed",
+     "focusY": 40,
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🔫",
+       "👾",
+       "💨"
+      ],
+      "label": "Less work, more speed"
+     }
+    }
+   },
+   {
+    "text": "Nobody coded that speed-up. It came straight from the hardware.",
+    "impact": true,
+    "visual": {
+     "type": "text",
+     "text": "No speed-up code",
+     "emoji": "💾"
+    }
+   },
+   {
+    "text": "Even the marching beat got faster, because it played with every step.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Space Invaders.JPG",
+     "label": "Faster beat",
+     "focusY": 45,
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🔊",
+       "👾",
+       "⏩"
+      ],
+      "label": "Faster beat"
+     }
+    }
+   },
+   {
+    "text": "So the game's famous final rush was really a hardware accident.",
+    "visual": {
+     "type": "hero",
+     "emoji": "👾",
+     "label": "Hardware accident"
+    }
+   }
+  ],
+  "look": "motion",
+  "theme": "retro"
+ }
+}
