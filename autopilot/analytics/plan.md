@@ -64,6 +64,11 @@ Feste Regeln aller Flaggen-Shorts: flagduel-Renderer (Serien-Hintergrund automat
 9. **Hidden Country #1** (E34) – Länder in Ländern.
 10. **2026 Year-in-Review Flaggen-Long** (ab 20.12.).
 
+## Besitzer-Ideen 03.12. 19:00 (YouTube-Studio „Brainstorm“) – Bewertung Manager
+- **Zoomed-In Flag Quiz „Can You Guess From 5 %?“ → GUT, einplanen.** Beleg: vidIQ „Hidden Flag“ 12×, „Flagments“ 7,7× (02.12.); Kommentare wollen schwerer; neuer Look für die YPP-Abwechslung. Umsetzung: Ausschnitt 5 % → 15 % → 40 % → ganze Flagge (Zoom-out pro Runde, 5 Runden, Name einblenden), am besten als Modus im FlashlightFlag-Renderer (`story.reveal = "zoom"`). Erst nach Flashlight-#1-Verdict (4.12. + 3 T = **7.12.**): ist Flashlight ≥ 1.500 → Zoom als 2. Variante; sonst Zoom statt Flashlight. Erste Folge frühestens **11.12. 16:00** (Labor-Slot). Titel: „Zoomed-In Flag Quiz #1: Can You Guess From 5%? 🔍 #shorts“ (5 % = echter Ausschnitt, keine erfundene Statistik).
+- **Asian Flags Only – Real or Fake → GUT, einplanen** als **RoF #13 „Asia Edition (from your comments)“ am 13.12. 21:00** (Mongolia ist ab 13.12. wieder frei). Länder: China · Japan · South Korea · Mongolia · Bhutan oder Sri Lanka (je nach Sperre, MS #3 Bhutan hatte 95,8 % Ø angesehen). Fakes vor Anlage rendern und prüfen. Im Titel/Kommentar „from your comments“ nennen (YPP-Regel 2: eigene Leistung, Zuschauer wählen Länder). Keine Taiwan-Flagge.
+- Spiegel-Long-Idee aus demselben Brainstorm (Missing Symbol + 3-Sekunden-Tempo) = schon geplant (10.12. MS-Long mit Vorbehalt E38).
+
 ## Für den Produktions-Agenten (heute)
 1. Queue 3.–8.12. nicht anfassen (bis auf echte Fehler). Neu anlegen: **8.12. 12:00 MS #9 Kenya · 8.12. 21:00 RoF #12 Armenia · 9.12. 12:00 FD #16 Tanzania · 9.12. 16:00 Flag Ladder #1 · 9.12. 21:00 UD #6 Uruguay** (UD mit Vorbehalt E30). 10.12. erst im morgigen Lauf (Verdicts abwarten).
 2. Longs 8.12./10.12. NICHT heute anlegen – erst nach E38-Daten (5.12.); Entscheidung im Plan vom 7.12.
