@@ -7,6 +7,9 @@
 | 2026-12-04 | [Name the script](W59J1oyquzM.md) | Chauncey Asks | 1,857,012 | 21.3 |
 | 2026-12-04 | [First To Connect The Words Wins 🚨 #wordgames](WOGi9nOhFUY.md) | Studio Seven | 101,023 | 19.8 |
 | 2026-12-04 | [English Quizz IQ test time](b25y17DtgPI.md) | Math Quiz  | 63,098 | 14.9 |
+| 2026-12-04 | [First To Connect The Words Wins 🔗🚨 #shorts #wordgames](VWVsbdjj9I4.md) | Studio Seven | 68,333 | 16.3 |
+| 2026-12-04 | [Name the Gold State: 50 U.S. Map Questions, Easy to Hard](es4Mwg0osbE.md) | Trivia Square | 148,845 | 15.1 |
+| 2026-12-04 | [First To Connect The Words Wins 🔗🚨 #shorts](nQpEviaJ9S4.md) | Studio Seven | 61,365 | 14.6 |
 | 2026-12-03 | [Can You Name F1 Track From Above? — F1 Track Quiz Part 3🏎️🏁](r0CKWpjxxKU.md) | Dopamine Quiz | 31,191 | 44.1 |
 | 2026-12-03 | [Only 1% Can Make These Impossible Choices! 🤔Would You Rather? 🤔 The Ul](wjRKNqRYIV8.md) | Quiz Dolphy | 51,404 | 43.9 |
 | 2026-12-03 | [These 12 Puzzles Will Expose Your Weakness](mYr_WYNMJKo.md) | Quiz Guy | 41,249 | 35.4 |

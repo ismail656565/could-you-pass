@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-04 06:21
+# Zuschauer-Kommentare – Stand 2026-12-04 15:58
 
-Letzte 21 Tage, ohne unsere eigenen. 118 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 121 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shor | 4/4 |
 | Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shor | 4/4 |
 | Flag Quiz #11: Which One Is Cameroon? The Last One Is Brutal | 4/4 |
 | Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #s | 10/10 |
 | Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #short | 4/4 |
 | Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #s | 4/4 |
-| Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 3/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,9 +54,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (64)
+## SCORE (65)
 
-- 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 **[OFFEN]** · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
+- 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @HiHi-jq1bs · id `Ugy6rW_i-8Cv_utGzPp4AaABAg`  
+  „4/4🎉“
+- 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
   „4/4“
 - 2026-12-04 · Flag Quiz #11: Which One Is Cameroon? The Last One · @madhupatel4505 **[OFFEN]** · id `UgyYKzTeRctVj041Sw14AaABAg.AdvTUjzaS1RAdz542sfGkZ`  
   „4/4 here!❤“
@@ -174,11 +176,13 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „3/4“
 - 2026-11-23 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @Wolfy2026-7wc · id `UgxZsINo0ci1outXNAF4AaABAg`  
   „4/4“
-- 2026-11-23 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @cloudynbarlan6435 · id `UgyAPg-jnVZz_9YWjpd4AaABAg`  
-  „3/4, 95-236“
 
-## SONSTIGES (49)
+## SONSTIGES (51)
 
+- 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @BatsvhBatsvh-r1w · id `UgwadcH1X9NGq7r3EUp4AaABAg`  
+  „3“
+- 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @ValentinGabriel-m3b · id `UgwSH3C7kArg5AfKiX94AaABAg`  
+  „😂😂😂😢😢😢😢“
 - 2026-12-03 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @rancoles6944 · id `Ugzg8hX_3Ue9AVeBB294AaABAg`  
   „4\4“
 - 2026-12-03 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @Cantonball_easalarmchannel · id `Ugwjjj4YB3fawn7Kgfp4AaABAg`  
