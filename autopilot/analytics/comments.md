@@ -1,12 +1,14 @@
-# Zuschauer-Kommentare – Stand 2026-12-03 20:36
+# Zuschauer-Kommentare – Stand 2026-12-04 06:21
 
-Letzte 21 Tage, ohne unsere eigenen. 116 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 118 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shor | 4/4 |
+| Flag Quiz #11: Which One Is Cameroon? The Last One Is Brutal | 4/4 |
 | Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 4/4 |
 | Flag Quiz #10: Which One Is El Salvador? The Last One Is Bru | 3/4 |
 | Guess the Language #1: Which One Is Lao? 🔤 #shorts | 2/4 |
@@ -35,8 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #short | 4/4 |
 | Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #s | 4/4 |
 | Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 3/4 |
-| Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #short | 4/4 |
-| Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,8 +54,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (62)
+## SCORE (64)
 
+- 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 **[OFFEN]** · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
+  „4/4“
+- 2026-12-04 · Flag Quiz #11: Which One Is Cameroon? The Last One · @madhupatel4505 **[OFFEN]** · id `UgyYKzTeRctVj041Sw14AaABAg.AdvTUjzaS1RAdz542sfGkZ`  
+  „4/4 here!❤“
 - 2026-12-03 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @Parham-p8r3z · id `UgysEGxzszjQjQi_kKh4AaABAg`  
   „4/4 noice“
 - 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwDr0_Yq_taNEDbLgR4AaABAg`  
@@ -120,7 +124,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-28 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @bernadinebanda4720 · id `UgzbQ0T3T14oA8AiiEV4AaABAg`  
   „4/4“
-- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @Emojicat_Generalov · id `Ugzle14lxv7t9FUoasJ4AaABAg`  
+- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @catcutecutz · id `Ugzle14lxv7t9FUoasJ4AaABAg`  
   „4/4“
 - 2026-11-28 · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #short · @WildlyTrue65 · id `Ugyl7K3EuLrka8M4V2Z4AaABAg`  
   „4/4❤“
@@ -172,10 +176,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-23 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @cloudynbarlan6435 · id `UgyAPg-jnVZz_9YWjpd4AaABAg`  
   „3/4, 95-236“
-- 2026-11-22 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @jilliancunanan-h2f · id `UgzhmugeGevGvIl3FGd4AaABAg`  
-  „4/4“
-- 2026-11-22 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @thecomedycoolofficial · id `Ugwj_PPtl82jX3Fb8ix4AaABAg`  
-  „4/4 Team Got Correct For Everyone“
 
 ## SONSTIGES (49)
 

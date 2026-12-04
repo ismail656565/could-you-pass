@@ -1,139 +1,187 @@
 {
- "fetched": "2026-12-03T13:10",
+ "fetched": "2026-12-04T06:21",
  "channel": "COULD YOU PASS?",
- "subscribers": "240",
+ "subscribers": "255",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 40754,
-    "engagedViews": 23381
+    "views": 42684,
+    "engagedViews": 24502
    },
    {
     "country": "PH",
-    "views": 9422,
-    "engagedViews": 5189
+    "views": 10292,
+    "engagedViews": 5640
    },
    {
     "country": "GB",
-    "views": 5601,
-    "engagedViews": 3114
+    "views": 5898,
+    "engagedViews": 3282
    },
    {
     "country": "IN",
-    "views": 4544,
-    "engagedViews": 2432
+    "views": 4735,
+    "engagedViews": 2540
    },
    {
     "country": "ID",
-    "views": 3099,
-    "engagedViews": 1597
+    "views": 3392,
+    "engagedViews": 1745
    },
    {
     "country": "CA",
-    "views": 2319,
-    "engagedViews": 1336
+    "views": 2493,
+    "engagedViews": 1442
    },
    {
     "country": "MY",
-    "views": 1863,
-    "engagedViews": 988
+    "views": 2072,
+    "engagedViews": 1095
    },
    {
     "country": "DE",
-    "views": 1594,
-    "engagedViews": 874
-   },
-   {
-    "country": "AU",
-    "views": 1184,
-    "engagedViews": 726
+    "views": 1712,
+    "engagedViews": 933
    },
    {
     "country": "IT",
-    "views": 1158,
-    "engagedViews": 637
+    "views": 1329,
+    "engagedViews": 719
+   },
+   {
+    "country": "AU",
+    "views": 1238,
+    "engagedViews": 761
    },
    {
     "country": "SE",
-    "views": 1064,
-    "engagedViews": 606
+    "views": 1190,
+    "engagedViews": 674
    },
    {
     "country": "NL",
-    "views": 1061,
-    "engagedViews": 595
+    "views": 1110,
+    "engagedViews": 618
    },
    {
     "country": "SA",
-    "views": 1011,
-    "engagedViews": 545
+    "views": 1102,
+    "engagedViews": 600
    },
    {
     "country": "ZA",
-    "views": 964,
-    "engagedViews": 534
+    "views": 1066,
+    "engagedViews": 591
    },
    {
     "country": "AE",
-    "views": 869,
-    "engagedViews": 481
+    "views": 970,
+    "engagedViews": 534
    }
   ],
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 52780,
-    "engagedViews": 29152
+    "views": 56569,
+    "engagedViews": 31221
    },
    {
     "deviceType": "TV",
-    "views": 25125,
-    "engagedViews": 12716
+    "views": 26668,
+    "engagedViews": 13519
    },
    {
     "deviceType": "TABLET",
-    "views": 20430,
-    "engagedViews": 12648
+    "views": 21698,
+    "engagedViews": 13401
    },
    {
     "deviceType": "DESKTOP",
-    "views": 4252,
-    "engagedViews": 2730
+    "views": 4377,
+    "engagedViews": 2811
    }
   ],
   "ageGroups": [
    {
     "ageGroup": "age13-17",
-    "viewerPercentage": 11.9
+    "viewerPercentage": 11.8
    },
    {
     "ageGroup": "age18-24",
-    "viewerPercentage": 4
+    "viewerPercentage": 4.2
    },
    {
     "ageGroup": "age25-34",
-    "viewerPercentage": 22
+    "viewerPercentage": 22.3
    },
    {
     "ageGroup": "age35-44",
-    "viewerPercentage": 33.2
+    "viewerPercentage": 33.4
    },
    {
     "ageGroup": "age45-54",
-    "viewerPercentage": 12.7
+    "viewerPercentage": 12.8
    },
    {
     "ageGroup": "age55-64",
-    "viewerPercentage": 5.1
+    "viewerPercentage": 5
    },
    {
     "ageGroup": "age65-",
-    "viewerPercentage": 11.2
+    "viewerPercentage": 10.5
    }
   ]
  },
  "videos": [
+  {
+   "id": "tChQfm0xfNE",
+   "title": "Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 #shorts",
+   "published": "2026-12-03T20:00:28Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 29,
+   "publicViews": "1083",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
+   "id": "7E8TvDymzbg",
+   "title": "Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts",
+   "published": "2026-12-03T17:00:06Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 29,
+   "publicViews": "1403",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
   {
    "id": "gBT-go8jH8M",
    "title": "Flag Quiz: 100 Flags in 3 Seconds – Can You Get 80? 🌍",
@@ -141,7 +189,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 644,
-   "publicViews": "0",
+   "publicViews": "42",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,57 +213,9 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "885",
+   "publicViews": "2728",
    "status": {
     "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   }
-  },
-  {
-   "id": "7E8TvDymzbg",
-   "title": "Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts",
-   "published": "2026-12-03T09:05:30Z",
-   "retention": [],
-   "trafficSources": {},
-   "durationSec": 29,
-   "publicViews": "0",
-   "status": {
-    "privacyStatus": "private",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   }
-  },
-  {
-   "id": "tChQfm0xfNE",
-   "title": "Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 #shorts",
-   "published": "2026-12-03T09:04:33Z",
-   "retention": [],
-   "trafficSources": {},
-   "durationSec": 29,
-   "publicViews": "0",
-   "status": {
-    "privacyStatus": "private",
     "madeForKids": false,
     "selfDeclaredMadeForKids": false,
     "embeddable": true,
@@ -237,7 +237,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "1172",
+   "publicViews": "2026",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -261,7 +261,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 28,
-   "publicViews": "1659",
+   "publicViews": "2296",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -285,7 +285,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "1667",
+   "publicViews": "3329",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -306,10 +306,525 @@
    "id": "VbC_tGpXodA",
    "title": "Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts",
    "published": "2026-12-01T20:00:06Z",
-   "retention": [],
-   "trafficSources": {},
+   "views": 1250,
+   "engagedViews": 710,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 80.19,
+   "likes": 12,
+   "comments": 2,
+   "subscribersGained": 0,
+   "retention": [
+    [
+     0.01,
+     1.338,
+     0.595
+    ],
+    [
+     0.02,
+     1.328,
+     0.58
+    ],
+    [
+     0.03,
+     1.299,
+     0.564
+    ],
+    [
+     0.04,
+     1.268,
+     0.548
+    ],
+    [
+     0.05,
+     1.227,
+     0.533
+    ],
+    [
+     0.06,
+     1.201,
+     0.518
+    ],
+    [
+     0.07,
+     1.182,
+     0.504
+    ],
+    [
+     0.08,
+     1.163,
+     0.491
+    ],
+    [
+     0.09,
+     1.147,
+     0.478
+    ],
+    [
+     0.1,
+     1.142,
+     0.467
+    ],
+    [
+     0.11,
+     1.134,
+     0.456
+    ],
+    [
+     0.12,
+     1.124,
+     0.446
+    ],
+    [
+     0.13,
+     1.115,
+     0.436
+    ],
+    [
+     0.14,
+     1.115,
+     0.427
+    ],
+    [
+     0.15,
+     1.114,
+     0.418
+    ],
+    [
+     0.16,
+     1.103,
+     0.41
+    ],
+    [
+     0.17,
+     1.096,
+     0.403
+    ],
+    [
+     0.18,
+     1.087,
+     0.396
+    ],
+    [
+     0.19,
+     1.079,
+     0.39
+    ],
+    [
+     0.2,
+     1.066,
+     0.385
+    ],
+    [
+     0.21,
+     1.056,
+     0.38
+    ],
+    [
+     0.22,
+     1.049,
+     0.375
+    ],
+    [
+     0.23,
+     1.032,
+     0.371
+    ],
+    [
+     0.24,
+     1.017,
+     0.368
+    ],
+    [
+     0.25,
+     1.001,
+     0.366
+    ],
+    [
+     0.26,
+     0.973,
+     0.363
+    ],
+    [
+     0.27,
+     0.956,
+     0.361
+    ],
+    [
+     0.28,
+     0.934,
+     0.36
+    ],
+    [
+     0.29,
+     0.917,
+     0.359
+    ],
+    [
+     0.3,
+     0.907,
+     0.358
+    ],
+    [
+     0.31,
+     0.904,
+     0.358
+    ],
+    [
+     0.32,
+     0.901,
+     0.358
+    ],
+    [
+     0.33,
+     0.893,
+     0.358
+    ],
+    [
+     0.34,
+     0.885,
+     0.358
+    ],
+    [
+     0.35,
+     0.88,
+     0.358
+    ],
+    [
+     0.36,
+     0.872,
+     0.359
+    ],
+    [
+     0.37,
+     0.868,
+     0.36
+    ],
+    [
+     0.38,
+     0.862,
+     0.361
+    ],
+    [
+     0.39,
+     0.853,
+     0.362
+    ],
+    [
+     0.4,
+     0.851,
+     0.364
+    ],
+    [
+     0.41,
+     0.844,
+     0.365
+    ],
+    [
+     0.42,
+     0.841,
+     0.367
+    ],
+    [
+     0.43,
+     0.837,
+     0.369
+    ],
+    [
+     0.44,
+     0.828,
+     0.371
+    ],
+    [
+     0.45,
+     0.817,
+     0.373
+    ],
+    [
+     0.46,
+     0.808,
+     0.376
+    ],
+    [
+     0.47,
+     0.799,
+     0.378
+    ],
+    [
+     0.48,
+     0.782,
+     0.381
+    ],
+    [
+     0.49,
+     0.776,
+     0.384
+    ],
+    [
+     0.5,
+     0.772,
+     0.387
+    ],
+    [
+     0.51,
+     0.765,
+     0.391
+    ],
+    [
+     0.52,
+     0.762,
+     0.394
+    ],
+    [
+     0.53,
+     0.763,
+     0.398
+    ],
+    [
+     0.54,
+     0.763,
+     0.402
+    ],
+    [
+     0.55,
+     0.761,
+     0.406
+    ],
+    [
+     0.56,
+     0.752,
+     0.411
+    ],
+    [
+     0.57,
+     0.751,
+     0.415
+    ],
+    [
+     0.58,
+     0.745,
+     0.42
+    ],
+    [
+     0.59,
+     0.735,
+     0.424
+    ],
+    [
+     0.6,
+     0.732,
+     0.429
+    ],
+    [
+     0.61,
+     0.732,
+     0.434
+    ],
+    [
+     0.62,
+     0.728,
+     0.438
+    ],
+    [
+     0.63,
+     0.725,
+     0.443
+    ],
+    [
+     0.64,
+     0.723,
+     0.448
+    ],
+    [
+     0.65,
+     0.718,
+     0.452
+    ],
+    [
+     0.66,
+     0.703,
+     0.457
+    ],
+    [
+     0.67,
+     0.697,
+     0.461
+    ],
+    [
+     0.68,
+     0.693,
+     0.465
+    ],
+    [
+     0.69,
+     0.684,
+     0.47
+    ],
+    [
+     0.7,
+     0.68,
+     0.474
+    ],
+    [
+     0.71,
+     0.682,
+     0.478
+    ],
+    [
+     0.72,
+     0.68,
+     0.482
+    ],
+    [
+     0.73,
+     0.677,
+     0.486
+    ],
+    [
+     0.74,
+     0.677,
+     0.49
+    ],
+    [
+     0.75,
+     0.677,
+     0.494
+    ],
+    [
+     0.76,
+     0.672,
+     0.498
+    ],
+    [
+     0.77,
+     0.673,
+     0.502
+    ],
+    [
+     0.78,
+     0.672,
+     0.506
+    ],
+    [
+     0.79,
+     0.669,
+     0.51
+    ],
+    [
+     0.8,
+     0.672,
+     0.514
+    ],
+    [
+     0.81,
+     0.673,
+     0.519
+    ],
+    [
+     0.82,
+     0.67,
+     0.523
+    ],
+    [
+     0.83,
+     0.672,
+     0.528
+    ],
+    [
+     0.84,
+     0.67,
+     0.532
+    ],
+    [
+     0.85,
+     0.672,
+     0.537
+    ],
+    [
+     0.86,
+     0.659,
+     0.542
+    ],
+    [
+     0.87,
+     0.631,
+     0.547
+    ],
+    [
+     0.88,
+     0.614,
+     0.552
+    ],
+    [
+     0.89,
+     0.597,
+     0.558
+    ],
+    [
+     0.9,
+     0.576,
+     0.563
+    ],
+    [
+     0.91,
+     0.558,
+     0.569
+    ],
+    [
+     0.92,
+     0.552,
+     0.574
+    ],
+    [
+     0.93,
+     0.537,
+     0.58
+    ],
+    [
+     0.94,
+     0.5,
+     0.585
+    ],
+    [
+     0.95,
+     0.466,
+     0.591
+    ],
+    [
+     0.96,
+     0.421,
+     0.596
+    ],
+    [
+     0.97,
+     0.359,
+     0.6
+    ],
+    [
+     0.98,
+     0.255,
+     0.604
+    ],
+    [
+     0.99,
+     0.255,
+     0.608
+    ],
+    [
+     1,
+     0.255,
+     0.611
+    ]
+   ],
+   "trafficSources": {
+    "SHORTS": 1202,
+    "YT_SEARCH": 43,
+    "YT_CHANNEL": 2,
+    "YT_OTHER_PAGE": 2,
+    "SUBSCRIBER": 1,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 28,
-   "publicViews": "2051",
+   "publicViews": "2112",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -324,16 +839,531 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.568
   },
   {
    "id": "2ZD1mTERB-I",
    "title": "Guess the Language #1: Which One Is Lao? 🔤 #shorts",
    "published": "2026-12-01T17:00:08Z",
-   "retention": [],
-   "trafficSources": {},
+   "views": 843,
+   "engagedViews": 353,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 70.61,
+   "likes": 9,
+   "comments": 2,
+   "subscribersGained": 1,
+   "retention": [
+    [
+     0.01,
+     1.187,
+     0.467
+    ],
+    [
+     0.02,
+     1.173,
+     0.448
+    ],
+    [
+     0.03,
+     1.136,
+     0.429
+    ],
+    [
+     0.04,
+     1.108,
+     0.409
+    ],
+    [
+     0.05,
+     1.096,
+     0.389
+    ],
+    [
+     0.06,
+     1.088,
+     0.37
+    ],
+    [
+     0.07,
+     1.088,
+     0.352
+    ],
+    [
+     0.08,
+     1.077,
+     0.335
+    ],
+    [
+     0.09,
+     1.074,
+     0.32
+    ],
+    [
+     0.1,
+     1.074,
+     0.306
+    ],
+    [
+     0.11,
+     1.062,
+     0.292
+    ],
+    [
+     0.12,
+     1.057,
+     0.281
+    ],
+    [
+     0.13,
+     1.051,
+     0.27
+    ],
+    [
+     0.14,
+     1.048,
+     0.26
+    ],
+    [
+     0.15,
+     1.031,
+     0.251
+    ],
+    [
+     0.16,
+     1.023,
+     0.243
+    ],
+    [
+     0.17,
+     1.017,
+     0.236
+    ],
+    [
+     0.18,
+     0.997,
+     0.229
+    ],
+    [
+     0.19,
+     0.989,
+     0.224
+    ],
+    [
+     0.2,
+     0.986,
+     0.219
+    ],
+    [
+     0.21,
+     0.977,
+     0.214
+    ],
+    [
+     0.22,
+     0.966,
+     0.21
+    ],
+    [
+     0.23,
+     0.952,
+     0.207
+    ],
+    [
+     0.24,
+     0.943,
+     0.204
+    ],
+    [
+     0.25,
+     0.915,
+     0.202
+    ],
+    [
+     0.26,
+     0.892,
+     0.2
+    ],
+    [
+     0.27,
+     0.887,
+     0.198
+    ],
+    [
+     0.28,
+     0.875,
+     0.196
+    ],
+    [
+     0.29,
+     0.85,
+     0.195
+    ],
+    [
+     0.3,
+     0.841,
+     0.194
+    ],
+    [
+     0.31,
+     0.833,
+     0.193
+    ],
+    [
+     0.32,
+     0.83,
+     0.192
+    ],
+    [
+     0.33,
+     0.827,
+     0.191
+    ],
+    [
+     0.34,
+     0.816,
+     0.19
+    ],
+    [
+     0.35,
+     0.802,
+     0.19
+    ],
+    [
+     0.36,
+     0.793,
+     0.189
+    ],
+    [
+     0.37,
+     0.785,
+     0.189
+    ],
+    [
+     0.38,
+     0.765,
+     0.189
+    ],
+    [
+     0.39,
+     0.751,
+     0.189
+    ],
+    [
+     0.4,
+     0.742,
+     0.189
+    ],
+    [
+     0.41,
+     0.742,
+     0.189
+    ],
+    [
+     0.42,
+     0.745,
+     0.189
+    ],
+    [
+     0.43,
+     0.748,
+     0.19
+    ],
+    [
+     0.44,
+     0.739,
+     0.191
+    ],
+    [
+     0.45,
+     0.739,
+     0.191
+    ],
+    [
+     0.46,
+     0.734,
+     0.192
+    ],
+    [
+     0.47,
+     0.728,
+     0.193
+    ],
+    [
+     0.48,
+     0.711,
+     0.194
+    ],
+    [
+     0.49,
+     0.703,
+     0.196
+    ],
+    [
+     0.5,
+     0.7,
+     0.197
+    ],
+    [
+     0.51,
+     0.697,
+     0.199
+    ],
+    [
+     0.52,
+     0.694,
+     0.201
+    ],
+    [
+     0.53,
+     0.686,
+     0.203
+    ],
+    [
+     0.54,
+     0.68,
+     0.205
+    ],
+    [
+     0.55,
+     0.677,
+     0.208
+    ],
+    [
+     0.56,
+     0.669,
+     0.211
+    ],
+    [
+     0.57,
+     0.663,
+     0.214
+    ],
+    [
+     0.58,
+     0.663,
+     0.217
+    ],
+    [
+     0.59,
+     0.663,
+     0.22
+    ],
+    [
+     0.6,
+     0.657,
+     0.224
+    ],
+    [
+     0.61,
+     0.646,
+     0.228
+    ],
+    [
+     0.62,
+     0.646,
+     0.232
+    ],
+    [
+     0.63,
+     0.646,
+     0.236
+    ],
+    [
+     0.64,
+     0.646,
+     0.241
+    ],
+    [
+     0.65,
+     0.64,
+     0.245
+    ],
+    [
+     0.66,
+     0.632,
+     0.249
+    ],
+    [
+     0.67,
+     0.62,
+     0.254
+    ],
+    [
+     0.68,
+     0.612,
+     0.258
+    ],
+    [
+     0.69,
+     0.598,
+     0.262
+    ],
+    [
+     0.7,
+     0.581,
+     0.266
+    ],
+    [
+     0.71,
+     0.569,
+     0.27
+    ],
+    [
+     0.72,
+     0.564,
+     0.274
+    ],
+    [
+     0.73,
+     0.564,
+     0.277
+    ],
+    [
+     0.74,
+     0.564,
+     0.28
+    ],
+    [
+     0.75,
+     0.564,
+     0.283
+    ],
+    [
+     0.76,
+     0.564,
+     0.286
+    ],
+    [
+     0.77,
+     0.555,
+     0.289
+    ],
+    [
+     0.78,
+     0.547,
+     0.292
+    ],
+    [
+     0.79,
+     0.547,
+     0.294
+    ],
+    [
+     0.8,
+     0.541,
+     0.297
+    ],
+    [
+     0.81,
+     0.541,
+     0.299
+    ],
+    [
+     0.82,
+     0.541,
+     0.301
+    ],
+    [
+     0.83,
+     0.535,
+     0.303
+    ],
+    [
+     0.84,
+     0.53,
+     0.305
+    ],
+    [
+     0.85,
+     0.524,
+     0.307
+    ],
+    [
+     0.86,
+     0.504,
+     0.308
+    ],
+    [
+     0.87,
+     0.482,
+     0.31
+    ],
+    [
+     0.88,
+     0.476,
+     0.312
+    ],
+    [
+     0.89,
+     0.448,
+     0.315
+    ],
+    [
+     0.9,
+     0.433,
+     0.317
+    ],
+    [
+     0.91,
+     0.408,
+     0.319
+    ],
+    [
+     0.92,
+     0.399,
+     0.322
+    ],
+    [
+     0.93,
+     0.377,
+     0.325
+    ],
+    [
+     0.94,
+     0.354,
+     0.327
+    ],
+    [
+     0.95,
+     0.312,
+     0.33
+    ],
+    [
+     0.96,
+     0.269,
+     0.333
+    ],
+    [
+     0.97,
+     0.229,
+     0.336
+    ],
+    [
+     0.98,
+     0.207,
+     0.339
+    ],
+    [
+     0.99,
+     0.204,
+     0.342
+    ],
+    [
+     1,
+     0.204,
+     0.344
+    ]
+   ],
+   "trafficSources": {
+    "SHORTS": 809,
+    "YT_SEARCH": 22,
+    "YT_OTHER_PAGE": 11,
+    "YT_CHANNEL": 1,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 29,
-   "publicViews": "1019",
+   "publicViews": "1089",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -348,16 +1378,531 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.419
   },
   {
    "id": "I6fYv7G_S7s",
    "title": "Flag Quiz #10: Which One Is El Salvador? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-12-01T15:00:01Z",
-   "retention": [],
-   "trafficSources": {},
+   "views": 73,
+   "engagedViews": 33,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 85.02,
+   "likes": 1,
+   "comments": 1,
+   "subscribersGained": 0,
+   "retention": [
+    [
+     0.01,
+     1.333,
+     0.595
+    ],
+    [
+     0.02,
+     1.333,
+     0.577
+    ],
+    [
+     0.03,
+     1.333,
+     0.56
+    ],
+    [
+     0.04,
+     1.333,
+     0.543
+    ],
+    [
+     0.05,
+     1.333,
+     0.527
+    ],
+    [
+     0.06,
+     1.333,
+     0.514
+    ],
+    [
+     0.07,
+     1.333,
+     0.502
+    ],
+    [
+     0.08,
+     1.333,
+     0.492
+    ],
+    [
+     0.09,
+     1.333,
+     0.485
+    ],
+    [
+     0.1,
+     1.333,
+     0.479
+    ],
+    [
+     0.11,
+     1.333,
+     0.474
+    ],
+    [
+     0.12,
+     1.333,
+     0.47
+    ],
+    [
+     0.13,
+     1.333,
+     0.468
+    ],
+    [
+     0.14,
+     1.303,
+     0.466
+    ],
+    [
+     0.15,
+     1.303,
+     0.464
+    ],
+    [
+     0.16,
+     1.273,
+     0.463
+    ],
+    [
+     0.17,
+     1.273,
+     0.462
+    ],
+    [
+     0.18,
+     1.212,
+     0.462
+    ],
+    [
+     0.19,
+     1.212,
+     0.461
+    ],
+    [
+     0.2,
+     1.212,
+     0.461
+    ],
+    [
+     0.21,
+     1.212,
+     0.461
+    ],
+    [
+     0.22,
+     1.182,
+     0.462
+    ],
+    [
+     0.23,
+     1.182,
+     0.462
+    ],
+    [
+     0.24,
+     1.182,
+     0.463
+    ],
+    [
+     0.25,
+     1.151,
+     0.464
+    ],
+    [
+     0.26,
+     1.121,
+     0.465
+    ],
+    [
+     0.27,
+     1.151,
+     0.466
+    ],
+    [
+     0.28,
+     1.091,
+     0.467
+    ],
+    [
+     0.29,
+     1.091,
+     0.468
+    ],
+    [
+     0.3,
+     1.091,
+     0.47
+    ],
+    [
+     0.31,
+     1.091,
+     0.471
+    ],
+    [
+     0.32,
+     1.091,
+     0.472
+    ],
+    [
+     0.33,
+     1.091,
+     0.473
+    ],
+    [
+     0.34,
+     1.091,
+     0.474
+    ],
+    [
+     0.35,
+     1.061,
+     0.475
+    ],
+    [
+     0.36,
+     1.061,
+     0.476
+    ],
+    [
+     0.37,
+     1,
+     0.477
+    ],
+    [
+     0.38,
+     1,
+     0.478
+    ],
+    [
+     0.39,
+     0.97,
+     0.479
+    ],
+    [
+     0.4,
+     0.97,
+     0.48
+    ],
+    [
+     0.41,
+     0.939,
+     0.48
+    ],
+    [
+     0.42,
+     0.939,
+     0.481
+    ],
+    [
+     0.43,
+     0.939,
+     0.482
+    ],
+    [
+     0.44,
+     0.909,
+     0.483
+    ],
+    [
+     0.45,
+     0.909,
+     0.483
+    ],
+    [
+     0.46,
+     0.909,
+     0.484
+    ],
+    [
+     0.47,
+     0.909,
+     0.485
+    ],
+    [
+     0.48,
+     0.879,
+     0.486
+    ],
+    [
+     0.49,
+     0.879,
+     0.487
+    ],
+    [
+     0.5,
+     0.848,
+     0.487
+    ],
+    [
+     0.51,
+     0.848,
+     0.488
+    ],
+    [
+     0.52,
+     0.848,
+     0.489
+    ],
+    [
+     0.53,
+     0.848,
+     0.49
+    ],
+    [
+     0.54,
+     0.848,
+     0.491
+    ],
+    [
+     0.55,
+     0.848,
+     0.492
+    ],
+    [
+     0.56,
+     0.818,
+     0.493
+    ],
+    [
+     0.57,
+     0.788,
+     0.494
+    ],
+    [
+     0.58,
+     0.788,
+     0.495
+    ],
+    [
+     0.59,
+     0.788,
+     0.495
+    ],
+    [
+     0.6,
+     0.788,
+     0.496
+    ],
+    [
+     0.61,
+     0.788,
+     0.497
+    ],
+    [
+     0.62,
+     0.788,
+     0.497
+    ],
+    [
+     0.63,
+     0.788,
+     0.498
+    ],
+    [
+     0.64,
+     0.758,
+     0.498
+    ],
+    [
+     0.65,
+     0.727,
+     0.499
+    ],
+    [
+     0.66,
+     0.697,
+     0.499
+    ],
+    [
+     0.67,
+     0.636,
+     0.499
+    ],
+    [
+     0.68,
+     0.606,
+     0.499
+    ],
+    [
+     0.69,
+     0.606,
+     0.5
+    ],
+    [
+     0.7,
+     0.606,
+     0.5
+    ],
+    [
+     0.71,
+     0.606,
+     0.5
+    ],
+    [
+     0.72,
+     0.606,
+     0.5
+    ],
+    [
+     0.73,
+     0.606,
+     0.5
+    ],
+    [
+     0.74,
+     0.606,
+     0.501
+    ],
+    [
+     0.75,
+     0.576,
+     0.501
+    ],
+    [
+     0.76,
+     0.545,
+     0.502
+    ],
+    [
+     0.77,
+     0.545,
+     0.503
+    ],
+    [
+     0.78,
+     0.545,
+     0.504
+    ],
+    [
+     0.79,
+     0.545,
+     0.505
+    ],
+    [
+     0.8,
+     0.545,
+     0.507
+    ],
+    [
+     0.81,
+     0.545,
+     0.509
+    ],
+    [
+     0.82,
+     0.545,
+     0.51
+    ],
+    [
+     0.83,
+     0.545,
+     0.513
+    ],
+    [
+     0.84,
+     0.545,
+     0.515
+    ],
+    [
+     0.85,
+     0.545,
+     0.517
+    ],
+    [
+     0.86,
+     0.515,
+     0.52
+    ],
+    [
+     0.87,
+     0.515,
+     0.522
+    ],
+    [
+     0.88,
+     0.515,
+     0.525
+    ],
+    [
+     0.89,
+     0.485,
+     0.528
+    ],
+    [
+     0.9,
+     0.455,
+     0.531
+    ],
+    [
+     0.91,
+     0.364,
+     0.534
+    ],
+    [
+     0.92,
+     0.333,
+     0.536
+    ],
+    [
+     0.93,
+     0.333,
+     0.539
+    ],
+    [
+     0.94,
+     0.333,
+     0.541
+    ],
+    [
+     0.95,
+     0.333,
+     0.544
+    ],
+    [
+     0.96,
+     0.333,
+     0.546
+    ],
+    [
+     0.97,
+     0.333,
+     0.548
+    ],
+    [
+     0.98,
+     0.333,
+     0.549
+    ],
+    [
+     0.99,
+     0.333,
+     0.551
+    ],
+    [
+     1,
+     0.333,
+     0.552
+    ]
+   ],
+   "trafficSources": {
+    "SHORTS": 63,
+    "YT_SEARCH": 5,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 1,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 28,
-   "publicViews": "103",
+   "publicViews": "121",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -372,15 +1917,26 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.452
   },
   {
    "id": "h1pQb-z0jc0",
    "title": "Science Quiz in 6 Minutes: Can You Get 20/30? 🔬",
    "published": "2026-12-01T13:00:41Z",
-   "trafficSources": {},
+   "views": 2,
+   "engagedViews": 1,
+   "averageViewDuration": 394,
+   "averageViewPercentage": 107.91999999999999,
+   "likes": 0,
+   "comments": 1,
+   "subscribersGained": 0,
+   "trafficSources": {
+    "RELATED_VIDEO": 2,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 366,
-   "publicViews": "4",
+   "publicViews": "9",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -395,15 +1951,28 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.5
   },
   {
    "id": "EDry2ZADEww",
    "title": "Missing Symbol Flag Quiz #5: Spot the Real Lesotho 🔍 #shorts",
    "published": "2026-12-01T11:00:24Z",
-   "trafficSources": {},
+   "views": 1244,
+   "engagedViews": 704,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 75.25,
+   "likes": 13,
+   "comments": 2,
+   "subscribersGained": 2,
+   "trafficSources": {
+    "SHORTS": 1189,
+    "YT_SEARCH": 52,
+    "YT_OTHER_PAGE": 3,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 28,
-   "publicViews": "1696",
+   "publicViews": "1767",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -418,29 +1987,30 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.566
   },
   {
    "id": "r-nHrpMxHqY",
    "title": "Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #shorts",
    "published": "2026-11-30T20:00:32Z",
-   "views": 957,
-   "engagedViews": 559,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 80.7,
-   "likes": 13,
+   "views": 1789,
+   "engagedViews": 1058,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 84.03,
+   "likes": 31,
    "comments": 2,
-   "subscribersGained": 3,
+   "subscribersGained": 7,
    "trafficSources": {
-    "SHORTS": 929,
-    "YT_SEARCH": 21,
+    "SHORTS": 1731,
+    "YT_SEARCH": 49,
     "SUBSCRIBER": 4,
+    "YT_OTHER_PAGE": 3,
     "YT_CHANNEL": 2,
-    "YT_OTHER_PAGE": 1,
     "NO_LINK_OTHER": 0
    },
    "durationSec": 29,
-   "publicViews": "2508",
+   "publicViews": "2557",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -456,29 +2026,29 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.584
+   "engagedShare": 0.591
   },
   {
    "id": "jn1gUEd7pFg",
    "title": "Flag Quiz #9: Which One Is Jordan? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-11-30T15:00:03Z",
-   "views": 1412,
-   "engagedViews": 765,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 89.86,
-   "likes": 11,
-   "comments": 1,
+   "views": 1992,
+   "engagedViews": 1130,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 87.23,
+   "likes": 17,
+   "comments": 2,
    "subscribersGained": 3,
    "trafficSources": {
-    "SHORTS": 1301,
-    "YT_SEARCH": 93,
-    "SUBSCRIBER": 12,
-    "YT_CHANNEL": 4,
+    "SHORTS": 1868,
+    "YT_SEARCH": 103,
+    "SUBSCRIBER": 14,
+    "YT_CHANNEL": 5,
     "YT_OTHER_PAGE": 2,
     "NO_LINK_OTHER": 0
    },
    "durationSec": 27,
-   "publicViews": "2041",
+   "publicViews": "2048",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -494,29 +2064,29 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.542
+   "engagedShare": 0.567
   },
   {
    "id": "CC7DgW6xbGQ",
    "title": "Upside Down Flag Quiz #2: Spot the Real UK Flag 🙃 #shorts",
    "published": "2026-11-30T13:00:03Z",
-   "views": 1095,
-   "engagedViews": 635,
+   "views": 1119,
+   "engagedViews": 641,
    "averageViewDuration": 25,
-   "averageViewPercentage": 86.41,
+   "averageViewPercentage": 86.45,
    "likes": 13,
    "comments": 1,
    "subscribersGained": 1,
    "trafficSources": {
-    "SHORTS": 1040,
-    "YT_SEARCH": 42,
+    "SHORTS": 1052,
+    "YT_SEARCH": 50,
     "YT_CHANNEL": 9,
-    "SUBSCRIBER": 2,
-    "NO_LINK_OTHER": 1,
-    "YT_OTHER_PAGE": 1
+    "SUBSCRIBER": 4,
+    "YT_OTHER_PAGE": 3,
+    "NO_LINK_OTHER": 1
    },
    "durationSec": 30,
-   "publicViews": "1126",
+   "publicViews": "1135",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -532,21 +2102,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.58
+   "engagedShare": 0.573
   },
   {
    "id": "Y5ZxqN6xMfw",
    "title": "Missing Symbol Flag Quiz #4: Spot the Real Sri Lanka 🔍 #shorts",
    "published": "2026-11-30T11:00:38Z",
-   "views": 1330,
-   "engagedViews": 774,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 74.61,
-   "likes": 22,
+   "views": 2313,
+   "engagedViews": 1303,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 88.31,
+   "likes": 35,
    "comments": 2,
-   "subscribersGained": 4,
+   "subscribersGained": 7,
    "durationSec": 29,
-   "publicViews": "2484",
+   "publicViews": "2493",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -562,21 +2132,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.582
+   "engagedShare": 0.563
   },
   {
    "id": "OSmkGaRm3_w",
    "title": "Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 #shorts",
    "published": "2026-11-29T20:00:10Z",
-   "views": 3283,
-   "engagedViews": 1988,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 89.03,
-   "likes": 49,
+   "views": 3428,
+   "engagedViews": 2072,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 89.52,
+   "likes": 52,
    "comments": 10,
-   "subscribersGained": 6,
+   "subscribersGained": 7,
    "durationSec": 28,
-   "publicViews": "3462",
+   "publicViews": "3464",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -592,16 +2162,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.606
+   "engagedShare": 0.604
   },
   {
    "id": "Oyk4vsWtugY",
    "title": "Flag Quiz #8: Which One Is Moldova? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-11-29T15:00:20Z",
-   "views": 76,
-   "engagedViews": 44,
+   "views": 73,
+   "engagedViews": 43,
    "averageViewDuration": 28,
-   "averageViewPercentage": 104.56999999999998,
+   "averageViewPercentage": 104.25,
    "likes": 4,
    "comments": 1,
    "subscribersGained": 0,
@@ -622,21 +2192,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.579
+   "engagedShare": 0.589
   },
   {
    "id": "H3MZxrvT3wk",
    "title": "Upside Down Flag Quiz #1: Spot the Real Canada 🙃 #shorts",
    "published": "2026-11-29T13:00:24Z",
-   "views": 1931,
-   "engagedViews": 1077,
+   "views": 1988,
+   "engagedViews": 1108,
    "averageViewDuration": 24,
-   "averageViewPercentage": 85.03,
-   "likes": 19,
+   "averageViewPercentage": 84.81,
+   "likes": 23,
    "comments": 4,
    "subscribersGained": 10,
    "durationSec": 29,
-   "publicViews": "2001",
+   "publicViews": "2004",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -652,21 +2222,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.558
+   "engagedShare": 0.557
   },
   {
    "id": "qEkM45oEAVQ",
    "title": "Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts",
    "published": "2026-11-29T11:00:19Z",
-   "views": 7979,
-   "engagedViews": 4418,
-   "averageViewDuration": 27,
-   "averageViewPercentage": 96.61,
-   "likes": 114,
+   "views": 8611,
+   "engagedViews": 4763,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 95.99,
+   "likes": 119,
    "comments": 8,
-   "subscribersGained": 32,
+   "subscribersGained": 35,
    "durationSec": 28,
-   "publicViews": "8692",
+   "publicViews": "8725",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -682,21 +2252,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.554
+   "engagedShare": 0.553
   },
   {
    "id": "WHQWeLuNKD8",
    "title": "Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts",
    "published": "2026-11-28T20:00:30Z",
-   "views": 5027,
-   "engagedViews": 2878,
+   "views": 5269,
+   "engagedViews": 3013,
    "averageViewDuration": 27,
-   "averageViewPercentage": 90.81,
-   "likes": 59,
+   "averageViewPercentage": 90.31,
+   "likes": 62,
    "comments": 7,
-   "subscribersGained": 11,
+   "subscribersGained": 15,
    "durationSec": 30,
-   "publicViews": "5333",
+   "publicViews": "5344",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -712,7 +2282,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.573
+   "engagedShare": 0.572
   },
   {
    "id": "xJjJt2rnFyc",
@@ -747,15 +2317,15 @@
    "id": "-ifCn8Fx2TU",
    "title": "Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-11-28T15:00:06Z",
-   "views": 2552,
-   "engagedViews": 1422,
+   "views": 2564,
+   "engagedViews": 1433,
    "averageViewDuration": 24,
-   "averageViewPercentage": 85.31,
-   "likes": 31,
+   "averageViewPercentage": 85.06,
+   "likes": 32,
    "comments": 4,
    "subscribersGained": 6,
    "durationSec": 29,
-   "publicViews": "2574",
+   "publicViews": "2582",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -771,21 +2341,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.557
+   "engagedShare": 0.559
   },
   {
    "id": "O1JbqPpFWkM",
    "title": "Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible",
    "published": "2026-11-28T13:00:02Z",
-   "views": 99,
-   "engagedViews": 70,
-   "averageViewDuration": 190,
-   "averageViewPercentage": 29.51,
+   "views": 116,
+   "engagedViews": 81,
+   "averageViewDuration": 195,
+   "averageViewPercentage": 30.29,
    "likes": 0,
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 646,
-   "publicViews": "127",
+   "publicViews": "136",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -801,21 +2371,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.707
+   "engagedShare": 0.698
   },
   {
    "id": "QhMUGRgHtRo",
    "title": "Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts",
    "published": "2026-11-28T11:00:27Z",
-   "views": 6659,
-   "engagedViews": 3692,
+   "views": 6678,
+   "engagedViews": 3708,
    "averageViewDuration": 27,
-   "averageViewPercentage": 93.32,
-   "likes": 68,
+   "averageViewPercentage": 93.23,
+   "likes": 69,
    "comments": 9,
    "subscribersGained": 7,
    "durationSec": 29,
-   "publicViews": "6700",
+   "publicViews": "6702",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -831,21 +2401,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.554
+   "engagedShare": 0.555
   },
   {
    "id": "Jm_p9jv8Dp0",
    "title": "Real or Fake Flag? #3 Can You Spot All 4? 🧐 #shorts",
    "published": "2026-11-27T20:00:08Z",
-   "views": 2434,
-   "engagedViews": 1430,
+   "views": 2473,
+   "engagedViews": 1454,
    "averageViewDuration": 26,
-   "averageViewPercentage": 90.1,
+   "averageViewPercentage": 89.93,
    "likes": 35,
    "comments": 5,
    "subscribersGained": 9,
    "durationSec": 29,
-   "publicViews": "2476",
+   "publicViews": "2477",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -867,15 +2437,15 @@
    "id": "3PGS_reIIvk",
    "title": "Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-11-27T15:00:39Z",
-   "views": 8300,
-   "engagedViews": 4853,
+   "views": 8324,
+   "engagedViews": 4864,
    "averageViewDuration": 25,
-   "averageViewPercentage": 92.05,
+   "averageViewPercentage": 92.17,
    "likes": 56,
    "comments": 4,
    "subscribersGained": 14,
    "durationSec": 28,
-   "publicViews": "8333",
+   "publicViews": "8343",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -891,21 +2461,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.585
+   "engagedShare": 0.584
   },
   {
    "id": "byIbXaPWSD8",
    "title": "Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts",
    "published": "2026-11-27T11:00:27Z",
-   "views": 14145,
-   "engagedViews": 7901,
+   "views": 14156,
+   "engagedViews": 7907,
    "averageViewDuration": 27,
-   "averageViewPercentage": 90.73,
+   "averageViewPercentage": 90.72,
    "likes": 183,
    "comments": 8,
    "subscribersGained": 59,
    "durationSec": 30,
-   "publicViews": "14178",
+   "publicViews": "14182",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -927,10 +2497,10 @@
    "id": "A35T3IMDBis",
    "title": "Real or Fake Flag? #2 Can You Spot All 4? 🧐 #shorts",
    "published": "2026-11-26T20:00:01Z",
-   "views": 2251,
-   "engagedViews": 1274,
+   "views": 2260,
+   "engagedViews": 1279,
    "averageViewDuration": 29,
-   "averageViewPercentage": 99.38,
+   "averageViewPercentage": 99.3,
    "likes": 30,
    "comments": 4,
    "subscribersGained": 8,
@@ -957,10 +2527,10 @@
    "id": "bLaUQ0g1SZM",
    "title": "Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-11-26T17:47:38Z",
-   "views": 4107,
-   "engagedViews": 2393,
+   "views": 4110,
+   "engagedViews": 2397,
    "averageViewDuration": 25,
-   "averageViewPercentage": 89.2,
+   "averageViewPercentage": 89.11,
    "likes": 39,
    "comments": 6,
    "subscribersGained": 6,
@@ -987,10 +2557,10 @@
    "id": "as2Vw9pHdFY",
    "title": "Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-11-26T15:00:07Z",
-   "views": 5054,
-   "engagedViews": 2879,
+   "views": 5065,
+   "engagedViews": 2889,
    "averageViewDuration": 24,
-   "averageViewPercentage": 88.4,
+   "averageViewPercentage": 88.36,
    "likes": 40,
    "comments": 3,
    "subscribersGained": 5,
@@ -1017,15 +2587,15 @@
    "id": "N1oIAEWgKZ8",
    "title": "Christmas Quiz 2026 🎄 50 Questions – Can You Get 40?",
    "published": "2026-11-26T13:00:08Z",
-   "views": 78,
-   "engagedViews": 50,
-   "averageViewDuration": 219,
-   "averageViewPercentage": 33.14,
+   "views": 80,
+   "engagedViews": 52,
+   "averageViewDuration": 216,
+   "averageViewPercentage": 32.7,
    "likes": 0,
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 662,
-   "publicViews": "83",
+   "publicViews": "86",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1041,16 +2611,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.641
+   "engagedShare": 0.65
   },
   {
    "id": "mKttO2L8cds",
    "title": "Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #shorts",
    "published": "2026-11-25T19:35:33Z",
    "views": 3953,
-   "engagedViews": 2380,
+   "engagedViews": 2381,
    "averageViewDuration": 25,
-   "averageViewPercentage": 89.55,
+   "averageViewPercentage": 89.49,
    "likes": 31,
    "comments": 4,
    "subscribersGained": 4,
@@ -1107,7 +2677,7 @@
    "id": "NfdySlM8pEo",
    "title": "This Map Is Lying To You #8 🌍 Which Is REALLY Bigger? #shorts",
    "published": "2026-11-24T20:00:36Z",
-   "views": 1026,
+   "views": 1029,
    "engagedViews": 501,
    "averageViewDuration": 32,
    "averageViewPercentage": 90.79,
@@ -1131,21 +2701,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.488
+   "engagedShare": 0.487
   },
   {
    "id": "nRfmP5VG4Ys",
    "title": "Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts",
    "published": "2026-11-24T15:00:29Z",
-   "views": 1327,
-   "engagedViews": 784,
+   "views": 1331,
+   "engagedViews": 785,
    "averageViewDuration": 33,
-   "averageViewPercentage": 94.39,
+   "averageViewPercentage": 94.43,
    "likes": 14,
    "comments": 3,
    "subscribersGained": 2,
    "durationSec": 35,
-   "publicViews": "1332",
+   "publicViews": "1333",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1161,16 +2731,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.591
+   "engagedShare": 0.59
   },
   {
    "id": "pMS8OcHVf0U",
    "title": "Test Your IQ: 12 Hard Riddles – Can You Solve 5? 🧠",
    "published": "2026-11-24T13:00:06Z",
-   "views": 34,
-   "engagedViews": 23,
-   "averageViewDuration": 71,
-   "averageViewPercentage": 26.5,
+   "views": 35,
+   "engagedViews": 24,
+   "averageViewDuration": 68,
+   "averageViewPercentage": 25.480000000000004,
    "likes": 0,
    "comments": 1,
    "subscribersGained": 0,
@@ -1191,16 +2761,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.676
+   "engagedShare": 0.686
   },
   {
    "id": "cNB1_nkWQSo",
    "title": "This Map Is Lying To You #7 🌍 Which Is REALLY Bigger? #shorts",
    "published": "2026-11-23T20:00:19Z",
-   "views": 977,
-   "engagedViews": 482,
+   "views": 981,
+   "engagedViews": 483,
    "averageViewDuration": 30,
-   "averageViewPercentage": 84.32,
+   "averageViewPercentage": 84.24,
    "likes": 13,
    "comments": 1,
    "subscribersGained": 1,
@@ -1221,16 +2791,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.493
+   "engagedShare": 0.492
   },
   {
    "id": "76QnVBBPOc0",
    "title": "Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shorts",
    "published": "2026-11-23T15:00:00Z",
-   "views": 2801,
-   "engagedViews": 1547,
+   "views": 2803,
+   "engagedViews": 1548,
    "averageViewDuration": 27,
-   "averageViewPercentage": 80.8,
+   "averageViewPercentage": 80.76,
    "likes": 56,
    "comments": 6,
    "subscribersGained": 13,
@@ -1287,7 +2857,7 @@
    "id": "_U78PtTz-_o",
    "title": "Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts",
    "published": "2026-11-22T15:00:06Z",
-   "views": 3865,
+   "views": 3866,
    "engagedViews": 2156,
    "averageViewDuration": 28,
    "averageViewPercentage": 84.5,
@@ -1475,7 +3045,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 36,
-   "publicViews": "266",
+   "publicViews": "270",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1497,10 +3067,10 @@
    "id": "zUW_wa21LEg",
    "title": "Test Your IQ: 12 Tricky Riddles – Can You Solve 4? 🧠",
    "published": "2026-11-19T17:13:45Z",
-   "views": 237,
-   "engagedViews": 184,
+   "views": 238,
+   "engagedViews": 185,
    "averageViewDuration": 45,
-   "averageViewPercentage": 11.5,
+   "averageViewPercentage": 11.44,
    "likes": 0,
    "comments": 1,
    "subscribersGained": 0,
@@ -1521,7 +3091,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.776
+   "engagedShare": 0.777
   },
   {
    "id": "W8JH7B5MkBQ",
@@ -1535,7 +3105,7 @@
    "comments": 2,
    "subscribersGained": 0,
    "durationSec": 43,
-   "publicViews": "1046",
+   "publicViews": "1048",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2157,7 +3727,7 @@
    "id": "HzlLhpTPsbk",
    "title": "Only Geniuses Get 6/6 🧠 Tricky Trivia Quiz #shorts",
    "published": "2026-11-10T15:00:16Z",
-   "views": 1559,
+   "views": 1561,
    "engagedViews": 702,
    "averageViewDuration": 25,
    "averageViewPercentage": 52.51,
@@ -2727,10 +4297,10 @@
    "id": "ifkBW33NomU",
    "title": "Are You Well Educated? Hard Quiz – Score 5/15 to Pass 🎓",
    "published": "2026-11-04T13:00:01Z",
-   "views": 3,
-   "engagedViews": 2,
-   "averageViewDuration": 168,
-   "averageViewPercentage": 43.47,
+   "views": 4,
+   "engagedViews": 3,
+   "averageViewDuration": 241,
+   "averageViewPercentage": 62.25999999999999,
    "likes": 0,
    "comments": 0,
    "subscribersGained": 0,
@@ -2751,7 +4321,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.667
+   "engagedShare": 0.75
   },
   {
    "id": "-5vGx-rtRTw",

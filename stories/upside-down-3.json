@@ -1,0 +1,129 @@
+{
+ "id": "upside-down-3",
+ "type": "flagduel",
+ "title": "Upside Down Flag Quiz #3",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "Follow for number 4",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "CHINA",
+   "think": 2.6,
+   "a": {
+    "flag": "cn",
+    "name": "China"
+   },
+   "b": {
+    "flag": "fake/cn-flip",
+    "name": "Upside down"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Which is the real China? Left, or right?",
+    "a": "Left! The big star sits top left, by the pole."
+   },
+   "start": 0.0,
+   "qAudio": "audio/upside-down-3/q1.mp3",
+   "aAudio": "audio/upside-down-3/a1.mp3",
+   "thinkStart": 2.47,
+   "reveal": 5.07,
+   "moveEnd": 5.77,
+   "aStart": 5.62,
+   "end": 8.31
+  },
+  {
+   "level": "MEDIUM",
+   "target": "VIETNAM",
+   "think": 2.3,
+   "a": {
+    "flag": "fake/vn-flip",
+    "name": "Upside down"
+   },
+   "b": {
+    "flag": "vn",
+    "name": "Vietnam"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Vietnam?",
+    "a": "Right! The star points up."
+   },
+   "start": 8.31,
+   "qAudio": "audio/upside-down-3/q2.mp3",
+   "aAudio": "audio/upside-down-3/a2.mp3",
+   "thinkStart": 9.56,
+   "reveal": 11.86,
+   "moveEnd": 12.56,
+   "aStart": 12.41,
+   "end": 14.36
+  },
+  {
+   "level": "HARD",
+   "target": "PHILIPPINES",
+   "think": 2.0,
+   "a": {
+    "flag": "ph",
+    "name": "Philippines"
+   },
+   "b": {
+    "flag": "fake/ph-flip",
+    "name": "Upside down"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Philippines?",
+    "a": "Left! Blue on top. Red on top only flies in wartime."
+   },
+   "start": 14.36,
+   "qAudio": "audio/upside-down-3/q3.mp3",
+   "aAudio": "audio/upside-down-3/a3.mp3",
+   "thinkStart": 15.67,
+   "reveal": 17.67,
+   "moveEnd": 18.37,
+   "aStart": 18.22,
+   "end": 21.73
+  },
+  {
+   "level": "LEGEND",
+   "target": "NEPAL",
+   "think": 1.8,
+   "a": {
+    "flag": "fake/np-mirror",
+    "name": "Mirrored"
+   },
+   "b": {
+    "flag": "np",
+    "name": "Nepal"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. The real Nepal?",
+    "a": "Right! The straight edge is by the pole. Got all four? Go again!"
+   },
+   "start": 21.73,
+   "qAudio": "audio/upside-down-3/q4.mp3",
+   "aAudio": "audio/upside-down-3/a4.mp3",
+   "thinkStart": 23.37,
+   "reveal": 25.17,
+   "moveEnd": 25.87,
+   "aStart": 25.72,
+   "end": 29.29
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 29.29
+}

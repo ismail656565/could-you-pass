@@ -2,6 +2,11 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-04 | [TEST YOUR IQ IN 9 MIN ](dHOAx85LrDA.md) | Clear Think  | 38,037 | 28.0 |
+| 2026-12-04 | [Guess 25 Football Stadiums from Google Earth! – Football Stadium Quiz⚽](sTpEU6bNlmo.md) | Dopamine Quiz | 15,581 | 22.0 |
+| 2026-12-04 | [Name the script](W59J1oyquzM.md) | Chauncey Asks | 1,857,012 | 21.3 |
+| 2026-12-04 | [First To Connect The Words Wins 🚨 #wordgames](WOGi9nOhFUY.md) | Studio Seven | 101,023 | 19.8 |
+| 2026-12-04 | [English Quizz IQ test time](b25y17DtgPI.md) | Math Quiz  | 63,098 | 14.9 |
 | 2026-12-03 | [Can You Name F1 Track From Above? — F1 Track Quiz Part 3🏎️🏁](r0CKWpjxxKU.md) | Dopamine Quiz | 31,191 | 44.1 |
 | 2026-12-03 | [Only 1% Can Make These Impossible Choices! 🤔Would You Rather? 🤔 The Ul](wjRKNqRYIV8.md) | Quiz Dolphy | 51,404 | 43.9 |
 | 2026-12-03 | [These 12 Puzzles Will Expose Your Weakness](mYr_WYNMJKo.md) | Quiz Guy | 41,249 | 35.4 |

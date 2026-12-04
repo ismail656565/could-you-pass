@@ -1,0 +1,128 @@
+{
+ "id": "flag-duel-12",
+ "type": "flagduel",
+ "title": "Who Is HUNGARY? Left or Right?",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "Follow for number 13",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "HUNGARY",
+   "think": 2.6,
+   "a": {
+    "flag": "hu",
+    "name": "Hungary"
+   },
+   "b": {
+    "flag": "it",
+    "name": "Italy"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Hungary? Left, or right?",
+    "a": "Left! Hungary's stripes lie flat."
+   },
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-12/q1.mp3",
+   "aAudio": "audio/flag-duel-12/a1.mp3",
+   "thinkStart": 1.84,
+   "reveal": 4.44,
+   "moveEnd": 5.14,
+   "aStart": 4.99,
+   "end": 7.1
+  },
+  {
+   "level": "MEDIUM",
+   "target": "BOLIVIA",
+   "think": 2.3,
+   "a": {
+    "flag": "gh",
+    "name": "Ghana"
+   },
+   "b": {
+    "flag": "bo",
+    "name": "Bolivia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Bolivia?",
+    "a": "Right! A coat of arms, no black star."
+   },
+   "start": 7.1,
+   "qAudio": "audio/flag-duel-12/q2.mp3",
+   "aAudio": "audio/flag-duel-12/a2.mp3",
+   "thinkStart": 8.31,
+   "reveal": 10.61,
+   "moveEnd": 11.31,
+   "aStart": 11.16,
+   "end": 13.29
+  },
+  {
+   "level": "HARD",
+   "target": "COSTA RICA",
+   "think": 2.0,
+   "a": {
+    "flag": "th",
+    "name": "Thailand"
+   },
+   "b": {
+    "flag": "cr",
+    "name": "Costa Rica"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Costa Rica?",
+    "a": "Right! Blue outside, a wide red stripe in the middle."
+   },
+   "start": 13.29,
+   "qAudio": "audio/flag-duel-12/q3.mp3",
+   "aAudio": "audio/flag-duel-12/a3.mp3",
+   "thinkStart": 14.76,
+   "reveal": 16.76,
+   "moveEnd": 17.46,
+   "aStart": 17.31,
+   "end": 20.32
+  },
+  {
+   "level": "LEGEND",
+   "target": "CHAD",
+   "think": 1.8,
+   "a": {
+    "flag": "td",
+    "name": "Chad"
+   },
+   "b": {
+    "flag": "ad",
+    "name": "Andorra"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. Who is Chad?",
+    "a": "Left! Chad has no coat of arms. Got all four? Go again!"
+   },
+   "start": 20.32,
+   "qAudio": "audio/flag-duel-12/q4.mp3",
+   "aAudio": "audio/flag-duel-12/a4.mp3",
+   "thinkStart": 21.72,
+   "reveal": 23.52,
+   "moveEnd": 24.22,
+   "aStart": 24.07,
+   "end": 27.62
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 27.62
+}
