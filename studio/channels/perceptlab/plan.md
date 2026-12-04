@@ -1,7 +1,7 @@
-# Plan 2026-12-03
-Data (median ~370): 6 Facts 1,415, Stare flag 1,399 (57.9 % stayed), Spin sphere 1,249, Stare #2 B&W 505, Blind spot 496, Pulse rings 483 (2 days, above median), Ebbinghaus 87, Ames window 84, Tickle 34. Spin #2 72 and dots-fade #003 99 after 1 day; Spin #3 + spot-impossible (03.12.) 0 – too young.
-Verdict: STARE tests (fixate → your eyes change: flag 1,399, B&W 505, pulse rings 483) are now the most reliable type (3/3 ≥ median); Spin #2 starts weak – Spin verdict 05.12. stays. Plan shifts weight to Stare.
-Competitors (03.12. scan): Dramatic_science e5Kuif7KFeM (3.7×, 374k) "Can you reverse the spin…" + LEVEL tag still the only on-niche outlier; GoodBoyDaily (7×) opinion bait off-niche; MindWarp 3D silent loops. Nothing new to adopt.
+# Plan 2026-12-04
+Data (median ~350): Stare flag 1,399, Spin sphere 1,251, Stare B&W 506, Pulse rings 509, Blind spot 496; NEW: "Which Face of This Cube Is in Front? #004" 348 in 9 h (strongest start since the flag, 20:30 slot). Spin #2 140 (2 days), Spin #3 105 (1 day), dots-fade #003 119 (2 days).
+Verdict: SPIN is fatigued – #2 + #3 = 245 ≪ 700 → Spin series STOPS after #4 (already uploaded, 05.12.). STARE stays the main format (3/3 ≥ median). New signal: AMBIGUOUS FIGURE "which one do you see?" (#004 348 in 9 h) matches the vidIQ "What did you see first? 👇" pattern (4.2M GoodBoyDaily) → becomes the 2nd lane.
+Competitors (04.12. scan): Dramatic_science e5Kuif7KFeM (3.7×) / ksc28Vj9e94 (3.4×) spin-reverse still win for them, but our 3 spin follow-ups lost → not continued. GoodBoyDaily (opinion/movie bait) and MindWarp silent loops off-niche; GoodBoyDaily stays only because its ambiguous-figure shorts are the vidIQ reference.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – EXCEPT spin/stare/op-art plates (camera must stay still there)
@@ -14,26 +14,27 @@ Competitors (03.12. scan): Dramatic_science e5Kuif7KFeM (3.7×, 374k) "Can you r
 ## Rules
 - Every short is a TEST the viewer does: line 1 = instruction or question to "you". Never open with a fact or a name.
 - Something MOVES from frame 0. Static comparisons BANNED.
-- Spin Tests: 13–15 s short-loop format (2 voice lines in the first ~4 s + `tail=9` silent loop, permanent top card "FLIP THE SPIN WITH YOUR MIND" + "LEVEL N", bottom "COMMENT IF YOU DID IT", fade=0, seamless loop, 24-stage cycled plate). New OWN object every time (never golden ball, arrow, faces, dancer).
-- Other tests: 15–30 s, max ~60 words, reveal ~60 %, explanation max 2 lines, last line loops ("Now look again.").
-- Titles: "[Question/instruction to you]? [Series] #N 🧠 #shorts" – e.g. "Can You Make the Dots Spin the Other Way? Spin Test #2 🧠 #shorts".
-- Style: pure black, high-contrast neon/white, object large and centred.
+- Mix: Stare Test 1 in 2, "What Did You See First?" 1 in 3, other own tests rest. No more Spin Tests.
+- STARE: 20–25 s, glowing subject huge on black, slow pulse from frame 0, countdown 20→0 top, switch to white/blank, last line "Blink. Now look again."
+- WHAT DID YOU SEE FIRST: 8–14 s, one own-drawn ambiguous figure (two readings, e.g. vase/faces, duck/rabbit-type – drawn by us, never their images), slow 2-colour pulse that alternately favours each reading, top card "WHAT DID YOU SEE FIRST? 👇", bottom "COMMENT A OR B", one voice line at 0 s, silent loop (`tail`), seamless.
+- Titles: "[Question/instruction to you]? [Series] #N [emoji] #shorts" – "Stare Test #N", "What Did You See First? #N".
+- Style: pure black, high-contrast neon/white, object large and centred. Fact (illusion name + year) only in the description, verified.
 - Do NOT duplicate the v2 queue effects (Ames window, lilac chaser, motion-induced blindness, stepping feet, Shepard tone, static Necker flip, silhouette).
-- Fact (illusion name + year) only in the description or the last line; verified.
 
 ## Queue
-009-spin-2, 010-spin-3, 011-spot-impossible (live), 012-spin-4 (written).
+011-spot-impossible (04.12.), 012-spin-4 (05.12., last spin), 013-stare-bulb (written). Next writer number = 014.
 
 ## Next 3 episodes
-1. 013-stare-3 – EXPLOIT Stare Test #3: "Stare at This Lightbulb for 20 Seconds, Then Look at the Wall 💡 #shorts". Glowing yellow bulb huge on black, slow pulse from frame 0 (never static), countdown 20→0 top, then the screen goes white → the viewer sees a dark afterimage bulb; last line "Blink. It's gone. Now look again." Fact (negative afterimage, photoreceptor fatigue) only in the description. Why: exploit stare flag 1,399. (written: 013-stare-bulb)
-2. 014-stare-4 – EXPLOIT Stare Test #4 (motion aftereffect, own design): "Stare at the Spiral for 20 Seconds. Then Look at Your Hand 🌀 #shorts". Neon cyan/white spiral rotating inward from frame 0 (no camera punch), countdown 20→0, then the spiral stops on black with "LOOK AT YOUR HAND" – the viewer's hand seems to swell/move. Fact (motion aftereffect / "waterfall illusion", described by Robert Addams 1834 – verify 2 sources) only in the description. Why: pulse rings 483 = same mechanism family.
-3. 015-spin-5 – Spin Test #5 ONLY if Spin #2 + #3 ≥ 700 combined on 05.12.: "Can You Flip This Ring of Dots? Spin Test #5 🧠 #shorts" (12 neon dots on a tilted ellipse, LEVEL 5, short-loop format). If the condition fails → 015 = Stare Test #5 instead: "Stare at the Red Dot for 20 Seconds. The Colours Will Swap 🔴 #shorts" (a cyan/red split square, afterimage colour swap, own design).
+1. 014-stare-spiral – EXPLOIT Stare Test #4: "Stare at the Spiral for 20 Seconds. Then Look at Your Hand 🌀 #shorts". Neon cyan/white spiral rotating inward from frame 0 (no punch), countdown 20→0, then black with "LOOK AT YOUR HAND". Fact (motion aftereffect / waterfall illusion, Addams 1834 – 2 sources) in the description. Why: pulse rings 509 = same mechanism.
+2. 015-see-first-1 – EXPERIMENT (vidIQ GoodBoyDaily 6vqmfXILFIM pattern + our #004 348): "What Did You See First? A Vase or Two Faces? #1 👀 #shorts". Own figure–ground drawing (white vase / black profiles, generic faces, no likeness), 10 s loop as described in Rules. Fact: Rubin's vase, Edgar Rubin 1915 (verify) in the description.
+3. 016-stare-colour-swap – EXPLOIT Stare Test #5: "Stare at the Red Dot for 20 Seconds. The Colours Will Swap 🔴 #shorts". Cyan/red split square, black fixation dot, countdown, then a grey square → viewer sees the swapped colours. Fact: complementary afterimage (opponent process, Hering) – description.
 
 ## Experiments
-- Spin Test: verdict 05.12. – #2 + #3 ≥ 700 combined → keep 1 in 3; else stop after #4 (3 below median).
-- Stare Test: 3/3 ≥ median → PROVEN, main format (≥ 1 in 2).
-- Spot-impossible (011): verdict 10.12.; dots-fade #003: verdict 05.12.
-- STOPPED: "Why can't you…" knowledge titles, static comparisons, probability paradoxes, opinion topics.
+- Spin Test: STOPPED after #4 (#2 140, #3 105 → 3 below median incl. #4 if < 350).
+- Stare Test: PROVEN main format.
+- What Did You See First?: verdict after 3 (015, 018, 021); ≥ median → 1 in 2.
+- Spot-impossible (011): verdict 10.12.
+- STOPPED: "Why can't you…" knowledge titles, static comparisons, probability paradoxes, opinion topics, spin tests.
 
 ## Do not
-- No static comparisons, no slow openings, no explanations > 2 lines, no invented statistics, no real-person likeness, no copies of competitor visuals/wording (no golden ball, arrow, faces, dancer, "LEVEL - INTERMEDIATE" wording), no tweet-screenshot formats.
+- No static comparisons, no slow openings, no explanations > 2 lines, no invented statistics, no real-person likeness, no copies of competitor visuals/wording (no golden ball, arrow, dancer, "LEVEL - INTERMEDIATE" wording, no GoodBoyDaily images), no tweet-screenshot formats.

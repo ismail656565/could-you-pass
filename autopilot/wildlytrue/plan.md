@@ -1,8 +1,8 @@
-# Plan 2026-12-03
+# Plan 2026-12-04
 
-Data (median ~365): gaming Oct hits tetris 1,932, nintendosony 1,774, gameboy 1,642; NEW: Pac-Man name 1,170 after 1 day (best start since October, first short with the photo look); Hubble "empty patch" 719, bird blue objects 762, shark 393, crows 343, space animals 175, shrimp 60, Game Boy bomb 154 (2 days, flop). "What If Earth Stopped Spinning for 5 Seconds?" (3D, Y1FJTauxuHs) public 03.12. 21:00 – too young.
-Verdict: gaming = DESIGN/NAME SECRET of a famous game (Pac-Man 1,170, tetris, nintendo) beats object trivia (Game Boy bomb 154) → gaming share up to ~50 % stays, object trivia stopped. Space mystery (Hubble 719) stays as experiment lane.
-Competitors (03.12. scan): unchanged leaders – E. FRANK j7MMYEKv9g4 (26×) / 3CRpIIT5Uvs (22×) / fSIlQncWQ2k (17×) "5 Animals That…" lists; thumb = ONE real animal photo huge (camel, face to camera) + one yellow/white word ("CROSS"); The Wildest Dose dP0-jKtFhzY "What is THAT?!" (23×). Our photo look (03.12.) now matches their real-photo thumbnails.
+Data (median ~365): Pac-Man name 1,230 (gaming design secret, photo look), What If Earth Stopped Spinning (3D, owner) 966 after ~10 h, Hubble empty patch 728, bird blue objects 762, 5 butt-breathers (list #1) 609 after 12 h, shark 393, crows 343, Game Boy bomb 267, space animals 175, shrimp 60.
+Verdict: three lanes are above median on day 1 – gaming design secret, the 3D "What If" and the "5 Animals That…" list. Single-animal stories and object trivia stay stopped. What-If already near the 1,000 bar → expect a pass on 06.12.
+Competitors (04.12. scan): E. FRANK j7MMYEKv9g4 (26.1×, 5.2M), fSIlQncWQ2k (17.9×), gx8KEjauask (7.7×) "5 Animals That…" lists; frames/thumbs: one real animal photo full-bleed, face toward camera, ONE white word label mid-frame ("HUMAN", "UNGUARDED"). The Wildest Dose ExHcCDKOW1U (8.5×) "Why you shouldn't mistake THIS for a…" – look-alike danger hook.
 
 ## VISUAL RULES (owner 30.11.: "more motion")
 - Every beat a NEW visual (hero/number/compare/emojis), never the same visual twice in a row; beats ≤ 3 s in the first 6 s.
@@ -10,33 +10,31 @@ Competitors (03.12. scan): unchanged leaders – E. FRANK j7MMYEKv9g4 (26×) / 3
 - Monetisation rule (owner 01.12.): own selection + explanation every episode, sources in the description, no invented numbers, no brand mascots as images.
 
 ## Rules
-- Mix (new 02.12.): ~50 % gaming design secrets, ~30 % animal LISTS "5 Animals That…", ~20 % SPACE MYSTERY (experiment). NO single-animal stories.
-- Beat 1 (< 2.5 s): surprising result / list promise, hookText ≤ 4 words, all caps.
-- Beat 2 (2.5–6 s): first item or a second surprise with a number – never background/date.
-- Lists: 5 items, 1 beat each (≤ 12 words), count DOWN 5→1, best item last, each a `hero` visual with emoji + label ≤ 22 chars; 30–40 s.
-- Gaming: 25–35 s, 5–7 beats ≤ 14 words, about WHY a famous game looks/works the way it does; one "impact": true at the twist, last beat loops.
-- Space mystery: 25–35 s, beat 1 = the tiny/empty thing ("ONE PIXEL."), beat 2 = the number, `number`/`compare` visuals, last beat loops to the tiny thing.
-- Titles: "5 Animals That [Shock Claim] 😱 #shorts", "The [Thing] That [Did Unusual Thing] [emoji] #shorts", or "[Tiny thing]. [Huge reveal]. [emoji] #shorts". Title case, never slugs.
-- ≥ 2 sources per fact, numbers must match.
+- Mix: ~40 % gaming design secrets, ~30 % "5 Animals That…" lists, ~15 % space mystery, ~15 % "What If…" 3D (only after the 06.12. pass).
+- Beat 1 (< 2.5 s): surprising result / list promise, hookText ≤ 4 words, all caps. Beat 2 (2.5–6 s): first item or a number – never background/date.
+- Lists: 5 items, 1 beat each (≤ 12 words), count DOWN 5→1, best item last, each a full-bleed `photo` (animal face to camera) with a ONE-WORD label (E. FRANK pattern, own word); 30–40 s.
+- Gaming: 25–35 s, 5–7 beats ≤ 14 words, WHY a famous game looks/works the way it does; real cabinet/console photos only; one "impact": true at the twist, last beat loops.
+- Space mystery: 25–35 s, beat 1 = the tiny/empty thing, beat 2 = the number, last beat loops.
+- What If 3D: owner pipeline (src/WhatIf3D.tsx + scripts/whatif_voice.py, queue field "video"), 30–40 s, hypothetical + real physics numbers (2 sources).
+- Titles: "5 Animals That [Shock Claim] 😱 #shorts", "[Game]'s [Thing] [Hidden Reason] [emoji] #shorts", "What If [X] for [N] Seconds? [emoji] #shorts". Title case, never slugs. ≥ 2 sources per fact.
 
 ## Queue
-nintendo-cards (gaming), mario-mustache (gaming), 5-freeze-alive (list #2) – all written.
+mario-mustache (gaming), 5-freeze-alive (list #2), space-invaders-speed (gaming) – written.
 
 ## Next 3 episodes
-1. space-invaders-speed – EXPLOIT gaming design secret: "Space Invaders Got Faster Because of a Hardware Limit 👾 #shorts". Hook "IT WASN'T PLANNED." Beat 2: the fewer aliens on screen, the faster the hardware could draw them – so they sped up. Facts (2 sources, e.g. Smithsonian/Guinness/designer Tomohiro Nishikado interviews): the speed-up was a side effect he kept as the difficulty curve; 1978. theme "retro", 3–4 Commons photos of a real Space Invaders cabinet/board (no sprite drawings), `number` beat for the release year (raw). Why: exploit Pac-Man 1,170 pattern (famous game + hidden reason). (written: queue/2026-11-27-space-invaders-speed.json)
-2. pale-blue-dot – EXPERIMENT space mystery: "Earth Is Smaller Than One Pixel in This Photo 🌍 #shorts". Hook "ONE PIXEL." Beat 2: "Voyager 1 took it in 1990 from about 6 billion km away." Facts (NASA/JPL, 2 sources): Earth ≈ 0.12 pixel, 14 Feb 1990, part of the "Family Portrait". theme "space"; photo beats = the NASA Pale Blue Dot image (public domain) + Voyager photo; `number` 0.12 px. No NASA logos. Why: follows Hubble 719.
-3. what-is-this-glass-frog – EXPERIMENT (Wildest Dose dP0-jKtFhzY pattern, own creature): "What Is THIS? 👀 #shorts". Glass frog, belly-side photo (heart visible) from frame 0 with label "???", name at ~8 s, 3 facts, loop to "???". 20–25 s. CC-licensed photo from Commons.
+1. pale-blue-dot – EXPERIMENT space mystery: "Earth Is Smaller Than One Pixel in This Photo 🌍 #shorts". Hook "ONE PIXEL." Beat 2: "Voyager 1 took it in 1990 from about 6 billion km away." Facts (NASA/JPL): ≈ 0.12 pixel, 14 Feb 1990. theme "space", NASA public-domain photo beats, `number` 0.12. No logos.
+2. 5-animals-mistaken – LIST #3 (Wildest Dose ExHcCDKOW1U look-alike danger hook + E. FRANK list frame, own selection): "5 Harmless-Looking Animals You Should Never Touch 😱 #shorts". Hook "NEVER TOUCH THESE." Count down 5→1 with real CC photos, one-word labels; e.g. blue-ringed octopus (tetrodotoxin), poison dart frog, cone snail, platypus (venomous spur), slow loris (venomous bite) – each fact 2 sources, best last. Why: list lane + competitor outliers.
+3. whatif-tunnel – ONLY if What-If (Y1FJTauxuHs) ≥ 1,000 on 06.12., else "what-is-this-glass-frog": "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts" – fall time ≈ 42 min through a uniform-density Earth (≈ 38 min with real density), top speed ~7.9 km/s at the centre (verify 2 sources: e.g. Am. J. Phys. 2015 Klotz + 1). Built with the owner WhatIf3D pipeline (globe cross-section).
 
 ## Experiments
-- Lists: verdict after 3 (butt-breathers, freeze-alive, + one more).
-- Space mystery: Hubble 719 – verdict after pale-blue-dot (≥ median → 1 in 4).
-- "What If…?" 3D (Y1FJTauxuHs): verdict 06.12. – ≥ 1,000 → 1 per week (owner-built Remotion pipeline, WhatIf3D).
-- "What is THIS?" mystery: verdict 7 days after publish.
-- Photo look (03.12.): Pac-Man 1,170 day 1 – first signal positive; compare stayed % vs. motion look after 3 photo shorts.
-- STOPPED: single-animal stories (4/4 below median), ancient history/disasters, gaming object-trivia (Game Boy bomb 154).
+- "What If…" 3D: verdict 06.12. – ≥ 1,000 → 1 per week.
+- Lists: verdict after 3 (butt-breathers 609 day 1, freeze-alive, never-touch).
+- Space mystery: Hubble 728 → verdict after pale-blue-dot.
+- Photo look: Pac-Man 1,230 + butt-breathers 609 → keep; compare stayed % vs motion look after 3 photo shorts.
+- STOPPED: single-animal stories, ancient history/disasters, gaming object-trivia.
 
 ## Do not
-- No lowercase/slug titles, no real-person faces, no brand mascots or agency logos as images, no old-disaster stories, no background in beat 2, no copied E. FRANK lists ("without sleep", "bringing back", "hybrids", "hunt humans", "look terrifying", "bully apex predators", "defy physics", "strangest natural enemies", "fastest").
+- No lowercase/slug titles, no real-person faces, no brand mascots or agency logos as images, no old-disaster stories, no background in beat 2, no copied E. FRANK lists ("without sleep", "hunt humans", "unreal", "defy physics", "strangest natural enemies", "fastest", "bully apex predators"), no Wildest Dose "rat" look-alike.
 
 ## STRATEGIE 24.11. (Besitzer: „Videos gefallen mir nicht“) – GILT AB SOFORT
 - **Kein Wikimedia-B-Roll mehr.** Grund: Laborvideos mit eingebranntem Messtext, Skalenbalken, unscharf, Motiv passt nicht (Sternhimmel bei „lava“).
@@ -58,3 +56,4 @@ nintendo-cards (gaming), mario-mustache (gaming), 5-freeze-alive (list #2) – a
 - Keine Fotos realer Personen, nur Objekte, Orte und Tiere. Keine Figuren-Zeichnungen (Mario, Pac-Man usw.), nur Fotos echter Automaten oder Konsolen.
 - Emojis nur noch als Nebenrolle (höchstens 1–2 Beats). Keine Glow-Blobs (Hallmark-Anti-AI-Regel).
 - Commons-Rate-Limit: Dateien vorher gezielt aussuchen und prüfen (Suche mit Pausen); keine Bild-URLs aus dem Gedächtnis.
+
