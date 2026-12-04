@@ -25,7 +25,7 @@ Competitors (04.12. scan): Dramatic_science e5Kuif7KFeM (3.7×) / ksc28Vj9e94 (3
 011-spot-impossible (04.12.), 012-spin-4 (05.12., last spin), 013-stare-bulb (written). Next writer number = 014.
 
 ## Next 3 episodes
-1. 014-stare-spiral – EXPLOIT Stare Test #4: "Stare at the Spiral for 20 Seconds. Then Look at Your Hand 🌀 #shorts". Neon cyan/white spiral rotating inward from frame 0 (no punch), countdown 20→0, then black with "LOOK AT YOUR HAND". Fact (motion aftereffect / waterfall illusion, Addams 1834 – 2 sources) in the description. Why: pulse rings 509 = same mechanism. (written: 014-stare-spiral)
+1. 014-stare-spiral – EXPLOIT Stare Test #4: "Stare at the Spiral for 20 Seconds. Then Look at Your Hand 🌀 #shorts". Neon cyan/white spiral rotating inward from frame 0 (no punch), countdown 20→0, then black with "LOOK AT YOUR HAND". Fact (motion aftereffect / waterfall illusion, Addams 1834 – 2 sources) in the description. Why: pulse rings 509 = same mechanism.
 2. 015-see-first-1 – EXPERIMENT (vidIQ GoodBoyDaily 6vqmfXILFIM pattern + our #004 348): "What Did You See First? A Vase or Two Faces? #1 👀 #shorts". Own figure–ground drawing (white vase / black profiles, generic faces, no likeness), 10 s loop as described in Rules. Fact: Rubin's vase, Edgar Rubin 1915 (verify) in the description.
 3. 016-stare-colour-swap – EXPLOIT Stare Test #5: "Stare at the Red Dot for 20 Seconds. The Colours Will Swap 🔴 #shorts". Cyan/red split square, black fixation dot, countdown, then a grey square → viewer sees the swapped colours. Fact: complementary afterimage (opponent process, Hering) – description.
 
