@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-04 21:28
+# Zuschauer-Kommentare – Stand 2026-12-04 22:36
 
-Letzte 21 Tage, ohne unsere eigenen. 126 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -177,8 +177,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-23 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @JetsBigAdventures · id `UgxQ4Q0fN4LZfw-L3PZ4AaABAg`  
   „4/4“
 
-## SONSTIGES (53)
+## SONSTIGES (55)
 
+- 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @NemanjaPolic-e1d8c **[OFFEN]** · id `UgwqwknIDJfngJf1R-54AaABAg`  
+  „Kosovo=Serbia“
+- 2026-12-04 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @LucasFreitas-k5g **[OFFEN]** · id `UgzH3-lbeutK9MOKKoF4AaABAg`  
+  „Whimsy😅“
 - 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @vickyrandhawa6381 **[OFFEN]** · id `Ugyj6sGCz1UcXFTa-MN4AaABAg`  
   „“
 - 2026-12-04 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @kourtneyfowler5552 · id `UgwNIXjP8gXXwU5AcNB4AaABAg`  
