@@ -1,0 +1,643 @@
+{
+ "hookText": "1889.",
+ "music": "sfx/world-trip.wav",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fusajiro_Yamauchi",
+  "https://www.techradar.com/news/nintendo-before-the-nes-a-history-of-play",
+  "https://www.inc.com/sarah-sicard/nintendo-used-to-operate-a-taxi-company-and-allegedly-a-love-hotel/91109471"
+ ],
+ "beats": [
+  {
+   "text": "Nintendo is older than the airplane.",
+   "visual": {
+    "type": "number",
+    "value": 1889,
+    "raw": true,
+    "emoji": "🃏",
+    "label": "Nintendo founded"
+   },
+   "start": 0.25,
+   "end": 2.63
+  },
+  {
+   "text": "Before Mario, it made handmade playing cards in Kyoto.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Nintendo old HQ.jpg",
+    "label": "Kyoto, 1889",
+    "focusY": 40,
+    "fallback": {
+     "type": "flag",
+     "iso": "jp",
+     "label": "Kyoto, 1889"
+    },
+    "src": "wt/wt-nintendo-cards-0.jpg"
+   },
+   "start": 2.63,
+   "end": 6.23
+  },
+  {
+   "text": "They were called hanafuda, Japanese flower cards.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Nintendo Hanafuda.jpg",
+    "label": "Hanafuda",
+    "focusY": 55,
+    "fallback": {
+     "type": "emojis",
+     "items": [
+      "🃏",
+      "🌸",
+      "🍁"
+     ],
+     "label": "Hanafuda"
+    },
+    "src": "wt/wt-nintendo-cards-1.jpg"
+   },
+   "start": 6.23,
+   "end": 9.48
+  },
+  {
+   "text": "For decades, cards were its big business.",
+   "visual": {
+    "type": "number",
+    "value": 1960,
+    "raw": true,
+    "emoji": "🃏",
+    "label": "Still cards"
+   },
+   "start": 9.48,
+   "end": 12.07
+  },
+  {
+   "text": "Then Nintendo got weird. It ran a taxi company.",
+   "impact": true,
+   "visual": {
+    "type": "hero",
+    "emoji": "🚕",
+    "label": "Nintendo taxis"
+   },
+   "start": 12.07,
+   "end": 15.79
+  },
+  {
+   "text": "It sold instant rice. That failed fast.",
+   "visual": {
+    "type": "hero",
+    "emoji": "🍚",
+    "label": "Instant rice"
+   },
+   "start": 15.79,
+   "end": 19.01
+  },
+  {
+   "text": "It even sold a tiny remote-control vacuum cleaner.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🧹",
+     "📡",
+     "🏠"
+    ],
+    "label": "Robot vacuum, 1979"
+   },
+   "start": 19.01,
+   "end": 22.54
+  },
+  {
+   "text": "And then it tried something new: video games.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Nintendo-Famicom-Console-FL.jpg",
+    "label": "Finally: games",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🎮",
+     "label": "Finally: games"
+    },
+    "src": "wt/wt-nintendo-cards-2.jpg"
+   },
+   "start": 22.54,
+   "end": 25.18
+  },
+  {
+   "text": "So the oldest name in gaming started with a deck of cards.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Hanafuda Koi-Koi Setup 1.jpg",
+    "label": "Since 1889",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🃏",
+     "label": "Since 1889"
+    },
+    "src": "wt/wt-nintendo-cards-3.jpg"
+   },
+   "start": 25.18,
+   "end": 29.08
+  }
+ ],
+ "look": "motion",
+ "theme": "retro",
+ "audio": "audio/wt-nintendo-cards.mp3",
+ "captions": [
+  {
+   "word": "Nintendo",
+   "start": 0.25,
+   "end": 0.731
+  },
+  {
+   "word": "is",
+   "start": 0.773,
+   "end": 0.966
+  },
+  {
+   "word": "older",
+   "start": 0.983,
+   "end": 1.32
+  },
+  {
+   "word": "than",
+   "start": 1.349,
+   "end": 1.638
+  },
+  {
+   "word": "the",
+   "start": 1.663,
+   "end": 1.904
+  },
+  {
+   "word": "airplane.",
+   "start": 1.925,
+   "end": 2.406
+  },
+  {
+   "word": "Before",
+   "start": 2.628,
+   "end": 3.035
+  },
+  {
+   "word": "Mario,",
+   "start": 3.07,
+   "end": 3.426
+  },
+  {
+   "word": "it",
+   "start": 3.457,
+   "end": 3.66
+  },
+  {
+   "word": "made",
+   "start": 3.678,
+   "end": 3.983
+  },
+  {
+   "word": "handmade",
+   "start": 4.009,
+   "end": 4.518
+  },
+  {
+   "word": "playing",
+   "start": 4.562,
+   "end": 5.019
+  },
+  {
+   "word": "cards",
+   "start": 5.059,
+   "end": 5.415
+  },
+  {
+   "word": "in",
+   "start": 5.446,
+   "end": 5.649
+  },
+  {
+   "word": "Kyoto.",
+   "start": 5.667,
+   "end": 6.023
+  },
+  {
+   "word": "They",
+   "start": 6.234,
+   "end": 6.541
+  },
+  {
+   "word": "were",
+   "start": 6.568,
+   "end": 6.876
+  },
+  {
+   "word": "called",
+   "start": 6.903,
+   "end": 7.313
+  },
+  {
+   "word": "hanafuda,",
+   "start": 7.349,
+   "end": 7.861
+  },
+  {
+   "word": "Japanese",
+   "start": 7.906,
+   "end": 8.419
+  },
+  {
+   "word": "flower",
+   "start": 8.463,
+   "end": 8.874
+  },
+  {
+   "word": "cards.",
+   "start": 8.909,
+   "end": 9.268
+  },
+  {
+   "word": "For",
+   "start": 9.48,
+   "end": 9.716
+  },
+  {
+   "word": "decades,",
+   "start": 9.736,
+   "end": 10.162
+  },
+  {
+   "word": "cards",
+   "start": 10.199,
+   "end": 10.529
+  },
+  {
+   "word": "were",
+   "start": 10.558,
+   "end": 10.841
+  },
+  {
+   "word": "its",
+   "start": 10.866,
+   "end": 11.102
+  },
+  {
+   "word": "big",
+   "start": 11.123,
+   "end": 11.359
+  },
+  {
+   "word": "business.",
+   "start": 11.379,
+   "end": 11.852
+  },
+  {
+   "word": "Then",
+   "start": 12.073,
+   "end": 12.399
+  },
+  {
+   "word": "Nintendo",
+   "start": 12.428,
+   "end": 12.972
+  },
+  {
+   "word": "got",
+   "start": 13.019,
+   "end": 13.291
+  },
+  {
+   "word": "weird.",
+   "start": 13.315,
+   "end": 13.696
+  },
+  {
+   "word": "It",
+   "start": 13.909,
+   "end": 14.141
+  },
+  {
+   "word": "ran",
+   "start": 14.161,
+   "end": 14.45
+  },
+  {
+   "word": "a",
+   "start": 14.475,
+   "end": 14.649
+  },
+  {
+   "word": "taxi",
+   "start": 14.664,
+   "end": 15.011
+  },
+  {
+   "word": "company.",
+   "start": 15.042,
+   "end": 15.563
+  },
+  {
+   "word": "It",
+   "start": 15.788,
+   "end": 16.027
+  },
+  {
+   "word": "sold",
+   "start": 16.047,
+   "end": 16.405
+  },
+  {
+   "word": "instant",
+   "start": 16.437,
+   "end": 16.974
+  },
+  {
+   "word": "rice.",
+   "start": 17.02,
+   "end": 17.378
+  },
+  {
+   "word": "That",
+   "start": 17.589,
+   "end": 17.932
+  },
+  {
+   "word": "failed",
+   "start": 17.962,
+   "end": 18.419
+  },
+  {
+   "word": "fast.",
+   "start": 18.459,
+   "end": 18.802
+  },
+  {
+   "word": "It",
+   "start": 19.011,
+   "end": 19.227
+  },
+  {
+   "word": "even",
+   "start": 19.246,
+   "end": 19.57
+  },
+  {
+   "word": "sold",
+   "start": 19.598,
+   "end": 19.922
+  },
+  {
+   "word": "a",
+   "start": 19.95,
+   "end": 20.112
+  },
+  {
+   "word": "tiny",
+   "start": 20.126,
+   "end": 20.45
+  },
+  {
+   "word": "remote-control",
+   "start": 20.478,
+   "end": 21.288
+  },
+  {
+   "word": "vacuum",
+   "start": 21.358,
+   "end": 21.79
+  },
+  {
+   "word": "cleaner.",
+   "start": 21.827,
+   "end": 22.313
+  },
+  {
+   "word": "And",
+   "start": 22.535,
+   "end": 22.753
+  },
+  {
+   "word": "then",
+   "start": 22.772,
+   "end": 23.034
+  },
+  {
+   "word": "it",
+   "start": 23.057,
+   "end": 23.231
+  },
+  {
+   "word": "tried",
+   "start": 23.247,
+   "end": 23.552
+  },
+  {
+   "word": "something",
+   "start": 23.578,
+   "end": 24.058
+  },
+  {
+   "word": "new:",
+   "start": 24.1,
+   "end": 24.318
+  },
+  {
+   "word": "video",
+   "start": 24.337,
+   "end": 24.643
+  },
+  {
+   "word": "games.",
+   "start": 24.669,
+   "end": 24.974
+  },
+  {
+   "word": "So",
+   "start": 25.181,
+   "end": 25.351
+  },
+  {
+   "word": "the",
+   "start": 25.365,
+   "end": 25.577
+  },
+  {
+   "word": "oldest",
+   "start": 25.596,
+   "end": 25.934
+  },
+  {
+   "word": "name",
+   "start": 25.964,
+   "end": 26.218
+  },
+  {
+   "word": "in",
+   "start": 26.24,
+   "end": 26.41
+  },
+  {
+   "word": "gaming",
+   "start": 26.425,
+   "end": 26.763
+  },
+  {
+   "word": "started",
+   "start": 26.793,
+   "end": 27.174
+  },
+  {
+   "word": "with",
+   "start": 27.207,
+   "end": 27.462
+  },
+  {
+   "word": "a",
+   "start": 27.484,
+   "end": 27.611
+  },
+  {
+   "word": "deck",
+   "start": 27.622,
+   "end": 27.876
+  },
+  {
+   "word": "of",
+   "start": 27.898,
+   "end": 28.068
+  },
+  {
+   "word": "cards.",
+   "start": 28.082,
+   "end": 28.379
+  }
+ ],
+ "durationInSeconds": 29.08,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.53,
+   "visual": {
+    "type": "number",
+    "value": 1889,
+    "raw": true,
+    "emoji": "🃏",
+    "label": "Nintendo founded"
+   }
+  },
+  {
+   "start": 2.53,
+   "end": 6.13,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Nintendo old HQ.jpg",
+    "label": "Kyoto, 1889",
+    "focusY": 40,
+    "fallback": {
+     "type": "flag",
+     "iso": "jp",
+     "label": "Kyoto, 1889"
+    },
+    "src": "wt/wt-nintendo-cards-0.jpg"
+   }
+  },
+  {
+   "start": 6.13,
+   "end": 9.38,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Nintendo Hanafuda.jpg",
+    "label": "Hanafuda",
+    "focusY": 55,
+    "fallback": {
+     "type": "emojis",
+     "items": [
+      "🃏",
+      "🌸",
+      "🍁"
+     ],
+     "label": "Hanafuda"
+    },
+    "src": "wt/wt-nintendo-cards-1.jpg"
+   }
+  },
+  {
+   "start": 9.38,
+   "end": 11.97,
+   "visual": {
+    "type": "number",
+    "value": 1960,
+    "raw": true,
+    "emoji": "🃏",
+    "label": "Still cards"
+   }
+  },
+  {
+   "start": 11.97,
+   "end": 15.69,
+   "visual": {
+    "type": "hero",
+    "emoji": "🚕",
+    "label": "Nintendo taxis"
+   }
+  },
+  {
+   "start": 15.69,
+   "end": 18.91,
+   "visual": {
+    "type": "hero",
+    "emoji": "🍚",
+    "label": "Instant rice"
+   }
+  },
+  {
+   "start": 18.91,
+   "end": 22.44,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🧹",
+     "📡",
+     "🏠"
+    ],
+    "label": "Robot vacuum, 1979"
+   }
+  },
+  {
+   "start": 22.44,
+   "end": 25.08,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Nintendo-Famicom-Console-FL.jpg",
+    "label": "Finally: games",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🎮",
+     "label": "Finally: games"
+    },
+    "src": "wt/wt-nintendo-cards-2.jpg"
+   }
+  },
+  {
+   "start": 25.08,
+   "end": 29.08,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Hanafuda Koi-Koi Setup 1.jpg",
+    "label": "Since 1889",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🃏",
+     "label": "Since 1889"
+    },
+    "src": "wt/wt-nintendo-cards-3.jpg"
+   }
+  }
+ ],
+ "title": "Nintendo Was Founded in 1889. It Sold Playing Cards. 🃏 #shorts",
+ "script": "Nintendo is older than the airplane. Before Mario, it made handmade playing cards in Kyoto. They were called hanafuda, Japanese flower cards. For decades, cards were its big business. Then Nintendo got weird. It ran a taxi company. It sold instant rice. That failed fast. It even sold a tiny remote-control vacuum cleaner. And then it tried something new: video games. So the oldest name in gaming started with a deck of cards.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.08
+}
