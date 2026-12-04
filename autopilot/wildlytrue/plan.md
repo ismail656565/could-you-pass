@@ -22,7 +22,7 @@ Competitors (04.12. scan): E. FRANK j7MMYEKv9g4 (26.1×, 5.2M), fSIlQncWQ2k (17.
 mario-mustache (gaming), 5-freeze-alive (list #2), space-invaders-speed (gaming) – written.
 
 ## Next 3 episodes
-1. pale-blue-dot – EXPERIMENT space mystery: "Earth Is Smaller Than One Pixel in This Photo 🌍 #shorts". Hook "ONE PIXEL." Beat 2: "Voyager 1 took it in 1990 from about 6 billion km away." Facts (NASA/JPL): ≈ 0.12 pixel, 14 Feb 1990. theme "space", NASA public-domain photo beats, `number` 0.12. No logos.
+1. (written: 2026-11-28-pale-blue-dot.json) pale-blue-dot – EXPERIMENT space mystery: "Earth Is Smaller Than One Pixel in This Photo 🌍 #shorts". Hook "ONE PIXEL." Beat 2: "Voyager 1 took it in 1990 from about 6 billion km away." Facts (NASA/JPL): ≈ 0.12 pixel, 14 Feb 1990. theme "space", NASA public-domain photo beats, `number` 0.12. No logos.
 2. 5-animals-mistaken – LIST #3 (Wildest Dose ExHcCDKOW1U look-alike danger hook + E. FRANK list frame, own selection): "5 Harmless-Looking Animals You Should Never Touch 😱 #shorts". Hook "NEVER TOUCH THESE." Count down 5→1 with real CC photos, one-word labels; e.g. blue-ringed octopus (tetrodotoxin), poison dart frog, cone snail, platypus (venomous spur), slow loris (venomous bite) – each fact 2 sources, best last. Why: list lane + competitor outliers.
 3. whatif-tunnel – ONLY if What-If (Y1FJTauxuHs) ≥ 1,000 on 06.12., else "what-is-this-glass-frog": "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts" – fall time ≈ 42 min through a uniform-density Earth (≈ 38 min with real density), top speed ~7.9 km/s at the centre (verify 2 sources: e.g. Am. J. Phys. 2015 Klotz + 1). Built with the owner WhatIf3D pipeline (globe cross-section).
 
