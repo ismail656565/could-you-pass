@@ -10,6 +10,11 @@
 | 2026-12-04 | [First To Connect The Words Wins 🔗🚨 #shorts #wordgames](VWVsbdjj9I4.md) | Studio Seven | 68,333 | 16.3 |
 | 2026-12-04 | [Name the Gold State: 50 U.S. Map Questions, Easy to Hard](es4Mwg0osbE.md) | Trivia Square | 148,845 | 15.1 |
 | 2026-12-04 | [First To Connect The Words Wins 🔗🚨 #shorts](nQpEviaJ9S4.md) | Studio Seven | 61,365 | 14.6 |
+| 2026-12-04 | [Can You Pass the NEW U.S. Citizenship Test?](lNPaqD36i9U.md) | Trivia Square | 198,285 | 20.1 |
+| 2026-12-04 | [Are You Smarter Than A 12 Year Old? 🤔 #trivia #quiz](lu60ENf3_kI.md) | Studio Seven | 70,456 | 16.8 |
+| 2026-12-04 | [Can You Name 25 MotoGP Tracks From the Outline? – MotoGP Track Quiz🏍️🏁](pDnTz7qtPAM.md) | Dopamine Quiz | 10,082 | 14.2 |
+| 2026-12-04 | [🤯 Would You Rather? 70 Hardest Choices Ever! 🔥 / 😈 Only 1% Can Make Th](fv0mh3XKrYw.md) | Quiz Dolphy | 16,668 | 14.2 |
+| 2026-12-04 | [First To Connect The Words Wins 🔗🚨 #wordgames](DcYQ3eCZOZw.md) | Studio Seven | 59,188 | 14.1 |
 | 2026-12-03 | [Can You Name F1 Track From Above? — F1 Track Quiz Part 3🏎️🏁](r0CKWpjxxKU.md) | Dopamine Quiz | 31,191 | 44.1 |
 | 2026-12-03 | [Only 1% Can Make These Impossible Choices! 🤔Would You Rather? 🤔 The Ul](wjRKNqRYIV8.md) | Quiz Dolphy | 51,404 | 43.9 |
 | 2026-12-03 | [These 12 Puzzles Will Expose Your Weakness](mYr_WYNMJKo.md) | Quiz Guy | 41,249 | 35.4 |
