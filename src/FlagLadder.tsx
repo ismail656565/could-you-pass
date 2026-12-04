@@ -24,6 +24,8 @@ export type LadderRound = {
   aAudio?: string;
   start?: number;
   reveal?: number;
+  /** Rundenende aus der Stimme (Antwort länger als timing.reveal) */
+  end?: number;
 };
 export type LadderStory = {
   id: string;
@@ -35,7 +37,7 @@ export type LadderStory = {
   host?: string;
   rounds: LadderRound[];
   timing?: {intro?: number; think?: number; reveal?: number};
-  hook?: {audio?: string};
+  hook?: {audio?: string; end?: number};
   music?: string;
   musicVolume?: number;
   brand?: string;
@@ -59,14 +61,14 @@ export const ladderTimes = (s: LadderStory) => {
   return s.rounds.map((r) => {
     const start = r.start ?? t;
     const reveal = r.reveal ?? start + 0.35 + think;
-    const end = reveal + rev;
+    const end = r.end ?? reveal + rev;
     t = end;
     return {start, reveal, end, fly: reveal + 0.75};
   });
 };
 export const ladderDuration = (s: LadderStory) => {
   const ts = ladderTimes(s);
-  return ts[ts.length - 1].end + 0.5;
+  return Math.max(ts[ts.length - 1].end + 0.5, s.durationInSeconds ?? 0);
 };
 
 export const FlagLadder: React.FC<LadderStory> = (story) => {
@@ -121,7 +123,7 @@ export const FlagLadder: React.FC<LadderStory> = (story) => {
             {done ? (
               <>
                 <Img src={staticFile(`flags/${rd.flag}.svg`)} style={{width: 84, height: 63, objectFit: 'fill', borderRadius: 4, border: `2px solid ${INK}`, flexShrink: 0}} />
-                <div style={{fontFamily: FONT, fontWeight: 900, fontSize: rd.name.length > 7 ? 18 : rd.name.length > 5 ? 22 : 26, color: '#fff', textShadow: outline(INK, 2), lineHeight: 1.05, overflow: 'hidden'}}>{rd.name.toUpperCase()}</div>
+                <div style={{fontFamily: FONT, fontWeight: 900, fontSize: rd.name.length > 9 ? 15.5 : rd.name.length > 7 ? 18 : rd.name.length > 5 ? 22 : 26, color: '#fff', textShadow: outline(INK, 2), lineHeight: 1.05, overflow: 'hidden'}}>{rd.name.toUpperCase()}</div>
               </>
             ) : (
               <div style={{fontFamily: FONT, fontWeight: 900, fontSize: 40, color: 'rgba(255,255,255,0.45)'}}>?</div>

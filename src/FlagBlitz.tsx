@@ -28,7 +28,7 @@ const BG = [
   ['#6B1D1D', '#9C2F2F'],
   ['#3A2A6B', '#5741A0'],
 ];
-const LEVEL_COLORS: Record<string, string> = {EASY: '#3DA56A', MEDIUM: '#E9B44C', HARD: '#E07A2E', IMPOSSIBLE: '#C8312E'};
+const LEVEL_COLORS: Record<string, string> = {EASY: '#3DA56A', MEDIUM: '#E9B44C', HARD: '#E07A2E', 'VERY HARD': '#D4532B', IMPOSSIBLE: '#C8312E'};
 
 export type BlitzRound = {
   level: string;

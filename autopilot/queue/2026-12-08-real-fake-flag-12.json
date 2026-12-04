@@ -1,0 +1,133 @@
+{
+ "id": "real-fake-flag-12",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #12 Spot the Real Armenia – You Asked for It 🧐 #shorts",
+  "description": "You asked for Armenia – here it is! One flag is real, one has its colours swapped 🧐 Armenia, Gabon, Sierra Leone, Estonia and Bulgaria.\nComment your score out of 5 👇\n\nFollow – Real or Fake Flag #13 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "fake flag",
+   "spot the fake flag",
+   "flag quiz",
+   "guess the flag",
+   "armenia flag",
+   "gabon flag",
+   "sierra leone flag",
+   "estonia flag",
+   "bulgaria flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #13 soon 🔔\nFrom your comments: Armenia 🇦🇲 Which country should be next?\nFollow for #13 soon 🔔 Comment your score /5 AND your country 👇\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-12",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #12",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #13 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "ARMENIA",
+    "a": {
+     "flag": "am",
+     "name": "Armenia"
+    },
+    "b": {
+     "flag": "fake/am-swap",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "You asked for Armenia! Which one is real? Left, or right?",
+     "a": "Left! Red, blue, then orange."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "GABON",
+    "a": {
+     "flag": "fake/ga-swap",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ga",
+     "name": "Gabon"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Gabon?",
+     "a": "Right! Green, yellow, blue, from top to bottom."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "SIERRA LEONE",
+    "a": {
+     "flag": "sl",
+     "name": "Sierra Leone"
+    },
+    "b": {
+     "flag": "fake/sl-swap",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Sierra Leone?",
+     "a": "Left! Green on top, blue at the bottom."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "ESTONIA",
+    "a": {
+     "flag": "fake/ee-swap",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ee",
+     "name": "Estonia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Estonia?",
+     "a": "Right! Blue on top, then black, then white."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "BULGARIA",
+    "a": {
+     "flag": "bg",
+     "name": "Bulgaria"
+    },
+    "b": {
+     "flag": "fake/bg-swap",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Bulgaria?",
+     "a": "Left! White, green, red. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

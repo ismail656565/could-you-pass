@@ -1,0 +1,90 @@
+{
+ "id": "flag-ladder-1",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts",
+  "description": "Ten flags, each one harder than the last – how high can you climb? 🪜 From Japan to Kiribati.\nComment how many you got out of 10 👇\n\nFollow for Flag Ladder #2! 🌍\n\n#flagquiz #guesstheflag #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "can you name all 10 flags",
+   "name the flag",
+   "flags of the world",
+   "country flags",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "How many did you get out of 10? Where did you fall off the ladder? 👇\nFollow for Flag Ladder #2 🔔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-ladder-1",
+  "type": "flagladder",
+  "title": "Flag Ladder #1",
+  "kicker": "CAN YOU NAME",
+  "bg": "day",
+  "host": "se",
+  "hookLine": "Ten flags. Each one harder. How far can you climb?",
+  "timing": {
+   "think": 2.2,
+   "reveal": 1.5
+  },
+  "music": "sfx/ladder-groove.wav",
+  "musicVolume": 0.18,
+  "rounds": [
+   {
+    "flag": "jp",
+    "name": "Japan",
+    "a": "Japan!"
+   },
+   {
+    "flag": "br",
+    "name": "Brazil",
+    "a": "Brazil!"
+   },
+   {
+    "flag": "ca",
+    "name": "Canada",
+    "a": "Canada!"
+   },
+   {
+    "flag": "se",
+    "name": "Sweden",
+    "a": "Sweden!",
+    "bubble": "WAIT… THAT'S ME!"
+   },
+   {
+    "flag": "ar",
+    "name": "Argentina",
+    "a": "Argentina!"
+   },
+   {
+    "flag": "pt",
+    "name": "Portugal",
+    "a": "Portugal!",
+    "q": "Halfway!"
+   },
+   {
+    "flag": "np",
+    "name": "Nepal",
+    "a": "Nepal!"
+   },
+   {
+    "flag": "kg",
+    "name": "Kyrgyzstan",
+    "a": "Kyrgyzstan!",
+    "q": "Getting harder!"
+   },
+   {
+    "flag": "mz",
+    "name": "Mozambique",
+    "a": "Mozambique!"
+   },
+   {
+    "flag": "ki",
+    "name": "Kiribati",
+    "a": "Kiribati! Got all ten? Comment your number!",
+    "q": "Last one!"
+   }
+  ]
+ }
+}

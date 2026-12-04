@@ -1,0 +1,132 @@
+{
+ "id": "missing-symbol-10",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #10: Spot the Real Lebanon – Can You Get 5/5? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Lebanon, Antigua and Barbuda, the Solomon Islands, Mauritania and Cape Verde.\nComment your score out of 5 👇\n\nFollow – Missing Symbol #11 drops soon! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "lebanon flag",
+   "antigua flag",
+   "solomon islands flag",
+   "mauritania flag",
+   "cape verde flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #11 soon 🔔 Comment your score /5 AND your country 👇\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-10",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #10",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #11 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "LEBANON",
+    "a": {
+     "flag": "lb",
+     "name": "Lebanon"
+    },
+    "b": {
+     "flag": "fake/lb-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which is the real Lebanon? Left, or right?",
+     "a": "Left! The green cedar tree in the middle."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "ANTIGUA",
+    "a": {
+     "flag": "fake/ag-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ag",
+     "name": "Antigua"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Antigua and Barbuda?",
+     "a": "Right! A golden sun rising out of the black."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "SOLOMON ISLANDS",
+    "a": {
+     "flag": "fake/sb-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "sb",
+     "name": "Solomon Islands"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Solomon Islands?",
+     "a": "Right! Five stars, not four."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "MAURITANIA",
+    "a": {
+     "flag": "mr",
+     "name": "Mauritania"
+    },
+    "b": {
+     "flag": "fake/mr-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Mauritania?",
+     "a": "Left! A gold star above the crescent."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "CAPE VERDE",
+    "a": {
+     "flag": "fake/cv-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "cv",
+     "name": "Cape Verde"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Cape Verde?",
+     "a": "Right! Ten stars, one for each main island. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

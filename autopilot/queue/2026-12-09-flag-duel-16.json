@@ -1,0 +1,130 @@
+{
+ "id": "flag-duel-16",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #16: Which One Is Tanzania? Can You Get 5/5? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Senegal, the Dominican Republic, Algeria, Lithuania and Tanzania – happy Independence Day, Tanzania (December 9)! 🇹🇿\nComment your score out of 5 👇 Play with a friend – first to 5/5 wins!\n\nFollow – Flag Quiz #17 drops tomorrow! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "senegal vs mali",
+   "panama vs dominican republic",
+   "algeria vs pakistan",
+   "lithuania vs myanmar",
+   "tanzania vs saint kitts",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #17 tomorrow 🔔 Comment your score /5 AND your country 👇 Play with a friend – first to 5/5 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-16",
+  "type": "flagduel",
+  "title": "Who Is TANZANIA? Left or Right?",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #17 TOMORROW",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "SENEGAL",
+    "a": {
+     "flag": "sn",
+     "name": "Senegal"
+    },
+    "b": {
+     "flag": "ml",
+     "name": "Mali"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Senegal? Left, or right?",
+     "a": "Left! Senegal has the green star. Mali has none."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "DOMINICAN REP.",
+    "a": {
+     "flag": "pa",
+     "name": "Panama"
+    },
+    "b": {
+     "flag": "do",
+     "name": "Dominican Rep."
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is the Dominican Republic?",
+     "a": "Right! A white cross, with the coat of arms in the middle."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "ALGERIA",
+    "a": {
+     "flag": "dz",
+     "name": "Algeria"
+    },
+    "b": {
+     "flag": "pk",
+     "name": "Pakistan"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Algeria?",
+     "a": "Left! Green and white halves, with a red crescent."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "LITHUANIA",
+    "a": {
+     "flag": "mm",
+     "name": "Myanmar"
+    },
+    "b": {
+     "flag": "lt",
+     "name": "Lithuania"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Lithuania?",
+     "a": "Right! Plain yellow, green and red. Myanmar adds a big white star."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "TANZANIA",
+    "a": {
+     "flag": "tz",
+     "name": "Tanzania"
+    },
+    "b": {
+     "flag": "kn",
+     "name": "St Kitts & Nevis"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. Who is Tanzania?",
+     "a": "Left! No stars. Tanzania celebrates independence on December ninth! Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

@@ -42,6 +42,34 @@ def main(path, autopilot_module=None):
     outro = tm.get('outro', OUTRO)  # Schlusskarte: kurz halten, sonst wischen alle am Ende weg (Retention-Kurve flag-duel-1)
     long = story.get('format') == 'long'
     t = 0.0
+    if story.get('type') == 'flagladder':
+        # Flag Ladder (FlagLadder.tsx): Hook-Satz ab 0 s, je Runde optional q (ab Start) + a (ab Auflösung)
+        lt = story.get('timing') or {}
+        l_think, l_rev = lt.get('think', 2.2), lt.get('reveal', 1.5)
+        if (story.get('hookLine') or '').strip():
+            dur = clip(story['hookLine'], d / 'hook.mp3')
+            story['hook'] = {'audio': f'audio/{sid}/hook.mp3', 'end': round(dur + 0.1, 2)}
+            t = dur + 0.1
+        else:
+            t = lt.get('intro', 1.6)
+        for i, r in enumerate(story['rounds']):
+            r['start'] = round(t, 2)
+            dq = 0.0
+            if (r.get('q') or '').strip():
+                dq = clip(r['q'], d / f'q{i + 1}.mp3')
+                r['qAudio'] = f'audio/{sid}/q{i + 1}.mp3'
+            r['reveal'] = round(t + max(0.35 + r.get('think', l_think), dq + 0.9), 2)
+            end = r['reveal'] + l_rev
+            if (r.get('a') or '').strip():
+                da = clip(r['a'], d / f'a{i + 1}.mp3')
+                r['aAudio'] = f'audio/{sid}/a{i + 1}.mp3'
+                end = max(end, r['reveal'] + da + 0.25)
+            r['end'] = round(end, 2)
+            t = end
+        story['durationInSeconds'] = round(t + 0.5, 2)
+        p.write_text(json.dumps(story, indent=1, ensure_ascii=False), encoding='utf8')
+        print('Dauer', story['durationInSeconds'], 's')
+        return
     if story.get('type') == 'flagduel' and not (story.get('hookLine') or '').strip():
         # Flag Duel ohne Vorrede: erste gesprochene Worte = Frage 1 (Retention in Sekunde 1)
         story['hook'] = {'start': 0.0, 'end': 0.0}
