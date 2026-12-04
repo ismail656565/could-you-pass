@@ -1185,3 +1185,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Regel neu: ein Fake darf nie einer echten Flagge entsprechen (Wappen weg bei Haiti, Dominikanische Rep., El Salvador, Costa Rica, San Marino, Bolivia = echte Zivilflaggen; Moldova/Andorra ohne Wappen ≈ Rumänien/Tschad; Ghana ohne Stern ≈ Bolivien; Senegal ohne Stern = Mali; Kanada ohne Blatt ≈ Peru).
 - E46 umgesetzt in allen Flaggen-Shorts ab 5.12.: outroSub „FOLLOW – #N+1 TOMORROW“ nur, wenn die nächste Folge wirklich am Folgetag kommt, sonst „FOLLOW – #N+1 SOON“ (keine falschen Versprechen); Pin-Kommentar beginnt mit „Follow for #N+1 tomorrow/soon 🔔“. **FD #16 verspricht #17 für 10.12. → nächster Produktionslauf muss FD #17 am 10.12. anlegen.**
 - 32 neue Fakes in public/flags/fake/ (…-detail = Symbol fehlt, …-swap = Farben vertauscht, ke-nospear); alle per Kontaktbogen gegen das Original gesichtet.
+
+## 2026-12-04 20:40 – Zwischenstand (Besitzer: „272 Abos“)
+- 271 Abos (API 19:39) vs. 226 am 02.12. früh → +45 in ≈ 2,5 T (≈ 18/T).
+- **Wrong Color #1 Ireland 5.368 n. ≈ 1 T** = bester Start seit Tagen (neuer Look wirkt) · MS #7 Argentina 4.610 · FD #11 2.450 · FD #12 2.314 (12:00) · RoF #8 1.995 · RoF #9 1.175 · UD #3 China 1.076 (n. 6 h) · Flashlight #1 755 (n. 3,5 h).
+- Long Flag Blitz #2 (Besitzer-Thumbnail) 60 Views n. 1,3 T → Longs weiter schwach.
+- FD #15 (7.12.) Titel von „Chad“ auf „Luxembourg“ geändert (FD #12 hieß schon „Which One Is Chad?“).
