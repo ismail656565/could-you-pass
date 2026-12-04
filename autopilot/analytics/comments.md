@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-04 19:46
+# Zuschauer-Kommentare – Stand 2026-12-04 20:44
 
-Letzte 21 Tage, ohne unsere eigenen. 124 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 126 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
 | Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨  | 4/4 |
 | Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
 | Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shor | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
 | Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 4/4 |
-| Flag Quiz #7: Which One Is Cuba? The Last One Is Brutal 🌍 #s | 10/10 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,8 +54,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (67)
+## SCORE (68)
 
+- 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @SophioGlonti **[OFFEN]** · id `UgxsH5FGm3mxKInLemR4AaABAg`  
+  „4/4“
 - 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @calmeelelaon · id `Ugw9lWazA5kqoIIAqv54AaABAg`  
   „4/4“
 - 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @AxialDash · id `Ugz2jkWpaFIzZ_YBVHl4AaABAg`  
@@ -174,11 +176,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4!“
 - 2026-11-23 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @JetsBigAdventures · id `UgxQ4Q0fN4LZfw-L3PZ4AaABAg`  
   „4/4“
-- 2026-11-23 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @BashyWashy29 · id `UgwlJeS1R0fIHN7K2iF4AaABAg.AdWbv5lpSroAdZxvQ9M9Uh`  
-  „4/4“
 
-## SONSTIGES (52)
+## SONSTIGES (53)
 
+- 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @vickyrandhawa6381 **[OFFEN]** · id `Ugyj6sGCz1UcXFTa-MN4AaABAg`  
+  „“
 - 2026-12-04 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @kourtneyfowler5552 · id `UgwNIXjP8gXXwU5AcNB4AaABAg`  
   „I don’t know I don’t do countries“
 - 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @BatsvhBatsvh-r1w · id `UgwadcH1X9NGq7r3EUp4AaABAg`  

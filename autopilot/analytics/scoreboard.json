@@ -57,9 +57,9 @@
     "subs": 3.0
    },
    "3 Fragen": {
-    "n": 27,
-    "avgViews": 3581,
-    "medianViews": 2584,
+    "n": 28,
+    "avgViews": 3525,
+    "medianViews": 2540,
     "bestViews": 14188,
     "stayed": 56.2,
     "avgPct": 88.0,
@@ -239,9 +239,9 @@
     "subs": 0
    },
    "–": {
-    "n": 35,
-    "avgViews": 2979,
-    "medianViews": 2265,
+    "n": 36,
+    "avgViews": 2951,
+    "medianViews": 2201,
     "bestViews": 14188,
     "stayed": 54.6,
     "avgPct": 85.8,
@@ -421,9 +421,9 @@
     "subs": 0
    },
    "comic": {
-    "n": 35,
-    "avgViews": 2979,
-    "medianViews": 2265,
+    "n": 36,
+    "avgViews": 2951,
+    "medianViews": 2201,
     "bestViews": 14188,
     "stayed": 54.6,
     "avgPct": 85.8,
@@ -486,9 +486,9 @@
     "subs": 5.0
    },
    "music-tension.wav": {
-    "n": 10,
-    "avgViews": 1931,
-    "medianViews": 2093,
+    "n": 11,
+    "avgViews": 1937,
+    "medianViews": 2049,
     "bestViews": 3431,
     "stayed": 53.7,
     "avgPct": 82.1,
@@ -506,9 +506,9 @@
     "subs": 82.0
    },
    "21:00": {
-    "n": 31,
-    "avgViews": 1175,
-    "medianViews": 959,
+    "n": 32,
+    "avgViews": 1200,
+    "medianViews": 970,
     "bestViews": 5348,
     "stayed": 52.1,
     "avgPct": 71.9,
@@ -1654,7 +1654,7 @@
    "avgPct": 61.96,
    "subs": 0.0,
    "durationSec": 43,
-   "ageDays": 15.1,
+   "ageDays": 15.2,
    "search": null
   },
   {
@@ -2319,7 +2319,7 @@
    "avgPct": 70.61,
    "subs": 1.0,
    "durationSec": 29,
-   "ageDays": 3.1,
+   "ageDays": 3.2,
    "search": 22
   },
   {
@@ -2418,6 +2418,25 @@
    "search": null
   },
   {
+   "file": "2026-12-02-real-fake-flag-8.json",
+   "id": "real-fake-flag-8",
+   "videoId": "uAGb0df1odA",
+   "kind": "short",
+   "title": "Real or Fake Flag? #8 Can You Spot the Real India? 🧐 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "21:00",
+   "publicViews": 1995.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 29,
+   "ageDays": 2.0,
+   "search": null
+  },
+  {
    "file": "auto-2026-11-28-short-4.json",
    "id": "auto-2026-11-28-short-4",
    "videoId": "xJjJt2rnFyc",
@@ -2433,7 +2452,7 @@
    "avgPct": 0.0,
    "subs": 0.0,
    "durationSec": 8,
-   "ageDays": 6.1,
+   "ageDays": 6.2,
    "search": null
   }
  ]
