@@ -1,36 +1,139 @@
 [
  {
-  "id": "Vp7tXkiKy2o",
-  "title": "My Parrot Says One Name Every Night. Nobody Here Has It. #shorts",
-  "views": 462,
-  "start": 137,
-  "at3s": 112,
-  "mid": 62,
-  "end": 40,
+  "id": "blyCHJPmxrI",
+  "title": "He Hired the Cheapest Plumber in Town. Big Mistake. #shorts",
+  "views": 438,
+  "start": 259,
+  "at3s": 247,
+  "mid": 191,
+  "end": 161,
   "cliffs": [
    {
-    "sec": 5.6,
-    "drop": 6.4,
-    "said": "Satz 1: „…is called Margaret. Not me. Not anyone.…“"
+    "sec": 4.3,
+    "drop": 9.2,
+    "said": "Satz 1: „…at the leaking sink and said: stand…“"
    },
    {
-    "sec": 12.8,
-    "drop": 3.8,
-    "said": "Satz 3: „…long ago. She raised this parrot.…“"
+    "sec": 10.9,
+    "drop": 3.1,
+    "said": "Satz 3: „…kitchen was full. An octopus was doing…“"
    }
   ],
   "curve": [
    [
     0.2,
-    137
+    259
+   ],
+   [
+    1.2,
+    253
+   ],
+   [
+    2.3,
+    247
+   ],
+   [
+    3.3,
+    247
+   ],
+   [
+    4.3,
+    237
+   ],
+   [
+    5.3,
+    227
+   ],
+   [
+    6.4,
+    221
+   ],
+   [
+    7.4,
+    212
+   ],
+   [
+    8.4,
+    205
+   ],
+   [
+    9.5,
+    199
+   ],
+   [
+    10.5,
+    191
+   ],
+   [
+    11.5,
+    184
+   ],
+   [
+    12.5,
+    182
+   ],
+   [
+    13.6,
+    177
+   ],
+   [
+    14.6,
+    174
+   ],
+   [
+    15.6,
+    172
+   ],
+   [
+    16.6,
+    171
+   ],
+   [
+    17.7,
+    169
+   ],
+   [
+    18.7,
+    167
+   ],
+   [
+    19.7,
+    161
+   ]
+  ]
+ },
+ {
+  "id": "Vp7tXkiKy2o",
+  "title": "My Parrot Says One Name Every Night. Nobody Here Has It. #shorts",
+  "views": 429,
+  "start": 135,
+  "at3s": 111,
+  "mid": 57,
+  "end": 36,
+  "cliffs": [
+   {
+    "sec": 6.3,
+    "drop": 4.8,
+    "said": "Satz 1: „…Margaret. Not me. Not anyone.…“"
+   },
+   {
+    "sec": 3.1,
+    "drop": 2.4,
+    "said": "Satz 0: „…says: Hello, Margaret.…“"
+   }
+  ],
+  "curve": [
+   [
+    0.2,
+    135
    ],
    [
     1.3,
-    127
+    126
    ],
    [
     2.5,
-    112
+    111
    ],
    [
     3.6,
@@ -38,67 +141,67 @@
    ],
    [
     4.7,
-    96
+    99
    ],
    [
     5.8,
-    79
+    83
    ],
    [
     7.0,
-    68
+    69
    ],
    [
     8.1,
-    64
-   ],
-   [
-    9.2,
-    63
-   ],
-   [
-    10.3,
-    63
-   ],
-   [
-    11.4,
     62
    ],
    [
+    9.2,
+    60
+   ],
+   [
+    10.3,
+    58
+   ],
+   [
+    11.4,
+    57
+   ],
+   [
     12.6,
-    56
+    52
    ],
    [
     13.7,
-    47
+    46
    ],
    [
     14.8,
-    45
+    44
    ],
    [
     15.9,
-    45
+    43
    ],
    [
     17.0,
-    45
-   ],
-   [
-    18.2,
-    45
-   ],
-   [
-    19.3,
-    42
-   ],
-   [
-    20.4,
     41
    ],
    [
-    21.5,
+    18.2,
     40
+   ],
+   [
+    19.3,
+    39
+   ],
+   [
+    20.4,
+    37
+   ],
+   [
+    21.5,
+    36
    ]
   ]
  },
@@ -614,109 +717,6 @@
    [
     22.9,
     75
-   ]
-  ]
- },
- {
-  "id": "fTSG3_kS1SQ",
-  "title": "My Robot Vacuum Avoids One Spot. I Finally Checked. #shorts",
-  "views": 1267,
-  "start": 165,
-  "at3s": 148,
-  "mid": 79,
-  "end": 68,
-  "cliffs": [
-   {
-    "sec": 4.3,
-    "drop": 4.1,
-    "said": "Satz 1: „…Every day it cleans the whole room,…“"
-   },
-   {
-    "sec": 9.2,
-    "drop": 2.2,
-    "said": "Satz 2: „…I moved the furniture. It still beeps…“"
-   }
-  ],
-  "curve": [
-   [
-    0.2,
-    165
-   ],
-   [
-    1.4,
-    155
-   ],
-   [
-    2.5,
-    150
-   ],
-   [
-    3.6,
-    145
-   ],
-   [
-    4.7,
-    133
-   ],
-   [
-    5.9,
-    118
-   ],
-   [
-    7.0,
-    109
-   ],
-   [
-    8.1,
-    101
-   ],
-   [
-    9.2,
-    93
-   ],
-   [
-    10.4,
-    85
-   ],
-   [
-    11.5,
-    79
-   ],
-   [
-    12.6,
-    77
-   ],
-   [
-    13.7,
-    76
-   ],
-   [
-    14.9,
-    76
-   ],
-   [
-    16.0,
-    75
-   ],
-   [
-    17.1,
-    73
-   ],
-   [
-    18.3,
-    71
-   ],
-   [
-    19.4,
-    71
-   ],
-   [
-    20.5,
-    70
-   ],
-   [
-    21.6,
-    69
    ]
   ]
  }
