@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04T05:59",
+ "fetched": "2026-12-04T18:24",
  "channel": "WILDLY TRUE",
  "subscribers": "54",
  "audience": {
@@ -68,13 +68,37 @@
  },
  "videos": [
   {
+   "id": "7GCtphgigQI",
+   "title": "Nintendo Was Founded in 1889. It Sold Playing Cards. 🃏 #shorts",
+   "published": "2026-12-04T17:00:08Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 30,
+   "publicViews": "49",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "Y1FJTauxuHs",
    "title": "What If Earth Stopped Spinning for 5 Seconds? 🌍 #shorts",
    "published": "2026-12-03T19:27:10Z",
    "retention": [],
    "trafficSources": {},
    "durationSec": 38,
-   "publicViews": "1040",
+   "publicViews": "1083",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -98,7 +122,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 34,
-   "publicViews": "609",
+   "publicViews": "898",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -122,7 +146,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "1230",
+   "publicViews": "1242",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1196,7 +1220,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 30,
-   "publicViews": "728",
+   "publicViews": "730",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3376,508 +3400,6 @@
    "likes": 5,
    "comments": 0,
    "subscribersGained": 0,
-   "retention": [
-    [
-     0.01,
-     1.276,
-     0.572
-    ],
-    [
-     0.02,
-     1.276,
-     0.543
-    ],
-    [
-     0.03,
-     1.267,
-     0.514
-    ],
-    [
-     0.04,
-     1.241,
-     0.487
-    ],
-    [
-     0.05,
-     1.233,
-     0.465
-    ],
-    [
-     0.06,
-     1.233,
-     0.447
-    ],
-    [
-     0.07,
-     1.207,
-     0.433
-    ],
-    [
-     0.08,
-     1.181,
-     0.422
-    ],
-    [
-     0.09,
-     1.181,
-     0.414
-    ],
-    [
-     0.1,
-     1.155,
-     0.408
-    ],
-    [
-     0.11,
-     1.155,
-     0.403
-    ],
-    [
-     0.12,
-     1.155,
-     0.399
-    ],
-    [
-     0.13,
-     1.121,
-     0.396
-    ],
-    [
-     0.14,
-     1.095,
-     0.393
-    ],
-    [
-     0.15,
-     1.017,
-     0.392
-    ],
-    [
-     0.16,
-     0.983,
-     0.391
-    ],
-    [
-     0.17,
-     0.957,
-     0.39
-    ],
-    [
-     0.18,
-     0.922,
-     0.391
-    ],
-    [
-     0.19,
-     0.905,
-     0.391
-    ],
-    [
-     0.2,
-     0.879,
-     0.392
-    ],
-    [
-     0.21,
-     0.845,
-     0.393
-    ],
-    [
-     0.22,
-     0.767,
-     0.394
-    ],
-    [
-     0.23,
-     0.767,
-     0.395
-    ],
-    [
-     0.24,
-     0.767,
-     0.396
-    ],
-    [
-     0.25,
-     0.75,
-     0.398
-    ],
-    [
-     0.26,
-     0.724,
-     0.399
-    ],
-    [
-     0.27,
-     0.707,
-     0.401
-    ],
-    [
-     0.28,
-     0.707,
-     0.402
-    ],
-    [
-     0.29,
-     0.69,
-     0.404
-    ],
-    [
-     0.3,
-     0.681,
-     0.406
-    ],
-    [
-     0.31,
-     0.664,
-     0.407
-    ],
-    [
-     0.32,
-     0.672,
-     0.409
-    ],
-    [
-     0.33,
-     0.647,
-     0.411
-    ],
-    [
-     0.34,
-     0.647,
-     0.413
-    ],
-    [
-     0.35,
-     0.629,
-     0.414
-    ],
-    [
-     0.36,
-     0.612,
-     0.416
-    ],
-    [
-     0.37,
-     0.612,
-     0.418
-    ],
-    [
-     0.38,
-     0.586,
-     0.419
-    ],
-    [
-     0.39,
-     0.586,
-     0.42
-    ],
-    [
-     0.4,
-     0.569,
-     0.422
-    ],
-    [
-     0.41,
-     0.569,
-     0.423
-    ],
-    [
-     0.42,
-     0.552,
-     0.424
-    ],
-    [
-     0.43,
-     0.543,
-     0.425
-    ],
-    [
-     0.44,
-     0.534,
-     0.425
-    ],
-    [
-     0.45,
-     0.526,
-     0.426
-    ],
-    [
-     0.46,
-     0.517,
-     0.427
-    ],
-    [
-     0.47,
-     0.509,
-     0.428
-    ],
-    [
-     0.48,
-     0.509,
-     0.429
-    ],
-    [
-     0.49,
-     0.491,
-     0.43
-    ],
-    [
-     0.5,
-     0.491,
-     0.431
-    ],
-    [
-     0.51,
-     0.491,
-     0.433
-    ],
-    [
-     0.52,
-     0.474,
-     0.435
-    ],
-    [
-     0.53,
-     0.474,
-     0.438
-    ],
-    [
-     0.54,
-     0.474,
-     0.441
-    ],
-    [
-     0.55,
-     0.483,
-     0.444
-    ],
-    [
-     0.56,
-     0.483,
-     0.448
-    ],
-    [
-     0.57,
-     0.465,
-     0.453
-    ],
-    [
-     0.58,
-     0.465,
-     0.458
-    ],
-    [
-     0.59,
-     0.465,
-     0.464
-    ],
-    [
-     0.6,
-     0.457,
-     0.47
-    ],
-    [
-     0.61,
-     0.44,
-     0.478
-    ],
-    [
-     0.62,
-     0.422,
-     0.486
-    ],
-    [
-     0.63,
-     0.405,
-     0.496
-    ],
-    [
-     0.64,
-     0.405,
-     0.507
-    ],
-    [
-     0.65,
-     0.388,
-     0.52
-    ],
-    [
-     0.66,
-     0.388,
-     0.535
-    ],
-    [
-     0.67,
-     0.379,
-     0.551
-    ],
-    [
-     0.68,
-     0.362,
-     0.569
-    ],
-    [
-     0.69,
-     0.345,
-     0.588
-    ],
-    [
-     0.7,
-     0.345,
-     0.608
-    ],
-    [
-     0.71,
-     0.345,
-     0.629
-    ],
-    [
-     0.72,
-     0.345,
-     0.649
-    ],
-    [
-     0.73,
-     0.345,
-     0.669
-    ],
-    [
-     0.74,
-     0.345,
-     0.687
-    ],
-    [
-     0.75,
-     0.336,
-     0.705
-    ],
-    [
-     0.76,
-     0.336,
-     0.722
-    ],
-    [
-     0.77,
-     0.336,
-     0.737
-    ],
-    [
-     0.78,
-     0.336,
-     0.751
-    ],
-    [
-     0.79,
-     0.328,
-     0.764
-    ],
-    [
-     0.8,
-     0.328,
-     0.776
-    ],
-    [
-     0.81,
-     0.328,
-     0.787
-    ],
-    [
-     0.82,
-     0.328,
-     0.798
-    ],
-    [
-     0.83,
-     0.328,
-     0.807
-    ],
-    [
-     0.84,
-     0.328,
-     0.817
-    ],
-    [
-     0.85,
-     0.328,
-     0.825
-    ],
-    [
-     0.86,
-     0.328,
-     0.834
-    ],
-    [
-     0.87,
-     0.328,
-     0.842
-    ],
-    [
-     0.88,
-     0.319,
-     0.849
-    ],
-    [
-     0.89,
-     0.319,
-     0.857
-    ],
-    [
-     0.9,
-     0.319,
-     0.864
-    ],
-    [
-     0.91,
-     0.319,
-     0.871
-    ],
-    [
-     0.92,
-     0.319,
-     0.878
-    ],
-    [
-     0.93,
-     0.319,
-     0.884
-    ],
-    [
-     0.94,
-     0.319,
-     0.89
-    ],
-    [
-     0.95,
-     0.319,
-     0.895
-    ],
-    [
-     0.96,
-     0.319,
-     0.9
-    ],
-    [
-     0.97,
-     0.31,
-     0.903
-    ],
-    [
-     0.98,
-     0.302,
-     0.907
-    ],
-    [
-     0.99,
-     0.302,
-     0.909
-    ],
-    [
-     1,
-     0.302,
-     0.911
-    ]
-   ],
    "trafficSources": {
     "SHORTS": 333,
     "YT_SEARCH": 4,
@@ -4062,16 +3584,6 @@
    "likes": 43,
    "comments": 1,
    "subscribersGained": 1,
-   "trafficSources": {
-    "SHORTS": 1684,
-    "YT_OTHER_PAGE": 47,
-    "YT_SEARCH": 37,
-    "EXT_URL": 2,
-    "NO_LINK_OTHER": 1,
-    "SUBSCRIBER": 1,
-    "YT_CHANNEL": 1,
-    "NOTIFICATION": 1
-   },
    "durationSec": 35,
    "publicViews": "1774",
    "status": {
@@ -6089,7 +5601,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 24,
-   "publicViews": "466",
+   "publicViews": "471",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -6586,28 +6098,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.36
-  },
-  {
-   "id": "UX_A6ou0smY",
-   "title": "A METEORITE Crashed Through Her Roof — and Hit HER #shorts",
-   "published": "2026-09-13T14:38:08Z",
-   "durationSec": 23,
-   "publicViews": "0",
-   "status": {
-    "privacyStatus": "private",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   }
   }
  ]
 }
