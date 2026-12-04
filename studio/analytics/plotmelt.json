@@ -1,16 +1,43 @@
 {
  "id": "plotmelt",
  "name": "PlotMelt",
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "subs": 7,
- "views": 8071,
+ "views": 8256,
  "videos": [
+  {
+   "id": "__dp24laL8A",
+   "title": "Grandpa's Clock Stops at 3:17 Every Night. So I Opened It. #shorts",
+   "published": "2026-12-04T05:08:58Z",
+   "seconds": 24,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "4vJeP0l7Gvw",
+   "title": "I Hear Footsteps in My Attic Every Night. So I Climbed Up. #shorts",
+   "published": "2026-12-04T05:06:20Z",
+   "seconds": 22,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "Pg1VUFI5ZUY",
+   "title": "She Found Her Own Handwriting in a 100-Year-Old Diary. #shorts",
+   "published": "2026-12-03T19:30:04Z",
+   "seconds": 21,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "bA4s8Ew3PY4",
    "title": "My Cat Waits at the Fridge Every Night. So I Opened It. #shorts",
    "published": "2026-12-03T14:30:10Z",
    "seconds": 24,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -33,20 +60,11 @@
    "comments": 0
   },
   {
-   "id": "Pg1VUFI5ZUY",
-   "title": "She Found Her Own Handwriting in a 100-Year-Old Diary. #shorts",
-   "published": "2026-12-03T03:13:21Z",
-   "seconds": 21,
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "_Vgh8qB2NvA",
    "title": "My Toaster Wrote 'Behind' on My Toast. So I Looked. #shorts",
    "published": "2026-12-02T19:30:33Z",
    "seconds": 23,
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
@@ -55,7 +73,7 @@
    "title": "He Hired the Cheapest Plumber in Town. Big Mistake. #shorts",
    "published": "2026-12-02T14:30:34Z",
    "seconds": 21,
-   "views": 304,
+   "views": 388,
    "likes": 4,
    "comments": 0
   },
@@ -64,24 +82,30 @@
    "title": "My Parrot Says One Name Every Night. Nobody Here Has It. #shorts",
    "published": "2026-12-01T14:30:36Z",
    "seconds": 23,
-   "views": 430,
-   "likes": 8,
-   "comments": 0
+   "views": 462,
+   "likes": 7,
+   "comments": 0,
+   "a_views": 196,
+   "engaged": 78,
+   "avgPct": 65.6,
+   "avgSec": 15,
+   "subs": 0,
+   "stayed": 39.8
   },
   {
    "id": "WOWxDAfH-GI",
    "title": "My Printer Prints One Page Every Night. I Read It. #shorts",
    "published": "2026-11-29T19:30:20Z",
    "seconds": 19,
-   "views": 131,
+   "views": 132,
    "likes": 1,
    "comments": 0,
-   "a_views": 130,
+   "a_views": 131,
    "engaged": 34,
    "avgPct": 56.2,
    "avgSec": 10,
    "subs": 0,
-   "stayed": 26.2
+   "stayed": 26.0
   },
   {
    "id": "K1rBT2781lI",
@@ -91,12 +115,12 @@
    "views": 1223,
    "likes": 7,
    "comments": 0,
-   "a_views": 1224,
-   "engaged": 440,
+   "a_views": 1221,
+   "engaged": 436,
    "avgPct": 67.2,
    "avgSec": 14,
    "subs": 2,
-   "stayed": 35.9
+   "stayed": 35.7
   },
   {
    "id": "Lvvb-wTU0KU",
@@ -106,12 +130,12 @@
    "views": 642,
    "likes": 3,
    "comments": 0,
-   "a_views": 645,
+   "a_views": 642,
    "engaged": 165,
    "avgPct": 95.4,
    "avgSec": 15,
    "subs": 0,
-   "stayed": 25.6
+   "stayed": 25.7
   },
   {
    "id": "uENUief8Xak",
@@ -151,7 +175,7 @@
    "views": 1267,
    "likes": 7,
    "comments": 0,
-   "a_views": 1266,
+   "a_views": 1267,
    "engaged": 541,
    "avgPct": 95.0,
    "avgSec": 21,
@@ -166,9 +190,9 @@
    "views": 1239,
    "likes": 17,
    "comments": 1,
-   "a_views": 1238,
-   "engaged": 501,
-   "avgPct": 83.0,
+   "a_views": 1239,
+   "engaged": 502,
+   "avgPct": 82.8,
    "avgSec": 19,
    "subs": 2,
    "stayed": 40.5
@@ -181,7 +205,7 @@
    "views": 1359,
    "likes": 17,
    "comments": 0,
-   "a_views": 1355,
+   "a_views": 1357,
    "engaged": 591,
    "avgPct": 79.8,
    "avgSec": 15,
