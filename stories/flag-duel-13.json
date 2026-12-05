@@ -1,0 +1,128 @@
+{
+ "id": "flag-duel-13",
+ "type": "flagduel",
+ "title": "Who Is FINLAND? Left or Right?",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #14 TOMORROW",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "FINLAND",
+   "think": 2.6,
+   "a": {
+    "flag": "fi",
+    "name": "Finland"
+   },
+   "b": {
+    "flag": "is",
+    "name": "Iceland"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Finland? Left, or right?",
+    "a": "Left! Blue cross on white, and Independence Day is on Sunday."
+   },
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-13/q1.mp3",
+   "aAudio": "audio/flag-duel-13/a1.mp3",
+   "thinkStart": 1.79,
+   "reveal": 4.39,
+   "moveEnd": 5.09,
+   "aStart": 4.94,
+   "end": 8.54
+  },
+  {
+   "level": "MEDIUM",
+   "target": "NORWAY",
+   "think": 2.3,
+   "a": {
+    "flag": "dk",
+    "name": "Denmark"
+   },
+   "b": {
+    "flag": "no",
+    "name": "Norway"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Norway?",
+    "a": "Right! Norway adds a blue cross inside the white."
+   },
+   "start": 8.54,
+   "qAudio": "audio/flag-duel-13/q2.mp3",
+   "aAudio": "audio/flag-duel-13/a2.mp3",
+   "thinkStart": 9.63,
+   "reveal": 11.93,
+   "moveEnd": 12.63,
+   "aStart": 12.48,
+   "end": 15.12
+  },
+  {
+   "level": "HARD",
+   "target": "SWEDEN",
+   "think": 2.0,
+   "a": {
+    "flag": "se",
+    "name": "Sweden"
+   },
+   "b": {
+    "flag": "ax",
+    "name": "Aland Islands"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Sweden?",
+    "a": "Left! Just a gold cross. Aland adds red."
+   },
+   "start": 15.12,
+   "qAudio": "audio/flag-duel-13/q3.mp3",
+   "aAudio": "audio/flag-duel-13/a3.mp3",
+   "thinkStart": 16.22,
+   "reveal": 18.22,
+   "moveEnd": 18.92,
+   "aStart": 18.77,
+   "end": 21.57
+  },
+  {
+   "level": "LEGEND",
+   "target": "LIBERIA",
+   "think": 1.8,
+   "a": {
+    "flag": "my",
+    "name": "Malaysia"
+   },
+   "b": {
+    "flag": "lr",
+    "name": "Liberia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. Who is Liberia?",
+    "a": "Right! One white star, no moon. Got all four? Go again!"
+   },
+   "start": 21.57,
+   "qAudio": "audio/flag-duel-13/q4.mp3",
+   "aAudio": "audio/flag-duel-13/a4.mp3",
+   "thinkStart": 23.25,
+   "reveal": 25.05,
+   "moveEnd": 25.75,
+   "aStart": 25.6,
+   "end": 28.84
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 28.84
+}

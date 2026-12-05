@@ -2,6 +2,11 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-05 | [Name the artist by the album cover](9E9SQ9rmelQ.md) | Chauncey Asks | 1,199,130 | 14.1 |
+| 2026-12-05 | [Name the WWII silhouette](67O_wQk8iNI.md) | Chauncey Asks | 1,123,489 | 13.2 |
+| 2026-12-05 | [Guess the Video Game from Bad Drawings](3oCddH1-n8s.md) | Clue Senpai | 124,637 | 12.6 |
+| 2026-12-05 | [Your IQ Is Legendary If You Score 4 Out of 10! Can You Beat This Trick](A6BebvY9wiI.md) | GK STUDIO PRO  | 9,128 | 12.3 |
+| 2026-12-05 | [Guess the F1 Team by Its Old Name — F1 Team Quiz🏎️🏁](8uBQ79eb6WQ.md) | Dopamine Quiz | 8,613 | 12.1 |
 | 2026-12-04 | [TEST YOUR IQ IN 9 MIN ](dHOAx85LrDA.md) | Clear Think  | 38,037 | 28.0 |
 | 2026-12-04 | [Guess 25 Football Stadiums from Google Earth! – Football Stadium Quiz⚽](sTpEU6bNlmo.md) | Dopamine Quiz | 15,581 | 22.0 |
 | 2026-12-04 | [Name the script](W59J1oyquzM.md) | Chauncey Asks | 1,857,012 | 21.3 |

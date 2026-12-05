@@ -713,9 +713,17 @@
    "A",
    "C"
   ],
-  "current": "B",
-  "since": "2026-12-01",
-  "results": {},
+  "current": "A",
+  "since": "2026-12-05",
+  "results": {
+   "B": {
+    "views": 4,
+    "ctr": 1.0,
+    "metric": "views/day",
+    "from": "2026-12-01",
+    "to": "2026-12-05"
+   }
+  },
   "done": false
  },
  "scheduledFor": "2026-12-01T14:00+01:00",

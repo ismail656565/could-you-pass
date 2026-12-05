@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-05 02:32
+# Zuschauer-Kommentare – Stand 2026-12-05 06:13
 
-Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -66,7 +66,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4🎉“
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
   „4/4“
-- 2026-12-04 · Flag Quiz #11: Which One Is Cameroon? The Last One · @madhupatel4505 **[OFFEN]** · id `UgyYKzTeRctVj041Sw14AaABAg.AdvTUjzaS1RAdz542sfGkZ`  
+- 2026-12-04 · Flag Quiz #11: Which One Is Cameroon? The Last One · @madhupatel4505 · id `UgyYKzTeRctVj041Sw14AaABAg.AdvTUjzaS1RAdz542sfGkZ`  
   „4/4 here!❤“
 - 2026-12-03 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @Parham-p8r3z · id `UgysEGxzszjQjQi_kKh4AaABAg`  
   „4/4 noice“
@@ -177,13 +177,15 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-23 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @JetsBigAdventures · id `UgxQ4Q0fN4LZfw-L3PZ4AaABAg`  
   „4/4“
 
-## SONSTIGES (56)
+## SONSTIGES (57)
 
-- 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @efreaimealmendras9265 **[OFFEN]** · id `UgyhXlQlB8vx9vB8Ojp4AaABAg`  
+- 2026-12-05 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @MRS.ASMAULHUSNAA **[OFFEN]** · id `UgyvsI9ALkuRx2M2eft4AaABAg`  
+  „100❤❤❤“
+- 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @efreaimealmendras9265 · id `UgyhXlQlB8vx9vB8Ojp4AaABAg`  
   „The philippines up side down mean war“
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @NemanjaPolic-e1d8c **[OFFEN]** · id `UgwqwknIDJfngJf1R-54AaABAg`  
   „Kosovo=Serbia“
-- 2026-12-04 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @LucasFreitas-k5g **[OFFEN]** · id `UgzH3-lbeutK9MOKKoF4AaABAg`  
+- 2026-12-04 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @LucasFreitas-k5g · id `UgzH3-lbeutK9MOKKoF4AaABAg`  
   „Whimsy😅“
 - 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @vickyrandhawa6381 · id `Ugyj6sGCz1UcXFTa-MN4AaABAg`  
   „“
