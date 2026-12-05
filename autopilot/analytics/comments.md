@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-05 19:21
+# Zuschauer-Kommentare – Stand 2026-12-05 20:23
 
-Letzte 21 Tage, ohne unsere eigenen. 136 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 138 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -177,8 +177,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-24 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @neptuneee_official · id `Ugx-XE0pOon7iw-1Jxx4AaABAg`  
   „4/4!“
 
-## SONSTIGES (62)
+## SONSTIGES (64)
 
+- 2026-12-05 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MichelleFitzgerald-po6fv **[OFFEN]** · id `UgyzcRMRtaz5ynnljiF4AaABAg`  
+  „I got em all correct thank you for this quick quiz😊“
+- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @ILoveTrainsandBins **[OFFEN]** · id `Ugy-kDdsqOr5_SeLr3N4AaABAg`  
+  „St Lucia is the correct answer“
 - 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @Goose4758Leo · id `UgzSh5FqLlg4DyiMBpl4AaABAg`  
   „I got them all“
 - 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @MeenakshiBalaji-u2x **[OFFEN]** · id `UgxVU-yuddS5VRUfS1N4AaABAg`  
@@ -295,7 +299,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „​@CouldYouPassIt all“
 - 2026-11-20 · Only Geniuses Get 6/6 🧠 Geography Quiz #shorts · @Jo-wl5fj · id `UgySfvG7feTPnRtWm6h4AaABAg`  
   „Great.  Art, classical music and science please.“
-- 2026-11-20 · Only Geniuses Get 6/6 🧠 Tricky Quiz #shorts · @Jo-wl5fj · id `Ugz5TVYo9AN2RoEz1X14AaABAg`  
-  „Like the speed.“
-- 2026-11-20 · Quick IQ Test: Can You Get 6/6? 🧠 #shorts · @Jo-wl5fj · id `UgxkiSmYdY6jPcWlUR94AaABAg`  
-  „Great quiz.  More please.“

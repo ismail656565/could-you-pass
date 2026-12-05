@@ -39,9 +39,9 @@
     "subs": 3.0
    },
    "3 Fragen": {
-    "n": 30,
-    "avgViews": 3858,
-    "medianViews": 2702,
+    "n": 31,
+    "avgViews": 3778,
+    "medianViews": 2643,
     "bestViews": 14194,
     "stayed": 56.0,
     "avgPct": 87.0,
@@ -203,9 +203,9 @@
     "subs": 0
    },
    "–": {
-    "n": 38,
-    "avgViews": 3245,
-    "medianViews": 2373,
+    "n": 39,
+    "avgViews": 3197,
+    "medianViews": 2266,
     "bestViews": 14194,
     "stayed": 54.6,
     "avgPct": 85.2,
@@ -394,9 +394,9 @@
     "subs": 0
    },
    "comic": {
-    "n": 38,
-    "avgViews": 3245,
-    "medianViews": 2373,
+    "n": 39,
+    "avgViews": 3197,
+    "medianViews": 2266,
     "bestViews": 14194,
     "stayed": 54.6,
     "avgPct": 85.2,
@@ -459,9 +459,9 @@
     "subs": 131.0
    },
    "music-tension.wav": {
-    "n": 13,
-    "avgViews": 2941,
-    "medianViews": 2200,
+    "n": 14,
+    "avgViews": 2828,
+    "medianViews": 2140,
     "bestViews": 8241,
     "stayed": 54.1,
     "avgPct": 81.5,
@@ -470,9 +470,9 @@
   },
   "short.slot": {
    "21:00": {
-    "n": 31,
-    "avgViews": 1241,
-    "medianViews": 982,
+    "n": 32,
+    "avgViews": 1245,
+    "medianViews": 1002,
     "bestViews": 5368,
     "stayed": 52.4,
     "avgPct": 71.6,
@@ -1931,7 +1931,7 @@
    "avgPct": 90.7,
    "subs": 59.0,
    "durationSec": 30,
-   "ageDays": 8.3,
+   "ageDays": 8.4,
    "search": null
   },
   {
@@ -2007,7 +2007,7 @@
    "avgPct": 93.21,
    "subs": 7.0,
    "durationSec": 29,
-   "ageDays": 7.3,
+   "ageDays": 7.4,
    "search": null
   },
   {
@@ -2064,7 +2064,7 @@
    "avgPct": 95.77,
    "subs": 35.0,
    "durationSec": 28,
-   "ageDays": 6.3,
+   "ageDays": 6.4,
    "search": null
   },
   {
@@ -2140,7 +2140,7 @@
    "avgPct": 89.52,
    "subs": 7.0,
    "durationSec": 29,
-   "ageDays": 5.3,
+   "ageDays": 5.4,
    "search": null
   },
   {
@@ -2235,7 +2235,7 @@
    "avgPct": 75.9,
    "subs": 2.0,
    "durationSec": 28,
-   "ageDays": 4.3,
+   "ageDays": 4.4,
    "search": null
   },
   {
@@ -2311,7 +2311,7 @@
    "avgPct": 78.96,
    "subs": 4.0,
    "durationSec": 29,
-   "ageDays": 3.3,
+   "ageDays": 3.4,
    "search": 65
   },
   {
@@ -2368,7 +2368,26 @@
    "avgPct": null,
    "subs": null,
    "durationSec": 30,
-   "ageDays": 2.3,
+   "ageDays": 2.4,
+   "search": null
+  },
+  {
+   "file": "2026-12-03-real-fake-flag-9.json",
+   "id": "real-fake-flag-9",
+   "videoId": "tChQfm0xfNE",
+   "kind": "short",
+   "title": "Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "21:00",
+   "publicViews": 1360.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 29,
+   "ageDays": 2.0,
    "search": null
   },
   {
@@ -2406,7 +2425,7 @@
    "avgPct": 0.0,
    "subs": 0.0,
    "durationSec": 8,
-   "ageDays": 7.1,
+   "ageDays": 7.2,
    "search": null
   }
  ]
