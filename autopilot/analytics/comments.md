@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-04 22:36
+# Zuschauer-Kommentare – Stand 2026-12-05 02:32
 
-Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -56,7 +56,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (68)
 
-- 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @SophioGlonti **[OFFEN]** · id `UgxsH5FGm3mxKInLemR4AaABAg`  
+- 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @SophioGlonti · id `UgxsH5FGm3mxKInLemR4AaABAg`  
   „4/4“
 - 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @calmeelelaon · id `Ugw9lWazA5kqoIIAqv54AaABAg`  
   „4/4“
@@ -177,13 +177,15 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-23 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @JetsBigAdventures · id `UgxQ4Q0fN4LZfw-L3PZ4AaABAg`  
   „4/4“
 
-## SONSTIGES (55)
+## SONSTIGES (56)
 
+- 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @efreaimealmendras9265 **[OFFEN]** · id `UgyhXlQlB8vx9vB8Ojp4AaABAg`  
+  „The philippines up side down mean war“
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @NemanjaPolic-e1d8c **[OFFEN]** · id `UgwqwknIDJfngJf1R-54AaABAg`  
   „Kosovo=Serbia“
 - 2026-12-04 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @LucasFreitas-k5g **[OFFEN]** · id `UgzH3-lbeutK9MOKKoF4AaABAg`  
   „Whimsy😅“
-- 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @vickyrandhawa6381 **[OFFEN]** · id `Ugyj6sGCz1UcXFTa-MN4AaABAg`  
+- 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @vickyrandhawa6381 · id `Ugyj6sGCz1UcXFTa-MN4AaABAg`  
   „“
 - 2026-12-04 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @kourtneyfowler5552 · id `UgwNIXjP8gXXwU5AcNB4AaABAg`  
   „I don’t know I don’t do countries“
