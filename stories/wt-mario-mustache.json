@@ -1,0 +1,596 @@
+{
+ "hookText": "PIXEL PROBLEM.",
+ "music": "sfx/wt-pulse.wav",
+ "sources": [
+  "https://nintendo.co.uk/Iwata-Asks/Iwata-Asks-New-Super-Mario-Bros-Wii/Volume-1/2-The-Reason-Mario-Wears-Overalls/2-The-Reason-Mario-Wears-Overalls-210759.html",
+  "https://www.mariowiki.com/Mario"
+ ],
+ "beats": [
+  {
+   "text": "Mario has a mustache because of a pixel problem.",
+   "visual": {
+    "type": "hero",
+    "emoji": "👾",
+    "label": "A pixel problem"
+   },
+   "start": 0.25,
+   "end": 3.44
+  },
+  {
+   "text": "In nineteen eighty-one, a mouth was too hard to draw with so few pixels.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Donkey Kong arcade - zapwizard 34102189.jpg",
+    "label": "Arcade, 1981",
+    "focusY": 35,
+    "fallback": {
+     "type": "number",
+     "value": 1981,
+     "raw": true,
+     "emoji": "🕹️",
+     "label": "Arcade, 1981"
+    },
+    "src": "wt/wt-mario-mustache-0.jpg"
+   },
+   "start": 3.44,
+   "end": 8.1
+  },
+  {
+   "text": "So his designer, Shigeru Miyamoto, just drew a mustache instead.",
+   "visual": {
+    "type": "hero",
+    "emoji": "🥸",
+    "label": "Mustache, no mouth"
+   },
+   "start": 8.1,
+   "end": 12.32
+  },
+  {
+   "text": "Hair was hard to draw and animate. So he got a cap.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🧢",
+     "✏️"
+    ],
+    "label": "Cap instead of hair"
+   },
+   "start": 12.32,
+   "end": 15.91
+  },
+  {
+   "text": "And the overalls? They made his arms easy to see when he moved.",
+   "visual": {
+    "type": "hero",
+    "emoji": "👖",
+    "label": "Arms easy to see"
+   },
+   "start": 15.91,
+   "end": 19.87
+  },
+  {
+   "text": "Back then, he wasn't even called Mario. His name was Jumpman.",
+   "impact": true,
+   "visual": {
+    "type": "text",
+    "text": "Jumpman",
+    "emoji": "🦘"
+   },
+   "start": 19.87,
+   "end": 23.96
+  },
+  {
+   "text": "So the most famous mustache in gaming started as a pixel problem.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🍄",
+     "👾",
+     "🥸"
+    ],
+    "label": "Pixel workaround"
+   },
+   "start": 23.96,
+   "end": 28.56
+  }
+ ],
+ "look": "motion",
+ "theme": "retro",
+ "audio": "audio/wt-mario-mustache.mp3",
+ "captions": [
+  {
+   "word": "Mario",
+   "start": 0.25,
+   "end": 0.59
+  },
+  {
+   "word": "has",
+   "start": 0.619,
+   "end": 0.862
+  },
+  {
+   "word": "a",
+   "start": 0.883,
+   "end": 1.028
+  },
+  {
+   "word": "mustache",
+   "start": 1.041,
+   "end": 1.526
+  },
+  {
+   "word": "because",
+   "start": 1.568,
+   "end": 2.005
+  },
+  {
+   "word": "of",
+   "start": 2.043,
+   "end": 2.237
+  },
+  {
+   "word": "a",
+   "start": 2.254,
+   "end": 2.399
+  },
+  {
+   "word": "pixel",
+   "start": 2.412,
+   "end": 2.751
+  },
+  {
+   "word": "problem.",
+   "start": 2.781,
+   "end": 3.217
+  },
+  {
+   "word": "In",
+   "start": 3.435,
+   "end": 3.632
+  },
+  {
+   "word": "nineteen",
+   "start": 3.649,
+   "end": 4.14
+  },
+  {
+   "word": "eighty-one,",
+   "start": 4.183,
+   "end": 4.724
+  },
+  {
+   "word": "a",
+   "start": 4.771,
+   "end": 4.918
+  },
+  {
+   "word": "mouth",
+   "start": 4.931,
+   "end": 5.275
+  },
+  {
+   "word": "was",
+   "start": 5.305,
+   "end": 5.551
+  },
+  {
+   "word": "too",
+   "start": 5.572,
+   "end": 5.818
+  },
+  {
+   "word": "hard",
+   "start": 5.839,
+   "end": 6.134
+  },
+  {
+   "word": "to",
+   "start": 6.16,
+   "end": 6.356
+  },
+  {
+   "word": "draw",
+   "start": 6.373,
+   "end": 6.668
+  },
+  {
+   "word": "with",
+   "start": 6.694,
+   "end": 6.989
+  },
+  {
+   "word": "so",
+   "start": 7.014,
+   "end": 7.211
+  },
+  {
+   "word": "few",
+   "start": 7.228,
+   "end": 7.474
+  },
+  {
+   "word": "pixels.",
+   "start": 7.495,
+   "end": 7.888
+  },
+  {
+   "word": "So",
+   "start": 8.102,
+   "end": 8.309
+  },
+  {
+   "word": "his",
+   "start": 8.327,
+   "end": 8.585
+  },
+  {
+   "word": "designer,",
+   "start": 8.607,
+   "end": 9.123
+  },
+  {
+   "word": "Shigeru",
+   "start": 9.168,
+   "end": 9.632
+  },
+  {
+   "word": "Miyamoto,",
+   "start": 9.673,
+   "end": 10.189
+  },
+  {
+   "word": "just",
+   "start": 10.233,
+   "end": 10.543
+  },
+  {
+   "word": "drew",
+   "start": 10.57,
+   "end": 10.88
+  },
+  {
+   "word": "a",
+   "start": 10.906,
+   "end": 11.061
+  },
+  {
+   "word": "mustache",
+   "start": 11.075,
+   "end": 11.591
+  },
+  {
+   "word": "instead.",
+   "start": 11.636,
+   "end": 12.1
+  },
+  {
+   "word": "Hair",
+   "start": 12.32,
+   "end": 12.598
+  },
+  {
+   "word": "was",
+   "start": 12.622,
+   "end": 12.853
+  },
+  {
+   "word": "hard",
+   "start": 12.873,
+   "end": 13.15
+  },
+  {
+   "word": "to",
+   "start": 13.174,
+   "end": 13.359
+  },
+  {
+   "word": "draw",
+   "start": 13.375,
+   "end": 13.652
+  },
+  {
+   "word": "and",
+   "start": 13.676,
+   "end": 13.907
+  },
+  {
+   "word": "animate.",
+   "start": 13.927,
+   "end": 14.343
+  },
+  {
+   "word": "So",
+   "start": 14.559,
+   "end": 14.765
+  },
+  {
+   "word": "he",
+   "start": 14.783,
+   "end": 14.988
+  },
+  {
+   "word": "got",
+   "start": 15.006,
+   "end": 15.263
+  },
+  {
+   "word": "a",
+   "start": 15.285,
+   "end": 15.439
+  },
+  {
+   "word": "cap.",
+   "start": 15.453,
+   "end": 15.71
+  },
+  {
+   "word": "And",
+   "start": 15.912,
+   "end": 16.18
+  },
+  {
+   "word": "the",
+   "start": 16.204,
+   "end": 16.472
+  },
+  {
+   "word": "overalls?",
+   "start": 16.495,
+   "end": 17.031
+  },
+  {
+   "word": "They",
+   "start": 17.258,
+   "end": 17.501
+  },
+  {
+   "word": "made",
+   "start": 17.523,
+   "end": 17.767
+  },
+  {
+   "word": "his",
+   "start": 17.788,
+   "end": 17.991
+  },
+  {
+   "word": "arms",
+   "start": 18.009,
+   "end": 18.253
+  },
+  {
+   "word": "easy",
+   "start": 18.274,
+   "end": 18.518
+  },
+  {
+   "word": "to",
+   "start": 18.539,
+   "end": 18.701
+  },
+  {
+   "word": "see",
+   "start": 18.716,
+   "end": 18.919
+  },
+  {
+   "word": "when",
+   "start": 18.936,
+   "end": 19.18
+  },
+  {
+   "word": "he",
+   "start": 19.201,
+   "end": 19.364
+  },
+  {
+   "word": "moved.",
+   "start": 19.378,
+   "end": 19.663
+  },
+  {
+   "word": "Back",
+   "start": 19.867,
+   "end": 20.152
+  },
+  {
+   "word": "then,",
+   "start": 20.177,
+   "end": 20.462
+  },
+  {
+   "word": "he",
+   "start": 20.487,
+   "end": 20.677
+  },
+  {
+   "word": "wasn't",
+   "start": 20.693,
+   "end": 21.025
+  },
+  {
+   "word": "even",
+   "start": 21.054,
+   "end": 21.339
+  },
+  {
+   "word": "called",
+   "start": 21.364,
+   "end": 21.744
+  },
+  {
+   "word": "Mario.",
+   "start": 21.777,
+   "end": 22.109
+  },
+  {
+   "word": "His",
+   "start": 22.318,
+   "end": 22.587
+  },
+  {
+   "word": "name",
+   "start": 22.611,
+   "end": 22.934
+  },
+  {
+   "word": "was",
+   "start": 22.962,
+   "end": 23.231
+  },
+  {
+   "word": "Jumpman.",
+   "start": 23.255,
+   "end": 23.74
+  },
+  {
+   "word": "So",
+   "start": 23.962,
+   "end": 24.149
+  },
+  {
+   "word": "the",
+   "start": 24.165,
+   "end": 24.4
+  },
+  {
+   "word": "most",
+   "start": 24.42,
+   "end": 24.701
+  },
+  {
+   "word": "famous",
+   "start": 24.725,
+   "end": 25.1
+  },
+  {
+   "word": "mustache",
+   "start": 25.133,
+   "end": 25.601
+  },
+  {
+   "word": "in",
+   "start": 25.641,
+   "end": 25.829
+  },
+  {
+   "word": "gaming",
+   "start": 25.845,
+   "end": 26.22
+  },
+  {
+   "word": "started",
+   "start": 26.252,
+   "end": 26.674
+  },
+  {
+   "word": "as",
+   "start": 26.71,
+   "end": 26.898
+  },
+  {
+   "word": "a",
+   "start": 26.914,
+   "end": 27.054
+  },
+  {
+   "word": "pixel",
+   "start": 27.067,
+   "end": 27.394
+  },
+  {
+   "word": "problem.",
+   "start": 27.423,
+   "end": 27.844
+  }
+ ],
+ "durationInSeconds": 28.56,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.34,
+   "visual": {
+    "type": "hero",
+    "emoji": "👾",
+    "label": "A pixel problem"
+   }
+  },
+  {
+   "start": 3.34,
+   "end": 8.0,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Donkey Kong arcade - zapwizard 34102189.jpg",
+    "label": "Arcade, 1981",
+    "focusY": 35,
+    "fallback": {
+     "type": "number",
+     "value": 1981,
+     "raw": true,
+     "emoji": "🕹️",
+     "label": "Arcade, 1981"
+    },
+    "src": "wt/wt-mario-mustache-0.jpg"
+   }
+  },
+  {
+   "start": 8.0,
+   "end": 12.22,
+   "visual": {
+    "type": "hero",
+    "emoji": "🥸",
+    "label": "Mustache, no mouth"
+   }
+  },
+  {
+   "start": 12.22,
+   "end": 15.81,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🧢",
+     "✏️"
+    ],
+    "label": "Cap instead of hair"
+   }
+  },
+  {
+   "start": 15.81,
+   "end": 19.77,
+   "visual": {
+    "type": "hero",
+    "emoji": "👖",
+    "label": "Arms easy to see"
+   }
+  },
+  {
+   "start": 19.77,
+   "end": 23.86,
+   "visual": {
+    "type": "text",
+    "text": "Jumpman",
+    "emoji": "🦘"
+   }
+  },
+  {
+   "start": 23.86,
+   "end": 28.56,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🍄",
+     "👾",
+     "🥸"
+    ],
+    "label": "Pixel workaround"
+   }
+  }
+ ],
+ "title": "Mario Has a Mustache Because of a Pixel Problem 🍄 #shorts",
+ "script": "Mario has a mustache because of a pixel problem. In nineteen eighty-one, a mouth was too hard to draw with so few pixels. So his designer, Shigeru Miyamoto, just drew a mustache instead. Hair was hard to draw and animate. So he got a cap. And the overalls? They made his arms easy to see when he moved. Back then, he wasn't even called Mario. His name was Jumpman. So the most famous mustache in gaming started as a pixel problem.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.11
+}
