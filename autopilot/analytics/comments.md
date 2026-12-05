@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-05 17:55
+# Zuschauer-Kommentare – Stand 2026-12-05 19:10
 
-Letzte 21 Tage, ohne unsere eigenen. 136 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 136 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -179,7 +179,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (62)
 
-- 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @Goose4758Leo **[OFFEN]** · id `UgzSh5FqLlg4DyiMBpl4AaABAg`  
+- 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @Goose4758Leo · id `UgzSh5FqLlg4DyiMBpl4AaABAg`  
   „I got them all“
 - 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @MeenakshiBalaji-u2x **[OFFEN]** · id `UgxVU-yuddS5VRUfS1N4AaABAg`  
   „Saint Lucia🇱🇨🇱🇨“

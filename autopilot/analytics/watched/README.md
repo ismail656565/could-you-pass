@@ -12,6 +12,11 @@
 | 2026-12-05 | [Unscramble the elements](Gx1yJ7v6f6g.md) | Chauncey Asks | 960,962 | 10.9 |
 | 2026-12-05 | [​🧠🔥 IF YOU WERE BORN BEFORE 1980, You Still Won't Get Even 4 Right! 😱](op8LYIMVfLE.md) | QuizNova | 6,656 | 10.8 |
 | 2026-12-05 | [Can You Guess the Anime from These Bad Drawings?](Sxe27N9asMw.md) | Clue Senpai | 105,374 | 10.6 |
+| 2026-12-05 | [Tricking a geography pro @jakelyonsgeo](v-oT-X0WQBo.md) | Chauncey Asks | 926,912 | 10.5 |
+| 2026-12-05 | [Name the airline from its livery](K_LIxrbgY-s.md) | Chauncey Asks | 890,320 | 10.1 |
+| 2026-12-05 | [First To Connect The Words Wins 🚨 #wordgames #shorts](YjwwkvNgxiA.md) | Studio Seven | 41,314 | 9.9 |
+| 2026-12-05 | [Name the zoomed-in painting](P3N2c9L5gzo.md) | Chauncey Asks | 831,871 | 9.4 |
+| 2026-12-05 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](Xb_dGPdGwUg.md) | Quiz Daily | 25,288 | 9.1 |
 | 2026-12-04 | [TEST YOUR IQ IN 9 MIN ](dHOAx85LrDA.md) | Clear Think  | 38,037 | 28.0 |
 | 2026-12-04 | [Guess 25 Football Stadiums from Google Earth! – Football Stadium Quiz⚽](sTpEU6bNlmo.md) | Dopamine Quiz | 15,581 | 22.0 |
 | 2026-12-04 | [Name the script](W59J1oyquzM.md) | Chauncey Asks | 1,857,012 | 21.3 |
