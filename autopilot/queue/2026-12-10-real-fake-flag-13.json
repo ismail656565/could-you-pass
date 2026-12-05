@@ -1,0 +1,133 @@
+{
+ "id": "real-fake-flag-13",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/5? 🧐 #shorts",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Canada, Albania, Bolivia, Panama and Eritrea.\nComment your score out of 5 👇\n\nFollow – Real or Fake Flag #14 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "fake flag",
+   "spot the fake flag",
+   "flag quiz",
+   "guess the flag",
+   "canada flag",
+   "albania flag",
+   "bolivia flag",
+   "panama flag",
+   "eritrea flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #14 soon 🔔 Comment your score /5 AND your country 👇\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-13",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #13",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #14 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "CANADA",
+    "a": {
+     "flag": "fake/ca-invert",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ca",
+     "name": "Canada"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which one is the real Canada? Left, or right?",
+     "a": "Right! Red on the sides, a red leaf on white."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "ALBANIA",
+    "a": {
+     "flag": "al",
+     "name": "Albania"
+    },
+    "b": {
+     "flag": "fake/al-invert",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Albania?",
+     "a": "Left! A black eagle on red."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "BOLIVIA",
+    "a": {
+     "flag": "fake/bo-swap",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "bo",
+     "name": "Bolivia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Bolivia?",
+     "a": "Right! Red, yellow, then green."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "PANAMA",
+    "a": {
+     "flag": "pa",
+     "name": "Panama"
+    },
+    "b": {
+     "flag": "fake/pa-swap",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Panama?",
+     "a": "Left! The blue star sits top left."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "ERITREA",
+    "a": {
+     "flag": "fake/er-swap",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "er",
+     "name": "Eritrea"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Eritrea?",
+     "a": "Right! Green on top, blue below. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

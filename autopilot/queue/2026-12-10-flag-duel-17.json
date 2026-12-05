@@ -1,0 +1,130 @@
+{
+ "id": "flag-duel-17",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #17: Which One Is Kenya? Can You Get 5/5? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Mexico, Morocco, Qatar, Ecuador and Kenya – Kenya celebrates Jamhuri Day on December 12!\nComment your score out of 5 👇 Play with a friend – first to 5/5 wins!\n\nFollow – Flag Quiz #18 drops tomorrow! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "italy vs mexico",
+   "morocco vs vietnam",
+   "qatar vs bahrain",
+   "ecuador vs colombia",
+   "kenya vs south sudan",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #18 tomorrow 🔔 Comment your score /5 AND your country 👇 Play with a friend – first to 5/5 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-17",
+  "type": "flagduel",
+  "title": "Who Is KENYA? Left or Right?",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #18 TOMORROW",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "MEXICO",
+    "a": {
+     "flag": "it",
+     "name": "Italy"
+    },
+    "b": {
+     "flag": "mx",
+     "name": "Mexico"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Mexico? Left, or right?",
+     "a": "Right! Mexico has the eagle in the middle."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "MOROCCO",
+    "a": {
+     "flag": "ma",
+     "name": "Morocco"
+    },
+    "b": {
+     "flag": "vn",
+     "name": "Vietnam"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Morocco?",
+     "a": "Left! A green star outline. Vietnam's star is yellow."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "QATAR",
+    "a": {
+     "flag": "bh",
+     "name": "Bahrain"
+    },
+    "b": {
+     "flag": "qa",
+     "name": "Qatar"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Qatar?",
+     "a": "Right! Dark maroon with nine points. Bahrain has five."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "ECUADOR",
+    "a": {
+     "flag": "ec",
+     "name": "Ecuador"
+    },
+    "b": {
+     "flag": "co",
+     "name": "Colombia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Ecuador?",
+     "a": "Left! Ecuador adds a coat of arms with a condor."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "KENYA",
+    "a": {
+     "flag": "ss",
+     "name": "South Sudan"
+    },
+    "b": {
+     "flag": "ke",
+     "name": "Kenya"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Kenya?",
+     "a": "Right! A shield and two spears. Kenya celebrates Jamhuri Day on December twelfth! Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

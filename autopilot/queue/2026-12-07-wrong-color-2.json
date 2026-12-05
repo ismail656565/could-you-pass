@@ -1,0 +1,134 @@
+{
+ "id": "wrong-color-2",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Quiz: Which Color Is Wrong? #2 Spot the Real Sweden 🎨 #shorts",
+  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 Sweden, Turkey, Colombia, Ethiopia and Brazil.\nComment your score out of 5 👇\n\nFollow – Wrong Color Flag Quiz #3 drops soon! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), recolored versions by us. Music: original.",
+  "tags": [
+   "flag quiz",
+   "which color is wrong",
+   "flag colors quiz",
+   "guess the flag",
+   "spot the real flag",
+   "sweden flag",
+   "turkey flag",
+   "colombia flag",
+   "ethiopia flag",
+   "brazil flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for Wrong Color #3 soon 🔔 Comment your score /5 AND your country 👇\nWhich flag color do YOU always get wrong? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "wrong-color-2",
+  "type": "flagduel",
+  "title": "Wrong Color Flag Quiz #2",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #3 SOON",
+  "bg": "night",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "SWEDEN",
+    "a": {
+     "flag": "se",
+     "name": "Sweden"
+    },
+    "b": {
+     "flag": "fake/se-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "One color is wrong. Which is the real Sweden?",
+     "a": "Left! The cross is yellow, not white."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "TURKEY",
+    "a": {
+     "flag": "fake/tr-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "tr",
+     "name": "Turkey"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Turkey?",
+     "a": "Right! Bright red, never orange."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "COLOMBIA",
+    "a": {
+     "flag": "co",
+     "name": "Colombia"
+    },
+    "b": {
+     "flag": "fake/co-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Colombia?",
+     "a": "Left! Yellow, blue, and red at the bottom."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "ETHIOPIA",
+    "a": {
+     "flag": "fake/et-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "et",
+     "name": "Ethiopia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Ethiopia?",
+     "a": "Right! The star sits on a blue disc."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "BRAZIL",
+    "a": {
+     "flag": "br",
+     "name": "Brazil"
+    },
+    "b": {
+     "flag": "fake/br-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Brazil?",
+     "a": "Left! The motto band is white. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

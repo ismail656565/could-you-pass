@@ -1,0 +1,134 @@
+{
+ "id": "wrong-color-3",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #shorts",
+  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 Japan, Greece, Nigeria, Chile and Rwanda.\nComment your score out of 5 👇\n\nFollow – Wrong Color Flag Quiz #4 drops soon! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), recolored versions by us. Music: original.",
+  "tags": [
+   "flag quiz",
+   "which color is wrong",
+   "flag colors quiz",
+   "guess the flag",
+   "spot the real flag",
+   "japan flag",
+   "greece flag",
+   "nigeria flag",
+   "chile flag",
+   "rwanda flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for Wrong Color #4 soon 🔔 Comment your score /5 AND your country 👇\nWhich flag color do YOU always get wrong? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "wrong-color-3",
+  "type": "flagduel",
+  "title": "Wrong Color Flag Quiz #3",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #4 SOON",
+  "bg": "night",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "JAPAN",
+    "a": {
+     "flag": "jp",
+     "name": "Japan"
+    },
+    "b": {
+     "flag": "fake/jp-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "One color is wrong. Which is the real Japan?",
+     "a": "Left! A red sun on white."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "GREECE",
+    "a": {
+     "flag": "fake/gr-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "gr",
+     "name": "Greece"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Greece?",
+     "a": "Right! Blue and white, nine stripes."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "NIGERIA",
+    "a": {
+     "flag": "fake/ng-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ng",
+     "name": "Nigeria"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Nigeria?",
+     "a": "Right! Green, white, green."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "CHILE",
+    "a": {
+     "flag": "cl",
+     "name": "Chile"
+    },
+    "b": {
+     "flag": "fake/cl-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Chile?",
+     "a": "Left! The lone star is white."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "RWANDA",
+    "a": {
+     "flag": "fake/rw-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "rw",
+     "name": "Rwanda"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Rwanda?",
+     "a": "Right! The sun is golden yellow. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}
