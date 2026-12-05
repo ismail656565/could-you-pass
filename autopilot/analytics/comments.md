@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-05 17:07
+# Zuschauer-Kommentare – Stand 2026-12-05 17:55
 
-Letzte 21 Tage, ohne unsere eigenen. 135 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 136 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -177,8 +177,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-24 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @neptuneee_official · id `Ugx-XE0pOon7iw-1Jxx4AaABAg`  
   „4/4!“
 
-## SONSTIGES (61)
+## SONSTIGES (62)
 
+- 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @Goose4758Leo **[OFFEN]** · id `UgzSh5FqLlg4DyiMBpl4AaABAg`  
+  „I got them all“
 - 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @MeenakshiBalaji-u2x **[OFFEN]** · id `UgxVU-yuddS5VRUfS1N4AaABAg`  
   „Saint Lucia🇱🇨🇱🇨“
 - 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @TimothySudeall · id `Ugyg7-3XYDb3xojehTt4AaABAg`  
@@ -297,5 +299,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Like the speed.“
 - 2026-11-20 · Quick IQ Test: Can You Get 6/6? 🧠 #shorts · @Jo-wl5fj · id `UgxkiSmYdY6jPcWlUR94AaABAg`  
   „Great quiz.  More please.“
-- 2026-11-19 · Geography Trivia: 90% Get #4 Wrong 🌍 #shorts · @eddiecromwell2954 · id `Ugzg2l7RZqLj9QE4PlJ4AaABAg`  
-  „Right next to Poland.“
