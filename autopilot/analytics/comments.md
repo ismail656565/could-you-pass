@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-05 06:13
+# Zuschauer-Kommentare – Stand 2026-12-05 16:22
 
-Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 135 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
 | Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
 | Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨  | 4/4 |
 | Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
-| Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,8 +54,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (68)
+## SCORE (69)
 
+- 2026-12-05 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @Twinklepurple-h3s · id `UgxBVXe-zSBhZlxOt3d4AaABAg`  
+  „Yes 4/4“
 - 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @SophioGlonti · id `UgxsH5FGm3mxKInLemR4AaABAg`  
   „4/4“
 - 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @calmeelelaon · id `Ugw9lWazA5kqoIIAqv54AaABAg`  
@@ -174,12 +176,20 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-24 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @neptuneee_official · id `Ugx-XE0pOon7iw-1Jxx4AaABAg`  
   „4/4!“
-- 2026-11-23 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @JetsBigAdventures · id `UgxQ4Q0fN4LZfw-L3PZ4AaABAg`  
-  „4/4“
 
-## SONSTIGES (57)
+## SONSTIGES (61)
 
-- 2026-12-05 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @MRS.ASMAULHUSNAA **[OFFEN]** · id `UgyvsI9ALkuRx2M2eft4AaABAg`  
+- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @MeenakshiBalaji-u2x **[OFFEN]** · id `UgxVU-yuddS5VRUfS1N4AaABAg`  
+  „Saint Lucia🇱🇨🇱🇨“
+- 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @TimothySudeall · id `Ugyg7-3XYDb3xojehTt4AaABAg`  
+  „I got them all right😁“
+- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @PhindileMokoena-u4r **[OFFEN]** · id `UgzH3-lbeutK9MOKKoF4AaABAg.Ae0B4BMXqDDAe1FDWNAXT6`  
+  „🇱🇨“
+- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @PhindileMokoena-u4r **[OFFEN]** · id `UgzH3-lbeutK9MOKKoF4AaABAg.Ae0B4BMXqDDAe1FB5_0gq6`  
+  „🇱🇨“
+- 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @NoahMasonAgulto · id `Ugw81d_J6XFPKT5_pwx4AaABAg`  
+  „Bro I'm in philipines“
+- 2026-12-05 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @MRS.ASMAULHUSNAA · id `UgyvsI9ALkuRx2M2eft4AaABAg`  
   „100❤❤❤“
 - 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @efreaimealmendras9265 · id `UgyhXlQlB8vx9vB8Ojp4AaABAg`  
   „The philippines up side down mean war“
@@ -255,8 +265,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Four out of four“
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @srinteriords · id `UgwfdXcDZ3aGov4DP4V4AaABAg`  
   „I only got the last right“
-- 2026-11-27 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @AkatoSema-z4e · id `UgzyBYZ2MaQoh5cCO1N4AaABAg`  
-  „I 4 debate“
 - 2026-11-27 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @АйнурКемалашова · id `UgyuhiranJkGZ9oYflp4AaABAg`  
   „🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿“
 - 2026-11-26 · Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #s · @michaeltomassi5202 **[OFFEN]** · id `UgxvpoLqrvwhF-ILrEx4AaABAg`  
@@ -291,5 +299,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Great quiz.  More please.“
 - 2026-11-19 · Geography Trivia: 90% Get #4 Wrong 🌍 #shorts · @eddiecromwell2954 · id `Ugzg2l7RZqLj9QE4PlJ4AaABAg`  
   „Right next to Poland.“
-- 2026-11-16 · The True Size of Countries: 20 Maps That Lie to Yo · @EpicHexagon-z · id `UgysPk8zcE1u37uYKTp4AaABAg`  
-  „I have no idea“
