@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-05 21:16
+# Zuschauer-Kommentare – Stand 2026-12-05 22:22
 
-Letzte 21 Tage, ohne unsere eigenen. 138 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 138 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -181,7 +181,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 - 2026-12-05 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MichelleFitzgerald-po6fv · id `UgyzcRMRtaz5ynnljiF4AaABAg`  
   „I got em all correct thank you for this quick quiz😊“
-- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @ILoveTrainsandBins **[OFFEN]** · id `Ugy-kDdsqOr5_SeLr3N4AaABAg`  
+- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @ILoveTrainsandBins · id `Ugy-kDdsqOr5_SeLr3N4AaABAg`  
   „St Lucia is the correct answer“
 - 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @Goose4758Leo · id `UgzSh5FqLlg4DyiMBpl4AaABAg`  
   „I got them all“
