@@ -1191,3 +1191,10 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - **Wrong Color #1 Ireland 5.368 n. ≈ 1 T** = bester Start seit Tagen (neuer Look wirkt) · MS #7 Argentina 4.610 · FD #11 2.450 · FD #12 2.314 (12:00) · RoF #8 1.995 · RoF #9 1.175 · UD #3 China 1.076 (n. 6 h) · Flashlight #1 755 (n. 3,5 h).
 - Long Flag Blitz #2 (Besitzer-Thumbnail) 60 Views n. 1,3 T → Longs weiter schwach.
 - FD #15 (7.12.) Titel von „Chad“ auf „Luxembourg“ geändert (FD #12 hieß schon „Which One Is Chad?“).
+
+## 2026-12-05 – Research
+- Report 04.12. 19:39: 271 Abos (+31 in ≈ 30,5 h) bei 18.170 neuen Views = **1,71 Abos/1.000** (Vortag 1,46) → Erholung, Ziel 2,0 noch ✗. Views/Tag wieder ≈ 14k.
+- Abos/1.000 je Serie (≥ 3 T): Missing Symbol 2,95 · Upside Down 3,5 (n = 2) · Real or Fake 2,06 · Flag Duel 1,37 · GtL 0,91. **Wrong Color #1 5.368 n. 1 T** = bester Start der Woche → Serie (#2 7.12. statt GtL #2, #3 10.12., Long 12.12.).
+- Verdicts: E31 GtL ✗ (1.103) · E30 Upside Down ◐ (2.005 / 1.136) → max. 1/Woche, UD #6 Philippines aus Kommentar · E37 3 Shorts/Tag ◐ (Median 2.–3.12. n. 1 T ≈ 1.660) → bleibt, mehr Look-Wechsel.
+- Zuschauer-Fakt bestätigt: Philippinen-Flagge mit Rot oben = offizielle Anzeige im Kriegszustand (RA 8491). Konkurrenz neu: Chauncey „Name the WWII silhouette“ 1,05 Mio → Backlog „Name the Country by Its Shape“.
+- Neues Zwischenziel (Manager): 500 Abos bis 31.12. (100er-Ziel mit 271 erreicht).
