@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-06 20:25
+# Zuschauer-Kommentare – Stand 2026-12-06 21:16
 
-Letzte 21 Tage, ohne unsere eigenen. 146 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 148 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -177,8 +177,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-24 · Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts · @mayhomestays · id `Ugzr6w6lvaf8IzLXVC54AaABAg`  
   „4/4“
 
-## SONSTIGES (69)
+## SONSTIGES (71)
 
+- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MdAhmed-f8x5y **[OFFEN]** · id `UgyefWaR7uWML-CbV094AaABAg`  
+  „5“
+- 2026-12-06 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @srilb · id `Ugwb346UEA5-nyOs-_d4AaABAg`  
+  „Goat 🐐 and telugu are you“
 - 2026-12-06 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @aly2511 **[OFFEN]** · id `Ugzbi8vi4ZLxbylH0_h4AaABAg`  
   „it’s a pattern“
 - 2026-12-06 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @big8008ies · id `UgwxR3E9j_U5LzFILTl4AaABAg`  
@@ -295,7 +299,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4“
 - 2026-11-24 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @veronikameskova8616 · id `Ugwe9hv8CMmzQ3F8Cvp4AaABAg`  
   „Yes!!!“
-- 2026-11-24 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @nickolawright3724y · id `Ugwop203Ikyt2WieGSN4AaABAg.AdZc7eT_wSnAd_N0o90xCy`  
-  „4000000/20000000“
-- 2026-11-23 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @LinaDuenas-w8x · id `UgzEsRGnUoJ51ajd6Jd4AaABAg`  
-  „4“
