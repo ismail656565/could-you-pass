@@ -25,6 +25,8 @@ import {WhatIf3D, type WhatIfStory} from './WhatIf3D';
 import whatIfDemo from '../stories/whatif-earth-stops.json';
 import {ShadowRule3D, type RuleStory} from './ShadowRule3D';
 import shadowRule from '../stories/plotmelt-shadow-rule.json';
+import {GameShowV3, type GameShowStory} from './longv3/GameShowV3';
+import longV3Demo from '../stories/longv3-demo.json';
 
 export const FPS = 30;
 
@@ -182,6 +184,18 @@ export const RemotionRoot: React.FC = () => {
       fps={FPS}
       durationInFrames={Math.ceil(((momDadDemo as unknown as MomDadStory).durationInSeconds || 30) * FPS)}
       defaultProps={momDadDemo as unknown as MomDadStory}
+      calculateMetadata={({props}) => ({
+        durationInFrames: Math.ceil(props.durationInSeconds * FPS),
+      })}
+    />
+    <Composition
+      id="GameShowV3"
+      component={GameShowV3}
+      width={1920}
+      height={1080}
+      fps={FPS}
+      durationInFrames={Math.ceil((longV3Demo as unknown as GameShowStory).durationInSeconds * FPS)}
+      defaultProps={longV3Demo as unknown as GameShowStory}
       calculateMetadata={({props}) => ({
         durationInFrames: Math.ceil(props.durationInSeconds * FPS),
       })}

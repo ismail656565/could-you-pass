@@ -1,0 +1,94 @@
+{
+ "id": "longv3-demo",
+ "brand": "COULD YOU PASS?",
+ "totalQuestions": 3,
+ "voiceSpeed": 1.08,
+ "segments": [
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Which **Canada** is real?",
+   "flags": [
+    "fake/ca-invert",
+    "ca"
+   ],
+   "names": [
+    "FAKE",
+    "CANADA"
+   ],
+   "correct": 1,
+   "think": 3.0,
+   "q": "Two Canadas. Only one is real. Which one?",
+   "a": "It's B! Red on the sides, and a red maple leaf with eleven points. Looks easy, right?",
+   "fact": "The maple leaf has 11 points"
+  },
+  {
+   "kind": "level",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "line": "That was just the warm-up. Level two!"
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "One flag has a **wrong color**",
+   "flags": [
+    "jp",
+    "fake/gr-color",
+    "ng",
+    "cl"
+   ],
+   "names": [
+    "JAPAN",
+    "GREECE",
+    "NIGERIA",
+    "CHILE"
+   ],
+   "correct": 1,
+   "think": 4.0,
+   "q": "Four flags. One of them has a wrong color. Find it!",
+   "a": "B! Greece is blue and white, never green. Still have a perfect score?",
+   "fact": "Greece: nine blue and white stripes"
+  },
+  {
+   "kind": "level",
+   "level": "FINAL",
+   "levelName": "CHALLENGE",
+   "line": "Final challenge. This one is brutal."
+  },
+  {
+   "kind": "question",
+   "mech": "zoom",
+   "level": "FINAL",
+   "levelName": "CHALLENGE",
+   "prompt": "We zoomed in. **Which country?**",
+   "flags": [
+    "pt"
+   ],
+   "focus": [
+    256,
+    236
+   ],
+   "zoom": 5.2,
+   "options": [
+    "SPAIN",
+    "PORTUGAL",
+    "BRAZIL",
+    "MOZAMBIQUE"
+   ],
+   "correct": 1,
+   "think": 4.5,
+   "q": "We zoomed in on one flag. Which country is it?",
+   "a": "Portugal! That golden globe is an armillary sphere, an old navigation tool from the age of discovery.",
+   "fact": "Armillary sphere = age of discovery"
+  },
+  {
+   "kind": "end",
+   "line": "Three out of three? Then you might actually pass."
+  }
+ ]
+}

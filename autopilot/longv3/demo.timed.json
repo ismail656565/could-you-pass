@@ -1,0 +1,134 @@
+{
+ "id": "longv3-demo",
+ "brand": "COULD YOU PASS?",
+ "totalQuestions": 3,
+ "voiceSpeed": 1.08,
+ "segments": [
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Which **Canada** is real?",
+   "flags": [
+    "fake/ca-invert",
+    "ca"
+   ],
+   "names": [
+    "FAKE",
+    "CANADA"
+   ],
+   "correct": 1,
+   "think": 3.0,
+   "q": "Two Canadas. Only one is real. Which one?",
+   "a": "It's B! Red on the sides, and a red maple leaf with eleven points. Looks easy, right?",
+   "fact": "The maple leaf has 11 points",
+   "start": 0.0,
+   "index": 1,
+   "qAudio": "audio/longv3-demo/q0.mp3",
+   "aAudio": "audio/longv3-demo/a0.mp3",
+   "qAt": 0.15,
+   "thinkStart": 2.65,
+   "reveal": 5.65,
+   "aAt": 6.0,
+   "end": 11.15
+  },
+  {
+   "kind": "level",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "line": "That was just the warm-up. Level two!",
+   "start": 11.15,
+   "lineAudio": "audio/longv3-demo/l1.mp3",
+   "lineAt": 11.4,
+   "end": 13.6
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "One flag has a **wrong color**",
+   "flags": [
+    "jp",
+    "fake/gr-color",
+    "ng",
+    "cl"
+   ],
+   "names": [
+    "JAPAN",
+    "GREECE",
+    "NIGERIA",
+    "CHILE"
+   ],
+   "correct": 1,
+   "think": 4.0,
+   "q": "Four flags. One of them has a wrong color. Find it!",
+   "a": "B! Greece is blue and white, never green. Still have a perfect score?",
+   "fact": "Greece: nine blue and white stripes",
+   "start": 13.6,
+   "index": 2,
+   "qAudio": "audio/longv3-demo/q2.mp3",
+   "aAudio": "audio/longv3-demo/a2.mp3",
+   "qAt": 13.75,
+   "thinkStart": 16.64,
+   "reveal": 20.64,
+   "aAt": 20.99,
+   "end": 24.96
+  },
+  {
+   "kind": "level",
+   "level": "FINAL",
+   "levelName": "CHALLENGE",
+   "line": "Final challenge. This one is brutal.",
+   "start": 24.96,
+   "lineAudio": "audio/longv3-demo/l3.mp3",
+   "lineAt": 25.21,
+   "end": 27.62
+  },
+  {
+   "kind": "question",
+   "mech": "zoom",
+   "level": "FINAL",
+   "levelName": "CHALLENGE",
+   "prompt": "We zoomed in. **Which country?**",
+   "flags": [
+    "pt"
+   ],
+   "focus": [
+    256,
+    236
+   ],
+   "zoom": 5.2,
+   "options": [
+    "SPAIN",
+    "PORTUGAL",
+    "BRAZIL",
+    "MOZAMBIQUE"
+   ],
+   "correct": 1,
+   "think": 4.5,
+   "q": "We zoomed in on one flag. Which country is it?",
+   "a": "Portugal! That golden globe is an armillary sphere, an old navigation tool from the age of discovery.",
+   "fact": "Armillary sphere = age of discovery",
+   "start": 27.62,
+   "index": 3,
+   "qAudio": "audio/longv3-demo/q4.mp3",
+   "aAudio": "audio/longv3-demo/a4.mp3",
+   "qAt": 27.77,
+   "thinkStart": 30.4,
+   "reveal": 34.9,
+   "aAt": 35.25,
+   "end": 41.42
+  },
+  {
+   "kind": "end",
+   "line": "Three out of three? Then you might actually pass.",
+   "start": 41.42,
+   "lineAudio": "audio/longv3-demo/l5.mp3",
+   "lineAt": 41.67,
+   "end": 45.94
+  }
+ ],
+ "durationInSeconds": 45.94
+}
