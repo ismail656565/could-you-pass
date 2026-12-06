@@ -1,0 +1,132 @@
+{
+ "id": "missing-symbol-11",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #11: Spot the Real Philippines – Can You Get 5/5? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 The Philippines, Turkey, Chile, Azerbaijan and Namibia.\nComment your score out of 5 👇\n\nFollow – Missing Symbol #12 drops soon! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "philippines flag",
+   "turkey flag",
+   "chile flag",
+   "azerbaijan flag",
+   "namibia flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #12 soon 🔔 Comment your score /5 AND your country 👇\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-11",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #11",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #12 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "PHILIPPINES",
+    "a": {
+     "flag": "fake/ph-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ph",
+     "name": "Philippines"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which is the real Philippines? Left, or right?",
+     "a": "Right! A golden sun with eight rays and three stars."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "TURKEY",
+    "a": {
+     "flag": "tr",
+     "name": "Turkey"
+    },
+    "b": {
+     "flag": "fake/tr-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Turkey?",
+     "a": "Left! The white star next to the crescent."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "CHILE",
+    "a": {
+     "flag": "cl",
+     "name": "Chile"
+    },
+    "b": {
+     "flag": "fake/cl-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Chile?",
+     "a": "Left! A white star in the blue square."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "AZERBAIJAN",
+    "a": {
+     "flag": "fake/az-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "az",
+     "name": "Azerbaijan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Azerbaijan?",
+     "a": "Right! An eight pointed star beside the crescent."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "NAMIBIA",
+    "a": {
+     "flag": "na",
+     "name": "Namibia"
+    },
+    "b": {
+     "flag": "fake/na-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Namibia?",
+     "a": "Left! A golden sun with twelve rays. Follow for number twelve! Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

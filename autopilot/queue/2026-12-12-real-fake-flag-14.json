@@ -1,0 +1,133 @@
+{
+ "id": "real-fake-flag-14",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #14 Asia Edition – You Asked for It 🧐 #shorts",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Asia edition from your comments: China, Mongolia, Sri Lanka, Pakistan and Kyrgyzstan.\nComment your score out of 5 👇\n\nFollow – Real or Fake Flag #15 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #asia #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "fake flag",
+   "spot the fake flag",
+   "flag quiz",
+   "asian flags quiz",
+   "china flag",
+   "mongolia flag",
+   "sri lanka flag",
+   "pakistan flag",
+   "kyrgyzstan flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #15 soon 🔔 Asia edition – you asked for it! Comment your score /5 AND your country 👇\nWhich Asian flag should we do next? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-14",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #14 Asia Edition",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #15 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "CHINA",
+    "a": {
+     "flag": "cn",
+     "name": "China"
+    },
+    "b": {
+     "flag": "fake/cn-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Asia edition, you asked for it! Which is the real China?",
+     "a": "Left! The big star sits in the top left corner."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "MONGOLIA",
+    "a": {
+     "flag": "fake/mn-swap",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "mn",
+     "name": "Mongolia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Mongolia?",
+     "a": "Right! Red, blue, red, with the golden Soyombo."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "SRI LANKA",
+    "a": {
+     "flag": "fake/lk-mirror",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "lk",
+     "name": "Sri Lanka"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Sri Lanka?",
+     "a": "Right! Green and orange stripes by the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "PAKISTAN",
+    "a": {
+     "flag": "pk",
+     "name": "Pakistan"
+    },
+    "b": {
+     "flag": "fake/pk-invert",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Pakistan?",
+     "a": "Left! A white crescent and star on green."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "KYRGYZSTAN",
+    "a": {
+     "flag": "fake/kg-swap",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "kg",
+     "name": "Kyrgyzstan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Kyrgyzstan?",
+     "a": "Right! A yellow sun with forty rays on red. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

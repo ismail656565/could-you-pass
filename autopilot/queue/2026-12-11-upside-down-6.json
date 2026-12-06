@@ -1,0 +1,133 @@
+{
+ "id": "upside-down-6",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #6: Spot the Real India – Can You Get 5/5? 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 India, South Africa, Sweden, Czechia and Mozambique.\nComment your score out of 5 👇\n\nFollow – Upside Down Flag Quiz #7 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "india flag",
+   "south africa flag",
+   "sweden flag",
+   "czech flag",
+   "mozambique flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #7 soon 🔔 Comment your score /5 AND your country 👇 We pick countries from the comments for the next episodes!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "upside-down-6",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #6",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #7 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "INDIA",
+    "a": {
+     "flag": "fake/in-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "in",
+     "name": "India"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "One is upside down. Which is the real India?",
+     "a": "Right! Saffron on top, green at the bottom."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "SOUTH AFRICA",
+    "a": {
+     "flag": "za",
+     "name": "South Africa"
+    },
+    "b": {
+     "flag": "fake/za-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real South Africa?",
+     "a": "Left! Red on top, blue below."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "SWEDEN",
+    "a": {
+     "flag": "fake/se-mirror",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "se",
+     "name": "Sweden"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Sweden?",
+     "a": "Right! The cross sits closer to the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "CZECHIA",
+    "a": {
+     "flag": "cz",
+     "name": "Czechia"
+    },
+    "b": {
+     "flag": "fake/cz-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Czechia?",
+     "a": "Left! The blue triangle points away from the pole."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "MOZAMBIQUE",
+    "a": {
+     "flag": "fake/mz-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "mz",
+     "name": "Mozambique"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Mozambique?",
+     "a": "Right! Green on top, yellow at the bottom. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}
