@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-06 16:24
+# Zuschauer-Kommentare – Stand 2026-12-06 17:01
 
-Letzte 21 Tage, ohne unsere eigenen. 144 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 145 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 # | 3/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Upside Down Flag Quiz #1: Spot the Real Canada 🙃 #shorts | 4/4 |
 | Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 3/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
-| Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,8 +54,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (71)
+## SCORE (72)
 
+- 2026-12-06 · Real or Fake Flag? #9 Can You Spot the Real New Ze · @Goose4758Leo **[OFFEN]** · id `Ugy-X4H8krfHPSJGNrF4AaABAg`  
+  „3/4“
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @JoaquinMatunan **[OFFEN]** · id `UgxLmB0STY7RB2NZ0YZ4AaABAg`  
   „5/5“
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @Goose4758Leo · id `Ugx7iq8FE7hJIY8hBq94AaABAg`  
@@ -173,8 +175,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-25 · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #s · @WildlyTrue65 · id `UgyKFsyl1czKJJfZlkN4AaABAg`  
   „4/4“
 - 2026-11-24 · Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts · @mayhomestays · id `Ugzr6w6lvaf8IzLXVC54AaABAg`  
-  „4/4“
-- 2026-11-24 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @walterlim2624 · id `UgyI2IsAIrxLZ5w-i694AaABAg`  
   „4/4“
 
 ## SONSTIGES (68)

@@ -2,13 +2,13 @@
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (75 Videos)
+## Shorts (76 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 33 | 3999 | 2808 | 14203 | 56.1 | 86.4 | 274.0 |
+| 3 Fragen | 34 | 3949 | 2728 | 14203 | 56.1 | 86.4 | 274.0 |
 | Karten-VS (TrueSize) | 8 | 946 | 1026 | 1217 | 49.6 | 78.9 | 3.0 |
 | 6+ Fragen | 21 | 549 | 299 | 1561 | 49.5 | 53.0 | 12.0 |
 | VS-Vergleich | 9 | 445 | 200 | 1189 | 48.7 | 61.3 | 4.0 |
@@ -21,6 +21,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | – | 41 | 3403 | 2482 | 14203 | 54.7 | 84.9 | 277.0 |
+| WHO'S IN THE DARK? | 1 | 2323 | 2323 | 2323 | – | – | 0 |
 | TRICKY TRIVIA | 1 | 1561 | 1561 | 1561 | 45.0 | 52.5 | 5.0 |
 | WHO HAS MORE PEOPLE? | 1 | 1189 | 1189 | 1189 | 61.4 | 60.6 | 2.0 |
 | CAPITAL CITIES | 1 | 1069 | 1069 | 1069 | 56.4 | 54.1 | 1.0 |
@@ -58,7 +59,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 41 | 3403 | 2482 | 14203 | 54.7 | 84.9 | 277.0 |
+| comic | 42 | 3377 | 2402 | 14203 | 54.7 | 84.9 | 277.0 |
 | tvshow | 14 | 579 | 384 | 1189 | 54.9 | 55.5 | 9.0 |
 | stick | 2 | 317 | 317 | 396 | 55.5 | 56.2 | 0 |
 | pop | 3 | 505 | 299 | 1060 | 49.5 | 53.9 | 2.0 |
@@ -69,7 +70,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| music-tension.wav | 16 | 3394 | 2362 | 8352 | 54.6 | 81.4 | 54.0 |
+| music-tension.wav | 17 | 3331 | 2323 | 8352 | 54.6 | 81.4 | 54.0 |
 | brain-pulse.wav | 7 | 4523 | 1093 | 14203 | 51.7 | 73.1 | 104.0 |
 | game-show.wav | 36 | 1651 | 1040 | 8451 | 53.1 | 66.4 | 131.0 |
 | world-trip.wav | 16 | 631 | 698 | 1217 | 50.2 | 68.0 | 5.0 |
@@ -80,7 +81,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | 15:00 | 1 | 8352 | 8352 | 8352 | – | – | 0 |
 | 12:00 | 8 | 6454 | 6216 | 14203 | 55.6 | 87.5 | 127.0 |
-| 18:00 | 2 | 4682 | 4682 | 8155 | 51.4 | 75.8 | 10.0 |
+| 18:00 | 3 | 3896 | 2323 | 8155 | 51.4 | 75.8 | 10.0 |
 | 14:00 | 2 | 1587 | 1587 | 2019 | 56.6 | 85.4 | 11.0 |
 | 21:00 | 31 | 1273 | 1022 | 5376 | 52.6 | 71.8 | 65.0 |
 | 16:00 | 31 | 1404 | 996 | 8451 | 51.8 | 63.5 | 81.0 |
