@@ -54,7 +54,15 @@
      "q": "Which is the real Morocco? Left, or right?",
      "a": "Right! The green star is just an outline."
     },
-    "think": 2.6
+    "think": 2.6,
+    "start": 0.0,
+    "qAudio": "audio/real-fake-flag-11/q1.mp3",
+    "aAudio": "audio/real-fake-flag-11/a1.mp3",
+    "thinkStart": 2.45,
+    "reveal": 5.05,
+    "moveEnd": 5.75,
+    "aStart": 5.6,
+    "end": 7.88
    },
    {
     "level": "MEDIUM",
@@ -72,7 +80,15 @@
      "q": "The real Colombia?",
      "a": "Left! Yellow fills the whole top half."
     },
-    "think": 2.3
+    "think": 2.3,
+    "start": 7.88,
+    "qAudio": "audio/real-fake-flag-11/q2.mp3",
+    "aAudio": "audio/real-fake-flag-11/a2.mp3",
+    "thinkStart": 9.08,
+    "reveal": 11.38,
+    "moveEnd": 12.08,
+    "aStart": 11.93,
+    "end": 14.25
    },
    {
     "level": "HARD",
@@ -90,7 +106,15 @@
      "q": "The real Benin?",
      "a": "Left! The green band sits next to the pole."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 14.25,
+    "qAudio": "audio/real-fake-flag-11/q3.mp3",
+    "aAudio": "audio/real-fake-flag-11/a3.mp3",
+    "thinkStart": 15.31,
+    "reveal": 17.31,
+    "moveEnd": 18.01,
+    "aStart": 17.86,
+    "end": 20.28
    },
    {
     "level": "HARD",
@@ -108,7 +132,15 @@
      "q": "The real Bahamas?",
      "a": "Right! The triangle is black."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 20.28,
+    "qAudio": "audio/real-fake-flag-11/q4.mp3",
+    "aAudio": "audio/real-fake-flag-11/a4.mp3",
+    "thinkStart": 21.56,
+    "reveal": 23.46,
+    "moveEnd": 24.16,
+    "aStart": 24.01,
+    "end": 25.96
    },
    {
     "level": "LEGEND",
@@ -126,8 +158,43 @@
      "q": "Last one. The real Gambia?",
      "a": "Left! Red on top, green at the bottom. Got all five? Go again!"
     },
-    "think": 1.8
+    "think": 1.8,
+    "start": 25.96,
+    "qAudio": "audio/real-fake-flag-11/q5.mp3",
+    "aAudio": "audio/real-fake-flag-11/a5.mp3",
+    "thinkStart": 27.57,
+    "reveal": 29.37,
+    "moveEnd": 30.07,
+    "aStart": 29.92,
+    "end": 33.93
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 33.93
+ },
+ "qa": {
+  "lufs": -18.2,
+  "truePeak": -3.5,
+  "lra": 5.8,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 152.3,
+  "hasAudio": true,
+  "durationSec": 34.0,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-06T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "UUPptbyvlGM",
+  "at": "2026-12-06T06:17"
  }
 }

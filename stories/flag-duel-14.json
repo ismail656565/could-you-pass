@@ -1,0 +1,128 @@
+{
+ "id": "flag-duel-14",
+ "type": "flagduel",
+ "title": "Who Is AUSTRIA? Left or Right?",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #15 TOMORROW",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "AUSTRIA",
+   "think": 2.6,
+   "a": {
+    "flag": "at",
+    "name": "Austria"
+   },
+   "b": {
+    "flag": "lb",
+    "name": "Lebanon"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Austria? Left, or right?",
+    "a": "Left! No tree, just red, white, red."
+   },
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-14/q1.mp3",
+   "aAudio": "audio/flag-duel-14/a1.mp3",
+   "thinkStart": 1.83,
+   "reveal": 4.43,
+   "moveEnd": 5.13,
+   "aStart": 4.98,
+   "end": 7.17
+  },
+  {
+   "level": "MEDIUM",
+   "target": "TUNISIA",
+   "think": 2.3,
+   "a": {
+    "flag": "tr",
+    "name": "Turkey"
+   },
+   "b": {
+    "flag": "tn",
+    "name": "Tunisia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Tunisia?",
+    "a": "Right! Tunisia's moon sits in a white circle."
+   },
+   "start": 7.17,
+   "qAudio": "audio/flag-duel-14/q2.mp3",
+   "aAudio": "audio/flag-duel-14/a2.mp3",
+   "thinkStart": 8.42,
+   "reveal": 10.72,
+   "moveEnd": 11.42,
+   "aStart": 11.27,
+   "end": 13.89
+  },
+  {
+   "level": "HARD",
+   "target": "SLOVAKIA",
+   "think": 2.0,
+   "a": {
+    "flag": "sk",
+    "name": "Slovakia"
+   },
+   "b": {
+    "flag": "rs",
+    "name": "Serbia"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Slovakia?",
+    "a": "Left! White on top. Serbia starts with red."
+   },
+   "start": 13.89,
+   "qAudio": "audio/flag-duel-14/q3.mp3",
+   "aAudio": "audio/flag-duel-14/a3.mp3",
+   "thinkStart": 15.16,
+   "reveal": 17.16,
+   "moveEnd": 17.86,
+   "aStart": 17.71,
+   "end": 20.61
+  },
+  {
+   "level": "LEGEND",
+   "target": "TUVALU",
+   "think": 1.8,
+   "a": {
+    "flag": "fj",
+    "name": "Fiji"
+   },
+   "b": {
+    "flag": "tv",
+    "name": "Tuvalu"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. Who is Tuvalu?",
+    "a": "Right! Nine stars, one for each island. Got all four? Go again!"
+   },
+   "start": 20.61,
+   "qAudio": "audio/flag-duel-14/q4.mp3",
+   "aAudio": "audio/flag-duel-14/a4.mp3",
+   "thinkStart": 22.21,
+   "reveal": 24.01,
+   "moveEnd": 24.71,
+   "aStart": 24.56,
+   "end": 28.53
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 28.53
+}

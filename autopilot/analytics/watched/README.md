@@ -2,6 +2,11 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-06 | [Trivia challenge video for quiz experts](-qoRAoxX364.md) | Think Nova | 9,828 | 9.1 |
+| 2026-12-06 | [English QuizZ iq test time](NO5f0JIyXks.md) | Math Quiz  | 37,121 | 8.8 |
+| 2026-12-06 | [This Quiz Is Brutally Hard! 🔥 Can You Get 10/10? / Ultimate Brain Chal](gS6RYetpEqE.md) | GK STUDIO PRO  | 5,797 | 8.2 |
+| 2026-12-06 | [First To Connect The Words Wins 🔗🚨 #wordgames #shorts](D3eNWDpV_Kc.md) | Studio Seven | 34,284 | 8.2 |
+| 2026-12-06 | [NAME A PLAYER FROM A TO Z! ⚽ WORLD CUP 2026 😱 Neymar 💛 CR7 ❤️ Messi 💙](L97o_T82h_s.md) | FootyMind Quiz | 37,326 | 7.3 |
 | 2026-12-05 | [Name the artist by the album cover](9E9SQ9rmelQ.md) | Chauncey Asks | 1,199,130 | 14.1 |
 | 2026-12-05 | [Name the WWII silhouette](67O_wQk8iNI.md) | Chauncey Asks | 1,123,489 | 13.2 |
 | 2026-12-05 | [Guess the Video Game from Bad Drawings](3oCddH1-n8s.md) | Clue Senpai | 124,637 | 12.6 |

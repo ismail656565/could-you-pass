@@ -51,7 +51,15 @@
     "lines": {
      "q": "Who is Austria? Left, or right?",
      "a": "Left! No tree, just red, white, red."
-    }
+    },
+    "start": 0.0,
+    "qAudio": "audio/flag-duel-14/q1.mp3",
+    "aAudio": "audio/flag-duel-14/a1.mp3",
+    "thinkStart": 1.83,
+    "reveal": 4.43,
+    "moveEnd": 5.13,
+    "aStart": 4.98,
+    "end": 7.17
    },
    {
     "level": "MEDIUM",
@@ -69,7 +77,15 @@
     "lines": {
      "q": "Who is Tunisia?",
      "a": "Right! Tunisia's moon sits in a white circle."
-    }
+    },
+    "start": 7.17,
+    "qAudio": "audio/flag-duel-14/q2.mp3",
+    "aAudio": "audio/flag-duel-14/a2.mp3",
+    "thinkStart": 8.42,
+    "reveal": 10.72,
+    "moveEnd": 11.42,
+    "aStart": 11.27,
+    "end": 13.89
    },
    {
     "level": "HARD",
@@ -87,7 +103,15 @@
     "lines": {
      "q": "Who is Slovakia?",
      "a": "Left! White on top. Serbia starts with red."
-    }
+    },
+    "start": 13.89,
+    "qAudio": "audio/flag-duel-14/q3.mp3",
+    "aAudio": "audio/flag-duel-14/a3.mp3",
+    "thinkStart": 15.16,
+    "reveal": 17.16,
+    "moveEnd": 17.86,
+    "aStart": 17.71,
+    "end": 20.61
    },
    {
     "level": "LEGEND",
@@ -105,8 +129,43 @@
     "lines": {
      "q": "Last one. Who is Tuvalu?",
      "a": "Right! Nine stars, one for each island. Got all four? Go again!"
-    }
+    },
+    "start": 20.61,
+    "qAudio": "audio/flag-duel-14/q4.mp3",
+    "aAudio": "audio/flag-duel-14/a4.mp3",
+    "thinkStart": 22.21,
+    "reveal": 24.01,
+    "moveEnd": 24.71,
+    "aStart": 24.56,
+    "end": 28.53
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 28.53
+ },
+ "qa": {
+  "lufs": -18.4,
+  "truePeak": -3.4,
+  "lra": 6.2,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 157.4,
+  "hasAudio": true,
+  "durationSec": 28.6,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-06T12:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "mEqptAC1cao",
+  "at": "2026-12-06T06:16"
  }
 }

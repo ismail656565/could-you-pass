@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-06 01:47
+# Zuschauer-Kommentare – Stand 2026-12-06 06:15
 
-Letzte 21 Tage, ohne unsere eigenen. 141 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 141 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -179,9 +179,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (66)
 
-- 2026-12-06 · Flag Quiz #13: Which One Is Finland? The Last One  · @rozhafilarozali5844 **[OFFEN]** · id `UgyxNPmTeO2mDUq2vNd4AaABAg`  
+- 2026-12-06 · Flag Quiz #13: Which One Is Finland? The Last One  · @rozhafilarozali5844 · id `UgyxNPmTeO2mDUq2vNd4AaABAg`  
   „Wait i in malaysia😢“
-- 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @gaurdsolar **[OFFEN]** · id `Ugwi2KpSE7AGatKx79R4AaABAg.Ae-_z6XCEPPAe2yXgbKVWj`  
+- 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @gaurdsolar · id `Ugwi2KpSE7AGatKx79R4AaABAg.Ae-_z6XCEPPAe2yXgbKVWj`  
   „I got the china I asked for“
 - 2026-12-05 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MichelleFitzgerald-po6fv · id `UgyzcRMRtaz5ynnljiF4AaABAg`  
   „I got em all correct thank you for this quick quiz😊“
@@ -189,13 +189,13 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „St Lucia is the correct answer“
 - 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @Goose4758Leo · id `UgzSh5FqLlg4DyiMBpl4AaABAg`  
   „I got them all“
-- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @MeenakshiBalaji-u2x **[OFFEN]** · id `UgxVU-yuddS5VRUfS1N4AaABAg`  
+- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @MeenakshiBalaji-u2x · id `UgxVU-yuddS5VRUfS1N4AaABAg`  
   „Saint Lucia🇱🇨🇱🇨“
 - 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @TimothySudeall · id `Ugyg7-3XYDb3xojehTt4AaABAg`  
   „I got them all right😁“
-- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @PhindileMokoena-u4r **[OFFEN]** · id `UgzH3-lbeutK9MOKKoF4AaABAg.Ae0B4BMXqDDAe1FDWNAXT6`  
+- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @PhindileMokoena-u4r · id `UgzH3-lbeutK9MOKKoF4AaABAg.Ae0B4BMXqDDAe1FDWNAXT6`  
   „🇱🇨“
-- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @PhindileMokoena-u4r **[OFFEN]** · id `UgzH3-lbeutK9MOKKoF4AaABAg.Ae0B4BMXqDDAe1FB5_0gq6`  
+- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @PhindileMokoena-u4r · id `UgzH3-lbeutK9MOKKoF4AaABAg.Ae0B4BMXqDDAe1FB5_0gq6`  
   „🇱🇨“
 - 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @NoahMasonAgulto · id `Ugw81d_J6XFPKT5_pwx4AaABAg`  
   „Bro I'm in philipines“
