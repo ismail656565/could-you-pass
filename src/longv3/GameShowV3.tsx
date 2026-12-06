@@ -46,6 +46,8 @@ export type Q = Base & {
   correct: number;
   think: number;
   fact?: string;
+  /** Sonder-Etikett über der Frage, z. B. BONUS ROUND / FINAL QUESTION */
+  tag?: string;
   index: number;
   qAt: number;
   thinkStart: number;
@@ -279,7 +281,12 @@ const QuestionView: React.FC<{q: Q; t: number; fps: number}> = ({q, t, fps}) => 
   }
   return (
     <AbsoluteFill style={{transform: `translateX(${-exit * 160 + pan}px) scale(${push * drift})`, opacity: 1 - exit, transformOrigin: '50% 55%'}}>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 128, textAlign: 'center', fontFamily: HEAD, fontSize: 66, letterSpacing: 0.5, opacity: promptIn, transform: `translateY(${(1 - promptIn) * 20}px)`, textShadow: '0 6px 24px rgba(0,0,0,0.5)'}}>
+      {q.tag ? (
+        <div style={{position: 'absolute', left: 0, right: 0, top: 116, display: 'flex', justifyContent: 'center', opacity: promptIn}}>
+          <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 22, letterSpacing: 4, color: q.tag.startsWith('FINAL') ? C.white : C.ink, background: q.tag.startsWith('FINAL') ? C.red : C.gold, padding: '5px 16px', borderRadius: 14}}>{q.tag}</div>
+        </div>
+      ) : null}
+      <div style={{position: 'absolute', left: 0, right: 0, top: q.tag ? 156 : 128, textAlign: 'center', fontFamily: HEAD, fontSize: 66, letterSpacing: 0.5, opacity: promptIn, transform: `translateY(${(1 - promptIn) * 20}px)`, textShadow: '0 6px 24px rgba(0,0,0,0.5)'}}>
         <Rich text={q.prompt} />
       </div>
       {body}
@@ -332,11 +339,38 @@ const LevelCard: React.FC<{s: S; t: number}> = ({s, t}) => {
 };
 
 const EndCard: React.FC<{s: S; t: number; brand: string; fps: number}> = ({s, t, brand, fps}) => {
-  const e = spring({frame: Math.round((t - s.start) * fps), fps, config: {damping: 14}});
+  const e = (k: number) => spring({frame: Math.round((t - s.start - 0.12 * k) * fps), fps, config: {damping: 14}});
+  const z = interpolate(t, [s.start, s.end], [1, 1.04]);
+  if (s.tiers) {
+    // Finale Auswertung links, rechts Platz für die YouTube-Endkarten (Video + Abo)
+    return (
+      <AbsoluteFill style={{opacity: Math.min(1, (t - s.start) / 0.3)}}>
+        <div style={{position: 'absolute', left: 110, top: 150, width: 760, transform: `scale(${z})`, transformOrigin: '0 0'}}>
+          <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 30, letterSpacing: 6, color: C.gold}}>ALL 50 ROUNDS DONE</div>
+          <div style={{fontFamily: HEAD, fontSize: 92, color: C.white, lineHeight: 1.02, margin: '14px 0 36px', transform: `scale(${e(0)})`, transformOrigin: '0 50%'}}>
+            WHAT'S YOUR <span style={{color: C.gold}}>FINAL SCORE?</span>
+          </div>
+          <div style={{display: 'flex', flexDirection: 'column', gap: 14}}>
+            {s.tiers.map(([range, name], i) => (
+              <div key={i} style={{display: 'flex', alignItems: 'center', gap: 22, opacity: e(i + 1), transform: `translateX(${(1 - e(i + 1)) * -60}px)`}}>
+                <div style={{width: 190, fontFamily: HEAD, fontSize: 44, color: i === s.tiers!.length - 1 ? C.ink : C.white, background: i === s.tiers!.length - 1 ? C.gold : 'rgba(255,255,255,0.1)', borderRadius: 16, padding: '8px 0', textAlign: 'center'}}>{range}</div>
+                <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 34, letterSpacing: 4, color: i === s.tiers!.length - 1 ? C.gold : C.mute}}>{name}</div>
+              </div>
+            ))}
+          </div>
+          <div style={{marginTop: 40, fontFamily: INTER, fontWeight: 800, fontSize: 30, color: C.white, opacity: e(6)}}>Comment your score 👇</div>
+        </div>
+        <div style={{position: 'absolute', right: 110, top: 300, width: 780, textAlign: 'center', opacity: e(5)}}>
+          <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 32, letterSpacing: 6, color: C.mute}}>NEXT CHALLENGE</div>
+        </div>
+        <div style={{position: 'absolute', bottom: 50, left: 110, fontFamily: HEAD, fontSize: 26, color: C.mute}}>{brand}</div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', opacity: Math.min(1, (t - s.start) / 0.3), transform: `scale(${interpolate(t, [s.start, s.end], [1, 1.08])})`}}>
       <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 36, letterSpacing: 6, color: C.mute}}>{s.levelName ?? 'NEXT UP'}</div>
-      <div style={{fontFamily: HEAD, fontSize: 112, color: C.white, transform: `scale(${e})`, margin: '18px 0 30px', textAlign: 'center', lineHeight: 1.05}}>
+      <div style={{fontFamily: HEAD, fontSize: 112, color: C.white, transform: `scale(${e(0)})`, margin: '18px 0 30px', textAlign: 'center', lineHeight: 1.05}}>
         <Rich text={s.level ?? 'COULD YOU **PASS?**'} />
       </div>
       <div style={{position: 'absolute', bottom: 60, fontFamily: HEAD, fontSize: 28, color: C.mute}}>{brand}</div>
@@ -375,7 +409,11 @@ export const GameShowV3: React.FC<GameShowStory> = (story) => {
     for (const [a, b] of speech) d = Math.min(d, interpolate(time, [a - 0.15, a + 0.1, b, b + 0.3], [1, 0.45, 0.45, 1], clamp));
     return d;
   };
-  const musicSwitch = finalStart + 0.3;
+  // Musik: pro Level ein eigenes Bett, Wechsel beim Level-Übergang (Finale: Spannungs-Bett)
+  const BEDS: Record<string, string> = {'LEVEL 1': 'longv3/bed.wav', 'LEVEL 2': 'longv3/bed2.wav', 'LEVEL 3': 'longv3/bed3.wav', 'LEVEL 4': 'longv3/bed4.wav', 'LEVEL 5': 'longv3/final.wav', FINAL: 'longv3/final.wav'};
+  const marks = segs.filter((x) => x.kind === 'level').map((x) => ({at: x.start + 0.3, src: BEDS[x.level ?? ''] ?? 'longv3/bed.wav'}));
+  const music = [{from: 0, src: 'longv3/bed.wav'}, ...marks.map((m) => ({from: m.at, src: m.src}))].map((m, k, arr) => ({...m, to: k < arr.length - 1 ? arr[k + 1].from : dur}));
+  void finalStart;
 
   return (
     <AbsoluteFill style={{background: C.bg0, overflow: 'hidden'}}>
@@ -386,18 +424,24 @@ export const GameShowV3: React.FC<GameShowStory> = (story) => {
       {seg.kind === 'level' ? <LevelCard s={seg} t={t} /> : null}
       {seg.kind === 'end' ? <EndCard s={seg} t={t} brand={story.brand} fps={fps} /> : null}
 
-      <Sequence from={0} durationInFrames={f(Math.min(dur, musicSwitch + 0.6))}>
-        <Audio src={staticFile('longv3/bed.wav')} loop volume={(fr) => 0.2 * duck(fr / fps) * interpolate(fr / fps, [musicSwitch - 0.4, musicSwitch + 0.6], [1, 0], clamp) * interpolate(fr / fps, [dur - 1.2, dur], [1, 0], clamp)} />
-      </Sequence>
-      {finalStart < 1e8 ? (
-        <Sequence from={f(musicSwitch - 0.2)}>
-          <Audio src={staticFile('longv3/final.wav')} loop volume={(fr) => 0.2 * duck(fr / fps + musicSwitch - 0.2) * interpolate(fr / fps, [0, 0.6], [0, 1], clamp) * interpolate(fr / fps + musicSwitch - 0.2, [dur - 1.5, dur], [1, 0], clamp)} />
+      {music.map((m, k) => (
+        <Sequence key={k} from={f(Math.max(0, m.from - 0.2))} durationInFrames={f(Math.min(dur, m.to + 0.7) - Math.max(0, m.from - 0.2))}>
+          <Audio
+            src={staticFile(m.src)}
+            loop
+            volume={(fr) => {
+              const tt = fr / fps + Math.max(0, m.from - 0.2);
+              const fin = k === 0 ? 1 : interpolate(tt, [m.from - 0.2, m.from + 0.5], [0, 1], clamp);
+              const fout = k === music.length - 1 ? interpolate(tt, [dur - 1.5, dur], [1, 0], clamp) : interpolate(tt, [m.to - 0.1, m.to + 0.6], [1, 0], clamp);
+              return 0.2 * duck(tt) * fin * fout;
+            }}
+          />
         </Sequence>
-      ) : null}
+      ))}
 
       {segs.map((s, i) => {
         if (s.kind === 'question') {
-          const hard = s.level === 'FINAL' || s.level === 'LEVEL 4' || s.level === 'LEVEL 5';
+          const hard = s.level === 'LEVEL 5' || (s.tag ?? '').startsWith('FINAL');
           const tick = s.level === 'LEVEL 1' ? 'tick-2' : s.level === 'LEVEL 2' ? 'tick-1' : 'tick-3';
           const ding = ['correct-1', 'correct-2', 'correct-3'][s.index % 3];
           return (

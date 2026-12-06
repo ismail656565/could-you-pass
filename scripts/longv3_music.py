@@ -155,13 +155,19 @@ def build(chords, bpm, bars_per_chord, final=False):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    # C-Dur, optimistisch: C – Am – F – G (je 2 Takte), 118 BPM
-    bed = build([(48, [60, 64, 67]), (45, [57, 60, 64]), (41, [57, 60, 65]), (43, [59, 62, 67])], 118, 2)
-    sf.write(OUT / 'bed.wav', np.stack([bed, bed], 1), SR)
-    # Finale: A-Moll, dunkler, 124 BPM: Am – F – Dm – E
+    # Pro Level ein eigenes Bett (Tonart/Tempo/Akkordfolge), damit 10 Minuten nicht nach einer Schleife klingen
+    beds = {
+        'bed': ([(48, [60, 64, 67]), (45, [57, 60, 64]), (41, [57, 60, 65]), (43, [59, 62, 67])], 118),      # L1 C-Dur, hell
+        'bed2': ([(50, [62, 66, 69]), (47, [59, 62, 66]), (43, [59, 62, 67]), (45, [61, 64, 69])], 120),     # L2 D-Dur
+        'bed3': ([(45, [57, 60, 64]), (41, [57, 60, 65]), (48, [60, 64, 67]), (43, [59, 62, 67])], 122),     # L3 a-Moll/C
+        'bed4': ([(40, [55, 59, 64]), (36, [55, 60, 64]), (43, [55, 59, 62]), (38, [57, 62, 66])], 120),     # L4 e-Moll, gespannt
+    }
+    for name, (ch, bpm) in beds.items():
+        x = build(ch, bpm, 2)
+        sf.write(OUT / f'{name}.wav', np.stack([x, x], 1), SR)
     fin = build([(45, [57, 60, 64]), (41, [57, 60, 65]), (38, [57, 62, 65]), (40, [56, 59, 64])], 124, 2, final=True)
     sf.write(OUT / 'final.wav', np.stack([fin, fin], 1), SR)
-    print('bed', len(bed) / SR, 's  final', len(fin) / SR, 's')
+    print('ok')
 
 
 if __name__ == '__main__':

@@ -34,7 +34,7 @@ const Card: React.FC<{f: string; w: number; rot?: number; hole?: [number, number
       <div style={{width: w, height: h, borderRadius: w * 0.015, overflow: 'hidden', position: 'relative'}}>
         <Img src={flag(f)} style={{width: '100%', height: '100%', objectFit: 'fill'}} />
         {hole ? (
-          <div style={{position: 'absolute', left: (hole[0] / 640) * w - w * 0.1, top: (hole[1] / 480) * h - w * 0.1, width: w * 0.2, height: w * 0.2, borderRadius: '50%', border: `${w * 0.014}px dashed #FACC15`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: HEAD, fontSize: w * 0.12, color: '#FACC15', textShadow: '0 4px 0 #0B1324'}}>?</div>
+          <div style={{position: 'absolute', left: (hole[0] / 640) * w - w * 0.17, top: (hole[1] / 480) * h - w * 0.17, width: w * 0.34, height: w * 0.34, borderRadius: '50%', border: `${w * 0.016}px dashed #fff`, background: 'rgba(11,19,36,0.55)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: HEAD, fontSize: w * 0.2, color: '#FACC15', textShadow: '0 5px 0 #0B1324'}}>?</div>
         ) : null}
       </div>
       {ring ? <div style={{position: 'absolute', inset: -10, borderRadius: w * 0.05, border: '10px solid #EF4444'}} /> : null}
