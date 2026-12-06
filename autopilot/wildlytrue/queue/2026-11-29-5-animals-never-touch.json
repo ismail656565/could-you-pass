@@ -1,0 +1,39 @@
+{
+ "id": "5-animals-never-touch",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "5 Cute Animals You Should Never Touch 😱 #shorts",
+  "description": "Five animals that look harmless but are not:\n5. The slow loris is the only known venomous primate – it mixes oil from a gland on its upper arm with saliva for a toxic bite.\n4. Male platypuses have venomous spurs on their hind legs; a sting causes severe pain that can last for days.\n3. The golden poison frog's skin carries batrachotoxin – one frog holds enough to kill about ten adult humans.\n2. The geography cone snail fires a venomous harpoon and is responsible for most recorded human deaths from cone snails.\n1. The blue-ringed octopus carries tetrodotoxin, and there is no antivenom.\n\nNever handle wild animals. Watch, don't touch.\n\n#animals #venomous #weirdanimals #nature #wildlytrue #shorts\n\nSources:\nhttps://www.worldwildlife.org/magazine/articles/meet-the-slow-loris-a-cute-primate-with-a-toxic-bite\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6055083\nhttps://biomedicalsciences.unimelb.edu.au/departments/pharmacology/engage/avru/blog/wide-world-of-venom-the-platypus\nhttps://www.nationalgeographic.com/animals/amphibians/facts/golden-poison-frog\nhttps://www.amnh.org/explore/ology/ology-cards/352-golden-poison-frog\nhttps://pubmed.ncbi.nlm.nih.gov/27285461/\nhttps://www.nationalgeographic.com/animals/invertebrates/facts/geography-cone\nhttps://dan.org/health-medicine/health-resources/diseases-conditions/blue-ringed-octopus/",
+  "tags": ["animals you should never touch","cute but deadly animals","slow loris venom","platypus venom","golden poison frog","cone snail","blue-ringed octopus","venomous animals","animal facts","wildly true","shorts"],
+  "comment": "Which one surprised you most? 😱👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "NEVER TOUCH THESE.",
+  "music": "sfx/tension-loop.wav",
+  "sources": [
+   "https://www.worldwildlife.org/magazine/articles/meet-the-slow-loris-a-cute-primate-with-a-toxic-bite",
+   "https://biomedicalsciences.unimelb.edu.au/departments/pharmacology/engage/avru/blog/wide-world-of-venom-the-platypus",
+   "https://www.nationalgeographic.com/animals/amphibians/facts/golden-poison-frog",
+   "https://pubmed.ncbi.nlm.nih.gov/27285461/",
+   "https://dan.org/health-medicine/health-resources/diseases-conditions/blue-ringed-octopus/"
+  ],
+  "beats": [
+   {"text": "Five cute animals you should never touch.",
+    "visual": {"type": "photo", "commons": "File:Hapalochlaena lunulata.JPG", "label": "NEVER TOUCH", "focusY": 50, "fallback": {"type": "hero", "emoji": "🐙", "label": "Never touch"}}},
+   {"text": "Five: the slow loris. Its bite is venomous.",
+    "visual": {"type": "photo", "commons": "File:Coucang.jpg", "label": "VENOM", "focusY": 45, "fallback": {"type": "hero", "emoji": "🐒", "label": "#5 Slow loris"}}},
+   {"text": "Four: the platypus. Males hide venom spurs on their back legs.",
+    "visual": {"type": "photo", "commons": "File:Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.jpg", "label": "SPURS", "focusY": 50, "fallback": {"type": "hero", "emoji": "🦆", "label": "#4 Platypus"}}},
+   {"text": "Three: the golden poison frog. One can carry enough toxin to kill ten adults.",
+    "visual": {"type": "photo", "commons": "File:Golden Poison dart frog Phyllobates terribilis.jpg", "label": "POISON", "focusY": 50, "fallback": {"type": "number", "value": 10, "suffix": " people", "emoji": "🐸", "label": "#3 Golden frog"}}},
+   {"text": "Two: the geography cone snail fires a venom harpoon.",
+    "visual": {"type": "photo", "commons": "File:Conus geographus 59839864.jpg", "label": "HARPOON", "focusY": 50, "fallback": {"type": "hero", "emoji": "🐚", "label": "#2 Cone snail"}}},
+   {"text": "And number one: the blue-ringed octopus.",
+    "impact": true,
+    "visual": {"type": "photo", "commons": "File:Greater blue-ringed octopus (Hapalochlaena lunulata) (28636532358).jpg", "label": "DEADLY", "focusY": 50, "fallback": {"type": "hero", "emoji": "🐙", "label": "#1 Blue-ringed octopus"}}},
+   {"text": "Its venom has no antivenom. So watch, never touch.",
+    "visual": {"type": "text", "text": "No antivenom", "emoji": "⚠️"}}
+  ]
+ }
+}
