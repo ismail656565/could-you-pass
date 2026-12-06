@@ -1,0 +1,54 @@
+On Friday, December fourth, Bitcoin fell to fifty thousand and thirty-nine dollars. That is its lowest price in more than two years. Just over a year ago, it stood above one hundred twenty-six thousand.
+But this crash did not start with a hack, a bankruptcy or a scandal. It started with a math problem. An artificial intelligence company said its models had found a new way to attack the kind of math that protects our secrets. Two days later, America's top code-breaking agency told the world to hurry up and change its locks.
+So is the code behind Bitcoin really in danger? Or did the market panic over a threat that does not exist yet? Some of it is proven. Some of it is still debated. By the end of this video, you'll know exactly which is which.
+# The Lock on Every Wallet
+To understand the panic, you need to understand the lock. Every Bitcoin wallet has two keys. A public key, which everyone can see. And a private key, which only the owner should ever know.
+The private key signs every payment. Whoever holds it controls the coins. There is no bank to call and no password reset.
+The link between the two keys is protected by a kind of math called elliptic curve cryptography. Going from the private key to the public key is easy. Going backwards is supposed to be practically impossible.
+With normal computers, it would take longer than the age of the universe. That is the promise that holds up the whole system. And according to Reuters, the vast majority of blockchains rely on the same kind of curves.
+But there has always been a shadow over that promise. A quantum computer. A machine powerful enough could, in theory, work backwards from a public key to the private key.
+Then an attacker could forge signatures and move coins that are not theirs. And on a public blockchain, a stolen transaction cannot be reversed.
+Here is the important part. Machines that powerful do not exist today. Cryptographers have said so for years. So the world built a plan B.
+# Plan B Gets a Crack
+That plan B is called post-quantum cryptography. These are new kinds of locks, designed to survive even a quantum computer. The American standards agency known as NIST has published official standards for them.
+Governments have set deadlines. American and British cyber officials want important systems moved to quantum-resistant encryption by the start of twenty thirty-one. The European Union is aiming for the end of twenty thirty for high-risk systems.
+Then, at the end of November, the plan B itself got a crack. On Monday, November thirtieth, according to Reuters, the artificial intelligence company Anthropic said an algorithm it developed had lowered its long-term confidence in two major post-quantum encryption standards.
+According to the Associated Press, Anthropic said its AI models had found a new theoretical method for cracking complex math problems used in encryption. It said it had used unreleased Claude models.
+Bloomberg reported that Anthropic's system had found flaws in some advanced security methods meant to protect sensitive data from future attacks. Methods used by governments, banks and email providers.
+But Anthropic also said something calming. None of the weaknesses found so far pose an imminent threat to current computer systems. The findings, it said, cannot currently be used for practical attacks.
+Which standards exactly? Which math? How big is the gap? Anthropic has not published those details yet. And that silence is where the fear started to grow.
+# The Spy Agency Speaks
+On Wednesday, December second, the National Security Agency stepped in. That is the American agency that makes and breaks codes for a living.
+The agency said that leading artificial intelligence companies had disclosed recent findings that affect the security of some cryptographic systems in use today. It urged operators of national security systems to speed up the move to quantum-resistant cryptography.
+It also warned about a strategy called harvest now, decrypt later. Adversaries, it said, are already collecting encrypted data, so they can unlock it once the tools exist.
+Then came a second statement, co-signed by two more agencies, the Office of the National Cyber Director and the cyber defense agency known as CISA. After consulting the tech companies, they said, recent artificial intelligence advances do not yet pose an immediate, widespread threat to encryption.
+So the message was mixed. Don't panic. But hurry.
+Late that Wednesday, eight of the biggest tech companies on Earth posted a joint statement. OpenAI, Anthropic, Google, Amazon, Apple, Cloudflare, Microsoft and Oracle. They said they strongly support the government's call to adopt the official post-quantum standards.
+Cloudflare's chief executive, Matthew Prince, went further. He wrote that his company had been briefed on something that is a big deal, and that the details cannot be shared yet. His advice was short. Do not ignore this. Do not underestimate it.
+When the companies that build the internet sign the same warning on the same night, people notice. And on Thursday morning, the crypto market noticed.
+# Forty-Eight Hours of Selling
+On Thursday, December third, crypto prices began to slide. Investors started asking a simple question. If the locks on banks need upgrading, what about the locks on Bitcoin?
+According to Bloomberg, American spot Bitcoin funds saw seven hundred sixteen million dollars in net outflows that day. BlackRock's Bitcoin fund alone accounted for four hundred twenty million.
+At the same time, money rushed somewhere else. Cybersecurity stocks. Palo Alto Networks, CrowdStrike and Zscaler each jumped about fourteen percent on Thursday. In Europe, Sweden's Yubico rose more than twenty percent, and Germany's Secunet gained fifteen.
+Then came Friday. Bitcoin fell as much as six point eight percent, down to fifty thousand and thirty-nine dollars. Reuters counted losses of fifteen percent in just forty-eight hours.
+The whole crypto market dropped below two trillion dollars for the first time since twenty twenty-four. Data from CoinGlass showed about one billion dollars in crypto bets wiped out in a single day.
+And the banks reacted. Standard Chartered cut its Bitcoin forecast for the end of this year, from one hundred thousand dollars to sixty thousand. It cut its twenty thirty forecast in half, to two hundred fifty thousand. The reason it gave was a faster than expected increase in artificial intelligence risk.
+But not every coin fell. Tokens that market themselves as quantum-safe went the other way. According to Reuters, NEAR rose nearly ten percent in a day. Zcash jumped about thirty percent. A small token called Quantus rose nearly forty.
+The head of Quantus, Christopher Smith, put his finger on the problem. The NSA hasn't specified what the risk is, he told Reuters.
+# Panic or Warning?
+So was this panic? Many in the industry say yes. A venture firm called Tagus Capital told clients that Bitcoin sentiment is currently deeply bearish. But it also pointed out that quantum computers able to break Bitcoin's encryption do not exist yet. The market, it said, is reacting to perceived risk, not to an actual exploit.
+Rachael Lucas, an analyst at BTC Markets, called it a digestion phase, not a panic phase. The real tell, she said, is price and flows.
+There were also other forces in play. Bitcoin had already been in a bear market since a selloff in October last year. According to Bloomberg, it had more than halved from its peak. Money was flowing into artificial intelligence stocks. And the Wall Street Journal reported that OpenAI had missed internal revenue targets, which dragged on tech shares.
+Governments also tried to calm things down. The British government said there is no imminent risk to everyday encryption. No data has been compromised, a spokesperson said, and the public's job is simple. Keep your devices updated.
+The European Commission said it shares the American agency's concerns. Experts quoted by the Associated Press stressed one point again and again. Nothing has been broken today. But the upgrade has to come faster.
+And that is the twist. The real story is not that Bitcoin's lock was picked. It is that the backup lock, the one meant to protect us in the quantum age, may be weaker than we thought. And this time, it was an AI that found the crack.
+# What We Still Don't Know
+So let's separate what is proven from what is still debated.
+Proven: Bitcoin fell to about fifty thousand dollars on December fourth, its lowest level in more than two years.
+Proven: Anthropic said its AI found weaknesses that lowered its confidence in two post-quantum standards, and it said they pose no imminent threat.
+Proven: The NSA urged a faster move to quantum-resistant encryption, and eight tech giants backed that call.
+Debated: Whether the sell-off was really about quantum risk, or about a bear market that was already underway.
+Debated: Which standards are affected, and how serious the flaws are. Those details have not been published.
+Debated: When a quantum computer, or a smarter AI, could really threaten the curves that protect Bitcoin. Some experts say years. Others say sooner than we think.
+One thing is clear. The race to change the locks has started. And this week, the whole market felt the clock ticking.
+When new facts come out, we'll dig them up. Subscribe, so you don't miss the next chapter.

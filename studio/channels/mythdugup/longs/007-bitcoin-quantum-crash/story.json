@@ -1,0 +1,1676 @@
+{
+ "title": "Bitcoin, AI and the Quantum Panic",
+ "mood": "tense",
+ "cast": {
+  "investor": {
+   "skin": "brown",
+   "outfit": "hoodie",
+   "color": "#3E7CB1",
+   "hair": "curly",
+   "hair_col": "#1C1B22"
+  },
+  "researcher": {
+   "skin": "light",
+   "outfit": "sweater",
+   "color": "#4A5D3A",
+   "hair": "long",
+   "hair_col": "#7A4A2A",
+   "glasses": true
+  },
+  "agent": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#1C1B22",
+   "tie": "#3B4660",
+   "hair": "short",
+   "hair_col": "#2A2A2A"
+  },
+  "prince": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#3B4660",
+   "tie": "#C9822F",
+   "hair": "short",
+   "hair_col": "#8A6A4A"
+  },
+  "smith": {
+   "skin": "fair",
+   "outfit": "tshirt",
+   "color": "#2B2D3C",
+   "hair": "short",
+   "hair_col": "#5A4030",
+   "beard": true
+  },
+  "lucas": {
+   "skin": "light",
+   "outfit": "dress",
+   "color": "#7A1F4E",
+   "hair": "long",
+   "hair_col": "#C9A060"
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "counter",
+   "s": [
+    0
+   ],
+   "value": {
+    "from": 0,
+    "to": 50039,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": ""
+   },
+   "caption": "BITCOIN LOW, DECEMBER 4",
+   "icon": "warning"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1,
+    2
+   ],
+   "who": "investor",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "2-YEAR LOW",
+     "at": "lowest",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    3,
+    4
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "A MATH PROBLEM",
+     "at": "math",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    5
+   ],
+   "icons": [
+    {
+     "name": "brain",
+     "label": "AI FINDING",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "SECRET MATH",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "who": "agent",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "CHANGE LOCKS",
+     "at": "locks",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    7,
+    8
+   ],
+   "left": {
+    "who": "investor",
+    "title": "REAL DANGER?",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "ava",
+    "title": "OR PANIC?",
+    "emotion": "thinking",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9,
+    10,
+    11
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "PROVEN",
+     "at": "proven",
+     "color": "lime"
+    },
+    {
+     "text": "DEBATED",
+     "at": "debated",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "AVA",
+    "sub": "MYTH DUG UP",
+    "at": "proven"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "The Lock on Every Wallet",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    12,
+    13
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 800,
+     "emotion": "smile",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "TWO KEYS",
+     "at": "two keys",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    14,
+    15
+   ],
+   "icons": [
+    {
+     "name": "phone",
+     "label": "PUBLIC KEY",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "PRIVATE KEY",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    16,
+    17
+   ],
+   "who": "investor",
+   "set": "home",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "hold",
+   "labels": [
+    {
+     "text": "CONTROLS COINS",
+     "at": "controls",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    18
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "NO BANK",
+     "text": "NO PASSWORD RESET",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "FINAL",
+    "at": "reset",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    19
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ELLIPTIC CURVES",
+     "at": "elliptic",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    20,
+    21
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "EASY",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "IMPOSSIBLE",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    22,
+    23
+   ],
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "AGE OF UNIVERSE",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "THE PROMISE",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    24
+   ],
+   "time": "night",
+   "tag": "MOST BLOCKCHAINS"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    25,
+    26
+   ],
+   "who": "researcher",
+   "set": "board",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "QUANTUM",
+     "at": "quantum",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    27
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "nervous",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WORK BACKWARDS",
+     "at": "backwards",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    28,
+    29
+   ],
+   "items": [
+    {
+     "type": "photo",
+     "title": "FORGED SIGNATURE",
+     "text": "COINS MOVED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NO UNDO",
+    "at": "reversed",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    30,
+    31
+   ],
+   "number": 1,
+   "text": "NOT BUILT YET",
+   "who": "ava",
+   "emotion": "confident"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    32,
+    33
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "PLAN B",
+     "at": "plan b",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Plan B Gets a Crack",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    34,
+    35
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "POST-QUANTUM",
+     "at": "post-quantum",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    36
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "NIST",
+     "text": "POST-QUANTUM STANDARDS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "OFFICIAL",
+    "at": "official",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    37,
+    38
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "US AND UK",
+     "at": 0.04,
+     "top": "START",
+     "text": "2031"
+    },
+    {
+     "name": "calendar",
+     "label": "EUROPEAN UNION",
+     "at": 0.4,
+     "top": "END",
+     "text": "2030"
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    39
+   ],
+   "places": [
+    {
+     "name": "WASHINGTON"
+    },
+    {
+     "name": "LONDON"
+    },
+    {
+     "name": "BRUSSELS"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    40
+   ],
+   "who": "researcher",
+   "set": "board",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "A CRACK",
+     "at": "crack",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    41
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "NOVEMBER 30",
+     "text": "AI LAB LOWERS CONFIDENCE IN 2 STANDARDS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "REUTERS",
+    "at": "reuters",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    42
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "point"
+    }
+   ],
+   "lower_third": {
+    "name": "ANTHROPIC",
+    "sub": "AI COMPANY",
+    "at": "anthropic"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    43
+   ],
+   "who": "researcher",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "hold",
+   "labels": [
+    {
+     "text": "UNRELEASED",
+     "at": "unreleased",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    44,
+    45
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "GOVERNMENTS",
+     "at": 0.04
+    },
+    {
+     "name": "shopping",
+     "label": "BANKS",
+     "at": 0.25
+    },
+    {
+     "name": "laptop",
+     "label": "EMAIL",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    46,
+    47
+   ],
+   "who": "researcher",
+   "set": "office",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NOT IMMINENT",
+     "at": "imminent",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    48
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "ANTHROPIC",
+     "text": "NO PRACTICAL ATTACKS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NOT YET",
+    "at": "practical",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    49,
+    50,
+    51
+   ],
+   "number": 3,
+   "text": "OPEN QUESTIONS",
+   "who": "investor",
+   "emotion": "worried"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    52,
+    53
+   ],
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "investor",
+     "x": 960,
+     "emotion": "nervous",
+     "pose": "stressed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NO DETAILS",
+     "at": "details",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Spy Agency Speaks",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    54,
+    55
+   ],
+   "time": "night",
+   "tag": "NSA STEPS IN"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    56
+   ],
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "FINDINGS",
+     "at": "findings",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "NSA",
+    "sub": "CODE-BREAKING AGENCY",
+    "at": "agency"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    57
+   ],
+   "icons": [
+    {
+     "name": "clock",
+     "label": "SPEED UP",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "QUANTUM-RESISTANT",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    58,
+    59
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "HARVEST NOW",
+     "text": "DECRYPT LATER",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "WARNING",
+    "at": "harvest",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    60
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "SECOND STATEMENT",
+     "text": "NSA, CISA, CYBER DIRECTOR",
+     "at": 0.04
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    61
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "agent",
+     "x": 700,
+     "emotion": "smile",
+     "pose": "explain"
+    },
+    {
+     "id": "researcher",
+     "x": 1220,
+     "emotion": "thinking",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NOT IMMEDIATE",
+     "at": "immediate",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    62,
+    63,
+    64
+   ],
+   "left": {
+    "who": "agent",
+    "title": "DON'T PANIC",
+    "emotion": "smile",
+    "at": 0.05
+   },
+   "right": {
+    "who": "researcher",
+    "title": "BUT HURRY",
+    "emotion": "worried",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    65,
+    66
+   ],
+   "count": 8,
+   "emotion": "confident",
+   "at": 0.05
+  },
+  {
+   "kind": "table",
+   "s": [
+    67
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "JOINT STATEMENT",
+     "text": "WE STRONGLY SUPPORT",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "8 COMPANIES",
+    "at": "support",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    68,
+    69
+   ],
+   "who": "prince",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "BIG DEAL",
+     "at": "big deal",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "MATTHEW PRINCE",
+    "sub": "CLOUDFLARE CEO",
+    "at": "prince"
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    70,
+    71,
+    72
+   ],
+   "number": 2,
+   "text": "DO NOT IGNORE",
+   "who": "prince",
+   "emotion": "confident"
+  },
+  {
+   "kind": "walk",
+   "s": [
+    73,
+    74
+   ],
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "investor"
+    }
+   ],
+   "labels": [
+    {
+     "text": "MARKET NOTICED",
+     "at": "noticed",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Forty-Eight Hours of Selling",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    75,
+    76,
+    77
+   ],
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "investor",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "THURSDAY",
+     "at": "thursday",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    78
+   ],
+   "value": {
+    "from": 0,
+    "to": 716,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": "M"
+   },
+   "caption": "OUT OF BITCOIN FUNDS, ONE DAY",
+   "icon": "shopping"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    79
+   ],
+   "value": {
+    "from": 0,
+    "to": 420,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": "M"
+   },
+   "caption": "FROM BLACKROCK'S FUND",
+   "icon": "shopping"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    80,
+    81
+   ],
+   "left": {
+    "who": "investor",
+    "title": "CRYPTO",
+    "emotion": "sad",
+    "at": 0.05
+   },
+   "right": {
+    "who": "agent",
+    "title": "CYBERSECURITY",
+    "emotion": "happy",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    82
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "PALO ALTO",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "CROWDSTRIKE",
+     "at": 0.25
+    },
+    {
+     "name": "trophy",
+     "label": "ZSCALER",
+     "at": 0.45
+    }
+   ],
+   "stamp": {
+    "text": "+14%",
+    "at": "fourteen",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "map",
+   "s": [
+    83
+   ],
+   "places": [
+    {
+     "name": "SWEDEN"
+    },
+    {
+     "name": "GERMANY"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    84,
+    85
+   ],
+   "who": "investor",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "-6.8%",
+     "at": "percent",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    86
+   ],
+   "value": {
+    "from": 0,
+    "to": 15,
+    "at": 0.06,
+    "prefix": "-",
+    "suffix": "%"
+   },
+   "caption": "LOST IN 48 HOURS",
+   "icon": "hourglass"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    87
+   ],
+   "value": {
+    "from": 0,
+    "to": 2,
+    "at": 0.06,
+    "prefix": "UNDER $",
+    "suffix": " TRILLION"
+   },
+   "caption": "WHOLE CRYPTO MARKET",
+   "icon": "warning"
+  },
+  {
+   "kind": "table",
+   "s": [
+    88
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "COINGLASS",
+     "text": "$1 BILLION IN BETS WIPED OUT",
+     "at": 0.04
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    89,
+    90
+   ],
+   "time": "night",
+   "tag": "FORECAST: $60K"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    91,
+    92
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "2030: $250K",
+     "at": 0.04
+    },
+    {
+     "name": "brain",
+     "label": "AI RISK",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    93,
+    94
+   ],
+   "count": 8,
+   "emotion": "excited",
+   "at": 0.05
+  },
+  {
+   "kind": "icon",
+   "s": [
+    95,
+    96,
+    97
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "NEAR +10%",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "ZCASH +30%",
+     "at": 0.25
+    },
+    {
+     "name": "trophy",
+     "label": "QUANTUS +40%",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    98,
+    99
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "NOT SPECIFIED",
+     "at": "specified",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "CHRISTOPHER SMITH",
+    "sub": "CEO, QUANTUS",
+    "at": "smith"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "Panic or Warning?",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    100,
+    101
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PANIC?",
+     "at": "panic",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    102
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "TAGUS CAPITAL",
+     "text": "DEEPLY BEARISH",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "BEARISH",
+    "at": "bearish",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    103,
+    104
+   ],
+   "who": "investor",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "NO EXPLOIT",
+     "at": "exploit",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    105,
+    106
+   ],
+   "who": "lucas",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NOT A PANIC",
+     "at": "panic",
+     "color": "lime"
+    }
+   ],
+   "lower_third": {
+    "name": "RACHAEL LUCAS",
+    "sub": "ANALYST, BTC MARKETS",
+    "at": "lucas"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    107,
+    108
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "BEAR MARKET",
+     "at": 0.04,
+     "top": "SINCE",
+     "text": "OCT"
+    },
+    {
+     "name": "warning",
+     "label": "OTHER FORCES",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    109
+   ],
+   "value": {
+    "from": 0,
+    "to": 50,
+    "at": 0.06,
+    "prefix": "-",
+    "suffix": "%+"
+   },
+   "caption": "DOWN FROM THE PEAK",
+   "icon": "warning"
+  },
+  {
+   "kind": "table",
+   "s": [
+    110,
+    111
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "WALL STREET JOURNAL",
+     "text": "OPENAI MISSED REVENUE TARGETS",
+     "at": 0.04
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    112,
+    113
+   ],
+   "places": [
+    {
+     "name": "LONDON"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "wide",
+   "s": [
+    114,
+    115
+   ],
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "text": "KEEP UPDATED",
+     "at": "updated",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    116,
+    117
+   ],
+   "count": 10,
+   "emotion": "thinking",
+   "at": 0.05
+  },
+  {
+   "kind": "versus",
+   "s": [
+    118,
+    119
+   ],
+   "left": {
+    "who": "researcher",
+    "title": "NOT BROKEN",
+    "emotion": "smile",
+    "at": 0.05
+   },
+   "right": {
+    "who": "agent",
+    "title": "UPGRADE FASTER",
+    "emotion": "worried",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    120,
+    121
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE TWIST",
+     "at": "twist",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    122
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "shocked",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "BACKUP LOCK",
+     "at": "backup",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    123
+   ],
+   "who": "researcher",
+   "set": "board",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "AI FOUND IT",
+     "at": "crack",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER SIX"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    124
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 800,
+     "emotion": "thinking",
+     "pose": "present"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    125
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "DECEMBER 4",
+     "text": "BITCOIN NEAR $50,000",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    126
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "ANTHROPIC",
+     "text": "NO IMMINENT THREAT",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    127
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "NSA WARNING",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "8 TECH GIANTS",
+     "at": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    128
+   ],
+   "left": {
+    "who": "investor",
+    "title": "QUANTUM FEAR",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "lucas",
+    "title": "BEAR MARKET",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    129,
+    130
+   ],
+   "items": [
+    {
+     "type": "photo",
+     "title": "WHICH STANDARDS?",
+     "text": "NOT PUBLISHED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    131,
+    132,
+    133
+   ],
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "YEARS?",
+     "at": 0.04
+    },
+    {
+     "name": "clock",
+     "label": "SOONER?",
+     "at": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    134,
+    135,
+    136
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "THE RACE",
+     "at": "race",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    137,
+    138
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "STILL BEING DUG UP"
+   }
+  }
+ ]
+}
