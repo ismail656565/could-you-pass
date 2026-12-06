@@ -7,6 +7,11 @@
 | 2026-12-06 | [This Quiz Is Brutally Hard! 🔥 Can You Get 10/10? / Ultimate Brain Chal](gS6RYetpEqE.md) | GK STUDIO PRO  | 5,797 | 8.2 |
 | 2026-12-06 | [First To Connect The Words Wins 🔗🚨 #wordgames #shorts](D3eNWDpV_Kc.md) | Studio Seven | 34,284 | 8.2 |
 | 2026-12-06 | [NAME A PLAYER FROM A TO Z! ⚽ WORLD CUP 2026 😱 Neymar 💛 CR7 ❤️ Messi 💙](L97o_T82h_s.md) | FootyMind Quiz | 37,326 | 7.3 |
+| 2026-12-06 | [#448 90% FAILED HERE - Find the Difference  #quiz  #iqtest  #quiztime ](yr4_VPqqsLE.md) | IQ Mazz | 12,016 | 7.2 |
+| 2026-12-06 | [#423 90% FAILED HERE - Find the Difference  #quiz  #iqtest  #quiztime ](_gP-BFbUMDg.md) | IQ Mazz | 11,515 | 6.9 |
+| 2026-12-06 | [QuizZ Challenge #quiz #learnanewwordtoday #knowledge](jaSMCQ-ppdU.md) | Math Quiz  | 27,374 | 6.5 |
+| 2026-12-06 | [15 Words Or Less 🚨 #wordgames #trivia](sju-ED6g99c.md) | Studio Seven | 25,286 | 6.4 |
+| 2026-12-06 | [FINISH THE LYRICS 🎵 Descendants Songs 😈👑🎶 Quiz Phoenix](DVjUWDsPb2Y.md) | Quiz Phoenix | 32,754 | 6.4 |
 | 2026-12-05 | [Name the artist by the album cover](9E9SQ9rmelQ.md) | Chauncey Asks | 1,199,130 | 14.1 |
 | 2026-12-05 | [Name the WWII silhouette](67O_wQk8iNI.md) | Chauncey Asks | 1,123,489 | 13.2 |
 | 2026-12-05 | [Guess the Video Game from Bad Drawings](3oCddH1-n8s.md) | Clue Senpai | 124,637 | 12.6 |
