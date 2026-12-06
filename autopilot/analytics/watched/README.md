@@ -12,6 +12,8 @@
 | 2026-12-06 | [QuizZ Challenge #quiz #learnanewwordtoday #knowledge](jaSMCQ-ppdU.md) | Math Quiz  | 27,374 | 6.5 |
 | 2026-12-06 | [15 Words Or Less 🚨 #wordgames #trivia](sju-ED6g99c.md) | Studio Seven | 25,286 | 6.4 |
 | 2026-12-06 | [FINISH THE LYRICS 🎵 Descendants Songs 😈👑🎶 Quiz Phoenix](DVjUWDsPb2Y.md) | Quiz Phoenix | 32,754 | 6.4 |
+| 2026-12-06 | [🤯Most Seniors FAIL THIS! Can You Score More Than 2?  ](wVJpZox3gX0.md) | QuizNova | 3,624 | 7.1 |
+| 2026-12-06 | [​🧠🤯  If You Get 7 Out Of 10 Right, Your Brain Is Sharper Than 99%! 🤯 ](VH3n-Ho5y4Y.md) | QuizNova | 3,460 | 6.7 |
 | 2026-12-05 | [Name the artist by the album cover](9E9SQ9rmelQ.md) | Chauncey Asks | 1,199,130 | 14.1 |
 | 2026-12-05 | [Name the WWII silhouette](67O_wQk8iNI.md) | Chauncey Asks | 1,123,489 | 13.2 |
 | 2026-12-05 | [Guess the Video Game from Bad Drawings](3oCddH1-n8s.md) | Clue Senpai | 124,637 | 12.6 |
