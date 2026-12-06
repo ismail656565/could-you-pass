@@ -1211,3 +1211,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Befund: Flaggen-Longs mit story.type "flagduel" rendern im Hochformat 1080×1920 („Flag Test“ 5.12. = 1 View laut Report). Nie wieder ein Long über FlagDuel.
 - Long-Plan des Besitzers: nur Flaggen/Geografie, Qualität vor Menge, kein Upload ohne Freigabe; erstes V3-Long = „Flag Quiz: Spot the Missing Symbol – 50 Rounds“.
 - Hinweis Shorts: fake/lb-detail (Libanon ohne Zeder) ähnelt Österreich → steckt in MS #10 (9.12.); nicht geändert (Shorts nur mit Besitzer-OK).
+
+## 2026-12-06 – Research
+- Report 05.12. 19:10: 292 Abos (+21 in ≈ 23,5 h) bei ≈ 19.000 neuen Views = **1,10 Abos/1.000** (Vortag 1,71) → Reichweite gut, Abo-Umwandlung schwach. Fix E47: gesprochenes „Follow for number N+1!“ vor „Go again!“ ab 11.12., Verdict 15.12.
+- **Upside Down #3 China 7.160 (≈ 2 T)** = Top-3 der Woche neben MS #7 8.241 und WC #1 7.932 → UD-Serie bleibt (E30 nachträglich ✓-Kurs). FD #12 4.382, FD #13 2.861 (< 1 T), Flashlight #1 2.057 (≈ 1,5 T), RoF #9 1.360 (schwach).
+- Zuschauer: Flashlight #1 Lösung Saint Lucia von 3 Zuschauern richtig genannt; Wünsche Malaysia → FD #19 (12.12.), Asia/Mongolia → RoF #14 vorgezogen auf 12.12.
+- Events: Burkina Faso 11.12., Kenia 12.12., Bahrain + Kasachstan 16.12., Katar 18.12. Keine Longs (Besitzer-Pause bis V3).
