@@ -201,7 +201,7 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames: Math.ceil(props.durationInSeconds * FPS),
       })}
     />
-    <Composition id="ThumbV3" component={ThumbV3} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{variant: 'missing', text: "WHAT'S **MISSING?**", flag: 'fake/tr-detail', hole: [452, 248]} as ThumbV3Props} />
+    <Composition id="ThumbV3" component={ThumbV3} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={{variant: 'missing', flag: 'fake/bt', hole: [318, 246], label: 'BHUTAN'} as ThumbV3Props} />
     </>
   );
 };
