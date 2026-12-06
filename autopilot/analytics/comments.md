@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-06 19:22
+# Zuschauer-Kommentare – Stand 2026-12-06 20:25
 
-Letzte 21 Tage, ohne unsere eigenen. 145 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 146 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -177,9 +177,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-24 · Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts · @mayhomestays · id `Ugzr6w6lvaf8IzLXVC54AaABAg`  
   „4/4“
 
-## SONSTIGES (68)
+## SONSTIGES (69)
 
-- 2026-12-06 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @big8008ies **[OFFEN]** · id `UgwxR3E9j_U5LzFILTl4AaABAg`  
+- 2026-12-06 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @aly2511 **[OFFEN]** · id `Ugzbi8vi4ZLxbylH0_h4AaABAg`  
+  „it’s a pattern“
+- 2026-12-06 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @big8008ies · id `UgwxR3E9j_U5LzFILTl4AaABAg`  
   „Saint Lucia“
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @EfrenJavellana **[OFFEN]** · id `UgyupTDa2p4PMFeb5cp4AaABAg`  
   „"Niger" 😭✌️“
@@ -297,5 +299,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4000000/20000000“
 - 2026-11-23 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @LinaDuenas-w8x · id `UgzEsRGnUoJ51ajd6Jd4AaABAg`  
   „4“
-- 2026-11-22 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @emanalsulaimani3096 · id `UgwEyaEI9TdThPlk_l54AaABAg`  
-  „4 ez“
