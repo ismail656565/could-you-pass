@@ -1,94 +1,117 @@
 {
  "id": "longv3-demo",
  "brand": "COULD YOU PASS?",
- "totalQuestions": 3,
- "voiceSpeed": 1.08,
+ "totalQuestions": 50,
+ "voiceSpeed": 1.0,
  "segments": [
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Something is **missing**. What is it?",
+   "flags": [
+    "fake/tr-detail"
+   ],
+   "realFlag": "tr",
+   "focus": [
+    452,
+    248
+   ],
+   "options": [
+    "A STAR",
+    "A SUN",
+    "A SECOND MOON"
+   ],
+   "correct": 0,
+   "think": 3.0,
+   "q": "Something is missing from this flag. Can you spot it?",
+   "a": "A star! Turkey's flag has a white star next to the crescent. One point if you got it.",
+   "fact": "Turks call it 'Ay Yildiz' \u2013 moon star"
+  },
   {
    "kind": "question",
    "mech": "pair",
    "level": "LEVEL 1",
    "levelName": "EASY",
-   "prompt": "Which **Canada** is real?",
+   "prompt": "Which **Cyprus** is complete?",
    "flags": [
-    "fake/ca-invert",
-    "ca"
+    "fake/cy",
+    "cy"
    ],
    "names": [
     "FAKE",
-    "CANADA"
+    "REAL CYPRUS"
    ],
    "correct": 1,
+   "focus": [
+    330,
+    195
+   ],
    "think": 3.0,
-   "q": "Two Canadas. Only one is real. Which one?",
-   "a": "It's B! Red on the sides, and a red maple leaf with eleven points. Looks easy, right?",
-   "fact": "The maple leaf has 11 points"
+   "q": "Now two flags. Only one is complete. Which Cyprus is real?",
+   "a": "B! The real flag shows the island itself, in copper.",
+   "fact": "One of only two national flags with a map"
+  },
+  {
+   "kind": "checkpoint",
+   "level": "LEVEL 1",
+   "tiers": [
+    [
+     "0",
+     "ROOKIE"
+    ],
+    [
+     "1",
+     "EXPLORER"
+    ],
+    [
+     "2/2",
+     "PERFECT"
+    ]
+   ],
+   "line": "Level one done. Two out of two? Perfect start. Keep counting!"
   },
   {
    "kind": "level",
    "level": "LEVEL 2",
    "levelName": "MEDIUM",
-   "line": "That was just the warm-up. Level two!"
+   "line": "Level two. Now the missing parts get smaller."
   },
   {
    "kind": "question",
    "mech": "grid",
    "level": "LEVEL 2",
    "levelName": "MEDIUM",
-   "prompt": "One flag has a **wrong color**",
+   "prompt": "One flag is **missing a symbol**",
    "flags": [
-    "jp",
-    "fake/gr-color",
-    "ng",
-    "cl"
+    "ca",
+    "lk",
+    "fake/kz",
+    "np"
+   ],
+   "realFlag": "kz",
+   "focus": [
+    64,
+    240
    ],
    "names": [
-    "JAPAN",
-    "GREECE",
-    "NIGERIA",
-    "CHILE"
+    "CANADA",
+    "SRI LANKA",
+    "KAZAKHSTAN",
+    "NEPAL"
    ],
-   "correct": 1,
-   "think": 4.0,
-   "q": "Four flags. One of them has a wrong color. Find it!",
-   "a": "B! Greece is blue and white, never green. Still have a perfect score?",
-   "fact": "Greece: nine blue and white stripes"
-  },
-  {
-   "kind": "level",
-   "level": "FINAL",
-   "levelName": "CHALLENGE",
-   "line": "Final challenge. This one is brutal."
-  },
-  {
-   "kind": "question",
-   "mech": "zoom",
-   "level": "FINAL",
-   "levelName": "CHALLENGE",
-   "prompt": "We zoomed in. **Which country?**",
-   "flags": [
-    "pt"
-   ],
-   "focus": [
-    256,
-    236
-   ],
-   "zoom": 5.2,
-   "options": [
-    "SPAIN",
-    "PORTUGAL",
-    "BRAZIL",
-    "MOZAMBIQUE"
-   ],
-   "correct": 1,
-   "think": 4.5,
-   "q": "We zoomed in on one flag. Which country is it?",
-   "a": "Portugal! That golden globe is an armillary sphere, an old navigation tool from the age of discovery.",
-   "fact": "Armillary sphere = age of discovery"
+   "correct": 2,
+   "think": 5.0,
+   "q": "Four flags. One of them is missing a symbol. Don't rush this one.",
+   "a": "C! Kazakhstan lost the golden pattern along its left edge.",
+   "fact": "Kazakhstan's flag: a golden sun and steppe eagle"
   },
   {
    "kind": "end",
-   "line": "Three out of three? Then you might actually pass."
+   "level": "47 ROUNDS **TO GO**",
+   "levelName": "THE FULL GAME",
+   "line": "Forty-seven rounds to go. How far can you get?"
   }
  ]
 }

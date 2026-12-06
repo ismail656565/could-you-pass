@@ -1,134 +1,157 @@
 {
  "id": "longv3-demo",
  "brand": "COULD YOU PASS?",
- "totalQuestions": 3,
- "voiceSpeed": 1.08,
+ "totalQuestions": 50,
+ "voiceSpeed": 1.0,
  "segments": [
   {
    "kind": "question",
-   "mech": "pair",
+   "mech": "single",
    "level": "LEVEL 1",
    "levelName": "EASY",
-   "prompt": "Which **Canada** is real?",
+   "prompt": "Something is **missing**. What is it?",
    "flags": [
-    "fake/ca-invert",
-    "ca"
+    "fake/tr-detail"
    ],
-   "names": [
-    "FAKE",
-    "CANADA"
+   "realFlag": "tr",
+   "focus": [
+    452,
+    248
    ],
-   "correct": 1,
+   "options": [
+    "A STAR",
+    "A SUN",
+    "A SECOND MOON"
+   ],
+   "correct": 0,
    "think": 3.0,
-   "q": "Two Canadas. Only one is real. Which one?",
-   "a": "It's B! Red on the sides, and a red maple leaf with eleven points. Looks easy, right?",
-   "fact": "The maple leaf has 11 points",
+   "q": "Something is missing from this flag. Can you spot it?",
+   "a": "A star! Turkey's flag has a white star next to the crescent. One point if you got it.",
+   "fact": "Turks call it 'Ay Yildiz' \u2013 moon star",
    "start": 0.0,
    "index": 1,
    "qAudio": "audio/longv3-demo/q0.mp3",
    "aAudio": "audio/longv3-demo/a0.mp3",
    "qAt": 0.15,
-   "thinkStart": 2.65,
-   "reveal": 5.65,
-   "aAt": 6.0,
-   "end": 11.15
+   "thinkStart": 3.17,
+   "reveal": 6.17,
+   "aAt": 6.52,
+   "end": 11.85
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Which **Cyprus** is complete?",
+   "flags": [
+    "fake/cy",
+    "cy"
+   ],
+   "names": [
+    "FAKE",
+    "REAL CYPRUS"
+   ],
+   "correct": 1,
+   "focus": [
+    330,
+    195
+   ],
+   "think": 3.0,
+   "q": "Now two flags. Only one is complete. Which Cyprus is real?",
+   "a": "B! The real flag shows the island itself, in copper.",
+   "fact": "One of only two national flags with a map",
+   "start": 11.85,
+   "index": 2,
+   "qAudio": "audio/longv3-demo/q1.mp3",
+   "aAudio": "audio/longv3-demo/a1.mp3",
+   "qAt": 12.0,
+   "thinkStart": 15.73,
+   "reveal": 18.73,
+   "aAt": 19.08,
+   "end": 22.5
+  },
+  {
+   "kind": "checkpoint",
+   "level": "LEVEL 1",
+   "tiers": [
+    [
+     "0",
+     "ROOKIE"
+    ],
+    [
+     "1",
+     "EXPLORER"
+    ],
+    [
+     "2/2",
+     "PERFECT"
+    ]
+   ],
+   "line": "Level one done. Two out of two? Perfect start. Keep counting!",
+   "start": 22.5,
+   "lineAudio": "audio/longv3-demo/l2.mp3",
+   "lineAt": 22.75,
+   "end": 27.5
   },
   {
    "kind": "level",
    "level": "LEVEL 2",
    "levelName": "MEDIUM",
-   "line": "That was just the warm-up. Level two!",
-   "start": 11.15,
-   "lineAudio": "audio/longv3-demo/l1.mp3",
-   "lineAt": 11.4,
-   "end": 13.6
+   "line": "Level two. Now the missing parts get smaller.",
+   "start": 27.5,
+   "lineAudio": "audio/longv3-demo/l3.mp3",
+   "lineAt": 27.75,
+   "end": 30.61
   },
   {
    "kind": "question",
    "mech": "grid",
    "level": "LEVEL 2",
    "levelName": "MEDIUM",
-   "prompt": "One flag has a **wrong color**",
+   "prompt": "One flag is **missing a symbol**",
    "flags": [
-    "jp",
-    "fake/gr-color",
-    "ng",
-    "cl"
+    "ca",
+    "lk",
+    "fake/kz",
+    "np"
+   ],
+   "realFlag": "kz",
+   "focus": [
+    64,
+    240
    ],
    "names": [
-    "JAPAN",
-    "GREECE",
-    "NIGERIA",
-    "CHILE"
+    "CANADA",
+    "SRI LANKA",
+    "KAZAKHSTAN",
+    "NEPAL"
    ],
-   "correct": 1,
-   "think": 4.0,
-   "q": "Four flags. One of them has a wrong color. Find it!",
-   "a": "B! Greece is blue and white, never green. Still have a perfect score?",
-   "fact": "Greece: nine blue and white stripes",
-   "start": 13.6,
-   "index": 2,
-   "qAudio": "audio/longv3-demo/q2.mp3",
-   "aAudio": "audio/longv3-demo/a2.mp3",
-   "qAt": 13.75,
-   "thinkStart": 16.64,
-   "reveal": 20.64,
-   "aAt": 20.99,
-   "end": 24.96
-  },
-  {
-   "kind": "level",
-   "level": "FINAL",
-   "levelName": "CHALLENGE",
-   "line": "Final challenge. This one is brutal.",
-   "start": 24.96,
-   "lineAudio": "audio/longv3-demo/l3.mp3",
-   "lineAt": 25.21,
-   "end": 27.62
-  },
-  {
-   "kind": "question",
-   "mech": "zoom",
-   "level": "FINAL",
-   "levelName": "CHALLENGE",
-   "prompt": "We zoomed in. **Which country?**",
-   "flags": [
-    "pt"
-   ],
-   "focus": [
-    256,
-    236
-   ],
-   "zoom": 5.2,
-   "options": [
-    "SPAIN",
-    "PORTUGAL",
-    "BRAZIL",
-    "MOZAMBIQUE"
-   ],
-   "correct": 1,
-   "think": 4.5,
-   "q": "We zoomed in on one flag. Which country is it?",
-   "a": "Portugal! That golden globe is an armillary sphere, an old navigation tool from the age of discovery.",
-   "fact": "Armillary sphere = age of discovery",
-   "start": 27.62,
+   "correct": 2,
+   "think": 5.0,
+   "q": "Four flags. One of them is missing a symbol. Don't rush this one.",
+   "a": "C! Kazakhstan lost the golden pattern along its left edge.",
+   "fact": "Kazakhstan's flag: a golden sun and steppe eagle",
+   "start": 30.61,
    "index": 3,
    "qAudio": "audio/longv3-demo/q4.mp3",
    "aAudio": "audio/longv3-demo/a4.mp3",
-   "qAt": 27.77,
-   "thinkStart": 30.4,
-   "reveal": 34.9,
-   "aAt": 35.25,
-   "end": 41.42
+   "qAt": 30.76,
+   "thinkStart": 34.38,
+   "reveal": 39.38,
+   "aAt": 39.73,
+   "end": 43.6
   },
   {
    "kind": "end",
-   "line": "Three out of three? Then you might actually pass.",
-   "start": 41.42,
+   "level": "47 ROUNDS **TO GO**",
+   "levelName": "THE FULL GAME",
+   "line": "Forty-seven rounds to go. How far can you get?",
+   "start": 43.6,
    "lineAudio": "audio/longv3-demo/l5.mp3",
-   "lineAt": 41.67,
-   "end": 45.94
+   "lineAt": 43.85,
+   "end": 48.47
   }
  ],
- "durationInSeconds": 45.94
+ "durationInSeconds": 48.47
 }

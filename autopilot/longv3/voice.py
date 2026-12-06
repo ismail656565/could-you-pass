@@ -46,7 +46,8 @@ def main(path):
             dl = clip(s['line'], d / f'l{i}.mp3', sp)
             s['lineAudio'] = f'audio/{sid}/l{i}.mp3'
             s['lineAt'] = round(t + 0.25, 2)
-            s['end'] = round(t + max(1.7, dl + 0.6) + (1.6 if s["kind"] == "end" else 0), 2)
+            extra = {'end': 1.4, 'checkpoint': 0.9}.get(s['kind'], 0)
+            s['end'] = round(t + max(1.7, dl + 0.6) + extra, 2)
         t = s['end']
     st['durationInSeconds'] = round(t, 2)
     out = p.with_suffix('.timed.json')
