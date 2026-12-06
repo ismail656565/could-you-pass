@@ -940,11 +940,24 @@ def produce_one(p):
     log(f'Produziere {name} ({fmt_of(item)})')
     try:
         story = item['story']
-        if story.get('type') not in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight') and story.get('layout') != 'exam':
+        if story.get('type') not in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight', 'gameshowv3') and story.get('layout') != 'exam':
             # Besitzer 25.11.: tvshow (und alle alten Quiz-Layouts) gelöscht – jedes Quiz läuft im Prüfungsbogen-Look
             log(f"Layout {story.get('layout') or 'comic'} ist abgeschaltet – nutze exam")
             story['layout'] = 'exam'
-        if story.get('type') == 'flashlight':
+        if story.get('type') == 'gameshowv3':
+            # Long V3 (16:9-Gameshow, Freigabe Besitzer 06.12.): Stimme + Zeitplan liegen fertig im Repo
+            # (autopilot/longv3/voice.py → public/audio/<id>/*.mp3); fehlt etwas, wird es hier neu erzeugt.
+            missing = [s.get(k) for s in story.get('segments', []) for k in ('qAudio', 'aAudio', 'lineAudio')
+                       if s.get(k) and not (ROOT / 'public' / s[k]).exists()]
+            if missing or not story.get('durationInSeconds'):
+                sys.path.insert(0, str(AP / 'longv3'))
+                import voice as v3voice
+                sp = ROOT / 'stories' / f'{name}.src.json'
+                sp.write_text(json.dumps(story, indent=1, ensure_ascii=False), encoding='utf-8')
+                v3voice.main(sp)
+                story = item['story'] = json.loads((ROOT / 'stories' / f'{name}.src.timed.json').read_text(encoding='utf-8'))
+            story['type'], story['format'] = 'gameshowv3', 'long'
+        elif story.get('type') == 'flashlight':
             # Flashlight Flag Quiz: Sprecher + 3 Länder-Bälle mit eigenen Stimmen (autopilot/flashlight_voice.py)
             import flashlight_voice
             story['id'] = name
@@ -963,7 +976,7 @@ def produce_one(p):
         else:
             story['audio'] = f'audio/{name}.mp3'
             build_audio(item, ROOT / 'public' / 'audio' / f'{name}.mp3')
-        if story.get('type') in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight'):
+        if story.get('type') in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight', 'gameshowv3'):
             pass
         elif story.get('layout') == 'stick':
             # 2D-Strichmännchen-Look: KI-Doodle-Clips von LTX statt echter B-Roll-Fotos
@@ -995,6 +1008,19 @@ def produce_one(p):
             subprocess.run(cmd, cwd=ROOT, shell=(os.name == 'nt'), capture_output=True, text=True)
             if tf.exists():
                 item['_thumb'] = str(tf)
+        elif story.get('type') == 'gameshowv3':
+            # Long V3: Vorschaubild kommt als thumbFile aus dem Repo; Fallback = ThumbV3 mit item['thumbProps']
+            if item.get('thumbProps') and not item.get('thumbFile'):
+                THUMBS.mkdir(exist_ok=True)
+                tf = THUMBS / f'{name}-A.jpg'
+                pf = ROOT / 'out' / f'.thumb-{name}.json'
+                pf.write_text(json.dumps(item['thumbProps']), encoding='utf-8')
+                cmd = ['npx', 'remotion', 'still', 'ThumbV3', str(tf), f'--props={pf}', '--jpeg-quality=90']
+                if os.environ.get('BROWSER_EXECUTABLE'):
+                    cmd.append(f"--browser-executable={os.environ['BROWSER_EXECUTABLE']}")
+                subprocess.run(cmd, cwd=ROOT, shell=(os.name == 'nt'), capture_output=True, text=True)
+                if tf.exists():
+                    item['_thumb'] = str(tf)
         elif story.get('type') == 'truesize' and story.get('format') == 'long':
             # Karten-Long: ein festes Vorschaubild (Grönland in echter Größe auf Afrika), kein A/B/C-Test
             THUMBS.mkdir(exist_ok=True)
@@ -1115,6 +1141,8 @@ def _long_label(long_item):
     st = long_item.get('story', {})
     if st.get('questions'):
         return f"▶ Full {len(st['questions'])}-question quiz"
+    if st.get('type') == 'gameshowv3':
+        return f"▶ Full {st.get('totalQuestions', 50)}-flag challenge"
     if st.get('rounds'):
         kind = 'map' if st.get('type') == 'truesize' else 'flag'
         unit = 'flag' if st.get('type') == 'flagblitz' else 'round'

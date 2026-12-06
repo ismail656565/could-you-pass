@@ -1,0 +1,117 @@
+{
+ "id": "longv3-demo",
+ "brand": "COULD YOU PASS?",
+ "totalQuestions": 50,
+ "voiceSpeed": 1.0,
+ "segments": [
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Something is **missing**. What is it?",
+   "flags": [
+    "fake/tr-detail"
+   ],
+   "realFlag": "tr",
+   "focus": [
+    452,
+    248
+   ],
+   "options": [
+    "A STAR",
+    "A SUN",
+    "A SECOND MOON"
+   ],
+   "correct": 0,
+   "think": 3.0,
+   "q": "Something is missing from this flag. Can you spot it?",
+   "a": "A star! Turkey's flag has a white star next to the crescent. One point if you got it.",
+   "fact": "Turks call it 'Ay Yildiz' \u2013 moon star"
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Which **Cyprus** is complete?",
+   "flags": [
+    "fake/cy",
+    "cy"
+   ],
+   "names": [
+    "FAKE",
+    "REAL CYPRUS"
+   ],
+   "correct": 1,
+   "focus": [
+    330,
+    195
+   ],
+   "think": 3.0,
+   "q": "Now two flags. Only one is complete. Which Cyprus is real?",
+   "a": "B! The real flag shows the island itself, in copper.",
+   "fact": "One of only two national flags with a map"
+  },
+  {
+   "kind": "checkpoint",
+   "level": "LEVEL 1",
+   "tiers": [
+    [
+     "0",
+     "ROOKIE"
+    ],
+    [
+     "1",
+     "EXPLORER"
+    ],
+    [
+     "2/2",
+     "PERFECT"
+    ]
+   ],
+   "line": "Level one done. Two out of two? Perfect start. Keep counting!"
+  },
+  {
+   "kind": "level",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "line": "Level two. Now the missing parts get smaller."
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "One flag is **missing a symbol**",
+   "flags": [
+    "ca",
+    "lk",
+    "fake/kz",
+    "np"
+   ],
+   "realFlag": "kz",
+   "focus": [
+    64,
+    240
+   ],
+   "names": [
+    "CANADA",
+    "SRI LANKA",
+    "KAZAKHSTAN",
+    "NEPAL"
+   ],
+   "correct": 2,
+   "think": 5.0,
+   "q": "Four flags. One of them is missing a symbol. Don't rush this one.",
+   "a": "C! Kazakhstan lost the golden pattern along its left edge.",
+   "fact": "Kazakhstan's flag: a golden sun and steppe eagle"
+  },
+  {
+   "kind": "end",
+   "level": "47 ROUNDS **TO GO**",
+   "levelName": "THE FULL GAME",
+   "line": "Forty-seven rounds to go. How far can you get?"
+  }
+ ]
+}

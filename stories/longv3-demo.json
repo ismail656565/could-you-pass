@@ -1,0 +1,157 @@
+{
+ "id": "longv3-demo",
+ "brand": "COULD YOU PASS?",
+ "totalQuestions": 50,
+ "voiceSpeed": 1.0,
+ "segments": [
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Something is **missing**. What is it?",
+   "flags": [
+    "fake/tr-detail"
+   ],
+   "realFlag": "tr",
+   "focus": [
+    452,
+    248
+   ],
+   "options": [
+    "A STAR",
+    "A SUN",
+    "A SECOND MOON"
+   ],
+   "correct": 0,
+   "think": 3.0,
+   "q": "Something is missing from this flag. Can you spot it?",
+   "a": "A star! Turkey's flag has a white star next to the crescent. One point if you got it.",
+   "fact": "Turks call it 'Ay Yildiz' \u2013 moon star",
+   "start": 0.0,
+   "index": 1,
+   "qAudio": "audio/longv3-demo/q0.mp3",
+   "aAudio": "audio/longv3-demo/a0.mp3",
+   "qAt": 0.15,
+   "thinkStart": 3.17,
+   "reveal": 6.17,
+   "aAt": 6.52,
+   "end": 11.85
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Which **Cyprus** is complete?",
+   "flags": [
+    "fake/cy",
+    "cy"
+   ],
+   "names": [
+    "FAKE",
+    "REAL CYPRUS"
+   ],
+   "correct": 1,
+   "focus": [
+    330,
+    195
+   ],
+   "think": 3.0,
+   "q": "Now two flags. Only one is complete. Which Cyprus is real?",
+   "a": "B! The real flag shows the island itself, in copper.",
+   "fact": "One of only two national flags with a map",
+   "start": 11.85,
+   "index": 2,
+   "qAudio": "audio/longv3-demo/q1.mp3",
+   "aAudio": "audio/longv3-demo/a1.mp3",
+   "qAt": 12.0,
+   "thinkStart": 15.73,
+   "reveal": 18.73,
+   "aAt": 19.08,
+   "end": 22.5
+  },
+  {
+   "kind": "checkpoint",
+   "level": "LEVEL 1",
+   "tiers": [
+    [
+     "0",
+     "ROOKIE"
+    ],
+    [
+     "1",
+     "EXPLORER"
+    ],
+    [
+     "2/2",
+     "PERFECT"
+    ]
+   ],
+   "line": "Level one done. Two out of two? Perfect start. Keep counting!",
+   "start": 22.5,
+   "lineAudio": "audio/longv3-demo/l2.mp3",
+   "lineAt": 22.75,
+   "end": 27.5
+  },
+  {
+   "kind": "level",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "line": "Level two. Now the missing parts get smaller.",
+   "start": 27.5,
+   "lineAudio": "audio/longv3-demo/l3.mp3",
+   "lineAt": 27.75,
+   "end": 30.61
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "One flag is **missing a symbol**",
+   "flags": [
+    "ca",
+    "lk",
+    "fake/kz",
+    "np"
+   ],
+   "realFlag": "kz",
+   "focus": [
+    64,
+    240
+   ],
+   "names": [
+    "CANADA",
+    "SRI LANKA",
+    "KAZAKHSTAN",
+    "NEPAL"
+   ],
+   "correct": 2,
+   "think": 5.0,
+   "q": "Four flags. One of them is missing a symbol. Don't rush this one.",
+   "a": "C! Kazakhstan lost the golden pattern along its left edge.",
+   "fact": "Kazakhstan's flag: a golden sun and steppe eagle",
+   "start": 30.61,
+   "index": 3,
+   "qAudio": "audio/longv3-demo/q4.mp3",
+   "aAudio": "audio/longv3-demo/a4.mp3",
+   "qAt": 30.76,
+   "thinkStart": 34.38,
+   "reveal": 39.38,
+   "aAt": 39.73,
+   "end": 43.6
+  },
+  {
+   "kind": "end",
+   "level": "47 ROUNDS **TO GO**",
+   "levelName": "THE FULL GAME",
+   "line": "Forty-seven rounds to go. How far can you get?",
+   "start": 43.6,
+   "lineAudio": "audio/longv3-demo/l5.mp3",
+   "lineAt": 43.85,
+   "end": 48.47
+  }
+ ],
+ "durationInSeconds": 48.47
+}

@@ -1,0 +1,1876 @@
+{
+ "id": "missing-symbol-50-v3",
+ "brand": "COULD YOU PASS?",
+ "totalQuestions": 50,
+ "voiceSpeed": 1.0,
+ "segments": [
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Something is **missing**. What is it?",
+   "flags": [
+    "fake/tr-detail"
+   ],
+   "realFlag": "tr",
+   "focus": [
+    444,
+    246
+   ],
+   "options": [
+    "A SUN",
+    "A STAR",
+    "A SECOND MOON"
+   ],
+   "correct": 1,
+   "think": 3.0,
+   "q": "Something is missing from this flag. Can you spot it?",
+   "a": "A star! Turkey's crescent always has a white star beside it. One point if you got it. Fifty flags, five levels. Let's go!",
+   "fact": "Turks call it 'Ay Yildiz' – moon star",
+   "start": 0.0,
+   "index": 1,
+   "qAudio": "audio/missing-symbol-50-v3/q0.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a0.mp3",
+   "qAt": 0.15,
+   "thinkStart": 3.17,
+   "reveal": 6.17,
+   "aAt": 6.52,
+   "end": 14.33
+  },
+  {
+   "kind": "level",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "line": "Level one. Warm up those eyes.",
+   "start": 14.33,
+   "lineAudio": "audio/missing-symbol-50-v3/l1.mp3",
+   "lineAt": 14.58,
+   "end": 16.76
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "What's **missing** from Bhutan?",
+   "flags": [
+    "fake/bt"
+   ],
+   "realFlag": "bt",
+   "focus": [
+    318,
+    246
+   ],
+   "options": [
+    "A TIGER",
+    "A LION",
+    "A DRAGON"
+   ],
+   "correct": 2,
+   "think": 3.0,
+   "q": "Bhutan. Something big is gone.",
+   "a": "The dragon! Bhutan calls itself the Land of the Thunder Dragon.",
+   "fact": "The white dragon is called Druk",
+   "start": 16.76,
+   "index": 2,
+   "qAudio": "audio/missing-symbol-50-v3/q2.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a2.mp3",
+   "qAt": 16.91,
+   "thinkStart": 18.94,
+   "reveal": 21.94,
+   "aAt": 22.29,
+   "end": 26.24
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "What's **missing** here?",
+   "flags": [
+    "fake/pg"
+   ],
+   "realFlag": "pg",
+   "focus": [
+    428,
+    149
+   ],
+   "options": [
+    "A BIRD",
+    "A SUN",
+    "A SHIELD"
+   ],
+   "correct": 0,
+   "think": 3.0,
+   "q": "Papua New Guinea. What disappeared?",
+   "a": "A bird! A golden bird of paradise flies on the red half.",
+   "start": 26.24,
+   "index": 3,
+   "qAudio": "audio/missing-symbol-50-v3/q3.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a3.mp3",
+   "qAt": 26.39,
+   "thinkStart": 28.55,
+   "reveal": 31.55,
+   "aAt": 31.9,
+   "end": 35.69
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Cambodia is **missing** something",
+   "flags": [
+    "fake/kh"
+   ],
+   "realFlag": "kh",
+   "focus": [
+    319,
+    240
+   ],
+   "options": [
+    "A CROWN",
+    "A SUN",
+    "A TEMPLE"
+   ],
+   "correct": 2,
+   "think": 3.0,
+   "q": "This one is Cambodia. What belongs in the middle?",
+   "a": "A temple! It's Angkor Wat, drawn right on the flag.",
+   "start": 35.69,
+   "index": 4,
+   "qAudio": "audio/missing-symbol-50-v3/q4.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a4.mp3",
+   "qAt": 35.84,
+   "thinkStart": 38.76,
+   "reveal": 41.76,
+   "aAt": 42.11,
+   "end": 45.35
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "What's **missing** from Uganda?",
+   "flags": [
+    "fake/ug"
+   ],
+   "realFlag": "ug",
+   "focus": [
+    319,
+    239
+   ],
+   "options": [
+    "A CRANE",
+    "A LION",
+    "AN EAGLE"
+   ],
+   "correct": 0,
+   "think": 3.0,
+   "q": "Uganda. Look at the white circle.",
+   "a": "A crane! The grey crowned crane stands in that circle. Looks easy, right?",
+   "fact": "Grey crowned crane = national bird",
+   "start": 45.35,
+   "index": 5,
+   "qAudio": "audio/missing-symbol-50-v3/q5.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a5.mp3",
+   "qAt": 45.5,
+   "thinkStart": 47.48,
+   "reveal": 50.48,
+   "aAt": 50.83,
+   "end": 55.4
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Which **Portugal** is real?",
+   "flags": [
+    "fake/pt",
+    "pt"
+   ],
+   "names": [
+    "FAKE",
+    "REAL PORTUGAL"
+   ],
+   "correct": 1,
+   "focus": [
+    256,
+    239
+   ],
+   "think": 3.0,
+   "q": "New rule. Two flags, only one is complete. Which Portugal is real?",
+   "a": "B! The real one has the shield and the golden sphere.",
+   "fact": "The sphere is an old navigation tool",
+   "start": 55.4,
+   "index": 6,
+   "qAudio": "audio/missing-symbol-50-v3/q6.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a6.mp3",
+   "qAt": 55.55,
+   "thinkStart": 59.43,
+   "reveal": 62.43,
+   "aAt": 62.78,
+   "end": 66.07
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Which **Bosnia** is real?",
+   "flags": [
+    "ba",
+    "fake/ba-detail"
+   ],
+   "names": [
+    "REAL BOSNIA",
+    "FAKE"
+   ],
+   "correct": 0,
+   "focus": [
+    293,
+    239
+   ],
+   "think": 3.0,
+   "q": "Bosnia and Herzegovina. Left, or right?",
+   "a": "A! The real flag has a line of white stars.",
+   "start": 66.07,
+   "index": 7,
+   "qAudio": "audio/missing-symbol-50-v3/q7.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a7.mp3",
+   "qAt": 66.22,
+   "thinkStart": 69.03,
+   "reveal": 72.03,
+   "aAt": 72.38,
+   "end": 75.41
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Which **Philippines** is real?",
+   "flags": [
+    "fake/ph-detail",
+    "ph"
+   ],
+   "names": [
+    "FAKE",
+    "REAL PHILIPPINES"
+   ],
+   "correct": 1,
+   "focus": [
+    190,
+    239
+   ],
+   "think": 3.0,
+   "q": "The Philippines. Which one is complete?",
+   "a": "B! A golden sun with eight rays, and three stars.",
+   "fact": "8 rays = the first 8 provinces to revolt",
+   "start": 75.41,
+   "index": 8,
+   "qAudio": "audio/missing-symbol-50-v3/q8.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a8.mp3",
+   "qAt": 75.56,
+   "thinkStart": 77.72,
+   "reveal": 80.72,
+   "aAt": 81.07,
+   "end": 84.34
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Which **Mongolia** is real?",
+   "flags": [
+    "mn",
+    "fake/mn"
+   ],
+   "names": [
+    "REAL MONGOLIA",
+    "FAKE"
+   ],
+   "correct": 0,
+   "focus": [
+    106,
+    240
+   ],
+   "think": 3.0,
+   "q": "Mongolia. Which one has everything?",
+   "a": "A! That golden symbol is called the Soyombo.",
+   "start": 84.34,
+   "index": 9,
+   "qAudio": "audio/missing-symbol-50-v3/q9.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a9.mp3",
+   "qAt": 84.49,
+   "thinkStart": 86.54,
+   "reveal": 89.54,
+   "aAt": 89.89,
+   "end": 92.87
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 1",
+   "levelName": "EASY",
+   "prompt": "Which **Cyprus** is real?",
+   "flags": [
+    "fake/cy",
+    "cy"
+   ],
+   "names": [
+    "FAKE",
+    "REAL CYPRUS"
+   ],
+   "correct": 1,
+   "focus": [
+    321,
+    186
+   ],
+   "think": 3.0,
+   "q": "Last one in level one. Which Cyprus is real?",
+   "a": "B! The real flag shows the island itself, in copper.",
+   "fact": "One of only two national flags with a map",
+   "start": 92.87,
+   "index": 10,
+   "qAudio": "audio/missing-symbol-50-v3/q10.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a10.mp3",
+   "qAt": 93.02,
+   "thinkStart": 95.86,
+   "reveal": 98.86,
+   "aAt": 99.21,
+   "end": 102.63
+  },
+  {
+   "kind": "checkpoint",
+   "level": "LEVEL 1",
+   "tiers": [
+    [
+     "0–4",
+     "ROOKIE"
+    ],
+    [
+     "5–7",
+     "EXPLORER"
+    ],
+    [
+     "8–9",
+     "EXPERT"
+    ],
+    [
+     "10/10",
+     "PERFECT"
+    ]
+   ],
+   "line": "Level one complete. Count your points. Ten out of ten? Nice start.",
+   "start": 102.63,
+   "lineAudio": "audio/missing-symbol-50-v3/l11.mp3",
+   "lineAt": 102.88,
+   "end": 107.81
+  },
+  {
+   "kind": "level",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "line": "Level two. Now you have to name what's missing.",
+   "start": 107.81,
+   "lineAudio": "audio/missing-symbol-50-v3/l12.mp3",
+   "lineAt": 108.06,
+   "end": 110.66
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "What's **missing** from Sri Lanka?",
+   "flags": [
+    "fake/lk"
+   ],
+   "realFlag": "lk",
+   "focus": [
+    422,
+    239
+   ],
+   "options": [
+    "AN ELEPHANT",
+    "A LION WITH A SWORD",
+    "A TIGER"
+   ],
+   "correct": 1,
+   "think": 4.0,
+   "q": "Sri Lanka. The big panel is empty. What belongs there?",
+   "a": "A lion holding a sword! That's why it's called the Lion Flag.",
+   "start": 110.66,
+   "index": 11,
+   "qAudio": "audio/missing-symbol-50-v3/q13.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a13.mp3",
+   "qAt": 110.81,
+   "thinkStart": 114.12,
+   "reveal": 118.12,
+   "aAt": 118.47,
+   "end": 122.47
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "What's **missing** from Antigua?",
+   "flags": [
+    "fake/ag-detail"
+   ],
+   "realFlag": "ag",
+   "focus": [
+    321,
+    107
+   ],
+   "options": [
+    "A STAR",
+    "A PALM TREE",
+    "A RISING SUN"
+   ],
+   "correct": 2,
+   "think": 4.0,
+   "q": "Antigua and Barbuda. What's gone from the black stripe?",
+   "a": "A rising sun! Gold on black, for the dawn of a new era.",
+   "start": 122.47,
+   "index": 12,
+   "qAudio": "audio/missing-symbol-50-v3/q14.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a14.mp3",
+   "qAt": 122.62,
+   "thinkStart": 125.88,
+   "reveal": 129.88,
+   "aAt": 130.23,
+   "end": 134.02
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "What's **missing** from Vanuatu?",
+   "flags": [
+    "fake/vu"
+   ],
+   "realFlag": "vu",
+   "focus": [
+    93,
+    239
+   ],
+   "options": [
+    "A BOAR'S TUSK",
+    "A SHELL",
+    "A FISH"
+   ],
+   "correct": 0,
+   "think": 4.0,
+   "q": "Vanuatu. Something curly is missing on the left.",
+   "a": "A boar's tusk, with two fern leaves inside it.",
+   "start": 134.02,
+   "index": 13,
+   "qAudio": "audio/missing-symbol-50-v3/q15.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a15.mp3",
+   "qAt": 134.17,
+   "thinkStart": 137.06,
+   "reveal": 141.06,
+   "aAt": 141.41,
+   "end": 144.49
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "What's **missing** from Eswatini?",
+   "flags": [
+    "fake/sz"
+   ],
+   "realFlag": "sz",
+   "focus": [
+    319,
+    239
+   ],
+   "options": [
+    "A DRUM",
+    "A CROWN",
+    "A SHIELD AND SPEARS"
+   ],
+   "correct": 2,
+   "think": 4.0,
+   "q": "Eswatini. What's missing from the middle?",
+   "a": "A warrior's shield, with two spears and a staff.",
+   "start": 144.49,
+   "index": 14,
+   "qAudio": "audio/missing-symbol-50-v3/q16.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a16.mp3",
+   "qAt": 144.64,
+   "thinkStart": 146.77,
+   "reveal": 150.77,
+   "aAt": 151.12,
+   "end": 154.13
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "What's **missing** from Burkina Faso?",
+   "flags": [
+    "fake/bf-detail"
+   ],
+   "realFlag": "bf",
+   "focus": [
+    319,
+    239
+   ],
+   "options": [
+    "A SUN",
+    "A YELLOW STAR",
+    "A WHITE STAR"
+   ],
+   "correct": 1,
+   "think": 4.0,
+   "q": "Burkina Faso. Red on top, green below. What's missing?",
+   "a": "A yellow star, right in the middle.",
+   "start": 154.13,
+   "index": 15,
+   "qAudio": "audio/missing-symbol-50-v3/q17.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a17.mp3",
+   "qAt": 154.28,
+   "thinkStart": 157.77,
+   "reveal": 161.77,
+   "aAt": 162.12,
+   "end": 164.45
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "Which **Croatia** is real?",
+   "flags": [
+    "fake/hr-detail",
+    "hr"
+   ],
+   "names": [
+    "FAKE",
+    "REAL CROATIA"
+   ],
+   "correct": 1,
+   "focus": [
+    319,
+    112
+   ],
+   "think": 3.5,
+   "q": "Back to two flags. But now the gaps get smaller. Which Croatia is real?",
+   "a": "B! Look at the crown above the checkerboard.",
+   "fact": "The crown is made of 5 small shields",
+   "start": 164.45,
+   "index": 16,
+   "qAudio": "audio/missing-symbol-50-v3/q18.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a18.mp3",
+   "qAt": 164.6,
+   "thinkStart": 169.01,
+   "reveal": 172.51,
+   "aAt": 172.86,
+   "end": 175.55
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "Which **Fiji** is real?",
+   "flags": [
+    "fj",
+    "fake/fj-detail"
+   ],
+   "names": [
+    "REAL FIJI",
+    "FAKE"
+   ],
+   "correct": 0,
+   "focus": [
+    501,
+    296
+   ],
+   "think": 3.5,
+   "q": "Fiji. Left, or right?",
+   "a": "A! The real flag has a shield on the blue field.",
+   "start": 175.55,
+   "index": 17,
+   "qAudio": "audio/missing-symbol-50-v3/q19.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a19.mp3",
+   "qAt": 175.7,
+   "thinkStart": 177.44,
+   "reveal": 180.94,
+   "aAt": 181.29,
+   "end": 184.53
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "Which **Montenegro** is real?",
+   "flags": [
+    "fake/me",
+    "me"
+   ],
+   "names": [
+    "FAKE",
+    "REAL MONTENEGRO"
+   ],
+   "correct": 1,
+   "focus": [
+    318,
+    240
+   ],
+   "think": 3.5,
+   "q": "Montenegro. Which one is complete?",
+   "a": "B! A golden double-headed eagle, holding a lion shield.",
+   "start": 184.53,
+   "index": 18,
+   "qAudio": "audio/missing-symbol-50-v3/q20.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a20.mp3",
+   "qAt": 184.68,
+   "thinkStart": 186.81,
+   "reveal": 190.31,
+   "aAt": 190.66,
+   "end": 194.4
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "Which **Zambia** is real?",
+   "flags": [
+    "zm",
+    "fake/zm"
+   ],
+   "names": [
+    "REAL ZAMBIA",
+    "FAKE"
+   ],
+   "correct": 0,
+   "focus": [
+    512,
+    93
+   ],
+   "think": 3.5,
+   "q": "Zambia. Which flag has everything?",
+   "a": "A! An eagle flies above the stripes.",
+   "fact": "African fish eagle",
+   "start": 194.4,
+   "index": 19,
+   "qAudio": "audio/missing-symbol-50-v3/q21.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a21.mp3",
+   "qAt": 194.55,
+   "thinkStart": 196.63,
+   "reveal": 200.13,
+   "aAt": 200.48,
+   "end": 203.09
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 2",
+   "levelName": "MEDIUM",
+   "prompt": "Which **Central African Republic**?",
+   "flags": [
+    "fake/cf-detail",
+    "cf"
+   ],
+   "names": [
+    "FAKE",
+    "REAL CENTRAL AFRICAN REP."
+   ],
+   "correct": 1,
+   "focus": [
+    79,
+    57
+   ],
+   "think": 3.5,
+   "q": "Last one in level two. The Central African Republic.",
+   "a": "B! There is a yellow star in the corner.",
+   "start": 203.09,
+   "index": 20,
+   "qAudio": "audio/missing-symbol-50-v3/q22.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a22.mp3",
+   "qAt": 203.24,
+   "thinkStart": 206.68,
+   "reveal": 210.18,
+   "aAt": 210.53,
+   "end": 213.14
+  },
+  {
+   "kind": "checkpoint",
+   "level": "LEVEL 2",
+   "tiers": [
+    [
+     "0–9",
+     "ROOKIE"
+    ],
+    [
+     "10–14",
+     "EXPLORER"
+    ],
+    [
+     "15–19",
+     "EXPERT"
+    ],
+    [
+     "20/20",
+     "PERFECT"
+    ]
+   ],
+   "line": "That's twenty. Still above fifteen? You're doing great.",
+   "start": 213.14,
+   "lineAudio": "audio/missing-symbol-50-v3/l23.mp3",
+   "lineAt": 213.39,
+   "end": 217.51
+  },
+  {
+   "kind": "level",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "line": "Level three. Four flags at once. Only one is broken.",
+   "start": 217.51,
+   "lineAudio": "audio/missing-symbol-50-v3/l24.mp3",
+   "lineAt": 217.76,
+   "end": 221.35
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "prompt": "One flag is **missing something**",
+   "flags": [
+    "pk",
+    "fake/mr-detail",
+    "dz",
+    "tn"
+   ],
+   "realFlag": "mr",
+   "focus": [
+    319,
+    147
+   ],
+   "names": [
+    "PAKISTAN",
+    "MAURITANIA",
+    "ALGERIA",
+    "TUNISIA"
+   ],
+   "correct": 1,
+   "think": 5.0,
+   "q": "Four flags. One of them is missing something. Find it.",
+   "a": "B! Mauritania lost the star above its crescent.",
+   "start": 221.35,
+   "index": 21,
+   "qAudio": "audio/missing-symbol-50-v3/q25.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a25.mp3",
+   "qAt": 221.5,
+   "thinkStart": 224.65,
+   "reveal": 229.65,
+   "aAt": 230.0,
+   "end": 233.08
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "prompt": "One flag is **missing something**",
+   "flags": [
+    "ga",
+    "hu",
+    "lt",
+    "fake/az-detail"
+   ],
+   "realFlag": "az",
+   "focus": [
+    383,
+    239
+   ],
+   "names": [
+    "GABON",
+    "HUNGARY",
+    "LITHUANIA",
+    "AZERBAIJAN"
+   ],
+   "correct": 3,
+   "think": 5.0,
+   "q": "Next four. Which one is incomplete?",
+   "a": "D! Azerbaijan's crescent needs its eight-pointed star.",
+   "start": 233.08,
+   "index": 22,
+   "qAudio": "audio/missing-symbol-50-v3/q26.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a26.mp3",
+   "qAt": 233.23,
+   "thinkStart": 235.44,
+   "reveal": 240.44,
+   "aAt": 240.79,
+   "end": 244.42
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "prompt": "One flag is **missing something**",
+   "flags": [
+    "fake/mz-detail",
+    "tz",
+    "gy",
+    "er"
+   ],
+   "realFlag": "mz",
+   "focus": [
+    137,
+    238
+   ],
+   "names": [
+    "MOZAMBIQUE",
+    "TANZANIA",
+    "GUYANA",
+    "ERITREA"
+   ],
+   "correct": 0,
+   "think": 5.0,
+   "q": "Look at every corner. One flag is broken.",
+   "a": "A! Mozambique lost its yellow star.",
+   "start": 244.42,
+   "index": 23,
+   "qAudio": "audio/missing-symbol-50-v3/q27.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a27.mp3",
+   "qAt": 244.57,
+   "thinkStart": 247.23,
+   "reveal": 252.23,
+   "aAt": 252.58,
+   "end": 255.25
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "prompt": "One flag is **missing something**",
+   "flags": [
+    "la",
+    "so",
+    "fake/kz",
+    "pw"
+   ],
+   "realFlag": "kz",
+   "focus": [
+    57,
+    239
+   ],
+   "names": [
+    "LAOS",
+    "SOMALIA",
+    "KAZAKHSTAN",
+    "PALAU"
+   ],
+   "correct": 2,
+   "think": 5.0,
+   "q": "Don't rush this one.",
+   "a": "C! Kazakhstan lost the golden pattern along its edge.",
+   "start": 255.25,
+   "index": 24,
+   "qAudio": "audio/missing-symbol-50-v3/q28.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a28.mp3",
+   "qAt": 255.4,
+   "thinkStart": 256.88,
+   "reveal": 261.88,
+   "aAt": 262.23,
+   "end": 265.78,
+   "fact": "Golden sun + steppe eagle"
+  },
+  {
+   "kind": "question",
+   "mech": "zoom",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "tag": "BONUS ROUND",
+   "prompt": "We zoomed in. **Which country?**",
+   "flags": [
+    "br"
+   ],
+   "focus": [
+    320,
+    228
+   ],
+   "zoom": 4.2,
+   "options": [
+    "PORTUGAL",
+    "BRAZIL",
+    "ARGENTINA",
+    "PARAGUAY"
+   ],
+   "correct": 1,
+   "think": 5.0,
+   "q": "Bonus round! Nothing is missing here. We zoomed in on a real flag. Which country?",
+   "a": "Brazil! The motto on the band means order and progress.",
+   "fact": "'Ordem e Progresso'",
+   "start": 265.78,
+   "index": 25,
+   "qAudio": "audio/missing-symbol-50-v3/q29.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a29.mp3",
+   "qAt": 265.93,
+   "thinkStart": 270.49,
+   "reveal": 275.49,
+   "aAt": 275.84,
+   "end": 279.42
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "prompt": "One flag is **missing something**",
+   "flags": [
+    "jm",
+    "fake/vc-detail",
+    "sn",
+    "gn"
+   ],
+   "realFlag": "vc",
+   "focus": [
+    317,
+    299
+   ],
+   "names": [
+    "JAMAICA",
+    "ST VINCENT",
+    "SENEGAL",
+    "GUINEA"
+   ],
+   "correct": 1,
+   "think": 5.0,
+   "q": "Back to four flags. One is missing a piece.",
+   "a": "B! Saint Vincent needs three green diamonds, not two.",
+   "start": 279.42,
+   "index": 26,
+   "qAudio": "audio/missing-symbol-50-v3/q30.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a30.mp3",
+   "qAt": 279.57,
+   "thinkStart": 282.04,
+   "reveal": 287.04,
+   "aAt": 287.39,
+   "end": 290.76
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "prompt": "One flag is **missing something**",
+   "flags": [
+    "gh",
+    "ci",
+    "et",
+    "fake/tg-detail"
+   ],
+   "realFlag": "tg",
+   "focus": [
+    143,
+    138
+   ],
+   "names": [
+    "GHANA",
+    "IVORY COAST",
+    "ETHIOPIA",
+    "TOGO"
+   ],
+   "correct": 3,
+   "think": 5.0,
+   "q": "Which one is incomplete?",
+   "a": "D! Togo's red corner needs a white star.",
+   "start": 290.76,
+   "index": 27,
+   "qAudio": "audio/missing-symbol-50-v3/q31.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a31.mp3",
+   "qAt": 290.91,
+   "thinkStart": 292.7,
+   "reveal": 297.7,
+   "aAt": 298.05,
+   "end": 300.9
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "prompt": "One flag is **missing something**",
+   "flags": [
+    "co",
+    "fake/sr-detail",
+    "ve",
+    "ar"
+   ],
+   "realFlag": "sr",
+   "focus": [
+    319,
+    239
+   ],
+   "names": [
+    "COLOMBIA",
+    "SURINAME",
+    "VENEZUELA",
+    "ARGENTINA"
+   ],
+   "correct": 1,
+   "think": 5.0,
+   "q": "One of these lost something.",
+   "a": "B! Suriname's red stripe needs a yellow star.",
+   "start": 300.9,
+   "index": 28,
+   "qAudio": "audio/missing-symbol-50-v3/q32.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a32.mp3",
+   "qAt": 301.05,
+   "thinkStart": 302.66,
+   "reveal": 307.66,
+   "aAt": 308.01,
+   "end": 311.07
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "prompt": "One flag is **missing something**",
+   "flags": [
+    "ro",
+    "td",
+    "fake/bb",
+    "be"
+   ],
+   "realFlag": "bb",
+   "focus": [
+    319,
+    239
+   ],
+   "names": [
+    "ROMANIA",
+    "CHAD",
+    "BARBADOS",
+    "BELGIUM"
+   ],
+   "correct": 2,
+   "think": 5.0,
+   "q": "Four flags. Careful, two of them are almost twins.",
+   "a": "C! Barbados lost its black trident.",
+   "start": 311.07,
+   "index": 29,
+   "qAudio": "audio/missing-symbol-50-v3/q33.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a33.mp3",
+   "qAt": 311.22,
+   "thinkStart": 314.03,
+   "reveal": 319.03,
+   "aAt": 319.38,
+   "end": 322.1,
+   "fact": "The broken trident = break with the colonial past"
+  },
+  {
+   "kind": "question",
+   "mech": "grid",
+   "level": "LEVEL 3",
+   "levelName": "HARD",
+   "prompt": "One flag is **missing something**",
+   "flags": [
+    "fake/ss-detail",
+    "cz",
+    "ae",
+    "jo"
+   ],
+   "realFlag": "ss",
+   "focus": [
+    131,
+    239
+   ],
+   "names": [
+    "SOUTH SUDAN",
+    "CZECHIA",
+    "UAE",
+    "JORDAN"
+   ],
+   "correct": 0,
+   "think": 5.0,
+   "q": "Last one in level three.",
+   "a": "A! South Sudan lost the gold star on its blue triangle.",
+   "start": 322.1,
+   "index": 30,
+   "qAudio": "audio/missing-symbol-50-v3/q34.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a34.mp3",
+   "qAt": 322.25,
+   "thinkStart": 324.02,
+   "reveal": 329.02,
+   "aAt": 329.37,
+   "end": 332.98
+  },
+  {
+   "kind": "checkpoint",
+   "level": "LEVEL 3",
+   "tiers": [
+    [
+     "0–14",
+     "ROOKIE"
+    ],
+    [
+     "15–22",
+     "EXPLORER"
+    ],
+    [
+     "23–29",
+     "EXPERT"
+    ],
+    [
+     "30/30",
+     "PERFECT"
+    ]
+   ],
+   "line": "Thirty down. Twenty-three or more? You're an expert.",
+   "start": 332.98,
+   "lineAudio": "audio/missing-symbol-50-v3/l35.mp3",
+   "lineAt": 333.23,
+   "end": 337.28
+  },
+  {
+   "kind": "level",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "line": "Level four. Now you have to count. Look closely at the stars.",
+   "start": 337.28,
+   "lineAudio": "audio/missing-symbol-50-v3/l36.mp3",
+   "lineAt": 337.53,
+   "end": 341.12
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "prompt": "This flag lost a star. **How many** should it have?",
+   "flags": [
+    "fake/hn-detail"
+   ],
+   "realFlag": "hn",
+   "focus": [
+    186,
+    274
+   ],
+   "options": [
+    "FIVE",
+    "SIX",
+    "SEVEN"
+   ],
+   "correct": 0,
+   "think": 5.0,
+   "q": "Honduras lost a star. How many should there be?",
+   "a": "Five! One for each country of the old Central American federation.",
+   "start": 341.12,
+   "index": 31,
+   "qAudio": "audio/missing-symbol-50-v3/q37.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a37.mp3",
+   "qAt": 341.27,
+   "thinkStart": 343.95,
+   "reveal": 348.95,
+   "aAt": 349.3,
+   "end": 353.53
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "prompt": "Count the stars. **How many** in total?",
+   "flags": [
+    "fake/uz-detail"
+   ],
+   "realFlag": "uz",
+   "focus": [
+    168,
+    121
+   ],
+   "options": [
+    "TEN",
+    "TWELVE",
+    "FOURTEEN"
+   ],
+   "correct": 1,
+   "think": 5.0,
+   "q": "Uzbekistan. One star is gone. How many should there be?",
+   "a": "Twelve! Three rows of stars next to the crescent.",
+   "start": 353.53,
+   "index": 32,
+   "qAudio": "audio/missing-symbol-50-v3/q38.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a38.mp3",
+   "qAt": 353.68,
+   "thinkStart": 356.94,
+   "reveal": 361.94,
+   "aAt": 362.29,
+   "end": 365.4
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "prompt": "A star is gone. **How many** in total?",
+   "flags": [
+    "fake/tm-detail"
+   ],
+   "realFlag": "tm",
+   "focus": [
+    300,
+    55
+   ],
+   "options": [
+    "FOUR",
+    "SIX",
+    "FIVE"
+   ],
+   "correct": 2,
+   "think": 5.0,
+   "q": "Turkmenistan. How many stars does the real flag have?",
+   "a": "Five! One star for each province.",
+   "start": 365.4,
+   "index": 33,
+   "qAudio": "audio/missing-symbol-50-v3/q39.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a39.mp3",
+   "qAt": 365.55,
+   "thinkStart": 368.91,
+   "reveal": 373.91,
+   "aAt": 374.26,
+   "end": 376.82
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "prompt": "**How many** stars in the circle?",
+   "flags": [
+    "fake/cv-detail"
+   ],
+   "realFlag": "cv",
+   "focus": [
+    373,
+    400
+   ],
+   "options": [
+    "TEN",
+    "EIGHT",
+    "TWELVE"
+   ],
+   "correct": 0,
+   "think": 5.0,
+   "q": "Cape Verde. One star is missing. How many should the circle have?",
+   "a": "Ten! One for each main island.",
+   "start": 376.82,
+   "index": 34,
+   "qAudio": "audio/missing-symbol-50-v3/q40.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a40.mp3",
+   "qAt": 376.97,
+   "thinkStart": 380.7,
+   "reveal": 385.7,
+   "aAt": 386.05,
+   "end": 388.45
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "prompt": "**How many** stars in total?",
+   "flags": [
+    "fake/gd-detail"
+   ],
+   "realFlag": "gd",
+   "focus": [
+    450,
+    30
+   ],
+   "options": [
+    "FIVE",
+    "SIX",
+    "SEVEN"
+   ],
+   "correct": 2,
+   "think": 5.0,
+   "q": "Grenada. Count them all, even the one in the middle.",
+   "a": "Seven! One star for each parish.",
+   "start": 388.45,
+   "index": 35,
+   "qAudio": "audio/missing-symbol-50-v3/q41.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a41.mp3",
+   "qAt": 388.6,
+   "thinkStart": 391.23,
+   "reveal": 396.23,
+   "aAt": 396.58,
+   "end": 399.04
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "prompt": "Which **Bangladesh** is real?",
+   "flags": [
+    "fake/bd-detail",
+    "bd"
+   ],
+   "names": [
+    "FAKE",
+    "REAL BANGLADESH"
+   ],
+   "correct": 1,
+   "focus": [
+    299,
+    239
+   ],
+   "think": 4.0,
+   "q": "New twist. Nothing is missing here. Something moved. Which Bangladesh is real?",
+   "a": "B! The disc sits a little toward the pole, so it looks centered when the flag flies.",
+   "start": 399.04,
+   "index": 36,
+   "qAudio": "audio/missing-symbol-50-v3/q42.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a42.mp3",
+   "qAt": 399.19,
+   "thinkStart": 403.6,
+   "reveal": 407.6,
+   "aAt": 407.95,
+   "end": 412.58
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "prompt": "Which **Vietnam** is real?",
+   "flags": [
+    "vn",
+    "fake/vn-detail"
+   ],
+   "names": [
+    "REAL VIETNAM",
+    "FAKE"
+   ],
+   "correct": 0,
+   "focus": [
+    323,
+    236
+   ],
+   "think": 4.0,
+   "q": "Vietnam. Look at the star.",
+   "a": "A! The real star has five points, not six.",
+   "start": 412.58,
+   "index": 37,
+   "qAudio": "audio/missing-symbol-50-v3/q43.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a43.mp3",
+   "qAt": 412.73,
+   "thinkStart": 414.47,
+   "reveal": 418.47,
+   "aAt": 418.82,
+   "end": 421.9
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "prompt": "Which **Niger** is real?",
+   "flags": [
+    "fake/ne-small",
+    "ne"
+   ],
+   "names": [
+    "FAKE",
+    "REAL NIGER"
+   ],
+   "correct": 1,
+   "focus": [
+    319,
+    239
+   ],
+   "think": 4.0,
+   "q": "Niger. Look at the orange circle.",
+   "a": "B! The real circle is bigger.",
+   "fact": "The orange circle = the sun",
+   "start": 421.9,
+   "index": 38,
+   "qAudio": "audio/missing-symbol-50-v3/q44.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a44.mp3",
+   "qAt": 422.05,
+   "thinkStart": 424.1,
+   "reveal": 428.1,
+   "aAt": 428.45,
+   "end": 430.67
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "prompt": "Which **Solomon Islands**?",
+   "flags": [
+    "sb",
+    "fake/sb-detail"
+   ],
+   "names": [
+    "REAL SOLOMON ISLANDS",
+    "FAKE"
+   ],
+   "correct": 0,
+   "focus": [
+    66,
+    186
+   ],
+   "think": 4.0,
+   "q": "The Solomon Islands. Count the stars.",
+   "a": "A! Five white stars.",
+   "start": 430.67,
+   "index": 39,
+   "qAudio": "audio/missing-symbol-50-v3/q45.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a45.mp3",
+   "qAt": 430.82,
+   "thinkStart": 433.19,
+   "reveal": 437.19,
+   "aAt": 437.54,
+   "end": 439.59
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 4",
+   "levelName": "EXPERT",
+   "prompt": "Which **New Zealand** is real?",
+   "flags": [
+    "fake/nz-detail",
+    "nz"
+   ],
+   "names": [
+    "FAKE",
+    "REAL NEW ZEALAND"
+   ],
+   "correct": 1,
+   "focus": [
+    482,
+    235
+   ],
+   "think": 4.0,
+   "q": "Last one in level four. New Zealand.",
+   "a": "B! New Zealand's stars are red, with a white border.",
+   "fact": "Australia's stars are white",
+   "start": 439.59,
+   "index": 40,
+   "qAudio": "audio/missing-symbol-50-v3/q46.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a46.mp3",
+   "qAt": 439.74,
+   "thinkStart": 442.03,
+   "reveal": 446.03,
+   "aAt": 446.38,
+   "end": 449.41
+  },
+  {
+   "kind": "checkpoint",
+   "level": "LEVEL 4",
+   "tiers": [
+    [
+     "0–19",
+     "ROOKIE"
+    ],
+    [
+     "20–29",
+     "EXPLORER"
+    ],
+    [
+     "30–39",
+     "EXPERT"
+    ],
+    [
+     "40/40",
+     "PERFECT"
+    ]
+   ],
+   "line": "Forty done. Only the legend level is left.",
+   "start": 449.41,
+   "lineAudio": "audio/missing-symbol-50-v3/l47.mp3",
+   "lineAt": 449.66,
+   "end": 453.44
+  },
+  {
+   "kind": "level",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "line": "Welcome to Legend. Rare flags, tiny details, and less time.",
+   "start": 453.44,
+   "lineAudio": "audio/missing-symbol-50-v3/l48.mp3",
+   "lineAt": 453.69,
+   "end": 457.91
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "prompt": "Which **Kenya** is real?",
+   "flags": [
+    "ke",
+    "fake/ke-nospear"
+   ],
+   "names": [
+    "REAL KENYA",
+    "FAKE"
+   ],
+   "correct": 0,
+   "focus": [
+    319,
+    229
+   ],
+   "think": 3.5,
+   "q": "Kenya. Look behind the shield.",
+   "a": "A! Two white spears cross behind the shield.",
+   "start": 457.91,
+   "index": 41,
+   "qAudio": "audio/missing-symbol-50-v3/q49.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a49.mp3",
+   "qAt": 458.06,
+   "thinkStart": 459.88,
+   "reveal": 463.38,
+   "aAt": 463.73,
+   "end": 466.55
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "prompt": "Which **Malawi** is real?",
+   "flags": [
+    "fake/mw-detail",
+    "mw"
+   ],
+   "names": [
+    "FAKE",
+    "REAL MALAWI"
+   ],
+   "correct": 1,
+   "focus": [
+    318,
+    75
+   ],
+   "think": 3.5,
+   "q": "Malawi. What's different?",
+   "a": "B! The rising sun has thirty-one rays.",
+   "start": 466.55,
+   "index": 42,
+   "qAudio": "audio/missing-symbol-50-v3/q50.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a50.mp3",
+   "qAt": 466.7,
+   "thinkStart": 468.31,
+   "reveal": 471.81,
+   "aAt": 472.16,
+   "end": 475.17
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "prompt": "Which **Ecuador** is real?",
+   "flags": [
+    "ec",
+    "fake/ec-detail"
+   ],
+   "names": [
+    "REAL ECUADOR",
+    "FAKE"
+   ],
+   "correct": 0,
+   "focus": [
+    326,
+    100
+   ],
+   "think": 3.5,
+   "q": "Ecuador. This one is tough.",
+   "a": "A! A condor sits on top of the coat of arms.",
+   "start": 475.17,
+   "index": 43,
+   "qAudio": "audio/missing-symbol-50-v3/q51.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a51.mp3",
+   "qAt": 475.32,
+   "thinkStart": 477.17,
+   "reveal": 480.67,
+   "aAt": 481.02,
+   "end": 484.05
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "prompt": "What's **missing** from Namibia?",
+   "flags": [
+    "fake/na-detail"
+   ],
+   "realFlag": "na",
+   "focus": [
+    185,
+    112
+   ],
+   "options": [
+    "A STAR",
+    "A BIRD",
+    "A SUN"
+   ],
+   "correct": 2,
+   "think": 4.0,
+   "q": "Namibia. What's missing from the blue corner?",
+   "a": "A golden sun, with twelve rays.",
+   "start": 484.05,
+   "index": 44,
+   "qAudio": "audio/missing-symbol-50-v3/q52.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a52.mp3",
+   "qAt": 484.2,
+   "thinkStart": 486.57,
+   "reveal": 490.57,
+   "aAt": 490.92,
+   "end": 493.32
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "prompt": "What's **missing** from Liberia?",
+   "flags": [
+    "fake/lr-detail"
+   ],
+   "realFlag": "lr",
+   "focus": [
+    108,
+    104
+   ],
+   "options": [
+    "A CROSS",
+    "A STAR",
+    "AN ANCHOR"
+   ],
+   "correct": 1,
+   "think": 4.0,
+   "q": "Liberia. What belongs in the blue square?",
+   "a": "A single white star. It's called the Lone Star.",
+   "start": 493.32,
+   "index": 45,
+   "qAudio": "audio/missing-symbol-50-v3/q53.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a53.mp3",
+   "qAt": 493.47,
+   "thinkStart": 495.81,
+   "reveal": 499.81,
+   "aAt": 500.16,
+   "end": 503.19
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "prompt": "Which **Zimbabwe** is real?",
+   "flags": [
+    "fake/zw-detail",
+    "zw"
+   ],
+   "names": [
+    "FAKE",
+    "REAL ZIMBABWE"
+   ],
+   "correct": 1,
+   "focus": [
+    131,
+    226
+   ],
+   "think": 3.5,
+   "q": "Zimbabwe. Look at the white triangle.",
+   "a": "B! The Zimbabwe Bird stands on the red star.",
+   "start": 503.19,
+   "index": 46,
+   "qAudio": "audio/missing-symbol-50-v3/q54.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a54.mp3",
+   "qAt": 503.34,
+   "thinkStart": 505.5,
+   "reveal": 509.0,
+   "aAt": 509.35,
+   "end": 512.38
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "prompt": "Which **Belize** is real?",
+   "flags": [
+    "bz",
+    "fake/bz-detail"
+   ],
+   "names": [
+    "REAL BELIZE",
+    "FAKE"
+   ],
+   "correct": 0,
+   "focus": [
+    319,
+    238
+   ],
+   "think": 3.5,
+   "q": "Belize. Which one is real?",
+   "a": "A! A green wreath of leaves circles the coat of arms.",
+   "start": 512.38,
+   "index": 47,
+   "qAudio": "audio/missing-symbol-50-v3/q55.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a55.mp3",
+   "qAt": 512.53,
+   "thinkStart": 514.3,
+   "reveal": 517.8,
+   "aAt": 518.15,
+   "end": 521.44
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "prompt": "What's **missing** from Djibouti?",
+   "flags": [
+    "fake/dj-detail"
+   ],
+   "realFlag": "dj",
+   "focus": [
+    120,
+    229
+   ],
+   "options": [
+    "A WHITE STAR",
+    "A CRESCENT",
+    "A RED STAR"
+   ],
+   "correct": 2,
+   "think": 4.0,
+   "q": "Three to go. Djibouti. What's missing from the white triangle?",
+   "a": "A red star!",
+   "start": 521.44,
+   "index": 48,
+   "qAudio": "audio/missing-symbol-50-v3/q56.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a56.mp3",
+   "qAt": 521.59,
+   "thinkStart": 525.13,
+   "reveal": 529.13,
+   "aAt": 529.48,
+   "end": 531.53
+  },
+  {
+   "kind": "question",
+   "mech": "single",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "prompt": "What's **missing** from Angola?",
+   "flags": [
+    "fake/ao-detail"
+   ],
+   "realFlag": "ao",
+   "focus": [
+    261,
+    254
+   ],
+   "options": [
+    "AN EAGLE",
+    "A GEAR AND MACHETE",
+    "A SPEAR AND SHIELD"
+   ],
+   "correct": 1,
+   "think": 4.0,
+   "q": "Angola. What belongs in the middle?",
+   "a": "A half gear, a machete, and a star.",
+   "start": 531.53,
+   "index": 49,
+   "qAudio": "audio/missing-symbol-50-v3/q57.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a57.mp3",
+   "qAt": 531.68,
+   "thinkStart": 533.68,
+   "reveal": 537.68,
+   "aAt": 538.03,
+   "end": 540.59
+  },
+  {
+   "kind": "question",
+   "mech": "pair",
+   "level": "LEVEL 5",
+   "levelName": "LEGEND",
+   "prompt": "Which **Dominica** is real?",
+   "flags": [
+    "fake/dm-detail",
+    "dm"
+   ],
+   "names": [
+    "FAKE",
+    "REAL DOMINICA"
+   ],
+   "correct": 1,
+   "focus": [
+    320,
+    134
+   ],
+   "think": 6.0,
+   "q": "Your final challenge. Make it count. One of these lost a star. Which Dominica is real?",
+   "a": "B! Ten green stars, one for each parish, around a Sisserou parrot.",
+   "fact": "Sisserou parrot = national bird",
+   "tag": "FINAL QUESTION",
+   "start": 540.59,
+   "index": 50,
+   "qAudio": "audio/missing-symbol-50-v3/q58.mp3",
+   "aAudio": "audio/missing-symbol-50-v3/a58.mp3",
+   "qAt": 540.74,
+   "thinkStart": 545.8,
+   "reveal": 551.8,
+   "aAt": 552.15,
+   "end": 556.41
+  },
+  {
+   "kind": "end",
+   "level": "WHAT'S YOUR **FINAL SCORE?**",
+   "tiers": [
+    [
+     "0–24",
+     "ROOKIE"
+    ],
+    [
+     "25–39",
+     "EXPLORER"
+    ],
+    [
+     "40–49",
+     "EXPERT"
+    ],
+    [
+     "50/50",
+     "LEGEND"
+    ]
+   ],
+   "line": "What's your final score? Tell me in the comments. And if you want a new kind of challenge, try the next quiz right here.",
+   "start": 556.41,
+   "lineAudio": "audio/missing-symbol-50-v3/l59.mp3",
+   "lineAt": 556.66,
+   "end": 576.97
+  }
+ ],
+ "durationInSeconds": 576.97
+}
