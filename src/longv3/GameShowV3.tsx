@@ -1,32 +1,13 @@
-// Long V3 – Gameshow-Format (Entwicklung, Branch longform-v3). 1920×1080, 30 fps. Shorts nutzen diese Datei NICHT.
-// Mechaniken (datengetrieben, je Frage "mech"):
-//   single – eine große Flagge + 3 Text-Antworten ("What's missing?"), Auflösung: echte Flagge wischt drüber, Ring am Symbol
-//   pair   – zwei Flaggen, eine vollständig/echt
-//   grid   – 2×2, eine Flagge manipuliert; Auflösung: Fake wird zur echten Flagge korrigiert
-//   zoom   – Ausschnitt einer Flagge, 4 Länder zur Auswahl
-// Segmente: question | checkpoint (Level geschafft, Selbst-Zählung) | level (Übergang) | end.
-// Musik selbst erzeugt (scripts/longv3_music.py), Klänge CC0 (public/sfx/cc0/SOURCES.md), Flaggen flag-icons (MIT).
-// Zeiten setzt autopilot/longv3/voice.py.
+// Long V3 – Gameshow-Format, 1920×1080, 30 fps. Look: Broadcast-Paket nach Besitzer-Referenz (06.12.), Maße in ./design.ts.
+// Mechaniken (datengetrieben, je Frage "mech"): single (1 Flagge + 3 Antworten), pair (2 Flaggen), grid (2×2), zoom (Ausschnitt + 4 Länder).
+// Segmente: question | level (Übergang) | checkpoint (Selbst-Zählung) | end (Endstand). Zeiten setzt autopilot/longv3/voice.py.
+// Musik selbst erzeugt (scripts/longv3_music.py), Klänge CC0 (public/sfx/cc0/SOURCES.md), Flaggen flag-icons (MIT), Schriften OFL (public/fonts/longv3).
 import React from 'react';
-import {AbsoluteFill, Audio, Easing, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {loadFont as loadInter} from '@remotion/google-fonts/Inter';
-import {loadFont as loadArchivo} from '@remotion/google-fonts/ArchivoBlack';
+import {AbsoluteFill, Audio, Easing, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {ANIM, COL, FONT_HEAD, FONT_TEXT, LAYOUT as L, LEVELS, fitSize, loadLocalFonts} from './design';
+import {WORLD_DOTS} from './worldDots';
 
-const INTER = loadInter('normal', {weights: ['600', '700', '800', '900'], subsets: ['latin']}).fontFamily;
-const HEAD = loadArchivo('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
-
-const C = {
-  bg0: '#0B1324',
-  bg1: '#152443',
-  ink: '#0F172A',
-  white: '#FFFFFF',
-  mute: '#94A3B8',
-  gold: '#FACC15',
-  green: '#22C55E',
-  greenDark: '#15803D',
-  red: '#EF4444',
-};
-const LEVEL_COL: Record<string, string> = {'LEVEL 1': '#14B8A6', 'LEVEL 2': '#3B82F6', 'LEVEL 3': '#F97316', 'LEVEL 4': '#A855F7', 'LEVEL 5': '#EF4444', FINAL: '#EF4444'};
+loadLocalFonts();
 
 type Base = {start: number; end: number};
 export type Q = Base & {
@@ -46,7 +27,7 @@ export type Q = Base & {
   correct: number;
   think: number;
   fact?: string;
-  /** Sonder-Etikett über der Frage, z. B. BONUS ROUND / FINAL QUESTION */
+  /** Sonder-Etikett, z. B. BONUS ROUND / FINAL QUESTION */
   tag?: string;
   index: number;
   qAt: number;
@@ -60,320 +41,413 @@ export type S = Base & {kind: 'level' | 'end' | 'checkpoint'; level?: string; le
 export type GameShowStory = {id: string; brand: string; totalQuestions: number; segments: (Q | S)[]; durationInSeconds: number};
 
 const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
-const ease = Easing.bezier(0.22, 1, 0.36, 1);
+const out = Easing.out(Easing.cubic);
 const LETTERS = ['A', 'B', 'C', 'D'];
 const flagSrc = (f: string) => staticFile(`flags/${f}.svg`);
+const plain = (s: string) => s.replace(/\*\*/g, '');
+/** 0→1 über n Frames ab Zeitpunkt at (Sekunden) */
+const ramp = (t: number, at: number, frames: number, fps: number) => interpolate(t, [at, at + frames / fps], [0, 1], {...clamp, easing: out});
 
-const Rich: React.FC<{text: string}> = ({text}) => (
-  <>
-    {text.split('**').map((p, i) => (
-      <span key={i} style={{color: i % 2 ? C.gold : C.white}}>
-        {p}
-      </span>
-    ))}
-  </>
+/** Schräges Feld (Parallelogramm) als SVG: Fläche + Kontur, Inhalt mittig darüber */
+const Slant: React.FC<{x: number; y: number; w: number; h: number; s?: number; fill: string; stroke?: string; sw?: number; children?: React.ReactNode; style?: React.CSSProperties}> = ({x, y, w, h, s = 26, fill, stroke, sw = 4, children, style}) => (
+  <div style={{position: 'absolute', left: x, top: y, width: w, height: h, ...style}}>
+    <svg width={w} height={h} style={{position: 'absolute', inset: 0, overflow: 'visible'}}>
+      <polygon points={`${s},${sw / 2} ${w - sw / 2},${sw / 2} ${w - s},${h - sw / 2} ${sw / 2},${h - sw / 2}`} fill={fill} stroke={stroke ?? 'none'} strokeWidth={stroke ? sw : 0} strokeLinejoin="round" />
+    </svg>
+    <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{children}</div>
+  </div>
 );
 
-const Backdrop: React.FC<{t: number; accent: string}> = ({t, accent}) => (
-  <AbsoluteFill style={{background: `radial-gradient(120% 90% at 50% 0%, ${C.bg1} 0%, ${C.bg0} 72%)`}}>
-    {[0, 1].map((k) => {
-      const a = (k ? 1 : -1) * (14 + Math.sin(t * 0.3 + k * 2) * 5);
-      return <div key={k} style={{position: 'absolute', left: k ? 1240 : 280, top: -260, width: 420, height: 1500, transformOrigin: '50% 0%', transform: `rotate(${a}deg)`, background: 'linear-gradient(rgba(255,255,255,0.06), rgba(255,255,255,0))', filter: 'blur(30px)', clipPath: 'polygon(42% 0, 58% 0, 100% 100%, 0 100%)'}} />;
-    })}
-    <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 260, background: `linear-gradient(rgba(0,0,0,0), ${accent}1F)`}} />
-    <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)'}} />
-  </AbsoluteFill>
-);
-
-const Hud: React.FC<{brand: string; level: string; levelName: string; index: number; total: number; done: number}> = ({brand, level, levelName, index, total, done}) => {
-  const col = LEVEL_COL[level] ?? C.gold;
+const Backdrop: React.FC<{t: number}> = ({t}) => {
+  const drift = Math.sin(t * 0.15) * 14;
   return (
-    <>
-      <div style={{position: 'absolute', left: 64, top: 44, display: 'flex', alignItems: 'center', gap: 14}}>
-        <div style={{width: 46, height: 46, borderRadius: 12, background: C.gold, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: HEAD, fontSize: 30, color: C.ink}}>?</div>
-        <div style={{fontFamily: HEAD, fontSize: 30, color: C.white, letterSpacing: 0.5}}>{brand}</div>
-      </div>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 44, display: 'flex', justifyContent: 'center'}}>
-        <div style={{display: 'flex', borderRadius: 40, overflow: 'hidden', boxShadow: '0 6px 20px rgba(0,0,0,0.35)'}}>
-          <div style={{background: col, color: C.white, fontFamily: INTER, fontWeight: 900, fontSize: 26, padding: '10px 22px', letterSpacing: 1.5}}>{level}</div>
-          <div style={{background: C.white, color: C.ink, fontFamily: INTER, fontWeight: 900, fontSize: 26, padding: '10px 22px', letterSpacing: 1.5}}>{levelName}</div>
-        </div>
-      </div>
-      <div style={{position: 'absolute', right: 64, top: 40, width: 330}}>
-        <div style={{fontFamily: INTER, fontWeight: 800, fontSize: 22, color: C.mute, textAlign: 'right', letterSpacing: 2}}>
-          ROUND <span style={{color: C.white}}>{index}</span> / {total}
-        </div>
-        <div style={{height: 8, borderRadius: 4, background: 'rgba(255,255,255,0.16)', marginTop: 10, overflow: 'hidden'}}>
-          <div style={{width: `${(done / total) * 100}%`, height: '100%', background: C.gold, borderRadius: 4}} />
-        </div>
-      </div>
-    </>
+    <AbsoluteFill style={{background: `linear-gradient(160deg, ${COL.bg} 0%, #05352A 55%, ${COL.dark} 100%)`}}>
+      <svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+        <polygon points={`${-200 + drift},1080 ${520 + drift},0 ${900 + drift},0 ${180 + drift},1080`} fill={COL.green2} opacity={0.22} />
+        <polygon points={`${1280 - drift},1080 ${1820 - drift},0 ${1960 - drift},0 ${1420 - drift},1080`} fill={COL.green2} opacity={0.16} />
+        <polygon points={`${980 + drift},1080 ${1500 + drift},0 ${1560 + drift},0 ${1040 + drift},1080`} fill={COL.dark} opacity={0.35} />
+        {WORLD_DOTS.map(([lon, lat], i) => (
+          <circle key={i} cx={((lon + 180) / 360) * 1920} cy={130 + ((80 - lat) / 138) * 820} r={4.2} fill={COL.cream} opacity={0.07 + 0.03 * Math.sin(t * 0.8 + lon * 0.05)} />
+        ))}
+      </svg>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 60%, rgba(0,20,14,0.55) 100%)'}} />
+    </AbsoluteFill>
   );
 };
 
-const Timer: React.FC<{t: number; q: Q}> = ({t, q}) => {
-  const active = t >= q.thinkStart && t < q.reveal;
-  const p = interpolate(t, [q.thinkStart, q.reveal], [1, 0], clamp);
-  const show = interpolate(t, [q.thinkStart - 0.3, q.thinkStart, q.reveal, q.reveal + 0.25], [0, 1, 1, 0], clamp);
-  const secs = Math.max(1, Math.ceil(q.reveal - t));
-  const col = p > 0.34 ? C.gold : C.red;
-  const beat = active ? 1 + 0.12 * Math.max(0, 1 - ((t - q.thinkStart) % 1) * 5) : 1;
-  return (
-    <div style={{position: 'absolute', left: 460, right: 460, top: 994, opacity: show, display: 'flex', alignItems: 'center', gap: 22}}>
-      <div style={{width: 62, height: 62, borderRadius: 31, background: col, color: C.ink, fontFamily: HEAD, fontSize: 34, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${beat})`}}>{secs}</div>
-      <div style={{flex: 1, height: 14, borderRadius: 7, background: 'rgba(255,255,255,0.14)', overflow: 'hidden'}}>
-        <div style={{width: `${p * 100}%`, height: '100%', borderRadius: 7, background: col}} />
+const Globe: React.FC<{d: number}> = ({d}) => (
+  <svg width={d} height={d} viewBox="0 0 60 60">
+    <circle cx={30} cy={30} r={26} fill={COL.dark} stroke={COL.gold} strokeWidth={4} />
+    <ellipse cx={30} cy={30} rx={11} ry={26} fill="none" stroke={COL.gold} strokeWidth={3} />
+    <line x1={4} y1={30} x2={56} y2={30} stroke={COL.gold} strokeWidth={3} />
+    <path d="M9 17 H51 M9 43 H51" stroke={COL.gold} strokeWidth={3} fill="none" />
+    <line x1={30} y1={4} x2={30} y2={56} stroke={COL.gold} strokeWidth={3} />
+  </svg>
+);
+
+const Logo: React.FC = () => (
+  <div style={{position: 'absolute', left: L.logo.x, top: L.logo.y, width: L.logo.w, height: L.logo.h, transform: 'rotate(-6deg)'}}>
+    <Slant x={0} y={10} w={L.logo.w - 40} h={L.logo.h - 20} s={30} fill={COL.dark} stroke={COL.gold} sw={5}>
+      <div style={{fontFamily: FONT_HEAD, lineHeight: 0.92, textAlign: 'left', marginRight: 30}}>
+        <div style={{fontSize: 40, color: COL.cream}}>COULD YOU</div>
+        <div style={{fontSize: 64, color: COL.gold}}>PASS?</div>
       </div>
+    </Slant>
+    <div style={{position: 'absolute', right: 0, top: 28}}>
+      <Globe d={86} />
+    </div>
+  </div>
+);
+
+const Hud: React.FC<{level: string; levelName: string; index: number; total: number; inP: number}> = ({level, levelName, index, total, inP}) => (
+  <>
+    <Logo />
+    <Slant x={L.level.x} y={L.level.y} w={L.level.w} h={L.level.h} fill={COL.dark} stroke={COL.gold} style={{opacity: inP}}>
+      <div style={{fontFamily: FONT_HEAD, fontSize: L.level.size, color: COL.cream, letterSpacing: 1}}>
+        {level.replace('LEVEL', 'LEVEL')} – <span style={{color: COL.gold}}>{levelName}</span>
+      </div>
+    </Slant>
+    <Slant x={L.round.x} y={L.round.y} w={L.round.w} h={L.round.h} s={22} fill={COL.dark} stroke={COL.gold} style={{opacity: inP}}>
+      <div style={{fontFamily: FONT_HEAD, fontSize: L.round.size, color: COL.cream, letterSpacing: 1}}>
+        ROUND {index} / {total}
+      </div>
+    </Slant>
+  </>
+);
+
+const Banner: React.FC<{text: string; p: number; tag?: string}> = ({text, p, tag}) => {
+  const b = L.banner;
+  const txt = plain(text).toUpperCase();
+  const inner = b.w - 200;
+  let size = fitSize(txt, inner, b.size, b.minOneLine, 0.74);
+  let lines = 1;
+  if (txt.length * 0.74 * b.minOneLine > inner) {
+    lines = 2;
+    size = Math.min(b.twoLine, fitSize(txt.slice(0, Math.ceil(txt.length / 2) + 4), inner, b.twoLine, 40, 0.74));
+  }
+  return (
+    <div style={{position: 'absolute', left: b.x, top: b.y, width: b.w, height: b.h, opacity: p, transform: `translateX(${(1 - p) * -60}px)`}}>
+      <svg width={b.w} height={b.h} style={{position: 'absolute', inset: 0}}>
+        <polygon points={`0,${b.h} 44,0 76,0 32,${b.h}`} fill={COL.gold} />
+        <polygon points={`52,${b.h} 96,0 ${b.w - 52},0 ${b.w - 96},${b.h}`} fill={COL.cream} />
+        <polygon points={`${b.w - 76},${b.h} ${b.w - 32},0 ${b.w},0 ${b.w - 44},${b.h}`} fill={COL.gold} />
+      </svg>
+      <div style={{position: 'absolute', left: 110, right: 110, top: 0, bottom: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', fontFamily: FONT_HEAD, fontSize: size, lineHeight: 1.04, color: COL.black, letterSpacing: 0.5}}>
+        <span style={{display: '-webkit-box', WebkitLineClamp: lines, WebkitBoxOrient: 'vertical', overflow: 'hidden'}}>{txt}</span>
+      </div>
+      {tag ? (
+        <div style={{position: 'absolute', right: 140, top: -26, fontFamily: FONT_TEXT, fontWeight: 900, fontSize: 26, letterSpacing: 3, color: COL.black, background: COL.gold, padding: '6px 18px', borderRadius: 8, border: `3px solid ${COL.dark}`}}>{tag}</div>
+      ) : null}
     </div>
   );
 };
 
-const Badge: React.FC<{ok: boolean; s: number}> = ({ok, s}) => (
-  <div style={{width: 76, height: 76, borderRadius: 38, background: ok ? C.green : C.red, border: '5px solid #fff', display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${s})`, boxShadow: '0 8px 18px rgba(0,0,0,0.35)'}}>
-    <svg width={40} height={40} viewBox="0 0 58 58">
-      {ok ? <path d="M8 30 L23 45 L51 12" stroke="#fff" strokeWidth={10} fill="none" strokeLinecap="round" strokeLinejoin="round" /> : <path d="M12 12 L46 46 M46 12 L12 46" stroke="#fff" strokeWidth={10} strokeLinecap="round" />}
+const Check: React.FC<{d: number; p: number; ok?: boolean}> = ({d, p, ok = true}) => (
+  <div style={{width: d, height: d, borderRadius: d / 2, background: ok ? COL.gold : '#B3261E', border: `5px solid ${COL.dark}`, display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: p, transform: `scale(${0.6 + 0.4 * p})`}}>
+    <svg width={d * 0.55} height={d * 0.55} viewBox="0 0 58 58">
+      {ok ? <path d="M8 30 L23 45 L51 12" stroke={COL.dark} strokeWidth={10} fill="none" strokeLinecap="round" strokeLinejoin="round" /> : <path d="M12 12 L46 46 M46 12 L12 46" stroke="#fff" strokeWidth={10} strokeLinecap="round" />}
     </svg>
   </div>
 );
 
-const Letter: React.FC<{l: string; col?: string; size?: number}> = ({l, col, size = 58}) => (
-  <div style={{width: size, height: size, borderRadius: 14, background: col ?? C.ink, color: C.white, fontFamily: HEAD, fontSize: size * 0.55, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 10px rgba(0,0,0,0.3)', flexShrink: 0}}>{l}</div>
-);
-
-type CardState = 'idle' | 'right' | 'wrong' | 'dim';
-/** Flaggenkarte mit optionaler Korrektur (echte Flagge wischt von links drüber) und Ring am Symbol */
-const FlagCard: React.FC<{flag: string; w: number; letter?: string; state: CardState; rv: number; label?: string; fixTo?: string; fixP?: number; focus?: [number, number]; ringP?: number; labelInside?: boolean}> = ({flag, w, letter, state, rv, label, fixTo, fixP = 0, focus, ringP = 0, labelInside}) => {
-  const h = (w * 3) / 4;
-  const ring = state === 'right' ? C.green : C.red;
-  const showRing = state === 'right' || state === 'wrong';
-  const op = state === 'wrong' ? interpolate(rv, [0, 1], [1, 0.38]) : state === 'dim' ? interpolate(rv, [0, 1], [1, 0.5]) : 1;
-  return (
-    <div style={{position: 'relative', width: w + 28, opacity: op}}>
-      <div style={{background: C.white, padding: 14, borderRadius: 22, boxShadow: `0 18px 40px rgba(0,0,0,0.45), 0 0 0 ${showRing ? 7 * rv : 0}px ${ring}`}}>
-        <div style={{position: 'relative', width: w, height: h, borderRadius: 10, overflow: 'hidden'}}>
-          <Img src={flagSrc(flag)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'fill'}} />
-          {fixTo ? <Img src={flagSrc(fixTo)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'fill', clipPath: `inset(0 ${100 - fixP * 100}% 0 0)`}} /> : null}
-          {fixTo && fixP > 0 && fixP < 1 ? <div style={{position: 'absolute', top: 0, bottom: 0, left: `${fixP * 100}%`, width: 6, marginLeft: -3, background: C.gold, boxShadow: `0 0 18px ${C.gold}`}} /> : null}
-          {focus && ringP > 0 ? (
-            <div style={{position: 'absolute', left: (focus[0] / 640) * w, top: (focus[1] / 480) * h, width: 0, height: 0}}>
-              <div style={{position: 'absolute', left: -w * 0.11, top: -w * 0.11, width: w * 0.22, height: w * 0.22, borderRadius: '50%', border: `${Math.max(6, w * 0.012)}px solid ${C.gold}`, transform: `scale(${interpolate(ringP, [0, 0.4, 1], [1.8, 1, 1.06])})`, opacity: interpolate(ringP, [0, 0.25, 0.85, 1], [0, 1, 1, 0.9]), boxShadow: '0 0 0 4px rgba(15,23,42,0.6)'}} />
-            </div>
-          ) : null}
-          <div style={{position: 'absolute', inset: 0, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,0.12)', borderRadius: 10}} />
-        </div>
-      </div>
-      {letter ? (
-        <div style={{position: 'absolute', left: -14, top: -14}}>
-          <Letter l={letter} col={state === 'right' && rv > 0 ? C.green : undefined} />
-        </div>
-      ) : null}
-      {showRing ? (
-        <div style={{position: 'absolute', right: -18, top: -22}}>
-          <Badge ok={state === 'right'} s={Math.min(1, rv * 1.3)} />
-        </div>
-      ) : null}
-      {label ? (
-        <div style={{position: 'absolute', left: 0, right: 0, bottom: labelInside ? 26 : -58, display: 'flex', justifyContent: 'center', opacity: rv}}>
-          <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 26, letterSpacing: 2, color: C.white, background: state === 'right' ? C.green : labelInside ? 'rgba(15,23,42,0.85)' : 'rgba(255,255,255,0.14)', padding: '6px 18px', borderRadius: 20}}>{label}</div>
-        </div>
-      ) : null}
-    </div>
-  );
-};
-
-const OptionRow: React.FC<{l: string; text: string; st: CardState; rv: number; e: number}> = ({l, text, st, rv, e}) => {
-  const on = st === 'right' && rv > 0;
-  return (
-    <div style={{display: 'flex', alignItems: 'center', gap: 20, background: on ? C.green : C.white, borderRadius: 18, padding: '16px 24px', opacity: st === 'wrong' || st === 'dim' ? interpolate(rv, [0, 1], [1, 0.35]) : 1, transform: `translateX(${(1 - e) * 80}px) scale(${on ? 1 + 0.03 * Math.sin(Math.min(1, rv) * Math.PI) : 1})`, boxShadow: '0 10px 24px rgba(0,0,0,0.35)'}}>
-      <Letter l={l} col={on ? C.greenDark : undefined} />
-      <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 42, color: on ? C.white : C.ink, letterSpacing: 1}}>{text}</div>
-    </div>
-  );
-};
-
-const FactChip: React.FC<{text: string; p: number}> = ({text, p}) => (
-  <div style={{position: 'absolute', left: 0, right: 0, top: 994, display: 'flex', justifyContent: 'center', opacity: p, transform: `translateY(${(1 - p) * 24}px)`}}>
-    <div style={{display: 'flex', alignItems: 'center', gap: 14, background: C.white, borderRadius: 40, padding: '12px 30px 12px 14px', boxShadow: '0 10px 30px rgba(0,0,0,0.4)'}}>
-      <div style={{background: C.gold, color: C.ink, fontFamily: INTER, fontWeight: 900, fontSize: 20, padding: '6px 12px', borderRadius: 20, letterSpacing: 1.5}}>FUN FACT</div>
-      <div style={{fontFamily: INTER, fontWeight: 800, fontSize: 30, color: C.ink}}>{text}</div>
-    </div>
+/** Flaggenbild (4:3, contain) mit optionaler Korrektur-Wischblende und Goldring am Symbol */
+const FlagImg: React.FC<{flag: string; w: number; h: number; fixTo?: string; fixP?: number; focus?: [number, number]; ringP?: number}> = ({flag, w, h, fixTo, fixP = 0, focus, ringP = 0}) => (
+  <div style={{position: 'relative', width: w, height: h, overflow: 'hidden', background: COL.placeholder}}>
+    <Img src={flagSrc(flag)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain'}} />
+    {fixTo ? <Img src={flagSrc(fixTo)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain', clipPath: `inset(0 ${100 - fixP * 100}% 0 0)`}} /> : null}
+    {fixTo && fixP > 0 && fixP < 1 ? <div style={{position: 'absolute', top: 0, bottom: 0, left: `${fixP * 100}%`, width: 8, marginLeft: -4, background: COL.gold}} /> : null}
+    {focus && ringP > 0 ? (
+      <div style={{position: 'absolute', left: (focus[0] / 640) * w - w * 0.11, top: (focus[1] / 480) * h - w * 0.11, width: w * 0.22, height: w * 0.22, borderRadius: '50%', border: `${Math.max(6, w * 0.012)}px solid ${COL.gold}`, boxShadow: `0 0 0 4px ${COL.dark}`, opacity: ringP, transform: `scale(${1.25 - 0.25 * ringP})`}} />
+    ) : null}
   </div>
 );
 
-const QuestionView: React.FC<{q: Q; t: number; fps: number}> = ({q, t, fps}) => {
-  const local = t - q.start;
-  const rvT = t - q.reveal;
-  const rv = rvT >= 0 ? Math.min(1, rvT / 0.3) : 0;
-  const first = q.index === 1;
-  const enter = (k: number) => (first ? interpolate(local, [0, 0.5], [1.03, 1], {...clamp, easing: ease}) : spring({frame: Math.round((local - 0.07 * k) * fps), fps, config: {damping: 15, stiffness: 170}}));
-  const exit = interpolate(t, [q.end - 0.3, q.end], [0, 1], {...clamp, easing: Easing.in(Easing.cubic)});
-  const push = interpolate(t, [q.thinkStart, q.reveal, q.reveal + 0.6], [1, 1.03, 1], {...clamp, easing: Easing.inOut(Easing.quad)});
-  const state = (i: number): CardState => (rvT < 0 ? 'idle' : i === q.correct ? 'right' : 'wrong');
-  const factP = q.fact ? interpolate(t, [q.reveal + 1.0, q.reveal + 1.4], [0, 1], clamp) : 0;
-  const fixP = interpolate(t, [q.reveal + 0.35, q.reveal + 1.0], [0, 1], {...clamp, easing: ease});
-  const ringP = interpolate(t, [q.reveal + 0.9, q.reveal + 1.6], [0, 1], clamp);
-  const promptIn = first ? 1 : interpolate(local, [0, 0.35], [0, 1], {...clamp, easing: ease});
-  // ständige, ruhige Kamerafahrt (keine Standbilder > 2 s)
-  const drift = interpolate(local, [0, q.end - q.start], [1, 1.035], clamp);
-  const pan = Math.sin(local * 0.6) * 6;
+/** Karte mit Cremerahmen (Rand 8, Radius 24) */
+const Frame: React.FC<{w: number; h: number; children: React.ReactNode; ring?: number; style?: React.CSSProperties}> = ({w, h, children, ring = 0, style}) => (
+  <div style={{width: w, height: h, background: COL.cream, borderRadius: L.flag.radius, padding: L.flag.border, boxSizing: 'border-box', boxShadow: `0 0 0 ${ring}px ${COL.gold}, 10px 12px 0 rgba(0,20,14,0.45)`, ...style}}>
+    <div style={{width: '100%', height: '100%', borderRadius: L.flag.radius - L.flag.border, overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center', background: COL.cream}}>{children}</div>
+  </div>
+);
 
-  let body: React.ReactNode = null;
-  if (q.mech === 'single') {
-    body = (
-      <div style={{position: 'absolute', left: 120, right: 120, top: 236, display: 'flex', alignItems: 'center', gap: 90}}>
-        <div style={{transform: `scale(${enter(0)})`}}>
-          <FlagCard flag={q.flags[0]} w={900} state="idle" rv={rv} fixTo={rvT >= 0 ? q.realFlag : undefined} fixP={fixP} focus={q.focus} ringP={ringP} />
+const LetterTab: React.FC<{l: string; size: number}> = ({l, size}) => (
+  <div style={{width: size * 0.9, height: size * 0.9, background: COL.gold, color: COL.black, fontFamily: FONT_HEAD, fontSize: size * 0.56, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: 12, border: `4px solid ${COL.dark}`}}>{l}</div>
+);
+
+type St = 'idle' | 'right' | 'wrong';
+const Answer: React.FC<{x: number; y: number; w: number; h: number; l: string; text: string; st: St; rp: number; wp: number; ck: number; e: number; letterSize: number; textSize: number}> = ({x, y, w, h, l, text, st, rp, wp, ck, e, letterSize, textSize}) => {
+  const on = st === 'right';
+  const fill = on ? COL.right : COL.dark;
+  const textW = w - L.answers.badge - 70;
+  const size = fitSize(text, textW, textSize, 30, 0.68);
+  const badge = L.answers.badge * (h / L.answers.h);
+  return (
+    <div style={{position: 'absolute', left: x, top: y, width: w, height: h, opacity: e * (st === 'wrong' ? 1 - 0.65 * wp : 1), transform: `translateX(${(1 - e) * 70}px)`}}>
+      <div style={{position: 'absolute', inset: 0, borderRadius: L.answers.radius, border: `4px solid ${COL.cream}`, background: on ? `linear-gradient(90deg, ${fill} ${rp * 100}%, ${COL.dark} ${rp * 100}%)` : COL.dark, overflow: 'hidden', boxShadow: '8px 10px 0 rgba(0,20,14,0.45)'}}>
+        <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: badge, background: on && rp > 0.5 ? COL.dark : COL.gold, clipPath: 'polygon(0 0, 100% 0, 78% 100%, 0 100%)', display: 'flex', alignItems: 'center', paddingLeft: badge * 0.2}}>
+          <span style={{fontFamily: FONT_HEAD, fontSize: letterSize, color: on && rp > 0.5 ? COL.gold : COL.black, lineHeight: 1}}>{l}</span>
         </div>
-        <div style={{display: 'flex', flexDirection: 'column', gap: 26, flex: 1}}>
-          {(q.options ?? []).map((o, i) => (
-            <OptionRow key={i} l={LETTERS[i]} text={o} st={state(i) === 'wrong' ? 'dim' : state(i)} rv={rv} e={first ? 1 : enter(i + 1)} />
-          ))}
-        </div>
+        <div style={{position: 'absolute', left: badge + 26, right: 20, top: 0, bottom: 0, display: 'flex', alignItems: 'center', fontFamily: FONT_TEXT, fontWeight: 900, fontSize: size, color: on && rp > 0.5 ? COL.black : COL.white, whiteSpace: 'nowrap', letterSpacing: 0.5}}>{text}</div>
       </div>
-    );
-  } else if (q.mech === 'pair') {
-    body = (
-      <div style={{position: 'absolute', left: 0, right: 0, top: 270, display: 'flex', justifyContent: 'center', gap: 110}}>
-        {q.flags.map((f, i) => (
-          <div key={i} style={{transform: `scale(${enter(i) * (state(i) === 'right' ? 1 + 0.04 * Math.sin(Math.min(1, rvT / 0.5) * Math.PI) : 1)})`}}>
-            <FlagCard flag={f} w={720} letter={LETTERS[i]} state={state(i)} rv={rv} label={q.names?.[i]} focus={i === q.correct ? q.focus : undefined} ringP={ringP} />
-          </div>
+      {on ? (
+        <div style={{position: 'absolute', right: -22, top: -22}}>
+          <Check d={64} p={ck} />
+        </div>
+      ) : null}
+    </div>
+  );
+};
+
+const Timer: React.FC<{t: number; q: Q; total: number; fps: number}> = ({t, q, total, fps}) => {
+  const p = interpolate(t, [q.thinkStart, q.reveal], [1, 0], clamp);
+  const vis = 1 - ramp(t, q.reveal, ANIM.wrongFade, fps);
+  const secs = t < q.thinkStart ? Math.round(q.think) : Math.max(0, Math.ceil(q.reveal - t));
+  const {x, y, d} = L.timer;
+  const r = d / 2 - 8;
+  const c = 2 * Math.PI * r;
+  const pr = L.progress;
+  const seg = (pr.w - pr.gap * (total - 1) - 8) / total;
+  return (
+    <div style={{opacity: vis}}>
+      <div style={{position: 'absolute', left: x, top: y, width: d, height: d}}>
+        <svg width={d} height={d} style={{position: 'absolute', inset: 0}}>
+          <circle cx={d / 2} cy={d / 2} r={d / 2 - 2} fill={COL.dark} />
+          <circle cx={d / 2} cy={d / 2} r={r} fill="none" stroke={COL.green2} strokeWidth={10} />
+          <circle cx={d / 2} cy={d / 2} r={r} fill="none" stroke={COL.gold} strokeWidth={10} strokeDasharray={c} strokeDashoffset={c * (1 - p)} transform={`rotate(-90 ${d / 2} ${d / 2})`} strokeLinecap="butt" />
+        </svg>
+        <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FONT_HEAD, fontSize: 52, color: COL.white}}>{secs}</div>
+      </div>
+      <div style={{position: 'absolute', left: pr.x, top: pr.y, width: pr.w, height: pr.h, background: COL.dark, border: `3px solid ${COL.cream}`, borderRadius: 8, boxSizing: 'border-box', padding: 3, display: 'flex', gap: pr.gap}}>
+        {Array.from({length: total}).map((_, i) => (
+          <div key={i} style={{width: seg, height: '100%', borderRadius: 2, background: i + 1 < q.index ? COL.gold : i + 1 === q.index ? COL.cream : COL.green2}} />
         ))}
       </div>
-    );
-  } else if (q.mech === 'grid') {
+    </div>
+  );
+};
+
+const Fact: React.FC<{text: string; p: number}> = ({text, p}) => {
+  const f = L.fact;
+  const size = fitSize(text, f.w - 210, 36, 22, 0.55);
+  return (
+    <div style={{position: 'absolute', left: f.x, top: f.y, width: f.w, height: f.h, opacity: p, transform: `translateY(${(1 - p) * 20}px)`, background: COL.cream, borderRadius: 16, border: `4px solid ${COL.gold}`, boxSizing: 'border-box', display: 'flex', alignItems: 'center', gap: 18, padding: '0 22px', boxShadow: '8px 10px 0 rgba(0,20,14,0.45)'}}>
+      <div style={{flexShrink: 0, background: COL.gold, color: COL.black, fontFamily: FONT_TEXT, fontWeight: 900, fontSize: 22, letterSpacing: 2, padding: '8px 12px', borderRadius: 8}}>FUN FACT</div>
+      <div style={{fontFamily: FONT_TEXT, fontWeight: 800, fontSize: size, color: COL.black, lineHeight: 1.15}}>{text}</div>
+    </div>
+  );
+};
+
+const QuestionView: React.FC<{q: Q; t: number; fps: number; total: number}> = ({q, t, fps, total}) => {
+  const rvT = t - q.reveal;
+  const revealed = rvT >= 0;
+  const st = (i: number): St => (!revealed ? 'idle' : i === q.correct ? 'right' : 'wrong');
+  const rp = ramp(t, q.reveal, ANIM.correct, fps);
+  const wp = ramp(t, q.reveal, ANIM.wrongFade, fps);
+  const ck = ramp(t, q.reveal + 4 / fps, ANIM.check, fps);
+  const bannerP = ramp(t, q.start, ANIM.question, fps);
+  const flagP = ramp(t, q.start + 2 / fps, ANIM.flag, fps);
+  const ansP = (k: number) => ramp(t, q.start + (4 + ANIM.stagger * k) / fps, ANIM.answer, fps);
+  const exit = interpolate(t, [q.end - 6 / fps, q.end], [0, 1], {...clamp, easing: Easing.in(Easing.cubic)});
+  const fixP = interpolate(t, [q.reveal + 0.3, q.reveal + 0.9], [0, 1], {...clamp, easing: out});
+  const ringP = ramp(t, q.reveal + 0.9, 8, fps);
+  const factP = q.fact ? ramp(t, q.reveal + 0.5, 8, fps) : 0;
+
+  let body: React.ReactNode = null;
+  const F = L.flag;
+  const innerW = F.w - 2 * F.border;
+  const innerH = F.h - 2 * F.border;
+  if (q.mech === 'single' || q.mech === 'zoom') {
+    const four = (q.options ?? []).length > 3;
+    const A = L.answers;
+    const ys = four ? L.answers4.ys : A.ys;
+    const h = four ? L.answers4.h : A.h;
+    let media: React.ReactNode;
+    if (q.mech === 'single') {
+      media = <FlagImg flag={q.flags[0]} w={innerW} h={(innerW * 3) / 4} fixTo={revealed ? q.realFlag : undefined} fixP={fixP} focus={q.focus} ringP={ringP} />;
+    } else {
+      const [fx, fy] = q.focus ?? [320, 240];
+      const z0 = q.zoom ?? 5;
+      const z = !revealed ? interpolate(t, [q.start, q.reveal], [z0, z0 * 0.85], clamp) : interpolate(rvT, [0.1, 1.3], [z0 * 0.85, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
+      const s = innerW / 640;
+      const cx = interpolate(z, [1, z0], [320, fx], clamp);
+      const cy = interpolate(z, [1, z0], [240, fy], clamp);
+      media = (
+        <div style={{width: innerW, height: innerH, position: 'relative', overflow: 'hidden', background: COL.placeholder}}>
+          <Img src={flagSrc(q.flags[0])} style={{position: 'absolute', width: 640 * s, height: 480 * s, left: 0, top: 0, transformOrigin: '0 0', transform: `translate(${innerW / 2 - cx * s * z}px, ${innerH / 2 - cy * s * z}px) scale(${z})`}} />
+        </div>
+      );
+    }
     body = (
-      <div style={{position: 'absolute', left: 0, right: 0, top: 236, display: 'grid', gridTemplateColumns: 'repeat(2, 448px)', columnGap: 110, rowGap: 40, justifyContent: 'center'}}>
+      <>
+        <div style={{position: 'absolute', left: F.x, top: F.y, opacity: flagP, transform: `translateY(${(1 - flagP) * 40}px)`}}>
+          <Frame w={F.w} h={F.h}>{media}</Frame>
+        </div>
+        {(q.options ?? []).map((o, i) => (
+          <Answer key={i} x={A.x} y={ys[i]} w={A.w} h={h} l={LETTERS[i]} text={o} st={st(i)} rp={rp} wp={wp} ck={ck} e={ansP(i)} letterSize={four ? L.answers4.letter : A.letter} textSize={four ? L.answers4.text : A.text} />
+        ))}
+      </>
+    );
+  } else if (q.mech === 'pair') {
+    const P = L.pair;
+    const h = (P.w * 3) / 4;
+    const x0 = (1920 - 2 * P.w - P.gap) / 2;
+    body = (
+      <>
+        {q.flags.map((f, i) => {
+          const s = st(i);
+          const e = ansP(i);
+          return (
+            <div key={i} style={{position: 'absolute', left: x0 + i * (P.w + P.gap), top: P.y, opacity: e * (s === 'wrong' ? 1 - 0.65 * wp : 1), transform: `translateY(${(1 - e) * 40}px)`}}>
+              <Frame w={P.w} h={h} ring={s === 'right' ? 8 * rp : 0}>
+                <FlagImg flag={f} w={P.w - 16} h={h - 16} focus={s === 'right' ? q.focus : undefined} ringP={ringP} />
+              </Frame>
+              <div style={{position: 'absolute', left: -18, top: -18}}>
+                <LetterTab l={LETTERS[i]} size={86} />
+              </div>
+              {s === 'right' ? (
+                <div style={{position: 'absolute', right: -24, top: -24}}>
+                  <Check d={74} p={ck} />
+                </div>
+              ) : null}
+              {revealed && q.names?.[i] ? (
+                <div style={{position: 'absolute', left: 0, right: 0, bottom: 26, display: 'flex', justifyContent: 'center', opacity: rp}}>
+                  <div style={{fontFamily: FONT_TEXT, fontWeight: 900, fontSize: 30, letterSpacing: 2, color: s === 'right' ? COL.black : COL.cream, background: s === 'right' ? COL.gold : COL.dark, padding: '8px 20px', borderRadius: 10, border: `3px solid ${COL.cream}`}}>{q.names[i]}</div>
+                </div>
+              ) : null}
+            </div>
+          );
+        })}
+      </>
+    );
+  } else {
+    const G = L.grid;
+    const h = (G.w * 3) / 4;
+    const x0 = (1920 - 2 * G.w - G.gapX) / 2;
+    body = (
+      <>
         {q.flags.map((f, i) => {
           const isFake = i === q.correct;
-          const label = isFake ? (fixP > 0.5 ? `REAL ${q.names?.[i]}` : `FAKE ${q.names?.[i]}`) : q.names?.[i];
+          const e = ansP(i);
+          const label = isFake ? (fixP > 0.5 ? `REAL ${q.names?.[i] ?? ''}` : `FAKE ${q.names?.[i] ?? ''}`) : q.names?.[i];
           return (
-            <div key={i} style={{transform: `scale(${enter(i)})`}}>
-              <FlagCard flag={f} w={420} letter={LETTERS[i]} state={rvT < 0 ? 'idle' : isFake ? 'right' : 'dim'} rv={rv} label={label} labelInside fixTo={isFake && rvT >= 0 ? q.realFlag : undefined} fixP={fixP} focus={isFake ? q.focus : undefined} ringP={ringP} />
+            <div key={i} style={{position: 'absolute', left: x0 + (i % 2) * (G.w + G.gapX), top: G.y + Math.floor(i / 2) * (h + G.gapY), opacity: e * (revealed && !isFake ? 1 - 0.65 * wp : 1), transform: `translateY(${(1 - e) * 30}px)`}}>
+              <Frame w={G.w} h={h} ring={revealed && isFake ? 7 * rp : 0}>
+                <FlagImg flag={f} w={G.w - 16} h={h - 16} fixTo={revealed && isFake ? q.realFlag : undefined} fixP={fixP} focus={isFake ? q.focus : undefined} ringP={ringP} />
+              </Frame>
+              <div style={{position: 'absolute', left: -16, top: -16}}>
+                <LetterTab l={LETTERS[i]} size={66} />
+              </div>
+              {revealed && isFake ? (
+                <div style={{position: 'absolute', right: -20, top: -20}}>
+                  <Check d={60} p={ck} />
+                </div>
+              ) : null}
+              {revealed && label ? (
+                <div style={{position: 'absolute', left: 0, right: 0, bottom: 16, display: 'flex', justifyContent: 'center', opacity: rp}}>
+                  <div style={{fontFamily: FONT_TEXT, fontWeight: 900, fontSize: 22, letterSpacing: 1.5, color: isFake ? COL.black : COL.cream, background: isFake ? COL.gold : COL.dark, padding: '5px 14px', borderRadius: 8, border: `3px solid ${COL.cream}`}}>{label.trim()}</div>
+                </div>
+              ) : null}
+            </div>
+          );
+        })}
+      </>
+    );
+  }
+  return (
+    <AbsoluteFill style={{opacity: 1 - exit}}>
+      <Banner text={q.prompt} p={bannerP} tag={q.tag} />
+      {body}
+      <Timer t={t} q={q} total={total} fps={fps} />
+      {q.fact ? <Fact text={q.fact} p={factP} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+const LevelDots: React.FC<{current: number; size?: number}> = ({current, size = 30}) => (
+  <div style={{display: 'flex', gap: 14, justifyContent: 'center'}}>
+    {LEVELS.map((n, i) => (
+      <div key={n} style={{fontFamily: FONT_TEXT, fontWeight: 900, fontSize: size, letterSpacing: 2, padding: '10px 22px', borderRadius: 10, border: `3px solid ${i <= current ? COL.gold : COL.green2}`, background: i === current ? COL.gold : i < current ? COL.dark : 'transparent', color: i === current ? COL.black : i < current ? COL.gold : '#5E8C7A'}}>{n}</div>
+    ))}
+  </div>
+);
+
+/** Level-Ansage: Gold-Wischblende (12 Frames), riesiger Schwierigkeitsname, Fortschritt über 5 Level */
+const LevelCard: React.FC<{s: S; t: number; fps: number}> = ({s, t, fps}) => {
+  const inP = ramp(t, s.start, ANIM.wipe, fps);
+  const outP = interpolate(t, [s.end - ANIM.wipe / fps, s.end], [0, 1], {...clamp, easing: Easing.in(Easing.cubic)});
+  const idx = Math.max(0, LEVELS.indexOf(s.levelName ?? ''));
+  const textP = ramp(t, s.start + 6 / fps, 8, fps) * (1 - outP);
+  return (
+    <AbsoluteFill>
+      <div style={{position: 'absolute', left: -400, top: 0, width: 2800, height: 1080, background: COL.dark, transform: `translateX(${(inP - 1) * 2800 + outP * 2800}px) skewX(-14deg)`}} />
+      <div style={{position: 'absolute', left: -400, top: 690, width: 2800, height: 18, background: COL.gold, transform: `translateX(${(inP - 1) * 2900 + outP * 2900}px) skewX(-14deg)`}} />
+      <div style={{position: 'absolute', left: -400, top: 290, width: 2800, height: 10, background: COL.gold, transform: `translateX(${(1 - inP) * 2900 - outP * 2900}px) skewX(-14deg)`}} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 330, textAlign: 'center', opacity: textP}}>
+        <div style={{fontFamily: FONT_HEAD, fontSize: 56, color: COL.gold, letterSpacing: 8}}>{s.level}</div>
+        <div style={{fontFamily: FONT_HEAD, fontSize: 250, color: COL.cream, lineHeight: 1.05}}>{s.levelName}</div>
+      </div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 760, opacity: textP}}>
+        <LevelDots current={idx} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** Zwischenstand: Zuschauer zählen selbst */
+const Checkpoint: React.FC<{s: S; t: number; fps: number; done: number}> = ({s, t, fps, done}) => {
+  const e = (k: number) => ramp(t, s.start + (3 * k) / fps, 8, fps);
+  const outP = interpolate(t, [s.end - 6 / fps, s.end], [0, 1], clamp);
+  const tiers = s.tiers ?? [];
+  return (
+    <AbsoluteFill style={{opacity: 1 - outP}}>
+      <Logo />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 230, textAlign: 'center', opacity: e(0), transform: `translateY(${(1 - e(0)) * 30}px)`}}>
+        <div style={{fontFamily: FONT_HEAD, fontSize: 110, color: COL.cream, lineHeight: 1}}>HOW MANY SO FAR?</div>
+        <div style={{display: 'inline-block', marginTop: 26, fontFamily: FONT_HEAD, fontSize: 58, color: COL.black, background: COL.gold, padding: '8px 34px', borderRadius: 12, transform: 'rotate(-2deg)'}}>WRITE IT DOWN!</div>
+      </div>
+      <div style={{position: 'absolute', left: 160, right: 160, top: 620, display: 'flex', gap: 20}}>
+        {tiers.map(([range, name], i) => {
+          const top = i === tiers.length - 1;
+          return (
+            <div key={i} style={{flex: 1, opacity: e(i + 2), transform: `translateY(${(1 - e(i + 2)) * 40}px)`, background: top ? COL.gold : COL.dark, border: `4px solid ${top ? COL.gold : COL.cream}`, borderRadius: 18, padding: '22px 0', textAlign: 'center', boxShadow: '8px 10px 0 rgba(0,20,14,0.45)'}}>
+              <div style={{fontFamily: FONT_HEAD, fontSize: 72, color: top ? COL.black : COL.cream}}>{range}</div>
+              <div style={{fontFamily: FONT_TEXT, fontWeight: 900, fontSize: 30, letterSpacing: 3, color: top ? COL.black : COL.gold, marginTop: 4}}>{name}</div>
             </div>
           );
         })}
       </div>
-    );
-  } else {
-    const [fx, fy] = q.focus ?? [320, 240];
-    const z0 = q.zoom ?? 5;
-    const z = rvT < 0 ? interpolate(t, [q.start, q.reveal], [z0, z0 * 0.82], clamp) : interpolate(rvT, [0.1, 1.4], [z0 * 0.82, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
-    const VW = 920;
-    const VH = 690;
-    const s = VW / 640;
-    const cx = interpolate(z, [1, z0], [320, fx], clamp);
-    const cy = interpolate(z, [1, z0], [240, fy], clamp);
-    body = (
-      <div style={{position: 'absolute', left: 140, right: 140, top: 250, display: 'flex', alignItems: 'center', gap: 80}}>
-        <div style={{transform: `scale(${enter(0)})`, background: C.white, padding: 14, borderRadius: 22, boxShadow: '0 18px 40px rgba(0,0,0,0.45)'}}>
-          <div style={{width: VW, height: VH, overflow: 'hidden', borderRadius: 10, position: 'relative', background: '#222'}}>
-            <Img src={flagSrc(q.flags[0])} style={{position: 'absolute', width: 640 * s, height: 480 * s, left: 0, top: 0, transformOrigin: '0 0', transform: `translate(${VW / 2 - cx * s * z}px, ${VH / 2 - cy * s * z}px) scale(${z})`}} />
-          </div>
-        </div>
-        <div style={{display: 'flex', flexDirection: 'column', gap: 22, flex: 1}}>
-          {(q.options ?? []).map((o, i) => (
-            <OptionRow key={i} l={LETTERS[i]} text={o} st={state(i) === 'wrong' ? 'dim' : state(i)} rv={rv} e={enter(i + 1)} />
-          ))}
-        </div>
-      </div>
-    );
-  }
-  return (
-    <AbsoluteFill style={{transform: `translateX(${-exit * 160 + pan}px) scale(${push * drift})`, opacity: 1 - exit, transformOrigin: '50% 55%'}}>
-      {q.tag ? (
-        <div style={{position: 'absolute', left: 0, right: 0, top: 116, display: 'flex', justifyContent: 'center', opacity: promptIn}}>
-          <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 22, letterSpacing: 4, color: q.tag.startsWith('FINAL') ? C.white : C.ink, background: q.tag.startsWith('FINAL') ? C.red : C.gold, padding: '5px 16px', borderRadius: 14}}>{q.tag}</div>
-        </div>
-      ) : null}
-      <div style={{position: 'absolute', left: 0, right: 0, top: q.tag ? 156 : 128, textAlign: 'center', fontFamily: HEAD, fontSize: 66, letterSpacing: 0.5, opacity: promptIn, transform: `translateY(${(1 - promptIn) * 20}px)`, textShadow: '0 6px 24px rgba(0,0,0,0.5)'}}>
-        <Rich text={q.prompt} />
-      </div>
-      {body}
-      <Timer t={t} q={q} />
-      {q.fact ? <FactChip text={q.fact} p={factP} /> : null}
-    </AbsoluteFill>
-  );
-};
-
-/** Level geschafft: Zuschauer zählen selbst (keine vorgetäuschte persönliche Punktzahl) */
-const Checkpoint: React.FC<{s: S; t: number; fps: number}> = ({s, t, fps}) => {
-  const e = (k: number) => spring({frame: Math.round((t - s.start - 0.12 * k) * fps), fps, config: {damping: 15, stiffness: 150}});
-  const out = interpolate(t, [s.end - 0.3, s.end], [0, 1], clamp);
-  const col = LEVEL_COL[s.level ?? ''] ?? C.gold;
-  return (
-    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', opacity: 1 - out, transform: `scale(${interpolate(t, [s.start, s.end], [1, 1.06])})`}}>
-      <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 34, letterSpacing: 6, color: col, transform: `scale(${e(0)})`}}>{s.level} COMPLETE</div>
-      <div style={{fontFamily: HEAD, fontSize: 104, color: C.white, margin: '10px 0 40px', transform: `scale(${e(1)})`}}>
-        WHAT'S YOUR <span style={{color: C.gold}}>SCORE?</span>
-      </div>
-      <div style={{display: 'flex', gap: 22}}>
-        {(s.tiers ?? []).map(([range, name], i) => (
-          <div key={i} style={{transform: `translateY(${(1 - e(i + 2)) * 60}px)`, opacity: e(i + 2), background: i === (s.tiers ?? []).length - 1 ? C.gold : 'rgba(255,255,255,0.1)', border: '2px solid rgba(255,255,255,0.18)', borderRadius: 24, padding: '24px 40px', minWidth: 270, textAlign: 'center'}}>
-            <div style={{fontFamily: HEAD, fontSize: 64, color: i === (s.tiers ?? []).length - 1 ? C.ink : C.white}}>{range}</div>
-            <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 26, letterSpacing: 3, color: i === (s.tiers ?? []).length - 1 ? C.ink : C.mute, marginTop: 6}}>{name}</div>
-          </div>
-        ))}
+      <div style={{position: 'absolute', left: 0, right: 0, top: 890, textAlign: 'center', fontFamily: FONT_TEXT, fontWeight: 900, fontSize: 34, letterSpacing: 4, color: COL.cream, opacity: e(6)}}>
+        {done} OF 50 ROUNDS PLAYED
       </div>
     </AbsoluteFill>
   );
 };
 
-const LevelCard: React.FC<{s: S; t: number}> = ({s, t}) => {
-  const col = LEVEL_COL[s.level ?? ''] ?? C.gold;
-  const inP = interpolate(t, [s.start, s.start + 0.4], [0, 1], {...clamp, easing: ease});
-  const outP = interpolate(t, [s.end - 0.35, s.end], [0, 1], {...clamp, easing: Easing.in(Easing.cubic)});
-  const p = inP * (1 - outP);
-  const textIn = interpolate(t, [s.start + 0.2, s.start + 0.6], [0, 1], {...clamp, easing: ease});
+const EndCard: React.FC<{s: S; t: number; fps: number}> = ({s, t, fps}) => {
+  const e = (k: number) => ramp(t, s.start + (3 * k) / fps, 8, fps);
+  const tiers = s.tiers ?? [];
+  const leftW = 1920 * (1 - L.endReserve);
   return (
-    <AbsoluteFill style={{pointerEvents: 'none'}}>
-      <div style={{position: 'absolute', left: -300, top: -100, width: 1500, height: 1300, background: col, transform: `translateX(${(p - 1) * 1700}px) skewX(-14deg)`}} />
-      <div style={{position: 'absolute', right: -300, top: -100, width: 1500, height: 1300, background: C.bg0, transform: `translateX(${(1 - p) * 1700}px) skewX(-14deg)`}} />
-      <div style={{position: 'absolute', left: -300, top: 760, width: 2600, height: 10, background: C.gold, transform: `translateX(${(p - 1) * 2600}px) skewX(-14deg)`}} />
-      <div style={{position: 'absolute', left: 0, right: 0, top: 340, textAlign: 'center', opacity: textIn * (1 - outP), transform: `scale(${(0.9 + 0.1 * textIn) * interpolate(t, [s.start, s.end], [1, 1.07])})`}}>
-        <div style={{fontFamily: HEAD, fontSize: 190, color: C.white, lineHeight: 1, textShadow: '0 10px 40px rgba(0,0,0,0.35)'}}>{s.level}</div>
-        <div style={{display: 'inline-block', marginTop: 28, fontFamily: INTER, fontWeight: 900, fontSize: 48, letterSpacing: 8, color: C.ink, background: C.white, padding: '10px 36px', borderRadius: 40}}>{s.levelName}</div>
-      </div>
-    </AbsoluteFill>
-  );
-};
-
-const EndCard: React.FC<{s: S; t: number; brand: string; fps: number}> = ({s, t, brand, fps}) => {
-  const e = (k: number) => spring({frame: Math.round((t - s.start - 0.12 * k) * fps), fps, config: {damping: 14}});
-  const z = interpolate(t, [s.start, s.end], [1, 1.04]);
-  if (s.tiers) {
-    // Finale Auswertung links, rechts Platz für die YouTube-Endkarten (Video + Abo)
-    return (
-      <AbsoluteFill style={{opacity: Math.min(1, (t - s.start) / 0.3)}}>
-        <div style={{position: 'absolute', left: 110, top: 150, width: 760, transform: `scale(${z})`, transformOrigin: '0 0'}}>
-          <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 30, letterSpacing: 6, color: C.gold}}>ALL 50 ROUNDS DONE</div>
-          <div style={{fontFamily: HEAD, fontSize: 92, color: C.white, lineHeight: 1.02, margin: '14px 0 36px', transform: `scale(${e(0)})`, transformOrigin: '0 50%'}}>
-            WHAT'S YOUR <span style={{color: C.gold}}>FINAL SCORE?</span>
-          </div>
-          <div style={{display: 'flex', flexDirection: 'column', gap: 14}}>
-            {s.tiers.map(([range, name], i) => (
-              <div key={i} style={{display: 'flex', alignItems: 'center', gap: 22, opacity: e(i + 1), transform: `translateX(${(1 - e(i + 1)) * -60}px)`}}>
-                <div style={{width: 190, fontFamily: HEAD, fontSize: 44, color: i === s.tiers!.length - 1 ? C.ink : C.white, background: i === s.tiers!.length - 1 ? C.gold : 'rgba(255,255,255,0.1)', borderRadius: 16, padding: '8px 0', textAlign: 'center'}}>{range}</div>
-                <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 34, letterSpacing: 4, color: i === s.tiers!.length - 1 ? C.gold : C.mute}}>{name}</div>
+    <AbsoluteFill>
+      <Logo />
+      <div style={{position: 'absolute', left: 110, top: 230, width: leftW - 170}}>
+        <div style={{fontFamily: FONT_TEXT, fontWeight: 900, fontSize: 30, letterSpacing: 6, color: COL.gold, opacity: e(0)}}>ALL 50 ROUNDS DONE</div>
+        <div style={{fontFamily: FONT_HEAD, fontSize: 96, color: COL.cream, lineHeight: 1.0, margin: '12px 0 34px', opacity: e(0)}}>
+          WHAT'S YOUR <span style={{color: COL.gold}}>FINAL SCORE?</span>
+        </div>
+        <div style={{display: 'flex', flexDirection: 'column', gap: 14}}>
+          {tiers.map(([range, name], i) => {
+            const top = i === tiers.length - 1;
+            return (
+              <div key={i} style={{display: 'flex', alignItems: 'center', gap: 24, opacity: e(i + 1), transform: `translateX(${(1 - e(i + 1)) * -50}px)`}}>
+                <div style={{width: 210, fontFamily: FONT_HEAD, fontSize: 46, textAlign: 'center', padding: '6px 0', borderRadius: 12, color: top ? COL.black : COL.cream, background: top ? COL.gold : COL.dark, border: `4px solid ${top ? COL.gold : COL.cream}`}}>{range}</div>
+                <div style={{fontFamily: FONT_TEXT, fontWeight: 900, fontSize: 40, letterSpacing: 4, color: top ? COL.gold : COL.cream}}>{name}</div>
               </div>
-            ))}
-          </div>
-          <div style={{marginTop: 40, fontFamily: INTER, fontWeight: 800, fontSize: 30, color: C.white, opacity: e(6)}}>Comment your score 👇</div>
+            );
+          })}
         </div>
-        <div style={{position: 'absolute', right: 110, top: 300, width: 780, textAlign: 'center', opacity: e(5)}}>
-          <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 32, letterSpacing: 6, color: C.mute}}>NEXT CHALLENGE</div>
-        </div>
-        <div style={{position: 'absolute', bottom: 50, left: 110, fontFamily: HEAD, fontSize: 26, color: C.mute}}>{brand}</div>
-      </AbsoluteFill>
-    );
-  }
-  return (
-    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', opacity: Math.min(1, (t - s.start) / 0.3), transform: `scale(${interpolate(t, [s.start, s.end], [1, 1.08])})`}}>
-      <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 36, letterSpacing: 6, color: C.mute}}>{s.levelName ?? 'NEXT UP'}</div>
-      <div style={{fontFamily: HEAD, fontSize: 112, color: C.white, transform: `scale(${e(0)})`, margin: '18px 0 30px', textAlign: 'center', lineHeight: 1.05}}>
-        <Rich text={s.level ?? 'COULD YOU **PASS?**'} />
+        <div style={{display: 'inline-block', marginTop: 40, fontFamily: FONT_HEAD, fontSize: 44, color: COL.black, background: COL.gold, padding: '10px 30px', borderRadius: 12, opacity: e(6)}}>COMMENT YOUR SCORE</div>
       </div>
-      <div style={{position: 'absolute', bottom: 60, fontFamily: HEAD, fontSize: 28, color: C.mute}}>{brand}</div>
+      <div style={{position: 'absolute', left: leftW, top: 140, bottom: 140, width: 4, background: COL.green2, opacity: 0.6 * e(5)}} />
     </AbsoluteFill>
   );
 };
@@ -392,7 +466,6 @@ export const GameShowV3: React.FC<GameShowStory> = (story) => {
   const nextQ = segs.slice(si).find((s) => s.kind === 'question') as Q | undefined;
   const hudQ = seg.kind === 'question' ? seg : seg.kind === 'checkpoint' ? prevQ ?? qs[0] : nextQ ?? prevQ ?? qs[0];
   const done = qs.filter((q) => t >= q.reveal).length;
-  const accent = LEVEL_COL[hudQ.level] ?? C.gold;
   const finalStart = (segs.find((s) => s.kind === 'level' && (s.level === 'FINAL' || s.level === 'LEVEL 5')) ?? {start: 1e9}).start;
   const dur = story.durationInSeconds;
   const f = (x: number) => Math.round(x * fps);
@@ -416,13 +489,13 @@ export const GameShowV3: React.FC<GameShowStory> = (story) => {
   void finalStart;
 
   return (
-    <AbsoluteFill style={{background: C.bg0, overflow: 'hidden'}}>
-      <Backdrop t={t} accent={accent} />
-      {seg.kind !== 'end' && seg.kind !== 'checkpoint' ? <Hud brand={story.brand} level={hudQ.level} levelName={hudQ.levelName} index={hudQ.index} total={story.totalQuestions} done={done} /> : null}
-      {seg.kind === 'question' ? <QuestionView q={seg} t={t} fps={fps} /> : null}
-      {seg.kind === 'checkpoint' ? <Checkpoint s={seg} t={t} fps={fps} /> : null}
-      {seg.kind === 'level' ? <LevelCard s={seg} t={t} /> : null}
-      {seg.kind === 'end' ? <EndCard s={seg} t={t} brand={story.brand} fps={fps} /> : null}
+    <AbsoluteFill style={{background: COL.bg, overflow: 'hidden'}}>
+      <Backdrop t={t} />
+      {seg.kind === 'question' ? <Hud level={hudQ.level} levelName={hudQ.levelName} index={hudQ.index} total={story.totalQuestions} inP={1} /> : null}
+      {seg.kind === 'question' ? <QuestionView q={seg} t={t} fps={fps} total={story.totalQuestions} /> : null}
+      {seg.kind === 'checkpoint' ? <Checkpoint s={seg} t={t} fps={fps} done={done} /> : null}
+      {seg.kind === 'level' ? <LevelCard s={seg} t={t} fps={fps} /> : null}
+      {seg.kind === 'end' ? <EndCard s={seg} t={t} fps={fps} /> : null}
 
       {music.map((m, k) => (
         <Sequence key={k} from={f(Math.max(0, m.from - 0.2))} durationInFrames={f(Math.min(dur, m.to + 0.7) - Math.max(0, m.from - 0.2))}>

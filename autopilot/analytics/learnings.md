@@ -1231,3 +1231,8 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Lokal geprüft: Standbilder 0:04/0:07/3:46/4:32/9:25 korrekt im Querformat, alle 110 Audiodateien vorhanden.
 - Überschneidung: MS #11 (11.12.) nutzt 5 Fakes, die auch im Long vorkommen (ph/tr/cl/az/na-detail) – bewusst gelassen (andere Zuschauer, Short verlinkt das Long).
 - Erfolg V3 (Plan 03.12.): ≥ 300 Views und ≥ 25 Std. nach 14 T; Vergleich Flag Blitz #2 (60 Views n. 1,3 T). Nächste V3-Longs erst nach 3-Tage-Zahlen (10.12.), max. 3/Woche.
+
+## 2026-12-06 19:45 – Long V3 neues Layout (Besitzer: „Layout wirkt sehr AI“, ChatGPT-Referenz + Spezifikation)
+- GameShowV3 auf Broadcast-Paket umgebaut: Grün #063B2B/#00251B/#10513D, Gold #FFC400, Creme #F5F0E4, Schriften Archivo Black + Inter lokal (public/fonts/longv3, OFL), Weltkarte aus Punkten (SVG, aus truesize.json), feste Pixel-Positionen in src/longv3/design.ts. Keine Federn/Kamerafahrten mehr, Animationen per Frames (8/10/8/3/6/8/6/12).
+- Nicht übernommen aus der Spezifikation: 7-s-Countdown und feste 600 s – Zeiten kommen weiter aus der Sprecherspur (Denkzeit 3 s; 7 s würden ≈ 4 Min. Leerlauf ergeben). 8-s-Intro entfällt (Q1 als Kaltstart = bessere Haltequote).
+- Long 7.12. 14:00 → queue/backlog/ bis der Besitzer die Vorschau freigibt (sonst rendert der Morgenlauf ohne Freigabe).
