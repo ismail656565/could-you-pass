@@ -151,7 +151,8 @@ def ensure_queue():
     missing = {
         "short": max(0, 3 - done_today["short"] - len(queued["short"])),
         # lange Videos nur Di/Do/Sa (siehe LONG_DAYS in autopilot.py)
-        "long": max(0, (1 if today.weekday() in (1, 3, 5) else 0) - done_today["long"] - len(queued["long"])),
+        # 06.12. Besitzer: Longs pausiert bis zur Freigabe von Long V3 – nie ein Ersatz-Long (generisches 50-Fragen-Quiz)
+        "long": 0,
     }
     if not any(missing.values()):
         print(
