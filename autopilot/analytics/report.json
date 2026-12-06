@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06T16:24",
+ "fetched": "2026-12-06T19:06",
  "channel": "COULD YOU PASS?",
  "subscribers": "304",
  "audience": {
@@ -138,10 +138,10 @@
    "id": "_8Au-PDBN10",
    "title": "Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts",
    "published": "2026-12-06T14:00:07Z",
-   "retention": [],
+   "retentionError": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2020-01-01&endDate=2026-12-06&metrics=audienceWatchRatio%2CrelativeRetentionPerformanc",
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "898",
+   "publicViews": "1529",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +165,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "1214",
+   "publicViews": "1221",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -213,7 +213,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 35,
-   "publicViews": "1719",
+   "publicViews": "2109",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -237,7 +237,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 38,
-   "publicViews": "1665",
+   "publicViews": "1821",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -261,7 +261,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 327,
-   "publicViews": "78",
+   "publicViews": "85",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -285,7 +285,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "6348",
+   "publicViews": "6735",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -306,10 +306,10 @@
    "id": "ODM1z5KXqKk",
    "title": "Flashlight Flag Quiz #1: Who's Hiding in the Dark? 🔦 #shorts",
    "published": "2026-12-04T17:00:15Z",
-   "retention": [],
+   "retentionError": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2020-01-01&endDate=2026-12-06&metrics=audienceWatchRatio%2CrelativeRetentionPerformanc",
    "trafficSources": {},
    "durationSec": 49,
-   "publicViews": "2323",
+   "publicViews": "2341",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -333,7 +333,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "8352",
+   "publicViews": "8376",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -357,7 +357,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 28,
-   "publicViews": "5717",
+   "publicViews": "5734",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -393,7 +393,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 29,
-   "publicViews": "1427",
+   "publicViews": "1438",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -432,7 +432,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 29,
-   "publicViews": "8155",
+   "publicViews": "8142",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -468,7 +468,7 @@
     "YT_OTHER_PAGE": 1
    },
    "durationSec": 644,
-   "publicViews": "100",
+   "publicViews": "103",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -506,7 +506,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 30,
-   "publicViews": "8338",
+   "publicViews": "8339",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -545,7 +545,7 @@
     "SOUND_PAGE": 1
    },
    "durationSec": 29,
-   "publicViews": "2156",
+   "publicViews": "2158",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -575,7 +575,7 @@
    "comments": 1,
    "subscribersGained": 1,
    "durationSec": 28,
-   "publicViews": "2877",
+   "publicViews": "2890",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -605,7 +605,7 @@
    "comments": 3,
    "subscribersGained": 6,
    "durationSec": 29,
-   "publicViews": "3566",
+   "publicViews": "3571",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -635,7 +635,7 @@
    "comments": 6,
    "subscribersGained": 2,
    "durationSec": 28,
-   "publicViews": "2215",
+   "publicViews": "2212",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -785,7 +785,7 @@
    "comments": 5,
    "subscribersGained": 8,
    "durationSec": 29,
-   "publicViews": "2647",
+   "publicViews": "2644",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -875,7 +875,7 @@
    "comments": 2,
    "subscribersGained": 7,
    "durationSec": 29,
-   "publicViews": "2508",
+   "publicViews": "2507",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -995,7 +995,7 @@
    "comments": 8,
    "subscribersGained": 35,
    "durationSec": 28,
-   "publicViews": "8792",
+   "publicViews": "8796",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1025,7 +1025,7 @@
    "comments": 7,
    "subscribersGained": 15,
    "durationSec": 30,
-   "publicViews": "5376",
+   "publicViews": "5377",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1084,7 +1084,7 @@
    "comments": 4,
    "subscribersGained": 6,
    "durationSec": 29,
-   "publicViews": "2589",
+   "publicViews": "2588",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1114,7 +1114,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 646,
-   "publicViews": "143",
+   "publicViews": "144",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1174,7 +1174,7 @@
    "comments": 5,
    "subscribersGained": 9,
    "durationSec": 29,
-   "publicViews": "2482",
+   "publicViews": "2481",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1204,7 +1204,7 @@
    "comments": 4,
    "subscribersGained": 14,
    "durationSec": 28,
-   "publicViews": "8451",
+   "publicViews": "8456",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1234,7 +1234,7 @@
    "comments": 8,
    "subscribersGained": 59,
    "durationSec": 30,
-   "publicViews": "14203",
+   "publicViews": "14211",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1294,7 +1294,7 @@
    "comments": 6,
    "subscribersGained": 6,
    "durationSec": 29,
-   "publicViews": "4117",
+   "publicViews": "4116",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1444,7 +1444,7 @@
    "comments": 2,
    "subscribersGained": 0,
    "durationSec": 36,
-   "publicViews": "1031",
+   "publicViews": "1030",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1564,7 +1564,7 @@
    "comments": 6,
    "subscribersGained": 13,
    "durationSec": 34,
-   "publicViews": "2808",
+   "publicViews": "2807",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1594,7 +1594,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 36,
-   "publicViews": "1217",
+   "publicViews": "1216",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
