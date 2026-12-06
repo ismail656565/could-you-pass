@@ -3,14 +3,32 @@
  "name": "PlotMelt",
  "checked": "2026-12-06",
  "subs": 11,
- "views": 10918,
+ "views": 11025,
  "videos": [
+  {
+   "id": "-rQD-GvjnC4",
+   "title": "When the Tutorial Guy Won't Let You Leave #shorts",
+   "published": "2026-12-06T19:30:03Z",
+   "seconds": 13,
+   "views": 1154,
+   "likes": 7,
+   "comments": 0
+  },
+  {
+   "id": "oLwa0A5iq0A",
+   "title": "He Rented the Cheapest Apartment in Town. Now He Knows Why. #shorts",
+   "published": "2026-12-06T14:30:36Z",
+   "seconds": 20,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "__dp24laL8A",
    "title": "Grandpa's Clock Stops at 3:17 Every Night. So I Opened It. #shorts",
    "published": "2026-12-05T19:30:16Z",
    "seconds": 24,
-   "views": 993,
+   "views": 992,
    "likes": 14,
    "comments": 0
   },
@@ -19,26 +37,8 @@
    "title": "I Hear Footsteps in My Attic Every Night. So I Climbed Up. #shorts",
    "published": "2026-12-05T14:30:39Z",
    "seconds": 22,
-   "views": 220,
+   "views": 281,
    "likes": 5,
-   "comments": 0
-  },
-  {
-   "id": "-rQD-GvjnC4",
-   "title": "When the Tutorial Guy Won't Let You Leave #shorts",
-   "published": "2026-12-05T12:46:19Z",
-   "seconds": 13,
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "oLwa0A5iq0A",
-   "title": "He Rented the Cheapest Apartment in Town. Now He Knows Why. #shorts",
-   "published": "2026-12-05T12:44:36Z",
-   "seconds": 20,
-   "views": 0,
-   "likes": 0,
    "comments": 0
   },
   {
@@ -46,9 +46,15 @@
    "title": "In My Town, Every Shadow Has a Color. Mine Just Turned Grey.",
    "published": "2026-12-04T19:30:13Z",
    "seconds": 29,
-   "views": 1208,
+   "views": 1218,
    "likes": 39,
-   "comments": 0
+   "comments": 0,
+   "a_views": 1208,
+   "engaged": 616,
+   "avgPct": 78.4,
+   "avgSec": 22,
+   "subs": 4,
+   "stayed": 51.0
   },
   {
    "id": "-jvtiu7QHf4",
@@ -57,7 +63,13 @@
    "seconds": 20,
    "views": 7,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "a_views": 6,
+   "engaged": 4,
+   "avgPct": 66.1,
+   "avgSec": 13,
+   "subs": 0,
+   "stayed": 66.7
   },
   {
    "id": "Pg1VUFI5ZUY",
@@ -67,7 +79,7 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
-   "a_views": 0,
+   "a_views": 5,
    "engaged": 0,
    "avgPct": 0,
    "avgSec": 0,
@@ -82,12 +94,12 @@
    "views": 8,
    "likes": 0,
    "comments": 0,
-   "a_views": 1,
-   "engaged": 0,
-   "avgPct": 0,
-   "avgSec": 0,
+   "a_views": 4,
+   "engaged": 2,
+   "avgPct": 49.4,
+   "avgSec": 11,
    "subs": 0,
-   "stayed": 0.0
+   "stayed": 50.0
   },
   {
    "id": "_Vgh8qB2NvA",
@@ -97,10 +109,10 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "a_views": 3,
-   "engaged": 3,
-   "avgPct": 34.5,
-   "avgSec": 7,
+   "a_views": 4,
+   "engaged": 4,
+   "avgPct": 27.6,
+   "avgSec": 6,
    "subs": 0,
    "stayed": 100.0
   },
@@ -109,15 +121,15 @@
    "title": "He Hired the Cheapest Plumber in Town. Big Mistake. #shorts",
    "published": "2026-12-02T14:30:34Z",
    "seconds": 21,
-   "views": 439,
+   "views": 440,
    "likes": 4,
    "comments": 0,
-   "a_views": 430,
-   "engaged": 187,
-   "avgPct": 133.8,
-   "avgSec": 28,
+   "a_views": 441,
+   "engaged": 190,
+   "avgPct": 131.9,
+   "avgSec": 27,
    "subs": 0,
-   "stayed": 43.5
+   "stayed": 43.1
   },
   {
    "id": "Vp7tXkiKy2o",
@@ -232,12 +244,12 @@
    "views": 1241,
    "likes": 16,
    "comments": 1,
-   "a_views": 1239,
-   "engaged": 502,
-   "avgPct": 82.8,
-   "avgSec": 19,
+   "a_views": 1241,
+   "engaged": 504,
+   "avgPct": 82.5,
+   "avgSec": 18,
    "subs": 2,
-   "stayed": 40.5
+   "stayed": 40.6
   },
   {
    "id": "lqZh-0CHU9Q",
