@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-06 17:01
+# Zuschauer-Kommentare – Stand 2026-12-06 17:49
 
-Letzte 21 Tage, ohne unsere eigenen. 145 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 145 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -56,9 +56,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (72)
 
-- 2026-12-06 · Real or Fake Flag? #9 Can You Spot the Real New Ze · @Goose4758Leo **[OFFEN]** · id `Ugy-X4H8krfHPSJGNrF4AaABAg`  
+- 2026-12-06 · Real or Fake Flag? #9 Can You Spot the Real New Ze · @Goose4758Leo · id `Ugy-X4H8krfHPSJGNrF4AaABAg`  
   „3/4“
-- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @JoaquinMatunan **[OFFEN]** · id `UgxLmB0STY7RB2NZ0YZ4AaABAg`  
+- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @JoaquinMatunan · id `UgxLmB0STY7RB2NZ0YZ4AaABAg`  
   „5/5“
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @Goose4758Leo · id `Ugx7iq8FE7hJIY8hBq94AaABAg`  
   „5/5“
