@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06T14:27",
+ "fetched": "2026-12-06T18:17",
  "channel": "WILDLY TRUE",
  "subscribers": "55",
  "audience": {
@@ -135,13 +135,37 @@
  },
  "videos": [
   {
+   "id": "XKI50NCoSwE",
+   "title": "5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts",
+   "published": "2026-12-06T17:00:36Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 40,
+   "publicViews": "171",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "05_Y_Gvgj98",
    "title": "Mario Has a Mustache Because of a Pixel Problem 🍄 #shorts",
    "published": "2026-12-05T17:00:39Z",
    "retention": [],
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "1029",
+   "publicViews": "1039",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +189,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "1089",
+   "publicViews": "1112",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -703,7 +727,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 38,
-   "publicViews": "1333",
+   "publicViews": "1343",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1780,7 +1804,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 26,
-   "publicViews": "1297",
+   "publicViews": "1295",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3958,508 +3982,6 @@
    "likes": 3,
    "comments": 1,
    "subscribersGained": 0,
-   "retention": [
-    [
-     0.01,
-     1.204,
-     0.455
-    ],
-    [
-     0.02,
-     1.167,
-     0.417
-    ],
-    [
-     0.03,
-     1.093,
-     0.378
-    ],
-    [
-     0.04,
-     1.074,
-     0.34
-    ],
-    [
-     0.05,
-     1.074,
-     0.306
-    ],
-    [
-     0.06,
-     1.074,
-     0.276
-    ],
-    [
-     0.07,
-     1.037,
-     0.25
-    ],
-    [
-     0.08,
-     1.037,
-     0.229
-    ],
-    [
-     0.09,
-     1.037,
-     0.212
-    ],
-    [
-     0.1,
-     1.037,
-     0.198
-    ],
-    [
-     0.11,
-     1.037,
-     0.187
-    ],
-    [
-     0.12,
-     1.037,
-     0.179
-    ],
-    [
-     0.13,
-     1.037,
-     0.173
-    ],
-    [
-     0.14,
-     1.018,
-     0.169
-    ],
-    [
-     0.15,
-     0.926,
-     0.166
-    ],
-    [
-     0.16,
-     0.87,
-     0.165
-    ],
-    [
-     0.17,
-     0.87,
-     0.165
-    ],
-    [
-     0.18,
-     0.815,
-     0.166
-    ],
-    [
-     0.19,
-     0.815,
-     0.167
-    ],
-    [
-     0.2,
-     0.759,
-     0.168
-    ],
-    [
-     0.21,
-     0.704,
-     0.17
-    ],
-    [
-     0.22,
-     0.648,
-     0.172
-    ],
-    [
-     0.23,
-     0.611,
-     0.175
-    ],
-    [
-     0.24,
-     0.574,
-     0.177
-    ],
-    [
-     0.25,
-     0.574,
-     0.18
-    ],
-    [
-     0.26,
-     0.574,
-     0.182
-    ],
-    [
-     0.27,
-     0.574,
-     0.185
-    ],
-    [
-     0.28,
-     0.556,
-     0.188
-    ],
-    [
-     0.29,
-     0.537,
-     0.19
-    ],
-    [
-     0.3,
-     0.518,
-     0.193
-    ],
-    [
-     0.31,
-     0.5,
-     0.196
-    ],
-    [
-     0.32,
-     0.5,
-     0.198
-    ],
-    [
-     0.33,
-     0.5,
-     0.2
-    ],
-    [
-     0.34,
-     0.5,
-     0.202
-    ],
-    [
-     0.35,
-     0.5,
-     0.204
-    ],
-    [
-     0.36,
-     0.5,
-     0.205
-    ],
-    [
-     0.37,
-     0.463,
-     0.206
-    ],
-    [
-     0.38,
-     0.463,
-     0.206
-    ],
-    [
-     0.39,
-     0.463,
-     0.206
-    ],
-    [
-     0.4,
-     0.463,
-     0.206
-    ],
-    [
-     0.41,
-     0.463,
-     0.205
-    ],
-    [
-     0.42,
-     0.463,
-     0.204
-    ],
-    [
-     0.43,
-     0.444,
-     0.202
-    ],
-    [
-     0.44,
-     0.444,
-     0.2
-    ],
-    [
-     0.45,
-     0.426,
-     0.198
-    ],
-    [
-     0.46,
-     0.426,
-     0.197
-    ],
-    [
-     0.47,
-     0.426,
-     0.195
-    ],
-    [
-     0.48,
-     0.426,
-     0.194
-    ],
-    [
-     0.49,
-     0.426,
-     0.194
-    ],
-    [
-     0.5,
-     0.426,
-     0.195
-    ],
-    [
-     0.51,
-     0.426,
-     0.196
-    ],
-    [
-     0.52,
-     0.426,
-     0.198
-    ],
-    [
-     0.53,
-     0.426,
-     0.202
-    ],
-    [
-     0.54,
-     0.426,
-     0.206
-    ],
-    [
-     0.55,
-     0.426,
-     0.212
-    ],
-    [
-     0.56,
-     0.426,
-     0.218
-    ],
-    [
-     0.57,
-     0.426,
-     0.225
-    ],
-    [
-     0.58,
-     0.426,
-     0.234
-    ],
-    [
-     0.59,
-     0.426,
-     0.243
-    ],
-    [
-     0.6,
-     0.426,
-     0.253
-    ],
-    [
-     0.61,
-     0.426,
-     0.264
-    ],
-    [
-     0.62,
-     0.426,
-     0.276
-    ],
-    [
-     0.63,
-     0.407,
-     0.288
-    ],
-    [
-     0.64,
-     0.407,
-     0.301
-    ],
-    [
-     0.65,
-     0.407,
-     0.314
-    ],
-    [
-     0.66,
-     0.407,
-     0.327
-    ],
-    [
-     0.67,
-     0.389,
-     0.34
-    ],
-    [
-     0.68,
-     0.389,
-     0.353
-    ],
-    [
-     0.69,
-     0.352,
-     0.366
-    ],
-    [
-     0.7,
-     0.352,
-     0.377
-    ],
-    [
-     0.71,
-     0.352,
-     0.388
-    ],
-    [
-     0.72,
-     0.352,
-     0.398
-    ],
-    [
-     0.73,
-     0.352,
-     0.407
-    ],
-    [
-     0.74,
-     0.352,
-     0.415
-    ],
-    [
-     0.75,
-     0.352,
-     0.422
-    ],
-    [
-     0.76,
-     0.352,
-     0.428
-    ],
-    [
-     0.77,
-     0.352,
-     0.434
-    ],
-    [
-     0.78,
-     0.333,
-     0.439
-    ],
-    [
-     0.79,
-     0.333,
-     0.442
-    ],
-    [
-     0.8,
-     0.296,
-     0.445
-    ],
-    [
-     0.81,
-     0.296,
-     0.448
-    ],
-    [
-     0.82,
-     0.296,
-     0.45
-    ],
-    [
-     0.83,
-     0.296,
-     0.452
-    ],
-    [
-     0.84,
-     0.259,
-     0.454
-    ],
-    [
-     0.85,
-     0.259,
-     0.456
-    ],
-    [
-     0.86,
-     0.259,
-     0.459
-    ],
-    [
-     0.87,
-     0.259,
-     0.461
-    ],
-    [
-     0.88,
-     0.259,
-     0.464
-    ],
-    [
-     0.89,
-     0.259,
-     0.467
-    ],
-    [
-     0.9,
-     0.241,
-     0.469
-    ],
-    [
-     0.91,
-     0.241,
-     0.472
-    ],
-    [
-     0.92,
-     0.241,
-     0.474
-    ],
-    [
-     0.93,
-     0.241,
-     0.475
-    ],
-    [
-     0.94,
-     0.241,
-     0.476
-    ],
-    [
-     0.95,
-     0.241,
-     0.477
-    ],
-    [
-     0.96,
-     0.241,
-     0.476
-    ],
-    [
-     0.97,
-     0.241,
-     0.475
-    ],
-    [
-     0.98,
-     0.241,
-     0.474
-    ],
-    [
-     0.99,
-     0.241,
-     0.472
-    ],
-    [
-     1,
-     0.241,
-     0.47
-    ]
-   ],
    "trafficSources": {
     "SHORTS": 170,
     "YT_SEARCH": 4,
@@ -4642,12 +4164,6 @@
    "likes": 2,
    "comments": 0,
    "subscribersGained": 0,
-   "trafficSources": {
-    "SHORTS": 233,
-    "YT_SEARCH": 13,
-    "YT_OTHER_PAGE": 3,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 25,
    "publicViews": "249",
    "status": {
@@ -7162,36 +6678,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.336
-  },
-  {
-   "id": "yNoM0dA6h5E",
-   "title": "One Drill Hole Made an ENTIRE LAKE Start Disappearing #shorts",
-   "published": "2026-09-14T11:32:32Z",
-   "views": 740,
-   "engagedViews": 259,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 97.52,
-   "likes": 8,
-   "comments": 0,
-   "subscribersGained": 0,
-   "durationSec": 24,
-   "publicViews": "740",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.35
   }
  ]
 }
