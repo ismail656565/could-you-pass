@@ -28,7 +28,7 @@ Competitors (05.12. scan): Dramatic_science e5Kuif7KFeM (3.5×, 375k, "reverse t
 
 ## Next 3 episodes
 1. 014-stare-spiral – EXPLOIT Stare Test #4: "Stare at the Spiral for 20 Seconds. Then Look at Your Hand 🌀 #shorts". Neon cyan/white spiral rotating inward from frame 0 (no punch), countdown 20→0, then black with "LOOK AT YOUR HAND". Fact (motion aftereffect / waterfall illusion, Addams 1834 – 2 sources) in the description. Why: pulse rings 509 = same mechanism. (written: 014-stare-spiral)
-2. 015-spin-fan – EXPLOIT Spin Test #5 (windmill 695 pattern + Dramatic_science e5Kuif7KFeM level framing): "Can You Make the Fan Spin Backwards? Spin Test #5 🧠 #shorts". Black ceiling-fan silhouette from below on white-grey, 4 blades, ambiguous rotation, card "LEVEL: HARD". Fact (ambiguous rotation / bistable perception) in the description.
+2. 015-spin-fan – EXPLOIT Spin Test #5 (windmill 695 pattern + Dramatic_science e5Kuif7KFeM level framing): "Can You Make the Fan Spin Backwards? Spin Test #5 🧠 #shorts". Black ceiling-fan silhouette from below on white-grey, 4 blades, ambiguous rotation, card "LEVEL: HARD". Fact (ambiguous rotation / bistable perception) in the description. (written: 015-spin-fan)
 3. 016-see-first-1 – EXPERIMENT: "What Did You See First? A Vase or Two Faces? #1 👀 #shorts". Own figure–ground drawing (white vase / black profiles, generic faces, no likeness), 10 s loop as in Rules. Fact: Rubin's vase, Edgar Rubin 1915 (verify).
 Then 017-stare-colour-swap (Stare #5: cyan/red split square → grey, complementary afterimage).
 
