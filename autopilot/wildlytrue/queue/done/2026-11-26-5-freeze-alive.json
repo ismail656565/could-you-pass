@@ -1,0 +1,875 @@
+{
+ "id": "5-freeze-alive",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts",
+  "description": "Five animals that freeze and survive:\n5. Arctic woolly bear caterpillars freeze every winter and can need up to about seven years to become a moth.\n4. Alaska's Upis beetle survives around minus 60 °C, helped by a sugar-based antifreeze (xylomannan, described in 2009).\n3. Wood frogs freeze with roughly two thirds of their body water turned to ice – heart and breathing stop – and thaw in spring.\n2. The Siberian salamander survives being frozen at about minus 35 °C.\n1. A roundworm (Panagrolaimus kolymaensis) frozen in Siberian permafrost for about 46,000 years was revived in the lab (PLOS Genetics, 2023).\n\n#animals #weirdanimals #biology #science #wildlytrue #shorts\n\nSources:\nhttps://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm\nhttps://www.audubon.org/news/frogs-freeze-survive-alaskan-winter\nhttps://www.gi.alaska.edu/alaska-science-forum/alaska-beetles-survive-unearthly-temperatures\nhttps://uaf.edu/news/archives/news-archives-2002-2010/a_news/20091215125432.php\nhttps://en.wikipedia.org/wiki/Gynaephora_groenlandica\nhttps://www.guinnessworldrecords.com/world-records/73803-most-cold-resistant-amphibian\nhttps://amphibiaweb.org/species/3913\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10374039/\nhttps://www.npr.org/2023/07/30/1190950660/nematode-worm-permafrost-discovery-frozen\n\nPhotos via Wikimedia Commons: Gynaephora groenlandica 5917592 – Oskar Liset Pryds Hansen (CC BY 4.0); Lithobates sylvaticus - Wood Frog 01 – Jasper Shide (CC0); Salamandrella keyserlingii on moss – Малафеева Елена (CC BY-SA 4.0); Permafrost-core hg – Hannes Grobe (CC BY 3.0)",
+  "tags": [
+   "animals that freeze",
+   "frozen animals come back to life",
+   "wood frog",
+   "siberian salamander",
+   "nematode 46000 years",
+   "upis beetle",
+   "woolly bear caterpillar",
+   "weird animals",
+   "animal facts",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Which one would you want to be? 🧊👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "FROZEN. THEN ALIVE.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm",
+   "https://www.gi.alaska.edu/alaska-science-forum/alaska-beetles-survive-unearthly-temperatures",
+   "https://en.wikipedia.org/wiki/Gynaephora_groenlandica",
+   "https://www.guinnessworldrecords.com/world-records/73803-most-cold-resistant-amphibian",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10374039/",
+   "https://www.npr.org/2023/07/30/1190950660/nematode-worm-permafrost-discovery-frozen"
+  ],
+  "beats": [
+   {
+    "text": "These five animals freeze solid and come back to life.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🧊",
+     "label": "Frozen. Then alive."
+    },
+    "start": 0.25,
+    "end": 3.71
+   },
+   {
+    "text": "Number five: the Arctic woolly bear caterpillar freezes every single winter.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Gynaephora groenlandica 5917592.jpg",
+     "label": "#5 Woolly bear",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐛",
+      "label": "#5 Woolly bear"
+     },
+     "src": "wt/wt-5-freeze-alive-0.jpg"
+    },
+    "start": 3.71,
+    "end": 8.23
+   },
+   {
+    "text": "It can take up to seven years to finally become a moth.",
+    "visual": {
+     "type": "number",
+     "value": 7,
+     "suffix": " years",
+     "emoji": "🦋",
+     "label": "Caterpillar to moth"
+    },
+    "start": 8.23,
+    "end": 11.5
+   },
+   {
+    "text": "Number four: an Alaskan beetle survives minus sixty degrees.",
+    "visual": {
+     "type": "number",
+     "value": -60,
+     "suffix": "°C",
+     "emoji": "🪲",
+     "label": "#4 Upis beetle"
+    },
+    "start": 11.5,
+    "end": 15.51
+   },
+   {
+    "text": "Number three: the wood frog. Its heart stops and two thirds of its water turns to ice.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Lithobates sylvaticus - Wood Frog 01.jpg",
+     "label": "#3 Wood frog",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐸",
+      "label": "#3 Wood frog"
+     },
+     "src": "wt/wt-5-freeze-alive-1.jpg"
+    },
+    "start": 15.51,
+    "end": 20.75
+   },
+   {
+    "text": "In spring, it thaws and hops away.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🧊",
+      "☀️",
+      "🐸"
+     ],
+     "label": "Spring thaw"
+    },
+    "start": 20.75,
+    "end": 23.03
+   },
+   {
+    "text": "Number two: the Siberian salamander survives being frozen at minus thirty-five.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Salamandrella keyserlingii on moss.jpg",
+     "label": "#2 Siberian salamander",
+     "focusY": 50,
+     "fallback": {
+      "type": "number",
+      "value": -35,
+      "suffix": "°C",
+      "emoji": "🦎",
+      "label": "#2 Siberian salamander"
+     },
+     "src": "wt/wt-5-freeze-alive-2.jpg"
+    },
+    "start": 23.03,
+    "end": 28.17
+   },
+   {
+    "text": "And number one: a tiny worm frozen in Siberian permafrost.",
+    "impact": true,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Permafrost-core hg.jpg",
+     "label": "#1 Permafrost worm",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🪱",
+      "label": "#1 Permafrost worm"
+     },
+     "src": "wt/wt-5-freeze-alive-3.jpg"
+    },
+    "start": 28.17,
+    "end": 32.21
+   },
+   {
+    "text": "Scientists woke it up after about forty-six thousand years.",
+    "visual": {
+     "type": "number",
+     "value": 46000,
+     "suffix": " years",
+     "emoji": "🧊",
+     "label": "Frozen, then revived"
+    },
+    "start": 32.21,
+    "end": 35.81
+   },
+   {
+    "text": "So yes, these five animals freeze solid and come back.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🧊",
+     "label": "Frozen. Then alive."
+    },
+    "start": 35.81,
+    "end": 39.73
+   }
+  ],
+  "look": "motion",
+  "audio": "audio/wt-5-freeze-alive.mp3",
+  "captions": [
+   {
+    "word": "These",
+    "start": 0.25,
+    "end": 0.58
+   },
+   {
+    "word": "five",
+    "start": 0.609,
+    "end": 0.891
+   },
+   {
+    "word": "animals",
+    "start": 0.916,
+    "end": 1.34
+   },
+   {
+    "word": "freeze",
+    "start": 1.377,
+    "end": 1.754
+   },
+   {
+    "word": "solid",
+    "start": 1.787,
+    "end": 2.117
+   },
+   {
+    "word": "and",
+    "start": 2.145,
+    "end": 2.381
+   },
+   {
+    "word": "come",
+    "start": 2.401,
+    "end": 2.684
+   },
+   {
+    "word": "back",
+    "start": 2.709,
+    "end": 2.991
+   },
+   {
+    "word": "to",
+    "start": 3.016,
+    "end": 3.205
+   },
+   {
+    "word": "life.",
+    "start": 3.221,
+    "end": 3.504
+   },
+   {
+    "word": "Number",
+    "start": 3.708,
+    "end": 4.08
+   },
+   {
+    "word": "five:",
+    "start": 4.112,
+    "end": 4.391
+   },
+   {
+    "word": "the",
+    "start": 4.416,
+    "end": 4.648
+   },
+   {
+    "word": "Arctic",
+    "start": 4.668,
+    "end": 5.04
+   },
+   {
+    "word": "woolly",
+    "start": 5.072,
+    "end": 5.444
+   },
+   {
+    "word": "bear",
+    "start": 5.477,
+    "end": 5.755
+   },
+   {
+    "word": "caterpillar",
+    "start": 5.78,
+    "end": 6.384
+   },
+   {
+    "word": "freezes",
+    "start": 6.436,
+    "end": 6.855
+   },
+   {
+    "word": "every",
+    "start": 6.891,
+    "end": 7.217
+   },
+   {
+    "word": "single",
+    "start": 7.245,
+    "end": 7.617
+   },
+   {
+    "word": "winter.",
+    "start": 7.649,
+    "end": 8.021
+   },
+   {
+    "word": "It",
+    "start": 8.233,
+    "end": 8.403
+   },
+   {
+    "word": "can",
+    "start": 8.418,
+    "end": 8.63
+   },
+   {
+    "word": "take",
+    "start": 8.648,
+    "end": 8.903
+   },
+   {
+    "word": "up",
+    "start": 8.925,
+    "end": 9.095
+   },
+   {
+    "word": "to",
+    "start": 9.11,
+    "end": 9.28
+   },
+   {
+    "word": "seven",
+    "start": 9.294,
+    "end": 9.592
+   },
+   {
+    "word": "years",
+    "start": 9.617,
+    "end": 9.915
+   },
+   {
+    "word": "to",
+    "start": 9.94,
+    "end": 10.11
+   },
+   {
+    "word": "finally",
+    "start": 10.125,
+    "end": 10.507
+   },
+   {
+    "word": "become",
+    "start": 10.54,
+    "end": 10.88
+   },
+   {
+    "word": "a",
+    "start": 10.909,
+    "end": 11.037
+   },
+   {
+    "word": "moth.",
+    "start": 11.048,
+    "end": 11.303
+   },
+   {
+    "word": "Number",
+    "start": 11.505,
+    "end": 11.919
+   },
+   {
+    "word": "four:",
+    "start": 11.955,
+    "end": 12.265
+   },
+   {
+    "word": "an",
+    "start": 12.292,
+    "end": 12.5
+   },
+   {
+    "word": "Alaskan",
+    "start": 12.518,
+    "end": 12.983
+   },
+   {
+    "word": "beetle",
+    "start": 13.024,
+    "end": 13.438
+   },
+   {
+    "word": "survives",
+    "start": 13.474,
+    "end": 13.992
+   },
+   {
+    "word": "minus",
+    "start": 14.037,
+    "end": 14.399
+   },
+   {
+    "word": "sixty",
+    "start": 14.431,
+    "end": 14.793
+   },
+   {
+    "word": "degrees.",
+    "start": 14.825,
+    "end": 15.29
+   },
+   {
+    "word": "Number",
+    "start": 15.511,
+    "end": 15.878
+   },
+   {
+    "word": "three:",
+    "start": 15.909,
+    "end": 16.23
+   },
+   {
+    "word": "the",
+    "start": 16.258,
+    "end": 16.487
+   },
+   {
+    "word": "wood",
+    "start": 16.507,
+    "end": 16.782
+   },
+   {
+    "word": "frog.",
+    "start": 16.806,
+    "end": 17.081
+   },
+   {
+    "word": "Its",
+    "start": 17.285,
+    "end": 17.504
+   },
+   {
+    "word": "heart",
+    "start": 17.523,
+    "end": 17.829
+   },
+   {
+    "word": "stops",
+    "start": 17.856,
+    "end": 18.162
+   },
+   {
+    "word": "and",
+    "start": 18.189,
+    "end": 18.408
+   },
+   {
+    "word": "two",
+    "start": 18.427,
+    "end": 18.646
+   },
+   {
+    "word": "thirds",
+    "start": 18.665,
+    "end": 19.015
+   },
+   {
+    "word": "of",
+    "start": 19.045,
+    "end": 19.221
+   },
+   {
+    "word": "its",
+    "start": 19.236,
+    "end": 19.455
+   },
+   {
+    "word": "water",
+    "start": 19.474,
+    "end": 19.78
+   },
+   {
+    "word": "turns",
+    "start": 19.807,
+    "end": 20.113
+   },
+   {
+    "word": "to",
+    "start": 20.14,
+    "end": 20.315
+   },
+   {
+    "word": "ice.",
+    "start": 20.33,
+    "end": 20.549
+   },
+   {
+    "word": "In",
+    "start": 20.748,
+    "end": 20.941
+   },
+   {
+    "word": "spring,",
+    "start": 20.958,
+    "end": 21.345
+   },
+   {
+    "word": "it",
+    "start": 21.379,
+    "end": 21.573
+   },
+   {
+    "word": "thaws",
+    "start": 21.589,
+    "end": 21.928
+   },
+   {
+    "word": "and",
+    "start": 21.958,
+    "end": 22.2
+   },
+   {
+    "word": "hops",
+    "start": 22.221,
+    "end": 22.511
+   },
+   {
+    "word": "away.",
+    "start": 22.536,
+    "end": 22.827
+   },
+   {
+    "word": "Number",
+    "start": 23.032,
+    "end": 23.446
+   },
+   {
+    "word": "two:",
+    "start": 23.482,
+    "end": 23.741
+   },
+   {
+    "word": "the",
+    "start": 23.764,
+    "end": 24.023
+   },
+   {
+    "word": "Siberian",
+    "start": 24.045,
+    "end": 24.563
+   },
+   {
+    "word": "salamander",
+    "start": 24.608,
+    "end": 25.23
+   },
+   {
+    "word": "survives",
+    "start": 25.284,
+    "end": 25.802
+   },
+   {
+    "word": "being",
+    "start": 25.847,
+    "end": 26.21
+   },
+   {
+    "word": "frozen",
+    "start": 26.241,
+    "end": 26.655
+   },
+   {
+    "word": "at",
+    "start": 26.691,
+    "end": 26.899
+   },
+   {
+    "word": "minus",
+    "start": 26.917,
+    "end": 27.279
+   },
+   {
+    "word": "thirty-five.",
+    "start": 27.311,
+    "end": 27.932
+   },
+   {
+    "word": "And",
+    "start": 28.166,
+    "end": 28.432
+   },
+   {
+    "word": "number",
+    "start": 28.455,
+    "end": 28.88
+   },
+   {
+    "word": "one:",
+    "start": 28.917,
+    "end": 29.182
+   },
+   {
+    "word": "a",
+    "start": 29.205,
+    "end": 29.364
+   },
+   {
+    "word": "tiny",
+    "start": 29.378,
+    "end": 29.697
+   },
+   {
+    "word": "worm",
+    "start": 29.725,
+    "end": 30.043
+   },
+   {
+    "word": "frozen",
+    "start": 30.071,
+    "end": 30.496
+   },
+   {
+    "word": "in",
+    "start": 30.532,
+    "end": 30.745
+   },
+   {
+    "word": "Siberian",
+    "start": 30.763,
+    "end": 31.294
+   },
+   {
+    "word": "permafrost.",
+    "start": 31.34,
+    "end": 31.977
+   },
+   {
+    "word": "Scientists",
+    "start": 32.213,
+    "end": 32.776
+   },
+   {
+    "word": "woke",
+    "start": 32.825,
+    "end": 33.106
+   },
+   {
+    "word": "it",
+    "start": 33.131,
+    "end": 33.318
+   },
+   {
+    "word": "up",
+    "start": 33.335,
+    "end": 33.522
+   },
+   {
+    "word": "after",
+    "start": 33.539,
+    "end": 33.867
+   },
+   {
+    "word": "about",
+    "start": 33.896,
+    "end": 34.224
+   },
+   {
+    "word": "forty-six",
+    "start": 34.253,
+    "end": 34.722
+   },
+   {
+    "word": "thousand",
+    "start": 34.763,
+    "end": 35.232
+   },
+   {
+    "word": "years.",
+    "start": 35.272,
+    "end": 35.601
+   },
+   {
+    "word": "So",
+    "start": 35.809,
+    "end": 35.998
+   },
+   {
+    "word": "yes,",
+    "start": 36.015,
+    "end": 36.251
+   },
+   {
+    "word": "these",
+    "start": 36.272,
+    "end": 36.602
+   },
+   {
+    "word": "five",
+    "start": 36.631,
+    "end": 36.915
+   },
+   {
+    "word": "animals",
+    "start": 36.939,
+    "end": 37.365
+   },
+   {
+    "word": "freeze",
+    "start": 37.402,
+    "end": 37.78
+   },
+   {
+    "word": "solid",
+    "start": 37.813,
+    "end": 38.143
+   },
+   {
+    "word": "and",
+    "start": 38.172,
+    "end": 38.408
+   },
+   {
+    "word": "come",
+    "start": 38.429,
+    "end": 38.712
+   },
+   {
+    "word": "back.",
+    "start": 38.737,
+    "end": 39.021
+   }
+  ],
+  "durationInSeconds": 39.73,
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 3.61,
+    "visual": {
+     "type": "hero",
+     "emoji": "🧊",
+     "label": "Frozen. Then alive."
+    }
+   },
+   {
+    "start": 3.61,
+    "end": 8.13,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Gynaephora groenlandica 5917592.jpg",
+     "label": "#5 Woolly bear",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐛",
+      "label": "#5 Woolly bear"
+     },
+     "src": "wt/wt-5-freeze-alive-0.jpg"
+    }
+   },
+   {
+    "start": 8.13,
+    "end": 11.4,
+    "visual": {
+     "type": "number",
+     "value": 7,
+     "suffix": " years",
+     "emoji": "🦋",
+     "label": "Caterpillar to moth"
+    }
+   },
+   {
+    "start": 11.4,
+    "end": 15.41,
+    "visual": {
+     "type": "number",
+     "value": -60,
+     "suffix": "°C",
+     "emoji": "🪲",
+     "label": "#4 Upis beetle"
+    }
+   },
+   {
+    "start": 15.41,
+    "end": 20.65,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Lithobates sylvaticus - Wood Frog 01.jpg",
+     "label": "#3 Wood frog",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐸",
+      "label": "#3 Wood frog"
+     },
+     "src": "wt/wt-5-freeze-alive-1.jpg"
+    }
+   },
+   {
+    "start": 20.65,
+    "end": 22.93,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🧊",
+      "☀️",
+      "🐸"
+     ],
+     "label": "Spring thaw"
+    }
+   },
+   {
+    "start": 22.93,
+    "end": 28.07,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Salamandrella keyserlingii on moss.jpg",
+     "label": "#2 Siberian salamander",
+     "focusY": 50,
+     "fallback": {
+      "type": "number",
+      "value": -35,
+      "suffix": "°C",
+      "emoji": "🦎",
+      "label": "#2 Siberian salamander"
+     },
+     "src": "wt/wt-5-freeze-alive-2.jpg"
+    }
+   },
+   {
+    "start": 28.07,
+    "end": 32.11,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Permafrost-core hg.jpg",
+     "label": "#1 Permafrost worm",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🪱",
+      "label": "#1 Permafrost worm"
+     },
+     "src": "wt/wt-5-freeze-alive-3.jpg"
+    }
+   },
+   {
+    "start": 32.11,
+    "end": 35.71,
+    "visual": {
+     "type": "number",
+     "value": 46000,
+     "suffix": " years",
+     "emoji": "🧊",
+     "label": "Frozen, then revived"
+    }
+   },
+   {
+    "start": 35.71,
+    "end": 39.73,
+    "visual": {
+     "type": "hero",
+     "emoji": "🧊",
+     "label": "Frozen. Then alive."
+    }
+   }
+  ],
+  "title": "5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts",
+  "script": "These five animals freeze solid and come back to life. Number five: the Arctic woolly bear caterpillar freezes every single winter. It can take up to seven years to finally become a moth. Number four: an Alaskan beetle survives minus sixty degrees. Number three: the wood frog. Its heart stops and two thirds of its water turns to ice. In spring, it thaws and hops away. Number two: the Siberian salamander survives being frozen at minus thirty-five. And number one: a tiny worm frozen in Siberian permafrost. Scientists woke it up after about forty-six thousand years. So yes, these five animals freeze solid and come back.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "qa": {
+  "lufs": -23.9,
+  "truePeak": -4.8,
+  "lra": 2.5,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 47.9,
+  "hasAudio": true,
+  "durationSec": 39.8,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "scheduledFor": "2026-12-06T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "XKI50NCoSwE",
+  "at": "2026-12-06T14:30"
+ }
+}
