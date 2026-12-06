@@ -1,8 +1,8 @@
-# Plan 2026-12-04
+# Plan 2026-12-06
 
-Data (median ~365): Pac-Man name 1,230 (gaming design secret, photo look), What If Earth Stopped Spinning (3D, owner) 966 after ~10 h, Hubble empty patch 728, bird blue objects 762, 5 butt-breathers (list #1) 609 after 12 h, shark 393, crows 343, Game Boy bomb 267, space animals 175, shrimp 60.
-Verdict: three lanes are above median on day 1 – gaming design secret, the 3D "What If" and the "5 Animals That…" list. Single-animal stories and object trivia stay stopped. What-If already near the 1,000 bar → expect a pass on 06.12.
-Competitors (04.12. scan): E. FRANK j7MMYEKv9g4 (26.1×, 5.2M), fSIlQncWQ2k (17.9×), gx8KEjauask (7.7×) "5 Animals That…" lists; frames/thumbs: one real animal photo full-bleed, face toward camera, ONE white word label mid-frame ("HUMAN", "UNGUARDED"). The Wildest Dose ExHcCDKOW1U (8.5×) "Why you shouldn't mistake THIS for a…" – look-alike danger hook.
+Data (median of shorts ≥ 48 h ~560): WHAT IF Earth stopped spinning 1,331 (3D, 67.9 % viewed, 57 % stayed = best retention), Pac-Man name 1,278 (78.7 % viewed), 5 butt-breathers (list #1) 1,176 but only 51.5 % viewed / 35.5 % stayed, Hubble 730, bird 762, Nintendo playing cards 899 after ~1.5 days, Mario mustache 470 (< 1 day), Game Boy bomb 256, crows 343.
+Verdict: What-If PASSED the 1,000 bar → 1 per week. Gaming design/origin secrets 3/3 strong (Pac-Man, Nintendo, Mario pending). Lists bring views but lose viewers in the middle → shorter lists (25–30 s, faster items). Single-animal stories stay stopped.
+Competitors (05.12. scan): E. FRANK fSIlQncWQ2k (26.4×, 3.7M "5 Animals That Actually Hunt Humans"), MM11D58da28 (11.5×, "…Abilities That Defy Physics"), gx8KEjauask (11×): full-bleed real animal photo, eye toward camera, ONE white word in bold black outline mid-frame ("SMOOTH"), new photo every ~2 s. The Wildest Dose ExHcCDKOW1U (9.4×) look-alike danger. Pattern already adopted (photo look + one-word label); list 3 uses the look-alike danger hook with our own animals.
 
 ## VISUAL RULES (owner 30.11.: "more motion")
 - Every beat a NEW visual (hero/number/compare/emojis), never the same visual twice in a row; beats ≤ 3 s in the first 6 s.
@@ -10,31 +10,31 @@ Competitors (04.12. scan): E. FRANK j7MMYEKv9g4 (26.1×, 5.2M), fSIlQncWQ2k (17.
 - Monetisation rule (owner 01.12.): own selection + explanation every episode, sources in the description, no invented numbers, no brand mascots as images.
 
 ## Rules
-- Mix: ~40 % gaming design secrets, ~30 % "5 Animals That…" lists, ~15 % space mystery, ~15 % "What If…" 3D (only after the 06.12. pass).
+- Mix: ~40 % gaming design/origin secrets, ~30 % "5 Animals That…" lists, ~15 % space mystery, What-If 3D 1 per week.
 - Beat 1 (< 2.5 s): surprising result / list promise, hookText ≤ 4 words, all caps. Beat 2 (2.5–6 s): first item or a number – never background/date.
-- Lists: 5 items, 1 beat each (≤ 12 words), count DOWN 5→1, best item last, each a full-bleed `photo` (animal face to camera) with a ONE-WORD label (E. FRANK pattern, own word); 30–40 s.
-- Gaming: 25–35 s, 5–7 beats ≤ 14 words, WHY a famous game looks/works the way it does; real cabinet/console photos only; one "impact": true at the twist, last beat loops.
-- Space mystery: 25–35 s, beat 1 = the tiny/empty thing, beat 2 = the number, last beat loops.
-- What If 3D: owner pipeline (src/WhatIf3D.tsx + scripts/whatif_voice.py, queue field "video"), 30–40 s, hypothetical + real physics numbers (2 sources).
-- Titles: "5 Animals That [Shock Claim] 😱 #shorts", "[Game]'s [Thing] [Hidden Reason] [emoji] #shorts", "What If [X] for [N] Seconds? [emoji] #shorts". Title case, never slugs. ≥ 2 sources per fact.
+- Lists: 5 items, 1 beat each (≤ 10 words), count DOWN 5→1, best item last, 25–30 s total (list #1 lost viewers at 35 s+), each a full-bleed `photo` (animal eye toward camera) with a ONE-WORD label in white with black outline; no intro beat – item 5 starts at 2.5 s.
+- Gaming: 25–35 s, 5–7 beats ≤ 14 words, WHY a famous game/console looks/works/is named the way it is; real cabinet/console photos only; one "impact": true at the twist, last beat loops. theme "retro".
+- Space mystery: 25–35 s, beat 1 = the tiny/empty thing, beat 2 = the number, last beat loops. theme "space".
+- What If 3D: owner pipeline (src/WhatIf3D.tsx + scripts/whatif_voice.py, queue field "video"), 30–40 s, hypothetical + real physics numbers (2 sources). Title "What If [X] for [N] Seconds? [emoji] #shorts" or "What If You [Did X]? [emoji] #shorts".
+- Titles: Title case, never slugs; ≥ 2 sources per fact. Two-sentence contrast titles for facts ("Nintendo Was Founded in 1889. It Sold Playing Cards.").
 
 ## Queue
-mario-mustache (gaming), 5-freeze-alive (list #2), space-invaders-speed (gaming) – written.
+pale-blue-dot (space), 5-freeze-alive (list #2), space-invaders-speed (gaming) – written.
 
 ## Next 3 episodes
-1. (written: 2026-11-28-pale-blue-dot.json) pale-blue-dot – EXPERIMENT space mystery: "Earth Is Smaller Than One Pixel in This Photo 🌍 #shorts". Hook "ONE PIXEL." Beat 2: "Voyager 1 took it in 1990 from about 6 billion km away." Facts (NASA/JPL): ≈ 0.12 pixel, 14 Feb 1990. theme "space", NASA public-domain photo beats, `number` 0.12. No logos.
-2. 5-animals-mistaken – LIST #3 (Wildest Dose ExHcCDKOW1U look-alike danger hook + E. FRANK list frame, own selection): "5 Harmless-Looking Animals You Should Never Touch 😱 #shorts". Hook "NEVER TOUCH THESE." Count down 5→1 with real CC photos, one-word labels; e.g. blue-ringed octopus (tetrodotoxin), poison dart frog, cone snail, platypus (venomous spur), slow loris (venomous bite) – each fact 2 sources, best last. Why: list lane + competitor outliers.
-3. whatif-tunnel – ONLY if What-If (Y1FJTauxuHs) ≥ 1,000 on 06.12., else "what-is-this-glass-frog": "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts" – fall time ≈ 42 min through a uniform-density Earth (≈ 38 min with real density), top speed ~7.9 km/s at the centre (verify 2 sources: e.g. Am. J. Phys. 2015 Klotz + 1). Built with the owner WhatIf3D pipeline (globe cross-section).
+1. whatif-tunnel – WHAT IF #2 (exploit, passed 1,331): "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts". Fall time ≈ 42 min through a uniform-density Earth (≈ 38 min with real density), top speed ~7.9 km/s at the centre (verify 2 sources, e.g. Klotz, Am. J. Phys. 2015 + 1). Globe cross-section, falling figure as a simple shape, timer + speed counter. Built with the WhatIf3D pipeline, queue field "video".
+2. 5-animals-never-touch – LIST #3 (Wildest Dose ExHcCDKOW1U look-alike danger + E. FRANK frame, own selection): "5 Cute Animals You Should Never Touch 😱 #shorts". Hook "NEVER TOUCH THESE." Count down 5→1 with real CC photos, one-word labels (e.g. "VENOM", "POISON"); candidates: slow loris (venomous bite), platypus (venomous spur), poison dart frog, cone snail, blue-ringed octopus last – each 2 sources. 25–30 s.
+3. gaming-not-for-resale – GAMING exploit (vidIQ "What does 'Not for resale' even mean?" 11×, own angle): "Why Some Old Games Say 'Not for Resale' 🎮 #shorts" – only after verifying the real reason(s) with 2 sources (bundled/demo copies etc.); if unverifiable, swap to "Sonic Was Almost a Rabbit…"-type design-origin fact that IS verified (Sega/interview sources). Photo of a generic cartridge/box (no logo close-up).
 
 ## Experiments
-- "What If…" 3D: verdict 06.12. – ≥ 1,000 → 1 per week.
-- Lists: verdict after 3 (butt-breathers 609 day 1, freeze-alive, never-touch).
-- Space mystery: Hubble 728 → verdict after pale-blue-dot.
-- Photo look: Pac-Man 1,230 + butt-breathers 609 → keep; compare stayed % vs motion look after 3 photo shorts.
-- STOPPED: single-animal stories, ancient history/disasters, gaming object-trivia.
+- What If 3D: PASSED (1,331) → 1 per week; next verdict after #2 (≥ 560).
+- Lists: #1 1,176 views but 51.5 % viewed → #2/#3 shortened to 25–30 s; verdict = avg % viewed ≥ 65 %.
+- Space mystery: Hubble 730 → verdict after pale-blue-dot.
+- Photo look: keep (Pac-Man 1,278, Nintendo 899).
+- STOPPED: single-animal stories, ancient history/disasters, gaming object-trivia (Game Boy bomb 256).
 
 ## Do not
-- No lowercase/slug titles, no real-person faces, no brand mascots or agency logos as images, no old-disaster stories, no background in beat 2, no copied E. FRANK lists ("without sleep", "hunt humans", "unreal", "defy physics", "strangest natural enemies", "fastest", "bully apex predators"), no Wildest Dose "rat" look-alike.
+- No lowercase/slug titles, no real-person faces, no brand mascots or agency logos as images, no old-disaster stories, no background in beat 2, no copied E. FRANK lists ("without sleep", "hunt humans", "unreal", "defy physics", "strangest natural enemies", "fastest", "bully apex predators", "ruled by females", "criminal gangs"), no Wildest Dose "rat" look-alike, no fictional meme trends presented as fact.
 
 ## STRATEGIE 24.11. (Besitzer: „Videos gefallen mir nicht“) – GILT AB SOFORT
 - **Kein Wikimedia-B-Roll mehr.** Grund: Laborvideos mit eingebranntem Messtext, Skalenbalken, unscharf, Motiv passt nicht (Sternhimmel bei „lava“).

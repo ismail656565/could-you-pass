@@ -1,7 +1,7 @@
-# Plan 2026-12-04
-Data (median ~170): Stigler (B moral shock) 985 and Smoky (B tiny-vs-huge) 980 = joint record, Panjandrum (A) 518, Habakkuk (A) 421, piper 169, rubber tanks 105, Wojtek 78, bats 61, pigeons 39. Paradummies (A) 24 after 12 h; Mincemeat (CINEMATIC) goes public 04.12., Garbo 05.12.
-Verdict: B "one person/one animal + absurd mismatch with a number" = 2 of 2 near 1,000. Format A only works with a giant absurd OBJECT (Panjandrum, Habakkuk), not with deceptions without an object (paradummies weak start, verdict 06.12.).
-Competitors (04.12. scan): AAF 9oQiqdHX4yU (17.8×, pistols vs. a plane) and BVxpJAr4jCc (14.0×, pilot cut his engine above a Zeppelin) = the mismatch pattern again, title "How a/The [Role] Who [Tiny act vs. huge threat]"; thumbnails: one aircraft/figure huge + a 2-word yellow-boxed caption. AVC wins with real veteran faces (not reproducible). Pattern adopted, stories not.
+# Plan 2026-12-06
+Data (median of shorts ≥ 48 h ~170): Smoky (B tiny-vs-huge) 1,009, Stigler (B moral shock) 993, Panjandrum (A object) 519, Habakkuk 421, Mincemeat (CINEMATIC deception) 235 after ~1.5 days, Paradummies (A deception) 100, Garbo (deception) 11 and Sword captures 0 still too young.
+Verdict: B "one person/tiny animal + absurd mismatch + number" = only format near 1,000 (2/2). Paradummies 100 < 170 on its verdict day → format A is now GIANT OBJECTS ONLY; deception/espionage stories without an object are paused after Garbo (Mincemeat cinematic still gets its 10.12. verdict).
+Competitors (05.12. scan, thumbnails): AAF sYDwo5l9Hb8 (11.6×, wounded sergeant with a tommy gun) + BVxpJAr4jCc (20.5×, pilot cut his engine above a Zeppelin): realistic single figure/aircraft centre frame, white rounded caption box mid-frame, story = ONE person, ONE act against the odds. Same mismatch pattern we already exploit → keep B, adopt the mid-frame white caption box on frame 0.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always (painted episodes)
@@ -12,35 +12,35 @@ Competitors (04.12. scan): AAF 9oQiqdHX4yU (17.8×, pistols vs. a plane) and BVx
 - Monetisation rule (owner 01.12.): every episode visibly own work (own story/selection/explanation), no invented numbers, sources in the description, no reused content from other channels.
 
 ## Rules
-- Weight: format B "One Man (or tiny animal), One Unbelievable Act" 5 of 7, format A (absurd giant OBJECT) 2 of 7.
-  B) Title "The [Role] Who [Moral shock / absurd mismatch] #shorts" or "He [did X] With [absurdly small thing]. #shorts". First frame = painted figure (back view, no likeness) + the threat/object huge + white lower-third card 2–4 words.
+- Weight: format B "One Man (or tiny animal), One Unbelievable Act" 5 of 7 (exploit), format A (absurd giant OBJECT only) 1 of 7, PATH/map experiment 1 of 7.
+  B) Title "The [Role] Who [Moral shock / absurd mismatch] #shorts" or "He [did X] With [absurdly small thing]. #shorts". First frame = painted figure (back view, no likeness) + the threat/object huge + white rounded caption card 2–4 words mid-frame (AAF pattern, our own wording).
   A) "[Country] Built [absurd giant object]. [Payoff]. #shorts"; first frame = the object huge.
 - Hook (< 2.5 s) = the act itself OR a 3–6-word threat/order quote. Line 2 = craziest detail/number. NO names/dates/backstory in lines 1–3.
 - Length 25–40 s, max ~85 words, stamp at the twist ("SPARED", "IT WORKED").
 - Every fact verified with 2 sources; personal accounts as "he later said". No glorified violence.
 
 ## Queue
-011-mincemeat (04.12.), 012-garbo (05.12.), 013-sword-captures (written). Next writer number = 014.
+013-sword-captures (uploaded), 014-onoda (written, next upload). Next writer number = 015.
 
 ## Next 3 episodes
-1. (written: 014-onoda) 014-onoda – B ABSURD MISMATCH + order-quote hook: "He Kept Fighting World War II for 29 Years. Nobody Told Him. #shorts". Hook: "“Never surrender.” He obeyed – for 29 years." L2: "He only stopped when his old commander flew in to order it." Facts (2 sources, Britannica + Smithsonian/BBC): Hiroo Onoda, Lubang, leaflets dismissed as tricks; one factual line that islanders were killed in those years (no glorifying). Painted jungle + rusting rifle + counter "YEAR {n}", stamp "29 YEARS". No portrait. Why: exploit B (moved up – strongest idea).
-2. 015-wrong-turn – PATH experiment (engine `sprites`): "The Wrong Turn That Started World War I. #shorts". Hook: "This car took one wrong turn." L2: "The driver stopped to reverse – right next to the one man with a gun." Sarajevo 28 June 1914 (2 sources). Open car from above on a painted map; stamp "WRONG TURN". No likenesses.
-3. 016-christmas-truce – B SEASONAL, file episodes/016-christmas-truce/hold_until = "2026-12-20": "Enemies Stopped the War to Play Football. On Christmas. #shorts". Hook: "On Christmas Eve 1914, the shooting just… stopped." L2: "By morning, enemies were swapping gifts in no man's land." Facts (IWM + 1): unofficial, parts of the Western Front; football "reportedly". Stamp "TRUCE".
-Then 017 = B tiny-animal mismatch (Smoky 980 pattern): writer picks a verified non-weapon rescue/messenger animal case, "The [Tiny Animal] Who [Huge Result] #shorts".
+1. 015-wrong-turn – PATH experiment (engine `sprites`): "The Wrong Turn That Started World War I. #shorts". Hook: "This car took one wrong turn." L2: "The driver stopped to reverse – right next to the one man with a gun." Sarajevo 28 June 1914 (2 sources). Open car from above on a painted map; stamp "WRONG TURN". No likenesses, no depiction of the shooting itself. Why: experiment (one variable: route/map visual).
+2. 016-christmas-truce – B SEASONAL, file episodes/016-christmas-truce/hold_until = "2026-12-20": "Enemies Stopped the War to Play Football. On Christmas. #shorts". Hook: "On Christmas Eve 1914, the shooting just… stopped." L2: "By morning, enemies were swapping gifts in no man's land." Facts (IWM + 1): unofficial, parts of the Western Front; football "reportedly". Stamp "TRUCE". Why: exploit B moral shock (Stigler 993) + seasonal search.
+3. 017-tiny-animal – B tiny-animal mismatch (Smoky 1,009 pattern): writer picks a verified NON-weapon rescue/messenger animal case (e.g. a messenger pigeon that delivered a message after being wounded – verify, 2 sources, own case, not one a competitor covered in the last 30 days), title "The [Tiny Animal] Who [Huge Result] #shorts", first frame = the tiny animal huge vs. a giant threat behind it. Why: exploit (Smoky = best video).
+Because 016 waits until 20.12., the writer continues with 017 and then 018 = B person mismatch (writer picks; one person, absurdly small means, sourced number).
 
-## LONG (triggered by Stigler, now 985)
-- longs/002-stigler – CINEMATIC 16:9, 3–5 min (studio/cinematic.py): "The Enemy Pilot Who Let Them Live" (Charlie Brown's B-17, 20 Dec 1943, Franz Stigler escorted it out; they met again in 1990 – verify 2 sources). meta.json "thumb": {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left", "shot": <bomber close-up index>}. Publish around 20 Dec (anniversary). Not written yet – the next writer run with spare capacity builds it.
+## LONG (triggered by Stigler, now 993)
+- longs/002-stigler – CINEMATIC 16:9, 3–5 min (studio/cinematic.py): "The Enemy Pilot Who Let Them Live" (Charlie Brown's B-17, 20 Dec 1943, Franz Stigler escorted it out; they met again in 1990 – verify 2 sources). meta.json "thumb": {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left", "shot": <bomber close-up index>}. Publish on/around 20 Dec (anniversary): the writer builds it by 15.12. at the latest (spare-capacity run).
 
 ## Experiments
-- B mismatch: CONFIRMED (Stigler 985, Smoky 980). Order-quote hook: 014.
-- Tiny-animal mismatch: Smoky 980 → one more (017); ≥ median → 1 in 5.
-- E-CIN cinematic (011-mincemeat): verdict 10.12. (≥ 300 = keep).
+- B mismatch: CONFIRMED (Smoky 1,009, Stigler 993). Order-quote hook: 014-onoda.
+- Tiny-animal mismatch: 017 → ≥ median → 1 in 5 permanently.
+- E-CIN cinematic (011-mincemeat 235 at ~1.5 days): verdict 10.12. (≥ 300 = keep).
 - PATH format (015): verdict 7 days after publish.
-- Format A deceptions without an object: paradummies 24 at 12 h – verdict 06.12.; < 170 → A = giant objects only.
-- STOPPED: animal-soldier/weapon stories (Wojtek, bats, pigeons).
+- Format A deceptions without an object: STOPPED (paradummies 100 < 170). Garbo (012) is the last; no more spy/deception shorts until a cinematic verdict says otherwise.
+- STOPPED: animal-soldier/weapon stories (Wojtek, bats, pigeons as weapons).
 
 ## Do not
-- No glorifying violence, no gore, no real-person portraits, no swastikas/banned symbols, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (Cub pistols, Zeppelin engine cut, Air Force One Baghdad, P-47 point-blank, Ploesti, Carentan bayonet, Khe Sanh C-130), no Simple History objects, no backstory before the twist.
+- No glorifying violence, no gore, no real-person portraits, no swastikas/banned symbols, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (Cub pistols, Zeppelin engine cut, wounded sergeant tommy gun, Air Force One Baghdad, P-47 point-blank, Ploesti, Carentan bayonet, Khe Sanh C-130), no Simple History objects, no backstory before the twist, no new deception/spy shorts.
 
 ## 2026-11-30 – Format "Cinematic" (owner: shorts AND longs)
 - Engine: studio/cinematic.py + studio/vendor/cinematic (MIT). Investigator board: map, reconstructed documents (RECREATION), stamps, routes, one camera move, highlighter captions.
