@@ -1,4 +1,5 @@
 # Plan 2026-12-06
+Update 06.12. evening: gaming origins now 4/4 ≥ 1,000 (Pac-Man 1,297, Nintendo 1,060, Mario 1,035) → gaming stays 1 in 3 minimum; What-If 1,333. Plan unchanged.
 
 Data (median of shorts ≥ 48 h ~560): WHAT IF Earth stopped spinning 1,331 (3D, 67.9 % viewed, 57 % stayed = best retention), Pac-Man name 1,278 (78.7 % viewed), 5 butt-breathers (list #1) 1,176 but only 51.5 % viewed / 35.5 % stayed, Hubble 730, bird 762, Nintendo playing cards 899 after ~1.5 days, Mario mustache 470 (< 1 day), Game Boy bomb 256, crows 343.
 Verdict: What-If PASSED the 1,000 bar → 1 per week. Gaming design/origin secrets 3/3 strong (Pac-Man, Nintendo, Mario pending). Lists bring views but lose viewers in the middle → shorter lists (25–30 s, faster items). Single-animal stories stay stopped.

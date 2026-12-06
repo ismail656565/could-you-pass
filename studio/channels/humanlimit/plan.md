@@ -1,4 +1,5 @@
 # Plan 2026-12-06
+Update 06.12. evening: Clot PATH now 1,198 (≈ 2nd best ever) → PATH 1 in 2 confirmed; plan unchanged.
 Data (median of shorts ≥ 48 h ~365): Space taller 1,802, CLOT PATH 1,095 in < 1 day (new PATH format, 2nd-best ever), Death zone 796, Cut-to-scar 584, New skeleton 565, Space bones 370, Stomach acid 360 (~1.5 days), Space muscles 183, Space eyes 126. Kidney stone (small→huge) just uploaded.
 Verdict: PATH ("X breaks off/enters your body. Here's where it goes.") is the strongest new format – a journey with a destination gives the viewer a reason to stay to the end. PROCESS (stage by stage) stays proven (cut-to-scar 584). Space: still max 1 in 4 (muscles 183, eyes 126 → only the strongest visuals).
 Competitors (05.12. scan): Morbidly Curious z11KybjFy_c (207×, 5.6M), qOYNrwIcRpA (60×), S6jnIYRWIUE (37×), SFuIAvGNIdA (28×). Thumbs/frames: ONE glowing translucent subject centre on near-black, one yellow word caption mid-frame ("DOWN"), title "This [X] [does extreme thing]". Adopted: glowing translucent body part on black + one yellow word card. THE UNFILMED (celebrity moments) off-niche.
