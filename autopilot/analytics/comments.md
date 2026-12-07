@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-07 06:18
+# Zuschauer-Kommentare – Stand 2026-12-07 06:43
 
-Letzte 21 Tage, ohne unsere eigenen. 154 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 154 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -56,9 +56,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (74)
 
-- 2026-12-07 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @Yoolplaybox **[OFFEN]** · id `UgzzlvMO1jAZA5hcd_l4AaABAg`  
+- 2026-12-07 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @Yoolplaybox · id `UgzzlvMO1jAZA5hcd_l4AaABAg`  
   „4 out of 5“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @anielle0629 **[OFFEN]** · id `UgxLptZz4rC62CR8-yt4AaABAg`  
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @anielle0629 · id `UgxLptZz4rC62CR8-yt4AaABAg`  
   „4/4“
 - 2026-12-06 · Real or Fake Flag? #9 Can You Spot the Real New Ze · @Goose4758Leo · id `Ugy-X4H8krfHPSJGNrF4AaABAg`  
   „3/4“
@@ -179,13 +179,13 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (75)
 
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @HanaHenry-b5w **[OFFEN]** · id `UgwYJO1-iRu6CqrGq2d4AaABAg`  
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @HanaHenry-b5w · id `UgwYJO1-iRu6CqrGq2d4AaABAg`  
   „👉👈👉👈“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @discusspropellers-i4x **[OFFEN]** · id `Ugx5FENQSC53jw-NpU14AaABAg`  
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @discusspropellers-i4x · id `Ugx5FENQSC53jw-NpU14AaABAg`  
   „Australia is right here“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @leniceOliveira-q2w7y **[OFFEN]** · id `Ugy_77jf4TI6AWCe6eJ4AaABAg`  
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @leniceOliveira-q2w7y · id `Ugy_77jf4TI6AWCe6eJ4AaABAg`  
   „Very easy (Muito Fácil)“
-- 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @WestonVazquez-q4n **[OFFEN]** · id `UgzVz3Yg9ZHE6qBQYyh4AaABAg`  
+- 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @WestonVazquez-q4n · id `UgzVz3Yg9ZHE6qBQYyh4AaABAg`  
   „🇻🇦🇳🇪🇲🇨“
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MdAhmed-f8x5y · id `UgyefWaR7uWML-CbV094AaABAg`  
   „5“
