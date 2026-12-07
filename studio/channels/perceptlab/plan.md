@@ -26,7 +26,7 @@ Competitors (07.12. scan, thumbnails): Dramatic_science e5Kuif7KFeM 3.5× (375k,
 013-stare-bulb uploaded, 014-stare-spiral (08.12.), 015-spin-fan written. Next writer number = 016.
 
 ## Next 3 episodes
-1. 016-see-first-1 – EXPERIMENT: "What Did You See First? A Vase or Two Faces? #1 👀 #shorts". Own figure–ground drawing (white vase / black profiles, generic faces, no likeness), 10 s loop as in Rules. Fact: Rubin's vase, Edgar Rubin 1915 (verify).
+1. 016-see-first-1 – EXPERIMENT: "What Did You See First? A Vase or Two Faces? #1 👀 #shorts". Own figure–ground drawing (white vase / black profiles, generic faces, no likeness), 10 s loop as in Rules. Fact: Rubin's vase, Edgar Rubin 1915 (verify). (written: 016-see-first-1)
 2. 017-stare-tunnel – STARE #5 (MindWarp tunnel pattern, own design; only if 014 spiral ≥ 350 after 48 h, else 017-stare-colour-swap: cyan/red split square → grey, complementary afterimage): "Stare Into the Tunnel for 20 Seconds. Then Look at the Wall 🌀 #shorts". Own concentric squares in neon magenta/white on black, slowly zooming INTO the centre from frame 0 (no punch), countdown 20→0, then a plain photo-free wall-grey plate with "LOOK AT THE WALL" – the wall appears to shrink/expand (motion aftereffect; Addams 1834 + 1 source in the description).
 3. 018-spin-carousel – SPIN #6 exploit (windmill 1,175 pattern): "Can You Make the Carousel Turn the Other Way? Spin Test #6 🧠 #shorts". Black silhouette of a carousel from the side (horses as simple shapes, no shading), ambiguous rotation, card "SPIN TEST #6 · LEVEL: HARD", silent loop after line 2.
 
