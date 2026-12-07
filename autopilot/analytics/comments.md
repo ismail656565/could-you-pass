@@ -1,12 +1,14 @@
-# Zuschauer-Kommentare – Stand 2026-12-07 06:43
+# Zuschauer-Kommentare – Stand 2026-12-07 20:49
 
-Letzte 21 Tage, ohne unsere eigenen. 154 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 158 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
+| Flag Quiz #15: Which One Is Luxembourg? Can You Get 5/5? 🌍 # | 5/5 |
 | Real or Fake Flag? #11 Spot the Real Morocco – Can You Get 5 | 4/5 |
 | Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts | 4/4 |
 | Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 # | 3/4 |
@@ -35,13 +37,16 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 3/4 |
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
-| Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
-| Upside Down Flag Quiz #1: Spot the Real Canada 🙃 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
 - 2026-11-25 · This Map Is Lying To You #8 🌍 Which Is REALLY Bigg · @s_1keb · id `UgyqsndOtJeulTqVu1J4AaABAg`  
   „Ohhh , so by the map fools you , you meant the map has bigger proportions for some countries , but a real one would show it actually smaller . Cuz those shi aint bigger“
+
+## WUNSCH (1)
+
+- 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
+  „I got 4 but I wanted 5“
 
 ## FRAGE (4)
 
@@ -54,8 +59,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (74)
+## SCORE (76)
 
+- 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @susanachan446 · id `UgzuCTMzgTg3wKSLSUh4AaABAg`  
+  „5/5“
+- 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @MichaelkinAdelan · id `UgyABSgX9MGtLGLmNYd4AaABAg`  
+  „5/5“
 - 2026-12-07 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @Yoolplaybox · id `UgzzlvMO1jAZA5hcd_l4AaABAg`  
   „4 out of 5“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @anielle0629 · id `UgxLptZz4rC62CR8-yt4AaABAg`  
@@ -172,13 +181,13 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-27 · Flag Quiz #5: Which One Is Liberia? The Last One I · @VitalesCody · id `Ugw_PWZdVBxIzYAxSn54AaABAg`  
   „0/4“
-- 2026-11-26 · Flag Quiz #5: Which One Is Liberia? The Last One I · @gloriausuman7264 · id `Ugz5EM8RBKzoXXvcJud4AaABAg`  
-  „4/4“
-- 2026-11-26 · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #s · @aroomacanvas · id `Ugy1F_ghLiEAk5U1ytB4AaABAg`  
-  „4/4“
 
-## SONSTIGES (75)
+## SONSTIGES (76)
 
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @MehdiDeyan **[OFFEN]** · id `UgyxB-uRVIVyfHJCQIl4AaABAg`  
+  „“
+- 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @patricenelson9164 · id `Ugy0CnW-Zr-DrxHOKox4AaABAg`  
+  „“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @HanaHenry-b5w · id `UgwYJO1-iRu6CqrGq2d4AaABAg`  
   „👉👈👉👈“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @discusspropellers-i4x · id `Ugx5FENQSC53jw-NpU14AaABAg`  
@@ -295,7 +304,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I only got the last right“
 - 2026-11-27 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @АйнурКемалашова · id `UgyuhiranJkGZ9oYflp4AaABAg`  
   „🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿“
-- 2026-11-26 · Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #s · @michaeltomassi5202 **[OFFEN]** · id `UgxvpoLqrvwhF-ILrEx4AaABAg`  
-  „uhijh“
-- 2026-11-25 · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #s · @Pirl1776 · id `UgwHB5dcTtoP2vJ_esp4AaABAg.AddujkeE1pIAddvDKxgUr1`  
-  „@CouldYouPassItyeah“
