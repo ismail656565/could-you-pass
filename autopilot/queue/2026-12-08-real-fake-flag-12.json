@@ -60,17 +60,17 @@
     "level": "MEDIUM",
     "target": "GABON",
     "a": {
-     "flag": "fake/ga-swap",
-     "name": "Fake"
-    },
-    "b": {
      "flag": "ga",
      "name": "Gabon"
     },
-    "winner": "b",
+    "b": {
+     "flag": "fake/ga-swap",
+     "name": "Fake"
+    },
+    "winner": "a",
     "lines": {
      "q": "The real Gabon?",
-     "a": "Right! Green, yellow, blue, from top to bottom."
+     "a": "Left! Green, yellow, blue, from top to bottom."
     },
     "think": 2.3
    },
@@ -78,17 +78,17 @@
     "level": "HARD",
     "target": "SIERRA LEONE",
     "a": {
-     "flag": "sl",
-     "name": "Sierra Leone"
-    },
-    "b": {
      "flag": "fake/sl-swap",
      "name": "Fake"
     },
-    "winner": "a",
+    "b": {
+     "flag": "sl",
+     "name": "Sierra Leone"
+    },
+    "winner": "b",
     "lines": {
      "q": "The real Sierra Leone?",
-     "a": "Left! Green on top, blue at the bottom."
+     "a": "Right! Green on top, blue at the bottom."
     },
     "think": 2.0
    },
@@ -124,7 +124,7 @@
     "winner": "a",
     "lines": {
      "q": "Last one. The real Bulgaria?",
-     "a": "Left! White, green, red. Got all five? Go again!"
+     "a": "Left! White, green, red. Got all five? Follow for number thirteen! Go again!"
     },
     "think": 1.8
    }

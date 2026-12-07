@@ -39,17 +39,17 @@
     "level": "EASY",
     "target": "POLAND",
     "a": {
-     "flag": "id",
-     "name": "Indonesia"
-    },
-    "b": {
      "flag": "pl",
      "name": "Poland"
     },
-    "winner": "b",
+    "b": {
+     "flag": "id",
+     "name": "Indonesia"
+    },
+    "winner": "a",
     "lines": {
      "q": "Who is Poland? Left, or right?",
-     "a": "Right! White on top. Indonesia puts red on top."
+     "a": "Left! White on top. Indonesia puts red on top."
     },
     "think": 2.6
    },

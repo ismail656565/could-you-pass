@@ -39,17 +39,17 @@
     "level": "EASY",
     "target": "MEXICO",
     "a": {
-     "flag": "it",
-     "name": "Italy"
-    },
-    "b": {
      "flag": "mx",
      "name": "Mexico"
     },
-    "winner": "b",
+    "b": {
+     "flag": "it",
+     "name": "Italy"
+    },
+    "winner": "a",
     "lines": {
      "q": "Who is Mexico? Left, or right?",
-     "a": "Right! Mexico has the eagle in the middle."
+     "a": "Left! Mexico has the eagle in the middle."
     },
     "think": 2.6
    },
@@ -57,17 +57,17 @@
     "level": "MEDIUM",
     "target": "MOROCCO",
     "a": {
-     "flag": "ma",
-     "name": "Morocco"
-    },
-    "b": {
      "flag": "vn",
      "name": "Vietnam"
     },
-    "winner": "a",
+    "b": {
+     "flag": "ma",
+     "name": "Morocco"
+    },
+    "winner": "b",
     "lines": {
      "q": "Who is Morocco?",
-     "a": "Left! A green star outline. Vietnam's star is yellow."
+     "a": "Right! A green star outline. Vietnam's star is yellow."
     },
     "think": 2.3
    },
@@ -75,17 +75,17 @@
     "level": "HARD",
     "target": "QATAR",
     "a": {
-     "flag": "bh",
-     "name": "Bahrain"
-    },
-    "b": {
      "flag": "qa",
      "name": "Qatar"
     },
-    "winner": "b",
+    "b": {
+     "flag": "bh",
+     "name": "Bahrain"
+    },
+    "winner": "a",
     "lines": {
      "q": "Who is Qatar?",
-     "a": "Right! Dark maroon with nine points. Bahrain has five."
+     "a": "Left! Dark maroon with nine points. Bahrain has five."
     },
     "think": 2.0
    },
@@ -121,7 +121,7 @@
     "winner": "b",
     "lines": {
      "q": "Last one. Who is Kenya?",
-     "a": "Right! A shield and two spears. Kenya celebrates Jamhuri Day on December twelfth! Got all five? Go again!"
+     "a": "Right! A shield and two spears. Kenya celebrates Jamhuri Day on December twelfth! Got all five? Follow for number eighteen! Go again!"
     },
     "think": 1.8
    }

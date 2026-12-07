@@ -43,17 +43,17 @@
     "level": "EASY",
     "target": "SWEDEN",
     "a": {
-     "flag": "se",
-     "name": "Sweden"
-    },
-    "b": {
      "flag": "fake/se-color",
      "name": "Fake"
     },
-    "winner": "a",
+    "b": {
+     "flag": "se",
+     "name": "Sweden"
+    },
+    "winner": "b",
     "lines": {
      "q": "One color is wrong. Which is the real Sweden?",
-     "a": "Left! The cross is yellow, not white."
+     "a": "Right! The cross is yellow, not white."
     },
     "think": 2.6
    },
@@ -61,17 +61,17 @@
     "level": "MEDIUM",
     "target": "TURKEY",
     "a": {
-     "flag": "fake/tr-color",
-     "name": "Fake"
-    },
-    "b": {
      "flag": "tr",
      "name": "Turkey"
     },
-    "winner": "b",
+    "b": {
+     "flag": "fake/tr-color",
+     "name": "Fake"
+    },
+    "winner": "a",
     "lines": {
      "q": "The real Turkey?",
-     "a": "Right! Bright red, never orange."
+     "a": "Left! Bright red, never orange."
     },
     "think": 2.3
    },
@@ -79,17 +79,17 @@
     "level": "HARD",
     "target": "COLOMBIA",
     "a": {
-     "flag": "co",
-     "name": "Colombia"
-    },
-    "b": {
      "flag": "fake/co-color",
      "name": "Fake"
     },
-    "winner": "a",
+    "b": {
+     "flag": "co",
+     "name": "Colombia"
+    },
+    "winner": "b",
     "lines": {
      "q": "The real Colombia?",
-     "a": "Left! Yellow, blue, and red at the bottom."
+     "a": "Right! Yellow, blue, and red at the bottom."
     },
     "think": 2.0
    },
@@ -125,7 +125,7 @@
     "winner": "a",
     "lines": {
      "q": "Last one. The real Brazil?",
-     "a": "Left! The motto band is white. Got all five? Go again!"
+     "a": "Left! The motto band is white. Got all five? Follow for number three! Go again!"
     },
     "think": 1.8
    }

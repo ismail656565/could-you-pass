@@ -96,17 +96,17 @@
     "level": "HARD",
     "target": "CZECHIA",
     "a": {
-     "flag": "cz",
-     "name": "Czechia"
-    },
-    "b": {
      "flag": "fake/cz-mirror",
      "name": "Fake"
     },
-    "winner": "a",
+    "b": {
+     "flag": "cz",
+     "name": "Czechia"
+    },
+    "winner": "b",
     "lines": {
      "q": "The real Czechia?",
-     "a": "Left! The blue triangle points away from the pole."
+     "a": "Right! The blue triangle points away from the pole."
     },
     "think": 1.9
    },
@@ -114,17 +114,17 @@
     "level": "LEGEND",
     "target": "MOZAMBIQUE",
     "a": {
-     "flag": "fake/mz-flip",
-     "name": "Fake"
-    },
-    "b": {
      "flag": "mz",
      "name": "Mozambique"
     },
-    "winner": "b",
+    "b": {
+     "flag": "fake/mz-flip",
+     "name": "Fake"
+    },
+    "winner": "a",
     "lines": {
      "q": "Last one. The real Mozambique?",
-     "a": "Right! Green on top, yellow at the bottom. Got all five? Go again!"
+     "a": "Left! Green on top, yellow at the bottom. Got all five? Go again!"
     },
     "think": 1.8
    }

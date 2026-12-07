@@ -77,17 +77,17 @@
     "level": "HARD",
     "target": "FIJI",
     "a": {
-     "flag": "fake/fj-detail",
-     "name": "Fake"
-    },
-    "b": {
      "flag": "fj",
      "name": "Fiji"
     },
-    "winner": "b",
+    "b": {
+     "flag": "fake/fj-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
     "lines": {
      "q": "The real Fiji?",
-     "a": "Right! The shield with a golden lion on top."
+     "a": "Left! The shield with a golden lion on top."
     },
     "think": 2.0
    },
@@ -95,17 +95,17 @@
     "level": "HARD",
     "target": "HONDURAS",
     "a": {
-     "flag": "hn",
-     "name": "Honduras"
-    },
-    "b": {
      "flag": "fake/hn-detail",
      "name": "Fake"
     },
-    "winner": "a",
+    "b": {
+     "flag": "hn",
+     "name": "Honduras"
+    },
+    "winner": "b",
     "lines": {
      "q": "The real Honduras?",
-     "a": "Left! Five stars, not four."
+     "a": "Right! Five stars, not four."
     },
     "think": 1.9
    },
@@ -113,17 +113,17 @@
     "level": "LEGEND",
     "target": "UZBEKISTAN",
     "a": {
-     "flag": "fake/uz-detail",
-     "name": "Fake"
-    },
-    "b": {
      "flag": "uz",
      "name": "Uzbekistan"
     },
-    "winner": "b",
+    "b": {
+     "flag": "fake/uz-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
     "lines": {
      "q": "Last one. The real Uzbekistan?",
-     "a": "Right! Twelve stars, not eleven. Got all five? Go again!"
+     "a": "Left! Twelve stars, not eleven. Got all five? Follow for number ten! Go again!"
     },
     "think": 1.8
    }

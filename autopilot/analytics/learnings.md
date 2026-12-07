@@ -1236,3 +1236,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - GameShowV3 auf Broadcast-Paket umgebaut: Grün #063B2B/#00251B/#10513D, Gold #FFC400, Creme #F5F0E4, Schriften Archivo Black + Inter lokal (public/fonts/longv3, OFL), Weltkarte aus Punkten (SVG, aus truesize.json), feste Pixel-Positionen in src/longv3/design.ts. Keine Federn/Kamerafahrten mehr, Animationen per Frames (8/10/8/3/6/8/6/12).
 - Nicht übernommen aus der Spezifikation: 7-s-Countdown und feste 600 s – Zeiten kommen weiter aus der Sprecherspur (Denkzeit 3 s; 7 s würden ≈ 4 Min. Leerlauf ergeben). 8-s-Intro entfällt (Q1 als Kaltstart = bessere Haltequote).
 - Long 7.12. 14:00 → queue/backlog/ bis der Besitzer die Vorschau freigibt (sonst rendert der Morgenlauf ohne Freigabe).
+
+## 2026-12-07 – Research
+- Report 06.12. 19:06: 304 Abos (+12 in ≈ 24 h) bei 12.641 neuen Views = **0,95 Abos/1.000** (Verlauf seit E45-Loop-Ende 04.12.: 1,46 → 1,71 → 1,10 → 0,95). **E46 (Text-Endkarte) ✗** → E47 (gesprochenes „Follow for number N+1!“) auf alle Queue-Shorts 7.–10.12. vorgezogen, Verdict 11.12.
+- **Qualitätsfehler (Zuschauer @aly2511, UD #4: „it's a pattern“):** 11 von 17 Queue-Shorts hatten strikt abwechselnde Lösungsseiten (ababa). Behoben (Seiten + „Left!/Right!“ getauscht); Regel: nie streng abwechselnd, max. 3× gleiche Seite, jede Seite ≥ 2×.
+- Abos/1.000 je Serie (Analytics 24.11.–3.12.): UD 3,50 · MS 3,13 · WC 2,58 · RoF 2,21 · FD 1,41 → FD bekommt Reichweite, aber die wenigsten Abos.
+- Starts: FD #13 Finland 6.735 (1,3 T), RoF #10 Japan 2.109 (1 T), MS #8 Croatia 1.821 (1 T, 16:00), UD #4 1.529 (5 h), Flashlight #1 2.341 (2,1 T → E35 ✓, #2 am 13.12.).

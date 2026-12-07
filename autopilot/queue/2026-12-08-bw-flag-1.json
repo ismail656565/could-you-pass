@@ -61,17 +61,17 @@
     "target": "SWEDEN",
     "think": 2.3,
     "a": {
-     "flag": "fi",
-     "name": "Finland"
-    },
-    "b": {
      "flag": "se",
      "name": "Sweden"
     },
-    "winner": "b",
+    "b": {
+     "flag": "fi",
+     "name": "Finland"
+    },
+    "winner": "a",
     "lines": {
      "q": "Who is Sweden?",
-     "a": "Right! Sweden's cross sits on dark blue."
+     "a": "Left! Sweden's cross sits on dark blue."
     }
    },
    {
@@ -79,17 +79,17 @@
     "target": "ARGENTINA",
     "think": 2.0,
     "a": {
-     "flag": "ar",
-     "name": "Argentina"
-    },
-    "b": {
      "flag": "gt",
      "name": "Guatemala"
     },
-    "winner": "a",
+    "b": {
+     "flag": "ar",
+     "name": "Argentina"
+    },
+    "winner": "b",
     "lines": {
      "q": "Who is Argentina?",
-     "a": "Left! Argentina's stripes run sideways."
+     "a": "Right! Argentina's stripes run sideways."
     }
    },
    {
@@ -97,17 +97,17 @@
     "target": "JAPAN",
     "think": 1.8,
     "a": {
-     "flag": "pw",
-     "name": "Palau"
-    },
-    "b": {
      "flag": "jp",
      "name": "Japan"
     },
-    "winner": "b",
+    "b": {
+     "flag": "pw",
+     "name": "Palau"
+    },
+    "winner": "a",
     "lines": {
      "q": "Last one. Who is Japan?",
-     "a": "Right! Japan's circle sits dead center. Got all four? Go again!"
+     "a": "Left! Japan's circle sits dead center. Got all four? Go again!"
     }
    }
   ]

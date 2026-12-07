@@ -39,17 +39,17 @@
     "level": "EASY",
     "target": "SENEGAL",
     "a": {
-     "flag": "sn",
-     "name": "Senegal"
-    },
-    "b": {
      "flag": "ml",
      "name": "Mali"
     },
-    "winner": "a",
+    "b": {
+     "flag": "sn",
+     "name": "Senegal"
+    },
+    "winner": "b",
     "lines": {
      "q": "Who is Senegal? Left, or right?",
-     "a": "Left! Senegal has the green star. Mali has none."
+     "a": "Right! Senegal has the green star. Mali has none."
     },
     "think": 2.6
    },
@@ -121,7 +121,7 @@
     "winner": "a",
     "lines": {
      "q": "Last one. Who is Tanzania?",
-     "a": "Left! No stars. Tanzania celebrates independence on December ninth! Got all five? Go again!"
+     "a": "Left! No stars. Tanzania celebrates independence on December ninth! Follow for number seventeen! Go again!"
     },
     "think": 1.8
    }

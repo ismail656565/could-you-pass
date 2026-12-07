@@ -39,17 +39,17 @@
     "level": "EASY",
     "target": "INDONESIA",
     "a": {
-     "flag": "sg",
-     "name": "Singapore"
-    },
-    "b": {
      "flag": "id",
      "name": "Indonesia"
     },
-    "winner": "b",
+    "b": {
+     "flag": "sg",
+     "name": "Singapore"
+    },
+    "winner": "a",
     "lines": {
      "q": "Who is Indonesia? Left, or right?",
-     "a": "Right! Plain red and white. Singapore adds a moon and stars."
+     "a": "Left! Plain red and white. Singapore adds a moon and stars."
     },
     "think": 2.6
    },
@@ -121,7 +121,7 @@
     "winner": "b",
     "lines": {
      "q": "Last one. Who is Chad?",
-     "a": "Right! Chad's blue is a shade darker. Got all five? Go again!"
+     "a": "Right! Chad's blue is a shade darker. Got all five? Follow for number sixteen! Go again!"
     },
     "think": 1.8
    }

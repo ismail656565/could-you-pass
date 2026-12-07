@@ -114,17 +114,17 @@
     "level": "LEGEND",
     "target": "ERITREA",
     "a": {
-     "flag": "fake/er-swap",
-     "name": "Fake"
-    },
-    "b": {
      "flag": "er",
      "name": "Eritrea"
     },
-    "winner": "b",
+    "b": {
+     "flag": "fake/er-swap",
+     "name": "Fake"
+    },
+    "winner": "a",
     "lines": {
      "q": "Last one. The real Eritrea?",
-     "a": "Right! Green on top, blue below. Got all five? Go again!"
+     "a": "Left! Green on top, blue below. Got all five? Follow for number fourteen! Go again!"
     },
     "think": 1.8
    }
