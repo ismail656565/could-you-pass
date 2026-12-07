@@ -1,0 +1,120 @@
+{
+ "status": "VORSCHLAG – NICHT AKTIV (Freigabe Besitzer nötig)",
+ "zeitzone": "Europe/Berlin",
+ "start": "2026-12-15",
+ "hinweis": "Queue bis 14.12. ist schon mit 3 Shorts/Tag belegt und bleibt unverändert; der Test beginnt danach, damit es keine Doppel-Uploads gibt. Aktivierung = SHORT_SLOTS in autopilot.py auf 12:00/16:00 und Long-Tage Mo/Mi/Sa setzen.",
+ "summe": {
+  "shorts": 28,
+  "longs": 6
+ },
+ "tage": [
+  {
+   "date": "2026-12-15",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagzoom",
+   "21:00": "pausiert"
+  },
+  {
+   "date": "2026-12-16",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagblitzshort",
+   "21:00": "pausiert",
+   "14:00 long": {
+    "typ": "100-Flaggen-Quiz",
+    "titelVorschlag": "Guess the Flag Quiz – Can You Score 80/100?"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagzoom",
+   "21:00": "pausiert"
+  },
+  {
+   "date": "2026-12-18",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagblitzshort",
+   "21:00": "pausiert"
+  },
+  {
+   "date": "2026-12-19",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagzoom",
+   "21:00": "pausiert",
+   "14:00 long": {
+    "typ": "Hard Flag Quiz",
+    "titelVorschlag": "Flag Quiz Hard – Can You Beat All 50 Rounds?"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagblitzshort",
+   "21:00": "pausiert"
+  },
+  {
+   "date": "2026-12-21",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagzoom",
+   "21:00": "pausiert",
+   "14:00 long": {
+    "typ": "50-Runden-Quiz",
+    "titelVorschlag": "Guess the Flag – 50 Rounds, Easy to Impossible"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagblitzshort",
+   "21:00": "pausiert"
+  },
+  {
+   "date": "2026-12-23",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagzoom",
+   "21:00": "pausiert",
+   "14:00 long": {
+    "typ": "100-Flaggen-Quiz",
+    "titelVorschlag": "Guess the Flag Quiz – Can You Score 80/100?"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagblitzshort",
+   "21:00": "pausiert"
+  },
+  {
+   "date": "2026-12-25",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagzoom",
+   "21:00": "pausiert"
+  },
+  {
+   "date": "2026-12-26",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagblitzshort",
+   "21:00": "pausiert",
+   "14:00 long": {
+    "typ": "Hard Flag Quiz",
+    "titelVorschlag": "Flag Quiz Hard – Can You Beat All 50 Rounds?"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagzoom",
+   "21:00": "pausiert"
+  },
+  {
+   "date": "2026-12-28",
+   "12:00": "bestes Format laut rotation.py (aktuell: flagduel, Alternativen missingsymbol/realfake)",
+   "16:00": "flagblitzshort",
+   "21:00": "pausiert",
+   "14:00 long": {
+    "typ": "50-Runden-Quiz",
+    "titelVorschlag": "Guess the Flag – 50 Rounds, Easy to Impossible"
+   }
+  }
+ ]
+}

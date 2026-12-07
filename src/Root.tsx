@@ -28,12 +28,36 @@ import shadowRule from '../stories/plotmelt-shadow-rule.json';
 import {GameShowV3, type GameShowStory} from './longv3/GameShowV3';
 import longV3Demo from '../stories/longv3-demo.json';
 import {ThumbV3, type ThumbV3Props} from './longv3/ThumbV3';
+import {FlagZoom, type FlagZoomStory} from './growth/FlagZoom';
+import {FlagBlitzShort, type FlagBlitzShortStory} from './growth/FlagBlitzShort';
+import flagZoomDemo from '../stories/growth/flag-zoom-demo.json';
+import flagBlitzShortDemo from '../stories/growth/flag-blitz-short-demo.json';
 
 export const FPS = 30;
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+    <Composition
+      id="FlagZoom"
+      component={FlagZoom}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={Math.ceil((flagZoomDemo as unknown as FlagZoomStory).durationInSeconds * FPS)}
+      defaultProps={flagZoomDemo as unknown as FlagZoomStory}
+      calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationInSeconds * FPS)})}
+    />
+    <Composition
+      id="FlagBlitzShort"
+      component={FlagBlitzShort}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={Math.ceil((flagBlitzShortDemo as unknown as FlagBlitzShortStory).durationInSeconds * FPS)}
+      defaultProps={flagBlitzShortDemo as unknown as FlagBlitzShortStory}
+      calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationInSeconds * FPS)})}
+    />
     <Composition
       id="WhatIf3D"
       component={WhatIf3D}
