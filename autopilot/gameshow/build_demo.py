@@ -26,6 +26,16 @@ def clip(text, out, speed=1.05):
 
 def build(src):
     spec = json.loads(Path(src).read_text(encoding='utf-8'))
+    out = build_props(spec)
+    p = ROOT / 'stories' / 'gameshow' / f"{spec['id']}.json"
+    p.write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding='utf-8')
+    print(p, out['durationInSeconds'], 's')
+    return out
+
+
+def build_props(spec):
+    """Spec (theme, format, timing, outro, rounds mit q/a) → fertige Props für GSDemoShort/GSDemoLong"""
+    spec = json.loads(json.dumps(spec))
     sid = spec['id']
     d = ROOT / 'public' / 'audio' / sid
     d.mkdir(parents=True, exist_ok=True)
@@ -49,12 +59,8 @@ def build(src):
                        'revealAt': round(reveal_at, 2), 'end': round(end, 2), 'qAudio': f'audio/{sid}/q{i}.mp3', 'aAudio': f'audio/{sid}/a{i}.mp3',
                        'qDur': round(dq, 2), 'aDur': round(da, 2)})
         t = end
-    out = {'theme': spec['theme'], 'format': spec['format'], 'timing': tm, 'rounds': rounds, 'levels': levels,
-           'outro': {**spec['outro'], 'start': round(t, 2)}, 'durationInSeconds': round(t + spec['outro'].get('dur', 1.5), 2)}
-    p = ROOT / 'stories' / 'gameshow' / f'{sid}.json'
-    p.write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding='utf-8')
-    print(p, out['durationInSeconds'], 's')
-    return out
+    return {'id': sid, 'type': 'gameshow', 'theme': spec['theme'], 'format': spec['format'], 'timing': tm, 'rounds': rounds, 'levels': levels,
+            'outro': {**spec['outro'], 'start': round(t, 2)}, 'durationInSeconds': round(t + spec['outro'].get('dur', 1.5), 2)}
 
 
 if __name__ == '__main__':

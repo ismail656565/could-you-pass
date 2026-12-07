@@ -142,7 +142,7 @@ export const Short: React.FC<{s: FrameState}> = ({s}) => {
         <div style={{position: 'absolute', top: 36, left: 50, right: 150}}>
           <Typed text={r.mode === 'duel' ? `TASK: ${r.question}` : `TASK: IDENTIFY THE SUBJECT`} p={clamp01(s.t / 0.6)} size={34} />
         </div>
-        <div style={{position: 'absolute', top: 90, left: 46, right: 140, fontFamily: F.anton, fontSize: r.mode === 'duel' ? 150 : 104, color: C.char, lineHeight: 1}}>
+        <div style={{position: 'absolute', top: 90, left: 46, right: 140, fontFamily: F.anton, fontSize: r.mode === 'duel' ? ((r.target ?? '').length > 9 ? 104 : (r.target ?? '').length > 7 ? 124 : 150) : 104, color: C.char, lineHeight: 1, whiteSpace: 'nowrap'}}>
           {r.mode === 'duel' ? `${r.target}?` : r.question}
         </div>
         <div style={{position: 'absolute', top: 70, right: 36, width: 100, height: 100, borderRadius: '50%', border: `8px solid ${C.red}`, color: C.red, fontFamily: F.anton, fontSize: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: 'rotate(12deg)'}}>
