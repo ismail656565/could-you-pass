@@ -32,12 +32,18 @@ import {FlagZoom, type FlagZoomStory} from './growth/FlagZoom';
 import {FlagBlitzShort, type FlagBlitzShortStory} from './growth/FlagBlitzShort';
 import flagZoomDemo from '../stories/growth/flag-zoom-demo.json';
 import flagBlitzShortDemo from '../stories/growth/flag-blitz-short-demo.json';
+import {StyleFrameShort, StyleFrameLong, type StyleFrameProps} from './gameshow/StyleFrame';
+import {GameshowDemo, type DemoProps} from './gameshow/Demo';
 
 export const FPS = 30;
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+    <Composition id="GSStyleShort" component={StyleFrameShort} width={1080} height={1920} fps={FPS} durationInFrames={30} defaultProps={{theme: 'grand-quiz'} as StyleFrameProps} />
+    <Composition id="GSDemoShort" component={GameshowDemo} width={1080} height={1920} fps={FPS} durationInFrames={300} defaultProps={{theme: 'flag-investigators', format: 'short', timing: {enter: 0.5, think: 3, reveal: 1.6, out: 0.4}, rounds: [], levels: [], outro: {start: 9, text: ''}, durationInSeconds: 10} as DemoProps} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationInSeconds * FPS)})} />
+    <Composition id="GSDemoLong" component={GameshowDemo} width={1920} height={1080} fps={FPS} durationInFrames={300} defaultProps={{theme: 'grand-quiz', format: 'long', timing: {enter: 0.5, think: 3, reveal: 1.6, out: 0.4}, rounds: [], levels: [], outro: {start: 9, text: ''}, durationInSeconds: 10} as DemoProps} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durationInSeconds * FPS)})} />
+    <Composition id="GSStyleLong" component={StyleFrameLong} width={1920} height={1080} fps={FPS} durationInFrames={30} defaultProps={{theme: 'grand-quiz'} as StyleFrameProps} />
     <Composition
       id="FlagZoom"
       component={FlagZoom}

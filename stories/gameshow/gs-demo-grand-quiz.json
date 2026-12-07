@@ -1,0 +1,171 @@
+{
+ "theme": "grand-quiz",
+ "format": "long",
+ "timing": {
+  "enter": 0.6,
+  "think": 4.0,
+  "reveal": 2.0,
+  "out": 0.4
+ },
+ "rounds": [
+  {
+   "mode": "choice",
+   "question": "WHICH FLAG IS THIS?",
+   "flags": [
+    "jp"
+   ],
+   "options": [
+    "CHINA",
+    "JAPAN",
+    "SOUTH KOREA",
+    "BANGLADESH"
+   ],
+   "correct": 1,
+   "level": "EASY",
+   "fact": "Japan: a red sun on white.",
+   "round": 1,
+   "total": 6,
+   "start": 0.0,
+   "thinkStart": 0.6,
+   "revealAt": 4.6,
+   "end": 7.17,
+   "qAudio": "audio/gs-demo-grand-quiz/q1.mp3",
+   "aAudio": "audio/gs-demo-grand-quiz/a1.mp3",
+   "qDur": 1.62,
+   "aDur": 1.72
+  },
+  {
+   "mode": "duel",
+   "question": "WHICH IS THE REAL",
+   "target": "GERMANY",
+   "flags": [
+    "de",
+    "fake/de-flip"
+   ],
+   "correct": 0,
+   "level": "EASY",
+   "fact": "Black on top, gold at the bottom.",
+   "round": 2,
+   "total": 6,
+   "start": 7.17,
+   "thinkStart": 7.77,
+   "revealAt": 11.77,
+   "end": 14.68,
+   "qAudio": "audio/gs-demo-grand-quiz/q2.mp3",
+   "aAudio": "audio/gs-demo-grand-quiz/a2.mp3",
+   "qDur": 2.38,
+   "aDur": 2.06
+  },
+  {
+   "mode": "choice",
+   "question": "WHICH FLAG IS THIS?",
+   "flags": [
+    "br"
+   ],
+   "options": [
+    "PORTUGAL",
+    "ARGENTINA",
+    "COLOMBIA",
+    "BRAZIL"
+   ],
+   "correct": 3,
+   "level": "EASY",
+   "fact": "Brazil: 27 stars in the night sky.",
+   "round": 3,
+   "total": 6,
+   "start": 14.68,
+   "thinkStart": 15.28,
+   "revealAt": 19.28,
+   "end": 22.22,
+   "qAudio": "audio/gs-demo-grand-quiz/q3.mp3",
+   "aAudio": "audio/gs-demo-grand-quiz/a3.mp3",
+   "qDur": 1.52,
+   "aDur": 2.09
+  },
+  {
+   "mode": "duel",
+   "question": "WHICH ONE IS",
+   "target": "ROMANIA",
+   "flags": [
+    "td",
+    "ro"
+   ],
+   "correct": 1,
+   "level": "MEDIUM",
+   "fact": "Romania's blue is lighter than Chad's.",
+   "round": 4,
+   "total": 6,
+   "start": 24.32,
+   "thinkStart": 24.92,
+   "revealAt": 28.92,
+   "end": 31.89,
+   "qAudio": "audio/gs-demo-grand-quiz/q4.mp3",
+   "aAudio": "audio/gs-demo-grand-quiz/a4.mp3",
+   "qDur": 2.14,
+   "aDur": 2.12
+  },
+  {
+   "mode": "choice",
+   "question": "WHICH FLAG IS THIS?",
+   "flags": [
+    "kz"
+   ],
+   "options": [
+    "KYRGYZSTAN",
+    "KAZAKHSTAN",
+    "UZBEKISTAN",
+    "MONGOLIA"
+   ],
+   "correct": 1,
+   "level": "MEDIUM",
+   "fact": "A golden eagle under the sun.",
+   "round": 5,
+   "total": 6,
+   "start": 31.89,
+   "thinkStart": 32.49,
+   "revealAt": 36.49,
+   "end": 39.69,
+   "qAudio": "audio/gs-demo-grand-quiz/q5.mp3",
+   "aAudio": "audio/gs-demo-grand-quiz/a5.mp3",
+   "qDur": 1.75,
+   "aDur": 2.35
+  },
+  {
+   "mode": "duel",
+   "question": "WHICH IS THE REAL",
+   "target": "SOUTH AFRICA",
+   "flags": [
+    "fake/za-flip",
+    "za"
+   ],
+   "correct": 1,
+   "level": "MEDIUM",
+   "fact": "Red on top, blue below.",
+   "round": 6,
+   "total": 6,
+   "start": 39.69,
+   "thinkStart": 40.29,
+   "revealAt": 44.29,
+   "end": 46.86,
+   "qAudio": "audio/gs-demo-grand-quiz/q6.mp3",
+   "aAudio": "audio/gs-demo-grand-quiz/a6.mp3",
+   "qDur": 1.85,
+   "aDur": 1.72
+  }
+ ],
+ "levels": [
+  {
+   "at": 22.22,
+   "dur": 2.1,
+   "level": "MEDIUM",
+   "audio": "audio/gs-demo-grand-quiz/level4.mp3"
+  }
+ ],
+ "outro": {
+  "text": "HOW MANY DID YOU GET?",
+  "sub": "50 MORE ROUNDS IN THE FULL SHOW",
+  "dur": 2.6,
+  "start": 46.86
+ },
+ "durationInSeconds": 49.46
+}

@@ -1,0 +1,182 @@
+"""COULD YOU PASS? — Broadcast Sound Pack V2. Python 3 + NumPy only.
+All signals synthesized from mathematical oscillators and seeded noise.
+Run: python generate.py. No external audio or sample dependencies.
+"""
+from pathlib import Path
+import csv, wave, zipfile
+import numpy as np
+
+SR = 44100
+OUT = Path(__file__).resolve().parent
+RNG = np.random.default_rng(20261207)
+TAU = 2*np.pi
+
+def time(d): return np.arange(round(d*SR))/SR
+
+def rms(x): return np.sqrt(np.mean(x*x))
+
+def edge(x, a=.001, r=.012):
+    x = x.copy()
+    for k, end in [(min(round(a*SR),len(x)//2),False),(min(round(r*SR),len(x)//2),True)]:
+        if k:
+            ramp = np.sin(np.linspace(0,np.pi/2,k))**2
+            if end: x[-k:] *= ramp[::-1]
+            else: x[:k] *= ramp
+    return x
+
+def band(d, lo, hi):
+    n=round(d*SR); z=RNG.standard_normal(n); f=np.fft.rfftfreq(n,1/SR)
+    # Smooth frequency responses, no hard spectral edges.
+    h=(f*f/(f*f+lo*lo))*np.exp(-.5*(f/hi)**4)
+    x=np.fft.irfft(np.fft.rfft(z)*h,n=n)
+    return x/(rms(x)+1e-12)
+
+def note(m): return 440*2**((m-69)/12)
+
+def mix(d, events):
+    x=np.zeros(round(d*SR))
+    for s,y in events:
+        i=round(s*SR); n=min(len(y),len(x)-i)
+        if n>0: x[i:i+n]+=y[:n]
+    return x
+
+def room(x, wet=.12):
+    # Short, dark, sparse early reflections; not a big artificial reverb.
+    y=x.copy()
+    for delay,g in [(0.017,.43),(.031,-.23),(.047,.24),(.071,.13),(.103,-.08)]:
+        k=round(delay*SR)
+        if k<len(x): y[k:]+=wet*g*x[:-k]
+    return y
+
+def mallet(d,m,kind='wood',vel=1):
+    t=time(d); f=note(m)
+    modes={'wood':[(1,1,.20),(3.96,.14,.045),(9.05,.026,.014)],
+           'metal':[(1,1,.33),(2.01,.22,.13),(3.99,.09,.07),(6.12,.025,.025)],
+           'keys':[(1,1,.27),(2.002,.19,.12),(3.004,.07,.07),(4.01,.025,.03)]}[kind]
+    y=np.zeros_like(t)
+    for ratio,a,dec in modes:
+        y+=a*np.exp(-t/dec)*np.sin(TAU*f*ratio*t+RNG.uniform(-.13,.13))
+    y*=1-np.exp(-t/.0013)
+    y+=.04*band(d,900,4500)*np.exp(-t/.005)*(1-np.exp(-t/.0003))
+    return vel*edge(y,.0008,.018)
+
+def knock(d, f=760):
+    t=time(d)
+    y=(.70*np.sin(TAU*f*t)*np.exp(-t/.009)+.25*np.sin(TAU*f*1.72*t)*np.exp(-t/.005)+.16*np.sin(TAU*280*t)*np.exp(-t/.018))
+    y+=.19*band(d,650,5100)*np.exp(-t/.0035)
+    return edge(y,.00045,.006)
+
+def brush(d, slow=False):
+    # Layered low-mid cloth / paper movement, no pitch sweep, no white-noise hiss.
+    t=time(d); u=t/d
+    if slow:
+        env=(1-np.exp(-t/.14))*np.exp(-2.8*u)*(1-u)**1.4
+        dark=np.clip(u*1.2,0,1)
+    else:
+        # Asymmetric pass-by, with a soft trailing air pocket.
+        env=(u/.36)**1.7*np.exp(1.7*(1-u/.36))*(1-u)**.9
+        dark=np.clip((u-.12)*1.5,0,1)
+    lo=band(d,100,850); mid=band(d,350,2400); top=band(d,1200,4300)
+    fluct=1+.13*np.sin(TAU*13*t+.4)+.065*np.sin(TAU*29*t)
+    y=env*fluct*(.48*lo+(.38-.19*dark)*mid+(.09-.065*dark)*top)
+    # A quiet, low body of moving air rather than a resonant sci-fi whistle.
+    y+=.055*env*np.sin(TAU*(95*t-18*t*t/max(d,.01)))
+    return edge(y,.001,.025 if slow else .018)
+
+def soft_keys(d,m):
+    t=time(d); f=note(m)
+    # Warm struck electric-key timbre, attack overtones die before the fundamental.
+    p=TAU*f*t; a=(1-np.exp(-t/.006))*np.exp(-t/.39)
+    y=a*(np.sin(p+.32*np.exp(-t/.06)*np.sin(p*2))+.13*np.sin(2.001*p)+.045*np.sin(3.003*p))
+    return edge(y,.001,.04)
+
+def pluck_slide(d,f0,f1):
+    t=time(d); delta=f1-f0; tau=.025
+    p=TAU*(f1*t-delta*tau*(1-np.exp(-t/tau)))
+    y=(np.sin(p)+.16*np.sin(2*p)*np.exp(-t/.045)+.04*np.sin(3*p))*np.exp(-t/.086)*(1-np.exp(-t/.003))
+    return edge(y,.001,.025)
+
+def drum(d, f=180, vel=1):
+    t=time(d); p=TAU*(f*t+42*.012*(1-np.exp(-t/.012)))
+    y=.53*np.sin(p)*np.exp(-t/.055)+.16*np.sin(p*1.56)*np.exp(-t/.025)+.28*band(d,450,3600)*np.exp(-t/.019)
+    return vel*edge(y,.0008,.012)
+
+def chord(d, notes, vel=1):
+    return mix(d,[(i*.009,vel*(.84**i)*soft_keys(d-i*.009,m)) for i,m in enumerate(notes)])
+
+def groove(d,bpm,relaxed=False):
+    n=round(d*SR); beat=60/bpm; beats=round(d/beat); x=np.zeros(n)
+    def add(s,y):
+        np.add.at(x,(round(s*SR)+np.arange(len(y)))%n,y)
+    def bass(d,m):
+        t=time(d); p=TAU*note(m)*t
+        return edge((np.sin(p)+.17*np.sin(2*p)+.055*np.sin(3*p))*np.exp(-t/.27)*(1-np.exp(-t/.009)),.002,.055)
+    def hat(d,vel):
+        t=time(d); return vel*edge((.7*band(d,3000,8500)+.3*band(d,1400,4500))*np.exp(-t/.024),.0008,.012)
+    def kick():
+        t=time(.22); p=TAU*(48*t+63*.017*(1-np.exp(-t/.017)))
+        return edge(np.sin(p)*np.exp(-t/.053),.0015,.028)
+    # Repeating harmonic pedal, understated syncopation, slightly humanized hats.
+    for i in range(beats):
+        s=i*beat; pos=i%4
+        if pos in (0,2): add(s,(.22 if relaxed else .29)*kick())
+        if pos in (1,3): add(s+.012,.075*drum(.13,185))
+        if pos in (0,2,3): add(s+(.0 if pos!=3 else beat*.48),(.27 if relaxed else .35)*bass(beat*(.88 if pos!=3 else .51),38 if pos!=2 else 45))
+        for j in (0,1):
+            add(s+j*beat/2+(.012 if j else .004),hat(.085, (.068 if j else .039)*RNG.uniform(.83,1.14)))
+        if pos in (1,3): add(s+beat*.48,.045*soft_keys(beat*.66,62))
+    # Continuous periodic low bed: exact integer cycle counts over file length.
+    t=np.arange(n)/SR
+    for f,a,p in [(73.4,.009,.4),(110,.005,1.6)]:
+        cycles=round(f*d); x+=a*np.sin(TAU*cycles*t/d+p)
+    # Rotate to a quiet point within a beat, rather than fading to silence at the seam.
+    # Every event, including its tail, is already circularly placed.
+    x=np.roll(x,-round(beat*.31*SR))
+    return x
+
+sounds={}
+def put(name,d,x,peak):
+    assert len(x)==round(d*SR),name
+    sounds[name]=(d,x,peak)
+
+# Transition sound: a short, dark textile swish, gentle body, no click or pitch sweep.
+put('whoosh',.4,brush(.4),-12)
+t=time(3); p=TAU*(210*t-50*t*t/3); low=.065*np.sin(p)*np.exp(-t/.95)*(1-np.exp(-t/.04))
+put('zoom-out',3,brush(3,True)+edge(low,.002,.055),-12)
+put('zoom-reveal',.7,room(mix(.7,[(0,mallet(.63,76,'metal')),(.115,mallet(.57,83,'metal',.78))])), -10)
+put('blitz-flip',.2,mix(.2,[(0,.55*brush(.145)),(.092,.36*knock(.088,930))]),-12)
+put('blitz-pop',.35,room(pluck_slide(.35,365,520),.07),-11)
+put('tick',.08,knock(.08,690),-15)
+put('tick-final',.12,knock(.12,890),-13)
+put('correct',.6,room(mix(.6,[(0,mallet(.43,69,'keys')),(.085,mallet(.40,73,'keys',.85)),(.17,mallet(.43,76,'metal',.83)),(.17,.18*soft_keys(.43,57))])), -9)
+put('wrong',.5,room(mix(.5,[(0,mallet(.23,48,'wood',.84)),(.16,mallet(.34,45,'wood',.72))]),.05),-12)
+roll=[(.014+i*.045,drum(.10,170, .045+i*.009)) for i in range(10)]
+put('level-up',1.2,room(mix(1.2,roll+[(0,mallet(.44,62,'keys',.68)),(.14,mallet(.45,66,'keys',.76)),(.28,mallet(.5,69,'keys',.86)),(.43,chord(.77,[62,66,69,74],.67)),(.43,.34*drum(.19,120))])), -8)
+put('bonus',1,room(mix(1,[(0,mallet(.62,74,'metal',.85)),(.16,mallet(.65,78,'metal',.78)),(.32,mallet(.68,81,'metal',.9))])), -10)
+put('score-check',.8,room(mix(.8,[(0,chord(.18,[57,64],.70)),(.18,chord(.18,[59,66],.65)),(.37,chord(.43,[62,66,69],.78)),(.37,.2*drum(.18,125))])), -10)
+put('final-fanfare',2,room(mix(2,[(0,chord(.27,[55,62,67],.78)),(.27,chord(.25,[57,64,69],.72)),(.54,chord(.34,[59,66,71],.78)),(.87,chord(1.13,[55,62,67,71,74],.85)),(.87,.42*drum(.25,105)),(.87,.08*band(.55,1900,6500)*np.exp(-time(.55)/.13)),(.12,mallet(.36,74,'keys',.45)),(.54,mallet(.4,78,'keys',.50)),(.87,mallet(.8,79,'metal',.36))])), -8)
+put('music-loop-short',30,groove(30,120),-20)
+put('music-loop-long',60,groove(60,100,True),-22)
+
+rows=[]
+for name,(duration,x,peak) in sounds.items():
+    loop=name.startswith('music-loop')
+    if not loop: x=edge(x,.0007,.008)
+    x=x*(10**(peak/20)/np.max(np.abs(x)))
+    pcm=np.rint(x*32767).astype('<i2'); path=OUT/(name+'.wav')
+    with wave.open(str(path),'wb') as w:
+        w.setparams((1,2,SR,0,'NONE','not compressed')); w.writeframes(pcm.tobytes())
+    with wave.open(str(path),'rb') as w:
+        assert (w.getnchannels(),w.getsampwidth(),w.getframerate(),w.getnframes())==(1,2,SR,round(duration*SR))
+        y=np.frombuffer(w.readframes(w.getnframes()),dtype='<i2').astype(float)/32768
+    db=20*np.log10(np.max(np.abs(y))); onset=np.flatnonzero(y!=0)[0]*1000/SR
+    jump=abs(y[0]-y[-1]); neighborhood=np.r_[np.diff(y[-441:]),np.diff(y[:441])]
+    local_p95=np.percentile(np.abs(neighborhood),95); seam_ok=jump<=max(2/32768,local_p95*2)
+    assert db<=-1 and onset<5 and seam_ok,(name,db,onset,jump,local_p95)
+    rows.append([path.name,duration,round(db,2),round(onset,3),round(rms(y[-441:]),7),round(rms(y[:441]),7),round(jump,7),round(local_p95,7),'PASS' if seam_ok else 'FAIL','circular' if loop else 'faded'])
+with (OUT/'validation.csv').open('w',newline='') as f:
+    w=csv.writer(f); w.writerow(['file','seconds','peak_dBFS','onset_ms','last_10ms_RMS_FS','first_10ms_RMS_FS','seam_jump_FS','local_diff_p95_FS','seam_test','boundary_type']); w.writerows(rows)
+with zipfile.ZipFile(OUT.parent/'quiz-soundpaket-v2.zip','w',zipfile.ZIP_DEFLATED) as z:
+    for name in sorted(sounds): z.write(OUT/(name+'.wav'),name+'.wav')
+    for name in ['generate.py','validation.csv']: z.write(OUT/name,name)
+print(*rows,sep='\n')
