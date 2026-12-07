@@ -940,7 +940,7 @@ def produce_one(p):
     log(f'Produziere {name} ({fmt_of(item)})')
     try:
         story = item['story']
-        if story.get('type') not in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight', 'gameshowv3') and story.get('layout') != 'exam':
+        if story.get('type') not in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight', 'gameshowv3', 'flagzoom', 'flagblitzshort') and story.get('layout') != 'exam':
             # Besitzer 25.11.: tvshow (und alle alten Quiz-Layouts) gelöscht – jedes Quiz läuft im Prüfungsbogen-Look
             log(f"Layout {story.get('layout') or 'comic'} ist abgeschaltet – nutze exam")
             story['layout'] = 'exam'
@@ -957,6 +957,14 @@ def produce_one(p):
                 v3voice.main(sp)
                 story = item['story'] = json.loads((ROOT / 'stories' / f'{name}.src.timed.json').read_text(encoding='utf-8'))
             story['type'], story['format'] = 'gameshowv3', 'long'
+        elif story.get('type') in ('flagzoom', 'flagblitzshort'):
+            # Growth V1: Flag Zoom / Flag Blitz Short – Stimme + Zeitplan (autopilot/growth/voice.py), QA vor dem Render
+            from growth import voice as gvoice, qa as gqa
+            story['id'] = name
+            story = item['story'] = gvoice.build_zoom(story) if story['type'] == 'flagzoom' else gvoice.build_blitz(story)
+            errs = gqa.check_story(story)
+            if errs:
+                raise RuntimeError('Growth-QA: ' + '; '.join(errs))
         elif story.get('type') == 'flashlight':
             # Flashlight Flag Quiz: Sprecher + 3 Länder-Bälle mit eigenen Stimmen (autopilot/flashlight_voice.py)
             import flashlight_voice
@@ -976,7 +984,7 @@ def produce_one(p):
         else:
             story['audio'] = f'audio/{name}.mp3'
             build_audio(item, ROOT / 'public' / 'audio' / f'{name}.mp3')
-        if story.get('type') in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight', 'gameshowv3'):
+        if story.get('type') in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight', 'gameshowv3', 'flagzoom', 'flagblitzshort'):
             pass
         elif story.get('layout') == 'stick':
             # 2D-Strichmännchen-Look: KI-Doodle-Clips von LTX statt echter B-Roll-Fotos

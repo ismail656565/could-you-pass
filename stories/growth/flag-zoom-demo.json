@@ -1,0 +1,152 @@
+{
+ "id": "flag-zoom-demo",
+ "type": "flagzoom",
+ "title": "Guess the Flag Before It Zooms Out! #1",
+ "hook": {
+  "text": "GUESS BEFORE IT ZOOMS OUT",
+  "key": "zoom-before",
+  "start": 0,
+  "end": 1.8
+ },
+ "timing": {
+  "zoom": 3.0,
+  "gap": 0.2,
+  "tail": 0.25,
+  "outro": 1.0
+ },
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.08,
+ "outro": {
+  "text": "GOT 5/5?",
+  "sub": "TRY ALL 50 FLAGS!",
+  "start": 30.69
+ },
+ "rounds": [
+  {
+   "level": "EASY",
+   "flag": "ca",
+   "name": "Canada",
+   "options": [
+    "Peru",
+    "Canada",
+    "Austria",
+    "Lebanon"
+   ],
+   "correct": 1,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "q": "Name this flag before it zooms out!",
+   "a": "Canada! The maple leaf has eleven points.",
+   "start": 0.0,
+   "qAudio": "audio/flag-zoom-demo/q1.mp3",
+   "zoomEnd": 3.0,
+   "reveal": 3.2,
+   "aAudio": "audio/flag-zoom-demo/a1.mp3",
+   "aStart": 3.35,
+   "end": 6.0
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "br",
+   "name": "Brazil",
+   "options": [
+    "Portugal",
+    "Jamaica",
+    "Brazil",
+    "Mauritania"
+   ],
+   "correct": 2,
+   "focus": [
+    0.12,
+    0.5
+   ],
+   "q": "Flag two. Zooming out!",
+   "a": "Brazil! Its stars show the night sky over Rio.",
+   "start": 6.0,
+   "qAudio": "audio/flag-zoom-demo/q2.mp3",
+   "zoomEnd": 9.0,
+   "reveal": 9.2,
+   "aAudio": "audio/flag-zoom-demo/a2.mp3",
+   "aStart": 9.35,
+   "end": 12.19
+  },
+  {
+   "level": "HARD",
+   "flag": "ke",
+   "name": "Kenya",
+   "options": [
+    "Kenya",
+    "South Sudan",
+    "Malawi",
+    "Eswatini"
+   ],
+   "correct": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "q": "Number three. Look closely!",
+   "a": "Kenya! A Maasai shield and two spears.",
+   "start": 12.19,
+   "qAudio": "audio/flag-zoom-demo/q3.mp3",
+   "zoomEnd": 15.19,
+   "reveal": 15.39,
+   "aAudio": "audio/flag-zoom-demo/a3.mp3",
+   "aStart": 15.54,
+   "end": 17.98
+  },
+  {
+   "level": "EXPERT",
+   "flag": "kz",
+   "name": "Kazakhstan",
+   "options": [
+    "Uzbekistan",
+    "Mongolia",
+    "Kyrgyzstan",
+    "Kazakhstan"
+   ],
+   "correct": 3,
+   "focus": [
+    0.56,
+    0.64
+   ],
+   "q": "Expert level. Which flag?",
+   "a": "Kazakhstan! A golden eagle flies under the sun.",
+   "start": 17.98,
+   "qAudio": "audio/flag-zoom-demo/q4.mp3",
+   "zoomEnd": 20.98,
+   "reveal": 21.18,
+   "aAudio": "audio/flag-zoom-demo/a4.mp3",
+   "aStart": 21.33,
+   "end": 24.24
+  },
+  {
+   "level": "LEGEND",
+   "flag": "bt",
+   "name": "Bhutan",
+   "options": [
+    "Sri Lanka",
+    "Bhutan",
+    "Brunei",
+    "Nepal"
+   ],
+   "correct": 1,
+   "focus": [
+    0.62,
+    0.42
+   ],
+   "q": "Last one. Legend level!",
+   "a": "Bhutan! The Thunder Dragon. Got all five? Go again!",
+   "start": 24.24,
+   "qAudio": "audio/flag-zoom-demo/q5.mp3",
+   "zoomEnd": 27.24,
+   "reveal": 27.44,
+   "aAudio": "audio/flag-zoom-demo/a5.mp3",
+   "aStart": 27.59,
+   "end": 30.69
+  }
+ ],
+ "durationInSeconds": 31.69
+}

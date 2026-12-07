@@ -1,0 +1,73 @@
+{
+ "id": "flag-blitz-short-demo",
+ "type": "flagblitzshort",
+ "title": "Guess All 10 Flags in 30 Seconds!",
+ "hook": {
+  "text": "ALL 10 IN 30 SECONDS",
+  "spoken": "Ten flags, thirty seconds. Go!",
+  "key": "blitz-ten"
+ },
+ "timing": {
+  "per": 3.0,
+  "think": 2.0,
+  "outro": 1.2
+ },
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.08,
+ "outro": {
+  "text": "HOW MANY?",
+  "sub": "READY FOR 100 FLAGS?"
+ },
+ "rounds": [
+  {
+   "level": "EASY",
+   "flag": "jp",
+   "name": "Japan"
+  },
+  {
+   "level": "EASY",
+   "flag": "it",
+   "name": "Italy"
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "mx",
+   "name": "Mexico"
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "kr",
+   "name": "South Korea"
+  },
+  {
+   "level": "HARD",
+   "flag": "gr",
+   "name": "Greece"
+  },
+  {
+   "level": "HARD",
+   "flag": "np",
+   "name": "Nepal"
+  },
+  {
+   "level": "EXPERT",
+   "flag": "tz",
+   "name": "Tanzania"
+  },
+  {
+   "level": "EXPERT",
+   "flag": "lk",
+   "name": "Sri Lanka"
+  },
+  {
+   "level": "LEGEND",
+   "flag": "bt",
+   "name": "Bhutan"
+  },
+  {
+   "level": "LEGEND",
+   "flag": "ki",
+   "name": "Kiribati"
+  }
+ ]
+}

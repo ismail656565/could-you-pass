@@ -1,0 +1,113 @@
+{
+ "id": "flag-zoom-demo",
+ "type": "flagzoom",
+ "title": "Guess the Flag Before It Zooms Out! #1",
+ "hook": {
+  "text": "GUESS BEFORE IT ZOOMS OUT",
+  "key": "zoom-before"
+ },
+ "timing": {
+  "zoom": 3.0,
+  "gap": 0.2,
+  "tail": 0.25,
+  "outro": 1.0
+ },
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.08,
+ "outro": {
+  "text": "GOT 5/5?",
+  "sub": "TRY ALL 50 FLAGS!"
+ },
+ "rounds": [
+  {
+   "level": "EASY",
+   "flag": "ca",
+   "name": "Canada",
+   "options": [
+    "Peru",
+    "Canada",
+    "Austria",
+    "Lebanon"
+   ],
+   "correct": 1,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "q": "Name this flag before it zooms out!",
+   "a": "Canada! The maple leaf has eleven points."
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "br",
+   "name": "Brazil",
+   "options": [
+    "Portugal",
+    "Jamaica",
+    "Brazil",
+    "Mauritania"
+   ],
+   "correct": 2,
+   "focus": [
+    0.12,
+    0.5
+   ],
+   "q": "Flag two. Zooming out!",
+   "a": "Brazil! Its stars show the night sky over Rio."
+  },
+  {
+   "level": "HARD",
+   "flag": "ke",
+   "name": "Kenya",
+   "options": [
+    "Kenya",
+    "South Sudan",
+    "Malawi",
+    "Eswatini"
+   ],
+   "correct": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "q": "Number three. Look closely!",
+   "a": "Kenya! A Maasai shield and two spears."
+  },
+  {
+   "level": "EXPERT",
+   "flag": "kz",
+   "name": "Kazakhstan",
+   "options": [
+    "Uzbekistan",
+    "Mongolia",
+    "Kyrgyzstan",
+    "Kazakhstan"
+   ],
+   "correct": 3,
+   "focus": [
+    0.56,
+    0.64
+   ],
+   "q": "Expert level. Which flag?",
+   "a": "Kazakhstan! A golden eagle flies under the sun."
+  },
+  {
+   "level": "LEGEND",
+   "flag": "bt",
+   "name": "Bhutan",
+   "options": [
+    "Sri Lanka",
+    "Bhutan",
+    "Brunei",
+    "Nepal"
+   ],
+   "correct": 1,
+   "focus": [
+    0.62,
+    0.42
+   ],
+   "q": "Last one. Legend level!",
+   "a": "Bhutan! The Thunder Dragon. Got all five? Go again!"
+  }
+ ]
+}
