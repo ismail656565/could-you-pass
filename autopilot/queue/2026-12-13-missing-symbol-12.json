@@ -1,0 +1,132 @@
+{
+ "id": "missing-symbol-12",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #12: Spot the Real Somalia – Can You Get 5/5? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Somalia, Cameroon, Rwanda, Burundi and Equatorial Guinea.\nComment your score out of 5 👇\n\nFollow – Missing Symbol #13 drops soon! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "african flags quiz",
+   "somalia flag",
+   "cameroon flag",
+   "rwanda flag",
+   "burundi flag",
+   "equatorial guinea flag",
+   "shorts"
+  ],
+  "comment": "Follow for #13 soon 🔔 Comment your score /5 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-12",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #12",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #13 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "SOMALIA",
+    "a": {
+     "flag": "so",
+     "name": "Somalia"
+    },
+    "b": {
+     "flag": "fake/so-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Which is the real Somalia? Left, or right?",
+     "a": "Left! A white star on light blue."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "CAMEROON",
+    "a": {
+     "flag": "fake/cm-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "cm",
+     "name": "Cameroon"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Cameroon?",
+     "a": "Right! A gold star in the red stripe."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "RWANDA",
+    "a": {
+     "flag": "fake/rw-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "rw",
+     "name": "Rwanda"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Rwanda?",
+     "a": "Right! A golden sun with twenty four rays."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "BURUNDI",
+    "a": {
+     "flag": "bi",
+     "name": "Burundi"
+    },
+    "b": {
+     "flag": "fake/bi-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Burundi?",
+     "a": "Left! Three red stars in the white circle."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "EQUATORIAL GUINEA",
+    "a": {
+     "flag": "fake/gq-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "gq",
+     "name": "Equatorial Guinea"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Equatorial Guinea?",
+     "a": "Right! A tree and six stars in the middle. Follow for number thirteen! Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

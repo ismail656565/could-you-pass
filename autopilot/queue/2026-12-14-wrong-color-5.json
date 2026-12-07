@@ -1,0 +1,133 @@
+{
+ "id": "wrong-color-5",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #shorts",
+  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 USA, Denmark, South Korea, Egypt and Uganda.\nComment your score out of 5 👇\n\nFollow – Wrong Color Flag Quiz #6 drops soon! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), recolored versions by us. Music: original.",
+  "tags": [
+   "flag quiz",
+   "which color is wrong",
+   "flag colors quiz",
+   "guess the flag",
+   "spot the real flag",
+   "usa flag",
+   "denmark flag",
+   "south korea flag",
+   "egypt flag",
+   "uganda flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for Wrong Color #6 soon 🔔 Comment your score /5 AND your country 👇\nWhich flag color do YOU always get wrong? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "wrong-color-5",
+  "type": "flagduel",
+  "title": "Wrong Color Flag Quiz #5",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #6 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "USA",
+    "a": {
+     "flag": "fake/us-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "us",
+     "name": "USA"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "One color is wrong. Which is the real USA?",
+     "a": "Right! Red and white stripes, thirteen in total."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "DENMARK",
+    "a": {
+     "flag": "dk",
+     "name": "Denmark"
+    },
+    "b": {
+     "flag": "fake/dk-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Denmark?",
+     "a": "Left! A white cross on red. One of the oldest flags still in use."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "SOUTH KOREA",
+    "a": {
+     "flag": "fake/kr-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "kr",
+     "name": "South Korea"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real South Korea?",
+     "a": "Right! Red on top, blue on the bottom."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "EGYPT",
+    "a": {
+     "flag": "eg",
+     "name": "Egypt"
+    },
+    "b": {
+     "flag": "fake/eg-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Egypt?",
+     "a": "Left! Red, white, and black, with a golden eagle."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "UGANDA",
+    "a": {
+     "flag": "ug",
+     "name": "Uganda"
+    },
+    "b": {
+     "flag": "fake/ug-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Uganda?",
+     "a": "Left! Black, yellow, and red, with a crested crane. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}
