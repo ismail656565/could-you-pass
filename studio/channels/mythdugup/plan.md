@@ -1,8 +1,7 @@
-# Plan 2026-12-06
-Update 06.12. evening: Alexander tomb claim (discovery) 53 in < 1 day vs. Bitcoin 33, Apple 3 → discovery still ahead; the 3 next episodes stay as written. Ramla bowls (027) + WhatsApp SIM (028) just uploaded → 029 = DISCOVERY as planned.
-Data (news median ~25): DISCOVERY "Looters Stripped This Maya City. They Missed Two Royal Tombs" 202 in ~1 day (8× news median, best short since Troy), Massaga "…Vanished. It May Be Under a Field" 20, Alexander tomb claim (026) just uploaded. Tech news: Google opt-out 67, Netflix 36, Nvidia 29, Bitcoin 24, Apple 3, gas lawsuit 6. Longs: Buffett 0, all news longs 0–2 views.
-Verdict: discovery news beats tech news (avg 111 vs ~25 even if 026 stays at 0) → DISCOVERY 2 of 3 from now on. Within discovery, the CONCRETE find with a contrast ("looters stripped it – they missed two tombs") won; the hedged "may be under a field" lost → no "may/maybe" in titles. Longs stay PAUSED (Buffett < 100 after 48 h).
-Competitors (05.12. scan): all outliers are news/commentary LONGS (ColdFusion PptRrzYY61w 3.2×, TLDR 9R_rvQbJvzQ 3.3×, Matt Cullen) – no short-form reference; titles = one subject + curiosity gap ("…Goes Deeper than You Think"). vidIQ discovery-mystery pattern (sealed cave 10×, burned scroll read by AI 12×) matches our Maya result.
+# Plan 2026-12-07
+Data (news median ~25): DISCOVERY Maya "…They Missed Two Royal Tombs" 202, Alexander tomb 98, Ramla magic bowls 67 in 21 h, Massaga 20 → discovery avg ~97; TECH Google opt-out 68, Netflix 36, Bitcoin short 35, gas lawsuit 6, Apple 3, WhatsApp SIM 7 (4 h). Longs: Buffett 0, SpaceX 2, Bitcoin-quantum long uploaded 07.12. by the news-long task although longs are PAUSED.
+Verdict: discovery beats tech ~4× → DISCOVERY 2 of 3 stays (final verdict 09.12.). Contrast titles (Maya, bowls "No One Had Found… Then Two Turned Up") beat question/claim titles. Longs remain PAUSED – every news long so far ≤ 2 views.
+Competitors (07.12. scan, thumbnails): only news/commentary LONGS (TLDR 9R_rvQbJvzQ 3.3×, ColdFusion PptRrzYY61w 3.2×, Matt Cullen, Logically Answered, TechLinked) – no short reference; titles = one subject + curiosity gap. No change.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
@@ -23,17 +22,17 @@ Competitors (05.12. scan): all outliers are news/commentary LONGS (ColdFusion Pp
 - Real people: generic figures/text only. "alleged"/"reportedly" for anything unproven.
 
 ## Queue
-026-alexander-tomb-claim uploaded. Next writer number = 027.
+026–028 uploaded, 029-sahura-wrong-room (public 07.12. 19:30), 030-ice-age-ivory-birds (08.12. 13:00). Next writer number = 031.
 
 ## Next 3 episodes
-1. 027 – DISCOVERY NEWS #4: writer picks the strongest concrete find of the last 7 days (gold, tomb, shipwreck, sealed chamber, readable text – object with a number), title on the Maya pattern. First frame "NEW FIND" + object huge. Why: exploit Maya 202.
-2. 028 – TECH "affects YOU": a setting/price/feature change on a mass app or device < 72 h, title "Your [App] [Does X] Now. Here's How to Turn It Off. #shorts" (only if an opt-out exists, else "Here's Why"). Why: Google opt-out 67 = best tech short.
-3. 029 – DISCOVERY NEWS #5, preferably a different region than 027 (e.g. Egypt/Rome/shipwreck vs. Maya), same title rule. Why: exploit.
+1. 031 – DISCOVERY NEWS (exploit Maya 202 / bowls 67): strongest concrete find of the last 7 days NOT from Egypt or the Ice Age (029/030 just covered those) – shipwreck, Roman/Greek hoard, sealed tomb, readable inscription; title "[Setback/old belief]. [They Missed / Then They Found] [Concrete Thing + number]. #shorts". First frame "NEW FIND" + object huge.
+2. 032 – TECH "affects YOU": setting/price/feature change on a mass app/device < 72 h with an opt-out; title "Your [App] [Does X] Now. Here's How to Turn It Off. #shorts". Skip if nothing qualifies → then another DISCOVERY.
+3. 033 – DISCOVERY NEWS, different region than 031, same title rule.
 
 ## Experiments
-- DISCOVERY NEWS: Massaga 20, Maya 202, 026 pending → share raised to 2 of 3 now; final verdict 09.12. (avg of last 3 ≥ 75 → recommend the owner moves the channel back toward discoveries/legend-with-new-find).
-- Contrast title ("They Missed…") vs. hedged title ("May Be…"): 027 + 029.
-- Longs: STOPPED (Buffett 0, five news longs ≤ 2 views).
+- DISCOVERY NEWS 2 of 3: final verdict 09.12. (avg of last 3 discovery shorts ≥ 75 → recommend the owner moves the channel toward discoveries).
+- Contrast title vs. hedged title: contrast leads (Maya 202, bowls 67 vs. Massaga 20).
+- Longs: STOPPED (Buffett 0, SpaceX 2, all news longs ≤ 2 views). The separate news-long task should not produce new longs until a short passes 300 views.
 
 ## Do not
 - No "may/maybe/could/claim" in titles. No stories > 7 days. No B2B mergers, sports rulings, retail records, crypto price moves, court cases without a consumer consequence. No old legends without a NEW find. No pseudo-archaeology as fact. No accusations against private individuals, minors, sexual violence, suicide, ongoing attacks, election predictions, medical advice. No copied headlines.

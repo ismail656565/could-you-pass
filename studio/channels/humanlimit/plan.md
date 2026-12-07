@@ -1,8 +1,7 @@
-# Plan 2026-12-06
-Update 06.12. evening: Clot PATH now 1,198 (≈ 2nd best ever) → PATH 1 in 2 confirmed; plan unchanged.
-Data (median of shorts ≥ 48 h ~365): Space taller 1,802, CLOT PATH 1,095 in < 1 day (new PATH format, 2nd-best ever), Death zone 796, Cut-to-scar 584, New skeleton 565, Space bones 370, Stomach acid 360 (~1.5 days), Space muscles 183, Space eyes 126. Kidney stone (small→huge) just uploaded.
-Verdict: PATH ("X breaks off/enters your body. Here's where it goes.") is the strongest new format – a journey with a destination gives the viewer a reason to stay to the end. PROCESS (stage by stage) stays proven (cut-to-scar 584). Space: still max 1 in 4 (muscles 183, eyes 126 → only the strongest visuals).
-Competitors (05.12. scan): Morbidly Curious z11KybjFy_c (207×, 5.6M), qOYNrwIcRpA (60×), S6jnIYRWIUE (37×), SFuIAvGNIdA (28×). Thumbs/frames: ONE glowing translucent subject centre on near-black, one yellow word caption mid-frame ("DOWN"), title "This [X] [does extreme thing]". Adopted: glowing translucent body part on black + one yellow word card. THE UNFILMED (celebrity moments) off-niche.
+# Plan 2026-12-07
+Data (median of shorts ≥ 48 h ~365): Space taller 1,802, CLOT PATH 1,231, Death zone 796, Cut-to-scar 583, New skeleton 565, Stomach digesting itself 417, Space bones 370, Space muscles 186, Space eyes 126; KIDNEY STONE (small→huge) 333 in 24 h. Swallowed gum (PATH #2) goes public today 17:30.
+Verdict: PATH stays the lead format (clot 1,231 = 2nd best ever). Small→huge #1 (kidney 333 day 1) is borderline – one more test (017) decides. Process stays proven. Space max 1 in 4.
+Competitors (07.12. scan, thumbnails): Morbidly Curious z11KybjFy_c 164× (5.6M, "This Fish Becomes Part of His Mate's Body"), qOYNrwIcRpA 49×, S6jnIYRWIUE 29.5× "This Bug Becomes A Fish's Tongue" – the winning idea is "something foreign BECOMES PART of a body". One glowing translucent subject on near-black + one yellow word. Adopted as our own HUMAN version: fetal microchimerism ("Your Mom's Cells Are Still Living Inside You") = experiment 018. THE UNFILMED + I Found Out off-niche.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
@@ -21,18 +20,19 @@ Competitors (05.12. scan): Morbidly Curious z11KybjFy_c (207×, 5.6M), qOYNrwIcR
 - End with the real study/number; safety line in the description. All facts 2 sources (NIH/NHS/NASA/Cleveland Clinic/Mayo level). Myths get "Myth:" / "Fact:" only with sources.
 
 ## Queue
-012-clot-path (05.12.), 013-kidney-stone (uploaded). Next writer number = 014.
+012-clot-path, 013-kidney-stone uploaded, 014-swallowed-gum (public 07.12.), 015-bruise-colours written. Next writer number = 016.
 
 ## Next 3 episodes
-1. 014-swallowed-gum – PATH exploit: "You Swallowed Your Gum. Here's Where It Goes. 🫧 #shorts". Hook: "You just swallowed your gum." L2: "The 7-year myth? Wrong – but your stomach can't break it down." Stops: oesophagus → stomach (acid can't dissolve the gum base) → small intestine → colon → out, typically within days (use exactly the timing Mayo Clinic/Cleveland Clinic + 1 give). Glowing pink dot travelling through a translucent gut, card "7 YEARS?". Safety line: large amounts can cause blockages, esp. in children (only as sourced). Why: exploit PATH (clot 1,095) + everyday "what happens if" (vidIQ held-in poop 14×). (written: 014-swallowed-gum)
-2. 015-bruise-colours – PROCESS exploit: "How a Bruise Changes Colour. Day by Day. 🟣 #shorts". Hook: "Bump your arm. Blood leaks under your skin." Stages: red → blue/purple → green (biliverdin) → yellow-brown (bilirubin) → gone; "DAY {n}" counter only with the ranges the sources give (NHS/Cleveland Clinic + 1). Skin close-up, colour shifts per line, card "DAY 1". Why: process format (cut-to-scar 584). (written: 015-bruise-colours)
-3. 016-breath-path – PATH exploit #2: "You Take One Breath. Here's Where the Oxygen Goes. 🫁 #shorts". Hook: "Breathe in. Now follow that air." Stops: nose → trachea → bronchi → alveoli (sourced count, ~hundreds of millions) → red blood cell → heart → a muscle cell, total time only if sourced. Glowing blue dot turning red at the alveoli. Why: second PATH test (one variable: journey with a happy destination vs. clot danger).
-Then 017-stomach-stretch (small→huge, "Your Stomach Starts the Size of a Fist. Then It Stretches. 🎈") and 018-space-puffy-face (space exploit, fluid shift ~2 L – verify NASA + 1).
+1. 016-breath-path – PATH exploit #3: "You Take One Breath. Here's Where the Oxygen Goes. 🫁 #shorts". Hook: "Breathe in. Now follow that air." Stops: nose → trachea → bronchi → alveoli (sourced count, hundreds of millions) → red blood cell → heart → a muscle cell; total time only if sourced. Glowing blue dot turning red at the alveoli. Why: PATH (clot 1,231), one variable: happy destination vs. danger.
+2. 017-stomach-stretch – SMALL→HUGE #2 (decides the lane): "Your Stomach Starts the Size of a Fist. Then It Stretches. 🎈 #shorts". Empty volume vs. full capacity only as sourced (2 sources, e.g. Cleveland Clinic + textbook/NIH); stretch receptors → "full" signal delay. Translucent glowing stomach inflating on black, card "FIST". No eating challenges, no diet advice. Why: verdict for small→huge (kidney 333).
+3. 018-mom-cells – EXPERIMENT (competitor z11KybjFy_c "becomes part of" pattern, human version): "Your Mom's Cells Are Still Living Inside You. 🧬 #shorts". Hook: "Some of your mom's cells never left you." L2: "And your mom may still carry some of yours – decades later." Path: cells cross the placenta → settle in organs → found in adults decades later (fetal/maternal microchimerism; use only what NIH/PubMed review + Scientific American/Smithsonian-level source state, include "in many people", no health claims). Glowing gold cells drifting from a translucent silhouette into another, card "STILL INSIDE". Why: competitor outlier pattern (164×) + "you" angle.
+Then 019-space-puffy-face (space, fluid shift – NASA + 1) and 020 = PATH #4 (writer picks: a splinter, a sip of water, or a drop of alcohol – no drinking advice).
 
 ## Experiments
-- PATH: 1,095 day 1 → 014 + 016; both ≥ median → PATH 1 in 2 permanently.
+- PATH: clot 1,231 → gum (014) + breath (016); both ≥ 365 → PATH 1 in 2 permanently.
 - Process format: PROVEN.
-- Small→huge (013-kidney, 017-stretch): verdict 7 days after publish; stop after 3 below median.
+- Small→huge: kidney 333 (day 1) → 017 decides; avg of both < 365 after 72 h → stop.
+- "Becomes part of you" (018): verdict 72 h after publish (≥ 365 → 1 in 5).
 - STOPPED: third-person case titles, reassuring second sentences, hour-by-hour timelines without 2 sources.
 
 ## Do not

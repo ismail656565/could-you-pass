@@ -1,8 +1,7 @@
-# Plan 2026-12-06
-Update 06.12. evening: Mincemeat (cinematic) 293 > median 170 → cinematic look may stay for strong stories; Garbo 20 / Sword 0 / Onoda just uploaded – verdicts on 08.12. New competitor outliers: American Veterans Center hCcdtM4Prps (21.3×) + 307B3AuXUNg (18.3×) = first-person QUOTE titles + yellow caption box over the person → experiment 018 below (quote title, one variable).
-Data (median of shorts ≥ 48 h ~170): Smoky (B tiny-vs-huge) 1,009, Stigler (B moral shock) 993, Panjandrum (A object) 519, Habakkuk 421, Mincemeat (CINEMATIC deception) 235 after ~1.5 days, Paradummies (A deception) 100, Garbo (deception) 11 and Sword captures 0 still too young.
-Verdict: B "one person/tiny animal + absurd mismatch + number" = only format near 1,000 (2/2). Paradummies 100 < 170 on its verdict day → format A is now GIANT OBJECTS ONLY; deception/espionage stories without an object are paused after Garbo (Mincemeat cinematic still gets its 10.12. verdict).
-Competitors (05.12. scan, thumbnails): AAF sYDwo5l9Hb8 (11.6×, wounded sergeant with a tommy gun) + BVxpJAr4jCc (20.5×, pilot cut his engine above a Zeppelin): realistic single figure/aircraft centre frame, white rounded caption box mid-frame, story = ONE person, ONE act against the odds. Same mismatch pattern we already exploit → keep B, adopt the mid-frame white caption box on frame 0.
+# Plan 2026-12-07
+Data (median of shorts ≥ 48 h ~170): Smoky 1,015, Stigler 993, Panjandrum 519, Habakkuk 421, SWORD CAPTURES (B person mismatch) 365 in 23 h, Mincemeat (cinematic) 293, Paradummies 100, GARBO (spy) 23 after 2 days. Onoda goes public today 18:30, wrong turn (PATH) 08.12.
+Verdict: B "one person/tiny animal + absurd mismatch + number" stays the only reliable format (Smoky, Stigler, Sword all ≥ 2× median). Garbo 23 confirms the stop of spy/deception shorts. No new format changes.
+Competitors (07.12. scan, thumbnails): AAF BVxpJAr4jCc 24.4× (pilot + Zeppelin, white caption box mid-frame), American Veterans Center hCcdtM4Prps 22.8× (first-person quote title), Forgotten Highlights xibBLbwT-0Q 9.2× "He bought a Rolls-Royce for $350 at 17. Then he became a billionaire." + VD7oNgUW4Gw 6.0× "She built bombers at 17. At 98, Congress finally honored her." → NEW pattern: TWO-AGE contrast title (young act → honour/payoff decades later). Adopted as experiment 019 with our own case.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always (painted episodes)
@@ -21,27 +20,27 @@ Competitors (05.12. scan, thumbnails): AAF sYDwo5l9Hb8 (11.6×, wounded sergeant
 - Every fact verified with 2 sources; personal accounts as "he later said". No glorified violence.
 
 ## Queue
-013-sword-captures (uploaded), 014-onoda (written, next upload). Next writer number = 015.
+013-sword-captures, 014-onoda (public 07.12.), 015-wrong-turn (08.12.), 016-christmas-truce (hold_until 2026-12-20), 017-tiny-animal (Cher Ami) written. Next writer number = 018.
 
 ## Next 3 episodes
-1. 015-wrong-turn – PATH experiment (engine `sprites`): "The Wrong Turn That Started World War I. #shorts". Hook: "This car took one wrong turn." L2: "The driver stopped to reverse – right next to the one man with a gun." Sarajevo 28 June 1914 (2 sources). Open car from above on a painted map; stamp "WRONG TURN". No likenesses, no depiction of the shooting itself. Why: experiment (one variable: route/map visual). (written: 015-wrong-turn)
-2. 016-christmas-truce – B SEASONAL, file episodes/016-christmas-truce/hold_until = "2026-12-20": "Enemies Stopped the War to Play Football. On Christmas. #shorts". Hook: "On Christmas Eve 1914, the shooting just… stopped." L2: "By morning, enemies were swapping gifts in no man's land." Facts (IWM + 1): unofficial, parts of the Western Front; football "reportedly". Stamp "TRUCE". Why: exploit B moral shock (Stigler 993) + seasonal search.
-3. 017-tiny-animal – B tiny-animal mismatch (Smoky 1,009 pattern): writer picks a verified NON-weapon rescue/messenger animal case (e.g. a messenger pigeon that delivered a message after being wounded – verify, 2 sources, own case, not one a competitor covered in the last 30 days), title "The [Tiny Animal] Who [Huge Result] #shorts", first frame = the tiny animal huge vs. a giant threat behind it. Why: exploit (Smoky = best video). (written: 017-tiny-animal – Cher Ami)
-Because 016 waits until 20.12., the writer continues with 017 and then 018-one-more – EXPERIMENT (competitor American Veterans Center hCcdtM4Prps/307B3AuXUNg: first-person QUOTE title; only variable = title pattern, story stays B person mismatch): "'Lord, Help Me Get One More.' He Saved 75 Men Without a Gun. #shorts". Desmond Doss, unarmed medic, Okinawa (Maeda Escarpment) 1945, lowered wounded men down the cliff one by one; Medal of Honor citation says about 75 – use the citation wording + 1 more source (US Army / CMOHS); the quote only as reported in those sources, else drop the quote and use "He Refused to Carry a Gun. He Saved 75 Men." Hook: "He refused to touch a rifle." Frame 0: lone medic silhouette (no likeness, no film imagery) at a cliff edge, yellow caption box with the quote over the figure. No gore. Verdict after 72 h vs. median 170.
+1. 018-one-more – EXPERIMENT quote title (AVC hCcdtM4Prps 22.8×; only variable = title pattern, story stays B): "'Lord, Help Me Get One More.' He Saved 75 Men Without a Gun. #shorts". Desmond Doss, unarmed medic, Okinawa (Maeda Escarpment) 1945, lowered wounded men down the cliff one by one; Medal of Honor citation says about 75 – citation wording + 1 more source (US Army / CMOHS); the quote only as reported there, else title "He Refused to Carry a Gun. He Saved 75 Men. #shorts". Hook: "He refused to touch a rifle." Frame 0: lone medic silhouette (no likeness, no film imagery) at a cliff edge, yellow caption box with the quote. No gore.
+2. 019-two-ages – EXPERIMENT two-age title (Forgotten Highlights xibBLbwT-0Q 9.2× / VD7oNgUW4Gw 6.0×; own case): "[He/She] [Did Brave/Absurd Act] at [young age]. At [old age], [Payoff]. #shorts". Writer picks a verified WWII case with BOTH ages documented (2 sources, e.g. official medal/honour announcement + archive/newspaper), NOT the bomber-builder or any case those channels covered in the last 30 days; ideas to verify: a teen who lied about his age to enlist and was decorated, a codebreaker/code talker honoured decades later. Hook = the young act ("He was 16. He lied to get on the ship."); L2 = the number; last line = the late honour. Frame 0: young figure silhouette, white caption box with the age "AGE 16". Why: competitor pattern + matches our B mismatch (tiny vs. huge).
+3. 020-b-person – B exploit (Smoky/Stigler/Sword pattern): writer picks ONE person + ONE absurd mismatch with a number (non-violent outcome preferred: rescue, refusal, escape), title "He [did X] With [absurdly small thing]. #shorts" or "The [Role] Who [Moral shock] #shorts", frame 0 = figure small vs. huge threat/object + white caption box 2–4 words. Not a story AAF/AVC/Forgotten Highlights used in the last 30 days.
+Long 002-stigler: build by 15.12. (see LONG).
 
 ## LONG (triggered by Stigler, now 993)
 - longs/002-stigler – CINEMATIC 16:9, 3–5 min (studio/cinematic.py): "The Enemy Pilot Who Let Them Live" (Charlie Brown's B-17, 20 Dec 1943, Franz Stigler escorted it out; they met again in 1990 – verify 2 sources). meta.json "thumb": {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left", "shot": <bomber close-up index>}. Publish on/around 20 Dec (anniversary): the writer builds it by 15.12. at the latest (spare-capacity run).
 
 ## Experiments
-- B mismatch: CONFIRMED (Smoky 1,009, Stigler 993). Order-quote hook: 014-onoda.
+- B mismatch: CONFIRMED (Smoky 1,015, Stigler 993, Sword 365 in 23 h).
+- Order-quote hook: 014-onoda (verdict 10.12.). Quote title: 018. Two-age title: 019. Each ≥ 170 after 72 h → keep in the B rotation.
 - Tiny-animal mismatch: 017 → ≥ median → 1 in 5 permanently.
-- E-CIN cinematic (011-mincemeat 235 at ~1.5 days): verdict 10.12. (≥ 300 = keep).
-- PATH format (015): verdict 7 days after publish.
-- Format A deceptions without an object: STOPPED (paradummies 100 < 170). Garbo (012) is the last; no more spy/deception shorts until a cinematic verdict says otherwise.
-- STOPPED: animal-soldier/weapon stories (Wojtek, bats, pigeons as weapons).
+- E-CIN cinematic (Mincemeat 293): verdict 10.12. (≥ 300 = keep).
+- PATH format (015 wrong turn): verdict 7 days after publish.
+- STOPPED: deception/spy shorts without an object (Paradummies 100, Garbo 23), animal-soldier/weapon stories.
 
 ## Do not
-- No glorifying violence, no gore, no real-person portraits, no swastikas/banned symbols, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (Cub pistols, Zeppelin engine cut, wounded sergeant tommy gun, Air Force One Baghdad, P-47 point-blank, Ploesti, Carentan bayonet, Khe Sanh C-130), no Simple History objects, no backstory before the twist, no new deception/spy shorts.
+- No glorifying violence, no gore, no real-person portraits, no swastikas/banned symbols, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (Cub pistols, Zeppelin engine cut, wounded sergeant tommy gun, Air Force One Baghdad, P-47 point-blank, Ploesti, Carentan bayonet, Khe Sanh C-130, Rolls-Royce at 17, bomber builder honoured at 98), no Simple History objects, no backstory before the twist, no new deception/spy shorts.
 
 ## 2026-11-30 – Format "Cinematic" (owner: shorts AND longs)
 - Engine: studio/cinematic.py + studio/vendor/cinematic (MIT). Investigator board: map, reconstructed documents (RECREATION), stamps, routes, one camera move, highlighter captions.

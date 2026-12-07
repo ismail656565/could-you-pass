@@ -1,9 +1,8 @@
-# Plan 2026-12-06
-Update 06.12. evening: gaming origins now 4/4 ≥ 1,000 (Pac-Man 1,297, Nintendo 1,060, Mario 1,035) → gaming stays 1 in 3 minimum; What-If 1,333. Plan unchanged.
+# Plan 2026-12-07
 
-Data (median of shorts ≥ 48 h ~560): WHAT IF Earth stopped spinning 1,331 (3D, 67.9 % viewed, 57 % stayed = best retention), Pac-Man name 1,278 (78.7 % viewed), 5 butt-breathers (list #1) 1,176 but only 51.5 % viewed / 35.5 % stayed, Hubble 730, bird 762, Nintendo playing cards 899 after ~1.5 days, Mario mustache 470 (< 1 day), Game Boy bomb 256, crows 343.
-Verdict: What-If PASSED the 1,000 bar → 1 per week. Gaming design/origin secrets 3/3 strong (Pac-Man, Nintendo, Mario pending). Lists bring views but lose viewers in the middle → shorter lists (25–30 s, faster items). Single-animal stories stay stopped.
-Competitors (05.12. scan): E. FRANK fSIlQncWQ2k (26.4×, 3.7M "5 Animals That Actually Hunt Humans"), MM11D58da28 (11.5×, "…Abilities That Defy Physics"), gx8KEjauask (11×): full-bleed real animal photo, eye toward camera, ONE white word in bold black outline mid-frame ("SMOOTH"), new photo every ~2 s. The Wildest Dose ExHcCDKOW1U (9.4×) look-alike danger. Pattern already adopted (photo look + one-word label); list 3 uses the look-alike danger hook with our own animals.
+Data (median of shorts ≥ 48 h ~730): WHAT IF Earth stopped spinning 1,345, Pac-Man name 1,295, MARIO mustache 1,203, list #1 butt-breathers 1,177, NINTENDO playing cards 1,131, bird 762, Hubble 730; list #2 freeze-solid 528 in 23 h (list #1 had 609 on day 1); Game Boy bomb 256. Space Invaders speed published today.
+Verdict: gaming design/origin secrets 4/4 ≥ 1,100 = the most reliable lane → up to ~45 %. What-If 1 per week stays. Lists bring views; #2 tracks #1 – verdict on % viewed when Analytics arrives.
+Competitors (07.12. scan, thumbnails): E. FRANK fSIlQncWQ2k 27.3× (3.8M), MM11D58da28 12×, Dn1xJkWVsMo 8.8×, tq0sEm_kAyo 7× – all "5 Animals That/With [superlative]" lists; thumbs = full-bleed animal face close-up, eye toward camera, ONE white word with black outline mid-frame ("HUMAN", "SMOOTH"). The Wildest Dose ExHcCDKOW1U 10.5× look-alike danger. Facts Retold beMCrrdVtIE 3.1× "Why the White House Still Has Scars" (object with a hidden history). Adopted: list #4 = regrowth superpower with our own selection; first frame = animal eye close-up + one word.
 
 ## VISUAL RULES (owner 30.11.: "more motion")
 - Every beat a NEW visual (hero/number/compare/emojis), never the same visual twice in a row; beats ≤ 3 s in the first 6 s.
@@ -11,7 +10,7 @@ Competitors (05.12. scan): E. FRANK fSIlQncWQ2k (26.4×, 3.7M "5 Animals That Ac
 - Monetisation rule (owner 01.12.): own selection + explanation every episode, sources in the description, no invented numbers, no brand mascots as images.
 
 ## Rules
-- Mix: ~40 % gaming design/origin secrets, ~30 % "5 Animals That…" lists, ~15 % space mystery, What-If 3D 1 per week.
+- Mix: ~45 % gaming design/origin secrets, ~30 % "5 Animals That…" lists, ~10 % space mystery, What-If 3D 1 per week.
 - Beat 1 (< 2.5 s): surprising result / list promise, hookText ≤ 4 words, all caps. Beat 2 (2.5–6 s): first item or a number – never background/date.
 - Lists: 5 items, 1 beat each (≤ 10 words), count DOWN 5→1, best item last, 25–30 s total (list #1 lost viewers at 35 s+), each a full-bleed `photo` (animal eye toward camera) with a ONE-WORD label in white with black outline; no intro beat – item 5 starts at 2.5 s.
 - Gaming: 25–35 s, 5–7 beats ≤ 14 words, WHY a famous game/console looks/works/is named the way it is; real cabinet/console photos only; one "impact": true at the twist, last beat loops. theme "retro".
@@ -20,18 +19,19 @@ Competitors (05.12. scan): E. FRANK fSIlQncWQ2k (26.4×, 3.7M "5 Animals That Ac
 - Titles: Title case, never slugs; ≥ 2 sources per fact. Two-sentence contrast titles for facts ("Nintendo Was Founded in 1889. It Sold Playing Cards.").
 
 ## Queue
-pale-blue-dot (space), 5-freeze-alive (list #2), space-invaders-speed (gaming) – written.
+pale-blue-dot (space), 5-animals-never-touch (list #3) – written. space-invaders-speed uploaded 07.12.
 
 ## Next 3 episodes
-1. whatif-tunnel – WHAT IF #2 (exploit, passed 1,331): "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts". Fall time ≈ 42 min through a uniform-density Earth (≈ 38 min with real density), top speed ~7.9 km/s at the centre (verify 2 sources, e.g. Klotz, Am. J. Phys. 2015 + 1). Globe cross-section, falling figure as a simple shape, timer + speed counter. Built with the WhatIf3D pipeline, queue field "video".
-2. 5-animals-never-touch – LIST #3 (Wildest Dose ExHcCDKOW1U look-alike danger + E. FRANK frame, own selection): "5 Cute Animals You Should Never Touch 😱 #shorts". Hook "NEVER TOUCH THESE." Count down 5→1 with real CC photos, one-word labels (e.g. "VENOM", "POISON"); candidates: slow loris (venomous bite), platypus (venomous spur), poison dart frog, cone snail, blue-ringed octopus last – each 2 sources. 25–30 s. (written: 2026-11-29-5-animals-never-touch.json)
-3. gaming-not-for-resale – GAMING exploit (vidIQ "What does 'Not for resale' even mean?" 11×, own angle): "Why Some Old Games Say 'Not for Resale' 🎮 #shorts" – only after verifying the real reason(s) with 2 sources (bundled/demo copies etc.); if unverifiable, swap to "Sonic Was Almost a Rabbit…"-type design-origin fact that IS verified (Sega/interview sources). Photo of a generic cartridge/box (no logo close-up).
+1. gaming-not-for-resale – GAMING exploit: "Why Some Old Games Say 'Not for Resale' 🎮 #shorts" – only after verifying the real reason(s) with 2 sources (bundled/demo copies etc.); if unverifiable, swap to a verified design-origin fact (e.g. why Sonic is blue / why Tetris pieces have 4 blocks – interview/official sources). Photo of a generic cartridge/box (no logo close-up), theme "retro".
+2. 5-animals-regrow – LIST #4 (E. FRANK pattern, own selection): "5 Animals That Can Regrow Their Own Body 🦎 #shorts". Hook "THEY GROW IT BACK." Count down 5→1: gecko tail, deer antlers (regrow every year), starfish arm, axolotl (limbs, parts of heart/brain – as sourced), planarian flatworm last (a whole worm from a fragment). Each 2 sources, real CC photos (animal eye toward camera), one-word labels ("TAIL", "BRAIN"), 25–30 s.
+3. whatif-tunnel – WHAT IF #2 (exploit 1,345): "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts". Fall time ≈ 42 min through a uniform-density Earth (≈ 38 min with real density), top speed ~7.9 km/s at the centre (2 sources, e.g. Klotz, Am. J. Phys. 2015 + 1). WhatIf3D pipeline, queue field "video". If the 3D pipeline cannot run in the writer session, write the queue JSON with the normal photo/motion look instead and keep the What-If title.
+Then: gaming #2 (one more verified origin secret), space mystery only after pale-blue-dot verdict.
 
 ## Experiments
-- What If 3D: PASSED (1,331) → 1 per week; next verdict after #2 (≥ 560).
-- Lists: #1 1,176 views but 51.5 % viewed → #2/#3 shortened to 25–30 s; verdict = avg % viewed ≥ 65 %.
+- What If 3D: PASSED (1,345) → 1 per week; verdict #2 ≥ 730.
+- Lists: #1 1,177 (51.5 % viewed), #2 528 in 23 h → shortened 25–30 s format; verdict = avg % viewed ≥ 65 % over #2–#3.
 - Space mystery: Hubble 730 → verdict after pale-blue-dot.
-- Photo look: keep (Pac-Man 1,278, Nintendo 899).
+- Photo look: keep (Pac-Man 1,295, Mario 1,203, Nintendo 1,131).
 - STOPPED: single-animal stories, ancient history/disasters, gaming object-trivia (Game Boy bomb 256).
 
 ## Do not
