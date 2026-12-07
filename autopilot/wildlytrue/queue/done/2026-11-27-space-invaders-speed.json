@@ -1,0 +1,684 @@
+{
+ "id": "space-invaders-speed",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Space Invaders Got Faster Because of a Hardware Limit 👾 #shorts",
+  "description": "Why do the invaders speed up as you shoot them? It was never programmed:\n• Space Invaders came out in Japan in 1978 and ran on an Intel 8080 processor.\n• At the start the chip had to move and redraw all 55 invaders.\n• Every invader you destroy means less work per step, so the survivors move faster.\n• The source code has no routine that raises the speed – it is a side effect of the hardware.\n• The marching sound plays with every step, so it speeds up too.\n\n#spaceinvaders #retrogaming #gaminghistory #arcade #wildlytrue #shorts\n\nSources:\nhttps://spectrum.ieee.org/space-invaders/particle-1\nhttps://www.tomshardware.com/video-games/retro-gaming/space-invaders-arcade-game-ran-faster-as-enemies-died-due-to-intel-8080-bottleneck-expert-coder-asserts-hardware-accident-to-blame\n\nPhotos via Wikimedia Commons: Space Invaders - Midway's – Jordiferrer (CC BY-SA 3.0); Intel 8080 in Intel Museum – David290 (CC BY-SA 4.0); Space Invader Cabinet – Scalleja (CC BY-SA 2.0); Space Invaders – Tomomarusan (CC BY 2.5)",
+  "tags": [
+   "space invaders",
+   "space invaders speed",
+   "why space invaders speeds up",
+   "intel 8080",
+   "arcade history",
+   "retro gaming",
+   "gaming history",
+   "1978",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Which game feature do you think was actually an accident? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "IT WASN'T PLANNED.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://spectrum.ieee.org/space-invaders/particle-1",
+   "https://www.tomshardware.com/video-games/retro-gaming/space-invaders-arcade-game-ran-faster-as-enemies-died-due-to-intel-8080-bottleneck-expert-coder-asserts-hardware-accident-to-blame"
+  ],
+  "beats": [
+   {
+    "text": "Space Invaders got harder because of a hardware accident.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Space Invaders - Midway's.JPG",
+     "label": "Arcade, 1978",
+     "focusY": 40,
+     "fallback": {
+      "type": "hero",
+      "emoji": "👾",
+      "label": "A hardware accident"
+     },
+     "src": "wt/wt-space-invaders-speed-0.jpg"
+    },
+    "start": 0.25,
+    "end": 3.82
+   },
+   {
+    "text": "The fewer aliens left on screen, the faster the rest moved.",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "emoji": "👾",
+      "label": "Start",
+      "value": 55
+     },
+     "b": {
+      "emoji": "👾",
+      "label": "Last one",
+      "value": 1
+     },
+     "unit": " aliens"
+    },
+    "start": 3.82,
+    "end": 7.77
+   },
+   {
+    "text": "In nineteen seventy-eight, one small Intel chip had to move all fifty-five invaders.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Intel 8080 in Intel Museum.jpg",
+     "label": "Intel 8080 chip",
+     "focusY": 50,
+     "fallback": {
+      "type": "number",
+      "value": 55,
+      "emoji": "👾",
+      "label": "Invaders to move"
+     },
+     "src": "wt/wt-space-invaders-speed-1.jpg"
+    },
+    "start": 7.77,
+    "end": 13.34
+   },
+   {
+    "text": "Every alien you shot meant less work, so the survivors sped up.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Space Invader Cabinet.jpg",
+     "label": "Less work, more speed",
+     "focusY": 40,
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🔫",
+       "👾",
+       "💨"
+      ],
+      "label": "Less work, more speed"
+     },
+     "src": "wt/wt-space-invaders-speed-2.jpg"
+    },
+    "start": 13.34,
+    "end": 17.18
+   },
+   {
+    "text": "Nobody coded that speed-up. It came straight from the hardware.",
+    "impact": true,
+    "visual": {
+     "type": "text",
+     "text": "No speed-up code",
+     "emoji": "💾"
+    },
+    "start": 17.18,
+    "end": 21.07
+   },
+   {
+    "text": "Even the marching beat got faster, because it played with every step.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Space Invaders.JPG",
+     "label": "Faster beat",
+     "focusY": 45,
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🔊",
+       "👾",
+       "⏩"
+      ],
+      "label": "Faster beat"
+     },
+     "src": "wt/wt-space-invaders-speed-3.jpg"
+    },
+    "start": 21.07,
+    "end": 25.03
+   },
+   {
+    "text": "So the game's famous final rush was really a hardware accident.",
+    "visual": {
+     "type": "hero",
+     "emoji": "👾",
+     "label": "Hardware accident"
+    },
+    "start": 25.03,
+    "end": 29.5
+   }
+  ],
+  "look": "motion",
+  "theme": "retro",
+  "audio": "audio/wt-space-invaders-speed.mp3",
+  "captions": [
+   {
+    "word": "Space",
+    "start": 0.25,
+    "end": 0.58
+   },
+   {
+    "word": "Invaders",
+    "start": 0.609,
+    "end": 1.081
+   },
+   {
+    "word": "got",
+    "start": 1.122,
+    "end": 1.358
+   },
+   {
+    "word": "harder",
+    "start": 1.379,
+    "end": 1.756
+   },
+   {
+    "word": "because",
+    "start": 1.789,
+    "end": 2.214
+   },
+   {
+    "word": "of",
+    "start": 2.251,
+    "end": 2.439
+   },
+   {
+    "word": "a",
+    "start": 2.456,
+    "end": 2.597
+   },
+   {
+    "word": "hardware",
+    "start": 2.61,
+    "end": 3.082
+   },
+   {
+    "word": "accident.",
+    "start": 3.123,
+    "end": 3.595
+   },
+   {
+    "word": "The",
+    "start": 3.816,
+    "end": 4.067
+   },
+   {
+    "word": "fewer",
+    "start": 4.089,
+    "end": 4.441
+   },
+   {
+    "word": "aliens",
+    "start": 4.471,
+    "end": 4.873
+   },
+   {
+    "word": "left",
+    "start": 4.908,
+    "end": 5.21
+   },
+   {
+    "word": "on",
+    "start": 5.236,
+    "end": 5.437
+   },
+   {
+    "word": "screen,",
+    "start": 5.455,
+    "end": 5.857
+   },
+   {
+    "word": "the",
+    "start": 5.892,
+    "end": 6.143
+   },
+   {
+    "word": "faster",
+    "start": 6.165,
+    "end": 6.567
+   },
+   {
+    "word": "the",
+    "start": 6.602,
+    "end": 6.854
+   },
+   {
+    "word": "rest",
+    "start": 6.875,
+    "end": 7.177
+   },
+   {
+    "word": "moved.",
+    "start": 7.203,
+    "end": 7.555
+   },
+   {
+    "word": "In",
+    "start": 7.766,
+    "end": 7.977
+   },
+   {
+    "word": "nineteen",
+    "start": 7.995,
+    "end": 8.523
+   },
+   {
+    "word": "seventy-eight,",
+    "start": 8.569,
+    "end": 9.307
+   },
+   {
+    "word": "one",
+    "start": 9.371,
+    "end": 9.635
+   },
+   {
+    "word": "small",
+    "start": 9.658,
+    "end": 10.027
+   },
+   {
+    "word": "Intel",
+    "start": 10.059,
+    "end": 10.429
+   },
+   {
+    "word": "chip",
+    "start": 10.461,
+    "end": 10.777
+   },
+   {
+    "word": "had",
+    "start": 10.805,
+    "end": 11.069
+   },
+   {
+    "word": "to",
+    "start": 11.092,
+    "end": 11.303
+   },
+   {
+    "word": "move",
+    "start": 11.321,
+    "end": 11.638
+   },
+   {
+    "word": "all",
+    "start": 11.665,
+    "end": 11.929
+   },
+   {
+    "word": "fifty-five",
+    "start": 11.952,
+    "end": 12.532
+   },
+   {
+    "word": "invaders.",
+    "start": 12.583,
+    "end": 13.11
+   },
+   {
+    "word": "Every",
+    "start": 13.336,
+    "end": 13.655
+   },
+   {
+    "word": "alien",
+    "start": 13.683,
+    "end": 14.002
+   },
+   {
+    "word": "you",
+    "start": 14.029,
+    "end": 14.257
+   },
+   {
+    "word": "shot",
+    "start": 14.277,
+    "end": 14.55
+   },
+   {
+    "word": "meant",
+    "start": 14.574,
+    "end": 14.893
+   },
+   {
+    "word": "less",
+    "start": 14.921,
+    "end": 15.194
+   },
+   {
+    "word": "work,",
+    "start": 15.218,
+    "end": 15.491
+   },
+   {
+    "word": "so",
+    "start": 15.515,
+    "end": 15.697
+   },
+   {
+    "word": "the",
+    "start": 15.713,
+    "end": 15.941
+   },
+   {
+    "word": "survivors",
+    "start": 15.961,
+    "end": 16.462
+   },
+   {
+    "word": "sped",
+    "start": 16.506,
+    "end": 16.779
+   },
+   {
+    "word": "up.",
+    "start": 16.803,
+    "end": 16.985
+   },
+   {
+    "word": "Nobody",
+    "start": 17.181,
+    "end": 17.614
+   },
+   {
+    "word": "coded",
+    "start": 17.652,
+    "end": 18.03
+   },
+   {
+    "word": "that",
+    "start": 18.063,
+    "end": 18.388
+   },
+   {
+    "word": "speed-up.",
+    "start": 18.416,
+    "end": 18.904
+   },
+   {
+    "word": "It",
+    "start": 19.126,
+    "end": 19.284
+   },
+   {
+    "word": "came",
+    "start": 19.298,
+    "end": 19.535
+   },
+   {
+    "word": "straight",
+    "start": 19.556,
+    "end": 19.951
+   },
+   {
+    "word": "from",
+    "start": 19.985,
+    "end": 20.223
+   },
+   {
+    "word": "the",
+    "start": 20.243,
+    "end": 20.441
+   },
+   {
+    "word": "hardware.",
+    "start": 20.458,
+    "end": 20.853
+   },
+   {
+    "word": "Even",
+    "start": 21.068,
+    "end": 21.329
+   },
+   {
+    "word": "the",
+    "start": 21.351,
+    "end": 21.569
+   },
+   {
+    "word": "marching",
+    "start": 21.588,
+    "end": 22.023
+   },
+   {
+    "word": "beat",
+    "start": 22.06,
+    "end": 22.321
+   },
+   {
+    "word": "got",
+    "start": 22.344,
+    "end": 22.561
+   },
+   {
+    "word": "faster,",
+    "start": 22.58,
+    "end": 22.928
+   },
+   {
+    "word": "because",
+    "start": 22.958,
+    "end": 23.35
+   },
+   {
+    "word": "it",
+    "start": 23.384,
+    "end": 23.558
+   },
+   {
+    "word": "played",
+    "start": 23.573,
+    "end": 23.921
+   },
+   {
+    "word": "with",
+    "start": 23.951,
+    "end": 24.212
+   },
+   {
+    "word": "every",
+    "start": 24.234,
+    "end": 24.539
+   },
+   {
+    "word": "step.",
+    "start": 24.565,
+    "end": 24.826
+   },
+   {
+    "word": "So",
+    "start": 25.029,
+    "end": 25.22
+   },
+   {
+    "word": "the",
+    "start": 25.236,
+    "end": 25.475
+   },
+   {
+    "word": "game's",
+    "start": 25.496,
+    "end": 25.83
+   },
+   {
+    "word": "famous",
+    "start": 25.859,
+    "end": 26.241
+   },
+   {
+    "word": "final",
+    "start": 26.274,
+    "end": 26.609
+   },
+   {
+    "word": "rush",
+    "start": 26.638,
+    "end": 26.924
+   },
+   {
+    "word": "was",
+    "start": 26.949,
+    "end": 27.188
+   },
+   {
+    "word": "really",
+    "start": 27.209,
+    "end": 27.591
+   },
+   {
+    "word": "a",
+    "start": 27.624,
+    "end": 27.767
+   },
+   {
+    "word": "hardware",
+    "start": 27.779,
+    "end": 28.257
+   },
+   {
+    "word": "accident.",
+    "start": 28.298,
+    "end": 28.776
+   }
+  ],
+  "durationInSeconds": 29.5,
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 3.72,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Space Invaders - Midway's.JPG",
+     "label": "Arcade, 1978",
+     "focusY": 40,
+     "fallback": {
+      "type": "hero",
+      "emoji": "👾",
+      "label": "A hardware accident"
+     },
+     "src": "wt/wt-space-invaders-speed-0.jpg"
+    }
+   },
+   {
+    "start": 3.72,
+    "end": 7.67,
+    "visual": {
+     "type": "compare",
+     "a": {
+      "emoji": "👾",
+      "label": "Start",
+      "value": 55
+     },
+     "b": {
+      "emoji": "👾",
+      "label": "Last one",
+      "value": 1
+     },
+     "unit": " aliens"
+    }
+   },
+   {
+    "start": 7.67,
+    "end": 13.24,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Intel 8080 in Intel Museum.jpg",
+     "label": "Intel 8080 chip",
+     "focusY": 50,
+     "fallback": {
+      "type": "number",
+      "value": 55,
+      "emoji": "👾",
+      "label": "Invaders to move"
+     },
+     "src": "wt/wt-space-invaders-speed-1.jpg"
+    }
+   },
+   {
+    "start": 13.24,
+    "end": 17.08,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Space Invader Cabinet.jpg",
+     "label": "Less work, more speed",
+     "focusY": 40,
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🔫",
+       "👾",
+       "💨"
+      ],
+      "label": "Less work, more speed"
+     },
+     "src": "wt/wt-space-invaders-speed-2.jpg"
+    }
+   },
+   {
+    "start": 17.08,
+    "end": 20.97,
+    "visual": {
+     "type": "text",
+     "text": "No speed-up code",
+     "emoji": "💾"
+    }
+   },
+   {
+    "start": 20.97,
+    "end": 24.93,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Space Invaders.JPG",
+     "label": "Faster beat",
+     "focusY": 45,
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🔊",
+       "👾",
+       "⏩"
+      ],
+      "label": "Faster beat"
+     },
+     "src": "wt/wt-space-invaders-speed-3.jpg"
+    }
+   },
+   {
+    "start": 24.93,
+    "end": 29.5,
+    "visual": {
+     "type": "hero",
+     "emoji": "👾",
+     "label": "Hardware accident"
+    }
+   }
+  ],
+  "title": "Space Invaders Got Faster Because of a Hardware Limit 👾 #shorts",
+  "script": "Space Invaders got harder because of a hardware accident. The fewer aliens left on screen, the faster the rest moved. In nineteen seventy-eight, one small Intel chip had to move all fifty-five invaders. Every alien you shot meant less work, so the survivors sped up. Nobody coded that speed-up. It came straight from the hardware. Even the marching beat got faster, because it played with every step. So the game's famous final rush was really a hardware accident.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "qa": {
+  "lufs": -23.7,
+  "truePeak": -6.9,
+  "lra": 2.5,
+  "normalized": true,
+  "frozenShare": 0.02,
+  "longestFreezeSec": 0.2,
+  "frame0Luma": 70.6,
+  "hasAudio": true,
+  "durationSec": 29.6,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "playlistAdded": true,
+ "uploaded": {
+  "videoId": "wQki0mJHzv8",
+  "at": "2026-12-07T17:04"
+ }
+}
