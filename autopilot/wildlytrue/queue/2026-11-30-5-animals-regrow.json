@@ -1,0 +1,131 @@
+{
+ "id": "5-animals-regrow",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "5 Animals That Can Regrow Their Own Body 🦎 #shorts",
+  "description": "Five animals that grow lost body parts back:\n5. Many lizards, geckos included, can drop their tail to escape a predator and regrow it – the new tail is built around cartilage, not bone.\n4. Deer shed their antlers every year and grow a new set – antlers are the fastest-growing bone in the world.\n3. Sea stars can regenerate lost arms.\n2. The axolotl regrows limbs, its spinal cord and even parts of its heart and brain – without scars.\n1. A planarian flatworm regrows a complete animal from a small piece – cut one into twenty pieces and you get twenty new worms (a piece as small as 1/279th can do it).\n\n#animals #regeneration #axolotl #weirdanimals #nature #wildlytrue #shorts\n\nSources:\nhttps://www.nih.gov/news-events/nih-research-matters/lizard-tails-give-clues-cartilage-formation\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3180301\nhttps://fws.gov/story/eight-points-about-antlers\nhttps://dwr.virginia.gov/blog/all-about-antlers/\nhttps://oceanexplorer.noaa.gov/okeanos/explorations/ex1605/logs/jul11/media/1605seastar-arm-regeneration.html\nhttps://www.mbl.edu/research/research-organisms/axolotl\nhttps://ambystoma.uky.edu/education/19-fun-facts-cat/68-what-tissues-can-salamanders-regenerate\nhttps://wi.mit.edu/news/flatworms-yield-insights-mystery-regeneration\nhttps://www.nigms.nih.gov/node/143901",
+  "tags": [
+   "animals that regrow body parts",
+   "regeneration",
+   "axolotl regeneration",
+   "planarian",
+   "flatworm regeneration",
+   "deer antlers",
+   "starfish regrow arm",
+   "gecko tail",
+   "animal facts",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Which body part would you want to regrow? 🦎👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "THEY GROW IT BACK.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://www.nih.gov/news-events/nih-research-matters/lizard-tails-give-clues-cartilage-formation",
+   "https://fws.gov/story/eight-points-about-antlers",
+   "https://oceanexplorer.noaa.gov/okeanos/explorations/ex1605/logs/jul11/media/1605seastar-arm-regeneration.html",
+   "https://www.mbl.edu/research/research-organisms/axolotl",
+   "https://wi.mit.edu/news/flatworms-yield-insights-mystery-regeneration"
+  ],
+  "beats": [
+   {
+    "text": "Five animals that grow their body back.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Ambystoma mexicanum in Ouwehands Dierenpark 01.jpg",
+     "label": "REGROW",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦎",
+      "label": "They grow it back"
+     }
+    }
+   },
+   {
+    "text": "Five: the gecko drops its tail, then grows a new one.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Eublepharis macularius 2009 G6.jpg",
+     "label": "TAIL",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦎",
+      "label": "#5 Gecko"
+     }
+    }
+   },
+   {
+    "text": "Four: deer grow brand new antlers every single year.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:RedDeerStag.jpg",
+     "label": "ANTLERS",
+     "focusY": 40,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦌",
+      "label": "#4 Deer"
+     }
+    }
+   },
+   {
+    "text": "Three: a sea star can regrow a lost arm.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Common starfish - torbay.jpg",
+     "label": "ARM",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "⭐",
+      "label": "#3 Sea star"
+     }
+    }
+   },
+   {
+    "text": "Two: the axolotl regrows legs, and even parts of its brain.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Ambystoma mexicanum 1.jpg",
+     "label": "BRAIN",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🧠",
+      "label": "#2 Axolotl"
+     }
+    }
+   },
+   {
+    "text": "And number one: the planarian flatworm.",
+    "impact": true,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Dugesia subtentaculata.jpg",
+     "label": "WORM",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🪱",
+      "label": "#1 Flatworm"
+     }
+    }
+   },
+   {
+    "text": "Cut one into twenty pieces, and you get twenty new worms.",
+    "visual": {
+     "type": "number",
+     "value": 20,
+     "suffix": " worms",
+     "emoji": "✂️",
+     "label": "From 1 worm"
+    }
+   }
+  ]
+ }
+}
