@@ -1,12 +1,14 @@
-# Zuschauer-Kommentare – Stand 2026-12-07 01:56
+# Zuschauer-Kommentare – Stand 2026-12-07 06:18
 
-Letzte 21 Tage, ohne unsere eigenen. 148 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 154 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #11 Spot the Real Morocco – Can You Get 5 | 4/5 |
+| Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts | 4/4 |
 | Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 # | 3/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
@@ -35,8 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 | Upside Down Flag Quiz #1: Spot the Real Canada 🙃 #shorts | 4/4 |
-| Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 3/4 |
-| Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -54,8 +54,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (72)
+## SCORE (74)
 
+- 2026-12-07 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @Yoolplaybox **[OFFEN]** · id `UgzzlvMO1jAZA5hcd_l4AaABAg`  
+  „4 out of 5“
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @anielle0629 **[OFFEN]** · id `UgxLptZz4rC62CR8-yt4AaABAg`  
+  „4/4“
 - 2026-12-06 · Real or Fake Flag? #9 Can You Spot the Real New Ze · @Goose4758Leo · id `Ugy-X4H8krfHPSJGNrF4AaABAg`  
   „3/4“
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @JoaquinMatunan · id `UgxLmB0STY7RB2NZ0YZ4AaABAg`  
@@ -172,22 +176,26 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-26 · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #s · @aroomacanvas · id `Ugy1F_ghLiEAk5U1ytB4AaABAg`  
   „4/4“
-- 2026-11-25 · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #s · @WildlyTrue65 · id `UgyKFsyl1czKJJfZlkN4AaABAg`  
-  „4/4“
-- 2026-11-24 · Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts · @mayhomestays · id `Ugzr6w6lvaf8IzLXVC54AaABAg`  
-  „4/4“
 
-## SONSTIGES (71)
+## SONSTIGES (75)
 
-- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MdAhmed-f8x5y **[OFFEN]** · id `UgyefWaR7uWML-CbV094AaABAg`  
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @HanaHenry-b5w **[OFFEN]** · id `UgwYJO1-iRu6CqrGq2d4AaABAg`  
+  „👉👈👉👈“
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @discusspropellers-i4x **[OFFEN]** · id `Ugx5FENQSC53jw-NpU14AaABAg`  
+  „Australia is right here“
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @leniceOliveira-q2w7y **[OFFEN]** · id `Ugy_77jf4TI6AWCe6eJ4AaABAg`  
+  „Very easy (Muito Fácil)“
+- 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @WestonVazquez-q4n **[OFFEN]** · id `UgzVz3Yg9ZHE6qBQYyh4AaABAg`  
+  „🇻🇦🇳🇪🇲🇨“
+- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MdAhmed-f8x5y · id `UgyefWaR7uWML-CbV094AaABAg`  
   „5“
 - 2026-12-06 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @srilb · id `Ugwb346UEA5-nyOs-_d4AaABAg`  
   „Goat 🐐 and telugu are you“
-- 2026-12-06 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @aly2511 **[OFFEN]** · id `Ugzbi8vi4ZLxbylH0_h4AaABAg`  
+- 2026-12-06 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @aly2511 · id `Ugzbi8vi4ZLxbylH0_h4AaABAg`  
   „it’s a pattern“
 - 2026-12-06 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @big8008ies · id `UgwxR3E9j_U5LzFILTl4AaABAg`  
   „Saint Lucia“
-- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @EfrenJavellana **[OFFEN]** · id `UgyupTDa2p4PMFeb5cp4AaABAg`  
+- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @EfrenJavellana · id `UgyupTDa2p4PMFeb5cp4AaABAg`  
   „"Niger" 😭✌️“
 - 2026-12-06 · Flag Quiz #13: Which One Is Finland? The Last One  · @rozhafilarozali5844 · id `UgyxNPmTeO2mDUq2vNd4AaABAg`  
   „Wait i in malaysia😢“
@@ -291,11 +299,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „uhijh“
 - 2026-11-25 · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #s · @Pirl1776 · id `UgwHB5dcTtoP2vJ_esp4AaABAg.AddujkeE1pIAddvDKxgUr1`  
   „@CouldYouPassItyeah“
-- 2026-11-25 · Real or Fake Flag? #1 Only 1 in 10 Spot All 4 🧐 #s · @Pirl1776 · id `UgwHB5dcTtoP2vJ_esp4AaABAg`  
-  „lets go lithuania mentioned“
-- 2026-11-24 · Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 # · @FakeDianaNeedsToBeStoped · id `UgyeMM0PPYPPPW0SSBF4AaABAg`  
-  „Yesssss!!!!!!!!!“
-- 2026-11-24 · Flag Quiz: Who Is Qatar? 90% Pick Wrong 🌍 #shorts · @WildlyTrue65 · id `UgzfsLhBDKPW3XmEqiB4AaABAg`  
-  „4“
-- 2026-11-24 · Flag Quiz: Who Is Slovakia? 90% Pick Wrong 🌍 #shor · @veronikameskova8616 · id `Ugwe9hv8CMmzQ3F8Cvp4AaABAg`  
-  „Yes!!!“

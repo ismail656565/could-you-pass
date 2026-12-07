@@ -2,6 +2,7 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-07 | [​🧠🔥 ONLY ELITE MINDS Can Score 5 Out Of 25 In This World's Hardest IQ ](LCpkRfieAHc.md) | QuizNova | 3,283 | 6.4 |
 | 2026-12-06 | [Trivia challenge video for quiz experts](-qoRAoxX364.md) | Think Nova | 9,828 | 9.1 |
 | 2026-12-06 | [English QuizZ iq test time](NO5f0JIyXks.md) | Math Quiz  | 37,121 | 8.8 |
 | 2026-12-06 | [This Quiz Is Brutally Hard! 🔥 Can You Get 10/10? / Ultimate Brain Chal](gS6RYetpEqE.md) | GK STUDIO PRO  | 5,797 | 8.2 |

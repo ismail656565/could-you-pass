@@ -1899,5 +1899,30 @@
   "type": "gameshowv3",
   "format": "long",
   "allowDark": true
+ },
+ "qa": {
+  "lufs": -18.5,
+  "truePeak": -2.9,
+  "lra": 12.3,
+  "normalized": true,
+  "frozenShare": 0.84,
+  "longestFreezeSec": 19.6,
+  "frame0Luma": 39.8,
+  "hasAudio": true,
+  "durationSec": 577.1,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [
+   "Standbild 19.6 s"
+  ],
+  "blocked": []
+ },
+ "_thumb": "/home/runner/work/could-you-pass/could-you-pass/autopilot/thumbs_custom/flag-quiz-missing-symbol-50-v3-A.jpg",
+ "scheduledFor": "2026-12-07T14:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "-3u73GL9nC4",
+  "at": "2026-12-07T06:41"
  }
 }

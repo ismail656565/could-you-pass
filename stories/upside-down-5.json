@@ -1,0 +1,129 @@
+{
+ "id": "upside-down-5",
+ "type": "flagduel",
+ "title": "Upside Down Flag Quiz #5",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #6 SOON",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "SPAIN",
+   "a": {
+    "flag": "es",
+    "name": "Spain"
+   },
+   "b": {
+    "flag": "fake/es-flip",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Which is the real Spain? Left, or right?",
+    "a": "Left! The coat of arms sits near the pole."
+   },
+   "think": 2.6,
+   "start": 0.0,
+   "qAudio": "audio/upside-down-5/q1.mp3",
+   "aAudio": "audio/upside-down-5/a1.mp3",
+   "thinkStart": 2.37,
+   "reveal": 4.97,
+   "moveEnd": 5.67,
+   "aStart": 5.52,
+   "end": 7.91
+  },
+  {
+   "level": "MEDIUM",
+   "target": "OMAN",
+   "a": {
+    "flag": "fake/om-flip",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "om",
+    "name": "Oman"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Oman?",
+    "a": "Right! The red band and emblem hug the pole."
+   },
+   "think": 2.3,
+   "start": 7.91,
+   "qAudio": "audio/upside-down-5/q2.mp3",
+   "aAudio": "audio/upside-down-5/a2.mp3",
+   "thinkStart": 9.01,
+   "reveal": 11.31,
+   "moveEnd": 12.01,
+   "aStart": 11.86,
+   "end": 14.26
+  },
+  {
+   "level": "HARD",
+   "target": "BRUNEI",
+   "a": {
+    "flag": "fake/bn-flip",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "bn",
+    "name": "Brunei"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Brunei?",
+    "a": "Right! The crescent smiles up at the bottom of the crest."
+   },
+   "think": 2.0,
+   "start": 14.26,
+   "qAudio": "audio/upside-down-5/q3.mp3",
+   "aAudio": "audio/upside-down-5/a3.mp3",
+   "thinkStart": 15.44,
+   "reveal": 17.44,
+   "moveEnd": 18.14,
+   "aStart": 17.99,
+   "end": 20.77
+  },
+  {
+   "level": "LEGEND",
+   "target": "ERITREA",
+   "a": {
+    "flag": "er",
+    "name": "Eritrea"
+   },
+   "b": {
+    "flag": "fake/er-flip",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. The real Eritrea?",
+    "a": "Left! The red triangle points away from the pole. Got all four? Follow for number six! Go again!"
+   },
+   "think": 1.8,
+   "start": 20.77,
+   "qAudio": "audio/upside-down-5/q4.mp3",
+   "aAudio": "audio/upside-down-5/a4.mp3",
+   "thinkStart": 22.5,
+   "reveal": 24.3,
+   "moveEnd": 25.0,
+   "aStart": 24.85,
+   "end": 30.67
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 30.67
+}

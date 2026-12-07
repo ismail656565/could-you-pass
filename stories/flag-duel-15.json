@@ -1,0 +1,154 @@
+{
+ "id": "flag-duel-15",
+ "type": "flagduel",
+ "title": "Who Is LUXEMBOURG? Left or Right?",
+ "kicker": "CAN YOU GET 5/5?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 5/5? HIT LIKE",
+ "outroSub": "FOLLOW – #16 SOON",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "INDONESIA",
+   "a": {
+    "flag": "id",
+    "name": "Indonesia"
+   },
+   "b": {
+    "flag": "sg",
+    "name": "Singapore"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Indonesia? Left, or right?",
+    "a": "Left! Plain red and white. Singapore adds a moon and stars."
+   },
+   "think": 2.6,
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-15/q1.mp3",
+   "aAudio": "audio/flag-duel-15/a1.mp3",
+   "thinkStart": 2.19,
+   "reveal": 4.79,
+   "moveEnd": 5.49,
+   "aStart": 5.34,
+   "end": 8.84
+  },
+  {
+   "level": "MEDIUM",
+   "target": "IRELAND",
+   "a": {
+    "flag": "ie",
+    "name": "Ireland"
+   },
+   "b": {
+    "flag": "ci",
+    "name": "Ivory Coast"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Ireland?",
+    "a": "Left! Green sits next to the pole."
+   },
+   "think": 2.3,
+   "start": 8.84,
+   "qAudio": "audio/flag-duel-15/q2.mp3",
+   "aAudio": "audio/flag-duel-15/a2.mp3",
+   "thinkStart": 9.95,
+   "reveal": 12.25,
+   "moveEnd": 12.95,
+   "aStart": 12.8,
+   "end": 14.89
+  },
+  {
+   "level": "HARD",
+   "target": "NEW ZEALAND",
+   "a": {
+    "flag": "au",
+    "name": "Australia"
+   },
+   "b": {
+    "flag": "nz",
+    "name": "New Zealand"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is New Zealand?",
+    "a": "Right! Four red stars, no white ones."
+   },
+   "think": 2.0,
+   "start": 14.89,
+   "qAudio": "audio/flag-duel-15/q3.mp3",
+   "aAudio": "audio/flag-duel-15/a3.mp3",
+   "thinkStart": 16.11,
+   "reveal": 18.11,
+   "moveEnd": 18.81,
+   "aStart": 18.66,
+   "end": 20.82
+  },
+  {
+   "level": "HARD",
+   "target": "LUXEMBOURG",
+   "a": {
+    "flag": "lu",
+    "name": "Luxembourg"
+   },
+   "b": {
+    "flag": "nl",
+    "name": "Netherlands"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Luxembourg?",
+    "a": "Left! Its blue is lighter, like the sky."
+   },
+   "think": 1.9,
+   "start": 20.82,
+   "qAudio": "audio/flag-duel-15/q4.mp3",
+   "aAudio": "audio/flag-duel-15/a4.mp3",
+   "thinkStart": 22.14,
+   "reveal": 24.04,
+   "moveEnd": 24.74,
+   "aStart": 24.59,
+   "end": 26.79
+  },
+  {
+   "level": "LEGEND",
+   "target": "CHAD",
+   "a": {
+    "flag": "ro",
+    "name": "Romania"
+   },
+   "b": {
+    "flag": "td",
+    "name": "Chad"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. Who is Chad?",
+    "a": "Right! Chad's blue is a shade darker. Got all five? Follow for number sixteen! Go again!"
+   },
+   "think": 1.8,
+   "start": 26.79,
+   "qAudio": "audio/flag-duel-15/q5.mp3",
+   "aAudio": "audio/flag-duel-15/a5.mp3",
+   "thinkStart": 28.19,
+   "reveal": 29.99,
+   "moveEnd": 30.69,
+   "aStart": 30.54,
+   "end": 35.78
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 35.78
+}

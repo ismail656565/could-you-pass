@@ -1,0 +1,156 @@
+{
+ "id": "wrong-color-2",
+ "type": "flagduel",
+ "title": "Wrong Color Flag Quiz #2",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 5/5?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 5/5? HIT LIKE",
+ "outroSub": "FOLLOW – #3 SOON",
+ "bg": "night",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "SWEDEN",
+   "a": {
+    "flag": "fake/se-color",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "se",
+    "name": "Sweden"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "One color is wrong. Which is the real Sweden?",
+    "a": "Right! The cross is yellow, not white."
+   },
+   "think": 2.6,
+   "start": 0.0,
+   "qAudio": "audio/wrong-color-2/q1.mp3",
+   "aAudio": "audio/wrong-color-2/a1.mp3",
+   "thinkStart": 2.69,
+   "reveal": 5.29,
+   "moveEnd": 5.99,
+   "aStart": 5.84,
+   "end": 7.91
+  },
+  {
+   "level": "MEDIUM",
+   "target": "TURKEY",
+   "a": {
+    "flag": "tr",
+    "name": "Turkey"
+   },
+   "b": {
+    "flag": "fake/tr-color",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Turkey?",
+    "a": "Left! Bright red, never orange."
+   },
+   "think": 2.3,
+   "start": 7.91,
+   "qAudio": "audio/wrong-color-2/q2.mp3",
+   "aAudio": "audio/wrong-color-2/a2.mp3",
+   "thinkStart": 9.02,
+   "reveal": 11.32,
+   "moveEnd": 12.02,
+   "aStart": 11.87,
+   "end": 13.82
+  },
+  {
+   "level": "HARD",
+   "target": "COLOMBIA",
+   "a": {
+    "flag": "fake/co-color",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "co",
+    "name": "Colombia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Colombia?",
+    "a": "Right! Yellow, blue, and red at the bottom."
+   },
+   "think": 2.0,
+   "start": 13.82,
+   "qAudio": "audio/wrong-color-2/q3.mp3",
+   "aAudio": "audio/wrong-color-2/a3.mp3",
+   "thinkStart": 15.02,
+   "reveal": 17.02,
+   "moveEnd": 17.72,
+   "aStart": 17.57,
+   "end": 19.73
+  },
+  {
+   "level": "HARD",
+   "target": "ETHIOPIA",
+   "a": {
+    "flag": "fake/et-color",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "et",
+    "name": "Ethiopia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Ethiopia?",
+    "a": "Right! The star sits on a blue disc."
+   },
+   "think": 1.9,
+   "start": 19.73,
+   "qAudio": "audio/wrong-color-2/q4.mp3",
+   "aAudio": "audio/wrong-color-2/a4.mp3",
+   "thinkStart": 21.14,
+   "reveal": 23.04,
+   "moveEnd": 23.74,
+   "aStart": 23.59,
+   "end": 25.63
+  },
+  {
+   "level": "LEGEND",
+   "target": "BRAZIL",
+   "a": {
+    "flag": "br",
+    "name": "Brazil"
+   },
+   "b": {
+    "flag": "fake/br-color",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. The real Brazil?",
+    "a": "Left! The motto band is white. Got all five? Follow for number three! Go again!"
+   },
+   "think": 1.8,
+   "start": 25.63,
+   "qAudio": "audio/wrong-color-2/q5.mp3",
+   "aAudio": "audio/wrong-color-2/a5.mp3",
+   "thinkStart": 27.25,
+   "reveal": 29.05,
+   "moveEnd": 29.75,
+   "aStart": 29.6,
+   "end": 34.36
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 34.36
+}
