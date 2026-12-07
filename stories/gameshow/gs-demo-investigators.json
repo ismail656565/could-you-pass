@@ -1,0 +1,159 @@
+{
+ "theme": "flag-investigators",
+ "format": "short",
+ "timing": {
+  "enter": 0.5,
+  "think": 2.6,
+  "reveal": 1.5,
+  "out": 0.35
+ },
+ "rounds": [
+  {
+   "mode": "duel",
+   "question": "WHICH IS THE REAL",
+   "target": "ALBANIA",
+   "flags": [
+    "fake/al-detail",
+    "al"
+   ],
+   "correct": 1,
+   "level": "EASY",
+   "caseNo": "0101",
+   "mark": {
+    "x": 0.5,
+    "y": 0.5,
+    "r": 0.3
+   },
+   "fact": "The fake lost the eagle.",
+   "round": 1,
+   "total": 5,
+   "start": 0.0,
+   "thinkStart": 0.5,
+   "revealAt": 3.1,
+   "end": 5.44,
+   "qAudio": "audio/gs-demo-investigators/q1.mp3",
+   "aAudio": "audio/gs-demo-investigators/a1.mp3",
+   "qDur": 1.93,
+   "aDur": 1.54
+  },
+  {
+   "mode": "duel",
+   "question": "WHICH IS THE REAL",
+   "target": "SWEDEN",
+   "flags": [
+    "se",
+    "fake/se-color"
+   ],
+   "correct": 0,
+   "level": "MEDIUM",
+   "caseNo": "0102",
+   "mark": {
+    "x": 0.36,
+    "y": 0.5,
+    "r": 0.2
+   },
+   "fact": "Sweden's cross is yellow, not white.",
+   "round": 2,
+   "total": 5,
+   "start": 5.44,
+   "thinkStart": 5.94,
+   "revealAt": 8.54,
+   "end": 10.86,
+   "qAudio": "audio/gs-demo-investigators/q2.mp3",
+   "aAudio": "audio/gs-demo-investigators/a2.mp3",
+   "qDur": 1.59,
+   "aDur": 1.52
+  },
+  {
+   "mode": "duel",
+   "question": "WHICH IS THE REAL",
+   "target": "BRAZIL",
+   "flags": [
+    "br",
+    "fake/br-flip"
+   ],
+   "correct": 0,
+   "level": "HARD",
+   "caseNo": "0103",
+   "mark": {
+    "x": 0.5,
+    "y": 0.5,
+    "r": 0.24
+   },
+   "fact": "The fake is upside down.",
+   "round": 3,
+   "total": 5,
+   "start": 10.86,
+   "thinkStart": 11.36,
+   "revealAt": 13.96,
+   "end": 16.48,
+   "qAudio": "audio/gs-demo-investigators/q3.mp3",
+   "aAudio": "audio/gs-demo-investigators/a3.mp3",
+   "qDur": 1.65,
+   "aDur": 1.72
+  },
+  {
+   "mode": "duel",
+   "question": "WHICH IS THE REAL",
+   "target": "JAPAN",
+   "flags": [
+    "fake/jp-offset",
+    "jp"
+   ],
+   "correct": 1,
+   "level": "EXPERT",
+   "caseNo": "0104",
+   "mark": {
+    "x": 0.36,
+    "y": 0.5,
+    "r": 0.27
+   },
+   "fact": "The sun was moved off centre.",
+   "round": 4,
+   "total": 5,
+   "start": 16.48,
+   "thinkStart": 16.98,
+   "revealAt": 19.58,
+   "end": 21.84,
+   "qAudio": "audio/gs-demo-investigators/q4.mp3",
+   "aAudio": "audio/gs-demo-investigators/a4.mp3",
+   "qDur": 1.62,
+   "aDur": 1.46
+  },
+  {
+   "mode": "choice",
+   "question": "WHO IS THIS?",
+   "flags": [
+    "bt"
+   ],
+   "options": [
+    "NEPAL",
+    "BHUTAN",
+    "SRI LANKA",
+    "BRUNEI"
+   ],
+   "correct": 1,
+   "level": "LEGEND",
+   "caseNo": "0105",
+   "fact": "The Thunder Dragon.",
+   "round": 5,
+   "total": 5,
+   "start": 21.84,
+   "thinkStart": 22.34,
+   "revealAt": 24.94,
+   "end": 27.59,
+   "qAudio": "audio/gs-demo-investigators/q5.mp3",
+   "aAudio": "audio/gs-demo-investigators/a5.mp3",
+   "qDur": 1.33,
+   "aDur": 1.85
+  }
+ ],
+ "levels": [],
+ "outro": {
+  "text": "CASE CLOSED?",
+  "sub": "GOT ALL 5? GO AGAIN!",
+  "dur": 1.2,
+  "start": 27.59
+ },
+ "durationInSeconds": 28.79
+}

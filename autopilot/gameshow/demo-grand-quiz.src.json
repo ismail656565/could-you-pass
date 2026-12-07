@@ -1,0 +1,11 @@
+{"id": "gs-demo-grand-quiz", "theme": "grand-quiz", "format": "long",
+ "timing": {"enter": 0.6, "think": 4.0, "reveal": 2.0, "out": 0.4},
+ "outro": {"text": "HOW MANY DID YOU GET?", "sub": "50 MORE ROUNDS IN THE FULL SHOW", "dur": 2.6},
+ "rounds": [
+  {"mode": "choice", "question": "WHICH FLAG IS THIS?", "flags": ["jp"], "options": ["CHINA", "JAPAN", "SOUTH KOREA", "BANGLADESH"], "correct": 1, "level": "EASY", "fact": "Japan: a red sun on white.", "q": "Round one. Which flag is this?", "a": "Japan! A red sun on white."},
+  {"mode": "duel", "question": "WHICH IS THE REAL", "target": "GERMANY", "flags": ["de", "fake/de-flip"], "correct": 0, "level": "EASY", "fact": "Black on top, gold at the bottom.", "q": "Which is the real Germany? Left or right?", "a": "Left! Black on top, gold at the bottom."},
+  {"mode": "choice", "question": "WHICH FLAG IS THIS?", "flags": ["br"], "options": ["PORTUGAL", "ARGENTINA", "COLOMBIA", "BRAZIL"], "correct": 3, "level": "EASY", "fact": "Brazil: 27 stars in the night sky.", "q": "Round three. Name this flag.", "a": "Brazil! Its stars show the night sky."},
+  {"mode": "duel", "question": "WHICH ONE IS", "target": "ROMANIA", "flags": ["td", "ro"], "correct": 1, "level": "MEDIUM", "fact": "Romania's blue is lighter than Chad's.", "q": "Medium level. Which one is Romania?", "a": "Right! Romania's blue is a little lighter."},
+  {"mode": "choice", "question": "WHICH FLAG IS THIS?", "flags": ["kz"], "options": ["KYRGYZSTAN", "KAZAKHSTAN", "UZBEKISTAN", "MONGOLIA"], "correct": 1, "level": "MEDIUM", "fact": "A golden eagle under the sun.", "q": "Which country flies this flag?", "a": "Kazakhstan! A golden eagle under the sun."},
+  {"mode": "duel", "question": "WHICH IS THE REAL", "target": "SOUTH AFRICA", "flags": ["fake/za-flip", "za"], "correct": 1, "level": "MEDIUM", "fact": "Red on top, blue below.", "q": "Last one. The real South Africa?", "a": "Right! Red on top, blue below."}
+ ]}

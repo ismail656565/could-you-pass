@@ -1,0 +1,16 @@
+file,seconds,peak_dBFS,onset_ms,last_10ms_RMS_FS,first_10ms_RMS_FS,seam_jump_FS,local_diff_p95_FS,seam_test,boundary_type
+whoosh.wav,0.4,-12.0,0.454,0.0003365,0.002074,0.0,0.0008545,PASS,faded
+zoom-out.wav,3,-12.0,0.227,1.43e-05,0.0050791,0.0,0.0016479,PASS,faded
+zoom-reveal.wav,0.7,-10.0,0.113,0.0005464,0.1308078,0.0,0.0235321,PASS,faded
+blitz-flip.wav,0.2,-12.0,0.408,0.0,0.0166103,0.0,0.0051926,PASS,faded
+blitz-pop.wav,0.35,-11.0,0.136,0.000702,0.1653089,0.0,0.0143738,PASS,faded
+tick.wav,0.08,-15.0,0.068,0.0003272,0.0717847,0.0,0.0178558,PASS,faded
+tick-final.wav,0.12,-13.0,0.068,3.41e-05,0.0747304,0.0,0.0187927,PASS,faded
+correct.wav,0.6,-9.0,0.113,0.0103517,0.1291506,0.0,0.0152008,PASS,faded
+wrong.wav,0.5,-12.0,0.113,0.0064382,0.1238356,0.0,0.0051575,PASS,faded
+level-up.wav,1.2,-8.0,0.113,0.0011522,0.0833754,0.0,0.0060547,PASS,faded
+bonus.wav,1,-10.0,0.136,0.0042898,0.0951098,0.0,0.0154755,PASS,faded
+score-check.wav,0.8,-10.0,0.181,0.003748,0.0605927,0.0,0.0039978,PASS,faded
+final-fanfare.wav,2,-8.0,0.181,0.0008834,0.0589474,0.0,0.003421,PASS,faded
+music-loop-short.wav,30,-20.0,0.0,0.0311611,0.025966,0.0002747,0.0005798,PASS,circular
+music-loop-long.wav,60,-22.0,0.0,0.0159964,0.0201119,0.0001221,0.0003662,PASS,circular
