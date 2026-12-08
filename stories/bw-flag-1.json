@@ -1,0 +1,130 @@
+{
+ "id": "bw-flag-1",
+ "type": "flagduel",
+ "title": "Black and White Flag Quiz #1",
+ "kicker": "NO COLORS! GET 4/4?",
+ "hookLine": "",
+ "bw": true,
+ "bg": "day",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #2 SOON",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "CANADA",
+   "think": 2.6,
+   "a": {
+    "flag": "ca",
+    "name": "Canada"
+   },
+   "b": {
+    "flag": "lb",
+    "name": "Lebanon"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "No colors this time! Who is Canada? Left, or right?",
+    "a": "Left! A maple leaf, not a cedar tree."
+   },
+   "start": 0.0,
+   "qAudio": "audio/bw-flag-1/q1.mp3",
+   "aAudio": "audio/bw-flag-1/a1.mp3",
+   "thinkStart": 3.15,
+   "reveal": 5.75,
+   "moveEnd": 6.45,
+   "aStart": 6.3,
+   "end": 8.62
+  },
+  {
+   "level": "MEDIUM",
+   "target": "SWEDEN",
+   "think": 2.3,
+   "a": {
+    "flag": "se",
+    "name": "Sweden"
+   },
+   "b": {
+    "flag": "fi",
+    "name": "Finland"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Sweden?",
+    "a": "Left! Sweden's cross sits on dark blue."
+   },
+   "start": 8.62,
+   "qAudio": "audio/bw-flag-1/q2.mp3",
+   "aAudio": "audio/bw-flag-1/a2.mp3",
+   "thinkStart": 9.72,
+   "reveal": 12.02,
+   "moveEnd": 12.72,
+   "aStart": 12.57,
+   "end": 15.0
+  },
+  {
+   "level": "HARD",
+   "target": "ARGENTINA",
+   "think": 2.0,
+   "a": {
+    "flag": "gt",
+    "name": "Guatemala"
+   },
+   "b": {
+    "flag": "ar",
+    "name": "Argentina"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Argentina?",
+    "a": "Right! Argentina's stripes run sideways."
+   },
+   "start": 15.0,
+   "qAudio": "audio/bw-flag-1/q3.mp3",
+   "aAudio": "audio/bw-flag-1/a3.mp3",
+   "thinkStart": 16.31,
+   "reveal": 18.31,
+   "moveEnd": 19.01,
+   "aStart": 18.86,
+   "end": 21.39
+  },
+  {
+   "level": "LEGEND",
+   "target": "JAPAN",
+   "think": 1.8,
+   "a": {
+    "flag": "jp",
+    "name": "Japan"
+   },
+   "b": {
+    "flag": "pw",
+    "name": "Palau"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. Who is Japan?",
+    "a": "Left! Japan's circle sits dead center. Got all four? Go again!"
+   },
+   "start": 21.39,
+   "qAudio": "audio/bw-flag-1/q4.mp3",
+   "aAudio": "audio/bw-flag-1/a4.mp3",
+   "thinkStart": 22.95,
+   "reveal": 24.75,
+   "moveEnd": 25.45,
+   "aStart": 25.3,
+   "end": 29.39
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 29.39
+}

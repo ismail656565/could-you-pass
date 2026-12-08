@@ -1129,8 +1129,8 @@
    "A",
    "C"
   ],
-  "current": "C",
-  "since": "2026-12-04",
+  "current": "B",
+  "since": "2026-12-08",
   "results": {
    "B": {
     "views": 56,
@@ -1145,9 +1145,17 @@
     "metric": "views/day",
     "from": "2026-11-30",
     "to": "2026-12-04"
+   },
+   "C": {
+    "views": 0,
+    "ctr": 0.0,
+    "metric": "views/day",
+    "from": "2026-12-04",
+    "to": "2026-12-08"
    }
   },
-  "done": false
+  "done": true,
+  "winner": "B"
  },
  "scheduledFor": "2026-11-26T14:00+01:00",
  "playlistAdded": true,

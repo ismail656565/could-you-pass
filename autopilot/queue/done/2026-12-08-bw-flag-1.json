@@ -54,7 +54,15 @@
     "lines": {
      "q": "No colors this time! Who is Canada? Left, or right?",
      "a": "Left! A maple leaf, not a cedar tree."
-    }
+    },
+    "start": 0.0,
+    "qAudio": "audio/bw-flag-1/q1.mp3",
+    "aAudio": "audio/bw-flag-1/a1.mp3",
+    "thinkStart": 3.15,
+    "reveal": 5.75,
+    "moveEnd": 6.45,
+    "aStart": 6.3,
+    "end": 8.62
    },
    {
     "level": "MEDIUM",
@@ -72,7 +80,15 @@
     "lines": {
      "q": "Who is Sweden?",
      "a": "Left! Sweden's cross sits on dark blue."
-    }
+    },
+    "start": 8.62,
+    "qAudio": "audio/bw-flag-1/q2.mp3",
+    "aAudio": "audio/bw-flag-1/a2.mp3",
+    "thinkStart": 9.72,
+    "reveal": 12.02,
+    "moveEnd": 12.72,
+    "aStart": 12.57,
+    "end": 15.0
    },
    {
     "level": "HARD",
@@ -90,7 +106,15 @@
     "lines": {
      "q": "Who is Argentina?",
      "a": "Right! Argentina's stripes run sideways."
-    }
+    },
+    "start": 15.0,
+    "qAudio": "audio/bw-flag-1/q3.mp3",
+    "aAudio": "audio/bw-flag-1/a3.mp3",
+    "thinkStart": 16.31,
+    "reveal": 18.31,
+    "moveEnd": 19.01,
+    "aStart": 18.86,
+    "end": 21.39
    },
    {
     "level": "LEGEND",
@@ -108,8 +132,43 @@
     "lines": {
      "q": "Last one. Who is Japan?",
      "a": "Left! Japan's circle sits dead center. Got all four? Go again!"
-    }
+    },
+    "start": 21.39,
+    "qAudio": "audio/bw-flag-1/q4.mp3",
+    "aAudio": "audio/bw-flag-1/a4.mp3",
+    "thinkStart": 22.95,
+    "reveal": 24.75,
+    "moveEnd": 25.45,
+    "aStart": 25.3,
+    "end": 29.39
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 29.39
+ },
+ "qa": {
+  "lufs": -18.1,
+  "truePeak": -3.5,
+  "lra": 5.6,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 159.7,
+  "hasAudio": true,
+  "durationSec": 29.5,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-08T16:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "lFOyibHFXGU",
+  "at": "2026-12-08T00:24"
  }
 }

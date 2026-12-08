@@ -53,7 +53,15 @@
      "q": "Which is the real Kenya? Left, or right?",
      "a": "Right! Two white spears cross behind the shield."
     },
-    "think": 2.6
+    "think": 2.6,
+    "start": 0.0,
+    "qAudio": "audio/missing-symbol-9/q1.mp3",
+    "aAudio": "audio/missing-symbol-9/a1.mp3",
+    "thinkStart": 2.45,
+    "reveal": 5.05,
+    "moveEnd": 5.75,
+    "aStart": 5.6,
+    "end": 8.11
    },
    {
     "level": "MEDIUM",
@@ -71,7 +79,15 @@
      "q": "The real Mexico?",
      "a": "Left! The eagle on a cactus, eating a snake."
     },
-    "think": 2.3
+    "think": 2.3,
+    "start": 8.11,
+    "qAudio": "audio/missing-symbol-9/q2.mp3",
+    "aAudio": "audio/missing-symbol-9/a2.mp3",
+    "thinkStart": 9.31,
+    "reveal": 11.61,
+    "moveEnd": 12.31,
+    "aStart": 12.16,
+    "end": 14.77
    },
    {
     "level": "HARD",
@@ -89,7 +105,15 @@
      "q": "The real Fiji?",
      "a": "Left! The shield with a golden lion on top."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 14.77,
+    "qAudio": "audio/missing-symbol-9/q3.mp3",
+    "aAudio": "audio/missing-symbol-9/a3.mp3",
+    "thinkStart": 15.9,
+    "reveal": 17.9,
+    "moveEnd": 18.6,
+    "aStart": 18.45,
+    "end": 20.94
    },
    {
     "level": "HARD",
@@ -107,7 +131,15 @@
      "q": "The real Honduras?",
      "a": "Right! Five stars, not four."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 20.94,
+    "qAudio": "audio/missing-symbol-9/q4.mp3",
+    "aAudio": "audio/missing-symbol-9/a4.mp3",
+    "thinkStart": 22.27,
+    "reveal": 24.17,
+    "moveEnd": 24.87,
+    "aStart": 24.72,
+    "end": 26.67
    },
    {
     "level": "LEGEND",
@@ -125,8 +157,43 @@
      "q": "Last one. The real Uzbekistan?",
      "a": "Left! Twelve stars, not eleven. Got all five? Follow for number ten! Go again!"
     },
-    "think": 1.8
+    "think": 1.8,
+    "start": 26.67,
+    "qAudio": "audio/missing-symbol-9/q5.mp3",
+    "aAudio": "audio/missing-symbol-9/a5.mp3",
+    "thinkStart": 28.64,
+    "reveal": 30.44,
+    "moveEnd": 31.14,
+    "aStart": 30.99,
+    "end": 35.82
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 35.82
+ },
+ "qa": {
+  "lufs": -18.5,
+  "truePeak": -3.4,
+  "lra": 5.7,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 92.0,
+  "hasAudio": true,
+  "durationSec": 35.9,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-08T12:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "eQ0IwchBLq0",
+  "at": "2026-12-08T00:25"
  }
 }

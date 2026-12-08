@@ -54,7 +54,15 @@
      "q": "You asked for Armenia! Which one is real? Left, or right?",
      "a": "Left! Red, blue, then orange."
     },
-    "think": 2.6
+    "think": 2.6,
+    "start": 0.0,
+    "qAudio": "audio/real-fake-flag-12/q1.mp3",
+    "aAudio": "audio/real-fake-flag-12/a1.mp3",
+    "thinkStart": 3.09,
+    "reveal": 5.69,
+    "moveEnd": 6.39,
+    "aStart": 6.24,
+    "end": 8.19
    },
    {
     "level": "MEDIUM",
@@ -72,7 +80,15 @@
      "q": "The real Gabon?",
      "a": "Left! Green, yellow, blue, from top to bottom."
     },
-    "think": 2.3
+    "think": 2.3,
+    "start": 8.19,
+    "qAudio": "audio/real-fake-flag-12/q2.mp3",
+    "aAudio": "audio/real-fake-flag-12/a2.mp3",
+    "thinkStart": 9.34,
+    "reveal": 11.64,
+    "moveEnd": 12.34,
+    "aStart": 12.19,
+    "end": 14.79
    },
    {
     "level": "HARD",
@@ -90,7 +106,15 @@
      "q": "The real Sierra Leone?",
      "a": "Right! Green on top, blue at the bottom."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 14.79,
+    "qAudio": "audio/real-fake-flag-12/q3.mp3",
+    "aAudio": "audio/real-fake-flag-12/a3.mp3",
+    "thinkStart": 16.27,
+    "reveal": 18.27,
+    "moveEnd": 18.97,
+    "aStart": 18.82,
+    "end": 20.91
    },
    {
     "level": "HARD",
@@ -108,7 +132,15 @@
      "q": "The real Estonia?",
      "a": "Right! Blue on top, then black, then white."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 20.91,
+    "qAudio": "audio/real-fake-flag-12/q4.mp3",
+    "aAudio": "audio/real-fake-flag-12/a4.mp3",
+    "thinkStart": 22.14,
+    "reveal": 24.04,
+    "moveEnd": 24.74,
+    "aStart": 24.59,
+    "end": 26.89
    },
    {
     "level": "LEGEND",
@@ -126,8 +158,43 @@
      "q": "Last one. The real Bulgaria?",
      "a": "Left! White, green, red. Got all five? Follow for number thirteen! Go again!"
     },
-    "think": 1.8
+    "think": 1.8,
+    "start": 26.89,
+    "qAudio": "audio/real-fake-flag-12/q5.mp3",
+    "aAudio": "audio/real-fake-flag-12/a5.mp3",
+    "thinkStart": 28.65,
+    "reveal": 30.45,
+    "moveEnd": 31.15,
+    "aStart": 31.0,
+    "end": 35.47
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 35.47
+ },
+ "qa": {
+  "lufs": -18.2,
+  "truePeak": -3.4,
+  "lra": 6.3,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 154.5,
+  "hasAudio": true,
+  "durationSec": 35.6,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-08T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "CLOjzzs6UJo",
+  "at": "2026-12-08T00:26"
  }
 }
