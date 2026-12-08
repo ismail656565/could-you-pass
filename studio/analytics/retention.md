@@ -1,23 +1,20 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-08 04:57 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-08 15:52 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
-| Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
-|---|---:|---:|---:|---:|---:|---|
-| Real or Fake Flag? #10 Spot the Real Japan – Can Y | 3671 | 126 | 112 | 79 | 32 | 33.9 s (−5.8) ; 7.7 s (−2.1)  |
-| Missing Symbol Flag Quiz #8: Spot the Real Croatia | 2229 | 118 | 107 | 58 | 12 | 37.6 s (−6.1) ; 14.8 s (−3.0)  |
+(noch keine Kurven – Shorts brauchen ≥ 30 Views und 1–2 Tage)
 
 ## WILDLY TRUE
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Mario Has a Mustache Because of a Pixel Problem 🍄  | 1213 | 127 | 113 | 58 | 36 | 4.6 s (−9.8) ; 26.7 s (−2.2)  |
-| Nintendo Was Founded in 1889. It Sold Playing Card | 1130 | 126 | 108 | 45 | 29 | 8.4 s (−3.8) ; 5.4 s (−3.5)  |
-| What If Earth Stopped Spinning for 5 Seconds? 🌍 #s | 1345 | 113 | 110 | 67 | 13 | 35.3 s (−7.6) ; 5.3 s (−4.3)  |
-| 5 Animals That Breathe Through Their Butts 😳 #shor | 1177 | 113 | 109 | 37 | 16 | 4.8 s (−6.3) ; 8.8 s (−3.7)  |
-| Pac-Man's First Name Had to Be Changed 🟡 #shorts | 1295 | 144 | 117 | 74 | 54 | 4.7 s (−4.8) ; 25.0 s (−1.5)  |
+| Mario Has a Mustache Because of a Pixel Problem 🍄  | 1225 | 127 | 113 | 58 | 36 | 4.6 s (−9.8) ; 26.7 s (−2.2)  |
+| Nintendo Was Founded in 1889. It Sold Playing Card | 1134 | 127 | 108 | 45 | 30 | 8.4 s (−3.8) ; 4.8 s (−3.5)  |
+| What If Earth Stopped Spinning for 5 Seconds? 🌍 #s | 1344 | 113 | 110 | 67 | 13 | 35.3 s (−7.6) ; 5.3 s (−4.3)  |
+| 5 Animals That Breathe Through Their Butts 😳 #shor | 1178 | 113 | 109 | 37 | 16 | 4.8 s (−6.3) ; 8.8 s (−3.7)  |
+| Pac-Man's First Name Had to Be Changed 🟡 #shorts | 1295 | 144 | 117 | 74 | 54 | 4.7 s (−4.8) ; 25.0 s (−1.6)  |
 | This Game Boy Survived a Bomb. It Still Turns On.  | 256 | 124 | 109 | 35 | 26 | 5.3 s (−12.2) ; 9.2 s (−4.1)  |
 
 ## PERCEPT LAB
@@ -34,7 +31,7 @@ Stand: 2026-12-08 04:57 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| IShowSpeed Took Over Singapore 😳 | 792 | 135 | 150 | 128 | 85 | 5.4 s (−2.7) ; 8.4 s (−1.6)  |
+| IShowSpeed Took Over Singapore 😳 | 794 | 135 | 150 | 128 | 85 | 5.4 s (−2.7) ; 8.4 s (−1.6)  |
 
 ## PlotMelt
 
@@ -42,11 +39,10 @@ Stand: 2026-12-08 04:57 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 |---|---:|---:|---:|---:|---:|---|
 | Grandpa's Clock Stops at 3:17 Every Night. So I Op | 1015 | 148 | 129 | 71 | 55 | 4.4 s (−6.5) Satz 0: „…stops at exactly 3:17.…“; 7.9 s (−3.3) Satz 1: „…it. Still 3:17.…“ |
 | I Hear Footsteps in My Attic Every Night. So I Cli | 414 | 142 | 119 | 67 | 47 | 7.2 s (−4.0) Satz 2: „…last night, I climbed up with a…“; 11.6 s (−3.0) Satz 3: „…toy soldier, its tiny lamp glowing.…“ |
-| In My Town, Every Shadow Has a Color. Mine Just Tu | 1220 | 120 | 113 | 76 | 25 | 26.8 s (−5.8) Satz 10: „…yellow for part two.…“; 6.1 s (−2.9) Satz 2: „…And there is only…“ |
+| In My Town, Every Shadow Has a Color. Mine Just Tu | 1218 | 120 | 113 | 76 | 25 | 26.8 s (−5.8) Satz 10: „…yellow for part two.…“; 6.1 s (−2.9) Satz 2: „…And there is only…“ |
 | He Hired the Cheapest Plumber in Town. Big Mistake | 440 | 193 | 181 | 125 | 95 | 4.3 s (−7.9) Satz 1: „…at the leaking sink and said: stand…“; 8.4 s (−4.2) Satz 2: „…past the fridge.…“ |
 | My Parrot Says One Name Every Night. Nobody Here H | 429 | 151 | 128 | 71 | 52 | 6.3 s (−5.6) Satz 1: „…Margaret. Not me. Not anyone.…“; 3.1 s (−2.5) Satz 0: „…says: Hello, Margaret.…“ |
 | My Printer Prints One Page Every Night. I Read It. | 132 | 121 | 106 | 44 | 29 | 10.5 s (−5.9) Satz 3: „…Page thirty was a perfect drawing of…“; 5.0 s (−5.9) Satz 1: „…It's not even plugged in.…“ |
-| His Dog Stared at One Wall for a Week. Then He Ope | 1223 | 133 | 116 | 61 | 31 | 5.9 s (−3.4) Satz 1: „…sniffed, and wagged.…“; 15.1 s (−1.6) Satz 4: „…lights, fresh bread, and a tiny chef…“ |
 
 ## The Podcast Cut
 
@@ -67,18 +63,18 @@ Stand: 2026-12-08 04:57 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | The 4-Pound Dog Who Saved Soldiers 3 Days of Diggi | 1015 | 128 | 113 | 58 | 31 | 4.6 s (−5.1) Satz 1: „…Seventy feet long. Eight inches wide.…“; 19.9 s (−1.7) Satz 4: „…Smoky. A four-pound Yorkshire terrier.…“ |
 | The German Ace Who Spared a Dying Enemy Bomber #sh | 993 | 120 | 107 | 36 | 25 | 4.4 s (−5.6) Satz 1: „…was full of holes. Its tail gunner…“; 10.6 s (−3.9) Satz 2: „…flew alongside it, and guided it past…“ |
 | The Army Enlisted a Bear. He Carried Artillery She | 82 | 111 | 106 | 33 | 17 | 8.9 s (−11.1) Satz 1: „…shells in battle.…“; 12.8 s (−5.6) Satz 2: „…him on their ship to Italy, they…“ |
-| The 21-Year-Old Who Played Bagpipes Through the D- | 175 | 123 | 102 | 43 | 25 | 6.3 s (−6.8) Satz 1: „…him to play. So he did, marching…“; 11.0 s (−4.5) Satz 2: „…was D-Day, on Sword Beach in Normandy.…“ |
+| The 21-Year-Old Who Played Bagpipes Through the D- | 177 | 123 | 102 | 43 | 25 | 6.3 s (−6.8) Satz 1: „…him to play. So he did, marching…“; 11.0 s (−4.5) Satz 2: „…was D-Day, on Sword Beach in Normandy.…“ |
 
 ## HUMAN LIMIT
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| A Clot Breaks Off in Your Leg. Here's Where It Goe | 1242 | 130 | 111 | 65 | 34 | 6.2 s (−4.8) Satz 1: „…bigger and bigger veins.…“; 26.3 s (−3.0) Satz 6: „…this every year.…“ |
-| Your Stomach Is Digesting Itself. Right Now. 🔥 #sh | 418 | 137 | 120 | 59 | 39 | 5.0 s (−7.0) Satz 1: „…of acid, around pH two. The same…“; 13.8 s (−3.1) Satz 3: „…cells pump out bicarbonate, to keep that…“ |
+| A Clot Breaks Off in Your Leg. Here's Where It Goe | 1251 | 130 | 111 | 65 | 34 | 6.2 s (−4.8) Satz 1: „…bigger and bigger veins.…“; 26.3 s (−3.0) Satz 6: „…this every year.…“ |
+| Your Stomach Is Digesting Itself. Right Now. 🔥 #sh | 416 | 137 | 120 | 59 | 39 | 5.0 s (−7.0) Satz 1: „…of acid, around pH two. The same…“; 13.8 s (−3.1) Satz 3: „…cells pump out bicarbonate, to keep that…“ |
 | In Space, Your Muscles Start Vanishing. Up to 20%  | 186 | 118 | 108 | 32 | 20 | 4.5 s (−12.7) Satz 1: „…fifth of them. In under two weeks.…“; 9.0 s (−7.6) Satz 2: „…to hold you up anymore.…“ |
 | How a Cut Becomes a Scar. It Never Fully Heals. 🩹  | 583 | 114 | 106 | 31 | 14 | 8.1 s (−8.3) Satz 2: „…the cut. Then white blood cells clean…“; 4.4 s (−6.4) Satz 1: „…But the patch they build is weaker.…“ |
 | In Space, Your Eyeballs Get Squashed. Some Stay Th | 126 | 119 | 112 | 55 | 19 | 4.6 s (−7.1) Satz 1: „…floats up into your head and presses…“; 15.6 s (−4.8) Satz 4: „…And for some astronauts,…“ |
-| In Space, Your Bones Disappear. 1% Every Month. 🚀  | 370 | 152 | 130 | 82 | 48 | 18.5 s (−6.7) Satz 4: „…it all back.…“; 6.2 s (−5.0) Satz 1: „…your hips and spine.…“ |
+| In Space, Your Bones Disappear. 1% Every Month. 🚀  | 371 | 152 | 130 | 82 | 48 | 18.5 s (−6.7) Satz 4: „…it all back.…“; 6.2 s (−5.0) Satz 1: „…your hips and spine.…“ |
 
 ## Myth Dug Up
 
