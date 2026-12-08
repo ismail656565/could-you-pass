@@ -1,16 +1,34 @@
 {
  "id": "wildlytrue",
  "name": "WILDLY TRUE",
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "subs": 56,
- "views": 84427,
+ "views": 84676,
  "videos": [
+  {
+   "id": "xEEjpLLiqRw",
+   "title": "Earth Is Smaller Than One Pixel in This Photo 🌍 #shorts",
+   "published": "2026-12-08T02:40:19Z",
+   "seconds": 31,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "wQki0mJHzv8",
+   "title": "Space Invaders Got Faster Because of a Hardware Limit 👾 #shorts",
+   "published": "2026-12-07T17:05:15Z",
+   "seconds": 30,
+   "views": 269,
+   "likes": 5,
+   "comments": 1
+  },
   {
    "id": "XKI50NCoSwE",
    "title": "5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts",
    "published": "2026-12-06T17:00:36Z",
    "seconds": 40,
-   "views": 528,
+   "views": 571,
    "likes": 3,
    "comments": 1
   },
@@ -19,24 +37,30 @@
    "title": "Mario Has a Mustache Because of a Pixel Problem 🍄 #shorts",
    "published": "2026-12-05T17:00:39Z",
    "seconds": 29,
-   "views": 1203,
+   "views": 1213,
    "likes": 18,
-   "comments": 1
+   "comments": 1,
+   "a_views": 1024,
+   "engaged": 357,
+   "avgPct": 63.9,
+   "avgSec": 18,
+   "subs": 1,
+   "stayed": 34.9
   },
   {
    "id": "7GCtphgigQI",
    "title": "Nintendo Was Founded in 1889. It Sold Playing Cards. 🃏 #shorts",
    "published": "2026-12-04T17:00:08Z",
    "seconds": 30,
-   "views": 1131,
+   "views": 1130,
    "likes": 19,
    "comments": 1,
-   "a_views": 518,
-   "engaged": 165,
-   "avgPct": 54.7,
+   "a_views": 1046,
+   "engaged": 370,
+   "avgPct": 56.2,
    "avgSec": 16,
    "subs": 0,
-   "stayed": 31.9
+   "stayed": 35.4
   },
   {
    "id": "Y1FJTauxuHs",
@@ -46,12 +70,12 @@
    "views": 1345,
    "likes": 16,
    "comments": 2,
-   "a_views": 1327,
-   "engaged": 776,
-   "avgPct": 67.2,
+   "a_views": 1335,
+   "engaged": 777,
+   "avgPct": 67.3,
    "avgSec": 25,
    "subs": 2,
-   "stayed": 58.5
+   "stayed": 58.2
   },
   {
    "id": "_i2EGbhdgr0",
@@ -61,12 +85,12 @@
    "views": 1177,
    "likes": 12,
    "comments": 1,
-   "a_views": 1130,
-   "engaged": 407,
-   "avgPct": 49.4,
+   "a_views": 1189,
+   "engaged": 432,
+   "avgPct": 48.6,
    "avgSec": 16,
    "subs": 0,
-   "stayed": 36.0
+   "stayed": 36.3
   },
   {
    "id": "OQ-yGhw_CdE",
@@ -76,12 +100,12 @@
    "views": 1295,
    "likes": 28,
    "comments": 1,
-   "a_views": 1265,
-   "engaged": 570,
+   "a_views": 1292,
+   "engaged": 584,
    "avgPct": 79.0,
    "avgSec": 20,
    "subs": 2,
-   "stayed": 45.1
+   "stayed": 45.2
   },
   {
    "id": "NS7pGNkO5-Y",
@@ -91,12 +115,12 @@
    "views": 256,
    "likes": 4,
    "comments": 1,
-   "a_views": 255,
+   "a_views": 256,
    "engaged": 74,
    "avgPct": 48.4,
    "avgSec": 13,
    "subs": 1,
-   "stayed": 29.0
+   "stayed": 28.9
   },
   {
    "id": "bQfzYEf0AjQ",
@@ -208,15 +232,15 @@
    "title": "This Bridge Collapsed. The Only Victim Was a Dog. #shorts",
    "published": "2026-10-15T19:01:24Z",
    "seconds": 27,
-   "views": 90,
+   "views": 94,
    "likes": 1,
    "comments": 1,
-   "a_views": 88,
-   "engaged": 53,
-   "avgPct": 72.1,
+   "a_views": 90,
+   "engaged": 54,
+   "avgPct": 73.0,
    "avgSec": 19,
    "subs": 0,
-   "stayed": 60.2
+   "stayed": 60.0
   },
   {
    "id": "Jkne5L7h4VA",
@@ -373,7 +397,7 @@
    "title": "Harrison Ford: „He showed up to install a door. He left as Han Solo.\"",
    "published": "2026-10-06T19:34:16Z",
    "seconds": 32,
-   "views": 1416,
+   "views": 1417,
    "likes": 12,
    "comments": 2,
    "a_views": 1416,
@@ -406,7 +430,7 @@
    "views": 1069,
    "likes": 36,
    "comments": 0,
-   "a_views": 1068,
+   "a_views": 1069,
    "engaged": 404,
    "avgPct": 117.5,
    "avgSec": 41,
@@ -418,7 +442,7 @@
    "title": "He Carried Artillery Shells Into Battle. He Was a Bear. #shorts",
    "published": "2026-10-06T19:10:13Z",
    "seconds": 33,
-   "views": 1071,
+   "views": 1073,
    "likes": 21,
    "comments": 0,
    "a_views": 1071,
@@ -862,36 +886,6 @@
    "avgSec": 12,
    "subs": 0,
    "stayed": 27.2
-  },
-  {
-   "id": "j6n-BTooczU",
-   "title": "Roblox in 2006 vs 2026… Then THIS Happened 😳 #shorts",
-   "published": "2026-09-24T21:20:01Z",
-   "seconds": 17,
-   "views": 33,
-   "likes": 2,
-   "comments": 3,
-   "a_views": 33,
-   "engaged": 18,
-   "avgPct": 90.9,
-   "avgSec": 15,
-   "subs": 0,
-   "stayed": 54.5
-  },
-  {
-   "id": "F3Jk_ZiCnf4",
-   "title": "This Jellyfish Can Become Young Again 😳 #shorts",
-   "published": "2026-09-24T20:50:26Z",
-   "seconds": 11,
-   "views": 513,
-   "likes": 7,
-   "comments": 0,
-   "a_views": 513,
-   "engaged": 100,
-   "avgPct": 156.9,
-   "avgSec": 17,
-   "subs": 1,
-   "stayed": 19.5
   }
  ]
 }

@@ -1,10 +1,19 @@
 {
  "id": "mythdugup",
  "name": "Myth Dug Up",
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "subs": 2,
- "views": 2480,
+ "views": 2503,
  "videos": [
+  {
+   "id": "LMXsiDoDphE",
+   "title": "They Had the Wrong Room. The Pharaoh's Chamber Was Next Door #shorts",
+   "published": "2026-12-07T18:30:09Z",
+   "seconds": 39,
+   "views": 9,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "8qZYJ39h2pk",
    "title": "Bitcoin Crashes to $50,000: The AI Discovery and NSA Warning That Sparked a Quantum Panic",
@@ -24,20 +33,11 @@
    "comments": 0
   },
   {
-   "id": "LMXsiDoDphE",
-   "title": "They Had the Wrong Room. The Pharaoh's Chamber Was Next Door #shorts",
-   "published": "2026-12-07T14:18:11Z",
-   "seconds": 39,
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "KXiREyXXAy4",
    "title": "Pull Your SIM, Lose WhatsApp? India Set a December 31 Deadline #shorts",
    "published": "2026-12-07T12:00:17Z",
    "seconds": 37,
-   "views": 7,
+   "views": 9,
    "likes": 0,
    "comments": 0
   },
@@ -46,7 +46,7 @@
    "title": "No One Had Found a Magic Bowl in Israel. Then Two Turned Up #shorts",
    "published": "2026-12-06T18:30:07Z",
    "seconds": 32,
-   "views": 67,
+   "views": 65,
    "likes": 0,
    "comments": 0
   },
@@ -55,7 +55,7 @@
    "title": "Alexander's Lost Tomb? A Greek Team Says They Found It #shorts",
    "published": "2026-12-06T12:00:32Z",
    "seconds": 37,
-   "views": 98,
+   "views": 101,
    "likes": 0,
    "comments": 0
   },
@@ -66,7 +66,13 @@
    "seconds": 37,
    "views": 35,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "a_views": 33,
+   "engaged": 10,
+   "avgPct": 65.0,
+   "avgSec": 24,
+   "subs": 0,
+   "stayed": 30.3
   },
   {
    "id": "VJqunZQRIng",
@@ -75,7 +81,13 @@
    "seconds": 36,
    "views": 202,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "a_views": 202,
+   "engaged": 71,
+   "avgPct": 57.8,
+   "avgSec": 20,
+   "subs": 1,
+   "stayed": 35.1
   },
   {
    "id": "CgluUomuRBY",
@@ -97,7 +109,7 @@
    "title": "Warren Buffett Dies at 96: Who Gets His $150 Billion Fortune and Who Runs Berkshire Now",
    "published": "2026-12-04T16:00:39Z",
    "seconds": 603,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -241,7 +253,7 @@
    "title": "Why Is OpenAI Suddenly Suing Apple? #shorts",
    "published": "2026-11-29T18:30:09Z",
    "seconds": 38,
-   "views": 29,
+   "views": 31,
    "likes": 0,
    "comments": 0,
    "a_views": 29,
@@ -316,7 +328,7 @@
    "title": "Tidal Is Deleting 29 Million AI Songs. Spotify Isn't. #shorts",
    "published": "2026-11-27T12:00:27Z",
    "seconds": 38,
-   "views": 46,
+   "views": 47,
    "likes": 1,
    "comments": 0,
    "a_views": 45,
@@ -463,12 +475,12 @@
    "views": 328,
    "likes": 0,
    "comments": 0,
-   "a_views": 327,
+   "a_views": 328,
    "engaged": 143,
    "avgPct": 64.9,
    "avgSec": 24,
    "subs": 0,
-   "stayed": 43.7
+   "stayed": 43.6
   },
   {
    "id": "Z1JJp9CwsCw",

@@ -1,10 +1,19 @@
 {
  "id": "perceptlab",
  "name": "PERCEPT LAB",
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "subs": 11,
- "views": 18402,
+ "views": 18657,
  "videos": [
+  {
+   "id": "l55Cune7Ze0",
+   "title": "This Sound Rises Forever. Percept Lab #007 🎧 #shorts",
+   "published": "2026-12-07T19:30:18Z",
+   "seconds": 18,
+   "views": 53,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "y8FUWkVqAt4",
    "title": "Stare at the Spiral for 20 Seconds. Then Look at Your Hand 🌀 #shorts",
@@ -15,20 +24,11 @@
    "comments": 0
   },
   {
-   "id": "l55Cune7Ze0",
-   "title": "This Sound Rises Forever. Percept Lab #007 🎧 #shorts",
-   "published": "2026-12-06T20:53:30Z",
-   "seconds": 18,
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "HWPiAiac3rY",
    "title": "Which Bar Is Faster? Percept Lab #006 👁️ #shorts",
    "published": "2026-12-06T19:30:09Z",
    "seconds": 19,
-   "views": 334,
+   "views": 333,
    "likes": 0,
    "comments": 0
   },
@@ -37,7 +37,7 @@
    "title": "Stare at This Lightbulb for 20 Seconds, Then Look at the Wall 💡 #shorts",
    "published": "2026-12-06T15:30:32Z",
    "seconds": 38,
-   "views": 419,
+   "views": 428,
    "likes": 4,
    "comments": 0
   },
@@ -46,33 +46,45 @@
    "title": "Which Yellow Dot Disappears? Percept Lab #005 👁️ #shorts",
    "published": "2026-12-05T19:30:00Z",
    "seconds": 17,
-   "views": 227,
+   "views": 230,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "a_views": 122,
+   "engaged": 45,
+   "avgPct": 138.5,
+   "avgSec": 23,
+   "subs": 0,
+   "stayed": 36.9
   },
   {
    "id": "ECoBTKlvnyM",
    "title": "Can You Make the Windmill Turn Backwards? Spin Test #4 🧠 #shorts",
    "published": "2026-12-05T15:30:32Z",
    "seconds": 15,
-   "views": 1175,
+   "views": 1177,
    "likes": 3,
-   "comments": 0
+   "comments": 0,
+   "a_views": 1008,
+   "engaged": 371,
+   "avgPct": 118.3,
+   "avgSec": 17,
+   "subs": 0,
+   "stayed": 36.8
   },
   {
    "id": "jc6SuqcQPo4",
    "title": "One Thing in This Room Can't Exist. Find It in 10 Seconds 👀 #shorts",
    "published": "2026-12-04T15:30:20Z",
    "seconds": 23,
-   "views": 125,
+   "views": 126,
    "likes": 1,
    "comments": 1,
-   "a_views": 27,
-   "engaged": 13,
-   "avgPct": 68.0,
-   "avgSec": 15,
+   "a_views": 121,
+   "engaged": 53,
+   "avgPct": 78.3,
+   "avgSec": 18,
    "subs": 0,
-   "stayed": 48.1
+   "stayed": 43.8
   },
   {
    "id": "2moBZXsohqI",
@@ -82,9 +94,9 @@
    "views": 446,
    "likes": 2,
    "comments": 1,
-   "a_views": 430,
-   "engaged": 156,
-   "avgPct": 87.3,
+   "a_views": 444,
+   "engaged": 161,
+   "avgPct": 86.9,
    "avgSec": 16,
    "subs": 0,
    "stayed": 36.3
@@ -97,12 +109,12 @@
    "views": 155,
    "likes": 1,
    "comments": 1,
-   "a_views": 143,
-   "engaged": 52,
-   "avgPct": 189.8,
+   "a_views": 153,
+   "engaged": 56,
+   "avgPct": 188.0,
    "avgSec": 26,
    "subs": 0,
-   "stayed": 36.4
+   "stayed": 36.6
   },
   {
    "id": "b6jv-7-8lUI",
@@ -127,12 +139,12 @@
    "views": 152,
    "likes": 2,
    "comments": 0,
-   "a_views": 149,
-   "engaged": 63,
-   "avgPct": 68.3,
+   "a_views": 151,
+   "engaged": 64,
+   "avgPct": 67.8,
    "avgSec": 21,
    "subs": 0,
-   "stayed": 42.3
+   "stayed": 42.4
   },
   {
    "id": "pIKOKhzsVSo",
@@ -172,12 +184,12 @@
    "views": 508,
    "likes": 2,
    "comments": 1,
-   "a_views": 506,
+   "a_views": 507,
    "engaged": 239,
    "avgPct": 86.0,
    "avgSec": 28,
    "subs": 1,
-   "stayed": 47.2
+   "stayed": 47.1
   },
   {
    "id": "gmdYhNXJHKY",
@@ -217,12 +229,12 @@
    "views": 497,
    "likes": 6,
    "comments": 0,
-   "a_views": 496,
-   "engaged": 170,
-   "avgPct": 69.2,
+   "a_views": 497,
+   "engaged": 171,
+   "avgPct": 68.9,
    "avgSec": 22,
    "subs": 1,
-   "stayed": 34.3
+   "stayed": 34.4
   },
   {
    "id": "90dY-p_l2WE",

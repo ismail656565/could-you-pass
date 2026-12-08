@@ -1,5 +1,211 @@
 [
  {
+  "id": "VauW3E8A14g",
+  "title": "Bitcoin Lost 10% in a Day. Nobody Has Actually Broken It #shorts",
+  "views": 35,
+  "start": 150,
+  "at3s": 130,
+  "mid": 50,
+  "end": 50,
+  "cliffs": [
+   {
+    "sec": 7.3,
+    "drop": 20.0,
+    "said": "Satz 1: „…single day. Over a billion dollars in…“"
+   },
+   {
+    "sec": 14.2,
+    "drop": 10.0,
+    "said": "Satz 2: „…NSA told security systems to immediately speed…“"
+   }
+  ],
+  "curve": [
+   [
+    0.4,
+    150
+   ],
+   [
+    2.2,
+    130
+   ],
+   [
+    4.0,
+    120
+   ],
+   [
+    5.8,
+    110
+   ],
+   [
+    7.6,
+    80
+   ],
+   [
+    9.4,
+    60
+   ],
+   [
+    11.3,
+    60
+   ],
+   [
+    13.1,
+    60
+   ],
+   [
+    14.9,
+    50
+   ],
+   [
+    16.7,
+    50
+   ],
+   [
+    18.5,
+    50
+   ],
+   [
+    20.3,
+    50
+   ],
+   [
+    22.1,
+    50
+   ],
+   [
+    24.0,
+    50
+   ],
+   [
+    25.8,
+    50
+   ],
+   [
+    27.6,
+    50
+   ],
+   [
+    29.4,
+    50
+   ],
+   [
+    31.2,
+    50
+   ],
+   [
+    33.0,
+    50
+   ],
+   [
+    34.9,
+    50
+   ]
+  ]
+ },
+ {
+  "id": "VJqunZQRIng",
+  "title": "Looters Stripped This Maya City. They Missed Two Royal Tombs #shorts",
+  "views": 202,
+  "start": 123,
+  "at3s": 113,
+  "mid": 52,
+  "end": 27,
+  "cliffs": [
+   {
+    "sec": 4.9,
+    "drop": 9.9,
+    "said": "Satz 1: „…looters stripped the Maya city of La…“"
+   },
+   {
+    "sec": 8.5,
+    "drop": 4.2,
+    "said": "Satz 1: „…in Guatemala. But under its palace, two…“"
+   }
+  ],
+  "curve": [
+   [
+    0.4,
+    123
+   ],
+   [
+    2.1,
+    117
+   ],
+   [
+    3.9,
+    111
+   ],
+   [
+    5.6,
+    86
+   ],
+   [
+    7.4,
+    69
+   ],
+   [
+    9.2,
+    62
+   ],
+   [
+    10.9,
+    58
+   ],
+   [
+    12.7,
+    54
+   ],
+   [
+    14.5,
+    52
+   ],
+   [
+    16.2,
+    52
+   ],
+   [
+    18.0,
+    52
+   ],
+   [
+    19.8,
+    52
+   ],
+   [
+    21.5,
+    51
+   ],
+   [
+    23.3,
+    46
+   ],
+   [
+    25.0,
+    44
+   ],
+   [
+    26.8,
+    44
+   ],
+   [
+    28.6,
+    41
+   ],
+   [
+    30.3,
+    38
+   ],
+   [
+    32.1,
+    35
+   ],
+   [
+    33.9,
+    28
+   ]
+  ]
+ },
+ {
   "id": "mkSzUJnpqvY",
   "title": "Your Google Searches Could Train Its AI. Now You Can Say No #shorts",
   "views": 68,
@@ -305,109 +511,6 @@
    [
     33.8,
     53
-   ]
-  ]
- },
- {
-  "id": "6ck1ghenS3M",
-  "title": "SpaceX Got Approval for 1 Million Satellites. It Has 11,000. #shorts",
-  "views": 60,
-  "start": 114,
-  "at3s": 103,
-  "mid": 38,
-  "end": 10,
-  "cliffs": [
-   {
-    "sec": 4.8,
-    "drop": 13.8,
-    "said": "Satz 1: „…This week, America's FCC cleared SpaceX to…“"
-   },
-   {
-    "sec": 38.5,
-    "drop": 6.9,
-    "said": "Satz 4: „…orbit can really work.…“"
-   }
-  ],
-  "curve": [
-   [
-    0.4,
-    114
-   ],
-   [
-    2.4,
-    103
-   ],
-   [
-    4.4,
-    103
-   ],
-   [
-    6.4,
-    79
-   ],
-   [
-    8.4,
-    72
-   ],
-   [
-    10.4,
-    66
-   ],
-   [
-    12.4,
-    59
-   ],
-   [
-    14.4,
-    55
-   ],
-   [
-    16.4,
-    52
-   ],
-   [
-    18.5,
-    45
-   ],
-   [
-    20.5,
-    38
-   ],
-   [
-    22.5,
-    38
-   ],
-   [
-    24.5,
-    31
-   ],
-   [
-    26.5,
-    28
-   ],
-   [
-    28.5,
-    24
-   ],
-   [
-    30.5,
-    24
-   ],
-   [
-    32.5,
-    24
-   ],
-   [
-    34.5,
-    24
-   ],
-   [
-    36.5,
-    24
-   ],
-   [
-    38.5,
-    17
    ]
   ]
  }
