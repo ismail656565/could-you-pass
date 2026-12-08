@@ -30,9 +30,9 @@
     "subs": 3.0
    },
    "3 Fragen": {
-    "n": 39,
-    "avgViews": 4146,
-    "medianViews": 2811,
+    "n": 40,
+    "avgViews": 4090,
+    "medianViews": 2729,
     "bestViews": 14221,
     "stayed": 56.1,
     "avgPct": 85.4,
@@ -122,9 +122,9 @@
     "subs": 0
    },
    "–": {
-    "n": 46,
-    "avgViews": 3626,
-    "medianViews": 2500,
+    "n": 47,
+    "avgViews": 3590,
+    "medianViews": 2484,
     "bestViews": 14221,
     "stayed": 54.8,
     "avgPct": 84.6,
@@ -322,9 +322,9 @@
     "subs": 0
    },
    "comic": {
-    "n": 47,
-    "avgViews": 3602,
-    "medianViews": 2484,
+    "n": 48,
+    "avgViews": 3566,
+    "medianViews": 2474,
     "bestViews": 14221,
     "stayed": 55.0,
     "avgPct": 84.2,
@@ -387,9 +387,9 @@
     "subs": 103.0
    },
    "music-tension.wav": {
-    "n": 22,
-    "avgViews": 3815,
-    "medianViews": 2490,
+    "n": 23,
+    "avgViews": 3731,
+    "medianViews": 2464,
     "bestViews": 10230,
     "stayed": 55.3,
     "avgPct": 81.2,
@@ -407,9 +407,9 @@
     "subs": 84.0
    },
    "21:00": {
-    "n": 29,
-    "avgViews": 1443,
-    "medianViews": 1029,
+    "n": 30,
+    "avgViews": 1458,
+    "medianViews": 1030,
     "bestViews": 5388,
     "stayed": 51.8,
     "avgPct": 73.9,
@@ -2219,7 +2219,7 @@
    "avgPct": 97.35,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 4.2,
+   "ageDays": 4.3,
    "search": null
   },
   {
@@ -2318,6 +2318,25 @@
    "search": null
   },
   {
+   "file": "2026-12-06-real-fake-flag-11.json",
+   "id": "real-fake-flag-11",
+   "videoId": "UUPptbyvlGM",
+   "kind": "short",
+   "title": "Real or Fake Flag? #11 Spot the Real Morocco – Can You Get 5/5? 🧐 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "21:00",
+   "publicViews": 1895.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 35,
+   "ageDays": 2.0,
+   "search": null
+  },
+  {
    "file": "2026-12-06-upside-down-4.json",
    "id": "upside-down-4",
    "videoId": "_8Au-PDBN10",
@@ -2333,7 +2352,7 @@
    "avgPct": null,
    "subs": null,
    "durationSec": 29,
-   "ageDays": 2.2,
+   "ageDays": 2.3,
    "search": null
   },
   {
@@ -2352,7 +2371,7 @@
    "avgPct": 0.0,
    "subs": 0.0,
    "durationSec": 8,
-   "ageDays": 10.1,
+   "ageDays": 10.2,
    "search": null
   }
  ]

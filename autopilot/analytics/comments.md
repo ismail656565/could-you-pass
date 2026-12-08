@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-08 19:32
+# Zuschauer-Kommentare – Stand 2026-12-08 20:19
 
-Letzte 21 Tage, ohne unsere eigenen. 162 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 164 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -182,8 +182,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-27 · Flag Quiz #5: Which One Is Liberia? The Last One I · @JellieMaeLopez · id `UgziXOWg5C1-ohLaaxp4AaABAg`  
   „4/4“
 
-## SONSTIGES (79)
+## SONSTIGES (81)
 
+- 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @fernandoornelas5055 **[OFFEN]** · id `Ugymj64os6oODbkqEh94AaABAg`  
+  „Mexico.“
+- 2026-12-08 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @Goose4758Leo · id `UgytmYxWF65bgRma8kV4AaABAg`  
+  „Five out of five“
 - 2026-12-08 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @TuanDungNguyen-r9s · id `UgzzqeYDc-Fkz-qPMux4AaABAg`  
   „“
 - 2026-12-08 · Flag Quiz: Which Color Is Wrong? #2 Spot the Real  · @ionlyhaveswag **[OFFEN]** · id `Ugy6fQpmO2maGxcfHx94AaABAg`  
@@ -300,7 +304,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „too easy imo make it harder please“
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @AxelElvano-o9i **[OFFEN]** · id `UgyVRC5V52QleUFI22N4AaABAg`  
   „Yg ejydkitwkfwcdcdrhduepgspwpweywhsw😊wrhehee😊tweegwfwyeuww😊ywyryuwet ye WC gr etetetrvdehbex fbf jng JKT mm di seluruh ku TT up“
-- 2026-11-28 · Flag Quiz #6: Which One Is Niger? The Last One Is  · @MisruKasim · id `UgzwOI5-grL7CQIlb6t4AaABAg`  
-  „BRO l,m from  Africa Bro“
-- 2026-11-28 · Flag Quiz #6: Which One Is Niger? The Last One Is  · @AsiarVal · id `Ugynrpqm_MLXL0kdm1Z4AaABAg`  
-  „4“
