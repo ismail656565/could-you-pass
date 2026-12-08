@@ -1,7 +1,7 @@
-# Plan 2026-12-07
-Data (median of shorts ≥ 48 h ~170): Smoky 1,015, Stigler 993, Panjandrum 519, Habakkuk 421, SWORD CAPTURES (B person mismatch) 365 in 23 h, Mincemeat (cinematic) 293, Paradummies 100, GARBO (spy) 23 after 2 days. Onoda goes public today 18:30, wrong turn (PATH) 08.12.
-Verdict: B "one person/tiny animal + absurd mismatch + number" stays the only reliable format (Smoky, Stigler, Sword all ≥ 2× median). Garbo 23 confirms the stop of spy/deception shorts. No new format changes.
-Competitors (07.12. scan, thumbnails): AAF BVxpJAr4jCc 24.4× (pilot + Zeppelin, white caption box mid-frame), American Veterans Center hCcdtM4Prps 22.8× (first-person quote title), Forgotten Highlights xibBLbwT-0Q 9.2× "He bought a Rolls-Royce for $350 at 17. Then he became a billionaire." + VD7oNgUW4Gw 6.0× "She built bombers at 17. At 98, Congress finally honored her." → NEW pattern: TWO-AGE contrast title (young act → honour/payoff decades later). Adopted as experiment 019 with our own case.
+# Plan 2026-12-08
+Data (median of shorts ≥ 48 h ~180): Smoky 1,015, Stigler 993, SWORD CAPTURES 667 (2 days), Panjandrum 519, Habakkuk 421, ONODA (order-quote hook) 299 in ~1 day, Mincemeat 293, Paradummies 100, Garbo 23. Wrong turn (PATH) and Cher Ami pigeon published today – no data yet.
+Verdict: B "one person/tiny animal + absurd mismatch + number" confirmed again (Sword 667 = 3.7× median). Onoda's order-quote hook is above median on day 1 → quote title 018 goes ahead. Spy/deception stays stopped.
+Competitors (08.12. scan, thumbnails): AAF CJo6tJvPy6Q 9.1× "The Paratrooper Who Played Dead on a Sainte-Mère-Église Steeple", -cDcILa4jBY 8.9× "The Army P-36 Pilot Who Fought Zeros in Purple Pajamas" = exactly our B pattern ("The [Role] Who [absurd detail]"); thumb = painted soldier figure, landmark behind, HUGE date "JUNE 1944" in the sky + small white caption "How did one". Forgotten Highlights xibBLbwT-0Q 10.7× two-age title (photo + paragraph text). AVC hCcdtM4Prps 24.5× first-person quote. Adopted: a big faded YEAR/date behind the figure in frame 0 (new card style, one variable on 020).
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always (painted episodes)
@@ -20,21 +20,18 @@ Competitors (07.12. scan, thumbnails): AAF BVxpJAr4jCc 24.4× (pilot + Zeppelin,
 - Every fact verified with 2 sources; personal accounts as "he later said". No glorified violence.
 
 ## Queue
-013-sword-captures, 014-onoda (public 07.12.), 015-wrong-turn (08.12.), 016-christmas-truce (hold_until 2026-12-20), 017-tiny-animal (Cher Ami) written. Next writer number = 018.
+015-wrong-turn + 017-tiny-animal (Cher Ami) uploaded 08.12., 016-christmas-truce (hold_until 2026-12-20), 018-one-more written. Next writer number = 019.
 
 ## Next 3 episodes
-1. 018-one-more – EXPERIMENT quote title (AVC hCcdtM4Prps 22.8×; only variable = title pattern, story stays B): "'Lord, Help Me Get One More.' He Saved 75 Men Without a Gun. #shorts". Desmond Doss, unarmed medic, Okinawa (Maeda Escarpment) 1945, lowered wounded men down the cliff one by one; Medal of Honor citation says about 75 – citation wording + 1 more source (US Army / CMOHS); the quote only as reported there, else title "He Refused to Carry a Gun. He Saved 75 Men. #shorts". Hook: "He refused to touch a rifle." Frame 0: lone medic silhouette (no likeness, no film imagery) at a cliff edge, yellow caption box with the quote. No gore. (written: 018-one-more)
-2. 019-two-ages – EXPERIMENT two-age title (Forgotten Highlights xibBLbwT-0Q 9.2× / VD7oNgUW4Gw 6.0×; own case): "[He/She] [Did Brave/Absurd Act] at [young age]. At [old age], [Payoff]. #shorts". Writer picks a verified WWII case with BOTH ages documented (2 sources, e.g. official medal/honour announcement + archive/newspaper), NOT the bomber-builder or any case those channels covered in the last 30 days; ideas to verify: a teen who lied about his age to enlist and was decorated, a codebreaker/code talker honoured decades later. Hook = the young act ("He was 16. He lied to get on the ship."); L2 = the number; last line = the late honour. Frame 0: young figure silhouette, white caption box with the age "AGE 16". Why: competitor pattern + matches our B mismatch (tiny vs. huge).
-3. 020-b-person – B exploit (Smoky/Stigler/Sword pattern): writer picks ONE person + ONE absurd mismatch with a number (non-violent outcome preferred: rescue, refusal, escape), title "He [did X] With [absurdly small thing]. #shorts" or "The [Role] Who [Moral shock] #shorts", frame 0 = figure small vs. huge threat/object + white caption box 2–4 words. Not a story AAF/AVC/Forgotten Highlights used in the last 30 days.
+1. 019-two-ages – EXPERIMENT two-age title (Forgotten Highlights xibBLbwT-0Q 10.7×; own case): "[He/She] [Did Brave/Absurd Act] at [young age]. At [old age], [Payoff]. #shorts". Writer picks a verified WWII case with BOTH ages documented (2 sources, e.g. official medal/honour announcement + archive/newspaper), NOT the bomber-builder or any case those channels covered in the last 30 days; ideas to verify: a teen who lied about his age to enlist and was decorated, a codebreaker/code talker honoured decades later. Hook = the young act ("He was 16. He lied to get on the ship."); L2 = the number; last line = the late honour. Frame 0: young figure silhouette, white caption box with the age "AGE 16".
+2. 020-b-person – B exploit + frame-0 YEAR experiment (AAF CJo6tJvPy6Q): writer picks ONE person + ONE absurd detail with a number (non-violent outcome preferred: rescue, refusal, escape, odd clothing/tool), title "The [Role] Who [absurd detail] #shorts" or "He [did X] With [absurdly small thing]. #shorts". Frame 0 = painted figure (back view, no likeness) + landmark/threat huge + the YEAR huge and faded in the sky (e.g. a card "1944" at top, 40 % opacity) + white caption box 2–4 words. Not a story AAF/AVC/Forgotten Highlights used (paratrooper on the steeple, P-36 pajamas, Rolls-Royce, etc.).
+3. 021-b-object – format A slot (absurd giant OBJECT, Panjandrum 519 / Habakkuk 421): "[Country] Built [absurd object]. [Payoff]. #shorts", an object no competitor covered (not Simple History's), 2 sources, frame 0 = the object huge.
 Long 002-stigler: build by 15.12. (see LONG).
 
-## LONG (triggered by Stigler, now 993)
-- longs/002-stigler – CINEMATIC 16:9, 3–5 min (studio/cinematic.py): "The Enemy Pilot Who Let Them Live" (Charlie Brown's B-17, 20 Dec 1943, Franz Stigler escorted it out; they met again in 1990 – verify 2 sources). meta.json "thumb": {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left", "shot": <bomber close-up index>}. Publish on/around 20 Dec (anniversary): the writer builds it by 15.12. at the latest (spare-capacity run).
-
 ## Experiments
-- B mismatch: CONFIRMED (Smoky 1,015, Stigler 993, Sword 365 in 23 h).
-- Order-quote hook: 014-onoda (verdict 10.12.). Quote title: 018. Two-age title: 019. Each ≥ 170 after 72 h → keep in the B rotation.
-- Tiny-animal mismatch: 017 → ≥ median → 1 in 5 permanently.
+- B mismatch: CONFIRMED (Smoky 1,015, Stigler 993, Sword 667).
+- Order-quote hook: Onoda 299 day 1 (verdict 10.12.). Quote title: 018. Two-age title: 019. Frame-0 YEAR card: 020. Each ≥ 180 after 72 h → keep in the B rotation.
+- Tiny-animal mismatch: 017 Cher Ami → ≥ median → 1 in 5 permanently.
 - E-CIN cinematic (Mincemeat 293): verdict 10.12. (≥ 300 = keep).
 - PATH format (015 wrong turn): verdict 7 days after publish.
 - STOPPED: deception/spy shorts without an object (Paradummies 100, Garbo 23), animal-soldier/weapon stories.

@@ -1,7 +1,7 @@
-# Plan 2026-12-07
-Data (median of shorts ≥ 48 h ~350): Stare flag 1,399, Spin sphere 1,251, SPIN #4 WINDMILL 1,175, Pulse rings 509, Stare B&W 508, Cube #004 446, Stare bulb 419 in 24 h; weak: dot #005 227 (2 days), bar #006 334 (20 h), spot-impossible 125 (3.5 days), Spin #2/#3 152/155. Stare spiral public 08.12., Spin #5 fan written.
-Verdict: Real-object spin (windmill 1,175) and Stare are the two lanes ≥ median. Spot-impossible 125 → STOPPED now (no need to wait until 10.12.). The "Percept Lab #00N" knowledge-question shorts (v2 queue) sit at 227–446 = median level, no growth.
-Competitors (07.12. scan, thumbnails): Dramatic_science e5Kuif7KFeM 3.5× (375k, "reverse the spin … LEVEL") confirms Spin with a difficulty card; MindWarp 3D ljO_AKM1q6c etc. 2.4–2.6× = black/white op-art TUNNEL loops, silent, centred vanishing point. GoodBoyDaily off-niche (2 searches for a replacement illusion channel found none usable). Adopted: op-art tunnel as a STARE variant (017) in our own geometry/colours, only after the spiral verdict.
+# Plan 2026-12-08
+Data (median of shorts ≥ 48 h ~350): Stare flag 1,399, Spin sphere 1,251, SPIN #4 WINDMILL 1,177, Pulse rings 509, Stare B&W 508, Cube #004 446, STARE BULB 429 (2 days, ≥ median); weak: bar #006 334, dot #005 230, SHEPARD TONE #007 59 in ~1 day (audio-only illusion), spot-impossible 126. Stare spiral (19) + Spin #5 fan (0) published today – no verdict yet.
+Verdict: Stare and real-object Spin stay the only lanes ≥ median. Audio illusion 59 → sound-based shorts stopped (Shorts are watched muted/half-attentive; the test must be visual). Spiral/fan verdicts 10.12.
+Competitors (08.12. scan, thumbnails): unchanged leaders – Dramatic_science e5Kuif7KFeM 3.4× (spin reverse + difficulty level), MindWarp 3D ljO_AKM1q6c/ZP4wjmfjSw0 2.6–2.7× (black/white op-art diamond tunnels, centred vanishing point, silent). GoodBoyDaily off-niche. No new pattern; tunnel stare 017 stays conditional.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – EXCEPT spin/stare/op-art plates (camera must stay still there)
@@ -23,19 +23,19 @@ Competitors (07.12. scan, thumbnails): Dramatic_science e5Kuif7KFeM 3.5× (375k,
 - Do NOT duplicate the v2 queue effects (Ames window, lilac chaser, motion-induced blindness, stepping feet, Shepard tone, static Necker flip, silhouette dancer).
 
 ## Queue
-013-stare-bulb uploaded, 014-stare-spiral (08.12.), 015-spin-fan written. Next writer number = 016.
+014-stare-spiral + 015-spin-fan uploaded (08.12.), 016-see-first-1 written. Next writer number = 017.
 
 ## Next 3 episodes
-1. 016-see-first-1 – EXPERIMENT: "What Did You See First? A Vase or Two Faces? #1 👀 #shorts". Own figure–ground drawing (white vase / black profiles, generic faces, no likeness), 10 s loop as in Rules. Fact: Rubin's vase, Edgar Rubin 1915 (verify). (written: 016-see-first-1)
-2. 017-stare-tunnel – STARE #5 (MindWarp tunnel pattern, own design; only if 014 spiral ≥ 350 after 48 h, else 017-stare-colour-swap: cyan/red split square → grey, complementary afterimage): "Stare Into the Tunnel for 20 Seconds. Then Look at the Wall 🌀 #shorts". Own concentric squares in neon magenta/white on black, slowly zooming INTO the centre from frame 0 (no punch), countdown 20→0, then a plain photo-free wall-grey plate with "LOOK AT THE WALL" – the wall appears to shrink/expand (motion aftereffect; Addams 1834 + 1 source in the description).
-3. 018-spin-carousel – SPIN #6 exploit (windmill 1,175 pattern): "Can You Make the Carousel Turn the Other Way? Spin Test #6 🧠 #shorts". Black silhouette of a carousel from the side (horses as simple shapes, no shading), ambiguous rotation, card "SPIN TEST #6 · LEVEL: HARD", silent loop after line 2.
+1. 017-stare-tunnel – STARE #5 (MindWarp tunnel pattern, own design; only if 014 spiral ≥ 350 after 48 h, else 017-stare-colour-swap: cyan/red split square → grey, complementary afterimage): "Stare Into the Tunnel for 20 Seconds. Then Look at the Wall 🌀 #shorts". Own concentric squares in neon magenta/white on black, slowly zooming INTO the centre from frame 0 (no punch), countdown 20→0, then a plain wall-grey plate with "LOOK AT THE WALL" – the wall appears to shrink/expand (motion aftereffect; Addams 1834 + 1 source in the description).
+2. 018-spin-carousel – SPIN #6 exploit (windmill 1,177 pattern): "Can You Make the Carousel Turn the Other Way? Spin Test #6 🧠 #shorts". Black silhouette of a carousel from the side (horses as simple shapes, no shading), ambiguous rotation, card "SPIN TEST #6 · LEVEL: HARD", silent loop after line 2. Write only if 015 fan ≥ 350 after 48 h, else 018-stare-heart (Stare #6: glowing red heart → look at white = cyan heart).
+3. 019-see-first-2 – WHAT DID YOU SEE FIRST? #2 (only if 016 ≥ 200 after 48 h, else Stare #6/#7): own-drawn duck/rabbit-type figure (our own animals, e.g. bird/fox), same 10 s loop rules. Fact (Jastrow 1899 for the classic duck–rabbit) only in the description, verified.
 
 ## Experiments
-- Stare Test: PROVEN main format.
-- Spin Test real-object: windmill 1,175 → 015 fan + 018 carousel; < 350 twice → stop for good.
+- Stare Test: PROVEN main format (bulb 429 = 5/5 ≥ median).
+- Spin Test real-object: windmill 1,177 → 015 fan (verdict 10.12.) + 018 carousel; < 350 twice → stop for good.
 - What Did You See First?: verdict after 3 (016, 019, 022); ≥ median → 1 in 3.
 - Op-art tunnel stare (017): depends on spiral; verdict 72 h.
-- STOPPED: spot-impossible (125), abstract spins (dots, cube), "Why can't you…" knowledge titles, static comparisons, probability paradoxes, opinion topics.
+- STOPPED: spot-impossible (126), abstract spins (dots, cube), audio illusions (Shepard 59), "Why can't you…" knowledge titles, static comparisons, probability paradoxes, opinion topics.
 
 ## Do not
 - No static comparisons, no slow openings, no explanations > 2 lines, no invented statistics, no real-person likeness, no copies of competitor visuals/wording (no golden ball, wireframe box, arrows, dancer, "LEVEL - INTERMEDIATE" or "YOUR BRAIN IS SO POWERFUL" wording, no GoodBoyDaily images, no MindWarp tunnel copies – own geometry/colours only), no tweet-screenshot formats.

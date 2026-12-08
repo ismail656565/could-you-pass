@@ -1,8 +1,8 @@
-# Plan 2026-12-07
+# Plan 2026-12-08
 
-Data (median of shorts ≥ 48 h ~730): WHAT IF Earth stopped spinning 1,345, Pac-Man name 1,295, MARIO mustache 1,203, list #1 butt-breathers 1,177, NINTENDO playing cards 1,131, bird 762, Hubble 730; list #2 freeze-solid 528 in 23 h (list #1 had 609 on day 1); Game Boy bomb 256. Space Invaders speed published today.
-Verdict: gaming design/origin secrets 4/4 ≥ 1,100 = the most reliable lane → up to ~45 %. What-If 1 per week stays. Lists bring views; #2 tracks #1 – verdict on % viewed when Analytics arrives.
-Competitors (07.12. scan, thumbnails): E. FRANK fSIlQncWQ2k 27.3× (3.8M), MM11D58da28 12×, Dn1xJkWVsMo 8.8×, tq0sEm_kAyo 7× – all "5 Animals That/With [superlative]" lists; thumbs = full-bleed animal face close-up, eye toward camera, ONE white word with black outline mid-frame ("HUMAN", "SMOOTH"). The Wildest Dose ExHcCDKOW1U 10.5× look-alike danger. Facts Retold beMCrrdVtIE 3.1× "Why the White House Still Has Scars" (object with a hidden history). Adopted: list #4 = regrowth superpower with our own selection; first frame = animal eye close-up + one word.
+Data (median of shorts ≥ 48 h ~730): WHAT IF Earth stopped spinning 1,344, Pac-Man name 1,295, MARIO mustache 1,225, list #1 butt-breathers 1,178 (48.7 % viewed), NINTENDO playing cards 1,134, Hubble 730; list #2 freeze-solid 593 after 2 days (< median); SPACE INVADERS speed 467 in ~1 day (Pac-Man had 1,170 on day 1). Pale blue dot published today.
+Verdict: gaming origin secrets 4/5 ≥ 1,100 – Space Invaders is the first slow start (a hardware/speed explanation is more abstract than a name/look secret) → gaming stays ~45 % but ONLY "why it LOOKS / is NAMED / was MADE this way" with a person or a visible thing. Lists: #2 below median → lists drop to ~20 % until #3 (never-touch) shows ≥ 730. What-If is due (last 03.12.).
+Competitors (08.12. scan, thumbnails): E. FRANK fSIlQncWQ2k 33.5× (3.9M), MM11D58da28 14.6×, Dn1xJkWVsMo 10.9× – "5 Animals That…" lists; thumb = full-bleed bird/animal face close-up, eyes to camera, ONE white word with black outline ("HUMAN"). The Wildest Dose ExHcCDKOW1U 10.8× look-alike danger. Facts Retold beMCrrdVtIE 3.7× (object with hidden history). No new pattern; list look already adopted.
 
 ## VISUAL RULES (owner 30.11.: "more motion")
 - Every beat a NEW visual (hero/number/compare/emojis), never the same visual twice in a row; beats ≤ 3 s in the first 6 s.
@@ -10,7 +10,7 @@ Competitors (07.12. scan, thumbnails): E. FRANK fSIlQncWQ2k 27.3× (3.8M), MM11D
 - Monetisation rule (owner 01.12.): own selection + explanation every episode, sources in the description, no invented numbers, no brand mascots as images.
 
 ## Rules
-- Mix: ~45 % gaming design/origin secrets, ~30 % "5 Animals That…" lists, ~10 % space mystery, What-If 3D 1 per week.
+- Mix: ~45 % gaming design/origin/name secrets, ~20 % "5 Animals That…" lists, ~15 % space mystery, What-If 3D 1 per week.
 - Beat 1 (< 2.5 s): surprising result / list promise, hookText ≤ 4 words, all caps. Beat 2 (2.5–6 s): first item or a number – never background/date.
 - Lists: 5 items, 1 beat each (≤ 10 words), count DOWN 5→1, best item last, 25–30 s total (list #1 lost viewers at 35 s+), each a full-bleed `photo` (animal eye toward camera) with a ONE-WORD label in white with black outline; no intro beat – item 5 starts at 2.5 s.
 - Gaming: 25–35 s, 5–7 beats ≤ 14 words, WHY a famous game/console looks/works/is named the way it is; real cabinet/console photos only; one "impact": true at the twist, last beat loops. theme "retro".
@@ -19,20 +19,21 @@ Competitors (07.12. scan, thumbnails): E. FRANK fSIlQncWQ2k 27.3× (3.8M), MM11D
 - Titles: Title case, never slugs; ≥ 2 sources per fact. Two-sentence contrast titles for facts ("Nintendo Was Founded in 1889. It Sold Playing Cards.").
 
 ## Queue
-pale-blue-dot (space), 5-animals-never-touch (list #3) – written. space-invaders-speed uploaded 07.12.
+pale-blue-dot uploaded 08.12.; 5-animals-never-touch (list #3) and 5-animals-regrow (list #4) written. "not-for-resale" DROPPED (no reliable sources).
 
 ## Next 3 episodes
-1. gaming-not-for-resale – GAMING exploit: "Why Some Old Games Say 'Not for Resale' 🎮 #shorts" – only after verifying the real reason(s) with 2 sources (bundled/demo copies etc.); if unverifiable, swap to a verified design-origin fact (e.g. why Sonic is blue / why Tetris pieces have 4 blocks – interview/official sources). Photo of a generic cartridge/box (no logo close-up), theme "retro". (skipped 07.12.: only forum sources found – needs reliable sources)
-2. 5-animals-regrow – LIST #4 (E. FRANK pattern, own selection): "5 Animals That Can Regrow Their Own Body 🦎 #shorts". Hook "THEY GROW IT BACK." Count down 5→1: gecko tail, deer antlers (regrow every year), starfish arm, axolotl (limbs, parts of heart/brain – as sourced), planarian flatworm last (a whole worm from a fragment). Each 2 sources, real CC photos (animal eye toward camera), one-word labels ("TAIL", "BRAIN"), 25–30 s. (written: 2026-11-30-5-animals-regrow.json)
-3. whatif-tunnel – WHAT IF #2 (exploit 1,345): "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts". Fall time ≈ 42 min through a uniform-density Earth (≈ 38 min with real density), top speed ~7.9 km/s at the centre (2 sources, e.g. Klotz, Am. J. Phys. 2015 + 1). WhatIf3D pipeline, queue field "video". If the 3D pipeline cannot run in the writer session, write the queue JSON with the normal photo/motion look instead and keep the What-If title.
-Then: gaming #2 (one more verified origin secret), space mystery only after pale-blue-dot verdict.
+1. whatif-tunnel – WHAT IF #2 (exploit 1,344): "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts". Fall time ≈ 42 min through a uniform-density Earth (≈ 38 min with real density), top speed ~7.9 km/s at the centre (2 sources, e.g. Klotz, Am. J. Phys. 2015 + 1). WhatIf3D pipeline, queue field "video". If the 3D pipeline cannot run in the writer session, write the queue JSON with the normal photo/motion look instead and keep the What-If title.
+2. gaming-konami-code – GAMING exploit (name/made-this-way secret): "The Konami Code Exists Because Its Creator Found His Own Game Too Hard 🎮 #shorts" (≤ 60 chars variant: "The Konami Code Was Made for a Bad Player 🎮 #shorts"). Facts: Kazuhisa Hashimoto added ↑↑↓↓←→←→BA while porting Gradius (1985/86) because he found it too hard to test; it stayed in the game – verify with 2 sources (e.g. Konami statement on his death 2020 reported by BBC/Polygon/Kotaku). Photo of a generic gamepad/controller (Commons, no logo close-up), the code as big arrows (text visual), theme "retro", "impact": true on "it stayed in the game".
+3. gaming-origin #3 – writer picks ONE verified "why it LOOKS/is NAMED this way" secret (interview or official source + 1 outlet), real console/cabinet photo, contrast title "[Famous Thing] [Fact]. [Twist]." – not Tetris/Pac-Man/Mario/Nintendo/Space Invaders/Game Boy/PlayStation (all covered).
+Then list #3/#4 publish in order; next space mystery only if pale-blue-dot ≥ 730 after 72 h.
 
 ## Experiments
-- What If 3D: PASSED (1,345) → 1 per week; verdict #2 ≥ 730.
-- Lists: #1 1,177 (51.5 % viewed), #2 528 in 23 h → shortened 25–30 s format; verdict = avg % viewed ≥ 65 % over #2–#3.
+- What If 3D: PASSED (1,344) → 1 per week; verdict #2 ≥ 730.
+- Lists: #1 1,178 / #2 593 → verdict after #3 (≥ 730 keep ~30 %, else 1 in 6).
+- Gaming: 4/5 ≥ 1,100; Space Invaders 467 day 1 → verdict 10.12.; abstract tech explanations stopped if < 730.
 - Space mystery: Hubble 730 → verdict after pale-blue-dot.
-- Photo look: keep (Pac-Man 1,295, Mario 1,203, Nintendo 1,131).
-- STOPPED: single-animal stories, ancient history/disasters, gaming object-trivia (Game Boy bomb 256).
+- Photo look: keep.
+- STOPPED: single-animal stories, ancient history/disasters, gaming object-trivia (Game Boy bomb 256), "not for resale".
 
 ## Do not
 - No lowercase/slug titles, no real-person faces, no brand mascots or agency logos as images, no old-disaster stories, no background in beat 2, no copied E. FRANK lists ("without sleep", "hunt humans", "unreal", "defy physics", "strangest natural enemies", "fastest", "bully apex predators", "ruled by females", "criminal gangs"), no Wildest Dose "rat" look-alike, no fictional meme trends presented as fact.

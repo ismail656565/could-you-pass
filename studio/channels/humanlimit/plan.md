@@ -1,7 +1,7 @@
-# Plan 2026-12-07
-Data (median of shorts ≥ 48 h ~365): Space taller 1,802, CLOT PATH 1,231, Death zone 796, Cut-to-scar 583, New skeleton 565, Stomach digesting itself 417, Space bones 370, Space muscles 186, Space eyes 126; KIDNEY STONE (small→huge) 333 in 24 h. Swallowed gum (PATH #2) goes public today 17:30.
-Verdict: PATH stays the lead format (clot 1,231 = 2nd best ever). Small→huge #1 (kidney 333 day 1) is borderline – one more test (017) decides. Process stays proven. Space max 1 in 4.
-Competitors (07.12. scan, thumbnails): Morbidly Curious z11KybjFy_c 164× (5.6M, "This Fish Becomes Part of His Mate's Body"), qOYNrwIcRpA 49×, S6jnIYRWIUE 29.5× "This Bug Becomes A Fish's Tongue" – the winning idea is "something foreign BECOMES PART of a body". One glowing translucent subject on near-black + one yellow word. Adopted as our own HUMAN version: fetal microchimerism ("Your Mom's Cells Are Still Living Inside You") = experiment 018. THE UNFILMED + I Found Out off-niche.
+# Plan 2026-12-08
+Data (median of shorts ≥ 48 h ~400): Space taller 1,802, CLOT PATH 1,251, Death zone 796, SWALLOWED GUM (PATH #2) 692 in ~1 day, Cut-to-scar 583, New skeleton 565, KIDNEY STONE (small→huge) 425 after 2 days, Stomach digesting 416; space muscles 186, space eyes 126. Bruise colours published today.
+Verdict: PATH 2/2 ≥ median (clot 1,251, gum 692 on day 1) → PATH 1 in 2 permanently. Small→huge passed its first test (kidney 425 ≥ median) – 017 confirms. Process stays proven. Space max 1 in 4.
+Competitors (08.12. scan, thumbnails): Morbidly Curious z11KybjFy_c 161× (anglerfish fuses into mate), qOYNrwIcRpA 49× (hagfish inside a whale), S6jnIYRWIUE 29× (bug becomes a tongue), MDX0E5qpkNg 26× "Why the Male Seahorse Is the One Who Gets Pregnant" – two winning ideas: "X becomes part of Y" and ROLE REVERSAL ("the one you'd never expect does it"). Thumbs: 3D-style creature on deep blue, ONE yellow caption word. Adopted: 018 mom-cells (becomes part of you) + 020 role-reversal experiment (own human version).
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
@@ -12,7 +12,7 @@ Competitors (07.12. scan, thumbnails): Morbidly Curious z11KybjFy_c 164× (5.6M,
 - Monetisation rule (owner 01.12.): every episode visibly own work (own story/selection/explanation), no invented numbers, sources in the description, no reused content from other channels.
 
 ## Rules
-- Mix: PATH 1 in 2 (exploit clot 1,095), PROCESS 1 in 3, small→huge / space rest (space max 1 in 4).
+- Mix: PATH 1 in 2 (PROVEN: clot 1,251, gum 692), PROCESS 1 in 3, small→huge / space rest (space max 1 in 4).
 - PATH FORMAT: line 1 = the thing enters/breaks off in YOUR body ("You swallow…", "A clot breaks off…"); then 5–7 lines, each a new STOP on the route with a new close-up (organ name card), a moving glowing dot/line along the route (engine `sprites`/path as in 012-clot-path); last line = where it ends up + one sourced number. Title: "[It Happens to You]. Here's Where It Goes. [emoji] #shorts". 30–40 s.
 - PROCESS FORMAT: sentence 1 = the action, then 5–7 stages ("Then…", "…until…"), each a new cut-away; final line = shocking sourced number. Title "Your [Part] [Does Shocking Thing]. [Worse escalation]. [emoji] #shorts" or "How [Tiny Thing] Becomes [Big Thing] Inside You".
 - Line 1 = the body change to "you"; no name/age/date in lines 1–2. Line 2 = a worse change/number; visual change at ~4.5 s.
@@ -20,19 +20,20 @@ Competitors (07.12. scan, thumbnails): Morbidly Curious z11KybjFy_c 164× (5.6M,
 - End with the real study/number; safety line in the description. All facts 2 sources (NIH/NHS/NASA/Cleveland Clinic/Mayo level). Myths get "Myth:" / "Fact:" only with sources.
 
 ## Queue
-012-clot-path, 013-kidney-stone uploaded, 014-swallowed-gum (public 07.12.), 015-bruise-colours written. Next writer number = 016.
+014-swallowed-gum + 015-bruise-colours uploaded, 016-breath-path written. Next writer number = 017.
 
 ## Next 3 episodes
-1. 016-breath-path – PATH exploit #3: "You Take One Breath. Here's Where the Oxygen Goes. 🫁 #shorts". Hook: "Breathe in. Now follow that air." Stops: nose → trachea → bronchi → alveoli (sourced count, hundreds of millions) → red blood cell → heart → a muscle cell; total time only if sourced. Glowing blue dot turning red at the alveoli. Why: PATH (clot 1,231), one variable: happy destination vs. danger. (written: 016-breath-path)
-2. 017-stomach-stretch – SMALL→HUGE #2 (decides the lane): "Your Stomach Starts the Size of a Fist. Then It Stretches. 🎈 #shorts". Empty volume vs. full capacity only as sourced (2 sources, e.g. Cleveland Clinic + textbook/NIH); stretch receptors → "full" signal delay. Translucent glowing stomach inflating on black, card "FIST". No eating challenges, no diet advice. Why: verdict for small→huge (kidney 333).
-3. 018-mom-cells – EXPERIMENT (competitor z11KybjFy_c "becomes part of" pattern, human version): "Your Mom's Cells Are Still Living Inside You. 🧬 #shorts". Hook: "Some of your mom's cells never left you." L2: "And your mom may still carry some of yours – decades later." Path: cells cross the placenta → settle in organs → found in adults decades later (fetal/maternal microchimerism; use only what NIH/PubMed review + Scientific American/Smithsonian-level source state, include "in many people", no health claims). Glowing gold cells drifting from a translucent silhouette into another, card "STILL INSIDE". Why: competitor outlier pattern (164×) + "you" angle.
-Then 019-space-puffy-face (space, fluid shift – NASA + 1) and 020 = PATH #4 (writer picks: a splinter, a sip of water, or a drop of alcohol – no drinking advice).
+1. 017-stomach-stretch – SMALL→HUGE #2 (confirms the lane): "Your Stomach Starts the Size of a Fist. Then It Stretches. 🎈 #shorts". Empty volume vs. full capacity only as sourced (2 sources, e.g. Cleveland Clinic + NIH/textbook); stretch receptors → "full" signal delay. Translucent glowing stomach inflating on black, card "FIST". No eating challenges, no diet advice.
+2. 018-mom-cells – EXPERIMENT (competitor z11KybjFy_c "becomes part of" pattern, human version): "Your Mom's Cells Are Still Living Inside You. 🧬 #shorts". Hook: "Some of your mom's cells never left you." L2: "And your mom may still carry some of yours – decades later." Path: cells cross the placenta → settle in organs → found in adults decades later (fetal/maternal microchimerism; only what an NIH/PubMed review + Scientific American/Smithsonian-level source state, "in many people", no health claims). Glowing gold cells drifting from one translucent silhouette into another, card "STILL INSIDE".
+3. 019-water-path – PATH #4 exploit: "You Drink One Sip of Water. Here's Where It Goes. 💧 #shorts". Hook "Take a sip. Now follow it." Stops: mouth → oesophagus → stomach → small intestine (most absorption, sourced) → bloodstream → kidneys (filter litres of blood per day – sourced number) → bladder. Glowing blue droplet along the route, organ name cards. No hydration advice.
+Then 020 – ROLE-REVERSAL experiment (MDX0E5qpkNg pattern, own human angle): "Your Bones Are Eating Themselves. That's How They Stay Strong. 🦴 #shorts" (osteoclasts break down bone, osteoblasts rebuild – sourced turnover only) – writer verifies 2 sources; skip if too close to "new skeleton every 10 years" (then 020 = space-puffy-face).
 
 ## Experiments
-- PATH: clot 1,231 → gum (014) + breath (016); both ≥ 365 → PATH 1 in 2 permanently.
+- PATH: PROVEN (clot 1,251, gum 692) → 1 in 2.
 - Process format: PROVEN.
-- Small→huge: kidney 333 (day 1) → 017 decides; avg of both < 365 after 72 h → stop.
-- "Becomes part of you" (018): verdict 72 h after publish (≥ 365 → 1 in 5).
+- Small→huge: kidney 425 passed → 017 confirms (≥ 400 after 72 h → 1 in 4).
+- "Becomes part of you" (018): verdict 72 h after publish (≥ 400 → 1 in 5).
+- Role reversal (020): verdict 72 h after publish.
 - STOPPED: third-person case titles, reassuring second sentences, hour-by-hour timelines without 2 sources.
 
 ## Do not
