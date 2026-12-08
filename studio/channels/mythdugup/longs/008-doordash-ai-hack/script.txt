@@ -1,0 +1,52 @@
+On Thursday, December third, DoorDash made an unusual confession. The delivery giant said hackers had broken into its systems. And they did not do it alone. According to the company, they used artificial intelligence tools.
+Five days later, the story got bigger. Reuters reported that a breach notification service linked DoorDash to a leak of two hundred seventy-four million email addresses. DoorDash itself has not confirmed any number.
+So was this the first big hack of the AI age? Or is the scary number hiding a smaller truth? Some of it is proven. Some of it is still debated. By the end of this video, you'll know exactly which is which.
+# An App That Knows Where You Live
+Think about what a delivery app knows about you. Your name. Your phone number. Your email. And the one thing most websites never ask for. The exact door where you open up at night.
+DoorDash is one of the largest delivery apps in the world. It works with customers, with restaurants and shops, and with drivers it calls Dashers. Every order leaves a trail of addresses and phone numbers.
+And this is not the first time that trail has leaked. In twenty nineteen, a breach exposed information of roughly five million customers, Dashers and merchants.
+In August twenty twenty-two, it happened again. That breach was tied to the same attackers who had hit the messaging company Twilio that year. DoorDash blamed a third-party vendor that had fallen for a phishing campaign.
+Then in October twenty twenty-five, a third incident. This time, according to BleepingComputer, an employee fell for a social engineering scam. Names, addresses, phone numbers and emails were exposed.
+Three breaches in six years. Different years, different ways in. But at least two of them started the same way. A person was fooled. A vendor in one case, an employee in the other. The fourth break-in, the one we are talking about today, was different.
+# Thirty-Five Days of Knocking
+Here is the timeline, as DoorDash and BleepingComputer describe it. On October twenty-second, twenty twenty-six, someone started probing DoorDash's systems. They were looking for a weak spot.
+The probing went on until November twenty-fifth. That is thirty-five days of knocking on digital doors. A human team gets tired. An automated tool does not. DoorDash has not said when the attackers first got inside, or how long they stayed.
+At some point in November, DoorDash noticed the unauthorized activity. The company says it shut down the access, launched an investigation and patched the affected systems.
+Then, on December third, it went public. It posted a notice on its website. It contacted affected users. And it said it was working with law enforcement and an independent cybersecurity firm. Those are the standard steps after a breach. But the explanation that followed was anything but standard.
+So what was taken? Mostly contact information. Names, email addresses, phone numbers, delivery addresses and drop-off locations. According to CNN, affected users are in the United States, Canada, Australia and New Zealand.
+For a small group of Dashers, the list was longer. It may include deliveries they completed or were assigned, the date of their first delivery, and their referral bonus amounts.
+Now here is what DoorDash says was not taken. No passwords. No full bank account information. No payment card details. And for Dashers, no government identification numbers and no driver's license information.
+That sounds like good news. And compared to a stolen card number, it is. But hold on to that list of addresses and phone numbers. Because in the age of AI, that may be exactly what an attacker wants.
+# The Machine Behind the Break-In
+The most unusual part of DoorDash's notice is one short phrase. The company said the attackers used automated AI tools to exploit a vulnerability in its systems.
+Companies almost never say that. Usually a breach notice blames a stolen password, a phishing email or a careless vendor. This one blamed the speed of a machine.
+DoorDash has not explained how the AI was used. It has not named the vulnerability. And it says it has no evidence about who the attackers are, or what they want.
+A DoorDash spokesperson put it this way. AI is changing how attacks happen and how companies defend against them. The company says it is now expanding its own use of AI to find and fix weak spots before attackers do.
+The timing matters too. The disclosure came just one day after a warning from Washington. The National Security Agency had said that advances in AI models threaten today's cryptography.
+That guidance was backed by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle. Eight tech giants, all saying the same thing. Change your locks, and do it faster.
+And the worry is spreading. On December eighth, Reuters reported that the European Central Bank is reviewing banks' plans to tackle cyber threats from frontier AI models.
+One security executive, John Walsh of the company IGEL, told Fox News Digital that AI lets smaller groups cause disruption on a scale once within reach only of nation-states. That is the fear. Not a smarter hacker. A cheaper one.
+# The Two Hundred Seventy-Four Million Question
+Now back to that giant number. On December eighth, Reuters reported that a breach notification service had linked DoorDash to a leak of two hundred seventy-four million email addresses.
+That is more than fifty times the twenty nineteen breach. If it holds up, it would dwarf every earlier DoorDash leak.
+But here is the catch. DoorDash has not disclosed how many people were affected. Not in its notice, and not in its statements to reporters. So the number comes from outside the company, not from DoorDash. Services like this collect leaked data that circulates online. Then they alert people whose addresses show up in it. They are useful. But they count addresses, not people.
+And an email address is not the same as a person. One person can have several addresses. Old accounts, test accounts and duplicates can all be in a list like this.
+So two hundred seventy-four million email addresses does not mean two hundred seventy-four million victims. It could be far fewer people. We simply do not know yet.
+There is also a business side. According to Reuters, DoorDash is already under regulatory scrutiny over its proposed seventeen billion dollar acquisition of Instacart. Top Senate Democrats have raised concerns with the Justice Department.
+A huge breach, in the middle of a huge deal, is exactly the kind of headline no company wants. And it raises a question regulators may now ask. Who keeps all of this data safe?
+# What the Attackers Can Do Now
+So if no passwords and no cards were taken, why does it matter? Because contact data is the raw material of scams.
+With a name, an email, a phone number and a home address, a criminal can write a message that sounds real. They know where you live. They know which app you use. They can pretend to be that app.
+DoorDash itself says it has no evidence the stolen data has been used to harm anyone. But it warns users to watch out for targeted phishing. That means emails, texts or calls that use your real details to make you trust them.
+And this is where AI comes back in. The same tools that may have helped break in can also write thousands of convincing fake messages in seconds.
+That is the twist of this story. For years, the worry was that hackers would steal our money directly. The break-in itself took no money and no passwords. The real risk may come later, one personal message at a time.
+# What We Still Don't Know
+So, let's dig through what we know, and what we don't.
+Proven: DoorDash disclosed on December third that unauthorized actors used automated AI tools to exploit a vulnerability and access user contact information.
+Proven: the probing ran from October twenty-second to November twenty-fifth, and the company says no passwords, full bank details or payment cards were accessed.
+Proven: this is at least the fourth security incident for DoorDash since twenty nineteen.
+Debated: the true number of people affected. The figure of two hundred seventy-four million email addresses comes from a breach notification service, and DoorDash has not confirmed it.
+Debated: how exactly the AI tools were used, and how much they changed the attack. DoorDash has not published the technical details.
+Debated: who is behind it. The company says it does not know the attackers or their motive.
+The bigger story may be what comes next. If AI really makes break-ins faster and cheaper, DoorDash will not be the last company to write a notice like this.
+When new facts come out, we'll dig them up. Subscribe, so you don't miss the next chapter.

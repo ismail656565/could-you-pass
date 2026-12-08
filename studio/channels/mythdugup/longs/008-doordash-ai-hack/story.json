@@ -1,0 +1,1703 @@
+{
+ "title": "DoorDash, AI and the 274 Million Question",
+ "mood": "tense",
+ "cast": {
+  "customer": {
+   "skin": "brown",
+   "outfit": "hoodie",
+   "color": "#3E7CB1",
+   "hair": "curly",
+   "hair_col": "#1C1B22"
+  },
+  "dasher": {
+   "skin": "tan",
+   "outfit": "tshirt",
+   "color": "#C0392B",
+   "hair": "short",
+   "hair_col": "#2A2A2A",
+   "hat": "cap",
+   "hat_col": "#C0392B"
+  },
+  "intruder": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#1C1B22",
+   "hair": "short",
+   "hair_col": "#3A3A3A",
+   "glasses": true
+  },
+  "analyst": {
+   "skin": "light",
+   "outfit": "sweater",
+   "color": "#4A5D3A",
+   "hair": "long",
+   "hair_col": "#7A4A2A",
+   "glasses": true
+  },
+  "spokes": {
+   "skin": "olive",
+   "outfit": "suit",
+   "color": "#3B4660",
+   "tie": "#C0392B",
+   "hair": "slick",
+   "hair_col": "#2A2A2A"
+  },
+  "staffer": {
+   "skin": "light",
+   "outfit": "dress",
+   "color": "#7A1F4E",
+   "hair": "bun",
+   "hair_col": "#C9A060"
+  },
+  "agent": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#1C1B22",
+   "tie": "#3B4660",
+   "hair": "short",
+   "hair_col": "#2A2A2A"
+  },
+  "walsh": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "tie": "#4A5D3A",
+   "hair": "short",
+   "hair_col": "#8A6A4A",
+   "beard": true
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "closeup",
+   "s": [
+    0
+   ],
+   "who": "spokes",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "CONFESSION",
+     "at": "confession",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "who": "intruder",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "hold",
+   "labels": [
+    {
+     "text": "BROKEN IN",
+     "at": "broken",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    2,
+    3
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "HACKERS",
+     "at": 0.04
+    },
+    {
+     "name": "brain",
+     "label": "AI TOOLS",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    4
+   ],
+   "time": "night",
+   "tag": "5 DAYS LATER"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    5
+   ],
+   "value": {
+    "from": 0,
+    "to": 274,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "M"
+   },
+   "caption": "EMAIL ADDRESSES LINKED",
+   "icon": "warning"
+  },
+  {
+   "kind": "table",
+   "s": [
+    6
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "DOORDASH",
+     "text": "NUMBER NOT CONFIRMED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "UNCONFIRMED",
+    "at": "confirmed",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    7,
+    8
+   ],
+   "left": {
+    "who": "customer",
+    "title": "FIRST AI HACK?",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "analyst",
+    "title": "SMALLER TRUTH?",
+    "emotion": "thinking",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9,
+    10,
+    11
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "PROVEN",
+     "at": "proven",
+     "color": "lime"
+    },
+    {
+     "text": "DEBATED",
+     "at": "debated",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "AVA",
+    "sub": "MYTH DUG UP",
+    "at": "proven"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "An App That Knows Where You Live",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    12
+   ],
+   "who": "customer",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WHAT IT KNOWS",
+     "at": "knows",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    13,
+    14,
+    15
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "NAME",
+     "at": 0.04
+    },
+    {
+     "name": "phone",
+     "label": "PHONE NUMBER",
+     "at": 0.25
+    },
+    {
+     "name": "laptop",
+     "label": "EMAIL",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    16,
+    17
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "customer",
+     "x": 900,
+     "emotion": "worried",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "YOUR DOOR",
+     "at": "door",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    18,
+    19
+   ],
+   "time": "day",
+   "tag": "DOORDASH"
+  },
+  {
+   "kind": "walk",
+   "s": [
+    20,
+    21
+   ],
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "dasher"
+    }
+   ],
+   "labels": [
+    {
+     "text": "A TRAIL",
+     "at": "trail",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    22
+   ],
+   "value": {
+    "from": 0,
+    "to": 5,
+    "at": 0.06,
+    "prefix": "~",
+    "suffix": "M"
+   },
+   "caption": "PEOPLE EXPOSED IN 2019",
+   "icon": "warning"
+  },
+  {
+   "kind": "table",
+   "s": [
+    23,
+    24
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "AUGUST 2022",
+     "text": "LINKED TO TWILIO ATTACKERS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "BREACH TWO",
+    "at": "again",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    25
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "VENDOR",
+     "at": 0.04
+    },
+    {
+     "name": "laptop",
+     "label": "PHISHING",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    26,
+    27,
+    28
+   ],
+   "who": "staffer",
+   "set": "office",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "SCAMMED",
+     "at": "scam",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    29,
+    30
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "BREACH ONE",
+     "at": 0.04,
+     "top": "YEAR",
+     "text": "2019"
+    },
+    {
+     "name": "calendar",
+     "label": "BREACH TWO",
+     "at": 0.25,
+     "top": "YEAR",
+     "text": "2022"
+    },
+    {
+     "name": "calendar",
+     "label": "BREACH THREE",
+     "at": 0.45,
+     "top": "YEAR",
+     "text": "2025"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    31,
+    32,
+    33
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "A PERSON FOOLED",
+     "at": "fooled",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    34
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "intruder",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "DIFFERENT",
+     "at": "different",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Thirty-Five Days of Knocking",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    35,
+    36,
+    37
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "PROBING STARTS",
+     "at": 0.04,
+     "top": "OCT",
+     "text": "22"
+    },
+    {
+     "name": "target",
+     "label": "WEAK SPOT",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    38,
+    39
+   ],
+   "value": {
+    "from": 0,
+    "to": 35,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": " DAYS"
+   },
+   "caption": "DAYS OF PROBING",
+   "icon": "hourglass"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    40,
+    41
+   ],
+   "left": {
+    "who": "analyst",
+    "title": "GETS TIRED",
+    "emotion": "sad",
+    "at": 0.05
+   },
+   "right": {
+    "who": "intruder",
+    "title": "NEVER TIRED",
+    "emotion": "smug",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    42
+   ],
+   "who": "analyst",
+   "set": "board",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "HOW LONG?",
+     "at": "long",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    43,
+    44
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "spokes",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PATCHED",
+     "at": "patched",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    45,
+    46,
+    47
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "DECEMBER 3",
+     "text": "DOORDASH DISCLOSES BREACH",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PUBLIC",
+    "at": "public",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    48
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "INVESTIGATION",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "OUTSIDE FIRM",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    49,
+    50
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "NOT STANDARD",
+     "at": "standard",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    51,
+    52
+   ],
+   "who": "customer",
+   "set": "home",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "WHAT WAS TAKEN?",
+     "at": "taken",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    53
+   ],
+   "number": 1,
+   "text": "CONTACT DATA",
+   "who": "ava",
+   "emotion": "confident"
+  },
+  {
+   "kind": "map",
+   "s": [
+    54
+   ],
+   "places": [
+    {
+     "name": "UNITED STATES"
+    },
+    {
+     "name": "CANADA"
+    },
+    {
+     "name": "AUSTRALIA"
+    },
+    {
+     "name": "NEW ZEALAND"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    55
+   ],
+   "who": "dasher",
+   "set": "street",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "hold",
+   "labels": [
+    {
+     "text": "DASHERS",
+     "at": "dashers",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    56
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "DASHER DATA",
+     "text": "DELIVERIES, REFERRAL BONUSES",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "EXPOSED",
+    "at": "referral",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    57,
+    58,
+    59,
+    60
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "NO PASSWORDS",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "NO BANK INFO",
+     "at": 0.25
+    },
+    {
+     "name": "shopping",
+     "label": "NO CARDS",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    61
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "DASHERS",
+     "text": "NO ID, NO LICENSE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NOT ACCESSED",
+    "at": "license",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    62,
+    63
+   ],
+   "who": "customer",
+   "set": "home",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "GOOD NEWS?",
+     "at": "good news",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    64,
+    65
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "intruder",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHAT THEY WANT",
+     "at": "wants",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Machine Behind the Break-In",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "table",
+   "s": [
+    66,
+    67
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "DOORDASH NOTICE",
+     "text": "AUTOMATED AI TOOLS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "AI",
+    "at": "automated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    68,
+    69
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "PHISHING EMAIL",
+     "at": 0.04
+    },
+    {
+     "name": "laptop",
+     "label": "CARELESS VENDOR",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    70
+   ],
+   "who": "analyst",
+   "set": "board",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "MACHINE SPEED",
+     "at": "machine",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    71,
+    72
+   ],
+   "items": [
+    {
+     "type": "photo",
+     "title": "UNKNOWN",
+     "text": "HOW? WHICH FLAW?",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NO DETAILS",
+    "at": "vulnerability",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    73
+   ],
+   "who": "intruder",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "idle",
+   "labels": [
+    {
+     "text": "WHO? WHY?",
+     "at": "evidence",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    74,
+    75
+   ],
+   "who": "spokes",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "AI CHANGES ATTACKS",
+     "at": "changing",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "DOORDASH",
+    "sub": "SPOKESPERSON",
+    "at": "spokesperson"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    76
+   ],
+   "icons": [
+    {
+     "name": "brain",
+     "label": "AI DEFENSE",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "FIX WEAK SPOTS",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    77,
+    78
+   ],
+   "time": "day",
+   "tag": "WASHINGTON"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    79
+   ],
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "CRYPTOGRAPHY",
+     "at": "cryptography",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "NSA",
+    "sub": "NATIONAL SECURITY AGENCY",
+    "at": "agency"
+   }
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    80
+   ],
+   "count": 8,
+   "emotion": "confident",
+   "at": 0.05
+  },
+  {
+   "kind": "counter",
+   "s": [
+    81,
+    82
+   ],
+   "value": {
+    "from": 0,
+    "to": 8,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "TECH GIANTS BACKED IT",
+   "icon": "trophy"
+  },
+  {
+   "kind": "table",
+   "s": [
+    83,
+    84
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "DECEMBER 8",
+     "text": "ECB REVIEWS BANKS' AI CYBER PLANS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "REUTERS",
+    "at": "reuters",
+    "color": "gold"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    85
+   ],
+   "who": "walsh",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NATION-STATE SCALE",
+     "at": "nation-states",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "JOHN WALSH",
+    "sub": "IGEL",
+    "at": "walsh"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    86,
+    87,
+    88
+   ],
+   "left": {
+    "who": "analyst",
+    "title": "SMARTER HACKER",
+    "emotion": "thinking",
+    "at": 0.05
+   },
+   "right": {
+    "who": "intruder",
+    "title": "CHEAPER HACKER",
+    "emotion": "smug",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "title",
+   "text": "The 274 Million Question",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    89,
+    90
+   ],
+   "value": {
+    "from": 0,
+    "to": 274,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "M"
+   },
+   "caption": "EMAIL ADDRESSES",
+   "icon": "warning"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    91,
+    92
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "2019 BREACH",
+     "at": 0.04,
+     "top": "2019",
+     "text": "5M"
+    },
+    {
+     "name": "warning",
+     "label": "50X BIGGER",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    93,
+    94,
+    95
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE CATCH",
+     "at": "catch",
+     "color": "gold"
+    },
+    {
+     "text": "NOT DISCLOSED",
+     "at": "disclosed",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    96
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "BREACH SERVICE",
+     "text": "OUTSIDE COUNT",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NOT DOORDASH",
+    "at": "outside",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    97,
+    98
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "LEAKED DATA",
+     "at": 0.04
+    },
+    {
+     "name": "phone",
+     "label": "ALERTS",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    99,
+    100
+   ],
+   "who": "analyst",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "ADDRESSES, NOT PEOPLE",
+     "at": "addresses",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    101,
+    102
+   ],
+   "left": {
+    "who": "customer",
+    "title": "ONE PERSON",
+    "emotion": "thinking",
+    "at": 0.05
+   },
+   "right": {
+    "who": "analyst",
+    "title": "MANY EMAILS",
+    "emotion": "smile",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    103
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "OLD ACCOUNTS",
+     "at": 0.04
+    },
+    {
+     "name": "phone",
+     "label": "TEST ACCOUNTS",
+     "at": 0.25
+    },
+    {
+     "name": "book",
+     "label": "DUPLICATES",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    104
+   ],
+   "items": [
+    {
+     "type": "photo",
+     "title": "274M ADDRESSES",
+     "text": "NOT 274M VICTIMS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "CAREFUL",
+    "at": "victims",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    105,
+    106
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "UNKNOWN",
+     "at": "know",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    107,
+    108
+   ],
+   "value": {
+    "from": 0,
+    "to": 17,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": "B"
+   },
+   "caption": "INSTACART DEAL",
+   "icon": "shopping"
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    109
+   ],
+   "time": "day",
+   "tag": "JUSTICE DEPARTMENT"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    110
+   ],
+   "who": "spokes",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "HUGE DEAL",
+     "at": "deal",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    111,
+    112
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "REGULATORS",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "WHO KEEPS IT SAFE",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What the Attackers Can Do Now",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    113,
+    114
+   ],
+   "who": "customer",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "RAW MATERIAL",
+     "at": "raw",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    115
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "NAME",
+     "at": 0.04
+    },
+    {
+     "name": "phone",
+     "label": "PHONE",
+     "at": 0.25
+    },
+    {
+     "name": "house",
+     "label": "HOME ADDRESS",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    116,
+    117,
+    118
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "intruder",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PRETENDING",
+     "at": "pretend",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    119
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "DOORDASH",
+     "text": "NO EVIDENCE OF HARM",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "SO FAR",
+    "at": "evidence",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    120,
+    121
+   ],
+   "who": "customer",
+   "set": "home",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "hold",
+   "labels": [
+    {
+     "text": "TARGETED PHISHING",
+     "at": "phishing",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    122,
+    123
+   ],
+   "value": {
+    "from": 0,
+    "to": 1000,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "+"
+   },
+   "caption": "FAKE MESSAGES IN SECONDS",
+   "icon": "clock"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    124,
+    125
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE TWIST",
+     "at": "twist",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    126,
+    127
+   ],
+   "left": {
+    "who": "intruder",
+    "title": "NO MONEY TAKEN",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "customer",
+    "title": "RISK LATER",
+    "emotion": "worried",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER SIX"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    128
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "LET'S DIG",
+     "at": "dig",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    129
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "DECEMBER 3",
+     "text": "AI TOOLS USED IN BREACH",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    130
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "START",
+     "at": 0.04,
+     "top": "OCT",
+     "text": "22"
+    },
+    {
+     "name": "calendar",
+     "label": "END",
+     "at": 0.4,
+     "top": "NOV",
+     "text": "25"
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    131
+   ],
+   "value": {
+    "from": 0,
+    "to": 4,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "INCIDENTS SINCE 2019",
+   "icon": "warning"
+  },
+  {
+   "kind": "table",
+   "s": [
+    132,
+    133
+   ],
+   "items": [
+    {
+     "type": "photo",
+     "title": "274M?",
+     "text": "NOT CONFIRMED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    134,
+    135
+   ],
+   "icons": [
+    {
+     "name": "brain",
+     "label": "HOW AI WAS USED",
+     "at": 0.04
+    },
+    {
+     "name": "laptop",
+     "label": "NO TECH DETAILS",
+     "at": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    136,
+    137
+   ],
+   "left": {
+    "who": "intruder",
+    "title": "WHO?",
+    "emotion": "thinking",
+    "at": 0.05
+   },
+   "right": {
+    "who": "analyst",
+    "title": "WHY?",
+    "emotion": "worried",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    138,
+    139
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "analyst",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "FASTER, CHEAPER",
+     "at": "cheaper",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    140,
+    141
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "STILL BEING DUG UP"
+   }
+  }
+ ]
+}
