@@ -71,6 +71,8 @@ const result = spawnSync('npx', [
   `--concurrency=${process.env.RENDER_CONCURRENCY || 2}`,
   '--offthreadvideo-cache-size-in-bytes=536870912',
   '--offthreadvideo-threads=2',
+  // 3D (three.js-Globus in Long V3): Software-WebGL, läuft ohne Grafikkarte auf dem GitHub-Runner
+  ...(isV3 ? ['--gl=swangle'] : []),
   // optional: eigener Browser (z. B. in Umgebungen, in denen der mitgelieferte keine Schriften laden darf)
   ...(process.env.BROWSER_EXECUTABLE ? [`--browser-executable=${process.env.BROWSER_EXECUTABLE}`] : []),
   // optional: zusätzliche CLI-Flags (z. B. lokal hinter einem Proxy: --ignore-certificate-errors)

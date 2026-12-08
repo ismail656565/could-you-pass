@@ -6,6 +6,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, Easing, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ANIM, COL, FONT_HEAD, FONT_TEXT, LAYOUT as L, LEVELS, fitSize, loadLocalFonts} from './design';
 import {WORLD_DOTS} from './worldDots';
+import {Globe3D, geoCode, geoOf, lerpLon} from '../components/Globe3D';
 
 loadLocalFonts();
 
@@ -29,6 +30,8 @@ export type Q = Base & {
   fact?: string;
   /** Sonder-Etikett, z. B. BONUS ROUND / FINAL QUESTION */
   tag?: string;
+  /** Land für die 3D-Globus-Linse nach der Auflösung (ISO-Alpha-2). Fehlt es, wird es aus realFlag/Flaggen abgeleitet; "none" = keine Linse */
+  geo?: string;
   index: number;
   qAt: number;
   thinkStart: number;
@@ -236,7 +239,53 @@ const Fact: React.FC<{text: string; p: number}> = ({text, p}) => {
   );
 };
 
-const QuestionView: React.FC<{q: Q; t: number; fps: number; total: number}> = ({q, t, fps, total}) => {
+/** Land einer Frage für den Globus: geo > echte Flagge > richtige Flagge (pair) > einzige Flagge */
+export const questionGeo = (q: Q): string | undefined => {
+  if (q.geo === 'none') return undefined;
+  if (q.geo) return geoCode(q.geo);
+  if (q.realFlag) return geoCode(q.realFlag);
+  if (q.mech === 'pair') return geoCode(q.flags[q.correct]);
+  if (q.mech === 'single' || q.mech === 'zoom') return geoCode(q.flags[0]);
+  return undefined;
+};
+const regionName = (code: string) => {
+  try {
+    return (new Intl.DisplayNames(['en'], {type: 'region'}).of(code.toUpperCase()) ?? code).toUpperCase();
+  } catch {
+    return code.toUpperCase();
+  }
+};
+
+/** „WHERE IS IT?“ – runde Linse mit 3D-Globus: fliegt vom Land der vorigen Frage zum aktuellen, Gold-Fläche + Ring */
+const GlobeLens: React.FC<{code: string; prev?: string; t: number; at: number; end: number; x: number; y: number; d: number; fps: number}> = ({code, prev, t, at, end, x, y, d, fps}) => {
+  if (t < at - 0.05) return null;
+  const b = geoOf(code)!;
+  const a = geoOf(prev) ?? {lon: b.lon - 70, lat: 15};
+  const lt = t - at;
+  const inP = ramp(t, at, 9, fps);
+  const outP = interpolate(t, [end - 6 / fps, end], [0, 1], clamp);
+  const fly = interpolate(lt, [0.0, 0.8], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
+  const bigness = Math.sqrt(Math.max(b.area, 1e-6));
+  const near = interpolate(bigness, [0.01, 0.25], [1.75, 2.6], clamp);
+  const dist = 3.0 + Math.sin(fly * Math.PI) * 0.7 - interpolate(lt, [0.6, 1.2], [0, 3.0 - near], {...clamp, easing: out});
+  const hi = interpolate(lt, [0.65, 0.95], [0, 1], clamp);
+  const pin = interpolate(lt, [0.75, 1.1], [0, 1], {...clamp, easing: Easing.out(Easing.back(2))});
+  const s = inP * (1 - outP);
+  return (
+    <div style={{position: 'absolute', left: x, top: y, width: d, height: d + 60, opacity: s, transform: `scale(${0.6 + 0.4 * s})`, transformOrigin: '50% 50%'}}>
+      <div style={{width: d, height: d, borderRadius: '50%', overflow: 'hidden', border: `7px solid ${COL.gold}`, boxShadow: '0 14px 40px rgba(0,0,0,0.55)', background: `radial-gradient(circle at 50% 45%, #0A4A38 0%, ${COL.dark} 75%)`}}>
+        <div style={{marginLeft: -7, marginTop: -7}}>
+          <Globe3D size={d} lon={lerpLon(a.lon, b.lon, fly)} lat={a.lat + (b.lat - a.lat) * fly} dist={dist} target={code} highlight={hi} pin={pin} t={lt} />
+        </div>
+      </div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: d - 26, display: 'flex', justifyContent: 'center', opacity: pin}}>
+        <div style={{fontFamily: FONT_TEXT, fontWeight: 900, fontSize: 26, letterSpacing: 2, color: COL.black, background: COL.gold, padding: '7px 18px', borderRadius: 10, border: `3px solid ${COL.cream}`, whiteSpace: 'nowrap'}}>📍 {regionName(code)}</div>
+      </div>
+    </div>
+  );
+};
+
+const QuestionView: React.FC<{q: Q; t: number; fps: number; total: number; prevGeo?: string}> = ({q, t, fps, total, prevGeo}) => {
   const rvT = t - q.reveal;
   const revealed = rvT >= 0;
   const st = (i: number): St => (!revealed ? 'idle' : i === q.correct ? 'right' : 'wrong');
@@ -250,6 +299,9 @@ const QuestionView: React.FC<{q: Q; t: number; fps: number; total: number}> = ({
   const fixP = interpolate(t, [q.reveal + 0.3, q.reveal + 0.9], [0, 1], {...clamp, easing: out});
   const ringP = ramp(t, q.reveal + 0.9, 8, fps);
   const factP = q.fact ? ramp(t, q.reveal + 0.5, 8, fps) : 0;
+  // Globus-Linse erst nach Korrektur + Ring (≈ 0,9 s) und nur, wenn danach noch ≥ 1,6 s bleiben
+  const lensAt = q.reveal + 0.9;
+  const lensCode = q.end - lensAt >= 1.6 ? questionGeo(q) : undefined;
 
   let body: React.ReactNode = null;
   const F = L.flag;
@@ -358,6 +410,8 @@ const QuestionView: React.FC<{q: Q; t: number; fps: number; total: number}> = ({
       {body}
       <Timer t={t} q={q} total={total} fps={fps} />
       {q.fact ? <Fact text={q.fact} p={factP} /> : null}
+      {lensCode && (q.mech === 'single' || q.mech === 'zoom') ? <GlobeLens code={lensCode} prev={prevGeo} t={t} at={lensAt} end={q.end} x={L.flag.x + L.flag.w - 330} y={L.flag.y + L.flag.h - 360} d={300} fps={fps} /> : null}
+      {lensCode && q.mech === 'pair' ? <GlobeLens code={lensCode} prev={prevGeo} t={t} at={lensAt} end={q.end} x={70} y={842} d={200} fps={fps} /> : null}
     </AbsoluteFill>
   );
 };
@@ -379,6 +433,10 @@ const LevelCard: React.FC<{s: S; t: number; fps: number}> = ({s, t, fps}) => {
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: -400, top: 0, width: 2800, height: 1080, background: COL.dark, transform: `translateX(${(inP - 1) * 2800 + outP * 2800}px) skewX(-14deg)`}} />
+      {/* 3D-Planet geht hinter der Level-Ansage auf (Musterbruch alle 10 Fragen) */}
+      <div style={{position: 'absolute', left: 960 - 850, top: 1080 - 560 * textP - 80, opacity: textP}}>
+        <Globe3D size={1700} lon={-20 + (t - s.start) * 14 + idx * 72} lat={18} dist={2.75} tilt={-12} />
+      </div>
       <div style={{position: 'absolute', left: -400, top: 690, width: 2800, height: 18, background: COL.gold, transform: `translateX(${(inP - 1) * 2900 + outP * 2900}px) skewX(-14deg)`}} />
       <div style={{position: 'absolute', left: -400, top: 290, width: 2800, height: 10, background: COL.gold, transform: `translateX(${(1 - inP) * 2900 - outP * 2900}px) skewX(-14deg)`}} />
       <div style={{position: 'absolute', left: 0, right: 0, top: 330, textAlign: 'center', opacity: textP}}>
@@ -492,7 +550,7 @@ export const GameShowV3: React.FC<GameShowStory> = (story) => {
     <AbsoluteFill style={{background: COL.bg, overflow: 'hidden'}}>
       <Backdrop t={t} />
       {seg.kind === 'question' ? <Hud level={hudQ.level} levelName={hudQ.levelName} index={hudQ.index} total={story.totalQuestions} inP={1} /> : null}
-      {seg.kind === 'question' ? <QuestionView q={seg} t={t} fps={fps} total={story.totalQuestions} /> : null}
+      {seg.kind === 'question' ? <QuestionView q={seg} t={t} fps={fps} total={story.totalQuestions} prevGeo={prevQ ? questionGeo(prevQ) : undefined} /> : null}
       {seg.kind === 'checkpoint' ? <Checkpoint s={seg} t={t} fps={fps} done={done} /> : null}
       {seg.kind === 'level' ? <LevelCard s={seg} t={t} fps={fps} /> : null}
       {seg.kind === 'end' ? <EndCard s={seg} t={t} fps={fps} /> : null}

@@ -1283,3 +1283,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - 16 neue Fakes (fi/cd/sc/ba/va/km-mirror, cy/nr-flip, ch/sg/bw/la/mv-color, fm/tn-detail, mh-swap), per Kontaktbogen gesichtet; keiner = echte Flagge (Schweiz grün, Laos orange, Malediven blau, Botswana grün geprüft). Lösungsmuster aabba · babba · abbaa · bbaba · abbba.
 - V3-Long #2 „Guess the Flag – 50 Rounds“ NICHT vorbereitet (Besitzer-Freigabe nötig, Long-Zahlen erst 10.12.) → nächster Lauf mit Zeit.
 - **FD #21 und MS #13 versprechen #22/#14 „soon“ (Plan 17.12.) → nächster Produktionslauf legt 17.12. an (FD #22, Detective #2, MS #14).**
+
+## 2026-12-08 – Technik: 3D-Globus (three.js) für Long V3 (Besitzer: „Ja auch für die Longs, weil viele nicht lang bleiben“)
+- Neu: `src/components/Globe3D.tsx` (three.js über @remotion/three, Länder world-atlas 50m, Zielland Gold, Ring für Kleinststaaten) + `src/data/geoIndex.json` (ISO-Alpha-2 → Land/Mittelpunkt, 237 Länder; neu bauen mit `node scripts/build-geo-index.mjs`).
+- In GameShowV3 automatisch aktiv: (1) „WHERE IS IT?“-Linse 0,9 s nach jeder Auflösung (single/zoom: rechts unten im Flaggenrahmen, pair: links unten), Flug vom vorigen Land; Land kommt aus `geo` → `realFlag` → richtige Flagge; `"geo": "none"` schaltet sie je Frage ab; nur wenn danach ≥ 1,6 s bleiben. (2) Level-Karten: 3D-Planet geht hinter der Ansage auf.
+- Rendern: braucht WebGL → render.mjs setzt für V3 `--gl=swangle`. Kosten lokal (2 Kerne): +0,5 s je Globus-Frame; CI-Long bisher 18 Min. → geschätzt +5–10 Min. Vorschau ohne Web-Schriften: `npx remotion render src/globe-preview/index.ts GameShowV3 out.mp4 --frames=380-1075 --gl=swangle`.
+- Bereit für E49 Shape-Short (Globe3D lässt sich 1:1 in 9:16 nutzen).
