@@ -1,4 +1,4 @@
-# Zuschauer-Kommentare – Stand 2026-12-08 00:35
+# Zuschauer-Kommentare – Stand 2026-12-08 01:55
 
 Letzte 21 Tage, ohne unsere eigenen. 158 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
@@ -153,7 +153,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-28 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @bernadinebanda4720 · id `UgzbQ0T3T14oA8AiiEV4AaABAg`  
   „4/4“
-- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @catcutecutz · id `Ugzle14lxv7t9FUoasJ4AaABAg`  
+- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @Maruchan_Rainbow2027 · id `Ugzle14lxv7t9FUoasJ4AaABAg`  
   „4/4“
 - 2026-11-28 · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #short · @WildlyTrue65 · id `Ugyl7K3EuLrka8M4V2Z4AaABAg`  
   „4/4❤“
