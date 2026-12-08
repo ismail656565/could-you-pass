@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-08 20:19
+# Zuschauer-Kommentare – Stand 2026-12-08 21:18
 
-Letzte 21 Tage, ohne unsere eigenen. 164 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 163 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
   „I got 4 but I wanted 5“
 
-## FRAGE (4)
+## FRAGE (3)
 
 - 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @ElsieUrmeneta-y4r · id `UgzXIIN202a2rprg5794AaABAg`  
   „are you British???“
@@ -56,8 +56,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Why is malta cross is bigger?“
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
-- 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
-  „First view?“
 
 ## SCORE (77)
 
