@@ -1,0 +1,132 @@
+{
+ "id": "missing-symbol-13",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #13: Spot the Real Liberia – Can You Get 5/5? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Liberia, Tunisia, Djibouti, Togo and the Central African Republic.\nComment your score out of 5 👇\n\nFollow – Missing Symbol #14 drops soon! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "african flags quiz",
+   "liberia flag",
+   "tunisia flag",
+   "djibouti flag",
+   "togo flag",
+   "central african republic flag",
+   "shorts"
+  ],
+  "comment": "Follow for #14 soon 🔔 Comment your score /5 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-13",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #13",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #14 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "LIBERIA",
+    "a": {
+     "flag": "fake/lr-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "lr",
+     "name": "Liberia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Something is missing. Which is the real Liberia? Left, or right?",
+     "a": "Right! One white star, and eleven stripes."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "TUNISIA",
+    "a": {
+     "flag": "tn",
+     "name": "Tunisia"
+    },
+    "b": {
+     "flag": "fake/tn-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Tunisia?",
+     "a": "Left! A red crescent and star in the white circle."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "DJIBOUTI",
+    "a": {
+     "flag": "fake/dj-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "dj",
+     "name": "Djibouti"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Djibouti?",
+     "a": "Right! A red star in the white triangle."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "TOGO",
+    "a": {
+     "flag": "fake/tg-detail",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "tg",
+     "name": "Togo"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Togo?",
+     "a": "Right! A white star in the red corner."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "CENTRAL AFRICAN REP.",
+    "a": {
+     "flag": "cf",
+     "name": "Central African Republic"
+    },
+    "b": {
+     "flag": "fake/cf-detail",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Central African Republic?",
+     "a": "Left! A yellow star in the top corner. Follow for number fourteen! Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

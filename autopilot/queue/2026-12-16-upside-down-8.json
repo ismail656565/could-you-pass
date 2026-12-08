@@ -1,0 +1,133 @@
+{
+ "id": "upside-down-8",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #8: Spot the Real Finland – Can You Get 5/5? 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Finland, Cyprus, DR Congo, Seychelles and Bosnia and Herzegovina.\nComment your score out of 5 👇\n\nFollow – Upside Down Flag Quiz #9 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "finland flag",
+   "cyprus flag",
+   "dr congo flag",
+   "seychelles flag",
+   "bosnia flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #9 soon 🔔 Comment your score /5 AND your country 👇 We pick countries from the comments for the next episodes!\nWhich flag do YOU always see upside down? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "upside-down-8",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #8",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #9 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "FINLAND",
+    "a": {
+     "flag": "fi",
+     "name": "Finland"
+    },
+    "b": {
+     "flag": "fake/fi-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "One is flipped. Which is the real Finland? Left, or right?",
+     "a": "Left! The blue cross sits closer to the pole."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "CYPRUS",
+    "a": {
+     "flag": "fake/cy-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "cy",
+     "name": "Cyprus"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Cyprus?",
+     "a": "Right! The island on top, two olive branches below."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "DR CONGO",
+    "a": {
+     "flag": "fake/cd-mirror",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "cd",
+     "name": "DR Congo"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real DR Congo?",
+     "a": "Right! The yellow star sits top left, by the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "SEYCHELLES",
+    "a": {
+     "flag": "sc",
+     "name": "Seychelles"
+    },
+    "b": {
+     "flag": "fake/sc-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Seychelles?",
+     "a": "Left! Five bands fan out from the bottom left corner."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "BOSNIA",
+    "a": {
+     "flag": "ba",
+     "name": "Bosnia and Herzegovina"
+    },
+    "b": {
+     "flag": "fake/ba-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Bosnia and Herzegovina?",
+     "a": "Left! Stars run down the left of the triangle. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

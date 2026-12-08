@@ -1,0 +1,130 @@
+{
+ "id": "flag-duel-21",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #21: Which One Is Cuba? Can You Get 5/5? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Ireland, Cuba, Thailand, Jordan and Nicaragua.\nComment your score out of 5 👇 Play with a friend – first to 5/5 wins!\n\nFollow – Flag Quiz #22 drops soon! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "ireland vs ivory coast",
+   "cuba vs puerto rico",
+   "thailand vs costa rica",
+   "jordan vs sudan",
+   "nicaragua vs el salvador",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #22 soon 🔔 Comment your score /5 AND your country 👇 Play with a friend – first to 5/5 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-21",
+  "type": "flagduel",
+  "title": "Who Is CUBA? Left or Right?",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #22 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "IRELAND",
+    "a": {
+     "flag": "ie",
+     "name": "Ireland"
+    },
+    "b": {
+     "flag": "ci",
+     "name": "Côte d'Ivoire"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Ireland? Left, or right?",
+     "a": "Left! Green at the pole. Ivory Coast starts with orange."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "CUBA",
+    "a": {
+     "flag": "cu",
+     "name": "Cuba"
+    },
+    "b": {
+     "flag": "pr",
+     "name": "Puerto Rico"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Cuba?",
+     "a": "Left! Blue stripes, red triangle. Puerto Rico flips the colors."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "THAILAND",
+    "a": {
+     "flag": "cr",
+     "name": "Costa Rica"
+    },
+    "b": {
+     "flag": "th",
+     "name": "Thailand"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Thailand?",
+     "a": "Right! Red outside, a wide blue band in the middle."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "JORDAN",
+    "a": {
+     "flag": "sd",
+     "name": "Sudan"
+    },
+    "b": {
+     "flag": "jo",
+     "name": "Jordan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Jordan?",
+     "a": "Right! A white star with seven points in the red triangle."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "NICARAGUA",
+    "a": {
+     "flag": "ni",
+     "name": "Nicaragua"
+    },
+    "b": {
+     "flag": "sv",
+     "name": "El Salvador"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. Who is Nicaragua?",
+     "a": "Left! No green wreath. El Salvador wraps its emblem in laurel. Follow for number twenty two! Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}
