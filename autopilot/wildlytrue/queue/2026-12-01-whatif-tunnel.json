@@ -1,0 +1,85 @@
+{
+ "id": "whatif-tunnel",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts",
+  "description": "Drill a straight tunnel through the centre of the Earth, remove the air, and jump in:\n• Gravity pulls you faster and faster until the centre, where you pass at roughly 8 km per second.\n• After the centre, gravity slows you down again – you arrive at the other side just as you stop.\n• The classic textbook answer (uniform-density Earth) is 42 minutes 12 seconds.\n• Physicist Alexander Klotz (2015) used real density data for Earth's layers: about 38 minutes 11 seconds, because the dense core pulls harder.\n• The tunnel would be about 12,742 km long. The deepest hole humans ever drilled, the Kola Superdeep Borehole, reached about 12 km.\n\nA what-if built on real physics. What should we drop into the tunnel next? 👇\n\n#whatif #earth #physics #science #gravity #wildlytrue #shorts\n\nSources:\nhttps://arxiv.org/abs/1308.1342\nhttps://www.livescience.com/50312-how-long-to-fall-through-earth.html\nhttps://phys.org/news/2015-03-fall-hole-earth.html",
+  "tags": [
+   "what if",
+   "tunnel through the earth",
+   "fall through the earth",
+   "gravity tunnel",
+   "gravity train",
+   "physics",
+   "science",
+   "earth core",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Would you jump in for a 38-minute ride? 🌍👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "38 MINUTES.",
+  "music": "sfx/tension-loop.wav",
+  "theme": "space",
+  "sources": [
+   "https://arxiv.org/abs/1308.1342",
+   "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+   "https://phys.org/news/2015-03-fall-hole-earth.html"
+  ],
+  "beats": [
+   {
+    "text": "Jump into a tunnel straight through the Earth.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:The Earth seen from Apollo 17.jpg",
+     "label": "JUMP",
+     "focusY": 50,
+     "fallback": {"type": "hero", "emoji": "🌍", "label": "Straight through"}
+    }
+   },
+   {
+    "text": "You'd come out the other side in thirty-eight minutes.",
+    "visual": {"type": "number", "value": 38, "suffix": " min", "emoji": "⏱️", "label": "Fall time"}
+   },
+   {
+    "text": "Gravity pulls you faster and faster as you fall.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Earth-crust-cutaway-english.svg",
+     "label": "FASTER",
+     "focusY": 50,
+     "fallback": {"type": "emojis", "items": ["🧍", "⬇️", "🌋"], "label": "Faster and faster"}
+    }
+   },
+   {
+    "text": "At the centre, you pass at about eight kilometres per second.",
+    "impact": true,
+    "visual": {"type": "number", "value": 8, "suffix": " km/s", "emoji": "💨", "label": "At the centre"}
+   },
+   {
+    "text": "Then gravity brakes you, and you stop right at the far side.",
+    "visual": {"type": "emojis", "items": ["🌍", "⬆️", "🧍"], "label": "Gentle stop"}
+   },
+   {
+    "text": "Old textbooks said forty-two minutes. The heavy core makes it faster.",
+    "visual": {"type": "compare", "a": {"emoji": "📘", "label": "Textbook", "value": 42}, "b": {"emoji": "🌍", "label": "Real Earth", "value": 38}, "unit": " min"}
+   },
+   {
+    "text": "The deepest hole we ever drilled? Just twelve kilometres.",
+    "visual": {"type": "compare", "a": {"emoji": "🕳️", "label": "Deepest hole", "value": 12}, "b": {"emoji": "🌍", "label": "Tunnel", "value": 12742}, "unit": " km"}
+   },
+   {
+    "text": "So for now, the trip stays a thought experiment.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Stopwatch.jpg",
+     "label": "38 MIN",
+     "focusY": 50,
+     "fallback": {"type": "text", "text": "Jump in?", "emoji": "🌍"}
+    }
+   }
+  ]
+ }
+}
