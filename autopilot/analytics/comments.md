@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-08 22:27
+# Zuschauer-Kommentare – Stand 2026-12-08 23:30
 
-Letzte 21 Tage, ohne unsere eigenen. 164 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Flag Quiz #15: Which One Is Luxembourg? Can You Get 5/5? 🌍 # | 5/5 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 | Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #s | 2/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
-| Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 3/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,8 +57,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (77)
+## SCORE (78)
 
+- 2026-12-08 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @Goose4758Leo · id `Ugyw25L82fwXvW3RE_x4AaABAg`  
+  „4/4“
 - 2026-12-08 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @TuanDungNguyen-r9s · id `UgwCk05OaSbEG726zz14AaABAg`  
   „5/5“
 - 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @susanachan446 · id `UgzuCTMzgTg3wKSLSUh4AaABAg`  
@@ -177,12 +179,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „3/4“
 - 2026-11-27 · Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #s · @JoannSison-y8i · id `UgyKPkGQ9GrqyBkvQal4AaABAg`  
   „4/5“
-- 2026-11-27 · Flag Quiz #5: Which One Is Liberia? The Last One I · @JellieMaeLopez · id `UgziXOWg5C1-ohLaaxp4AaABAg`  
-  „4/4“
 
 ## SONSTIGES (82)
 
-- 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @EyadMalik-f2e **[OFFEN]** · id `UgyqqeD3nVvEWm8poIV4AaABAg`  
+- 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @EyadMalik-f2e · id `UgyqqeD3nVvEWm8poIV4AaABAg`  
   „Got it all right“
 - 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @fernandoornelas5055 **[OFFEN]** · id `Ugymj64os6oODbkqEh94AaABAg`  
   „Mexico.“
