@@ -2,6 +2,7 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-08 | [Guess Who’s Singing with NO MUSIC 🎤 Descendants Quiz / Red, Pink, Madd](xtIe6ToOpak.md) | Quiz Phoenix | 30,913 | 6.1 |
 | 2026-12-07 | [​🧠🔥 ONLY ELITE MINDS Can Score 5 Out Of 25 In This World's Hardest IQ ](LCpkRfieAHc.md) | QuizNova | 3,283 | 6.4 |
 | 2026-12-07 | [Your Brain Is One In A Trillion If You Score 4/25! 🤯](6VghJfXuGNY.md) | QuizNova | 3,109 | 6.1 |
 | 2026-12-07 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](JcCTPNifI1Q.md) | Quiz Daily | 15,849 | 6.0 |
