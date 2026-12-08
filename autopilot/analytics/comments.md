@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-08 06:47
+# Zuschauer-Kommentare – Stand 2026-12-08 19:32
 
-Letzte 21 Tage, ohne unsere eigenen. 158 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 162 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Flag Quiz #15: Which One Is Luxembourg? Can You Get 5/5? 🌍 # | 5/5 |
 | Real or Fake Flag? #11 Spot the Real Morocco – Can You Get 5 | 4/5 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #s | 2/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 3/4 |
-| Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -59,8 +59,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-17 · The True Size of US States: 20 Maps That Lie to Yo · @Subscribibe · id `UgxHf8_0_HJxNjfAoOR4AaABAg`  
   „First view?“
 
-## SCORE (76)
+## SCORE (77)
 
+- 2026-12-08 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @TuanDungNguyen-r9s · id `UgwCk05OaSbEG726zz14AaABAg`  
+  „5/5“
 - 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @susanachan446 · id `UgzuCTMzgTg3wKSLSUh4AaABAg`  
   „5/5“
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @MichaelkinAdelan · id `UgyABSgX9MGtLGLmNYd4AaABAg`  
@@ -179,11 +181,15 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/5“
 - 2026-11-27 · Flag Quiz #5: Which One Is Liberia? The Last One I · @JellieMaeLopez · id `UgziXOWg5C1-ohLaaxp4AaABAg`  
   „4/4“
-- 2026-11-27 · Flag Quiz #5: Which One Is Liberia? The Last One I · @VitalesCody · id `Ugw_PWZdVBxIzYAxSn54AaABAg`  
-  „0/4“
 
-## SONSTIGES (76)
+## SONSTIGES (79)
 
+- 2026-12-08 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @TuanDungNguyen-r9s · id `UgzzqeYDc-Fkz-qPMux4AaABAg`  
+  „“
+- 2026-12-08 · Flag Quiz: Which Color Is Wrong? #2 Spot the Real  · @ionlyhaveswag **[OFFEN]** · id `Ugy6fQpmO2maGxcfHx94AaABAg`  
+  „yes  we can do you want you find the time for the word of your dreams in a day to make you must have lost or plant you with your heart to the country's greatest and most of your time goes on you can be the only is is a good time ah and no worries at nag if I get the chance or if they are going out o“
+- 2026-12-08 · Flag Quiz: Which Color Is Wrong? #2 Spot the Real  · @juji5649 · id `UgwvWPN265MsOiTkT7R4AaABAg`  
+  „“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @MehdiDeyan **[OFFEN]** · id `UgyxB-uRVIVyfHJCQIl4AaABAg`  
   „“
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @patricenelson9164 · id `Ugy0CnW-Zr-DrxHOKox4AaABAg`  
@@ -298,9 +304,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „BRO l,m from  Africa Bro“
 - 2026-11-28 · Flag Quiz #6: Which One Is Niger? The Last One Is  · @AsiarVal · id `Ugynrpqm_MLXL0kdm1Z4AaABAg`  
   „4“
-- 2026-11-28 · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #short · @AbdullahRayhan2007 · id `UgxqvKDhIWs4yVpQTAJ4AaABAg`  
-  „Four out of four“
-- 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @srinteriords · id `UgwfdXcDZ3aGov4DP4V4AaABAg`  
-  „I only got the last right“
-- 2026-11-27 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @АйнурКемалашова · id `UgyuhiranJkGZ9oYflp4AaABAg`  
-  „🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿🇰🇿“
