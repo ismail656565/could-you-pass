@@ -1267,3 +1267,10 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Regeln für Detective-Folgen: 4 Fälle „spot the fake“ + 1 Mystery-Flagge mit 4 Antworten; nie streng abwechselnde Lösungsseiten; jede `mark` muss genau auf dem Unterschied der Fälschung sitzen (vorher SVG prüfen! vn-detail = sechszackiger Stern, nicht fehlender Stern); Befund-Text sagt genau, was an der Fälschung anders ist; Länder ≥ 7 T nicht wiederholt, kein Land 2× am selben Tag.
 - Flag Zoom / Flag Blitz Short (Growth V1) sind produktionsfähig, aber noch NICHT eingeplant – erst nach dem Detective-Verdict (ein neues Format zur Zeit testen).
 - Long-Titel ab jetzt per `autopilot/growth/titles.py` (Suchbegriff vorne, ≤ 60 Zeichen); Long-Thumbnails per `autopilot/growth/thumbs_v2.py` (A/B/C, nur echte Flaggen aus dem Video).
+
+## 2026-12-08 – Research
+- Report 08.12. 00:23: **344 Abos** (+40 in ≈ 29 h) bei ≈ 16.150 neuen Views = **≈ 2,5 Abos/1.000** (vorher 0,95) → erstes Plus-Signal für E47 (gesprochenes „Follow for number N+1!“ ab 7.12.) + UD #4 Germany 9.455. Verdict E47 am 11.12.
+- **Technik:** retitle.json (V3-Long -3u73GL9nC4, neuer Suchtitel + Bild D) lief nie – `retitle` war nur per Hand-Start erreichbar. Jetzt `retitle_pending()` in jedem `comments`-/`all`-Lauf (max. 3 Versuche). V3-Long #1: 16 Views n. 11 h.
+- vidIQ Shorts-Ausreißer „guess the country by its shape“ (≤ 100k Abos): **Hecate „Turning shapes into countries 🎶 …“ 1,1 Mio (23×), 770k, 589k, 326k – 0:25, 4 Ländernamen im Titel, feste Optik** → Backlog #1 „Guess the Country by Its Shape“ (E49) nach Detective-Verdict; braucht Shape-Modus im Renderer.
+- Konkurrenz: Chauncey Asks „Language reading challenge“ 2,8 Mio / „Name the script“ 2,0 Mio – Schrift-Format; unser GtL #1 (1.209) floppte → kein Short, höchstens Long-Bonus.
+- Events für Titel: 16.12. Kasachstan (Unabh.), Bangladesch (Victory Day), Bahrain; 17.12. Bhutan; 18.12. Katar, Niger.

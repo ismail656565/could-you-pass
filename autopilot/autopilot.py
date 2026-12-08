@@ -1354,6 +1354,43 @@ def competitors(max_channels=25, days=60):
     log(f'Konkurrenz: {len(chans)} Kanäle, {len(winners)} Gewinner-Videos')
 
 
+def retitle_pending():
+    # Titel/Vorschaubild bereits hochgeladener Videos ändern: autopilot/retitle.json
+    # [{"videoId": "...", "title": "...", "thumb": "autopilot/thumbs_custom/x.jpg"}] – erledigte bekommen "done"
+    rp = AP / 'retitle.json'
+    jobs = json.loads(rp.read_text(encoding='utf-8')) if rp.exists() else []
+    from googleapiclient.http import MediaFileUpload
+    if not any(not j.get('done') and j.get('tries', 0) < 3 for j in jobs):
+        return
+    y = yt()
+    for j in jobs:
+        if j.get('done') or j.get('tries', 0) >= 3:
+            continue
+        j['tries'] = j.get('tries', 0) + 1
+        try:
+            if j.get('title'):
+                v = y.videos().list(part='snippet', id=j['videoId']).execute()['items'][0]
+                sn = v['snippet']
+                old = sn['title']
+                sn['title'] = j['title']
+                y.videos().update(part='snippet', body={'id': j['videoId'], 'snippet': {k: sn[k] for k in ('title', 'description', 'tags', 'categoryId', 'defaultLanguage') if k in sn}}).execute()
+                j['oldTitle'] = old
+                for d in DONE.glob('*.json'):
+                    it = json.loads(d.read_text(encoding='utf-8'))
+                    if it.get('uploaded', {}).get('videoId') == j['videoId']:
+                        it.setdefault('youtube', {})['title'] = j['title']
+                        d.write_text(json.dumps(it, indent=1, ensure_ascii=False), encoding='utf-8')
+                log(f"Titel geändert {j['videoId']}: {old} → {j['title']}")
+            if j.get('thumb'):
+                y.thumbnails().set(videoId=j['videoId'], media_body=MediaFileUpload(str(ROOT / j['thumb']))).execute()
+                log(f"Vorschaubild gesetzt {j['videoId']}: {j['thumb']}")
+            j['done'] = dt.datetime.now().isoformat(timespec='minutes')
+        except Exception as ex:
+            j['error'] = str(ex)[:300]
+            log('retitle-Fehler', j['videoId'], str(ex)[:200])
+    rp.write_text(json.dumps(jobs, indent=1, ensure_ascii=False), encoding='utf-8')
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'all'
     AP.mkdir(exist_ok=True)
@@ -1378,6 +1415,10 @@ def main():
     elif cmd == 'produce':
         produce()
     elif cmd == 'comments':
+        try:
+            retitle_pending()
+        except Exception:
+            log('retitle-FEHLER:', traceback.format_exc())
         post_pending_comments()
         viewer_interaction()
     elif cmd == 'private':
@@ -1451,37 +1492,7 @@ def main():
                     render_thumbs(f'test-{name}', story)
                 log(f'Testlauf {name}: {len(times)} Standbilder in autopilot/test/frames')
     elif cmd == 'retitle':
-        # Titel/Vorschaubild bereits hochgeladener Videos ändern: autopilot/retitle.json
-        # [{"videoId": "...", "title": "...", "thumb": "autopilot/thumbs_custom/x.jpg"}] – erledigte bekommen "done"
-        rp = AP / 'retitle.json'
-        jobs = json.loads(rp.read_text(encoding='utf-8')) if rp.exists() else []
-        from googleapiclient.http import MediaFileUpload
-        y = yt()
-        for j in jobs:
-            if j.get('done'):
-                continue
-            try:
-                if j.get('title'):
-                    v = y.videos().list(part='snippet', id=j['videoId']).execute()['items'][0]
-                    sn = v['snippet']
-                    old = sn['title']
-                    sn['title'] = j['title']
-                    y.videos().update(part='snippet', body={'id': j['videoId'], 'snippet': {k: sn[k] for k in ('title', 'description', 'tags', 'categoryId', 'defaultLanguage') if k in sn}}).execute()
-                    j['oldTitle'] = old
-                    for d in DONE.glob('*.json'):
-                        it = json.loads(d.read_text(encoding='utf-8'))
-                        if it.get('uploaded', {}).get('videoId') == j['videoId']:
-                            it.setdefault('youtube', {})['title'] = j['title']
-                            d.write_text(json.dumps(it, indent=1, ensure_ascii=False), encoding='utf-8')
-                    log(f"Titel geändert {j['videoId']}: {old} → {j['title']}")
-                if j.get('thumb'):
-                    y.thumbnails().set(videoId=j['videoId'], media_body=MediaFileUpload(str(ROOT / j['thumb']))).execute()
-                    log(f"Vorschaubild gesetzt {j['videoId']}: {j['thumb']}")
-                j['done'] = dt.datetime.now().isoformat(timespec='minutes')
-            except Exception as ex:
-                j['error'] = str(ex)[:300]
-                log('retitle-Fehler', j['videoId'], str(ex)[:200])
-        rp.write_text(json.dumps(jobs, indent=1, ensure_ascii=False), encoding='utf-8')
+        retitle_pending()
     elif cmd == 'competitors':
         competitors()
     elif cmd == 'outliers':
@@ -1503,6 +1514,10 @@ def main():
             thumb_rotate()
         except Exception:
             log('Thumbnail-Test-FEHLER:', traceback.format_exc())
+        try:
+            retitle_pending()  # offene Titel-/Vorschaubild-Änderungen aus retitle.json (lief vorher nur per Hand-Start)
+        except Exception:
+            log('retitle-FEHLER:', traceback.format_exc())
         viewer_interaction()
         produce()
         # wöchentlicher Ausreißer-Scan (nach den Uploads, damit die Quota zuerst für Uploads reicht)
