@@ -27,7 +27,7 @@ Competitors (09.12. scan, thumbnails only): GoodBoyDaily bmCdM--7LG4 2.9× "Guys
 014–016 uploaded (016 see-first #1 public 10.12.), 017-stare-colour-swap written. Next writer number = 018.
 
 ## Next 3 episodes
-1. 018-stare-heart – STARE #7 exploit (new subject): "Stare at the Red Heart for 20 Seconds. Then Look at the White ❤️ #shorts" (≤ 60 chars: "Stare at This Red Heart. Then Look at the White ❤️ #shorts"). Glowing saturated red heart huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → cyan/green afterimage heart; last line "Blink. Now look again." Fact (negative afterimage, opponent-process – 1 source) only in the description.
+1. 018-stare-heart – STARE #7 exploit (new subject): "Stare at the Red Heart for 20 Seconds. Then Look at the White ❤️ #shorts" (≤ 60 chars: "Stare at This Red Heart. Then Look at the White ❤️ #shorts"). Glowing saturated red heart huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → cyan/green afterimage heart; last line "Blink. Now look again." Fact (negative afterimage, opponent-process – 1 source) only in the description. (written: 018-stare-heart)
 2. 019-spin-carousel – SPIN #6 only if 015 fan ≥ 350 after 48 h (check stats.md), else 019-stare-sun (Stare #8: own yellow sun disc with rays → look at white = blue disc). Carousel: black side silhouette, ambiguous rotation, card "SPIN TEST #6 · LEVEL: HARD", silent loop after line 2.
 3. 020-see-first-2 – only if 016 ≥ 200 after 48 h, else Stare #8/#9 with a new subject. Own-drawn bird/fox-type ambiguous figure, top card "WHAT DID YOU SEE FIRST? 👇", bottom "COMMENT A OR B", 8–14 s silent loop. Fact (Jastrow 1899 duck–rabbit) only in the description.
 
