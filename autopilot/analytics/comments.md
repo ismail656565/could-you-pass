@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-09 06:16
+# Zuschauer-Kommentare – Stand 2026-12-09 22:27
 
-Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 164 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Zd0TLx5-ehA | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Missing Symbol Flag Quiz #5: Spot the Real Lesotho 🔍 #shorts | 4/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 | Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #s | 2/4 |
-| Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,8 +57,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (78)
+## SCORE (79)
 
+- 2026-12-09 · Zd0TLx5-ehA · @冯莉敏 **[OFFEN]** · id `UgwEZgeHLEbUzz0pytN4AaABAg`  
+  „5/5“
 - 2026-12-08 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @Goose4758Leo · id `Ugyw25L82fwXvW3RE_x4AaABAg`  
   „4/4“
 - 2026-12-08 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @TuanDungNguyen-r9s · id `UgwCk05OaSbEG726zz14AaABAg`  
@@ -177,11 +179,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-27 · Flag Quiz #5: Which One Is Liberia? The Last One I · @seynaboudiokhane3442 · id `UgxrBgA-pN-ojjkhFyF4AaABAg`  
   „3/4“
-- 2026-11-27 · Flag Quiz #4: Left or Right? Can You Get 4/4? 🌍 #s · @JoannSison-y8i · id `UgyKPkGQ9GrqyBkvQal4AaABAg`  
-  „4/5“
 
-## SONSTIGES (82)
+## SONSTIGES (80)
 
+- 2026-12-09 · Flag Quiz #16: Which One Is Tanzania? Can You Get  · @KianneJovic · id `UgyK-HlWeCewd4fYIWZ4AaABAg`  
+  „Hi“
 - 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @EyadMalik-f2e · id `UgyqqeD3nVvEWm8poIV4AaABAg`  
   „Got it all right“
 - 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @fernandoornelas5055 · id `Ugymj64os6oODbkqEh94AaABAg`  
@@ -300,5 +302,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I get all ❤❤​@CouldYouPassIt“
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @kabasaloubaidy9870 · id `Ugz1Nlw79g9qlHWI56Z4AaABAg`  
   „Allllllllll“
-- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @Nika41263 · id `UgzkJeNuDFSKBuxPYcp4AaABAg`  
-  „too easy imo make it harder please“

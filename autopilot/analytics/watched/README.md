@@ -3,6 +3,9 @@
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
 | 2026-12-09 | [Are You Smarter Than A 12 Year Old? 🤔 #trivia #fyp](8wSgqwRC9y8.md) | Studio Seven | 24,807 | 5.9 |
+| 2026-12-09 | [Can You Guess the Video Game from Bad Drawings?](JK2RwJ6bmmU.md) | Clue Senpai | 49,069 | 5.9 |
+| 2026-12-09 | [Can You Score 40/50? American History Quiz / 50 Questions](EHbfKf-mkhU.md) | Trivia Square | 59,214 | 5.9 |
+| 2026-12-09 | [guess the missing latter #quiz](_31bAl7XSUg.md) | Math Quiz  | 25,584 | 5.7 |
 | 2026-12-08 | [Guess Who’s Singing with NO MUSIC 🎤 Descendants Quiz / Red, Pink, Madd](xtIe6ToOpak.md) | Quiz Phoenix | 30,913 | 6.1 |
 | 2026-12-08 | [WALES’ STUPIDEST ANSWERS EVER! (Copy) #shorts](37Kd4EjN04c.md) | FlameTimer | 46,186 | 7.3 |
 | 2026-12-07 | [​🧠🔥 ONLY ELITE MINDS Can Score 5 Out Of 25 In This World's Hardest IQ ](LCpkRfieAHc.md) | QuizNova | 3,283 | 6.4 |
