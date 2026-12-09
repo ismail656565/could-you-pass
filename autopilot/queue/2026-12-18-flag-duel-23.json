@@ -1,0 +1,130 @@
+{
+ "id": "flag-duel-23",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flag Quiz #23: Which One Is Argentina? Can You Get 5/5? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Argentina, Slovenia, Croatia, Gabon and Tajikistan.\nComment your score out of 5 👇 Play with a friend – first to 5/5 wins!\n\nFollow – Flag Quiz #24 drops soon! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "argentina vs guatemala",
+   "slovenia vs russia",
+   "croatia vs slovakia",
+   "gabon vs sierra leone",
+   "tajikistan vs iran",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #24 soon 🔔 Comment your score /5 AND your country 👇 Play with a friend – first to 5/5 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-23",
+  "type": "flagduel",
+  "title": "Who Is ARGENTINA? Left or Right?",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #24 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "ARGENTINA",
+    "a": {
+     "flag": "ar",
+     "name": "Argentina"
+    },
+    "b": {
+     "flag": "gt",
+     "name": "Guatemala"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Argentina? Left, or right?",
+     "a": "Left! Flat stripes and a golden sun. Guatemala stands its stripes up."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "SLOVENIA",
+    "a": {
+     "flag": "si",
+     "name": "Slovenia"
+    },
+    "b": {
+     "flag": "ru",
+     "name": "Russia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Slovenia?",
+     "a": "Left! The shield with Mount Triglav. Russia has no shield."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "CROATIA",
+    "a": {
+     "flag": "sk",
+     "name": "Slovakia"
+    },
+    "b": {
+     "flag": "hr",
+     "name": "Croatia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Croatia?",
+     "a": "Right! Red on top, and a red and white checkerboard."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "GABON",
+    "a": {
+     "flag": "ga",
+     "name": "Gabon"
+    },
+    "b": {
+     "flag": "sl",
+     "name": "Sierra Leone"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Gabon?",
+     "a": "Left! Yellow in the middle. Sierra Leone uses white."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "TAJIKISTAN",
+    "a": {
+     "flag": "ir",
+     "name": "Iran"
+    },
+    "b": {
+     "flag": "tj",
+     "name": "Tajikistan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Tajikistan?",
+     "a": "Right! Red on top, a golden crown and seven stars. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

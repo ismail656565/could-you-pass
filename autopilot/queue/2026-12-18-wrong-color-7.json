@@ -1,0 +1,133 @@
+{
+ "id": "wrong-color-7",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Quiz: Which Color Is Wrong? #7 Spot the Real Ukraine 🎨 #shorts",
+  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 Ukraine, Spain, Norway, Morocco and Estonia.\nComment your score out of 5 👇\n\nFollow – Wrong Color Flag Quiz #8 drops soon! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), recolored versions by us. Music: original.",
+  "tags": [
+   "flag quiz",
+   "which color is wrong",
+   "flag colors quiz",
+   "guess the flag",
+   "spot the real flag",
+   "ukraine flag",
+   "spain flag",
+   "norway flag",
+   "morocco flag",
+   "estonia flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for Wrong Color #8 soon 🔔 Comment your score /5 AND your country 👇\nWhich flag color do YOU always get wrong? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "wrong-color-7",
+  "type": "flagduel",
+  "title": "Wrong Color Flag Quiz #7",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #8 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "UKRAINE",
+    "a": {
+     "flag": "fake/ua-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ua",
+     "name": "Ukraine"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "One color is wrong. Which is the real Ukraine?",
+     "a": "Right! Blue sky over a yellow field of wheat."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "SPAIN",
+    "a": {
+     "flag": "es",
+     "name": "Spain"
+    },
+    "b": {
+     "flag": "fake/es-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Spain?",
+     "a": "Left! Red, yellow, red. The yellow stripe is twice as wide."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "NORWAY",
+    "a": {
+     "flag": "fake/no-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "no",
+     "name": "Norway"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Norway?",
+     "a": "Right! A blue cross with white edges on red."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "MOROCCO",
+    "a": {
+     "flag": "fake/ma-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ma",
+     "name": "Morocco"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Morocco?",
+     "a": "Right! A green star on red."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "ESTONIA",
+    "a": {
+     "flag": "ee",
+     "name": "Estonia"
+    },
+    "b": {
+     "flag": "fake/ee-color",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Estonia?",
+     "a": "Left! Blue, black and white. Got all five? Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}

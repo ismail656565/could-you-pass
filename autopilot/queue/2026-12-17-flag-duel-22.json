@@ -1,0 +1,130 @@
+{
+ "id": "flag-duel-22",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #22: Which One Is the Netherlands? Can You Get 5/5? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 France, the Netherlands, Venezuela, Yemen and Lithuania.\nComment your score out of 5 👇 Play with a friend – first to 5/5 wins!\n\nFollow – Flag Quiz #23 drops tomorrow! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "france vs italy",
+   "netherlands vs paraguay",
+   "venezuela vs ecuador",
+   "yemen vs iraq",
+   "lithuania vs bolivia",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #23 tomorrow 🔔 Comment your score /5 AND your country 👇 Play with a friend – first to 5/5 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-22",
+  "type": "flagduel",
+  "title": "Who Is the NETHERLANDS? Left or Right?",
+  "kicker": "CAN YOU GET 5/5?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.6,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.6
+  },
+  "outroText": "GOT 5/5? HIT LIKE",
+  "outroSub": "FOLLOW – #23 TOMORROW",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "FRANCE",
+    "a": {
+     "flag": "fr",
+     "name": "France"
+    },
+    "b": {
+     "flag": "it",
+     "name": "Italy"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is France? Left, or right?",
+     "a": "Left! Blue at the pole. Italy starts with green."
+    },
+    "think": 2.6
+   },
+   {
+    "level": "MEDIUM",
+    "target": "NETHERLANDS",
+    "a": {
+     "flag": "py",
+     "name": "Paraguay"
+    },
+    "b": {
+     "flag": "nl",
+     "name": "Netherlands"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is the Netherlands?",
+     "a": "Right! No emblem. Paraguay even has a different seal on each side."
+    },
+    "think": 2.3
+   },
+   {
+    "level": "HARD",
+    "target": "VENEZUELA",
+    "a": {
+     "flag": "ec",
+     "name": "Ecuador"
+    },
+    "b": {
+     "flag": "ve",
+     "name": "Venezuela"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Venezuela?",
+     "a": "Right! Eight white stars in an arc. Ecuador has a huge yellow half."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "YEMEN",
+    "a": {
+     "flag": "ye",
+     "name": "Yemen"
+    },
+    "b": {
+     "flag": "iq",
+     "name": "Iraq"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Yemen?",
+     "a": "Left! Plain red, white and black. Iraq adds green writing."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "LITHUANIA",
+    "a": {
+     "flag": "bo",
+     "name": "Bolivia"
+    },
+    "b": {
+     "flag": "lt",
+     "name": "Lithuania"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Lithuania?",
+     "a": "Right! Yellow on top, red at the bottom. Bolivia starts with red. Follow for number twenty three! Go again!"
+    },
+    "think": 1.8
+   }
+  ]
+ }
+}
