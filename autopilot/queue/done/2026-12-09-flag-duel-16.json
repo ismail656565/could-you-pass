@@ -51,7 +51,15 @@
      "q": "Who is Senegal? Left, or right?",
      "a": "Right! Senegal has the green star. Mali has none."
     },
-    "think": 2.6
+    "think": 2.6,
+    "start": 0.0,
+    "qAudio": "audio/flag-duel-16/q1.mp3",
+    "aAudio": "audio/flag-duel-16/a1.mp3",
+    "thinkStart": 1.86,
+    "reveal": 4.46,
+    "moveEnd": 5.16,
+    "aStart": 5.01,
+    "end": 7.93
    },
    {
     "level": "MEDIUM",
@@ -69,7 +77,15 @@
      "q": "Who is the Dominican Republic?",
      "a": "Right! A white cross, with the coat of arms in the middle."
     },
-    "think": 2.3
+    "think": 2.3,
+    "start": 7.93,
+    "qAudio": "audio/flag-duel-16/q2.mp3",
+    "aAudio": "audio/flag-duel-16/a2.mp3",
+    "thinkStart": 9.83,
+    "reveal": 12.13,
+    "moveEnd": 12.83,
+    "aStart": 12.68,
+    "end": 15.44
    },
    {
     "level": "HARD",
@@ -87,7 +103,15 @@
      "q": "Who is Algeria?",
      "a": "Left! Green and white halves, with a red crescent."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 15.44,
+    "qAudio": "audio/flag-duel-16/q3.mp3",
+    "aAudio": "audio/flag-duel-16/a3.mp3",
+    "thinkStart": 16.67,
+    "reveal": 18.67,
+    "moveEnd": 19.37,
+    "aStart": 19.22,
+    "end": 21.82
    },
    {
     "level": "HARD",
@@ -105,7 +129,15 @@
      "q": "Who is Lithuania?",
      "a": "Right! Plain yellow, green and red. Myanmar adds a big white star."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 21.82,
+    "qAudio": "audio/flag-duel-16/q4.mp3",
+    "aAudio": "audio/flag-duel-16/a4.mp3",
+    "thinkStart": 23.19,
+    "reveal": 25.09,
+    "moveEnd": 25.79,
+    "aStart": 25.64,
+    "end": 29.47
    },
    {
     "level": "LEGEND",
@@ -123,8 +155,43 @@
      "q": "Last one. Who is Tanzania?",
      "a": "Left! No stars. Tanzania celebrates independence on December ninth! Follow for number seventeen! Go again!"
     },
-    "think": 1.8
+    "think": 1.8,
+    "start": 29.47,
+    "qAudio": "audio/flag-duel-16/q5.mp3",
+    "aAudio": "audio/flag-duel-16/a5.mp3",
+    "thinkStart": 31.08,
+    "reveal": 32.88,
+    "moveEnd": 33.58,
+    "aStart": 33.43,
+    "end": 40.25
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 40.25
+ },
+ "qa": {
+  "lufs": -18.0,
+  "truePeak": -3.1,
+  "lra": 6.2,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 153.8,
+  "hasAudio": true,
+  "durationSec": 40.3,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-09T12:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "mKZGEFd2JsU",
+  "at": "2026-12-09T06:17"
  }
 }

@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-09 04:54
+# Zuschauer-Kommentare – Stand 2026-12-09 06:16
 
-Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -184,7 +184,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 - 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @EyadMalik-f2e · id `UgyqqeD3nVvEWm8poIV4AaABAg`  
   „Got it all right“
-- 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @fernandoornelas5055 **[OFFEN]** · id `Ugymj64os6oODbkqEh94AaABAg`  
+- 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @fernandoornelas5055 · id `Ugymj64os6oODbkqEh94AaABAg`  
   „Mexico.“
 - 2026-12-08 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @Goose4758Leo · id `UgytmYxWF65bgRma8kV4AaABAg`  
   „Five out of five“

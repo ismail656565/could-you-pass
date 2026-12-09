@@ -1,0 +1,155 @@
+{
+ "id": "missing-symbol-10",
+ "type": "flagduel",
+ "title": "Missing Symbol Flag Quiz #10",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 5/5?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 5/5? HIT LIKE",
+ "outroSub": "FOLLOW – #11 SOON",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "LEBANON",
+   "a": {
+    "flag": "lb",
+    "name": "Lebanon"
+   },
+   "b": {
+    "flag": "fake/lb-detail",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Which is the real Lebanon? Left, or right?",
+    "a": "Left! The green cedar tree in the middle."
+   },
+   "think": 2.6,
+   "start": 0.0,
+   "qAudio": "audio/missing-symbol-10/q1.mp3",
+   "aAudio": "audio/missing-symbol-10/a1.mp3",
+   "thinkStart": 2.45,
+   "reveal": 5.05,
+   "moveEnd": 5.75,
+   "aStart": 5.6,
+   "end": 7.68
+  },
+  {
+   "level": "MEDIUM",
+   "target": "ANTIGUA",
+   "a": {
+    "flag": "fake/ag-detail",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "ag",
+    "name": "Antigua"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Antigua and Barbuda?",
+    "a": "Right! A golden sun rising out of the black."
+   },
+   "think": 2.3,
+   "start": 7.68,
+   "qAudio": "audio/missing-symbol-10/q2.mp3",
+   "aAudio": "audio/missing-symbol-10/a2.mp3",
+   "thinkStart": 9.58,
+   "reveal": 11.88,
+   "moveEnd": 12.58,
+   "aStart": 12.43,
+   "end": 15.04
+  },
+  {
+   "level": "HARD",
+   "target": "SOLOMON ISLANDS",
+   "a": {
+    "flag": "fake/sb-detail",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "sb",
+    "name": "Solomon Islands"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Solomon Islands?",
+    "a": "Right! Five stars, not four."
+   },
+   "think": 2.0,
+   "start": 15.04,
+   "qAudio": "audio/missing-symbol-10/q3.mp3",
+   "aAudio": "audio/missing-symbol-10/a3.mp3",
+   "thinkStart": 16.6,
+   "reveal": 18.6,
+   "moveEnd": 19.3,
+   "aStart": 19.15,
+   "end": 21.1
+  },
+  {
+   "level": "HARD",
+   "target": "MAURITANIA",
+   "a": {
+    "flag": "mr",
+    "name": "Mauritania"
+   },
+   "b": {
+    "flag": "fake/mr-detail",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Mauritania?",
+    "a": "Left! A gold star above the crescent."
+   },
+   "think": 1.9,
+   "start": 21.1,
+   "qAudio": "audio/missing-symbol-10/q4.mp3",
+   "aAudio": "audio/missing-symbol-10/a4.mp3",
+   "thinkStart": 22.42,
+   "reveal": 24.32,
+   "moveEnd": 25.02,
+   "aStart": 24.87,
+   "end": 27.06
+  },
+  {
+   "level": "LEGEND",
+   "target": "CAPE VERDE",
+   "a": {
+    "flag": "fake/cv-detail",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "cv",
+    "name": "Cape Verde"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. The real Cape Verde?",
+    "a": "Right! Ten stars, one for each main island. Got all five? Follow for number eleven! Go again!"
+   },
+   "think": 1.8,
+   "start": 27.06,
+   "qAudio": "audio/missing-symbol-10/q5.mp3",
+   "aAudio": "audio/missing-symbol-10/a5.mp3",
+   "thinkStart": 28.83,
+   "reveal": 30.63,
+   "moveEnd": 31.33,
+   "aStart": 31.18,
+   "end": 36.86
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 36.86
+}

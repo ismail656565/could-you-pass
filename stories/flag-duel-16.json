@@ -1,0 +1,154 @@
+{
+ "id": "flag-duel-16",
+ "type": "flagduel",
+ "title": "Who Is TANZANIA? Left or Right?",
+ "kicker": "CAN YOU GET 5/5?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.6,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.6
+ },
+ "outroText": "GOT 5/5? HIT LIKE",
+ "outroSub": "FOLLOW – #17 TOMORROW",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "SENEGAL",
+   "a": {
+    "flag": "ml",
+    "name": "Mali"
+   },
+   "b": {
+    "flag": "sn",
+    "name": "Senegal"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Senegal? Left, or right?",
+    "a": "Right! Senegal has the green star. Mali has none."
+   },
+   "think": 2.6,
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-16/q1.mp3",
+   "aAudio": "audio/flag-duel-16/a1.mp3",
+   "thinkStart": 1.86,
+   "reveal": 4.46,
+   "moveEnd": 5.16,
+   "aStart": 5.01,
+   "end": 7.93
+  },
+  {
+   "level": "MEDIUM",
+   "target": "DOMINICAN REP.",
+   "a": {
+    "flag": "pa",
+    "name": "Panama"
+   },
+   "b": {
+    "flag": "do",
+    "name": "Dominican Rep."
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is the Dominican Republic?",
+    "a": "Right! A white cross, with the coat of arms in the middle."
+   },
+   "think": 2.3,
+   "start": 7.93,
+   "qAudio": "audio/flag-duel-16/q2.mp3",
+   "aAudio": "audio/flag-duel-16/a2.mp3",
+   "thinkStart": 9.83,
+   "reveal": 12.13,
+   "moveEnd": 12.83,
+   "aStart": 12.68,
+   "end": 15.44
+  },
+  {
+   "level": "HARD",
+   "target": "ALGERIA",
+   "a": {
+    "flag": "dz",
+    "name": "Algeria"
+   },
+   "b": {
+    "flag": "pk",
+    "name": "Pakistan"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Algeria?",
+    "a": "Left! Green and white halves, with a red crescent."
+   },
+   "think": 2.0,
+   "start": 15.44,
+   "qAudio": "audio/flag-duel-16/q3.mp3",
+   "aAudio": "audio/flag-duel-16/a3.mp3",
+   "thinkStart": 16.67,
+   "reveal": 18.67,
+   "moveEnd": 19.37,
+   "aStart": 19.22,
+   "end": 21.82
+  },
+  {
+   "level": "HARD",
+   "target": "LITHUANIA",
+   "a": {
+    "flag": "mm",
+    "name": "Myanmar"
+   },
+   "b": {
+    "flag": "lt",
+    "name": "Lithuania"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Lithuania?",
+    "a": "Right! Plain yellow, green and red. Myanmar adds a big white star."
+   },
+   "think": 1.9,
+   "start": 21.82,
+   "qAudio": "audio/flag-duel-16/q4.mp3",
+   "aAudio": "audio/flag-duel-16/a4.mp3",
+   "thinkStart": 23.19,
+   "reveal": 25.09,
+   "moveEnd": 25.79,
+   "aStart": 25.64,
+   "end": 29.47
+  },
+  {
+   "level": "LEGEND",
+   "target": "TANZANIA",
+   "a": {
+    "flag": "tz",
+    "name": "Tanzania"
+   },
+   "b": {
+    "flag": "kn",
+    "name": "St Kitts & Nevis"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. Who is Tanzania?",
+    "a": "Left! No stars. Tanzania celebrates independence on December ninth! Follow for number seventeen! Go again!"
+   },
+   "think": 1.8,
+   "start": 29.47,
+   "qAudio": "audio/flag-duel-16/q5.mp3",
+   "aAudio": "audio/flag-duel-16/a5.mp3",
+   "thinkStart": 31.08,
+   "reveal": 32.88,
+   "moveEnd": 33.58,
+   "aStart": 33.43,
+   "end": 40.25
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 40.25
+}

@@ -1,0 +1,162 @@
+{
+ "id": "flag-ladder-1",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts",
+  "description": "Ten flags, each one harder than the last – how high can you climb? 🪜 From Japan to Kiribati.\nComment how many you got out of 10 👇\n\nFollow for Flag Ladder #2! 🌍\n\n#flagquiz #guesstheflag #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "can you name all 10 flags",
+   "name the flag",
+   "flags of the world",
+   "country flags",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "How many did you get out of 10? Where did you fall off the ladder? 👇\nFollow for Flag Ladder #2 🔔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-ladder-1",
+  "type": "flagladder",
+  "title": "Flag Ladder #1",
+  "kicker": "CAN YOU NAME",
+  "bg": "day",
+  "host": "se",
+  "hookLine": "Ten flags. Each one harder. How far can you climb?",
+  "timing": {
+   "think": 2.2,
+   "reveal": 1.5
+  },
+  "music": "sfx/ladder-groove.wav",
+  "musicVolume": 0.18,
+  "rounds": [
+   {
+    "flag": "jp",
+    "name": "Japan",
+    "a": "Japan!",
+    "start": 2.96,
+    "reveal": 5.51,
+    "aAudio": "audio/flag-ladder-1/a1.mp3",
+    "end": 7.01
+   },
+   {
+    "flag": "br",
+    "name": "Brazil",
+    "a": "Brazil!",
+    "start": 7.01,
+    "reveal": 9.56,
+    "aAudio": "audio/flag-ladder-1/a2.mp3",
+    "end": 11.06
+   },
+   {
+    "flag": "ca",
+    "name": "Canada",
+    "a": "Canada!",
+    "start": 11.06,
+    "reveal": 13.61,
+    "aAudio": "audio/flag-ladder-1/a3.mp3",
+    "end": 15.11
+   },
+   {
+    "flag": "se",
+    "name": "Sweden",
+    "a": "Sweden!",
+    "bubble": "WAIT… THAT'S ME!",
+    "start": 15.11,
+    "reveal": 17.66,
+    "aAudio": "audio/flag-ladder-1/a4.mp3",
+    "end": 19.16
+   },
+   {
+    "flag": "ar",
+    "name": "Argentina",
+    "a": "Argentina!",
+    "start": 19.16,
+    "reveal": 21.71,
+    "aAudio": "audio/flag-ladder-1/a5.mp3",
+    "end": 23.21
+   },
+   {
+    "flag": "pt",
+    "name": "Portugal",
+    "a": "Portugal!",
+    "q": "Halfway!",
+    "start": 23.21,
+    "qAudio": "audio/flag-ladder-1/q6.mp3",
+    "reveal": 25.76,
+    "aAudio": "audio/flag-ladder-1/a6.mp3",
+    "end": 27.26
+   },
+   {
+    "flag": "np",
+    "name": "Nepal",
+    "a": "Nepal!",
+    "start": 27.26,
+    "reveal": 29.81,
+    "aAudio": "audio/flag-ladder-1/a7.mp3",
+    "end": 31.31
+   },
+   {
+    "flag": "kg",
+    "name": "Kyrgyzstan",
+    "a": "Kyrgyzstan!",
+    "q": "Getting harder!",
+    "start": 31.31,
+    "qAudio": "audio/flag-ladder-1/q8.mp3",
+    "reveal": 33.86,
+    "aAudio": "audio/flag-ladder-1/a8.mp3",
+    "end": 35.36
+   },
+   {
+    "flag": "mz",
+    "name": "Mozambique",
+    "a": "Mozambique!",
+    "start": 35.36,
+    "reveal": 37.91,
+    "aAudio": "audio/flag-ladder-1/a9.mp3",
+    "end": 39.41
+   },
+   {
+    "flag": "ki",
+    "name": "Kiribati",
+    "a": "Kiribati! Got all ten? Comment your number!",
+    "q": "Last one!",
+    "start": 39.41,
+    "qAudio": "audio/flag-ladder-1/q10.mp3",
+    "reveal": 41.96,
+    "aAudio": "audio/flag-ladder-1/a10.mp3",
+    "end": 44.59
+   }
+  ],
+  "hook": {
+   "audio": "audio/flag-ladder-1/hook.mp3",
+   "end": 2.96
+  },
+  "durationInSeconds": 45.09
+ },
+ "qa": {
+  "lufs": -18.8,
+  "truePeak": -0.6,
+  "lra": 8.3,
+  "normalized": true,
+  "frozenShare": 0.111,
+  "longestFreezeSec": 1.8,
+  "frame0Luma": 150.0,
+  "hasAudio": true,
+  "durationSec": 45.2,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [
+   "Short 45.2 s lang (Ziel ≤ 27–40 s)"
+  ],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-09T16:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "ADWQzjGbbN0",
+  "at": "2026-12-09T06:19"
+ }
+}
