@@ -1,27 +1,27 @@
 # Studio – Status aller Kanäle
 
-Stand: 2026-12-08 17:12 UTC · verbunden: **9/9**
+Stand: 2026-12-09 19:28 UTC · verbunden: **9/9**
 
 | Kanal | Zugang | Abos | Videos | Views | Pipeline |
 |---|---|---:|---:|---:|---|
-| COULD YOU PASS? | ✅ verbunden | 347 | 159 | 212664 | live (Quiz Autopilot) |
-| WILDLY TRUE | ✅ verbunden | 56 | 141 | 84766 | fertig (wartet nur auf Token) |
-| PERCEPT LAB | ✅ verbunden | 11 | 33 | 18691 | geplant |
-| RageLoop Clips | ✅ verbunden | 1 | 5 | 820 | geplant (Clipping-Kampagnen) |
-| PlotMelt | ✅ verbunden | 12 | 23 | 12442 | geplant |
+| COULD YOU PASS? | ✅ verbunden | 350 | 162 | 226978 | live (Quiz Autopilot) |
+| WILDLY TRUE | ✅ verbunden | 56 | 141 | 85725 | fertig (wartet nur auf Token) |
+| PERCEPT LAB | ✅ verbunden | 11 | 34 | 18917 | geplant |
+| RageLoop Clips | ✅ verbunden | 1 | 5 | 827 | geplant (Clipping-Kampagnen) |
+| PlotMelt | ✅ verbunden | 13 | 24 | 13478 | geplant |
 | The Podcast Cut | ✅ verbunden | 1 | 8 | 2142 | geplant (Clipping-Kampagnen) |
-| HiddenFrontlines | ✅ verbunden | 2 | 18 | 4382 | geplant |
-| HUMAN LIMIT | ✅ verbunden | 8 | 17 | 6716 | geplant |
-| Myth Dug Up | ✅ verbunden | 2 | 36 | 2503 | geplant |
+| HiddenFrontlines | ✅ verbunden | 2 | 20 | 4939 | geplant |
+| HUMAN LIMIT | ✅ verbunden | 8 | 17 | 7734 | geplant |
+| Myth Dug Up | ✅ verbunden | 2 | 39 | 2570 | geplant |
 
 Token fehlt → einmalig lokal `autopilot/kanaele-anmelden.bat` (Windows) bzw. `kanaele-anmelden.command` (Mac).
 
 ## COULD YOU PASS? 
 Typ: original
 > Think you're smart? Prove it. 🧠  Quick quizzes with real test questions: citizenship tests, IQ puzzles, general knowledge, history, geography and trick questions. 3 seconds per question. No googling.  Count your score and drop it in the com
-- 2026-12-08 · Black and White Flag Quiz #1: Can You Get 4/4? ⚫⚪ #shorts
-- 2026-12-08 · Missing Symbol Flag Quiz #9: Spot the Real Kenya – Can You Get 5/5? 🔍 #shorts
-- 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You Asked for It 🧐 #shorts
+- 2026-12-09 · Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts
+- 2026-12-09 · Flag Quiz #16: Which One Is Tanzania? Can You Get 5/5? 🌍 #shorts
+- 2026-12-09 · Missing Symbol Flag Quiz #10: Spot the Real Lebanon – Can You Get 5/5? 🔍 #shorts
 
 ## WILDLY TRUE @WildlyTrue65
 Typ: original
@@ -33,9 +33,9 @@ Typ: original
 ## PERCEPT LAB @PERCEPTLAB
 Typ: original
 > Your eyes don't show you reality. They show you your brain's best guess.  PERCEPT LAB explores visual illusions, perception experiments and strange ways your brain interprets the world.  Watch closely. Make your guess. Then see what's reall
+- 2026-12-09 · Can You Make the Fan Spin Backwards? Spin Test #5 🧠 #shorts
 - 2026-12-08 · Stare at the Spiral for 20 Seconds. Then Look at Your Hand 🌀 #shorts
 - 2026-12-07 · This Sound Rises Forever. Percept Lab #007 🎧 #shorts
-- 2026-12-06 · Which Bar Is Faster? Percept Lab #006 👁️ #shorts
 
 ## RageLoop Clips @RageLoopClips1
 Typ: clips
@@ -47,9 +47,9 @@ Typ: clips
 ## PlotMelt @Plotmelt-f8b
 Typ: original
 > Welcome to PlotMelt 🎬  Funny short stories, awkward moments, unexpected twists and animated chaos — all packed into bite-sized videos.  Expect: 😂 Relatable comedy 🎭 Mini stories with plot twists 🔥 Fast-paced animated Shorts 🤯 Unexpected end
+- 2026-12-09 · When the Shopkeeper Remembers Everything You Stole #shorts
+- 2026-12-08 · Grandpa's Radio Only Plays at 4:44. So I Listened. #shorts
 - 2026-12-08 · In My Town, Every Window Has a Lantern. Ours Just Went Out. #shorts
-- 2026-12-07 · He Let His Dad Set Up the Smart Home. Big Mistake. #shorts
-- 2026-12-06 · When the Tutorial Guy Won't Let You Leave #shorts
 
 ## The Podcast Cut @ThePodcastCutTV
 Typ: clips
@@ -61,9 +61,9 @@ Typ: clips
 ## HiddenFrontlines @HiddenFrontlinesHQ
 Typ: original
 > Hidden Frontlines tells the true stories history almost forgot. From secret WWII operations and incredible battlefield decisions to survival stories, military engineering, spies, ships, aircraft and Cold War mysteries — we uncover the momen
+- 2026-12-09 · The Wounded Pigeon Who Stopped an Artillery Barrage #shorts
+- 2026-12-08 · The Wrong Turn That Started World War I #shorts
 - 2026-12-07 · He Kept Fighting World War II for 29 Years. Nobody Told Him. #shorts
-- 2026-12-06 · He Captured 42 Soldiers in WWII. With a Sword. #shorts
-- 2026-12-05 · He Invented 27 Fake Spies. Both Sides Gave Him a Medal. #shorts
 
 ## HUMAN LIMIT @HumanLimitLabb
 Typ: original
@@ -75,6 +75,6 @@ Typ: original
 ## Myth Dug Up @MythDugUp
 Typ: original
 > Stories that sounded like myths. Then someone started digging.  Myth Dug Up follows legends, lost cities and vanished civilizations that archaeologists later found to be real: a giant eagle from Māori stories, a Hittite empire once known on
-- 2026-12-08 · Bitcoin Crashes to $50,000: The AI Discovery and NSA Warning That Sparked a Quantum Panic
-- 2026-12-08 · 40,000 Years Old. These Two Birds Are Smaller Than a Coin #shorts
-- 2026-12-07 · They Had the Wrong Room. The Pharaoh's Chamber Was Next Door #shorts
+- 2026-12-09 · DoorDash Hacked With AI Tools: The 274 Million Email Leak and What the Attackers Really Got
+- 2026-12-09 · Your Bank Won't Cover Your AI Agent Now. Here's Why. #shorts
+- 2026-12-08 · This Lock Sank in 1583. Scientists Just Cracked Its Code #shorts
