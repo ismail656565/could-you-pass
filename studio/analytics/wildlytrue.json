@@ -1,26 +1,26 @@
 {
  "id": "wildlytrue",
  "name": "WILDLY TRUE",
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "subs": 56,
- "views": 84766,
+ "views": 85203,
  "videos": [
   {
    "id": "xEEjpLLiqRw",
    "title": "Earth Is Smaller Than One Pixel in This Photo 🌍 #shorts",
-   "published": "2026-12-08T02:40:19Z",
+   "published": "2026-12-08T17:00:27Z",
    "seconds": 31,
-   "views": 0,
-   "likes": 0,
-   "comments": 0
+   "views": 80,
+   "likes": 5,
+   "comments": 1
   },
   {
    "id": "wQki0mJHzv8",
    "title": "Space Invaders Got Faster Because of a Hardware Limit 👾 #shorts",
    "published": "2026-12-07T17:05:15Z",
    "seconds": 30,
-   "views": 467,
-   "likes": 15,
+   "views": 659,
+   "likes": 17,
    "comments": 1
   },
   {
@@ -28,39 +28,45 @@
    "title": "5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts",
    "published": "2026-12-06T17:00:36Z",
    "seconds": 40,
-   "views": 593,
+   "views": 600,
    "likes": 4,
-   "comments": 1
+   "comments": 1,
+   "a_views": 495,
+   "engaged": 187,
+   "avgPct": 72.1,
+   "avgSec": 28,
+   "subs": 0,
+   "stayed": 37.8
   },
   {
    "id": "05_Y_Gvgj98",
    "title": "Mario Has a Mustache Because of a Pixel Problem 🍄 #shorts",
    "published": "2026-12-05T17:00:39Z",
    "seconds": 29,
-   "views": 1225,
+   "views": 1234,
    "likes": 18,
    "comments": 1,
-   "a_views": 1024,
-   "engaged": 357,
-   "avgPct": 63.9,
+   "a_views": 1202,
+   "engaged": 427,
+   "avgPct": 65.2,
    "avgSec": 18,
-   "subs": 1,
-   "stayed": 34.9
+   "subs": 2,
+   "stayed": 35.5
   },
   {
    "id": "7GCtphgigQI",
    "title": "Nintendo Was Founded in 1889. It Sold Playing Cards. 🃏 #shorts",
    "published": "2026-12-04T17:00:08Z",
    "seconds": 30,
-   "views": 1134,
-   "likes": 19,
+   "views": 1136,
+   "likes": 20,
    "comments": 1,
-   "a_views": 1043,
-   "engaged": 369,
-   "avgPct": 56.4,
+   "a_views": 1133,
+   "engaged": 399,
+   "avgPct": 56.5,
    "avgSec": 16,
    "subs": 0,
-   "stayed": 35.4
+   "stayed": 35.2
   },
   {
    "id": "Y1FJTauxuHs",
@@ -70,12 +76,12 @@
    "views": 1344,
    "likes": 16,
    "comments": 2,
-   "a_views": 1331,
-   "engaged": 776,
-   "avgPct": 67.3,
+   "a_views": 1343,
+   "engaged": 780,
+   "avgPct": 67.4,
    "avgSec": 25,
    "subs": 2,
-   "stayed": 58.3
+   "stayed": 58.1
   },
   {
    "id": "_i2EGbhdgr0",
@@ -87,7 +93,7 @@
    "comments": 1,
    "a_views": 1178,
    "engaged": 430,
-   "avgPct": 48.7,
+   "avgPct": 48.9,
    "avgSec": 16,
    "subs": 0,
    "stayed": 36.5
@@ -97,15 +103,15 @@
    "title": "Pac-Man's First Name Had to Be Changed 🟡 #shorts",
    "published": "2026-12-02T17:00:01Z",
    "seconds": 26,
-   "views": 1295,
+   "views": 1298,
    "likes": 28,
    "comments": 1,
-   "a_views": 1291,
-   "engaged": 583,
-   "avgPct": 79.1,
+   "a_views": 1298,
+   "engaged": 585,
+   "avgPct": 79.6,
    "avgSec": 20,
-   "subs": 2,
-   "stayed": 45.2
+   "subs": 3,
+   "stayed": 45.1
   },
   {
    "id": "NS7pGNkO5-Y",
@@ -355,8 +361,8 @@
    "views": 1217,
    "likes": 21,
    "comments": 0,
-   "a_views": 1216,
-   "engaged": 508,
+   "a_views": 1217,
+   "engaged": 509,
    "avgPct": 46.7,
    "avgSec": 14,
    "subs": 0,
