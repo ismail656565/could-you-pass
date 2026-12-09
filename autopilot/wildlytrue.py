@@ -419,7 +419,13 @@ def make_video(item):
         log(f'Vorgerendertes Video: {item["video"]}')
         return mp4
     build_voice(item, name)
-    if item['story'].get('look') == 'motion':
+    st = item['story']
+    # Beats mit "visual" statt "broll" = Motion-Look, auch wenn "look" vergessen wurde (never-touch scheiterte 09.12. daran)
+    if st.get('look') != 'motion' and any('visual' in b for b in st.get('beats', [])) \
+            and not any(b.get('broll') for b in st.get('beats', [])):
+        st['look'] = 'motion'
+        log('look fehlte, Beats haben "visual" -> Motion-Look')
+    if st.get('look') == 'motion':
         fetch_photos(item, name)
         build_motion_scenes(item, name)
     else:

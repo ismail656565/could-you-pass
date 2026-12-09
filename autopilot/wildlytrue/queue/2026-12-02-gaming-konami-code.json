@@ -1,0 +1,130 @@
+{
+ "id": "gaming-konami-code",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "The Konami Code Was Made for a Bad Player 🎮 #shorts",
+  "description": "The most famous cheat code in gaming started as a shortcut for its own programmer:\n• Kazuhisa Hashimoto was porting the arcade shooter Gradius to the NES/Famicom (1986).\n• He said he couldn't beat the hard game himself, so he added a secret input: up, up, down, down, left, right, left, right, B, A.\n• It gave his ship a full set of power-ups, and he made it easy to remember because he was the one using it.\n• The code stayed in the finished game, and Konami reused it in many later games.\n\n#konamicode #gradius #retrogaming #gaminghistory #nes #wildlytrue #shorts\n\nSources:\nhttps://www.engadget.com/2012/01/16/the-origin-of-the-konami-code-as-told-by-its-inventor/\nhttps://www.videogameschronicle.com/news/kazuhisa-hashimoto-creator-of-the-konami-code-has-died/\nhttps://www.espn.com/gaming/story/_/id/28788067/things-not-known-kazuhisa-hashimoto-konami-code",
+  "tags": [
+   "konami code",
+   "konami code origin",
+   "gradius",
+   "up up down down",
+   "cheat codes",
+   "kazuhisa hashimoto",
+   "nes",
+   "retro gaming",
+   "gaming history",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "What's the first cheat code you ever typed in? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "HE COULDN'T WIN.",
+  "music": "sfx/wt-pulse.wav",
+  "look": "motion",
+  "theme": "retro",
+  "sources": [
+   "https://www.engadget.com/2012/01/16/the-origin-of-the-konami-code-as-told-by-its-inventor/",
+   "https://www.videogameschronicle.com/news/kazuhisa-hashimoto-creator-of-the-konami-code-has-died/"
+  ],
+  "beats": [
+   {
+    "text": "The most famous cheat code exists because its creator couldn't win.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Nintendo-Entertainment-System-NES-Controller-FL.jpg",
+     "focusY": 50,
+     "label": "HE COULDN'T WIN",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🎮",
+      "label": "He couldn't win"
+     }
+    }
+   },
+   {
+    "text": "Up, up, down, down, left, right, left, right, B, A.",
+    "visual": {
+     "type": "text",
+     "text": "↑↑↓↓←→←→BA",
+     "emoji": "🎮"
+    }
+   },
+   {
+    "text": "In nineteen eighty-six, Kazuhisa Hashimoto was bringing Gradius home.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Nintendo-Entertainment-System-NES-Console-FL.jpg",
+     "label": "Home console, 1986",
+     "focusY": 50,
+     "fallback": {
+      "type": "number",
+      "value": 1986,
+      "raw": true,
+      "emoji": "🕹️",
+      "label": "Gradius, 1986"
+     }
+    }
+   },
+   {
+    "text": "The arcade shooter was brutally hard, and he couldn't beat it.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🚀",
+      "💥",
+      "😵"
+     ],
+     "label": "Too hard to test"
+    }
+   },
+   {
+    "text": "So he hid a secret input that gave his ship every power-up.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Nintendo-Famicom-NES-Dogbone-Controller-FL.jpg",
+     "label": "Every power-up",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "⚡",
+      "label": "Every power-up"
+     }
+    }
+   },
+   {
+    "text": "He made it easy to remember, because he was the one using it.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🧠",
+     "label": "Easy to remember"
+    }
+   },
+   {
+    "text": "Then it stayed in the finished game.",
+    "impact": true,
+    "visual": {
+     "type": "text",
+     "text": "It shipped",
+     "emoji": "📦"
+    }
+   },
+   {
+    "text": "And a shortcut for one stuck programmer became the most famous cheat code.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Nintendo-Entertainment-System-NES-Controller-FL.jpg",
+     "focusY": 50,
+     "label": "↑↑↓↓←→←→BA",
+     "fallback": {
+      "type": "text",
+      "text": "↑↑↓↓←→←→BA",
+      "emoji": "🎮"
+     }
+    }
+   }
+  ]
+ }
+}
