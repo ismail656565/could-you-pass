@@ -1,7 +1,7 @@
-# Plan 2026-12-08
-Data (median of shorts ≥ 48 h ~180): Smoky 1,015, Stigler 993, SWORD CAPTURES 667 (2 days), Panjandrum 519, Habakkuk 421, ONODA (order-quote hook) 299 in ~1 day, Mincemeat 293, Paradummies 100, Garbo 23. Wrong turn (PATH) and Cher Ami pigeon published today – no data yet.
-Verdict: B "one person/tiny animal + absurd mismatch + number" confirmed again (Sword 667 = 3.7× median). Onoda's order-quote hook is above median on day 1 → quote title 018 goes ahead. Spy/deception stays stopped.
-Competitors (08.12. scan, thumbnails): AAF CJo6tJvPy6Q 9.1× "The Paratrooper Who Played Dead on a Sainte-Mère-Église Steeple", -cDcILa4jBY 8.9× "The Army P-36 Pilot Who Fought Zeros in Purple Pajamas" = exactly our B pattern ("The [Role] Who [absurd detail]"); thumb = painted soldier figure, landmark behind, HUGE date "JUNE 1944" in the sky + small white caption "How did one". Forgotten Highlights xibBLbwT-0Q 10.7× two-age title (photo + paragraph text). AVC hCcdtM4Prps 24.5× first-person quote. Adopted: a big faded YEAR/date behind the figure in frame 0 (new card style, one variable on 020).
+# Plan 2026-12-09
+Data (shorts ≥ 48 h, median ~180): Smoky 1,015, Stigler 993, Sword captures 686, Panjandrum 519, Habakkuk 421, ONODA order-quote hook 359 (2 days, ≥ median → PASSED), Mincemeat 293, Paradummies 100, Garbo 23. Wrong turn (PATH) 47 in < 1 day; Cher Ami public today; 018 quote title public 10.12.
+Verdict: B "one person/tiny animal + absurd mismatch + number" stays the engine (3 of top 3). Order-quote hook joins the B rotation. Spy/deception stays stopped. Mincemeat (cinematic) 293 ≥ 180 → cinematic look may stay for B stories.
+Competitors (09.12. scan, thumbnails only): American Veterans Center hCcdtM4Prps 27.5× "I Was With JFK When He Was Assassinated", n3iBw5_2wrc 12.1× "My First Hand-to-Hand Kill", B6YNlY57Mp4 4.6× "I Was Just A Farm Boy With A .50 Cal" – FIRST-PERSON quote titles + yellow highlighter caption box over a dark portrait. We cannot use real interview faces, but the first-person promise can be ours: a short documented quote by the person, in yellow box. Already testing (018). AAF 10.6×/10.2× (steeple paratrooper, P-36 pajamas) = our B pattern again.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always (painted episodes)
@@ -18,26 +18,26 @@ Competitors (08.12. scan, thumbnails): AAF CJo6tJvPy6Q 9.1× "The Paratrooper Wh
 - Hook (< 2.5 s) = the act itself OR a 3–6-word threat/order quote. Line 2 = craziest detail/number. NO names/dates/backstory in lines 1–3.
 - Length 25–40 s, max ~85 words, stamp at the twist ("SPARED", "IT WORKED").
 - Every fact verified with 2 sources; personal accounts as "he later said". No glorified violence.
+- NEW (AVC pattern): caption cards on frame 0 = YELLOW highlighter box with black bold text (2–5 words), not white, for B episodes from 020 on (one variable vs. 017/018 white box).
 
 ## Queue
-015-wrong-turn + 017-tiny-animal (Cher Ami) uploaded 08.12., 016-christmas-truce (hold_until 2026-12-20), 018-one-more written. Next writer number = 019.
+015 + 017 uploaded (017 Cher Ami public 09.12.), 018-one-more uploaded (public 10.12.), 016-christmas-truce (hold_until 2026-12-20), 019-two-ages written. Next writer number = 020.
 
 ## Next 3 episodes
-1. 019-two-ages – EXPERIMENT two-age title (Forgotten Highlights xibBLbwT-0Q 10.7×; own case): "[He/She] [Did Brave/Absurd Act] at [young age]. At [old age], [Payoff]. #shorts". Writer picks a verified WWII case with BOTH ages documented (2 sources, e.g. official medal/honour announcement + archive/newspaper), NOT the bomber-builder or any case those channels covered in the last 30 days; ideas to verify: a teen who lied about his age to enlist and was decorated, a codebreaker/code talker honoured decades later. Hook = the young act ("He was 16. He lied to get on the ship."); L2 = the number; last line = the late honour. Frame 0: young figure silhouette, white caption box with the age "AGE 16". (written: 019-two-ages – Calvin Graham)
-2. 020-b-person – B exploit + frame-0 YEAR experiment (AAF CJo6tJvPy6Q): writer picks ONE person + ONE absurd detail with a number (non-violent outcome preferred: rescue, refusal, escape, odd clothing/tool), title "The [Role] Who [absurd detail] #shorts" or "He [did X] With [absurdly small thing]. #shorts". Frame 0 = painted figure (back view, no likeness) + landmark/threat huge + the YEAR huge and faded in the sky (e.g. a card "1944" at top, 40 % opacity) + white caption box 2–4 words. Not a story AAF/AVC/Forgotten Highlights used (paratrooper on the steeple, P-36 pajamas, Rolls-Royce, etc.).
-3. 021-b-object – format A slot (absurd giant OBJECT, Panjandrum 519 / Habakkuk 421): "[Country] Built [absurd object]. [Payoff]. #shorts", an object no competitor covered (not Simple History's), 2 sources, frame 0 = the object huge.
-Long 002-stigler: build by 15.12. (see LONG).
+1. 020-b-person – B exploit + frame-0 YEAR card + yellow box: writer picks ONE person + ONE absurd detail with a number (non-violent outcome preferred: rescue, refusal, escape, odd clothing/tool), title "The [Role] Who [absurd detail] #shorts" or "He [did X] With [absurdly small thing]. #shorts". Frame 0 = painted figure (back view) + threat/landmark huge + the YEAR huge and faded in the sky (40 % opacity) + yellow caption box 2–4 words. Not an AAF/AVC/Forgotten Highlights story. 2 sources.
+2. 021-b-object – format A slot: "[Country] Built [absurd object]. [Payoff]. #shorts", an object no competitor covered (not Simple History's), 2 sources, frame 0 = object huge.
+3. 022-quote-b – B with a FIRST-PERSON hook (Onoda 359 + AVC 27.5×): title = a short documented first-person sentence of the person in quotes + #shorts (e.g. pattern "\"I Was Only Supposed to Fix the Radio.\" #shorts") – the quote must be on record (memoir/oral history archive/IWM/Library of Congress Veterans History Project), 2 sources, "he later said". Hook = the quote read aloud, yellow box on frame 0. Only if 018 ≥ 180 after 72 h, else another B mismatch.
+Long 002-stigler: build by 15.12. (format "Cinematic" long, 3–5 min, meta.json "thumb" e.g. {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left"}).
 
 ## Experiments
-- B mismatch: CONFIRMED (Smoky 1,015, Stigler 993, Sword 667).
-- Order-quote hook: Onoda 299 day 1 (verdict 10.12.). Quote title: 018. Two-age title: 019. Frame-0 YEAR card: 020. Each ≥ 180 after 72 h → keep in the B rotation.
-- Tiny-animal mismatch: 017 Cher Ami → ≥ median → 1 in 5 permanently.
-- E-CIN cinematic (Mincemeat 293): verdict 10.12. (≥ 300 = keep).
-- PATH format (015 wrong turn): verdict 7 days after publish.
-- STOPPED: deception/spy shorts without an object (Paradummies 100, Garbo 23), animal-soldier/weapon stories.
+- B mismatch: CONFIRMED. Order-quote hook (Onoda 359): PASSED → part of B.
+- Quote title 018 / two-age 019 / YEAR card + yellow box 020: each ≥ 180 after 72 h → keep in B rotation.
+- Tiny animal (017 Cher Ami): ≥ 180 → 1 in 5.
+- PATH (015 wrong turn): verdict 15.12.
+- STOPPED: deception/spy without object, animal-weapon stories.
 
 ## Do not
-- No glorifying violence, no gore, no real-person portraits, no swastikas/banned symbols, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (Cub pistols, Zeppelin engine cut, wounded sergeant tommy gun, Air Force One Baghdad, P-47 point-blank, Ploesti, Carentan bayonet, Khe Sanh C-130, Rolls-Royce at 17, bomber builder honoured at 98), no Simple History objects, no backstory before the twist, no new deception/spy shorts.
+- No glorifying violence, no kill counts in titles, no gore, no real-person portraits, no swastikas, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (JFK, Oswald/Tippit, farm boy .50 cal, steeple paratrooper, P-36 pajamas, German 88 rifle grenade, Sugar Loaf crater, Brécourt Manor, Rolls-Royce at 17, bomber builder at 98), no Simple History objects, no backstory before the twist, no new spy shorts.
 
 ## 2026-11-30 – Format "Cinematic" (owner: shorts AND longs)
 - Engine: studio/cinematic.py + studio/vendor/cinematic (MIT). Investigator board: map, reconstructed documents (RECREATION), stamps, routes, one camera move, highlighter captions.
@@ -52,4 +52,3 @@ Data: 303 public videos from 6 channels (The Operations Room, Simple History, Ki
 - Own objects only: never Simple History's objects (bottle-opener rifle, AK/M16 hybrid, Panzer Maus) – see "Do not". Pick an object no competitor has covered, verify with 2 sources.
 - Not copied: Operations Room real-time battle maps (too costly; Hiroshima too sensitive), Yarnhub-style 3D films, Kings and Generals ancient "Why did Rome…" (off-niche for this channel).
 - Production: studio engine (episode.py, painted plates), not cartoon-audio-short.
-

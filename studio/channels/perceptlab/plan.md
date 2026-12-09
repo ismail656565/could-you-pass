@@ -1,7 +1,7 @@
-# Plan 2026-12-08
-Data (median of shorts ≥ 48 h ~350): Stare flag 1,399, Spin sphere 1,251, SPIN #4 WINDMILL 1,177, Pulse rings 509, Stare B&W 508, Cube #004 446, STARE BULB 429 (2 days, ≥ median); weak: bar #006 334, dot #005 230, SHEPARD TONE #007 59 in ~1 day (audio-only illusion), spot-impossible 126. Stare spiral (19) + Spin #5 fan (0) published today – no verdict yet.
-Verdict: Stare and real-object Spin stay the only lanes ≥ median. Audio illusion 59 → sound-based shorts stopped (Shorts are watched muted/half-attentive; the test must be visual). Spiral/fan verdicts 10.12.
-Competitors (08.12. scan, thumbnails): unchanged leaders – Dramatic_science e5Kuif7KFeM 3.4× (spin reverse + difficulty level), MindWarp 3D ljO_AKM1q6c/ZP4wjmfjSw0 2.6–2.7× (black/white op-art diamond tunnels, centred vanishing point, silent). GoodBoyDaily off-niche. No new pattern; tunnel stare 017 stays conditional.
+# Plan 2026-12-09
+Data (shorts ≥ 48 h, median ~350): best Stare flag 1,399, Stare spiral (old, 25.11.) 1,276, Spin sphere 1,253, Spin #4 windmill 1,179; Stare bulb 439, Cube 446, bar 338, dot 231. NEW: "Stare at the Spiral for 20 Seconds. Then Look at Your Hand" (014) only 88 in ~9 h vs. the near-identical OWN title 1,276 two weeks ago; Shepard tone 58 (audio stop confirmed). Spin #5 fan + See-First #1 publish 09./10.12. – no data yet.
+Verdict: Stare + real-object Spin remain the only lanes ≥ median. 014 most likely lost because it remakes our OWN earlier hit with almost the same title + thumbnail (YouTube shows it to the same audience as a duplicate) → new rule: never remake an own topic/title within 30 days.
+Competitors (09.12. scan, thumbnails only): GoodBoyDaily bmCdM--7LG4 2.9× "Guys And Girls Spot Completely Different Details In These Three White [cars]" = the "people see different things" comment-split promise → supports our See-First series (comment A/B); MindWarp op-art tunnels 2.5–2.7× unchanged. No copy of the tweet-screenshot look.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – EXCEPT spin/stare/op-art plates (camera must stay still there)
@@ -21,21 +21,21 @@ Competitors (08.12. scan, thumbnails): unchanged leaders – Dramatic_science e5
 - Titles: "[Question/instruction to you]? [Series] #N [emoji] #shorts" – "Stare Test #N", "Spin Test #N", "What Did You See First? #N".
 - Style: pure black, high-contrast neon/white, object large and centred. Fact (illusion name + year) only in the description, verified.
 - Do NOT duplicate the v2 queue effects (Ames window, lilac chaser, motion-induced blindness, stepping feet, Shepard tone, static Necker flip, silhouette dancer).
+- NEW: never remake an own topic, plate or title skeleton within 30 days (spiral 1,276 → remake 88). Every Stare uses a NEW subject (done: flag, spiral, B&W picture, pulse rings, bulb, colour swap).
 
 ## Queue
-014-stare-spiral + 015-spin-fan uploaded (08.12.), 016-see-first-1 written. Next writer number = 017.
+014–016 uploaded (016 see-first #1 public 10.12.), 017-stare-colour-swap written. Next writer number = 018.
 
 ## Next 3 episodes
-1. 017-stare-tunnel – STARE #5 (MindWarp tunnel pattern, own design; only if 014 spiral ≥ 350 after 48 h, else 017-stare-colour-swap: cyan/red split square → grey, complementary afterimage): "Stare Into the Tunnel for 20 Seconds. Then Look at the Wall 🌀 #shorts". Own concentric squares in neon magenta/white on black, slowly zooming INTO the centre from frame 0 (no punch), countdown 20→0, then a plain wall-grey plate with "LOOK AT THE WALL" – the wall appears to shrink/expand (motion aftereffect; Addams 1834 + 1 source in the description). (written: 017-stare-colour-swap – spiral verdict not due yet, fallback taken)
-2. 018-spin-carousel – SPIN #6 exploit (windmill 1,177 pattern): "Can You Make the Carousel Turn the Other Way? Spin Test #6 🧠 #shorts". Black silhouette of a carousel from the side (horses as simple shapes, no shading), ambiguous rotation, card "SPIN TEST #6 · LEVEL: HARD", silent loop after line 2. Write only if 015 fan ≥ 350 after 48 h, else 018-stare-heart (Stare #6: glowing red heart → look at white = cyan heart).
-3. 019-see-first-2 – WHAT DID YOU SEE FIRST? #2 (only if 016 ≥ 200 after 48 h, else Stare #6/#7): own-drawn duck/rabbit-type figure (our own animals, e.g. bird/fox), same 10 s loop rules. Fact (Jastrow 1899 for the classic duck–rabbit) only in the description, verified.
+1. 018-stare-heart – STARE #7 exploit (new subject): "Stare at the Red Heart for 20 Seconds. Then Look at the White ❤️ #shorts" (≤ 60 chars: "Stare at This Red Heart. Then Look at the White ❤️ #shorts"). Glowing saturated red heart huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → cyan/green afterimage heart; last line "Blink. Now look again." Fact (negative afterimage, opponent-process – 1 source) only in the description.
+2. 019-spin-carousel – SPIN #6 only if 015 fan ≥ 350 after 48 h (check stats.md), else 019-stare-sun (Stare #8: own yellow sun disc with rays → look at white = blue disc). Carousel: black side silhouette, ambiguous rotation, card "SPIN TEST #6 · LEVEL: HARD", silent loop after line 2.
+3. 020-see-first-2 – only if 016 ≥ 200 after 48 h, else Stare #8/#9 with a new subject. Own-drawn bird/fox-type ambiguous figure, top card "WHAT DID YOU SEE FIRST? 👇", bottom "COMMENT A OR B", 8–14 s silent loop. Fact (Jastrow 1899 duck–rabbit) only in the description.
 
 ## Experiments
-- Stare Test: PROVEN main format (bulb 429 = 5/5 ≥ median).
-- Spin Test real-object: windmill 1,177 → 015 fan (verdict 10.12.) + 018 carousel; < 350 twice → stop for good.
-- What Did You See First?: verdict after 3 (016, 019, 022); ≥ median → 1 in 3.
-- Op-art tunnel stare (017): depends on spiral; verdict 72 h.
-- STOPPED: spot-impossible (126), abstract spins (dots, cube), audio illusions (Shepard 59), "Why can't you…" knowledge titles, static comparisons, probability paradoxes, opinion topics.
+- Stare: PROVEN (needs a new subject each time).
+- Spin real-object: windmill 1,179 → fan (verdict 11.12.), carousel conditional; < 350 twice → stop.
+- What Did You See First?: verdict after 3 (016, 020, 023); ≥ median → 1 in 3.
+- STOPPED: own remakes within 30 days, spot-impossible, abstract spins, audio illusions, static comparisons, "Why can't you…" titles.
 
 ## Do not
-- No static comparisons, no slow openings, no explanations > 2 lines, no invented statistics, no real-person likeness, no copies of competitor visuals/wording (no golden ball, wireframe box, arrows, dancer, "LEVEL - INTERMEDIATE" or "YOUR BRAIN IS SO POWERFUL" wording, no GoodBoyDaily images, no MindWarp tunnel copies – own geometry/colours only), no tweet-screenshot formats.
+- No static comparisons, no slow openings, no explanations > 2 lines, no invented statistics, no gender claims ("men see X"), no real-person likeness, no copies of competitor visuals/wording (golden ball, wireframe box, dancer, "LEVEL - INTERMEDIATE", "YOUR BRAIN IS SO POWERFUL", GoodBoyDaily screenshots, MindWarp tunnels – own geometry/colours only), no remakes of our own titles within 30 days.
