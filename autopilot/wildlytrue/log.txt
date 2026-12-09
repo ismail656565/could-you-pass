@@ -358,3 +358,19 @@
 [2026-12-08 23:49:12] Analytics gespeichert (100 Videos)
 [2026-12-08 23:49:12] Heute schon hochgeladen – nächstes morgen.
 [2026-12-09 02:46:53] Kanal ok: WILDLY TRUE (56 Abos)
+[2026-12-09 18:59:06] Kanal ok: WILDLY TRUE (56 Abos)
+[2026-12-09 19:00:46] Kanal: WILDLY TRUE | Kontrollnummer: 3C0I
+[2026-12-09 19:00:46] Analytics gespeichert (100 Videos)
+[2026-12-09 19:00:46] Produziere 5-animals-never-touch
+[2026-12-09 19:00:46] Stimme: Kokoro am_michael:60+am_onyx:40 ×1.05
+[2026-12-09 19:00:56] Ton: 25.6 s, 64 Wörter, 7 Beats
+[2026-12-09 19:00:56] FEHLER: Traceback (most recent call last):
+  File "/home/runner/work/could-you-pass/could-you-pass/autopilot/wildlytrue.py", line 436, in produce_one
+    mp4 = make_video(item)
+          ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/could-you-pass/could-you-pass/autopilot/wildlytrue.py", line 426, in make_video
+    build_scenes(item, name)
+  File "/home/runner/work/could-you-pass/could-you-pass/autopilot/wildlytrue.py", line 283, in build_scenes
+    raise RuntimeError('Kein einziger B-Roll-Clip gefunden – Video wird nicht produziert.')
+RuntimeError: Kein einziger B-Roll-Clip gefunden – Video wird nicht produziert.
+
