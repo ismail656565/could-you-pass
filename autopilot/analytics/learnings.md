@@ -1289,3 +1289,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - In GameShowV3 automatisch aktiv: (1) „WHERE IS IT?“-Linse 0,9 s nach jeder Auflösung (single/zoom: rechts unten im Flaggenrahmen, pair: links unten), Flug vom vorigen Land; Land kommt aus `geo` → `realFlag` → richtige Flagge; `"geo": "none"` schaltet sie je Frage ab; nur wenn danach ≥ 1,6 s bleiben. (2) Level-Karten: 3D-Planet geht hinter der Ansage auf.
 - Rendern: braucht WebGL → render.mjs setzt für V3 `--gl=swangle`. Kosten lokal (2 Kerne): +0,5 s je Globus-Frame; CI-Long bisher 18 Min. → geschätzt +5–10 Min. Vorschau ohne Web-Schriften: `npx remotion render src/globe-preview/index.ts GameShowV3 out.mp4 --frames=380-1075 --gl=swangle`.
 - Bereit für E49 Shape-Short (Globe3D lässt sich 1:1 in 9:16 nutzen).
+
+## 2026-12-09 – Research
+- Report 08.12. 22:15: **347 Abos** (+4 in ≈ 25 h auf ≈ 11.400 Views = 0,35/1k; 2-Tage-Mittel 06.12.→08.12. ≈ 1,65/1k). E47-Plus vom 8.12. hält nicht stabil → Verdict 11.12., Ziel ≥ 2,0 bis 15.12. derzeit verfehlt.
+- analytics_v2 (neu gebaut, lief seit 07.12. nicht – jetzt im Workflow): 72-h-Median **UD 5.250 · MS 5.098** · FD 2.761 · RoF 2.416; Abos/1k UD 2,36 · MS 2,30 · RoF 2,05 · WC 1,95 · FD 1,76 · TrueSize 0,36 · alte Quiz 0,37 → UD/MS bekommen 12:00.
+- 12:00-Slot schlägt nicht automatisch: FD #14 Tuvalu 1.934, MS #9 Kenya 1.004 n. 11 h vs. FD #13 Finland 7.649 → **12:00-Titel nur mit bekanntem Land**.
+- Zuschauerwunsch Mexiko (RoF #12-Kommentar) → RoF #17 18.12. 21:00. vidIQ-Guthaben leer (keine Outlier-Abfrage).

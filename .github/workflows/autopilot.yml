@@ -124,7 +124,9 @@ jobs:
       - name: Scoreboard für den Research-Agenten
         if: env.MODE == 'all' || env.MODE == 'analytics' || env.MODE == 'comments'
         continue-on-error: true
-        run: python autopilot/research.py
+        run: |
+          python autopilot/research.py
+          python autopilot/growth/analytics_v2.py || echo "analytics_v2 fehlgeschlagen"
 
       - name: Tagesziel prüfen (2 Shorts, Di/Do/Sa zusätzlich 1 Long)
         if: env.MODE == 'all'
