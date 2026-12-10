@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-10T01:20",
+ "fetched": "2026-12-10T06:39",
  "channel": "COULD YOU PASS?",
- "subscribers": "353",
+ "subscribers": "352",
  "audience": {
   "countries": [
    {
@@ -83,23 +83,23 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 96622,
-    "engagedViews": 54454
+    "views": 96500,
+    "engagedViews": 54443
    },
    {
     "deviceType": "TV",
-    "views": 45997,
-    "engagedViews": 22475
+    "views": 45980,
+    "engagedViews": 22463
    },
    {
     "deviceType": "TABLET",
-    "views": 36556,
-    "engagedViews": 22464
+    "views": 36532,
+    "engagedViews": 22462
    },
    {
     "deviceType": "DESKTOP",
-    "views": 6089,
-    "engagedViews": 3947
+    "views": 6084,
+    "engagedViews": 3944
    }
   ],
   "ageGroups": [
@@ -135,13 +135,85 @@
  },
  "videos": [
   {
+   "id": "Mpj1jX7JbTs",
+   "title": "Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #shorts",
+   "published": "2026-12-10T01:25:22Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 34,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
+   "id": "W0fF9MpOpnQ",
+   "title": "Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/5? 🧐 #shorts",
+   "published": "2026-12-10T01:23:48Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 36,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
+   "id": "e1cqOVWLRBQ",
+   "title": "Flag Quiz #17: Which One Is Kenya? Can You Get 5/5? 🌍 #shorts",
+   "published": "2026-12-10T01:22:03Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 41,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "TB08SPmIJ0c",
    "title": "Guess the Flag by Visual Illusion 🌍 | 53 Flags From Easy to Impossible",
    "published": "2026-12-09T20:30:59Z",
    "retention": [],
    "trafficSources": {},
    "durationSec": 471,
-   "publicViews": "14",
+   "publicViews": "39",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +237,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 33,
-   "publicViews": "614",
+   "publicViews": "855",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -189,7 +261,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 37,
-   "publicViews": "1043",
+   "publicViews": "1079",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -213,7 +285,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 46,
-   "publicViews": "1157",
+   "publicViews": "1208",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -237,7 +309,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 41,
-   "publicViews": "1006",
+   "publicViews": "1081",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -261,7 +333,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 36,
-   "publicViews": "1010",
+   "publicViews": "1013",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -306,10 +378,9 @@
    "id": "eQ0IwchBLq0",
    "title": "Missing Symbol Flag Quiz #9: Spot the Real Kenya – Can You Get 5/5? 🔍 #shorts",
    "published": "2026-12-08T11:00:22Z",
-   "retention": [],
    "trafficSources": {},
    "durationSec": 36,
-   "publicViews": "1187",
+   "publicViews": "1204",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -337,508 +408,6 @@
    "likes": 21,
    "comments": 1,
    "subscribersGained": 3,
-   "retention": [
-    [
-     0.01,
-     1.31,
-     0.642
-    ],
-    [
-     0.02,
-     1.288,
-     0.631
-    ],
-    [
-     0.03,
-     1.267,
-     0.62
-    ],
-    [
-     0.04,
-     1.234,
-     0.608
-    ],
-    [
-     0.05,
-     1.213,
-     0.596
-    ],
-    [
-     0.06,
-     1.197,
-     0.584
-    ],
-    [
-     0.07,
-     1.193,
-     0.573
-    ],
-    [
-     0.08,
-     1.174,
-     0.563
-    ],
-    [
-     0.09,
-     1.162,
-     0.553
-    ],
-    [
-     0.1,
-     1.156,
-     0.543
-    ],
-    [
-     0.11,
-     1.15,
-     0.535
-    ],
-    [
-     0.12,
-     1.146,
-     0.526
-    ],
-    [
-     0.13,
-     1.143,
-     0.518
-    ],
-    [
-     0.14,
-     1.136,
-     0.512
-    ],
-    [
-     0.15,
-     1.126,
-     0.505
-    ],
-    [
-     0.16,
-     1.124,
-     0.5
-    ],
-    [
-     0.17,
-     1.115,
-     0.495
-    ],
-    [
-     0.18,
-     1.108,
-     0.491
-    ],
-    [
-     0.19,
-     1.102,
-     0.487
-    ],
-    [
-     0.2,
-     1.092,
-     0.484
-    ],
-    [
-     0.21,
-     1.065,
-     0.481
-    ],
-    [
-     0.22,
-     1.048,
-     0.479
-    ],
-    [
-     0.23,
-     1.032,
-     0.476
-    ],
-    [
-     0.24,
-     1.015,
-     0.474
-    ],
-    [
-     0.25,
-     1.001,
-     0.472
-    ],
-    [
-     0.26,
-     0.994,
-     0.47
-    ],
-    [
-     0.27,
-     0.977,
-     0.468
-    ],
-    [
-     0.28,
-     0.965,
-     0.466
-    ],
-    [
-     0.29,
-     0.956,
-     0.465
-    ],
-    [
-     0.3,
-     0.954,
-     0.463
-    ],
-    [
-     0.31,
-     0.945,
-     0.462
-    ],
-    [
-     0.32,
-     0.938,
-     0.46
-    ],
-    [
-     0.33,
-     0.929,
-     0.459
-    ],
-    [
-     0.34,
-     0.92,
-     0.458
-    ],
-    [
-     0.35,
-     0.911,
-     0.457
-    ],
-    [
-     0.36,
-     0.908,
-     0.456
-    ],
-    [
-     0.37,
-     0.9,
-     0.455
-    ],
-    [
-     0.38,
-     0.9,
-     0.454
-    ],
-    [
-     0.39,
-     0.898,
-     0.453
-    ],
-    [
-     0.4,
-     0.895,
-     0.453
-    ],
-    [
-     0.41,
-     0.89,
-     0.452
-    ],
-    [
-     0.42,
-     0.883,
-     0.452
-    ],
-    [
-     0.43,
-     0.868,
-     0.452
-    ],
-    [
-     0.44,
-     0.858,
-     0.452
-    ],
-    [
-     0.45,
-     0.845,
-     0.452
-    ],
-    [
-     0.46,
-     0.839,
-     0.452
-    ],
-    [
-     0.47,
-     0.832,
-     0.452
-    ],
-    [
-     0.48,
-     0.829,
-     0.453
-    ],
-    [
-     0.49,
-     0.82,
-     0.454
-    ],
-    [
-     0.5,
-     0.817,
-     0.455
-    ],
-    [
-     0.51,
-     0.815,
-     0.456
-    ],
-    [
-     0.52,
-     0.811,
-     0.458
-    ],
-    [
-     0.53,
-     0.807,
-     0.459
-    ],
-    [
-     0.54,
-     0.804,
-     0.462
-    ],
-    [
-     0.55,
-     0.803,
-     0.464
-    ],
-    [
-     0.56,
-     0.799,
-     0.467
-    ],
-    [
-     0.57,
-     0.8,
-     0.471
-    ],
-    [
-     0.58,
-     0.798,
-     0.475
-    ],
-    [
-     0.59,
-     0.795,
-     0.479
-    ],
-    [
-     0.6,
-     0.792,
-     0.484
-    ],
-    [
-     0.61,
-     0.786,
-     0.49
-    ],
-    [
-     0.62,
-     0.776,
-     0.496
-    ],
-    [
-     0.63,
-     0.766,
-     0.502
-    ],
-    [
-     0.64,
-     0.757,
-     0.509
-    ],
-    [
-     0.65,
-     0.751,
-     0.516
-    ],
-    [
-     0.66,
-     0.738,
-     0.524
-    ],
-    [
-     0.67,
-     0.734,
-     0.531
-    ],
-    [
-     0.68,
-     0.731,
-     0.539
-    ],
-    [
-     0.69,
-     0.727,
-     0.546
-    ],
-    [
-     0.7,
-     0.72,
-     0.554
-    ],
-    [
-     0.71,
-     0.717,
-     0.561
-    ],
-    [
-     0.72,
-     0.715,
-     0.567
-    ],
-    [
-     0.73,
-     0.712,
-     0.573
-    ],
-    [
-     0.74,
-     0.712,
-     0.579
-    ],
-    [
-     0.75,
-     0.711,
-     0.585
-    ],
-    [
-     0.76,
-     0.701,
-     0.59
-    ],
-    [
-     0.77,
-     0.7,
-     0.594
-    ],
-    [
-     0.78,
-     0.696,
-     0.598
-    ],
-    [
-     0.79,
-     0.692,
-     0.602
-    ],
-    [
-     0.8,
-     0.692,
-     0.606
-    ],
-    [
-     0.81,
-     0.691,
-     0.609
-    ],
-    [
-     0.82,
-     0.691,
-     0.613
-    ],
-    [
-     0.83,
-     0.681,
-     0.616
-    ],
-    [
-     0.84,
-     0.657,
-     0.619
-    ],
-    [
-     0.85,
-     0.635,
-     0.623
-    ],
-    [
-     0.86,
-     0.613,
-     0.626
-    ],
-    [
-     0.87,
-     0.587,
-     0.631
-    ],
-    [
-     0.88,
-     0.569,
-     0.635
-    ],
-    [
-     0.89,
-     0.547,
-     0.64
-    ],
-    [
-     0.9,
-     0.53,
-     0.646
-    ],
-    [
-     0.91,
-     0.506,
-     0.653
-    ],
-    [
-     0.92,
-     0.481,
-     0.66
-    ],
-    [
-     0.93,
-     0.456,
-     0.668
-    ],
-    [
-     0.94,
-     0.435,
-     0.676
-    ],
-    [
-     0.95,
-     0.414,
-     0.685
-    ],
-    [
-     0.96,
-     0.389,
-     0.694
-    ],
-    [
-     0.97,
-     0.374,
-     0.702
-    ],
-    [
-     0.98,
-     0.361,
-     0.709
-    ],
-    [
-     0.99,
-     0.362,
-     0.715
-    ],
-    [
-     1,
-     0.362,
-     0.72
-    ]
-   ],
    "trafficSources": {
     "SHORTS": 1566,
     "YT_SEARCH": 51,
@@ -848,7 +417,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 31,
-   "publicViews": "3286",
+   "publicViews": "3482",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -877,508 +446,6 @@
    "likes": 19,
    "comments": 1,
    "subscribersGained": 6,
-   "retention": [
-    [
-     0.01,
-     1.357,
-     0.644
-    ],
-    [
-     0.02,
-     1.334,
-     0.629
-    ],
-    [
-     0.03,
-     1.303,
-     0.613
-    ],
-    [
-     0.04,
-     1.268,
-     0.599
-    ],
-    [
-     0.05,
-     1.238,
-     0.585
-    ],
-    [
-     0.06,
-     1.22,
-     0.573
-    ],
-    [
-     0.07,
-     1.203,
-     0.562
-    ],
-    [
-     0.08,
-     1.194,
-     0.552
-    ],
-    [
-     0.09,
-     1.187,
-     0.544
-    ],
-    [
-     0.1,
-     1.182,
-     0.536
-    ],
-    [
-     0.11,
-     1.177,
-     0.529
-    ],
-    [
-     0.12,
-     1.17,
-     0.523
-    ],
-    [
-     0.13,
-     1.149,
-     0.518
-    ],
-    [
-     0.14,
-     1.137,
-     0.513
-    ],
-    [
-     0.15,
-     1.125,
-     0.509
-    ],
-    [
-     0.16,
-     1.11,
-     0.506
-    ],
-    [
-     0.17,
-     1.097,
-     0.503
-    ],
-    [
-     0.18,
-     1.092,
-     0.501
-    ],
-    [
-     0.19,
-     1.074,
-     0.499
-    ],
-    [
-     0.2,
-     1.055,
-     0.498
-    ],
-    [
-     0.21,
-     1.03,
-     0.497
-    ],
-    [
-     0.22,
-     1.011,
-     0.496
-    ],
-    [
-     0.23,
-     0.997,
-     0.496
-    ],
-    [
-     0.24,
-     0.979,
-     0.496
-    ],
-    [
-     0.25,
-     0.969,
-     0.496
-    ],
-    [
-     0.26,
-     0.963,
-     0.497
-    ],
-    [
-     0.27,
-     0.952,
-     0.498
-    ],
-    [
-     0.28,
-     0.945,
-     0.498
-    ],
-    [
-     0.29,
-     0.93,
-     0.5
-    ],
-    [
-     0.3,
-     0.914,
-     0.501
-    ],
-    [
-     0.31,
-     0.907,
-     0.502
-    ],
-    [
-     0.32,
-     0.901,
-     0.503
-    ],
-    [
-     0.33,
-     0.894,
-     0.505
-    ],
-    [
-     0.34,
-     0.891,
-     0.507
-    ],
-    [
-     0.35,
-     0.887,
-     0.508
-    ],
-    [
-     0.36,
-     0.882,
-     0.51
-    ],
-    [
-     0.37,
-     0.873,
-     0.512
-    ],
-    [
-     0.38,
-     0.866,
-     0.513
-    ],
-    [
-     0.39,
-     0.861,
-     0.515
-    ],
-    [
-     0.4,
-     0.857,
-     0.517
-    ],
-    [
-     0.41,
-     0.856,
-     0.519
-    ],
-    [
-     0.42,
-     0.847,
-     0.522
-    ],
-    [
-     0.43,
-     0.847,
-     0.524
-    ],
-    [
-     0.44,
-     0.845,
-     0.527
-    ],
-    [
-     0.45,
-     0.842,
-     0.53
-    ],
-    [
-     0.46,
-     0.838,
-     0.533
-    ],
-    [
-     0.47,
-     0.834,
-     0.536
-    ],
-    [
-     0.48,
-     0.828,
-     0.54
-    ],
-    [
-     0.49,
-     0.826,
-     0.544
-    ],
-    [
-     0.5,
-     0.822,
-     0.548
-    ],
-    [
-     0.51,
-     0.817,
-     0.553
-    ],
-    [
-     0.52,
-     0.813,
-     0.558
-    ],
-    [
-     0.53,
-     0.811,
-     0.564
-    ],
-    [
-     0.54,
-     0.806,
-     0.569
-    ],
-    [
-     0.55,
-     0.807,
-     0.576
-    ],
-    [
-     0.56,
-     0.8,
-     0.582
-    ],
-    [
-     0.57,
-     0.798,
-     0.589
-    ],
-    [
-     0.58,
-     0.797,
-     0.597
-    ],
-    [
-     0.59,
-     0.793,
-     0.605
-    ],
-    [
-     0.6,
-     0.793,
-     0.612
-    ],
-    [
-     0.61,
-     0.787,
-     0.621
-    ],
-    [
-     0.62,
-     0.789,
-     0.629
-    ],
-    [
-     0.63,
-     0.78,
-     0.637
-    ],
-    [
-     0.64,
-     0.777,
-     0.645
-    ],
-    [
-     0.65,
-     0.772,
-     0.652
-    ],
-    [
-     0.66,
-     0.771,
-     0.659
-    ],
-    [
-     0.67,
-     0.771,
-     0.666
-    ],
-    [
-     0.68,
-     0.771,
-     0.672
-    ],
-    [
-     0.69,
-     0.771,
-     0.677
-    ],
-    [
-     0.7,
-     0.765,
-     0.682
-    ],
-    [
-     0.71,
-     0.751,
-     0.686
-    ],
-    [
-     0.72,
-     0.742,
-     0.689
-    ],
-    [
-     0.73,
-     0.736,
-     0.692
-    ],
-    [
-     0.74,
-     0.735,
-     0.695
-    ],
-    [
-     0.75,
-     0.724,
-     0.697
-    ],
-    [
-     0.76,
-     0.72,
-     0.699
-    ],
-    [
-     0.77,
-     0.716,
-     0.701
-    ],
-    [
-     0.78,
-     0.715,
-     0.703
-    ],
-    [
-     0.79,
-     0.712,
-     0.704
-    ],
-    [
-     0.8,
-     0.71,
-     0.705
-    ],
-    [
-     0.81,
-     0.704,
-     0.707
-    ],
-    [
-     0.82,
-     0.703,
-     0.708
-    ],
-    [
-     0.83,
-     0.699,
-     0.709
-    ],
-    [
-     0.84,
-     0.697,
-     0.71
-    ],
-    [
-     0.85,
-     0.691,
-     0.712
-    ],
-    [
-     0.86,
-     0.688,
-     0.714
-    ],
-    [
-     0.87,
-     0.679,
-     0.716
-    ],
-    [
-     0.88,
-     0.669,
-     0.718
-    ],
-    [
-     0.89,
-     0.661,
-     0.721
-    ],
-    [
-     0.9,
-     0.648,
-     0.724
-    ],
-    [
-     0.91,
-     0.628,
-     0.728
-    ],
-    [
-     0.92,
-     0.613,
-     0.732
-    ],
-    [
-     0.93,
-     0.589,
-     0.736
-    ],
-    [
-     0.94,
-     0.556,
-     0.741
-    ],
-    [
-     0.95,
-     0.522,
-     0.746
-    ],
-    [
-     0.96,
-     0.484,
-     0.751
-    ],
-    [
-     0.97,
-     0.451,
-     0.755
-    ],
-    [
-     0.98,
-     0.407,
-     0.76
-    ],
-    [
-     0.99,
-     0.403,
-     0.763
-    ],
-    [
-     1,
-     0.403,
-     0.766
-    ]
-   ],
    "trafficSources": {
     "SHORTS": 1940,
     "YT_SEARCH": 90,
@@ -1388,7 +455,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 35,
-   "publicViews": "4208",
+   "publicViews": "4217",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1423,7 +490,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 578,
-   "publicViews": "106",
+   "publicViews": "121",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1462,7 +529,7 @@
     "NO_LINK_OTHER": 1
    },
    "durationSec": 36,
-   "publicViews": "4502",
+   "publicViews": "4524",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1491,17 +558,8 @@
    "likes": 18,
    "comments": 3,
    "subscribersGained": 3,
-   "trafficSources": {
-    "SHORTS": 1750,
-    "YT_SEARCH": 61,
-    "YT_CHANNEL": 21,
-    "SUBSCRIBER": 12,
-    "YT_OTHER_PAGE": 9,
-    "PLAYLIST": 2,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 35,
-   "publicViews": "1930",
+   "publicViews": "1929",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1530,17 +588,8 @@
    "likes": 160,
    "comments": 7,
    "subscribersGained": 36,
-   "trafficSources": {
-    "SHORTS": 9536,
-    "YT_SEARCH": 367,
-    "YT_CHANNEL": 30,
-    "YT_OTHER_PAGE": 25,
-    "SUBSCRIBER": 22,
-    "PLAYLIST": 1,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 29,
-   "publicViews": "10367",
+   "publicViews": "10379",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1569,14 +618,6 @@
    "likes": 17,
    "comments": 1,
    "subscribersGained": 1,
-   "trafficSources": {
-    "SHORTS": 1780,
-    "YT_SEARCH": 88,
-    "YT_CHANNEL": 24,
-    "SUBSCRIBER": 7,
-    "YT_OTHER_PAGE": 7,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 29,
    "publicViews": "1977",
    "status": {
@@ -1603,12 +644,12 @@
    "views": 3694,
    "engagedViews": 2203,
    "averageViewDuration": 29,
-   "averageViewPercentage": 84.35,
+   "averageViewPercentage": 84.37,
    "likes": 42,
    "comments": 8,
    "subscribersGained": 7,
    "durationSec": 35,
-   "publicViews": "3838",
+   "publicViews": "3839",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1633,12 +674,12 @@
    "views": 2272,
    "engagedViews": 1315,
    "averageViewDuration": 26,
-   "averageViewPercentage": 68.92,
+   "averageViewPercentage": 68.88,
    "likes": 33,
    "comments": 1,
    "subscribersGained": 3,
    "durationSec": 38,
-   "publicViews": "2306",
+   "publicViews": "2304",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1693,12 +734,12 @@
    "views": 7627,
    "engagedViews": 4022,
    "averageViewDuration": 24,
-   "averageViewPercentage": 85.93,
+   "averageViewPercentage": 85.96,
    "likes": 54,
    "comments": 4,
    "subscribersGained": 11,
    "durationSec": 29,
-   "publicViews": "7708",
+   "publicViews": "7710",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1723,12 +764,12 @@
    "views": 2458,
    "engagedViews": 1515,
    "averageViewDuration": 34,
-   "averageViewPercentage": 70.22,
+   "averageViewPercentage": 70.07,
    "likes": 24,
    "comments": 6,
    "subscribersGained": 6,
    "durationSec": 49,
-   "publicViews": "2475",
+   "publicViews": "2473",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1753,12 +794,12 @@
    "views": 8523,
    "engagedViews": 4416,
    "averageViewDuration": 29,
-   "averageViewPercentage": 97.91,
+   "averageViewPercentage": 97.68,
    "likes": 53,
    "comments": 3,
    "subscribersGained": 7,
    "durationSec": 30,
-   "publicViews": "8554",
+   "publicViews": "8555",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1783,12 +824,12 @@
    "views": 6523,
    "engagedViews": 3668,
    "averageViewDuration": 22,
-   "averageViewPercentage": 80.94,
+   "averageViewPercentage": 80.95,
    "likes": 49,
    "comments": 6,
    "subscribersGained": 11,
    "durationSec": 28,
-   "publicViews": "6544",
+   "publicViews": "6547",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1848,7 +889,7 @@
    "comments": 5,
    "subscribersGained": 16,
    "durationSec": 29,
-   "publicViews": "8251",
+   "publicViews": "8252",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1872,13 +913,13 @@
    "published": "2026-12-03T13:00:20Z",
    "views": 113,
    "engagedViews": 94,
-   "averageViewDuration": 124,
-   "averageViewPercentage": 19.38,
+   "averageViewDuration": 119,
+   "averageViewPercentage": 18.53,
    "likes": 3,
    "comments": 1,
    "subscribersGained": 1,
    "durationSec": 644,
-   "publicViews": "123",
+   "publicViews": "124",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1903,7 +944,7 @@
    "views": 8390,
    "engagedViews": 4588,
    "averageViewDuration": 26,
-   "averageViewPercentage": 89.71,
+   "averageViewPercentage": 89.7,
    "likes": 79,
    "comments": 5,
    "subscribersGained": 18,
@@ -2053,7 +1094,7 @@
    "views": 1220,
    "engagedViews": 558,
    "averageViewDuration": 20,
-   "averageViewPercentage": 70.98,
+   "averageViewPercentage": 70.94,
    "likes": 17,
    "comments": 3,
    "subscribersGained": 3,
@@ -2388,7 +1429,7 @@
    "comments": 8,
    "subscribersGained": 35,
    "durationSec": 28,
-   "publicViews": "8818",
+   "publicViews": "8819",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2597,7 +1638,7 @@
    "comments": 4,
    "subscribersGained": 15,
    "durationSec": 28,
-   "publicViews": "8521",
+   "publicViews": "8522",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2747,7 +1788,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 662,
-   "publicViews": "91",
+   "publicViews": "92",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3317,7 +2358,7 @@
    "comments": 2,
    "subscribersGained": 2,
    "durationSec": 38,
-   "publicViews": "1061",
+   "publicViews": "1062",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -4054,96 +3095,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.494
-  },
-  {
-   "id": "PHJPcSxPLA8",
-   "title": "Only Geniuses Get 6/6 🧠 Space Quiz #shorts",
-   "published": "2026-11-08T15:00:23Z",
-   "views": 258,
-   "engagedViews": 144,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 58.37,
-   "likes": 15,
-   "comments": 0,
-   "subscribersGained": 0,
-   "durationSec": 50,
-   "publicViews": "258",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.558
-  },
-  {
-   "id": "5v0J_iB6jjs",
-   "title": "Solar System Quiz: 30 Questions From Easy to Legend 🪐",
-   "published": "2026-11-08T13:00:20Z",
-   "views": 4,
-   "engagedViews": 4,
-   "averageViewDuration": 119,
-   "averageViewPercentage": 29.82,
-   "likes": 0,
-   "comments": 0,
-   "subscribersGained": 0,
-   "durationSec": 402,
-   "publicViews": "4",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 1.0
-  },
-  {
-   "id": "q1v-bakXibw",
-   "title": "Which Country Has More People? 4 Rounds 90% Fail 👥 #shorts",
-   "published": "2026-11-07T20:00:06Z",
-   "views": 1093,
-   "engagedViews": 610,
-   "averageViewDuration": 34,
-   "averageViewPercentage": 82.69,
-   "likes": 25,
-   "comments": 1,
-   "subscribersGained": 2,
-   "durationSec": 42,
-   "publicViews": "1093",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.558
   }
  ]
 }
