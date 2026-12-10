@@ -1,9 +1,9 @@
 {
  "id": "mythdugup",
  "name": "Myth Dug Up",
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "subs": 2,
- "views": 2563,
+ "views": 2572,
  "videos": [
   {
    "id": "lAIMb7jdHXk",
@@ -28,7 +28,7 @@
    "title": "DoorDash Hacked With AI Tools: The 274 Million Email Leak and What the Attackers Really Got",
    "published": "2026-12-09T16:00:00Z",
    "seconds": 595,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -46,7 +46,7 @@
    "title": "This Lock Sank in 1583. Scientists Just Cracked Its Code #shorts",
    "published": "2026-12-08T18:30:12Z",
    "seconds": 37,
-   "views": 44,
+   "views": 43,
    "likes": 0,
    "comments": 0
   },
@@ -73,9 +73,15 @@
    "title": "They Had the Wrong Room. The Pharaoh's Chamber Was Next Door #shorts",
    "published": "2026-12-07T18:30:09Z",
    "seconds": 39,
-   "views": 7,
+   "views": 9,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "a_views": 9,
+   "engaged": 4,
+   "avgPct": 83.5,
+   "avgSec": 32,
+   "subs": 0,
+   "stayed": 44.4
   },
   {
    "id": "KXiREyXXAy4",
@@ -84,7 +90,13 @@
    "seconds": 37,
    "views": 13,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "a_views": 9,
+   "engaged": 2,
+   "avgPct": 64.7,
+   "avgSec": 23,
+   "subs": 0,
+   "stayed": 22.2
   },
   {
    "id": "x2vkk4CuhS0",
@@ -109,12 +121,12 @@
    "views": 103,
    "likes": 0,
    "comments": 0,
-   "a_views": 98,
-   "engaged": 26,
-   "avgPct": 49.5,
-   "avgSec": 18,
+   "a_views": 102,
+   "engaged": 29,
+   "avgPct": 51.4,
+   "avgSec": 19,
    "subs": 0,
-   "stayed": 26.5
+   "stayed": 28.4
   },
   {
    "id": "VauW3E8A14g",
@@ -124,12 +136,12 @@
    "views": 35,
    "likes": 0,
    "comments": 0,
-   "a_views": 34,
+   "a_views": 35,
    "engaged": 11,
    "avgPct": 60.1,
    "avgSec": 22,
    "subs": 0,
-   "stayed": 32.4
+   "stayed": 31.4
   },
   {
    "id": "VJqunZQRIng",
@@ -139,12 +151,12 @@
    "views": 201,
    "likes": 1,
    "comments": 0,
-   "a_views": 203,
+   "a_views": 201,
    "engaged": 71,
    "avgPct": 57.8,
    "avgSec": 20,
    "subs": 1,
-   "stayed": 35.0
+   "stayed": 35.3
   },
   {
    "id": "CgluUomuRBY",
@@ -168,7 +180,13 @@
    "seconds": 603,
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "a_views": 1,
+   "engaged": 0,
+   "avgPct": 0,
+   "avgSec": 0,
+   "subs": 0,
+   "stayed": 0.0
   },
   {
    "id": "s6yak4Kdnks",
@@ -193,12 +211,12 @@
    "views": 68,
    "likes": 0,
    "comments": 0,
-   "a_views": 67,
+   "a_views": 68,
    "engaged": 18,
    "avgPct": 66.1,
    "avgSec": 22,
    "subs": 0,
-   "stayed": 26.9
+   "stayed": 26.5
   },
   {
    "id": "oh-MJV8gSlc",
@@ -313,12 +331,12 @@
    "views": 31,
    "likes": 0,
    "comments": 0,
-   "a_views": 29,
-   "engaged": 6,
-   "avgPct": 66.4,
-   "avgSec": 25,
+   "a_views": 31,
+   "engaged": 7,
+   "avgPct": 71.4,
+   "avgSec": 27,
    "subs": 0,
-   "stayed": 20.7
+   "stayed": 22.6
   },
   {
    "id": "0wsM7ClRVD8",
@@ -388,12 +406,12 @@
    "views": 47,
    "likes": 1,
    "comments": 0,
-   "a_views": 46,
+   "a_views": 47,
    "engaged": 15,
    "avgPct": 65.6,
    "avgSec": 24,
    "subs": 0,
-   "stayed": 32.6
+   "stayed": 31.9
   },
   {
    "id": "mdewNjfk0Es",
