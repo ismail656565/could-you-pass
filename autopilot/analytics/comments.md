@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-09 23:23
+# Zuschauer-Kommentare – Stand 2026-12-10 00:00
 
-Letzte 21 Tage, ohne unsere eigenen. 164 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Zd0TLx5-ehA | 5/5 |
 | Zd0TLx5-ehA | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz #9: Which One Is Jordan? The Last One Is Brutal 🌍  | 4/4 |
 | Missing Symbol Flag Quiz #5: Spot the Real Lesotho 🔍 #shorts | 4/4 |
 | Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
-| Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #s | 2/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,8 +57,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (79)
+## SCORE (80)
 
+- 2026-12-09 · Zd0TLx5-ehA · @RozkieUmac **[OFFEN]** · id `UgwedAbv6MvywUXFYVV4AaABAg`  
+  „5/5“
 - 2026-12-09 · Zd0TLx5-ehA · @冯莉敏 **[OFFEN]** · id `UgwEZgeHLEbUzz0pytN4AaABAg`  
   „5/5“
 - 2026-12-08 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @Goose4758Leo · id `Ugyw25L82fwXvW3RE_x4AaABAg`  
@@ -177,8 +179,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-27 · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #short · @letter-E123 · id `UgyiIMhMYJzdST8fDfh4AaABAg`  
   „4/4“
-- 2026-11-27 · Flag Quiz #5: Which One Is Liberia? The Last One I · @seynaboudiokhane3442 · id `UgxrBgA-pN-ojjkhFyF4AaABAg`  
-  „3/4“
 
 ## SONSTIGES (80)
 
