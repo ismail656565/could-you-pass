@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-10 02:56
+# Zuschauer-Kommentare – Stand 2026-12-10 04:07
 
-Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 166 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Zd0TLx5-ehA | 5/5 |
 | Zd0TLx5-ehA | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 3/4 |
 | Flag Quiz #9: Which One Is Jordan? The Last One Is Brutal 🌍  | 4/4 |
 | Missing Symbol Flag Quiz #5: Spot the Real Lesotho 🔍 #shorts | 4/4 |
-| Real or Fake Flag? #5 Can You Spot the Real South Korea? 🧐 # | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,8 +57,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (80)
+## SCORE (81)
 
+- 2026-12-10 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @เอเลี่ยนธาตุไฟ **[OFFEN]** · id `UgzjkvnXf4h9lOkbLN54AaABAg`  
+  „4/4“
 - 2026-12-09 · Zd0TLx5-ehA · @RozkieUmac **[OFFEN]** · id `UgwedAbv6MvywUXFYVV4AaABAg`  
   „5/5“
 - 2026-12-09 · Zd0TLx5-ehA · @冯莉敏 **[OFFEN]** · id `UgwEZgeHLEbUzz0pytN4AaABAg`  
@@ -176,8 +178,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @xiavue2786 · id `UgzGy4s0nM2bnJ5SYpt4AaABAg`  
   „4/4 flags“
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @miguelitoambray1683 · id `UgzmSkUzVbot34PLLv14AaABAg.Adiiu2aXLapAdjUC2e9ka0`  
-  „4/4“
-- 2026-11-27 · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #short · @letter-E123 · id `UgyiIMhMYJzdST8fDfh4AaABAg`  
   „4/4“
 
 ## SONSTIGES (80)
