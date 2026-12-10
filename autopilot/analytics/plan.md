@@ -1,71 +1,78 @@
-# Plan – 2026-12-09 (Mi)
+# Plan – 2026-12-10 (Do)
 
-Report 07.12. 20:49 → 08.12. 22:15: **347 Abos** (+4 in ≈ 25 h) bei **≈ 11.400 neuen Views** = **≈ 0,35 Abos/1.000** (Vortag ≈ 2,5). Über 2 Tage gemittelt (06.12. 19:06 → 08.12. 22:15): +43 Abos auf ≈ 26.000 Views = **≈ 1,65/1.000**. Der E47-Effekt („Follow for number N+1!“) ist also noch nicht stabil – Verdict bleibt 11.12., Ziel ≥ 2,0 bis 15.12. aktuell **verfehlt**.
-Kommentare: 11 offen → **1 Antwort** (@fernandoornelas „Mexico.“ → wird RoF #17), 10 bewusst übersprungen (Spam/leer/politisch/eigener Kanal).
-**Änderungen heute:** (1) Zuschauerwunsch **Mexiko** → Real or Fake #17 (18.12. 21:00, „You Asked for It“). (2) **Upside Down** (beste 72-h-Median 5.250, 2,36 Abos/1k) bekommt den 12:00-Slot am 18.12. (3) Technik: analytics_v2.json wurde seit 07.12. nie neu gebaut → jetzt in jedem Analytics-/Kommentar-Lauf. (4) Long bleibt pausiert (V3-Long #1: 69 Views n. 2 T).
+Report 08.12. 22:15 → 10.12. 01:20 (≈ 27 h): **353 Abos** (+6) bei nur **≈ 5.300 neuen Views** = **≈ 1,1 Abos/1.000** (Vortag 0,35). Die Umwandlung erholt sich leicht, aber die **Reichweite ist eingebrochen**: alle 6 Shorts vom 8.+9.12. hängen bei **1.000–1.190 Views** (vorher am Tag 2 meist 2.000–8.000), Kanal ≈ 4.700 Views/Tag statt 11.000–16.000.
+Kommentare: 13 offen → **3 Antworten**, 10 bewusst übersprungen.
+**Hauptänderung heute: Längen-Diät.** Seit 5.12. sind die Shorts von 28–30 s auf 35–49 s gewachsen (längere Erklärsätze, Follow-Satz, Flag Ladder 46 s, Flashlight 49 s). Unsere Daten: Shorts ≤ 30 s holen bis 14.227 (Median der ≤ 30-s-Gruppe ≈ 2.900, 7 Videos > 6.500), Shorts ≥ 35 s **nie über 4.502**. Ab sofort **jedes Short ≤ 30 s** – auch die schon angelegten Queue-Items 11.–19.12. werden gekürzt (rendern erst nachts, also noch änderbar).
 
 ## TECHNIK-PROBLEM
-- **Behoben (Workflow):** `autopilot/growth/analytics_v2.py` (Abos/1k + 72-h-Median je Format) lief nur per Hand → Datei stand auf 07.12. 20:53. Jetzt im Schritt „Scoreboard für den Research-Agenten“ (continue-on-error). Heute einmal manuell neu gebaut.
-- **vidIQ-Guthaben leer** („Not enough credits“) → heute keine vidIQ-Recherche; Konkurrenz aus competitors.md (08.12.). Besitzer informieren, falls es dauerhaft bleibt.
-- Log 08./09.12. sonst sauber: Kommentare gepostet (bw-flag-1, missing-symbol-9, real-fake-flag-12), Retitle V3-Long lief (06:15 „Titel geändert“ + Vorschaubild D). Keine Upload-Fehler.
+- Keine Fehlläufe im Log (Uploads 10.12. FD #17 / WC #3 / RoF #13 ok, QA grün, Kommentare laufen). CTR-Abruf weiter HttpError 400 (bekannt, kein Fix nötig – Studio-Werte).
+- **Hinweis:** Am 9.12. ≈ 21:18/21:30 Berlin erschienen zwei Videos, die **nicht aus unserer Queue** stammen: Short „Can You Guess All 5 Flags Without Their Symbols?“ (Zd0TLx5-ehA, 614 Views) und Long „Guess the Flag by Visual Illusion | 53 Flags“ (TB08SPmIJ0c, 14 Views). Vermutlich Hand-Upload des Besitzers → nicht anfassen, in der Diagnose wie normale Videos mitzählen; 7-Tage-Länderregel gilt für ihre Flaggen nicht (Inhalt unbekannt).
+- report.json liefert für Videos < 2 T keine Analytics (views/stayed/subs = None) → Diagnose nur für Videos ≥ 3 T (normal).
+- vidIQ: Guthaben leer (seit 9.12.) → keine vidIQ-Abfrage heute.
 
 ## Zuschauer
-- 1 beantwortet: @fernandoornelas5055 („Mexico.“ unter RoF #12) → Antwort kündigt RoF #17 Mexiko an.
-- Übersprungen (wie Vortage): @WildlyTrue65 ×2 (eigener Studio-Kanal), „Kosovo=Serbia“ (politisch), leer, „/“, „cat“, „uhijh“, Kauderwelsch ×3.
-- Fehler-Hinweise: keine neuen (Map #8 vom 25.11. längst beantwortet, Video-Format TrueSize eingestellt).
-- Wünsche im Plan: **Mexiko (RoF #17, 18.12.)**; Vatikan läuft 16.12. (RoF #16).
+- Beantwortet (3): @เอเลี่ยนธาตุไฟ 4/4 UD #5 (→ UD #9 angekündigt), @RozkieUmac 5/5 und @冯莉敏 5/5 unter Zd0TLx5-ehA (Rückfrage, welche Flagge fast getäuscht hat / härtere Version).
+- Übersprungen (wie Vortage): @WildlyTrue65 ×2 (eigener Studio-Kanal), „Kosovo=Serbia“ (politisch), leer ×1, „/“, „cat“, Kauderwelsch/Spam ×2 (@ionlyhaveswag, @GabrielAtkinskij).
+- Fehler-Hinweise: keine neuen (Map #8 vom 25.11. längst erledigt, Format eingestellt).
+- Wünsche: keine neuen konkreten (@QXreblla „I got 4 but I wanted 5“ = Score, kein Wunsch). Offene Wünsche im Plan: Mexiko (RoF #17, 19.12.), Vatikan (RoF #16, 16.12.).
 
 ## Diagnose (Videos ≥ 3 T; Shorts-Median 12:00 ≈ 6.400, 16/21 Uhr ≈ 2.300)
-| Video | Views | Ursache | Fix |
-|---|---|---|---|
-| FD #14 Tuvalu (6.12. 12:00) | 1.934 | 12:00-Slot, aber Titel-Land ohne Wiedererkennung (Tuvalu) → schwacher Swipe-Stopp; FD #13 Finland 7.649 / FD #15 Luxembourg 3.733 | 12:00-Titel immer mit bekanntem Land (Top-60), Exoten nur als Runde |
-| RoF #11 Morocco (6.12. 21:00) | 1.902 | 21:00-Slot + Fake (Stern-Variante) zu subtil | Fake muss in 1 s sichtbar sein |
-| RoF #9 New Zealand (3.12.) | 1.487 | NZ/AUS = Standardwissen | Regel aus 08.12. bleibt |
-| V3-Long Missing Symbol 50 (7.12.) | 69 | Suche greift nicht; Retitle erst 08.12. 06:15 | 14-T-Verdict abwarten; kein neuer Long ohne Besitzer-Freigabe |
-| Jung, beobachten: MS #9 Kenya (8.12. 12:00) 1.004 n. 11 h, B&W #1 986, RoF #12 296 n. 2 h | – | MS #9 im 12:00-Slot deutlich unter Kurs → Kenia = schwaches Titel-Land? Verdict 11.12. | – |
-- **Abos/1.000 je Format (analytics_v2 neu, 09.12.):** UD 2,36 · MS 2,30 · RoF 2,05 · WC 1,95 · FD 1,76 · Flashlight 2,46 (n=1) · TrueSize 0,36 (8 Videos → bleibt eingestellt) · „other“ (alte Quiz) 0,37 → bleibt eingestellt.
-- 72-h-Median: **UD 5.250** · MS 5.098 · FD 2.761 · RoF 2.416 → UD + MS sind die Zugpferde; beide bekommen 12:00.
+| Video | Views | Länge | Ursache | Fix |
+|---|---|---|---|---|
+| RoF #11 Morocco (6.12. 21:00) | 1.930 | 35 s | 21:00 + subtiler Fake + 35 s | ≤ 30 s; Fake in < 1 s sichtbar |
+| FD #14 Tuvalu (6.12. 12:00) | 1.977 | 29 s | unbekanntes Titel-Land im 12:00-Slot (stayed 78 %, aber 1 Abo) | 12:00 nur bekannte Länder (Regel steht) |
+| MS #8 Croatia (5.12. 16:00) | 2.306 | 38 s | 38 s, Ø angesehen 69 % → Mittelteil zu lang | ≤ 30 s |
+| FD #15 Luxembourg (7.12. 12:00) | 4.502 | 36 s | für 12:00 schwach (FD-Schnitt 12:00 ≈ 6.500 bei 28–29 s); Ø angesehen 74 % vs. 86 % bei FD #13 | ≤ 30 s |
+| **Jung (1–2 T), Alarm:** MS #9 Kenya 1.187 · B&W #1 1.016 · RoF #12 1.010 · FD #16 Tanzania 1.006 · Flag Ladder #1 1.157 (46 s) · MS #10 Lebanon 1.043 | ≈ 1.000 | 30–46 s | Alle im ersten Test-Pool stecken geblieben. Gemeinsam: Länge 36–46 s, Titel-Länder Kenya/Tanzania/Lebanon im 12:00-Slot schwach, 6. Flaggen-Look in Folge (Formatmüdigkeit möglich) | **Längen-Diät sofort** (unten), Titel-Länder Top-60, E49 Shape als neuer Look vorziehen, sobald Detective-Verdict steht |
+- **Abos/1.000 je Format** (analytics_v2, 10.12.): WC 2,44 · UD 2,41 · MS 2,27 · RoF 2,06 · FD 1,76 · Flashlight 2,44 (n=1) · TrueSize 0,36 / alte Quiz 0,36 (bleiben eingestellt). Kein aktives Format < 0,5.
+- **72-h-Median:** MS 3.545 · UD 3.286 · FD 2.761 · RoF 2.416 (gegenüber gestern gefallen: UD 5.250 → 3.286, MS 5.098 → 3.545 – der Einbruch ist kanalweit, nicht formatbezogen → Länge/Look sind die gemeinsamen Hebel).
+- Kanal-KPI: Ziel ≥ 2,0 Abos/1k bis 15.12. – aktuell ≈ 1,1 (27 h), verfehlt; Zwischenziel 1,5 (E47) heute nicht erreicht. E47-Verdict morgen (11.12.).
 
-## Konkurrenz-Gewinner heute (competitors.md 08.12.; vidIQ ohne Guthaben)
+## Konkurrenz-Gewinner heute (competitors.md 10.12.; vidIQ ohne Guthaben)
 | # | Video (Kanal) | Views / × | Länge | Muster | → unser Slot |
 |---|---|---|---|---|---|
-| 1 | „guess the correct missing latter“ (Math Quiz, 8k) | 409k / 91× | 0:55 | ein fehlendes Element finden | MS #14 Ecuador (17.12. 21:00) |
-| 2 | „Language reading challenge“ (Chauncey Asks, 23k) | 2,95 Mio / 23× | 3:00 | Schrift erkennen | kein Short (GtL #1 floppte) |
-| 3 | „Can You Name The TV Show By a Car? / Guess All 35“ (Quibby) | 92k / 271× | 8:00 | Ausschnitt statt Ganzes | Zoom-Bonus im V3-Long #2 |
-| 4 | „First To Connect The Words Wins 🚨“ (Studio Seven) | 101k / 24× | 1:57 | Duell-Rahmen „first to …“ | Flag Duel bleibt; Hook-Test später |
-| 5 | „Smarty pants #quiz“ (Your.bummy.quizzes) | 1,4 Mio / 34× | 1:05 | Schulquiz, Mitraten-Spannung | bestätigt: Mitraten + Score im Kommentar |
+| 1 | „guess the correct missing latter“ (Math Quiz, 8k) | 420k / 93× | 0:55 | ein fehlendes Element finden, sehr einfache Optik | MS #15 India (19.12. 12:00) |
+| 2 | „Can You Name The TV Show By a Car? / Guess All 35“ (Quibby, 306 Abos!) | 93k / 275× | 8:00 | Ausschnitt statt Ganzes, Mini-Kanal = Thema schlägt Kanalgröße | Zoomed-In-Flaggen (Backlog #3) |
+| 3 | „Language reading challenge“ (Chauncey Asks) | 3,0 Mio / 23× | 3:00 | Schrift erkennen | kein Short (GtL #1 floppte) |
+| 4 | „Smarty pants #quiz“ (Your.bummy.quizzes) | 1,5 Mio / 36× | 1:05 | Mitraten-Spannung, eine Frage | bestätigt Score-Kommentar |
+| 5 | „First To Connect The Words Wins 🚨“ (Studio Seven) | 101k / 24× | 1:57 | Duell-Rahmen „first to …“ | Pin „first to 5/5 wins“ bleibt; FD #24 Hook-Text „FIRST TO 5/5 WINS“ |
 
-## 3-Tage-Plan (Queue steht bis 16.12.; heute anlegen: 17.12. + 18.12.)
-Feste Regeln aller Flaggen-Shorts unverändert (flagduel-Renderer, Musik/Sounds wie bisher, think 2.6/2.3/2.0/1.9/1.8, ≤ 32 s / ≤ 80 Wörter, Ende „Got all five? Follow for number N+1! Go again!“ nur wenn N+1 geplant, Pin „Comment your score /5 AND your country 👇“, Lösungsseiten nie streng abwechselnd, Fake ≠ echte Flagge per Kontaktbogen, Länder ≥ 7 T nicht wiederholt, kein Land 2× am selben Tag). **Jedes vorgeschlagene Land gegen die 7-Tage-Regel prüfen; bei Konflikt das angegebene Ersatzland.**
+## 3-Tage-Plan (Queue steht bis 19.12. 21:00; heute anlegen: 19.12. 12:00 + 16:00 und 20.12. komplett)
+Feste Regeln aller Flaggen-Shorts: flagduel-Renderer, Musik/Sounds wie bisher, Ende „Follow for number N+1! Go again!“ nur wenn N+1 geplant, Pin „Comment your score /5 AND your country 👇“, Lösungsseiten nie streng abwechselnd, Fake ≠ echte Flagge per Kontaktbogen, Länder ≥ 7 T nicht wiederholt, kein Land 2× am selben Tag. **NEU: Gesamtlänge ≤ 30 s** (Timing unten). Long bleibt pausiert (Besitzer-Freigabe nötig).
 
 | Datum / Slot | Format | Runden / Inhalt | Titel | Hook | Warum | Erfolg |
 |---|---|---|---|---|---|---|
-| **17.12. (Do) 12:00** | Flag Duel #22 (FD #21 verspricht #22) | 5 Paare Easy→Legend, LEGEND **New Zealand/Australia** (Ersatz: Venezuela/Ecuador → dann MS #14 Titel-Land Bolivia) | Flag Quiz #22: Which One Is New Zealand? Can You Get 5/5? 🌍 #shorts | „Which one is <EASY-Land>? Left, or right?“ | Exploit FD + bekanntes Titel-Land (Diagnose Tuvalu) | ≥ 2.800 n. 3 T |
-| 17.12. 14:00 | – (Long pausiert, V3-Long #2 nur Backlog/Freigabe) | – | – | – | Longs 69–197 Views | – |
-| 17.12. 16:00 | Flag Detective #2 (Besitzer-Regel jeden 2. Tag) | 4 Fälle + Mystery, Länder ≠ #1 | Flag Detective #2: Can You Spot Every Fake? 🔎 #shorts | wie #1 | E48 Test | ≥ 2.300 n. 72 h UND stayed ≥ 60 % |
-| 17.12. 21:00 | Missing Symbol #14 (MS #13 verspricht #14) | Titel-Land **Ecuador** (Wappen fehlt → sieht aus wie Kolumbien = Falle) + 4 neue Detail-Fakes | Missing Symbol Flag Quiz #14: Spot the Real Ecuador 🔍 #shorts | „Something is missing. Which is the real Ecuador?“ | MS 2,30/1k + Konkurrenz #1 | ≥ 2.300 n. 3 T |
-| **18.12. (Fr) 12:00** | Upside Down #9 | Titel-Land **Turkey** (Halbmond/Stern gespiegelt, klar sichtbar) + 4 Flips mit sichtbarem Fehler (nicht aus UD #1–#8) | Upside Down Flag Quiz #9: Spot the Real Turkey 🙃 #shorts | „One flag is upside down. Which is the real Turkey?“ | UD bester 72-h-Median 5.250, 2,36/1k | ≥ 3.500 n. 3 T |
-| 18.12. 16:00 | Wrong Color #7 | Titel-Land **Italy** (Grün → Blau) + 4 neue (Ersatz: Ukraine) | Flag Quiz: Which Color Is Wrong? #7 Spot the Real Italy 🎨 #shorts | „One color is wrong. Which is the real Italy?“ | WC 1,95/1k, WC #1 8.244 / #2 4.106 | ≥ 2.300 n. 3 T |
-| 18.12. 21:00 | Real or Fake #17 – **You Asked for It** | Titel-Land **Mexico** (Fake: Adler gespiegelt/Schlange fehlt – deutlich sichtbar) + 4 Amerika-Fakes | Real or Fake Flag? #17 Spot the Real Mexico – You Asked for It 🧐 #shorts | „You asked for Mexico. Which one is real?“ | Zuschauerwunsch @fernandoornelas | ≥ 2.300 n. 3 T |
-| 19.12. (Sa) 12:00 | Missing Symbol #15 | Titel-Land Portugal? → MS #1 war Portugal (28.11., ok ≥ 7 T) – Ersatz Spain (Wappen) | Missing Symbol Flag Quiz #15: Spot the Real Spain 🔍 #shorts | wie MS | MS 72-h-Median 5.098 → 12:00 | ≥ 4.000 |
-| 19.12. 16:00 | Flag Detective #3 (letzte Testfolge) | – | – | – | E48-Verdict danach | wie #1 |
-| 19.12. 21:00 | Flag Duel #23 oder Flashlight #3 (wenn Flashlight #2 v. 13.12. ≥ 2.000 n. 3 T) | – | – | – | Exploit | ≥ 2.300 |
+| **19.12. (Sa) 12:00** | Missing Symbol #15 (MS #14 verspricht #15) | Titel-Land **India** (Ashoka-Rad fehlt; prüfen: ohne Rad ≠ echte Flagge) + 4 neue Detail-Fakes; Ersatz **Sri Lanka** (Löwe fehlt) | Missing Symbol Flag Quiz #15: Spot the Real India 🔍 #shorts | „Something is missing. Which is the real India?“ | MS 72-h-Median 3.545 (höchster) + Konkurrenz #1; Indien = Top-3-Zuschauerland | ≥ 3.500 n. 3 T, ≤ 30 s |
+| 19.12. 16:00 | Flag Detective #3 (E48 letzte Folge) | 4 Fälle + Mystery, Länder ≠ #1/#2 | Flag Detective #3: Can You Spot Every Fake? 🔎 #shorts | wie #1 | E48-Verdict danach | ≥ 2.300 n. 72 h UND stayed ≥ 60 % |
+| 19.12. 21:00 | RoF #17 Mexico – You Asked for It (liegt in Queue) | – | (steht) | – | Zuschauerwunsch | ≥ 2.300 |
+| **20.12. (So) 12:00** | Upside Down #10 | Titel-Land **Australia** (Flagge kopfüber: Sterne oben, Union Jack unten rechts – klar sichtbar; AU zuletzt 13.12. = 7 T ✓) + 4 Flips mit sichtbarem Fehler (nicht aus UD #1–#9) | Upside Down Flag Quiz #10: Spot the Real Australia 🙃 #shorts | „One flag is upside down. Which is the real Australia?“ | UD 2,41 Abos/1k, UD #4 10.367 = Kanalrekord der Woche | ≥ 3.500 n. 3 T |
+| 20.12. 16:00 | Wrong Color #8 | Titel-Land **Vietnam** (Rot → Blau; prüfen ≠ echte Flagge) + 4 neue; Ersatz **Indonesia**-frei wählen nach 7-T-Regel | Flag Quiz: Which Color Is Wrong? #8 Spot the Real Vietnam 🎨 #shorts | „One color is wrong. Which is the real Vietnam?“ | WC bestes Abos/1k (2,44) | ≥ 2.300 n. 3 T |
+| 20.12. 21:00 | Flag Duel #24 | 5 Paare Easy→Legend, Titel **Romania** (LEGEND Romania/Chad; RO zuletzt 12.12. ✓), Kicker „FIRST TO 5/5 WINS“ | Flag Quiz #24: Which One Is Romania? Can You Get 5/5? 🌍 #shorts | „Which one is <EASY-Land>? Left, or right?“ | Exploit FD + bekanntes Land + Konkurrenz #5 (Duell-Rahmen) | ≥ 2.300 n. 3 T |
+
+**E51 Längen-Diät (Exploit-Rückkehr, eine Variable: Länge):** alle Shorts ab 11.12. ≤ 30 s. Erfolg: Median der 6 Shorts 11.+12.12. ≥ 2.300 n. 3 T (vs. ≈ 1.000 bei 8.+9.12.) UND Ø angesehen ≥ 85 %. Verdict 15.12.
 
 ## Ideen-Backlog (gerankt)
-1. **Guess the Country by Its Shape** (E49, Hecate 1,1 Mio/23×) – nach Detective-Verdict (≈ 20.12.), Globe3D/Umrisse vorhanden.
-2. **UD 2×/Woche im 12:00-Slot** (72-h-Median 5.250).
-3. **V3-Long #2 Guess the Flag 50** – nur mit Besitzer-Freigabe.
-4. **Mexico/Latin America Edition** (Zuschauerwunsch, Folge-Idee aus RoF #17).
-5. **Flashlight #3** – wenn #2 ≥ 2.000.
-6. **Zoomed-In Flag Quiz** (Quibby 271×).
-7. **Odd One Out** 2×2.
-8. **Which Flag Has the MOST Stars?**
-9. **Winter-Edition** ab 20.12. (Nordländer) – ohne Weihnachts-Kitsch.
-10. Event-Länder Katar/Niger erst ab 21.12. (7-Tage-Regel).
+1. **Guess the Country by Its Shape** (E49; Hecate 1,1 Mio/23×) – neuer Look gegen Formatmüdigkeit, direkt nach Detective-Verdict (≈ 20.12.), ≤ 25 s.
+2. **UD + MS abwechselnd im 12:00-Slot** (höchste 72-h-Mediane).
+3. **Zoomed-In Flag Quiz** (Quibby 275×: Ausschnitt statt Ganzes) – Growth-V1 „Flag Zoom“ ist produktionsfähig.
+4. **V3-Long #2 Guess the Flag 50** – nur mit Besitzer-Freigabe.
+5. **Odd One Out** (3–4 Flaggen, eine passt nicht) – kurz, ≤ 25 s.
+6. **Flashlight #3** – nur wenn #2 (13.12.) ≥ 2.000 n. 3 T und auf ≤ 30 s gekürzt.
+7. **Mexico/Latin America Edition** (Folge aus Zuschauerwunsch).
+8. **Which Flag Has the MOST Stars?** (1-Frage-Ego-Hook, ≤ 20 s).
+9. **Winter-Edition** ab 21.12. (Nordländer) – ohne Weihnachts-Kitsch.
+10. Event-Länder Katar/Niger ab 21.12. (7-Tage-Regel; Nationaltage 18.12.).
 
 ## Für den Produktions-Agenten (heute)
-- Anlegen: **17.12.: 12:00 FD #22, 16:00 Flag Detective #2, 21:00 MS #14** · **18.12.: 12:00 UD #9, 16:00 WC #7, 21:00 RoF #17 Mexico („You Asked for It“ in Titel + Pin)**. Kein Long.
-- 12:00-Titel nur mit bekanntem Land (Top-60-Bekanntheit), Exoten nur als Runden.
-- Mexiko-Fake: Unterschied muss in < 1 s sichtbar sein (Adler-Richtung oder fehlende Schlange, nicht Farbnuance); Erklärsatz sagt genau, was am Fake anders ist.
-- Ecuador vs. Kolumbien: Erklärsatz „Without its coat of arms, Ecuador looks just like Colombia!“ – fakt-prüfen (Kolumbien-Gelb = obere Hälfte, gleiches bei Ecuador; Seitenverhältnis unterscheidet sich).
-- E47-Satz nur, wenn N+1 tatsächlich geplant: MS #15 (19.12.) ✓, FD #23 nur wenn 19.12. 21:00 FD wird, UD #10 / WC #8 / RoF #18 nur „soon“, wenn im Backlog.
+1. **Längen-Diät auf ALLE Short-Queue-Items 11.–19.12. anwenden und auf die neuen:** Ziel 27–30 s, hart ≤ 30 s.
+   - flagduel: `timing.think` 2.0 (EASY/MEDIUM 2.0, HARD 1.9, LEGEND 2.2 – Rundenwerte `think` entsprechend), `outro` 0.5.
+   - Antwortzeilen `lines.a` ≤ 6 Wörter: nur Seite + EIN Unterschied („Left! White on top.“), zweiten Erklärsatz streichen.
+   - Fragezeilen ab Runde 2 nur „Who is X?“.
+   - Follow-Satz bleibt, aber nur „Follow for number N+1!“ (kein zusätzlicher Satz).
+   - Gameshow/Detective, Flashlight, Ladder: gleiche Logik; wenn > 30 s, eine Runde streichen statt Denkzeit < 1.8.
+   - Nach dem Kürzen lokal Dauer prüfen (Render-Log „Dauer“). Shorts > 30 s nicht hochladen lassen → kürzen.
+2. Anlegen: **19.12.: 12:00 MS #15 India, 16:00 Flag Detective #3** · **20.12.: 12:00 UD #10 Australia, 16:00 WC #8 Vietnam, 21:00 FD #24 Romania**. Kein Long.
+3. Titel-Länder 12:00 nur bekannte Länder (Top-60); jedes Land gegen 7-Tage-Regel prüfen, Ersatz siehe Tabelle.
+4. India ohne Rad und Vietnam in Blau gegen echte Flaggen prüfen (Kontaktbogen) – bei Treffer Ersatzland.
+5. E47-Satz nur, wenn N+1 tatsächlich geplant: MS #15 → #16 offen („soon“ nur wenn 21./22.12. eingeplant), UD #10 / WC #8 / FD #24 → „Follow for more!“ ohne Nummer, falls Folge nicht geplant.
+6. Keine Hand-Uploads des Besitzers (Zd0TLx5-ehA, TB08SPmIJ0c) anfassen.
