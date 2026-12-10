@@ -27,7 +27,7 @@ Competitors (10.12. scan, thumbnails only): GoodBoyDaily (mostly wholesome-news 
 014–016 uploaded (016 see-first #1 public 10.12.), 017-stare-colour-swap uploaded (scheduled), 018-stare-heart written. Next writer number = 019.
 
 ## Next 3 episodes
-1. 019-stare-sun – STARE #8 (new subject): "Stare at This Sun for 20 Seconds. Then Look at the White ☀️ #shorts". Own flat yellow sun disc with rays, huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → blue/violet afterimage disc; last line "Blink. Now look again." Fact (negative afterimage) only in the description, 1 source. Never a photo of the real sun; add "do not look at the real sun" to the description.
+1. 019-stare-sun (written: 019-stare-sun) – STARE #8 (new subject): "Stare at This Sun for 20 Seconds. Then Look at the White ☀️ #shorts". Own flat yellow sun disc with rays, huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → blue/violet afterimage disc; last line "Blink. Now look again." Fact (negative afterimage) only in the description, 1 source. Never a photo of the real sun; add "do not look at the real sun" to the description.
 2. 020-see-first-2 – only if 016 ≥ 200 after 48 h, else STARE #9 (021 topic below). Own-drawn ambiguous figure (not Rubin vase again), top card "WHAT DID YOU SEE FIRST? 👇", bottom "COMMENT A OR B", 8–14 s silent loop. Fact (Jastrow 1899 duck–rabbit) only in the description.
 3. 021-stare-moon – STARE #9: "Stare at the Blue Moon for 20 Seconds. Then Look at the White 🌙 #shorts" – saturated blue crescent on black → yellow/orange afterimage on white. Same stare rules.
 
