@@ -1,0 +1,615 @@
+{
+ "id": "5-animals-never-touch",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "5 Cute Animals You Should Never Touch 😱 #shorts",
+  "description": "Five animals that look harmless but are not:\n5. The slow loris is the only known venomous primate – it mixes oil from a gland on its upper arm with saliva for a toxic bite.\n4. Male platypuses have venomous spurs on their hind legs; a sting causes severe pain that can last for days.\n3. The golden poison frog's skin carries batrachotoxin – one frog holds enough to kill about ten adult humans.\n2. The geography cone snail fires a venomous harpoon and is responsible for most recorded human deaths from cone snails.\n1. The blue-ringed octopus carries tetrodotoxin, and there is no antivenom.\n\nNever handle wild animals. Watch, don't touch.\n\n#animals #venomous #weirdanimals #nature #wildlytrue #shorts\n\nSources:\nhttps://www.worldwildlife.org/magazine/articles/meet-the-slow-loris-a-cute-primate-with-a-toxic-bite\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6055083\nhttps://biomedicalsciences.unimelb.edu.au/departments/pharmacology/engage/avru/blog/wide-world-of-venom-the-platypus\nhttps://www.nationalgeographic.com/animals/amphibians/facts/golden-poison-frog\nhttps://www.amnh.org/explore/ology/ology-cards/352-golden-poison-frog\nhttps://pubmed.ncbi.nlm.nih.gov/27285461/\nhttps://www.nationalgeographic.com/animals/invertebrates/facts/geography-cone\nhttps://dan.org/health-medicine/health-resources/diseases-conditions/blue-ringed-octopus/\n\nPhotos via Wikimedia Commons: Hapalochlaena lunulata – Jens Petersen (CC BY 2.5); Coucang – Aprisonsan (CC BY-SA 4.0); Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale – Charles J. Sharp (CC BY-SA 4.0); Golden Poison dart frog Phyllobates terribilis – Brian Gratwicke (CC BY 2.0); Conus geographus 59839864 – Kai Squires (CC BY 4.0); Greater blue-ringed octopus (Hapalochlaena lunulata) (28636532358) – Rickard Zerpe (CC BY 2.0)",
+  "tags": [
+   "animals you should never touch",
+   "cute but deadly animals",
+   "slow loris venom",
+   "platypus venom",
+   "golden poison frog",
+   "cone snail",
+   "blue-ringed octopus",
+   "venomous animals",
+   "animal facts",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Which one surprised you most? 😱👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "NEVER TOUCH THESE.",
+  "music": "sfx/tension-loop.wav",
+  "sources": [
+   "https://www.worldwildlife.org/magazine/articles/meet-the-slow-loris-a-cute-primate-with-a-toxic-bite",
+   "https://biomedicalsciences.unimelb.edu.au/departments/pharmacology/engage/avru/blog/wide-world-of-venom-the-platypus",
+   "https://www.nationalgeographic.com/animals/amphibians/facts/golden-poison-frog",
+   "https://pubmed.ncbi.nlm.nih.gov/27285461/",
+   "https://dan.org/health-medicine/health-resources/diseases-conditions/blue-ringed-octopus/"
+  ],
+  "beats": [
+   {
+    "text": "Five cute animals you should never touch.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Hapalochlaena lunulata.JPG",
+     "label": "NEVER TOUCH",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐙",
+      "label": "Never touch"
+     },
+     "src": "wt/wt-5-animals-never-touch-0.jpg"
+    },
+    "start": 0.25,
+    "end": 2.78
+   },
+   {
+    "text": "Five: the slow loris. Its bite is venomous.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Coucang.jpg",
+     "label": "VENOM",
+     "focusY": 45,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐒",
+      "label": "#5 Slow loris"
+     },
+     "src": "wt/wt-5-animals-never-touch-1.jpg"
+    },
+    "start": 2.78,
+    "end": 6.12
+   },
+   {
+    "text": "Four: the platypus. Males hide venom spurs on their back legs.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.jpg",
+     "label": "SPURS",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦆",
+      "label": "#4 Platypus"
+     },
+     "src": "wt/wt-5-animals-never-touch-2.jpg"
+    },
+    "start": 6.12,
+    "end": 10.33
+   },
+   {
+    "text": "Three: the golden poison frog. One can carry enough toxin to kill ten adults.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Golden Poison dart frog Phyllobates terribilis.jpg",
+     "label": "POISON",
+     "focusY": 50,
+     "fallback": {
+      "type": "number",
+      "value": 10,
+      "suffix": " people",
+      "emoji": "🐸",
+      "label": "#3 Golden frog"
+     },
+     "src": "wt/wt-5-animals-never-touch-3.jpg"
+    },
+    "start": 10.33,
+    "end": 15.42
+   },
+   {
+    "text": "Two: the geography cone snail fires a venom harpoon.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Conus geographus 59839864.jpg",
+     "label": "HARPOON",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐚",
+      "label": "#2 Cone snail"
+     },
+     "src": "wt/wt-5-animals-never-touch-4.jpg"
+    },
+    "start": 15.42,
+    "end": 19.01
+   },
+   {
+    "text": "And number one: the blue-ringed octopus.",
+    "impact": true,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Greater blue-ringed octopus (Hapalochlaena lunulata) (28636532358).jpg",
+     "label": "DEADLY",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐙",
+      "label": "#1 Blue-ringed octopus"
+     },
+     "src": "wt/wt-5-animals-never-touch-5.jpg"
+    },
+    "start": 19.01,
+    "end": 21.44
+   },
+   {
+    "text": "Its venom has no antivenom. So watch, never touch.",
+    "visual": {
+     "type": "text",
+     "text": "No antivenom",
+     "emoji": "⚠️"
+    },
+    "start": 21.44,
+    "end": 25.6
+   }
+  ],
+  "audio": "audio/wt-5-animals-never-touch.mp3",
+  "captions": [
+   {
+    "word": "Five",
+    "start": 0.25,
+    "end": 0.521
+   },
+   {
+    "word": "cute",
+    "start": 0.544,
+    "end": 0.815
+   },
+   {
+    "word": "animals",
+    "start": 0.838,
+    "end": 1.244
+   },
+   {
+    "word": "you",
+    "start": 1.28,
+    "end": 1.505
+   },
+   {
+    "word": "should",
+    "start": 1.525,
+    "end": 1.886
+   },
+   {
+    "word": "never",
+    "start": 1.917,
+    "end": 2.233
+   },
+   {
+    "word": "touch.",
+    "start": 2.26,
+    "end": 2.576
+   },
+   {
+    "word": "Five:",
+    "start": 2.784,
+    "end": 3.133
+   },
+   {
+    "word": "the",
+    "start": 3.163,
+    "end": 3.454
+   },
+   {
+    "word": "slow",
+    "start": 3.48,
+    "end": 3.829
+   },
+   {
+    "word": "loris.",
+    "start": 3.86,
+    "end": 4.267
+   },
+   {
+    "word": "Its",
+    "start": 4.483,
+    "end": 4.751
+   },
+   {
+    "word": "bite",
+    "start": 4.774,
+    "end": 5.096
+   },
+   {
+    "word": "is",
+    "start": 5.124,
+    "end": 5.339
+   },
+   {
+    "word": "venomous.",
+    "start": 5.358,
+    "end": 5.894
+   },
+   {
+    "word": "Four:",
+    "start": 6.121,
+    "end": 6.462
+   },
+   {
+    "word": "the",
+    "start": 6.492,
+    "end": 6.777
+   },
+   {
+    "word": "platypus.",
+    "start": 6.801,
+    "end": 7.371
+   },
+   {
+    "word": "Males",
+    "start": 7.6,
+    "end": 7.929
+   },
+   {
+    "word": "hide",
+    "start": 7.957,
+    "end": 8.239
+   },
+   {
+    "word": "venom",
+    "start": 8.263,
+    "end": 8.591
+   },
+   {
+    "word": "spurs",
+    "start": 8.62,
+    "end": 8.948
+   },
+   {
+    "word": "on",
+    "start": 8.977,
+    "end": 9.165
+   },
+   {
+    "word": "their",
+    "start": 9.181,
+    "end": 9.509
+   },
+   {
+    "word": "back",
+    "start": 9.538,
+    "end": 9.819
+   },
+   {
+    "word": "legs.",
+    "start": 9.844,
+    "end": 10.125
+   },
+   {
+    "word": "Three:",
+    "start": 10.33,
+    "end": 10.698
+   },
+   {
+    "word": "the",
+    "start": 10.73,
+    "end": 10.994
+   },
+   {
+    "word": "golden",
+    "start": 11.016,
+    "end": 11.438
+   },
+   {
+    "word": "poison",
+    "start": 11.474,
+    "end": 11.895
+   },
+   {
+    "word": "frog.",
+    "start": 11.932,
+    "end": 12.248
+   },
+   {
+    "word": "One",
+    "start": 12.455,
+    "end": 12.688
+   },
+   {
+    "word": "can",
+    "start": 12.708,
+    "end": 12.941
+   },
+   {
+    "word": "carry",
+    "start": 12.961,
+    "end": 13.287
+   },
+   {
+    "word": "enough",
+    "start": 13.316,
+    "end": 13.688
+   },
+   {
+    "word": "toxin",
+    "start": 13.72,
+    "end": 14.046
+   },
+   {
+    "word": "to",
+    "start": 14.075,
+    "end": 14.261
+   },
+   {
+    "word": "kill",
+    "start": 14.277,
+    "end": 14.556
+   },
+   {
+    "word": "ten",
+    "start": 14.581,
+    "end": 14.814
+   },
+   {
+    "word": "adults.",
+    "start": 14.834,
+    "end": 15.206
+   },
+   {
+    "word": "Two:",
+    "start": 15.419,
+    "end": 15.68
+   },
+   {
+    "word": "the",
+    "start": 15.703,
+    "end": 15.964
+   },
+   {
+    "word": "geography",
+    "start": 15.987,
+    "end": 16.562
+   },
+   {
+    "word": "cone",
+    "start": 16.612,
+    "end": 16.925
+   },
+   {
+    "word": "snail",
+    "start": 16.953,
+    "end": 17.319
+   },
+   {
+    "word": "fires",
+    "start": 17.35,
+    "end": 17.716
+   },
+   {
+    "word": "a",
+    "start": 17.748,
+    "end": 17.905
+   },
+   {
+    "word": "venom",
+    "start": 17.918,
+    "end": 18.284
+   },
+   {
+    "word": "harpoon.",
+    "start": 18.316,
+    "end": 18.787
+   },
+   {
+    "word": "And",
+    "start": 19.008,
+    "end": 19.243
+   },
+   {
+    "word": "number",
+    "start": 19.263,
+    "end": 19.64
+   },
+   {
+    "word": "one:",
+    "start": 19.673,
+    "end": 19.908
+   },
+   {
+    "word": "the",
+    "start": 19.928,
+    "end": 20.164
+   },
+   {
+    "word": "blue-ringed",
+    "start": 20.184,
+    "end": 20.749
+   },
+   {
+    "word": "octopus.",
+    "start": 20.798,
+    "end": 21.222
+   },
+   {
+    "word": "Its",
+    "start": 21.439,
+    "end": 21.7
+   },
+   {
+    "word": "venom",
+    "start": 21.723,
+    "end": 22.09
+   },
+   {
+    "word": "has",
+    "start": 22.122,
+    "end": 22.383
+   },
+   {
+    "word": "no",
+    "start": 22.406,
+    "end": 22.616
+   },
+   {
+    "word": "antivenom.",
+    "start": 22.634,
+    "end": 23.21
+   },
+   {
+    "word": "So",
+    "start": 23.44,
+    "end": 23.658
+   },
+   {
+    "word": "watch,",
+    "start": 23.677,
+    "end": 24.058
+   },
+   {
+    "word": "never",
+    "start": 24.091,
+    "end": 24.472
+   },
+   {
+    "word": "touch.",
+    "start": 24.505,
+    "end": 24.886
+   }
+  ],
+  "durationInSeconds": 25.6,
+  "look": "motion",
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 2.68,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Hapalochlaena lunulata.JPG",
+     "label": "NEVER TOUCH",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐙",
+      "label": "Never touch"
+     },
+     "src": "wt/wt-5-animals-never-touch-0.jpg"
+    }
+   },
+   {
+    "start": 2.68,
+    "end": 6.02,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Coucang.jpg",
+     "label": "VENOM",
+     "focusY": 45,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐒",
+      "label": "#5 Slow loris"
+     },
+     "src": "wt/wt-5-animals-never-touch-1.jpg"
+    }
+   },
+   {
+    "start": 6.02,
+    "end": 10.23,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.jpg",
+     "label": "SPURS",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦆",
+      "label": "#4 Platypus"
+     },
+     "src": "wt/wt-5-animals-never-touch-2.jpg"
+    }
+   },
+   {
+    "start": 10.23,
+    "end": 15.32,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Golden Poison dart frog Phyllobates terribilis.jpg",
+     "label": "POISON",
+     "focusY": 50,
+     "fallback": {
+      "type": "number",
+      "value": 10,
+      "suffix": " people",
+      "emoji": "🐸",
+      "label": "#3 Golden frog"
+     },
+     "src": "wt/wt-5-animals-never-touch-3.jpg"
+    }
+   },
+   {
+    "start": 15.32,
+    "end": 18.91,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Conus geographus 59839864.jpg",
+     "label": "HARPOON",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐚",
+      "label": "#2 Cone snail"
+     },
+     "src": "wt/wt-5-animals-never-touch-4.jpg"
+    }
+   },
+   {
+    "start": 18.91,
+    "end": 21.34,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Greater blue-ringed octopus (Hapalochlaena lunulata) (28636532358).jpg",
+     "label": "DEADLY",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐙",
+      "label": "#1 Blue-ringed octopus"
+     },
+     "src": "wt/wt-5-animals-never-touch-5.jpg"
+    }
+   },
+   {
+    "start": 21.34,
+    "end": 25.6,
+    "visual": {
+     "type": "text",
+     "text": "No antivenom",
+     "emoji": "⚠️"
+    }
+   }
+  ],
+  "title": "5 Cute Animals You Should Never Touch 😱 #shorts",
+  "script": "Five cute animals you should never touch. Five: the slow loris. Its bite is venomous. Four: the platypus. Males hide venom spurs on their back legs. Three: the golden poison frog. One can carry enough toxin to kill ten adults. Two: the geography cone snail fires a venom harpoon. And number one: the blue-ringed octopus. Its venom has no antivenom. So watch, never touch.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.08
+ },
+ "qa": {
+  "lufs": -23.0,
+  "truePeak": -4.0,
+  "lra": 2.5,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 82.8,
+  "hasAudio": true,
+  "durationSec": 25.7,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "scheduledFor": "2026-12-10T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "baEzPaH3h0Q",
+  "at": "2026-12-10T00:25"
+ }
+}
