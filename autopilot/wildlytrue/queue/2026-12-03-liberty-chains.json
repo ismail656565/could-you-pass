@@ -1,0 +1,142 @@
+{
+ "id": "liberty-chains",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "The Statue of Liberty Is Hiding Broken Chains 🗽 #shorts",
+  "description": "Almost nobody notices what the Statue of Liberty is standing on:\n• A broken shackle and chain lie at her right foot (National Park Service).\n• The chain disappears under her robe and reappears in front of her left foot, its end link broken.\n• Her right foot is raised: she is stepping forward.\n• The idea came from Édouard de Laboulaye, co-founder and president of the French Anti-Slavery Society; the chains symbolize the abolition of slavery.\n• In a very early design, Bartholdi had her hold a broken chain and shackle in her hand; he later moved them to her feet and gave her a tablet.\n\n#statueofliberty #newyork #history #hiddendetails #wildlytrue #shorts\n\nSources:\nhttps://www.nps.gov/stli/learn/historyculture/abolition.htm\nhttps://www.nps.gov/stli/learn/statue-of-liberty-facts.htm\nhttps://blogs.loc.gov/loc/?p=21498",
+  "tags": [
+   "statue of liberty",
+   "statue of liberty chains",
+   "broken chains",
+   "hidden details",
+   "new york",
+   "liberty island",
+   "abolition",
+   "bartholdi",
+   "history facts",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Did you ever notice the chains before this? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "LOOK AT HER FEET",
+  "music": "sfx/tension-loop.wav",
+  "look": "motion",
+  "sources": [
+   "https://www.nps.gov/stli/learn/historyculture/abolition.htm",
+   "https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm",
+   "https://blogs.loc.gov/loc/?p=21498"
+  ],
+  "beats": [
+   {
+    "text": "Look closely at the Statue of Liberty's feet.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:New York City (New York, USA), Statue of Liberty -- 2012 -- 6673.jpg",
+     "focusY": 35,
+     "label": "LOOK AT HER FEET",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🗽",
+      "label": "Look at her feet"
+     }
+    }
+   },
+   {
+    "text": "A broken shackle and chain lie at her right foot.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Broken shackles, axe head and right foot at base. May 1984. - Statue of Liberty, Liberty Island, Manhattan, New York, New York County, NY HAER NY,31-NEYO,89-54.tif",
+     "focusY": 70,
+     "label": "Broken shackle",
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "⛓️",
+       "💥"
+      ],
+      "label": "Broken shackle"
+     }
+    }
+   },
+   {
+    "text": "The chain slides under her robe, and comes out at her left foot, broken.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "⛓️",
+      "👗",
+      "💥"
+     ],
+     "label": "Under her robe"
+    }
+   },
+   {
+    "text": "And her right foot is raised. She is stepping forward.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🦶",
+     "label": "Stepping forward"
+    }
+   },
+   {
+    "text": "The idea came from Édouard de Laboulaye, who led France's Anti-Slavery Society.",
+    "visual": {
+     "type": "flag",
+     "iso": "fr",
+     "label": "Anti-Slavery Society"
+    }
+   },
+   {
+    "text": "The chains stand for the end of slavery.",
+    "visual": {
+     "type": "text",
+     "text": "Freedom",
+     "emoji": "⛓️"
+    }
+   },
+   {
+    "text": "In a very early design, she even held a broken chain in her hand.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "✋",
+      "⛓️"
+     ],
+     "label": "Early design"
+    }
+   },
+   {
+    "text": "Then Bartholdi moved it down to her feet.",
+    "impact": true,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Broken shackles, axe head and right foot at base. May 1984. - Statue of Liberty, Liberty Island, Manhattan, New York, New York County, NY HAER NY,31-NEYO,89-54.tif",
+     "focusY": 75,
+     "label": "Moved to her feet",
+     "fallback": {
+      "type": "text",
+      "text": "Moved to her feet",
+      "emoji": "⛓️"
+     }
+    }
+   },
+   {
+    "text": "So next time you see her, look at her feet.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:New York City (New York, USA), Statue of Liberty -- 2012 -- 6673.jpg",
+     "focusY": 35,
+     "label": "LOOK AT HER FEET",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🗽",
+      "label": "Look at her feet"
+     }
+    }
+   }
+  ]
+ }
+}
