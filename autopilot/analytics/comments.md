@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-10 04:07
+# Zuschauer-Kommentare – Stand 2026-12-10 05:49
 
-Letzte 21 Tage, ohne unsere eigenen. 166 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 166 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -59,11 +59,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (81)
 
-- 2026-12-10 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @เอเลี่ยนธาตุไฟ **[OFFEN]** · id `UgzjkvnXf4h9lOkbLN54AaABAg`  
+- 2026-12-10 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @เอเลี่ยนธาตุไฟ · id `UgzjkvnXf4h9lOkbLN54AaABAg`  
   „4/4“
-- 2026-12-09 · Zd0TLx5-ehA · @RozkieUmac **[OFFEN]** · id `UgwedAbv6MvywUXFYVV4AaABAg`  
+- 2026-12-09 · Zd0TLx5-ehA · @RozkieUmac · id `UgwedAbv6MvywUXFYVV4AaABAg`  
   „5/5“
-- 2026-12-09 · Zd0TLx5-ehA · @冯莉敏 **[OFFEN]** · id `UgwEZgeHLEbUzz0pytN4AaABAg`  
+- 2026-12-09 · Zd0TLx5-ehA · @冯莉敏 · id `UgwEZgeHLEbUzz0pytN4AaABAg`  
   „5/5“
 - 2026-12-08 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @Goose4758Leo · id `Ugyw25L82fwXvW3RE_x4AaABAg`  
   „4/4“
