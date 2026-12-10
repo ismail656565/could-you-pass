@@ -1,7 +1,7 @@
-# Plan 2026-12-09
-Data (shorts ≥ 48 h, median ~420): Space taller 1,802, CLOT PATH 1,264, SWALLOWED GUM PATH 868 (2 days), Death zone 796, Cut-to-scar 583, Skeleton 565, Kidney small→huge 433, Stomach digesting 416; space eyes 126, space muscles 186. Bruise colours 88 in < 1 day; breath PATH public 10.12.
-Verdict: PATH 3/3 ≥ 2× median → stays 1 in 2. Small→huge kidney 433 ≥ median (017 stomach confirms). Space hooks below median 3 of last 4 → space max 1 in 6.
-Competitors (09.12. scan, thumbnails only): Morbidly Curious still dominates (z11KybjFy_c 160× anglerfish fusion, qOYNrwIcRpA 50× hagfish, MDX0E5qpkNg 32× male seahorse pregnant, S6jnIYRWIUE 29× bug becomes tongue): creature huge on deep blue, ONE yellow word. Patterns "X becomes part of Y" (→ 018 mom-cells) and ROLE REVERSAL (→ 020) already in the queue. THE UNFILMED (SNL clips) off-niche.
+# Plan 2026-12-10
+Data (shorts ≥ 48 h, median ~420): Space taller 1,802, CLOT PATH 1,292, GUM PATH 978, Death zone 796, Cut-to-scar 584, Skeleton 565, Kidney small→huge 433, Stomach digesting 416; BRUISE colours (day-by-day process) 177 at 2 days < median. Breath PATH public 10.12. 17:30 (no data), stomach stretch scheduled, 018 mom-cells written.
+Verdict: PATH 3/3 ≥ 2× median → stays 1 in 2. Slow "day by day" changes (bruise 177) are weak → PROCESS only with a shocking action, not a slow colour/time change.
+Competitors (10.12. scan, thumbnails only): Morbidly Curious anglerfish 138.7×, hagfish 43×, seahorse 36.5×, prey 4× 20.6× (all in "Do not"); NEW: I Found Out yHv4KjuCb8Q 7.2× "Chimps Are 1.35x Stronger Than Us" = HUMAN vs ANIMAL with one number → adopted as experiment "Human vs Animal" with an OWN comparison where the human wins (not chimps, not their number).
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
@@ -21,18 +21,19 @@ Competitors (09.12. scan, thumbnails only): Morbidly Curious still dominates (z1
 - Space: max 1 in 6 (3 of last 4 space shorts below median).
 
 ## Queue
-014 + 015 uploaded, 016-breath-path uploaded (public 10.12.), 017-stomach-stretch written. Next writer number = 018.
+014–016 uploaded (016 breath public 10.12.), 017-stomach-stretch uploaded (scheduled), 018-mom-cells written. Next writer number = 019.
 
 ## Next 3 episodes
-1. 018-mom-cells – EXPERIMENT ("becomes part of" pattern, human version): "Your Mom's Cells Are Still Living Inside You. 🧬 #shorts". Hook "Some of your mom's cells never left you." L2 "And your mom may still carry some of yours – decades later." Path: placenta → organs → found in adults decades later (fetal/maternal microchimerism; only what an NIH/PubMed review + one science outlet state, "in many people", no health claims). Glowing gold cells drifting from one translucent silhouette into another, yellow card "STILL INSIDE". (written: 018-mom-cells)
-2. 019-water-path – PATH exploit: "You Drink One Sip of Water. Here's Where It Goes. 💧 #shorts". Hook "Take a sip. Now follow it." Stops mouth → oesophagus → stomach → small intestine (most absorption, sourced) → blood → kidneys (sourced litres/day filtered) → bladder. Glowing blue droplet along the route, organ name cards. No hydration advice.
-3. 020-bones-eat-themselves – ROLE-REVERSAL experiment (MDX0E5qpkNg pattern, own human angle): "Your Bones Are Eating Themselves. Right Now. 🦴 #shorts". Osteoclasts dissolve bone, osteoblasts rebuild (remodelling) – only sourced turnover facts, 2 sources; last line the sourced number. Visual: glowing translucent femur, tiny "eater" cells carving tunnels, builder cells refilling, yellow card "EATING". Must not reuse the "new skeleton every 10 years" title/number (014-days-old own topic) – lead with the eating, not the 10 years.
+1. 019-water-path – PATH exploit: "You Drink One Sip of Water. Here's Where It Goes. 💧 #shorts". Hook "Take a sip. Now follow it." Stops mouth → oesophagus → stomach → small intestine (most absorption, sourced) → blood → kidneys (sourced litres/day filtered) → bladder. Glowing blue droplet along the route, organ name cards. No hydration advice.
+2. 020-bones-eat-themselves – ROLE-REVERSAL experiment: "Your Bones Are Eating Themselves. Right Now. 🦴 #shorts". Osteoclasts dissolve bone, osteoblasts rebuild (remodelling) – only sourced turnover facts, 2 sources; glowing translucent femur, tiny "eater" cells carving tunnels, builder cells refilling, yellow card "EATING". Do not lead with the "new skeleton every 10 years" number (own topic 28.11.).
+3. 021-outrun-horse – EXPERIMENT Human vs Animal (I Found Out yHv4KjuCb8Q pattern, own comparison): "A Horse Beats You in a Sprint. Not Over 35 km. 🐎 #shorts". L1 "A horse beats you in a sprint. Easily." L2 "Make the race 35 kilometres in the heat – and humans have won." Then WHY: we sweat over almost the whole body (sourced), horses pant/overheat, upright running, long tendons; last line the sourced fact (Man versus Horse Marathon, Wales – humans have won it only a few times; writer verifies years + distance with 2 sources, drop numbers sources disagree on). Visual: glowing translucent runner silhouette vs. horse silhouette side by side, heat-map colours, yellow card "YOU WIN". No real faces, no challenge/dare, safety line in the description.
 
 ## Experiments
-- PATH: PROVEN (clot 1,264, gum 868) → 1 in 2.
-- Process: PROVEN. Small→huge: 017 confirms (≥ 420 after 72 h → 1 in 4).
-- "Becomes part of you" (018) and role reversal (020): verdict 72 h after publish (≥ 420 → 1 in 5).
-- STOPPED: third-person case titles, reassuring second sentences, timelines without 2 sources, space > 1 in 6.
+- PATH: PROVEN (clot 1,292, gum 978) → 1 in 2.
+- Process: only with a shocking action (bruise day-by-day 177 = slow change → weak). Small→huge: 017 decides (≥ 420 after 72 h → 1 in 4).
+- "Becomes part of you" (018), role reversal (020), Human vs Animal (021): verdict 72 h after publish (≥ 420 → 1 in 5).
+- 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from verdicts.
+- STOPPED: third-person case titles, reassuring second sentences, timelines without 2 sources, space > 1 in 6, slow colour/time-lapse processes.
 
 ## Do not
-- No challenges/dares, no gore, no real faces, no medical advice, no ages/names/dates in hooks, no reassuring payoffs, no copied Morbidly Curious/TED-Ed topics (anglerfish, hagfish, tongue louse, seahorse, whale fall, prey 4x), no diet/fasting/hydration advice, no remakes of own titles within 30 days.
+- No challenges/dares, no gore, no real faces, no medical advice, no ages/names/dates in hooks, no reassuring payoffs, no copied Morbidly Curious/TED-Ed topics (anglerfish, hagfish, tongue louse, seahorse, whale fall, prey 4x, chimp strength 1.35×), no diet/fasting/hydration advice, no remakes of own titles within 30 days.

@@ -1,7 +1,7 @@
-# Plan 2026-12-09
-Data (shorts ≥ 48 h, median ~350): best Stare flag 1,399, Stare spiral (old, 25.11.) 1,276, Spin sphere 1,253, Spin #4 windmill 1,179; Stare bulb 439, Cube 446, bar 338, dot 231. NEW: "Stare at the Spiral for 20 Seconds. Then Look at Your Hand" (014) only 88 in ~9 h vs. the near-identical OWN title 1,276 two weeks ago; Shepard tone 58 (audio stop confirmed). Spin #5 fan + See-First #1 publish 09./10.12. – no data yet.
-Verdict: Stare + real-object Spin remain the only lanes ≥ median. 014 most likely lost because it remakes our OWN earlier hit with almost the same title + thumbnail (YouTube shows it to the same audience as a duplicate) → new rule: never remake an own topic/title within 30 days.
-Competitors (09.12. scan, thumbnails only): GoodBoyDaily bmCdM--7LG4 2.9× "Guys And Girls Spot Completely Different Details In These Three White [cars]" = the "people see different things" comment-split promise → supports our See-First series (comment A/B); MindWarp op-art tunnels 2.5–2.7× unchanged. No copy of the tweet-screenshot look.
+# Plan 2026-12-10
+Data (shorts ≥ 48 h, median ~350): Stare flag 1,399, Stare spiral (25.11.) 1,276, Spin sphere 1,253, Spin #4 windmill 1,181; Stare bulb 439, Cube 446, bar 338, dot 231; spiral remake 258 (2 days), SPIN #5 FAN 254 at ~26 h; See-First #1 13 in 2 h; Stare #6 colour swap scheduled.
+Verdict: Stare stays 1 in 2. Spin #5 fan is tracking below 350 → spin needs a more iconic object than a fan; the carousel slot becomes Stare #8 (sun). See-First verdict after 3.
+Competitors (10.12. scan, thumbnails only): GoodBoyDaily (mostly wholesome-news now, off-niche; only bmCdM--7LG4 3.3× "people spot different details" is relevant → supports See-First comment split), MindWarp op-art 2.9–3.1× unchanged. No new pattern; no copy of their visuals.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – EXCEPT spin/stare/op-art plates (camera must stay still there)
@@ -24,17 +24,18 @@ Competitors (09.12. scan, thumbnails only): GoodBoyDaily bmCdM--7LG4 2.9× "Guys
 - NEW: never remake an own topic, plate or title skeleton within 30 days (spiral 1,276 → remake 88). Every Stare uses a NEW subject (done: flag, spiral, B&W picture, pulse rings, bulb, colour swap).
 
 ## Queue
-014–016 uploaded (016 see-first #1 public 10.12.), 017-stare-colour-swap written. Next writer number = 018.
+014–016 uploaded (016 see-first #1 public 10.12.), 017-stare-colour-swap uploaded (scheduled), 018-stare-heart written. Next writer number = 019.
 
 ## Next 3 episodes
-1. 018-stare-heart – STARE #7 exploit (new subject): "Stare at the Red Heart for 20 Seconds. Then Look at the White ❤️ #shorts" (≤ 60 chars: "Stare at This Red Heart. Then Look at the White ❤️ #shorts"). Glowing saturated red heart huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → cyan/green afterimage heart; last line "Blink. Now look again." Fact (negative afterimage, opponent-process – 1 source) only in the description. (written: 018-stare-heart)
-2. 019-spin-carousel – SPIN #6 only if 015 fan ≥ 350 after 48 h (check stats.md), else 019-stare-sun (Stare #8: own yellow sun disc with rays → look at white = blue disc). Carousel: black side silhouette, ambiguous rotation, card "SPIN TEST #6 · LEVEL: HARD", silent loop after line 2.
-3. 020-see-first-2 – only if 016 ≥ 200 after 48 h, else Stare #8/#9 with a new subject. Own-drawn bird/fox-type ambiguous figure, top card "WHAT DID YOU SEE FIRST? 👇", bottom "COMMENT A OR B", 8–14 s silent loop. Fact (Jastrow 1899 duck–rabbit) only in the description.
+1. 019-stare-sun – STARE #8 (new subject): "Stare at This Sun for 20 Seconds. Then Look at the White ☀️ #shorts". Own flat yellow sun disc with rays, huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → blue/violet afterimage disc; last line "Blink. Now look again." Fact (negative afterimage) only in the description, 1 source. Never a photo of the real sun; add "do not look at the real sun" to the description.
+2. 020-see-first-2 – only if 016 ≥ 200 after 48 h, else STARE #9 (021 topic below). Own-drawn ambiguous figure (not Rubin vase again), top card "WHAT DID YOU SEE FIRST? 👇", bottom "COMMENT A OR B", 8–14 s silent loop. Fact (Jastrow 1899 duck–rabbit) only in the description.
+3. 021-stare-moon – STARE #9: "Stare at the Blue Moon for 20 Seconds. Then Look at the White 🌙 #shorts" – saturated blue crescent on black → yellow/orange afterimage on white. Same stare rules.
 
 ## Experiments
-- Stare: PROVEN (needs a new subject each time).
-- Spin real-object: windmill 1,179 → fan (verdict 11.12.), carousel conditional; < 350 twice → stop.
+- Stare: PROVEN (needs a new subject each time; done: flag, spiral, B&W picture, pulse rings, bulb, colour swap, heart; next sun, moon).
+- Spin real-object: windmill 1,181, fan ~254 at day 1 (final verdict 11.12.) → if fan < 350: spin paused until 20.12., then only iconic objects (ferris wheel).
 - What Did You See First?: verdict after 3 (016, 020, 023); ≥ median → 1 in 3.
+- 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from verdicts.
 - STOPPED: own remakes within 30 days, spot-impossible, abstract spins, audio illusions, static comparisons, "Why can't you…" titles.
 
 ## Do not

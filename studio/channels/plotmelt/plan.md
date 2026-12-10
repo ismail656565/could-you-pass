@@ -1,7 +1,7 @@
-# Plan 2026-12-09
-Data (shorts ≥ 48 h, median ~430): Couch 1,359, Robot vacuum 1,267, Cat keys 1,241, Dog wall 1,223, Shadow rule 1,218, GAME-TROPE #1 tutorial 1,216, Clock 3:17 1,015; NEW: RADIO 4:44 (object mystery) 1,022 in < 12 h = fastest start ever; LANTERNS rule #2 147 in the same window; smart-home dad 2, cheap apartment 0 (chaos skeleton repeats). Shopkeeper (#2 game-trope) + thrift mirror publish 09.12. – no data yet.
-Verdict: OBJECT MYSTERY ("[Family]'s [Object] [does one exact odd thing with a time]. So I [Verb].") is the strongest lane: clock 1,015 + radio 1,022 → raise to 1 in 2. Rule story #2 trails #1 (147 vs. 1,218 at similar age) – verdict 11.12. stays.
-Competitors (09.12. scan, thumbnails only): Zealot again 12/12 (lq_hSCSmUZs 10.2×, R2SchuNBlOA 6.3×, 0-9J5znq6BI 3.7× "When I give my new player friend their very first hat"): white top text box, round cute characters, wholesome co-op gag. Adopted for game-trope #4: a WHOLESOME gag (gift/kindness) instead of a frustration gag – one variable.
+# Plan 2026-12-10
+Data (shorts ≥ 48 h, median ~430): Tutorial (game-trope #1) 1,218, Shadow rule 1,218, RADIO 4:44 1,050, Clock 3:17 1,015, Attic 414; Lanterns rule #2 166 at 48 h. NEW: shopkeeper (game-trope #2) 1 view in 27 h and thrift mirror 0 in 22 h = NOT DISTRIBUTED – the same 0-view pattern as diary 5, dog 7, apartment 0, smart home 2 (6 of the last 15 shorts were never tested by YouTube). Music box 14 in 3 h. Escort NPC + compass are scheduled, not public yet.
+Verdict: 0-view uploads are a distribution failure, not a format verdict → they do NOT count as experiment losses (owner asked to check them in YouTube Studio). Rule story #2 166 < 430 → rule stories 1 in 6. OBJECT MYSTERY stays 1 in 2 (radio + clock both ≥ 1,000).
+Competitors (10.12. scan, thumbnails only): Zealot 10 of 12 again – lq_hSCSmUZs 13.1× "What it feels like when 'the game has decisions that matter'" = a game PROMISE vs. what really happens; 6P7-8lX9PpE 4.0× role flip ("YOU become the monster"). White top text box, round cute characters, punch word at the bottom. Adopted: game-trope #4 = PROMISE-vs-REALITY gag with our own promise and characters.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
@@ -24,19 +24,20 @@ Competitors (09.12. scan, thumbnails only): Zealot again 12/12 (lq_hSCSmUZs 10.2
 - UPDATE 09.12.: OBJECT MYSTERY now 1 in 2 (clock 1,015, radio 1,022). Each needs a NEW object, a NEW exact oddity (time/number/direction) and a NEW ending verb (used: Opened, Listened, Followed); vary the first word (Grandpa's/Grandma's used – next: "My Late Uncle's", "Mom's Old", "The Attic's").
 
 ## Queue
-023 + 024 uploaded (public 09.12.), 025-music-box uploaded (public 10.12.). Next writer number = 026 (even → 15:30, odd → 20:30).
+023 shopkeeper + 024 mirror public 09.12. (not distributed), 025 music box public 10.12., 026 escort NPC + 027 compass uploaded (scheduled). Next writer number = 028 (even → 15:30, odd → 20:30).
 
 ## Next 3 episodes
-1. 026-escort-npc – GAME-TROPE #3: "When the Escort NPC Walks Slower Than You Can Stand Still #shorts". Permanent white top card (until='END'). Own lantern-guide character inching forward, hero waits, a snail overtakes, sun sets and rises, NPC reaches the door and says "Shortcut?" – final one-word reaction card "OH NO." 15–22 s, punchline last, loop. Own gag. (written: 026-escort-npc)
-2. 027-uncle-compass – OBJECT MYSTERY exploit: "My Late Uncle's Compass Points at Our House. Not North. #shorts". L1 "My uncle's compass never points north. It points at our house." L2 "Even when I'm three towns away." → "So I walked where it pointed" → inside the house it points at a loose floorboard → under it: a tin with a letter/photo to the narrator (warm twist, no ghosts/gore). First frame: big brass compass close-up + kid's face, card "NOT NORTH". Inked style, warm lamp light, 20–28 s. (written: 027-uncle-compass)
-3. 028 – GAME-TROPE #4 WHOLESOME (Zealot 0-9J5znq6BI pattern, own gag) only if 023 shopkeeper ≥ 430 after 72 h, else OBJECT MYSTERY #6: "When the Shy Shopkeeper Gives You a Free Potion #shorts" – white top card, own slime-shopkeeper slides a tiny potion over, hero drinks, gets +1 HP and a sticker "GOOD JOB", shopkeeper blushes; last beat one-word card "AWW." Own characters, no game names. Fallback object mystery: "Mom's Old Alarm Clock Rings at 2:22. Nobody Set It. #shorts" (warm twist).
+1. 028-camera-last-photo – OBJECT MYSTERY exploit (new object, new oddity = a DATE, new verb): "Mom's Old Camera Had One Photo Left. It's Dated Tomorrow. #shorts" (≤ 60 chars without #shorts). L1 "Mom's old film camera had one photo left on the roll." L2 "The date stamp on it said tomorrow." → "So I developed it" → the photo shows the whole family hiding behind the sofa with a cake – tomorrow is mom's birthday and she set it up years ago as a joke for us (warm twist, no ghosts). First frame: big retro camera close-up + kid's face, card "TOMORROW?". Inked style, warm lamp light, 20–28 s.
+2. 029-loading-tip – GAME-TROPE #4 PROMISE vs REALITY (Zealot lq_hSCSmUZs pattern, own gag): "When the Loading Screen Tip Lies to You #shorts". Permanent white top card (until='END'). Loading screen card "TIP: Slimes are harmless." → Sir Bun walks up to a tiny slime → the slime eats his sword, then his helmet, then the whole loading bar; last beat one-word card "HARMLESS." 15–22 s, punchline last, loop. Own characters, no game names, no Zealot gag.
+3. 030-aunt-map – OBJECT MYSTERY: "My Late Aunt's Map Has an X on Our Backyard. So I Dug. #shorts". L1 "My aunt left me a pirate map she drew when she was nine." L2 "The X is exactly under our apple tree." → dig → a rusty tin: her childhood time capsule with a note addressed to "whoever finds this – it's you, isn't it?" (warm twist). First frame: hand-drawn map close-up with a red X + shovel, card "OUR YARD?". 20–28 s.
 
 ## Experiments
-- Object mystery: PROVEN → 1 in 2.
-- Game-trope: #1 1,216; #2 shopkeeper (verdict 12.12.), #3 026; stop after 3 below 430. Wholesome variant = 028.
-- Rule story #2 lanterns: verdict 11.12. (< 430 → rule stories 1 in 6).
-- Chaos with new skeleton (024 mirror): verdict 12.12. (≥ 430 → returns with new skeletons; < 100 → stopped).
-- STOPPED: "He [Verb] the Cheapest…" skeleton, routine openers, message/riddle endings, own title skeleton reuse within 14 days (object-mystery skeleton is exempt as long as object, time, first word and verb change).
+- Object mystery: PROVEN → 1 in 2 (each needs a new object, a new exact oddity and a new ending verb; used: Opened, Listened, Followed, Walked, Developed, Dug).
+- Game-trope: #1 1,218; #2 shopkeeper NOT DISTRIBUTED (no verdict); #3 escort (verdict 72 h after publish); #4 promise-vs-reality 029. Stop after 3 DISTRIBUTED videos below 430. Wholesome variant (free potion) moves after 029.
+- Rule story #2 lanterns 166 → FAILED → rule stories 1 in 6 (next one only after 030).
+- Chaos new skeleton (024 mirror): NOT DISTRIBUTED → no verdict; chaos stays paused until 18.12.
+- 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from all verdicts and medians.
+- STOPPED: "He [Verb] the Cheapest…" skeleton, routine openers, message/riddle endings, own title skeleton reuse within 14 days.
 
 ## Do not
-- No horror/gore, no romance drama, no real brands/games/known characters, no Zealot characters/clips/gags (medic, princess wedding, fast travel, poison, Wall of Flesh, boss spawn, limbo, first hat, "I love you" boss), no titles ending on a message, no routine openers, no captions over painted text, no copy of the owner's glowing-footprint or shadow rules.
+- No horror/gore, no romance drama, no real brands/games/known characters, no Zealot characters/clips/gags (medic, princess wedding, fast travel, poison, Wall of Flesh, boss spawn, limbo, first hat, "I love you" boss, "decisions that matter", "YOU become the monster"), no titles ending on a message, no routine openers, no captions over painted text, no copy of the owner's glowing-footprint or shadow rules.

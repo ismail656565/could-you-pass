@@ -1,7 +1,7 @@
-# Plan 2026-12-09
-Data (shorts ≥ 48 h, median ~180): Smoky 1,015, Stigler 993, Sword captures 686, Panjandrum 519, Habakkuk 421, ONODA order-quote hook 359 (2 days, ≥ median → PASSED), Mincemeat 293, Paradummies 100, Garbo 23. Wrong turn (PATH) 47 in < 1 day; Cher Ami public today; 018 quote title public 10.12.
-Verdict: B "one person/tiny animal + absurd mismatch + number" stays the engine (3 of top 3). Order-quote hook joins the B rotation. Spy/deception stays stopped. Mincemeat (cinematic) 293 ≥ 180 → cinematic look may stay for B stories.
-Competitors (09.12. scan, thumbnails only): American Veterans Center hCcdtM4Prps 27.5× "I Was With JFK When He Was Assassinated", n3iBw5_2wrc 12.1× "My First Hand-to-Hand Kill", B6YNlY57Mp4 4.6× "I Was Just A Farm Boy With A .50 Cal" – FIRST-PERSON quote titles + yellow highlighter caption box over a dark portrait. We cannot use real interview faces, but the first-person promise can be ours: a short documented quote by the person, in yellow box. Already testing (018). AAF 10.6×/10.2× (steeple paratrooper, P-36 pajamas) = our B pattern again.
+# Plan 2026-12-10
+Data (shorts ≥ 48 h, median ~180): Smoky 1,015, Stigler 993, Sword 686, Panjandrum 519, Onoda order-quote 472, WRONG TURN (PATH) 330 at 2 days, Mincemeat 293; Cher Ami tiny animal 288 in ~24 h; Doss quote title 7 in 1 h (public 10.12. 18:30); Calvin Graham two-ages scheduled.
+Verdict: B "one person/tiny animal + absurd mismatch + number" stays the engine. PATH 330 ≥ 180 → PASSED (1 in 7 stays). Tiny animal 288 ≥ 180 → PASSED → 1 in 5. Spy/deception stays stopped.
+Competitors (10.12. scan, thumbnails only): AAF CJo6tJvPy6Q 10.4× "The Paratrooper Who Played Dead on a Sainte-Mère-Église Steeple" + RgNENvdZ0Uc 5.4× "The Army Gunner Who Played Dead Twice" = SURVIVAL-AGAINST-THE-ODDS pattern (one man, one impossible survival, huge faded "JUNE 1944" year behind the figure); AVC first-person titles 10.3×/8.2× (n3iBw5_2wrc 14.2× is a kill story → not usable). Adopted: 022 survival B (own story) with the YEAR card.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always (painted episodes)
@@ -21,23 +21,23 @@ Competitors (09.12. scan, thumbnails only): American Veterans Center hCcdtM4Prps
 - NEW (AVC pattern): caption cards on frame 0 = YELLOW highlighter box with black bold text (2–5 words), not white, for B episodes from 020 on (one variable vs. 017/018 white box).
 
 ## Queue
-015 + 017 uploaded (017 Cher Ami public 09.12.), 018-one-more uploaded (public 10.12.), 016-christmas-truce (hold_until 2026-12-20), 019-two-ages written. Next writer number = 020.
+017 Cher Ami public 09.12., 018-one-more (Doss) public 10.12., 019-two-ages (Calvin Graham) uploaded (scheduled), 020-two-bombs written, 016-christmas-truce (hold_until 2026-12-20). Next writer number = 021.
 
 ## Next 3 episodes
-1. 020-b-person – B exploit + frame-0 YEAR card + yellow box: writer picks ONE person + ONE absurd detail with a number (non-violent outcome preferred: rescue, refusal, escape, odd clothing/tool), title "The [Role] Who [absurd detail] #shorts" or "He [did X] With [absurdly small thing]. #shorts". Frame 0 = painted figure (back view) + threat/landmark huge + the YEAR huge and faded in the sky (40 % opacity) + yellow caption box 2–4 words. Not an AAF/AVC/Forgotten Highlights story. 2 sources. (written: 020-two-bombs)
-2. 021-b-object – format A slot: "[Country] Built [absurd object]. [Payoff]. #shorts", an object no competitor covered (not Simple History's), 2 sources, frame 0 = object huge.
-3. 022-quote-b – B with a FIRST-PERSON hook (Onoda 359 + AVC 27.5×): title = a short documented first-person sentence of the person in quotes + #shorts (e.g. pattern "\"I Was Only Supposed to Fix the Radio.\" #shorts") – the quote must be on record (memoir/oral history archive/IWM/Library of Congress Veterans History Project), 2 sources, "he later said". Hook = the quote read aloud, yellow box on frame 0. Only if 018 ≥ 180 after 72 h, else another B mismatch.
-Long 002-stigler: build by 15.12. (format "Cinematic" long, 3–5 min, meta.json "thumb" e.g. {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left"}).
+1. 021-b-object – format A slot: "[Country] Built [absurd object]. [Payoff]. #shorts", an object no competitor covered (not Simple History's), 2 sources, frame 0 = object huge.
+2. 022-no-parachute – B SURVIVAL (AAF played-dead pattern, own story): "He Fell 18,000 Feet With No Parachute. He Walked Away. #shorts" – RAF tail gunner Nicholas Alkemade, March 1944: his Lancaster burned, his parachute burned, he jumped; pine trees and deep snow broke the fall. Writer verifies height, injuries and what happened next (captured, Germans first doubted him, then confirmed via the burnt harness) with 2 sources (IWM/RAF Museum/BBC level); "he later said" for his own account. Hook = the act ("His parachute was on fire. He jumped anyway."), line 2 = the height. Frame 0: painted airman back view falling past a burning bomber, "MARCH 1944" huge and faded (40 %) in the sky, yellow box "NO PARACHUTE". Stamp "HE LIVED" at the twist. 25–35 s.
+3. 023 – quote-B only if 018 Doss ≥ 180 after 72 h (on-record first-person quote, yellow box), else TINY ANIMAL #2 (passed): one animal + one absurd job + one number, not Smoky/Cher Ami/Wojtek/war-pigeon-missiles, 2 sources, non-violent outcome.
+Long 002-stigler: build by 15.12. (format "Cinematic" long, 3–5 min, meta.json "thumb" {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left", "shot": <closeup of the two planes>}).
 
 ## Experiments
-- B mismatch: CONFIRMED. Order-quote hook (Onoda 359): PASSED → part of B.
+- B mismatch: CONFIRMED. Order-quote hook: PASSED. PATH (wrong turn 330): PASSED → 1 in 7. Tiny animal (Cher Ami 288): PASSED → 1 in 5.
 - Quote title 018 / two-age 019 / YEAR card + yellow box 020: each ≥ 180 after 72 h → keep in B rotation.
-- Tiny animal (017 Cher Ami): ≥ 180 → 1 in 5.
-- PATH (015 wrong turn): verdict 15.12.
+- Survival B (022): verdict 72 h after publish (≥ 180 → survival stories join B).
+- 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from verdicts.
 - STOPPED: deception/spy without object, animal-weapon stories.
 
 ## Do not
-- No glorifying violence, no kill counts in titles, no gore, no real-person portraits, no swastikas, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (JFK, Oswald/Tippit, farm boy .50 cal, steeple paratrooper, P-36 pajamas, German 88 rifle grenade, Sugar Loaf crater, Brécourt Manor, Rolls-Royce at 17, bomber builder at 98), no Simple History objects, no backstory before the twist, no new spy shorts.
+- No glorifying violence, no kill counts in titles, no gore, no real-person portraits, no swastikas, no animal-weapon stories, no copied AAF/AVC/Forgotten Highlights stories (JFK, Oswald/Tippit, farm boy .50 cal, steeple paratrooper, P-36 pajamas, German 88 rifle grenade, Sugar Loaf crater, Brécourt Manor, Rolls-Royce at 17, bomber builder at 98, steeple/played-dead gunner, hand-to-hand kill, "cower in a ditch"), no Simple History objects, no backstory before the twist, no new spy shorts.
 
 ## 2026-11-30 – Format "Cinematic" (owner: shorts AND longs)
 - Engine: studio/cinematic.py + studio/vendor/cinematic (MIT). Investigator board: map, reconstructed documents (RECREATION), stamps, routes, one camera move, highlighter captions.

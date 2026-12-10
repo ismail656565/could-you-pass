@@ -1,8 +1,8 @@
-# Plan 2026-12-09
+# Plan 2026-12-10
 
-Data (shorts ≥ 48 h, median ~700): What If Earth stopped 1,344, Pac-Man name 1,298, Mario mustache 1,234, list #1 butt-breathers 1,178, Nintendo cards 1,136, Hubble 730, SPACE INVADERS 659 (2 days, < median), list #2 freeze-solid 600; pale blue dot 80 in < 1 day.
-Verdict: gaming origin = "why it LOOKS / is NAMED this way" 4/4 ≥ 1,100; the abstract hardware angle (Space Invaders) is the first gaming miss → abstract tech explanations STOPPED. Lists stay ~20 % until #3 never-touch publishes. What-If tunnel queued.
-Competitors (09.12. scan, thumbnails only): E. FRANK fSIlQncWQ2k 36.7× / MM11D58da28 15.9× / Dn1xJkWVsMo 12.0× – "5 Animals That…" lists, thumb = full-bleed animal face to camera + ONE white outlined word ("HUMAN"); The Wildest Dose ExHcCDKOW1U 10.9× look-alike danger; NEW: Facts Retold beMCrrdVtIE 5.4× "Why the White House Still Has Scars", M5poldQuT3k 4.7× "Air Force One Has an Operating Room" = a WORLD-FAMOUS OBJECT + its hidden detail. Same promise as our gaming hits (famous thing + hidden "why") → adopted as experiment "Famous Thing, Hidden Detail" (own objects, not theirs).
+Data (shorts ≥ 48 h, median ~700): What If Earth stopped 1,344, Pac-Man name 1,301, Mario mustache 1,262, list #1 butt-breathers 1,180, Nintendo cards 1,139, Space Invaders 813, Hubble 730, list #2 freeze-solid 600; PALE BLUE DOT 178 at 2.5 days. List #3 never-touch public 10.12. (6 views in 1 h).
+Verdict: gaming look/name secrets stay the engine (4/4 ≥ 1,100). Space mystery: pale blue dot 178 ≪ 700 → space mystery STOPPED (Hubble 730 was the only pass). Its 10 % share goes to the "Why you shouldn't mistake THIS for X" experiment.
+Competitors (10.12. scan, thumbnails only): E. FRANK lists again 43×/18.5×/14.2× (thumb = full-bleed animal face to camera + ONE white outlined word, e.g. a shoebill with "HUMAN"); The Wildest Dose ExHcCDKOW1U 10.8× "Why you shouldn't mistake THIS for a RAT" + 69SCYrUgbek 4.6× → LOOK-ALIKE DANGER pattern; Facts Retold famous object + hidden detail 9.1×/6.8× (our liberty-chains experiment). Adopted: look-alike danger with our own animal (stonefish = "rock").
 
 ## VISUAL RULES (owner 30.11.: "more motion")
 - Every beat a NEW visual (hero/number/compare/emojis), never the same visual twice in a row; beats ≤ 3 s in the first 6 s.
@@ -10,31 +10,32 @@ Competitors (09.12. scan, thumbnails only): E. FRANK fSIlQncWQ2k 36.7× / MM11D5
 - Monetisation rule (owner 01.12.): own selection + explanation every episode, sources in the description, no invented numbers, no brand mascots as images.
 
 ## Rules
-- Mix: ~40 % gaming look/name/made-this-way secrets, ~20 % "5 Animals That…" lists, ~15 % FAMOUS THING HIDDEN DETAIL (experiment), ~10 % space mystery, What-If 3D 1 per week.
+- Mix: ~40 % gaming look/name/made-this-way secrets, ~20 % "5 Animals That…" lists, ~15 % FAMOUS THING HIDDEN DETAIL (experiment), ~10 % LOOK-ALIKE DANGER (experiment, own animals: "Why You Should Never Mistake This for a [Rock/Leaf/Stick]"), What-If 3D 1 per week.
 - Beat 1 (< 2.5 s): surprising result / list promise, hookText ≤ 4 words, all caps. Beat 2 (2.5–6 s): first item or a number – never background/date.
 - Lists: 5 items, 1 beat each (≤ 10 words), count DOWN 5→1, best item last, 25–30 s, full-bleed `photo` (animal eye toward camera) + ONE-WORD white label with black outline; item 5 starts at 2.5 s.
 - Gaming: 25–35 s, 5–7 beats ≤ 14 words, WHY a famous game/console LOOKS / is NAMED / was MADE this way, a person or visible thing in the answer (no hardware-speed/abstract tech); real photos only; one "impact": true at the twist; last beat loops. theme "retro".
 - FAMOUS THING HIDDEN DETAIL: a world-famous landmark/object everyone has seen + one detail almost nobody noticed, with the WHY; 25–35 s; beat 1 = the object full-bleed + hookText ≤ 4 words; the detail shown as a close-up photo (Commons/public domain) by beat 3; 2 sources (official site, e.g. NPS/Smithsonian + 1). Title "[Famous Thing] Is Hiding [Detail] [emoji] #shorts" or two-sentence contrast.
-- Space mystery: 25–35 s, beat 1 = the tiny/empty thing, beat 2 = the number. theme "space".
+- Space mystery: STOPPED 10.12. (pale blue dot 178).
 - What If 3D: owner pipeline (src/WhatIf3D.tsx + scripts/whatif_voice.py, queue field "video"), 30–40 s, 2 sources.
 - Titles: Title case, never slugs; ≥ 2 sources per fact; no own title remake within 30 days.
 
 ## Queue
-Queued: 2026-11-29-5-animals-never-touch (list #3), 2026-11-30-5-animals-regrow (list #4), 2026-12-01-whatif-tunnel. Not yet written: Konami code, gaming origin #3, Statue of Liberty.
+Queued: 2026-11-30-5-animals-regrow (list #4), 2026-12-01-whatif-tunnel, 2026-12-02-gaming-konami-code. Not yet written: liberty-chains, gaming origin #3, stonefish look-alike.
 
 ## Next 3 episodes
-1. gaming-konami-code – GAMING exploit: "The Konami Code Was Made for a Bad Player 🎮 #shorts". Kazuhisa Hashimoto added ↑↑↓↓←→←→BA while porting Gradius (1985/86) because he found it too hard to test; it stayed in the game – 2 sources (e.g. Konami statement 2020 reported by BBC/Polygon). Generic gamepad photo (no logo close-up), code as big arrows, "impact": true on "it stayed in the game". (written: 2026-12-02-gaming-konami-code.json)
-2. liberty-chains – EXPERIMENT Famous Thing Hidden Detail (Facts Retold pattern, own object): "The Statue of Liberty Is Hiding Broken Chains 🗽 #shorts". Beat 1 statue full-bleed, hookText "LOOK AT HER FEET"; then the broken shackle and chain at her feet (seen best from above), she steps forward = freedom / end of slavery per NPS; verify with NPS + 1 source, Commons photo of the feet/chains. Last beat loops to the statue.
-3. gaming-origin #3 – writer picks ONE verified "why it LOOKS/is NAMED this way" secret (interview/official source + 1 outlet), real photo, contrast title – not Tetris/Pac-Man/Mario/Nintendo/Space Invaders/Game Boy/PlayStation/Konami.
-Then publish order: never-touch list #3, whatif-tunnel, regrow list #4.
+1. liberty-chains – EXPERIMENT Famous Thing Hidden Detail (Facts Retold pattern, own object): "The Statue of Liberty Is Hiding Broken Chains 🗽 #shorts". Beat 1 statue full-bleed, hookText "LOOK AT HER FEET"; then the broken shackle and chain at her feet (seen best from above), she steps forward = freedom (NPS); verify with NPS + 1 source, Commons photo of the feet/chains. Last beat loops to the statue.
+2. gaming-origin #3 – writer picks ONE verified "why it LOOKS/is NAMED this way" secret (interview/official source + 1 outlet), real photo, contrast title – not Tetris/Pac-Man/Mario/Nintendo/Space Invaders/Game Boy/PlayStation/Konami.
+3. stonefish-rock – EXPERIMENT look-alike danger (Wildest Dose ExHcCDKOW1U pattern, own animal): "Why You Should Never Mistake This for a Rock 🪨 #shorts". Beat 1 = full-bleed Commons photo of a stonefish that looks like a rock, hookText "IT'S NOT A ROCK"; beat 2 = it is one of the most venomous fish known (2 sources, e.g. Australian Museum + 1), spines on its back; beats 3–5 = where people step on it (shallow reefs), why it doesn't move, what beaches do (water shoes, hot water first aid as stated by the sources – no medical advice beyond that); last beat loops to the "rock". 25–30 s. One-word white outlined label on beat 1 ("ROCK?").
+Then publish order: regrow list #4, whatif-tunnel, konami, liberty-chains, gaming #3, stonefish.
 
 ## Experiments
 - What If 3D: PASSED → 1 per week (tunnel = #2, verdict ≥ 700).
-- Lists: #1 1,178 / #2 600 → verdict after #3 (≥ 700 keep 20 %, else 1 in 6).
-- Gaming: abstract tech STOPPED (Space Invaders 659); look/name secrets PROVEN.
-- Famous Thing Hidden Detail (liberty-chains): verdict 72 h after publish (≥ 700 → 1 in 5).
-- Space mystery: verdict after pale-blue-dot (72 h).
-- STOPPED: single-animal stories, ancient history/disasters, gaming object-trivia, abstract hardware explanations, "not for resale".
+- Lists: #1 1,180 / #2 600 → verdict after #3 never-touch (72 h, ≥ 700 keep 20 %, else 1 in 6).
+- Gaming: abstract tech STOPPED; look/name secrets PROVEN.
+- Famous Thing Hidden Detail (liberty-chains) and Look-alike danger (stonefish): verdict 72 h after publish (≥ 700 → 1 in 5).
+- Space mystery: STOPPED (pale blue dot 178).
+- 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from verdicts.
+- STOPPED: single-animal biography stories (crows, shrimp, shark), ancient history/disasters, gaming object-trivia, abstract hardware explanations, "not for resale", space mystery.
 
 ## Do not
 - No lowercase/slug titles, no real-person faces, no brand mascots or agency logos as images, no old-disaster stories, no background in beat 2, no copied E. FRANK lists ("hunt humans", "defy physics", "fastest", "strangest natural enemies", "bully apex predators", "criminal gangs", "bizarre secret", "without sleep"), no Wildest Dose "rat"/"fish" look-alikes, no Facts Retold objects (White House scars, Air Force One operating room), no fictional trends as fact.

@@ -1,7 +1,7 @@
-# Plan 2026-12-09
-Data (shorts ≥ 48 h, median ~25): ALL-TIME best = "Everyone Said Troy Was a Myth. Then Someone Dug." 912, then eagle 328, Maya 202, Vinland 151, Alexander tomb 103. Discovery-news verdict (029–031 after ~48 h): Sahura 7, ivory birds 12, shipwreck lock 44 → avg ~21 < 30 = FAILED. Tech-news shorts 0–68. News longs: 8th long (DoorDash, 08.12.) again 0 views.
-Verdict: fresh news is not what this channel's viewers click – FAMOUS NAMES are (Troy 912, Alexander 103, Vikings 151). Pivot back to the channel's name: "LEGEND PROVEN REAL" evergreen shorts with a world-famous name = new main lane (exploit of our own #1). Discovery news only when it carries a famous name. Tech news STOPPED.
-Competitors (09.12. scan, thumbnails only): still only commentary LONGS (Matt Cullen 3.8× "rabbit hole … darker than anyone realized", TLDR 3.2×, ColdFusion 3.1× "goes deeper than you think") – no shorts reference; the "everyone believed X – it's darker/deeper" frame is the same promise as our Troy hook → used as the hook rule below.
+# Plan 2026-12-10
+Data (shorts ≥ 48 h, median of the last 10 ≈ 12): all-time best "Everyone Said Troy Was a Myth" 912, eagle 328, Maya 202, Vinland 151, Alexander 103. Last discovery/news shorts: lock 44, birds 12, Colosseum letters 0 in 24 h, bank-AI 0, Cartagena skulls 2. News longs: 9th long (DoorDash 09.12.) 1 view.
+Verdict: distribution is near dead on fresh-news topics. The LEGEND PROVEN pivot has not been tested yet (035 El Dorado + 036 Panchita were written as famous-name discovery shorts) → 037–039 MUST be LEGEND PROVEN, no exceptions.
+Competitors (10.12. scan): still only commentary LONGS (Matt Cullen, TLDR, ColdFusion, Logically Answered, TechLinked) – no shorts reference for archaeology; 2 searches for archaeology shorts channels found nothing usable → list unchanged. The "everyone believed X – it goes deeper" promise remains our hook rule.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
@@ -22,17 +22,17 @@ Competitors (09.12. scan, thumbnails only): still only commentary LONGS (Matt Cu
 - Real people: generic figures/text only.
 
 ## Queue
-033 Cartagena skulls + 034 Colosseum inscription uploaded (public 10.12.). Next writer number = 035.
+033 Cartagena skulls + 034 Colosseum inscription public; 035-el-dorado-many-hands + 036-panchita-older-than-pyramids written. Next writer number = 037.
 
 ## Next 3 episodes
-1. 035-mycenae-gold – LEGEND PROVEN (exploit Troy 912): "Everyone Said Mycenae's Gold Was a Poem. Then the Graves Opened. #shorts". L1 "Homer called Mycenae 'rich in gold'. Scholars called that poetry." L2: 1876, Schliemann digs the shaft graves – gold death masks, ~15 kg of gold objects (writer verifies the weight with 2 sources; drop the number if sources disagree). Last line: "Proven: a rich Bronze Age city. Debated: the mask is not Agamemnon's – it's centuries older." Frame 0: "MYCENAE?" card + gold mask close-up (own drawing, vase-painting style).
-2. 036-hittites – LEGEND PROVEN: "Everyone Said the Hittites Were a Bible Myth. Then a Whole Capital Turned Up. #shorts" (≤ 70 chars variant: "The Hittites Were 'Just a Legend'. Then Their Capital Turned Up. #shorts"). 19th-century doubt about the biblical Hittites → Hattusa (Boğazköy) excavations from 1906 (Winckler), ~10,000+ clay tablets incl. a peace treaty with Egypt (Kadesh treaty) – verify numbers with 2 sources. Frame 0: "HITTITES?" + clay tablet huge, letterpress style.
-3. 037 – FAMOUS-NAME DISCOVERY if a find < 7 days names a world-famous person/place (Alexander, Cleopatra, Pompeii, Tutankhamun, Rome, Vikings…) with a ministry/university release; title "[Famous Name] [Setback]. [Then They Found Concrete Thing]. #shorts". ELSE LEGEND PROVEN: "These Scrolls Were Burned by Vesuvius. Now AI Is Reading Them. #shorts" (Herculaneum papyri, Vesuvius Challenge 2023 first words, 2025 title identified – verify with 2 sources; notebook style).
+1. 037-mycenae-gold – LEGEND PROVEN (exploit Troy 912): "Everyone Said Mycenae's Gold Was a Poem. Then the Graves Opened. #shorts". L1 "Homer called Mycenae 'rich in gold'. Scholars called that poetry." L2: 1876, Schliemann digs the shaft graves – gold death masks and piles of gold objects (weight only if 2 sources agree). Last line: "Proven: a rich Bronze Age city. Debated: the mask is not Agamemnon's – it's centuries older." Frame 0: "MYCENAE?" card + gold mask close-up (own drawing, vase-painting style), "LEGEND" stamp → green "PROVEN" at the reveal.
+2. 038-hittites – LEGEND PROVEN: "The Hittites Were 'Just a Legend'. Then Their Capital Turned Up. #shorts". 19th-century doubt about the biblical Hittites → Hattusa (Boğazköy) excavations from 1906 (Winckler), thousands of clay tablets incl. the peace treaty with Egypt after Kadesh – numbers with 2 sources. Frame 0: "HITTITES?" + clay tablet huge, letterpress style.
+3. 039-herculaneum-scrolls – LEGEND PROVEN variant: "Vesuvius Burned These Scrolls to Coal. Now AI Is Reading Them. #shorts" (Herculaneum papyri, Vesuvius Challenge 2023 first word, later passages/titles – verify each step with 2 sources). Notebook style; frame 0 = a charred scroll huge, card "UNREADABLE?".
 
 ## Experiments
-- LEGEND PROVEN pivot (035–037): verdict after 3 – avg ≥ 100 after 72 h → main format for good; < 50 → tell the owner the channel needs a new concept.
-- Famous name in first 4 words: tested inside the pivot.
-- STOPPED: discovery news without a famous name (avg 21), tech news (0–68), news longs (8 longs, max 2 views).
+- LEGEND PROVEN pivot (037–039): verdict after 3 – avg ≥ 100 after 72 h → main format for good; < 50 → tell the owner the channel needs a new concept.
+- 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from verdicts.
+- STOPPED: discovery news without a famous name (avg 21), tech/AI/bank news (0–68), news longs (9 longs, max 2 views).
 
 ## Do not
 - No "may/maybe/could/claim" in titles. No tech/crypto/app news. No pseudo-archaeology as fact. No titles repeating an own earlier title skeleton within 14 days except the proven "Everyone Said … Was a Myth" (max 1 in 3). No new longs. No accusations against private people, no copied headlines/competitor scripts.
