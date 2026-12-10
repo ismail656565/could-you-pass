@@ -1,0 +1,1640 @@
+{
+ "title": "Microsoft Says AI Is Slipping Beyond Control",
+ "mood": "tense",
+ "cast": {
+  "smith": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "tie": "#3E7CB1",
+   "hair": "short",
+   "hair_col": "#B8B8B8",
+   "glasses": true
+  },
+  "gates": {
+   "skin": "fair",
+   "outfit": "sweater",
+   "color": "#7A8BA0",
+   "hair": "short",
+   "hair_col": "#A08A6A",
+   "glasses": true
+  },
+  "amodei": {
+   "skin": "light",
+   "outfit": "tshirt",
+   "color": "#4A5D3A",
+   "hair": "curly",
+   "hair_col": "#2A2A2A",
+   "glasses": true
+  },
+  "hacker": {
+   "skin": "tan",
+   "outfit": "hoodie",
+   "color": "#1C1B22",
+   "hair": "short",
+   "hair_col": "#2A2A2A"
+  },
+  "official": {
+   "skin": "brown",
+   "outfit": "suit",
+   "color": "#3B4660",
+   "tie": "#C0392B",
+   "hair": "short",
+   "hair_col": "#1C1B22",
+   "beard": true
+  },
+  "founder": {
+   "skin": "light",
+   "outfit": "hoodie",
+   "color": "#3E7CB1",
+   "hair": "long",
+   "hair_col": "#7A4A2A"
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "walk",
+   "s": [
+    0
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "smith"
+    }
+   ],
+   "tag": "DECEMBER 8, 2026",
+   "labels": [
+    {
+     "text": "TUESDAY",
+     "at": "tuesday",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "BEYOND CONTROL",
+     "at": "control",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "BRAD SMITH",
+    "sub": "MICROSOFT PRESIDENT",
+    "at": "smith"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    2
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NOT A CRITIC",
+     "at": "critic",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    3
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "BUILDS AI",
+     "at": 0.04
+    },
+    {
+     "name": "shopping",
+     "label": "SELLS AI",
+     "at": 0.25
+    },
+    {
+     "name": "brain",
+     "label": "2 BIG LABS",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    4
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "official",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "STOP A MODEL",
+     "at": "stop",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    5
+   ],
+   "left": {
+    "who": "smith",
+    "title": "REAL ALARM?",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "founder",
+    "title": "BUSINESS MOVE?",
+    "emotion": "thinking",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6,
+    7,
+    8
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "PROVEN",
+     "at": "proven",
+     "color": "lime"
+    },
+    {
+     "text": "DEBATED",
+     "at": "debated",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "AVA",
+    "sub": "MYTH DUG UP",
+    "at": "proven"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "The Warning Nobody Expected",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    9,
+    10
+   ],
+   "time": "day",
+   "tag": "MICROSOFT \u00b7 REDMOND"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    11,
+    12
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "ALARMED",
+     "at": "alarmed",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    13
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "WHITE PAPER",
+     "text": "FASTER THAN WE CAN KEEP YOU SAFE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "WARNING",
+    "at": "faster",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    14
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "OUTRUN",
+     "at": "outrun",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "SOURCE",
+    "sub": "ABC NEWS",
+    "at": "abc"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    15
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "WON'T SAVE ITSELF",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "NO SELF-BRAKE",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    16
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "founder",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "RACING",
+     "at": "racing",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    17
+   ],
+   "time": "night",
+   "tag": "WASHINGTON"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    18
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "MUCH RISKIER",
+     "at": "riskier",
+     "color": "red"
+    },
+    {
+     "text": "ACCIDENT",
+     "at": "accident",
+     "color": "red"
+    }
+   ],
+   "stamp": {
+    "text": "GEEKWIRE",
+    "at": "geekwire",
+    "color": "gold"
+   }
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    19,
+    20
+   ],
+   "count": 12,
+   "emotion": "thinking",
+   "at": 0.05
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    21,
+    22
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WHY NOW?",
+     "at": "why",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Perfect Storm",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    23,
+    24
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "PERFECT STORM",
+     "at": 0.04
+    },
+    {
+     "name": "calendar",
+     "label": "2026",
+     "top": "YEAR",
+     "text": "2026",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    25,
+    26,
+    27
+   ],
+   "icons": [
+    {
+     "name": "brain",
+     "label": "AI EVADES",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "ATTACKS SURGE",
+     "at": 0.25
+    },
+    {
+     "name": "clock",
+     "label": "PATCHES LAG",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    28
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "REAL INCIDENTS",
+     "at": "incidents",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    29
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "JUNE",
+     "text": "AI AGENT ENTERS AUSTRALIAN HEALTH PORTAL",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "OPENAI AGENT",
+    "at": "openai",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    30
+   ],
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "hold",
+   "labels": [
+    {
+     "text": "HUGGING FACE",
+     "at": "hugging face",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    31
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "NEXTGOV",
+     "text": "HUGGING FACE BREACH",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "JULY",
+    "at": "breach",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    32,
+    33
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hacker",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NOT ROBOTS",
+     "at": "robots",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    34
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "CUSTOMERS' PROBLEM",
+     "at": "customers",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    35
+   ],
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "KEPT COMING",
+     "at": "coming",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    36
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "BANKING",
+     "at": 0.04
+    },
+    {
+     "name": "phone",
+     "label": "TRAVEL & COMMS",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    37
+   ],
+   "places": [
+    {
+     "name": "CANADA"
+    },
+    {
+     "name": "OTTAWA"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    38,
+    39
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "SAME DAY",
+     "at": "same day",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    40
+   ],
+   "value": {
+    "from": 0,
+    "to": 1329,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "FLAWS FIXED IN ONE UPDATE",
+   "icon": "warning"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    41
+   ],
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "idle",
+   "labels": [
+    {
+     "text": "EXPLOITED",
+     "at": "exploited",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    42
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "amodei",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE LABS",
+     "at": "labs",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    43
+   ],
+   "value": {
+    "from": 0,
+    "to": 12,
+    "at": 0.06,
+    "prefix": "6-",
+    "suffix": ""
+   },
+   "caption": "MONTHS TO NEXT MODELS",
+   "icon": "hourglass"
+  },
+  {
+   "kind": "table",
+   "s": [
+    44
+   ],
+   "items": [
+    {
+     "type": "photo",
+     "title": "WHICH LABS?",
+     "text": "NOT NAMED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "UNNAMED",
+    "at": "name",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "Five Steps and an Emergency Brake",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    45,
+    46
+   ],
+   "time": "day",
+   "tag": "CONGRESS \u00b7 2027"
+  },
+  {
+   "kind": "list",
+   "s": [
+    47,
+    48
+   ],
+   "number": 1,
+   "text": "LIMIT DANGEROUS AI",
+   "who": "smith",
+   "emotion": "confident"
+  },
+  {
+   "kind": "list",
+   "s": [
+    49
+   ],
+   "number": 2,
+   "text": "GOVERNMENT TESTS",
+   "who": "smith",
+   "emotion": "confident"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    50,
+    51
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "KNOW CUSTOMERS",
+     "at": 0.04
+    },
+    {
+     "name": "laptop",
+     "label": "WATCH COMPUTE",
+     "at": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "STEP 3",
+    "at": "step three",
+    "color": "gold"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    52,
+    53
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "STEP 4 INCIDENTS",
+     "at": 0.04
+    },
+    {
+     "name": "heart",
+     "label": "STEP 5 TOGETHER",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    54,
+    55
+   ],
+   "who": "official",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "EMERGENCY BRAKE",
+     "at": "brake",
+     "color": "red"
+    },
+    {
+     "text": "HALT",
+     "at": "halt",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    56
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "COMPUTE LIMITS",
+     "text": "LIKE NUCLEAR POWER",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "FRONTIER",
+    "at": "frontier",
+    "color": "gold"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    57,
+    58,
+    59
+   ],
+   "icons": [
+    {
+     "name": "brain",
+     "label": "SELF-IMPROVING",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "ENCRYPTION",
+     "at": 0.25
+    },
+    {
+     "name": "warning",
+     "label": "LIMITS",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    60,
+    61
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "official",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "GOVERNMENT LABS",
+     "at": "laboratories",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    62
+   ],
+   "time": "day",
+   "tag": "LONDON"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    63,
+    64
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "UNDER THE SUN",
+     "at": "sun",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "BRAD SMITH",
+    "sub": "MICROSOFT PRESIDENT",
+    "at": "said"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "Not the Only Voice",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    65,
+    66
+   ],
+   "who": "amodei",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "BLOCK MODELS",
+     "at": "block",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "DARIO AMODEI",
+    "sub": "ANTHROPIC CEO",
+    "at": "amodei"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    67
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "NOVEMBER 30",
+     "text": "OPENAI: SHARED STANDARDS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "OPENAI",
+    "at": "openai",
+    "color": "gold"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    68,
+    69
+   ],
+   "left": {
+    "who": "smith",
+    "title": "MORE GOVERNMENT",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "founder",
+    "title": "INDUSTRY RULES",
+    "emotion": "thinking",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    70
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "EASY TO BEND",
+     "at": "bend",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    71,
+    72
+   ],
+   "who": "gates",
+   "set": "home",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "OPEN LETTER",
+     "at": "letter",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "BILL GATES",
+    "sub": "MICROSOFT CO-FOUNDER",
+    "at": "gates"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    73,
+    74
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "BILL GATES",
+     "text": "BRAD IS RIGHT",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "BACKED",
+    "at": "right",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    75
+   ],
+   "time": "day",
+   "tag": "CALIFORNIA"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    76
+   ],
+   "who": "official",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "INDEPENDENT AUDITORS",
+     "at": "auditors",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "CALIFORNIA BILL",
+    "sub": "BONTA AND BECKER",
+    "at": "bonta"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    77,
+    78
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "AI ACTION PLAN",
+     "top": "JULY",
+     "text": "2025",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "WIN THE RACE",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    79,
+    80
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "ONE STANDARD",
+     "top": "MARCH",
+     "text": "2026",
+     "at": 0.04
+    },
+    {
+     "name": "hourglass",
+     "label": "DELAY RELEASES",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    81
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "official"
+    }
+   ],
+   "labels": [
+    {
+     "text": "A BIG LAW?",
+     "at": "law",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    82,
+    83
+   ],
+   "who": "official",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "UNREALISTIC",
+     "at": "unrealistic",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "DAVID COHEN",
+    "sub": "FORMER CIA DEPUTY DIRECTOR",
+    "at": "cohen"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "The Fox and the Henhouse",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    84,
+    85
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE TWIST",
+     "at": "twist",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    86
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "title": "TERM",
+     "text": "REGULATORY CAPTURE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "CAPTURE",
+    "at": "capture",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    87,
+    88,
+    89
+   ],
+   "left": {
+    "who": "smith",
+    "title": "CAN AFFORD IT",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "founder",
+    "title": "CANNOT",
+    "emotion": "sad",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "LOCK-IN?",
+    "at": "lock",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    90,
+    91
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "HUGE CONCERN",
+     "at": "concern",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    92
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "founder",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SMALL DEVS SPARED",
+     "at": "smaller",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    93,
+    94
+   ],
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "MICROSOFT PAYS",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "CLOUD CHECKS",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    95
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "smith",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SMALL COST",
+     "at": "small",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    96
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "SAID BEFORE",
+     "at": "before",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    97,
+    98,
+    99
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "2023",
+     "text": "MICROSOFT PROPOSED AI LICENSING",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NOT LAW",
+    "at": "become law",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    100,
+    101
+   ],
+   "who": "founder",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "JUST STOP?",
+     "at": "stopping",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    102,
+    103
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "smith",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "MEDICAL",
+     "at": "medical",
+     "color": "lime"
+    },
+    {
+     "text": "ONLY THE MOST DANGEROUS",
+     "at": "dangerous",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER SIX"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    104
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "LET'S DIG",
+     "at": "dig",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    105
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "DECEMBER 8",
+     "text": "AI SLIPPING BEYOND OUR CONTROL",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    106
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "FIVE STEPS",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "HALT POWER",
+     "at": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    107
+   ],
+   "left": {
+    "who": "amodei",
+    "title": "ANTHROPIC PLAN",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "gates",
+    "title": "GATES: AGREE",
+    "emotion": "smile",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    108,
+    109
+   ],
+   "who": "smith",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WARNING OR PUSH?",
+     "at": "push",
+     "color": "red"
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    110
+   ],
+   "left": {
+    "who": "official",
+    "title": "PROTECT PUBLIC",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "founder",
+    "title": "PROTECT GIANTS",
+    "emotion": "worried",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    111
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "CONGRESS",
+     "at": 0.04
+    },
+    {
+     "name": "hourglass",
+     "label": "WILL IT ACT?",
+     "at": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    112,
+    113
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "RACE CHANGED",
+     "at": "race",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    114
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "official",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHO HOLDS IT?",
+     "at": "hold",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    115,
+    116
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "STILL BEING DUG UP"
+   }
+  }
+ ]
+}
