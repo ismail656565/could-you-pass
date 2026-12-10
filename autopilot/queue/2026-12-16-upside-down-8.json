@@ -2,8 +2,8 @@
  "id": "upside-down-8",
  "publishAt": "12:00",
  "youtube": {
-  "title": "Upside Down Flag Quiz #8: Spot the Real Finland – Can You Get 5/5? 🙃 #shorts",
-  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Finland, Cyprus, DR Congo, Seychelles and Bosnia and Herzegovina.\nComment your score out of 5 👇\n\nFollow – Upside Down Flag Quiz #9 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "title": "Upside Down Flag Quiz #8: Spot the Real Finland – Can You Get 4/4? 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Finland, Cyprus, DR Congo and Bosnia and Herzegovina.\nComment your score out of 4 👇\n\nFollow – Upside Down Flag Quiz #9 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "upside down flag quiz",
    "flag quiz",
@@ -13,29 +13,28 @@
    "finland flag",
    "cyprus flag",
    "dr congo flag",
-   "seychelles flag",
    "bosnia flag",
    "geography quiz",
    "shorts"
   ],
-  "comment": "Follow for #9 soon 🔔 Comment your score /5 AND your country 👇 We pick countries from the comments for the next episodes!\nWhich flag do YOU always see upside down? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #9 soon 🔔 Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!\nWhich flag do YOU always see upside down? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "upside-down-8",
   "type": "flagduel",
   "title": "Upside Down Flag Quiz #8",
   "ask": "WHICH IS THE REAL",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #9 SOON",
   "rounds": [
    {
@@ -51,10 +50,10 @@
     },
     "winner": "a",
     "lines": {
-     "q": "One is flipped. Which is the real Finland? Left, or right?",
-     "a": "Left! The blue cross sits closer to the pole."
+     "q": "One is flipped. Which is the real Finland?",
+     "a": "Left! The cross hugs the pole."
     },
-    "think": 2.6
+    "think": 2.0
    },
    {
     "level": "MEDIUM",
@@ -70,9 +69,9 @@
     "winner": "b",
     "lines": {
      "q": "The real Cyprus?",
-     "a": "Right! The island on top, two olive branches below."
+     "a": "Right! The island on top."
     },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -88,25 +87,7 @@
     "winner": "b",
     "lines": {
      "q": "The real DR Congo?",
-     "a": "Right! The yellow star sits top left, by the pole."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "SEYCHELLES",
-    "a": {
-     "flag": "sc",
-     "name": "Seychelles"
-    },
-    "b": {
-     "flag": "fake/sc-mirror",
-     "name": "Fake"
-    },
-    "winner": "a",
-    "lines": {
-     "q": "The real Seychelles?",
-     "a": "Left! Five bands fan out from the bottom left corner."
+     "a": "Right! The star sits top left."
     },
     "think": 1.9
    },
@@ -124,9 +105,9 @@
     "winner": "a",
     "lines": {
      "q": "Last one. The real Bosnia and Herzegovina?",
-     "a": "Left! Stars run down the left of the triangle. Got all five? Go again!"
+     "a": "Left! The stars run down the left. Go again!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }

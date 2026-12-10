@@ -2,8 +2,8 @@
  "id": "real-fake-flag-15",
  "publishAt": "21:00",
  "youtube": {
-  "title": "Real or Fake Flag? #15 Spot the Real Bahrain – Can You Get 5/5? 🧐 #shorts",
-  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Bahrain (National Day 16 December), Trinidad and Tobago, Qatar (National Day 18 December), Tonga and Saint Kitts and Nevis.\nComment your score out of 5 👇\n\nFollow – Real or Fake Flag #16 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "title": "Real or Fake Flag? #15 Spot the Real Bahrain – Can You Get 4/4? 🧐 #shorts",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Bahrain (National Day 16 December), Qatar (National Day 18 December), Tonga and Saint Kitts and Nevis.\nComment your score out of 4 👇\n\nFollow – Real or Fake Flag #16 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "real or fake flag",
    "fake flag",
@@ -12,29 +12,28 @@
    "bahrain flag",
    "qatar flag",
    "bahrain vs qatar flag",
-   "trinidad and tobago flag",
    "tonga flag",
    "saint kitts and nevis flag",
    "shorts"
   ],
-  "comment": "Follow for #16 soon 🔔 Did you count the points? Comment your score /5 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #16 soon 🔔 Did you count the points? Comment your score /4 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "real-fake-flag-15",
   "type": "flagduel",
   "title": "Real or Fake Flag? #15",
   "ask": "WHICH IS THE REAL",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #16 SOON",
   "rounds": [
    {
@@ -51,27 +50,9 @@
     "winner": "b",
     "lines": {
      "q": "Count the points. Which is the real Bahrain?",
-     "a": "Right! Five white points, one for each pillar of Islam."
+     "a": "Right! Five white points."
     },
-    "think": 2.6
-   },
-   {
-    "level": "MEDIUM",
-    "target": "TRINIDAD & TOBAGO",
-    "a": {
-     "flag": "fake/tt-mirror",
-     "name": "Fake"
-    },
-    "b": {
-     "flag": "tt",
-     "name": "Trinidad and Tobago"
-    },
-    "winner": "b",
-    "lines": {
-     "q": "The real Trinidad and Tobago?",
-     "a": "Right! The black band starts top left."
-    },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -87,9 +68,9 @@
     "winner": "a",
     "lines": {
      "q": "The real Qatar? Count again.",
-     "a": "Left! Nine white points on maroon."
+     "a": "Left! Nine white points."
     },
-    "think": 2.0
+    "think": 1.9
    },
    {
     "level": "HARD",
@@ -105,7 +86,7 @@
     "winner": "a",
     "lines": {
      "q": "The real Tonga?",
-     "a": "Left! The red cross sits by the pole."
+     "a": "Left! The cross sits by the pole."
     },
     "think": 1.9
    },
@@ -123,9 +104,9 @@
     "winner": "b",
     "lines": {
      "q": "Last one. The real Saint Kitts and Nevis?",
-     "a": "Right! The black band rises from bottom left. Got all five? Go again!"
+     "a": "Right! The band rises from bottom left. Go again!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }

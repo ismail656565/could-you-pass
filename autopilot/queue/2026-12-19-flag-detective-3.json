@@ -1,0 +1,141 @@
+{
+ "id": "flag-detective-3",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Detective #3: Can You Spot Every Fake? 🔎 #shorts",
+  "description": "Four flags are fakes – find the real one. The last case is a mystery flag 🔎 China, Pakistan, Kazakhstan, Seychelles and Brunei.\nComment your score out of 5 👇\n\nFollow for more case files! 🌍\n\n#flagquiz #flags #geography #guesstheflag #detective #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music and sounds: original.",
+  "tags": [
+   "flag quiz",
+   "flag detective",
+   "spot the fake flag",
+   "real or fake flag",
+   "guess the flag",
+   "china flag",
+   "pakistan flag",
+   "kazakhstan flag",
+   "seychelles flag",
+   "brunei flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Case closed? Comment your score /5 AND your country 👇\nWhich flag should we investigate next? 🔎\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "type": "gameshow",
+  "theme": "flag-investigators",
+  "format": "short",
+  "levelCards": false,
+  "timing": {
+   "enter": 0.5,
+   "think": 2.0,
+   "reveal": 1.5,
+   "out": 0.35
+  },
+  "outro": {
+   "text": "CASE CLOSED?",
+   "sub": "GOT ALL 5? GO AGAIN!",
+   "dur": 1.2
+  },
+  "rounds": [
+   {
+    "mode": "duel",
+    "question": "WHICH IS THE REAL",
+    "target": "CHINA",
+    "flags": [
+     "fake/cn-flip",
+     "cn"
+    ],
+    "correct": 1,
+    "level": "EASY",
+    "caseNo": "0401",
+    "mark": {
+     "x": 0.8,
+     "y": 0.72,
+     "r": 0.25
+    },
+    "fact": "The big star sits top left.",
+    "q": "Case one. Which China is real?",
+    "a": "Right! The fake stars sank to the bottom."
+   },
+   {
+    "mode": "duel",
+    "question": "WHICH IS THE REAL",
+    "target": "PAKISTAN",
+    "flags": [
+     "pk",
+     "fake/pk-flip"
+    ],
+    "correct": 0,
+    "level": "MEDIUM",
+    "caseNo": "0402",
+    "mark": {
+     "x": 0.62,
+     "y": 0.55,
+     "r": 0.27
+    },
+    "fact": "The star points to the top right.",
+    "q": "Case two. The real Pakistan?",
+    "a": "Left! The fake moon is turned around."
+   },
+   {
+    "mode": "duel",
+    "question": "WHICH IS THE REAL",
+    "target": "KAZAKHSTAN",
+    "flags": [
+     "kz",
+     "fake/kz-mirror"
+    ],
+    "correct": 0,
+    "level": "HARD",
+    "caseNo": "0403",
+    "mark": {
+     "x": 0.93,
+     "y": 0.5,
+     "r": 0.2
+    },
+    "fact": "The pattern runs along the pole.",
+    "q": "Case three. The real Kazakhstan?",
+    "a": "Left! The fake pattern moved away from the pole."
+   },
+   {
+    "mode": "duel",
+    "question": "WHICH IS THE REAL",
+    "target": "SEYCHELLES",
+    "flags": [
+     "fake/sc-mirror",
+     "sc"
+    ],
+    "correct": 1,
+    "level": "EXPERT",
+    "caseNo": "0404",
+    "mark": {
+     "x": 0.85,
+     "y": 0.8,
+     "r": 0.25
+    },
+    "fact": "The rays start at the bottom by the pole.",
+    "q": "Case four. The real Seychelles?",
+    "a": "Right! The fake rays start on the wrong side."
+   },
+   {
+    "mode": "choice",
+    "question": "WHO IS THIS?",
+    "flags": [
+     "bn"
+    ],
+    "options": [
+     "OMAN",
+     "BRUNEI",
+     "MALDIVES",
+     "EAST TIMOR"
+    ],
+    "correct": 1,
+    "level": "LEGEND",
+    "caseNo": "0405",
+    "fact": "Yellow, with white and black stripes.",
+    "q": "Last case. Who is this?",
+    "a": "Brunei! Got all five? Go again!"
+   }
+  ]
+ }
+}

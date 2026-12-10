@@ -2,8 +2,8 @@
  "id": "upside-down-6",
  "publishAt": "16:00",
  "youtube": {
-  "title": "Upside Down Flag Quiz #6: Spot the Real India – Can You Get 5/5? 🙃 #shorts",
-  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 India, South Africa, Sweden, Czechia and Mozambique.\nComment your score out of 5 👇\n\nFollow – Upside Down Flag Quiz #7 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "title": "Upside Down Flag Quiz #6: Spot the Real India – Can You Get 4/4? 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 India, Sweden, Czechia and Mozambique.\nComment your score out of 4 👇\n\nFollow – Upside Down Flag Quiz #7 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "upside down flag quiz",
    "flag quiz",
@@ -11,68 +11,49 @@
    "spot the real flag",
    "flags of the world",
    "india flag",
-   "south africa flag",
    "sweden flag",
    "czech flag",
    "mozambique flag",
    "geography quiz",
    "shorts"
   ],
-  "comment": "Follow for #7 soon 🔔 Comment your score /5 AND your country 👇 We pick countries from the comments for the next episodes!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #7 soon 🔔 Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "upside-down-6",
   "type": "flagduel",
   "title": "Upside Down Flag Quiz #6",
   "ask": "WHICH IS THE REAL",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #7 SOON",
   "rounds": [
    {
     "level": "EASY",
     "target": "INDIA",
     "a": {
-     "flag": "fake/in-flip",
-     "name": "Fake"
-    },
-    "b": {
      "flag": "in",
      "name": "India"
     },
-    "winner": "b",
-    "lines": {
-     "q": "One is upside down. Which is the real India?",
-     "a": "Right! Saffron on top, green at the bottom."
-    },
-    "think": 2.6
-   },
-   {
-    "level": "MEDIUM",
-    "target": "SOUTH AFRICA",
-    "a": {
-     "flag": "za",
-     "name": "South Africa"
-    },
     "b": {
-     "flag": "fake/za-flip",
+     "flag": "fake/in-flip",
      "name": "Fake"
     },
     "winner": "a",
     "lines": {
-     "q": "The real South Africa?",
-     "a": "Left! Red on top, blue below."
+     "q": "One is upside down. Which is the real India?",
+     "a": "Left! Saffron on top."
     },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -88,9 +69,9 @@
     "winner": "b",
     "lines": {
      "q": "The real Sweden?",
-     "a": "Right! The cross sits closer to the pole."
+     "a": "Right! The cross hugs the pole."
     },
-    "think": 2.0
+    "think": 1.9
    },
    {
     "level": "HARD",
@@ -106,7 +87,7 @@
     "winner": "b",
     "lines": {
      "q": "The real Czechia?",
-     "a": "Right! The blue triangle points away from the pole."
+     "a": "Right! The triangle sits at the pole."
     },
     "think": 1.9
    },
@@ -124,9 +105,9 @@
     "winner": "a",
     "lines": {
      "q": "Last one. The real Mozambique?",
-     "a": "Left! Green on top, yellow at the bottom. Got all five? Go again!"
+     "a": "Left! Green on top. Go again!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }

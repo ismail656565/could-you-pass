@@ -3,7 +3,7 @@
  "publishAt": "21:00",
  "youtube": {
   "title": "Real or Fake Flag? #16 Spot the Real Vatican City – You Asked for It 🧐 #shorts",
-  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Vatican City (you asked for it!), Micronesia, Nauru, Comoros and the Marshall Islands.\nComment your score out of 5 👇\n\nFollow – Real or Fake Flag #17 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Vatican City (you asked for it!), Micronesia, Nauru and the Marshall Islands.\nComment your score out of 4 👇\n\nFollow – Real or Fake Flag #17 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "real or fake flag",
    "fake flag",
@@ -12,28 +12,27 @@
    "vatican city flag",
    "micronesia flag",
    "nauru flag",
-   "comoros flag",
    "marshall islands flag",
    "shorts"
   ],
-  "comment": "Follow for #17 soon 🔔 Vatican City was YOUR idea – comment your score /5 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #17 soon 🔔 Vatican City was YOUR idea – comment your score /4 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "real-fake-flag-16",
   "type": "flagduel",
   "title": "Real or Fake Flag? #16",
   "ask": "WHICH IS THE REAL",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #17 SOON",
   "rounds": [
    {
@@ -50,9 +49,9 @@
     "winner": "a",
     "lines": {
      "q": "You asked for it. Which is the real Vatican City?",
-     "a": "Left! Yellow by the pole, the keys on white."
+     "a": "Left! Yellow by the pole."
     },
-    "think": 2.6
+    "think": 2.0
    },
    {
     "level": "MEDIUM",
@@ -68,9 +67,9 @@
     "winner": "b",
     "lines": {
      "q": "Count the stars. The real Micronesia?",
-     "a": "Right! Four stars, one for each state."
+     "a": "Right! Four stars, four states."
     },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -86,25 +85,7 @@
     "winner": "b",
     "lines": {
      "q": "The real Nauru?",
-     "a": "Right! The star sits below the line, just like Nauru sits below the equator."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "COMOROS",
-    "a": {
-     "flag": "fake/km-mirror",
-     "name": "Fake"
-    },
-    "b": {
-     "flag": "km",
-     "name": "Comoros"
-    },
-    "winner": "b",
-    "lines": {
-     "q": "The real Comoros?",
-     "a": "Right! The green triangle starts at the pole."
+     "a": "Right! The star sits below the line."
     },
     "think": 1.9
    },
@@ -122,9 +103,9 @@
     "winner": "a",
     "lines": {
      "q": "Last one. The real Marshall Islands?",
-     "a": "Left! Orange on top, white below. Got all five? Go again!"
+     "a": "Left! Orange on top. Go again!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }

@@ -1,0 +1,111 @@
+{
+ "id": "flag-duel-24",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flag Quiz #24: Which One Is Romania? Can You Get 4/4? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Poland, Latvia, Ghana and Romania.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow for more flag quizzes! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "poland vs monaco",
+   "latvia vs austria",
+   "ghana vs cameroon",
+   "romania vs chad",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 Play with a friend – first to 4/4 wins!\nRomania or Chad – could YOU tell? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-24",
+  "type": "flagduel",
+  "title": "Who Is ROMANIA? Left or Right?",
+  "kicker": "FIRST TO 4/4 WINS",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "POLAND",
+    "a": {
+     "flag": "pl",
+     "name": "Poland"
+    },
+    "b": {
+     "flag": "mc",
+     "name": "Monaco"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Poland? Left, or right?",
+     "a": "Left! White on top."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "LATVIA",
+    "a": {
+     "flag": "lv",
+     "name": "Latvia"
+    },
+    "b": {
+     "flag": "at",
+     "name": "Austria"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Latvia?",
+     "a": "Left! Darker red, thin white."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "GHANA",
+    "a": {
+     "flag": "cm",
+     "name": "Cameroon"
+    },
+    "b": {
+     "flag": "gh",
+     "name": "Ghana"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Ghana?",
+     "a": "Right! The black star."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "ROMANIA",
+    "a": {
+     "flag": "td",
+     "name": "Chad"
+    },
+    "b": {
+     "flag": "ro",
+     "name": "Romania"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Romania?",
+     "a": "Right! The lighter blue. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

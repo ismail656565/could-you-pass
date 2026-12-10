@@ -2,8 +2,8 @@
  "id": "upside-down-7",
  "publishAt": "12:00",
  "youtube": {
-  "title": "Upside Down Flag Quiz #7: Spot the Real Brazil – Can You Get 5/5? 🙃 #shorts",
-  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Brazil, Colombia, the Bahamas, Guyana and Bangladesh.\nComment your score out of 5 👇\n\nFollow – Upside Down Flag Quiz #8 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "title": "Upside Down Flag Quiz #7: Spot the Real Brazil – Can You Get 4/4? 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Brazil, Colombia, the Bahamas and Bangladesh.\nComment your score out of 4 👇\n\nFollow – Upside Down Flag Quiz #8 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "upside down flag quiz",
    "flag quiz",
@@ -13,29 +13,28 @@
    "brazil flag",
    "colombia flag",
    "bahamas flag",
-   "guyana flag",
    "bangladesh flag",
    "geography quiz",
    "shorts"
   ],
-  "comment": "Follow for #8 soon 🔔 Comment your score /5 AND your country 👇 We pick countries from the comments for the next episodes!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #8 soon 🔔 Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "upside-down-7",
   "type": "flagduel",
   "title": "Upside Down Flag Quiz #7",
   "ask": "WHICH IS THE REAL",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #8 SOON",
   "rounds": [
    {
@@ -52,9 +51,9 @@
     "winner": "a",
     "lines": {
      "q": "One is upside down. Which is the real Brazil?",
-     "a": "Left! The banner reads Order and Progress, in Portuguese."
+     "a": "Left! The banner reads Order and Progress."
     },
-    "think": 2.6
+    "think": 2.0
    },
    {
     "level": "MEDIUM",
@@ -70,9 +69,9 @@
     "winner": "a",
     "lines": {
      "q": "The real Colombia?",
-     "a": "Left! Yellow on top, and it fills half the flag."
+     "a": "Left! Yellow on top."
     },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -88,25 +87,7 @@
     "winner": "b",
     "lines": {
      "q": "The real Bahamas?",
-     "a": "Right! The black triangle points away from the pole."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "GUYANA",
-    "a": {
-     "flag": "gy",
-     "name": "Guyana"
-    },
-    "b": {
-     "flag": "fake/gy-mirror",
-     "name": "Fake"
-    },
-    "winner": "a",
-    "lines": {
-     "q": "The real Guyana?",
-     "a": "Left! The Golden Arrowhead points away from the pole."
+     "a": "Right! The triangle sits at the pole."
     },
     "think": 1.9
    },
@@ -124,9 +105,9 @@
     "winner": "b",
     "lines": {
      "q": "Last one. The real Bangladesh?",
-     "a": "Right! The red disc sits a bit closer to the pole. Got all five? Go again!"
+     "a": "Right! The disc leans to the pole. Go again!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }

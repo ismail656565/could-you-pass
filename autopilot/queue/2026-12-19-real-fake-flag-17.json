@@ -3,7 +3,7 @@
  "publishAt": "21:00",
  "youtube": {
   "title": "Real or Fake Flag? #17 Spot the Real Mexico – You Asked for It 🧐 #shorts",
-  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Mexico (you asked for it!), the Dominican Republic, Uruguay, Belize and Barbados.\nComment your score out of 5 👇\n\nFollow – Real or Fake Flag #18 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Mexico (you asked for it!), the Dominican Republic, Uruguay and Barbados.\nComment your score out of 4 👇\n\nFollow – Real or Fake Flag #18 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "real or fake flag",
    "fake flag",
@@ -12,28 +12,27 @@
    "mexico flag",
    "dominican republic flag",
    "uruguay flag",
-   "belize flag",
    "barbados flag",
    "shorts"
   ],
-  "comment": "Follow for #18 soon 🔔 Mexico was YOUR idea – comment your score /5 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #18 soon 🔔 Mexico was YOUR idea – comment your score /4 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "real-fake-flag-17",
   "type": "flagduel",
   "title": "Real or Fake Flag? #17",
   "ask": "WHICH IS THE REAL",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #18 SOON",
   "rounds": [
    {
@@ -50,9 +49,9 @@
     "winner": "b",
     "lines": {
      "q": "You asked for it. Which is the real Mexico?",
-     "a": "Right! The eagle stands on a cactus, eating a snake."
+     "a": "Right! The eagle eats a snake."
     },
-    "think": 2.6
+    "think": 2.0
    },
    {
     "level": "MEDIUM",
@@ -68,9 +67,9 @@
     "winner": "b",
     "lines": {
      "q": "The real Dominican Republic?",
-     "a": "Right! Blue in the top corner by the pole."
+     "a": "Right! Blue in the top corner."
     },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -86,25 +85,7 @@
     "winner": "a",
     "lines": {
      "q": "The real Uruguay?",
-     "a": "Left! The Sun of May shines by the pole."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "BELIZE",
-    "a": {
-     "flag": "fake/bz-detail",
-     "name": "Fake"
-    },
-    "b": {
-     "flag": "bz",
-     "name": "Belize"
-    },
-    "winner": "b",
-    "lines": {
-     "q": "The real Belize?",
-     "a": "Right! A green leafy wreath around the emblem."
+     "a": "Left! The sun sits by the pole."
     },
     "think": 1.9
    },
@@ -122,9 +103,9 @@
     "winner": "a",
     "lines": {
      "q": "Last one. The real Barbados?",
-     "a": "Left! A black trident in the middle. Got all five? Go again!"
+     "a": "Left! The black trident. Go again!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }

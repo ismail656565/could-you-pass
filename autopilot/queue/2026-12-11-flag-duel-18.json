@@ -2,8 +2,8 @@
  "id": "flag-duel-18",
  "publishAt": "12:00",
  "youtube": {
-  "title": "Flag Quiz #18: Which One Is Burkina Faso? Can You Get 5/5? 🌍 #shorts",
-  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Poland, Guinea, Slovenia, Iceland and Burkina Faso – Burkina Faso celebrates Republic Day on December 11!\nComment your score out of 5 👇 Play with a friend – first to 5/5 wins!\n\nFollow – Flag Quiz #19 drops tomorrow! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "title": "Flag Quiz #18: Which One Is Burkina Faso? Can You Get 4/4? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Poland, Guinea, Slovenia and Burkina Faso – Burkina Faso celebrates Republic Day on December 11!\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow – Flag Quiz #19 drops tomorrow! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
@@ -11,28 +11,27 @@
    "poland vs indonesia",
    "guinea vs mali",
    "slovenia vs slovakia",
-   "iceland vs norway",
    "burkina faso flag",
    "geography quiz",
    "shorts"
   ],
-  "comment": "Follow for #19 tomorrow 🔔 Comment your score /5 AND your country 👇 Play with a friend – first to 5/5 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #19 tomorrow 🔔 Comment your score /4 AND your country 👇 Play with a friend – first to 5/4 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "flag-duel-18",
   "type": "flagduel",
   "title": "Who Is BURKINA FASO? Left or Right?",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #19 TOMORROW",
   "rounds": [
    {
@@ -49,9 +48,9 @@
     "winner": "a",
     "lines": {
      "q": "Who is Poland? Left, or right?",
-     "a": "Left! White on top. Indonesia puts red on top."
+     "a": "Left! White on top."
     },
-    "think": 2.6
+    "think": 2.0
    },
    {
     "level": "MEDIUM",
@@ -67,9 +66,9 @@
     "winner": "a",
     "lines": {
      "q": "Who is Guinea?",
-     "a": "Left! Red starts at the pole. Mali starts with green."
+     "a": "Left! Red starts at the pole."
     },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -85,25 +84,7 @@
     "winner": "b",
     "lines": {
      "q": "Who is Slovenia?",
-     "a": "Right! The shield with three white peaks sits up in the corner."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "ICELAND",
-    "a": {
-     "flag": "is",
-     "name": "Iceland"
-    },
-    "b": {
-     "flag": "no",
-     "name": "Norway"
-    },
-    "winner": "a",
-    "lines": {
-     "q": "Who is Iceland?",
-     "a": "Left! Blue with a red cross."
+     "a": "Right! The shield with three peaks."
     },
     "think": 1.9
    },
@@ -121,9 +102,9 @@
     "winner": "b",
     "lines": {
      "q": "Last one. Who is Burkina Faso?",
-     "a": "Right! Red over green with a yellow star. Today is its Republic Day! Follow for number nineteen! Go again!"
+     "a": "Right! Red, green, yellow star. Follow for number nineteen!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }

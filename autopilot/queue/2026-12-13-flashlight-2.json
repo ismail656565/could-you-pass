@@ -3,7 +3,7 @@
  "publishAt": "16:00",
  "youtube": {
   "title": "Flashlight Flag Quiz #2: Who's Hiding in the Dark? 🔦 #shorts",
-  "description": "The light moves fast – can you name the flag from tiny glimpses? 🔦 3 flags revealed, the last one is up to YOU. Last episode's mystery flag was Saint Lucia – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for Flashlight Flag Quiz #3! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "description": "The light moves fast – can you name the flag from tiny glimpses? 🔦 2 flags revealed, the last one is up to YOU. Last episode's mystery flag was Saint Lucia – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for Flashlight Flag Quiz #3! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
@@ -12,7 +12,6 @@
    "flags of the world",
    "south korea flag",
    "nepal flag",
-   "kiribati flag",
    "geography quiz",
    "shorts"
   ],
@@ -26,10 +25,10 @@
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.08,
   "timing": {
-   "sweep": 2.9,
+   "sweep": 2.6,
    "gap": 0.1,
    "tail": 0.45,
-   "outro": 1.3
+   "outro": 1.0
   },
   "cast": [
    {
@@ -77,17 +76,12 @@
     ],
     "lines": {
      "q": "Quick! Who's hiding in the dark?",
-     "a": "South Korea! Red and blue in the middle, black bars around it."
+     "a": "South Korea! Black bars around it."
     },
     "guesses": [
      {
-      "who": 0,
-      "text": "Black lines on white... Japan?",
-      "correct": false
-     },
-     {
       "who": 2,
-      "text": "Japan has no lines! South Korea!",
+      "text": "Red and blue swirl! South Korea!",
       "correct": true
      }
     ]
@@ -119,61 +113,13 @@
      ]
     ],
     "lines": {
-     "q": "Flag two!",
-     "a": "Nepal! The only national flag that is not a rectangle."
+     "q": "Flag two! Eyes open!",
+     "a": "Nepal! Not even a rectangle."
     },
     "guesses": [
-     {
-      "who": 1,
-      "text": "A blue edge and a moon... Turkey?",
-      "correct": false
-     },
      {
       "who": 0,
       "text": "That's not even a rectangle! Nepal!",
-      "correct": true
-     }
-    ]
-   },
-   {
-    "flag": "ki",
-    "name": "KIRIBATI",
-    "radius": 0.085,
-    "path": [
-     [
-      0.08,
-      0.3
-     ],
-     [
-      0.36,
-      0.86
-     ],
-     [
-      0.52,
-      0.4
-     ],
-     [
-      0.74,
-      0.76
-     ],
-     [
-      0.92,
-      0.16
-     ]
-    ],
-    "lines": {
-     "q": "Flag three. Eyes open!",
-     "a": "Kiribati! A frigatebird flying over a rising sun."
-    },
-    "guesses": [
-     {
-      "who": 1,
-      "text": "Waves and a sun... Uruguay?",
-      "correct": false
-     },
-     {
-      "who": 2,
-      "text": "There's a bird! Kiribati!",
       "correct": true
      }
     ]
@@ -213,10 +159,6 @@
      {
       "who": 0,
       "text": "Orange and yellow... a dragon?"
-     },
-     {
-      "who": 1,
-      "text": "I only saw scales!"
      },
      {
       "who": 2,

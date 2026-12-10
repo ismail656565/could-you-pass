@@ -2,8 +2,8 @@
  "id": "flag-duel-20",
  "publishAt": "12:00",
  "youtube": {
-  "title": "Flag Quiz #20: Which One Is Malta? Can You Get 5/5? 🌍 #shorts",
-  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Belgium, Malta, Hungary, Haiti and Niger – happy Republic Day, Malta (13 December)!\nComment your score out of 5 👇 Play with a friend – first to 5/5 wins!\n\nFollow – Flag Quiz #21 drops soon! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "title": "Flag Quiz #20: Which One Is Malta? Can You Get 4/4? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Belgium, Malta, Hungary and Niger – happy Republic Day, Malta (13 December)!\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow – Flag Quiz #21 drops soon! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
@@ -11,28 +11,27 @@
    "belgium vs germany",
    "malta flag",
    "hungary vs bulgaria",
-   "haiti vs liechtenstein",
    "niger vs india",
    "geography quiz",
    "shorts"
   ],
-  "comment": "Follow for #21 soon 🔔 Happy Republic Day, Malta 🇲🇹 Comment your score /5 AND your country 👇 Play with a friend – first to 5/5 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #21 soon 🔔 Happy Republic Day, Malta 🇲🇹 Comment your score /4 AND your country 👇 Play with a friend – first to 5/4 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "flag-duel-20",
   "type": "flagduel",
   "title": "Who Is MALTA? Left or Right?",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #21 SOON",
   "rounds": [
    {
@@ -49,9 +48,9 @@
     "winner": "b",
     "lines": {
      "q": "Who is Belgium? Left, or right?",
-     "a": "Right! Belgium's stripes stand up. Germany's lie down."
+     "a": "Right! Belgium's stripes stand up."
     },
-    "think": 2.6
+    "think": 2.0
    },
    {
     "level": "MEDIUM",
@@ -67,9 +66,9 @@
     "winner": "a",
     "lines": {
      "q": "Who is Malta?",
-     "a": "Left! The George Cross in the corner. Happy Republic Day, Malta!"
+     "a": "Left! The George Cross."
     },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -85,25 +84,7 @@
     "winner": "a",
     "lines": {
      "q": "Who is Hungary?",
-     "a": "Left! Red on top. Bulgaria starts with white."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "HAITI",
-    "a": {
-     "flag": "li",
-     "name": "Liechtenstein"
-    },
-    "b": {
-     "flag": "ht",
-     "name": "Haiti"
-    },
-    "winner": "b",
-    "lines": {
-     "q": "Who is Haiti?",
-     "a": "Right! Liechtenstein added its crown after both flags met at the nineteen thirty six Olympics."
+     "a": "Left! Red on top."
     },
     "think": 1.9
    },
@@ -121,9 +102,9 @@
     "winner": "b",
     "lines": {
      "q": "Last one. Who is Niger?",
-     "a": "Right! An orange circle. India has a blue wheel. Follow for number twenty one! Go again!"
+     "a": "Right! An orange circle. Follow for number twenty one!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }

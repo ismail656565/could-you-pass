@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-15",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #15: Spot the Real Sri Lanka – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Sri Lanka, Algeria, Malaysia and Vanuatu.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "sri lanka flag",
+   "algeria flag",
+   "malaysia flag",
+   "vanuatu flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-15",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #15",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "SRI LANKA",
+    "a": {
+     "flag": "fake/lk-detail",
+     "name": "Sri Lanka"
+    },
+    "b": {
+     "flag": "lk",
+     "name": "Sri Lanka"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Something is missing. Which is the real Sri Lanka?",
+     "a": "Right! The lion with a sword."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "ALGERIA",
+    "a": {
+     "flag": "dz",
+     "name": "Algeria"
+    },
+    "b": {
+     "flag": "fake/dz-detail",
+     "name": "Algeria"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Algeria?",
+     "a": "Left! The red crescent and star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "MALAYSIA",
+    "a": {
+     "flag": "my",
+     "name": "Malaysia"
+    },
+    "b": {
+     "flag": "fake/my-detail",
+     "name": "Malaysia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Malaysia?",
+     "a": "Left! The yellow crescent and star."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "VANUATU",
+    "a": {
+     "flag": "fake/vu-detail",
+     "name": "Vanuatu"
+    },
+    "b": {
+     "flag": "vu",
+     "name": "Vanuatu"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Vanuatu?",
+     "a": "Right! The two fern leaves. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

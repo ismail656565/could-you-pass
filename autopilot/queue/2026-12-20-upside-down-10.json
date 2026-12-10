@@ -1,0 +1,114 @@
+{
+ "id": "upside-down-10",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #10: Spot the Real Australia – Can You Get 4/4? 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Australia, Germany, Bhutan and the United Kingdom.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "australia flag",
+   "germany flag",
+   "bhutan flag",
+   "uk flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 We pick countries from the comments for the next episodes!\nDid the UK one get you? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "upside-down-10",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #10",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "AUSTRALIA",
+    "a": {
+     "flag": "au",
+     "name": "Australia"
+    },
+    "b": {
+     "flag": "fake/au-flip",
+     "name": "Australia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "One is upside down. Which is the real Australia?",
+     "a": "Left! The Union Jack sits top left."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "GERMANY",
+    "a": {
+     "flag": "fake/de-flip",
+     "name": "Germany"
+    },
+    "b": {
+     "flag": "de",
+     "name": "Germany"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Germany?",
+     "a": "Right! Black on top."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "BHUTAN",
+    "a": {
+     "flag": "fake/bt-flip",
+     "name": "Bhutan"
+    },
+    "b": {
+     "flag": "bt",
+     "name": "Bhutan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Bhutan?",
+     "a": "Right! Yellow starts at the pole."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "UNITED KINGDOM",
+    "a": {
+     "flag": "gb",
+     "name": "United Kingdom"
+    },
+    "b": {
+     "flag": "fake/gb-flip",
+     "name": "United Kingdom"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real United Kingdom?",
+     "a": "Left! Wide white on top, by the pole. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

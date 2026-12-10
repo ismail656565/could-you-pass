@@ -3,7 +3,7 @@
  "publishAt": "16:00",
  "youtube": {
   "title": "Flag Quiz: Which Color Is Wrong? #4 Spot the Real Germany 🎨 #shorts",
-  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 Germany, Mexico, Ghana, Jamaica and Kazakhstan.\nComment your score out of 5 👇\n\nFollow – Wrong Color Flag Quiz #5 drops soon! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), recolored versions by us. Music: original.",
+  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 Germany, Mexico, Ghana and Kazakhstan.\nComment your score out of 4 👇\n\nFollow – Wrong Color Flag Quiz #5 drops soon! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), recolored versions by us. Music: original.",
   "tags": [
    "flag quiz",
    "which color is wrong",
@@ -13,29 +13,28 @@
    "germany flag",
    "mexico flag",
    "ghana flag",
-   "jamaica flag",
    "kazakhstan flag",
    "geography quiz",
    "shorts"
   ],
-  "comment": "Follow for Wrong Color #5 soon 🔔 Comment your score /5 AND your country 👇\nWhich flag color do YOU always get wrong? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for Wrong Color #5 soon 🔔 Comment your score /4 AND your country 👇\nWhich flag color do YOU always get wrong? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "wrong-color-4",
   "type": "flagduel",
   "title": "Wrong Color Flag Quiz #4",
   "ask": "WHICH IS THE REAL",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #5 SOON",
   "bg": "night",
   "rounds": [
@@ -55,25 +54,25 @@
      "q": "One color is wrong. Which is the real Germany?",
      "a": "Left! Black, red, and gold."
     },
-    "think": 2.6
+    "think": 2.0
    },
    {
     "level": "MEDIUM",
     "target": "MEXICO",
     "a": {
-     "flag": "fake/mx-color",
-     "name": "Fake"
-    },
-    "b": {
      "flag": "mx",
      "name": "Mexico"
     },
-    "winner": "b",
+    "b": {
+     "flag": "fake/mx-color",
+     "name": "Fake"
+    },
+    "winner": "a",
     "lines": {
      "q": "The real Mexico?",
-     "a": "Right! Green, white, and red, with the eagle."
+     "a": "Left! Green, white, and red."
     },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -91,24 +90,6 @@
      "q": "The real Ghana?",
      "a": "Right! The star is black."
     },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "JAMAICA",
-    "a": {
-     "flag": "jm",
-     "name": "Jamaica"
-    },
-    "b": {
-     "flag": "fake/jm-color",
-     "name": "Fake"
-    },
-    "winner": "a",
-    "lines": {
-     "q": "The real Jamaica?",
-     "a": "Left! Green, black, and gold. No red, white, or blue."
-    },
     "think": 1.9
    },
    {
@@ -125,9 +106,9 @@
     "winner": "b",
     "lines": {
      "q": "Last one. The real Kazakhstan?",
-     "a": "Right! Sky blue with a golden sun and eagle. Got all five? Go again!"
+     "a": "Right! Sky blue and gold. Go again!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }

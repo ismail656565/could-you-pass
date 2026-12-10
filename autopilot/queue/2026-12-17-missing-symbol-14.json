@@ -2,8 +2,8 @@
  "id": "missing-symbol-14",
  "publishAt": "21:00",
  "youtube": {
-  "title": "Missing Symbol Flag Quiz #14: Spot the Real New Zealand – Can You Get 5/5? 🔍 #shorts",
-  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 New Zealand, Angola, South Sudan, Samoa and Tuvalu.\nComment your score out of 5 👇\n\nFollow – Missing Symbol #15 drops soon! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "title": "Missing Symbol Flag Quiz #14: Spot the Real New Zealand – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 New Zealand, Angola, South Sudan and Tuvalu.\nComment your score out of 4 👇\n\nFollow – Missing Symbol #15 drops soon! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "missing symbol flag quiz",
    "flag quiz",
@@ -12,28 +12,27 @@
    "new zealand flag",
    "angola flag",
    "south sudan flag",
-   "samoa flag",
    "tuvalu flag",
    "shorts"
   ],
-  "comment": "Follow for #15 soon 🔔 Comment your score /5 AND your country 👇\nHow many stars did YOU count? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #15 soon 🔔 Comment your score /4 AND your country 👇\nHow many stars did YOU count? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "missing-symbol-14",
   "type": "flagduel",
   "title": "Missing Symbol Flag Quiz #14",
   "ask": "WHICH IS THE REAL",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #15 SOON",
   "rounds": [
    {
@@ -49,28 +48,28 @@
     },
     "winner": "b",
     "lines": {
-     "q": "Something is missing. Which is the real New Zealand? Left, or right?",
-     "a": "Right! Four red stars of the Southern Cross."
+     "q": "Something is missing. Which is the real New Zealand?",
+     "a": "Right! Four red stars."
     },
-    "think": 2.6
+    "think": 2.0
    },
    {
     "level": "MEDIUM",
     "target": "ANGOLA",
     "a": {
-     "flag": "ao",
-     "name": "Angola"
-    },
-    "b": {
      "flag": "fake/ao-detail",
      "name": "Fake"
     },
-    "winner": "a",
+    "b": {
+     "flag": "ao",
+     "name": "Angola"
+    },
+    "winner": "b",
     "lines": {
      "q": "The real Angola?",
-     "a": "Left! A half gear, a machete, and a star."
+     "a": "Right! Gear, machete, and star."
     },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -86,25 +85,7 @@
     "winner": "a",
     "lines": {
      "q": "The real South Sudan?",
-     "a": "Left! A gold star on the blue triangle."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "SAMOA",
-    "a": {
-     "flag": "fake/ws-detail",
-     "name": "Fake"
-    },
-    "b": {
-     "flag": "ws",
-     "name": "Samoa"
-    },
-    "winner": "b",
-    "lines": {
-     "q": "The real Samoa?",
-     "a": "Right! Five white stars. The fake lost the small one."
+     "a": "Left! The gold star."
     },
     "think": 1.9
    },
@@ -122,9 +103,9 @@
     "winner": "a",
     "lines": {
      "q": "Last one. The real Tuvalu?",
-     "a": "Left! Nine gold stars, one for each island. Follow for number fifteen! Go again!"
+     "a": "Left! Nine gold stars. Follow for number fifteen!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }

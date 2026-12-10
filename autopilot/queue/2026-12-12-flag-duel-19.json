@@ -2,37 +2,36 @@
  "id": "flag-duel-19",
  "publishAt": "12:00",
  "youtube": {
-  "title": "Flag Quiz #19: Which One Is Malaysia? Can You Get 5/5? 🌍 #shorts",
-  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Japan, Austria, Malaysia, Kuwait and Moldova – Malaysia was a viewer request!\nComment your score out of 5 👇 Play with a friend – first to 5/5 wins!\n\nFollow – Flag Quiz #20 drops tomorrow! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "title": "Flag Quiz #19: Which One Is Malaysia? Can You Get 4/4? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Japan, Malaysia, Kuwait and Moldova – Malaysia was a viewer request!\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow – Flag Quiz #20 drops tomorrow! 🧠\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
    "flags of the world",
    "japan vs bangladesh",
-   "austria vs latvia",
    "malaysia vs uruguay",
    "kuwait vs uae",
    "moldova vs romania",
    "geography quiz",
    "shorts"
   ],
-  "comment": "Follow for #20 tomorrow 🔔 You asked for Malaysia 🇲🇾 Comment your score /5 AND your country 👇 Play with a friend – first to 5/5 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #20 tomorrow 🔔 You asked for Malaysia 🇲🇾 Comment your score /4 AND your country 👇 Play with a friend – first to 5/4 wins!\nWhich two flags do YOU always mix up? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "flag-duel-19",
   "type": "flagduel",
   "title": "Who Is MALAYSIA? Left or Right?",
-  "kicker": "CAN YOU GET 5/5?",
+  "kicker": "CAN YOU GET 4/4?",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
   "timing": {
-   "think": 2.6,
+   "think": 2.0,
    "move": 0.7,
    "tail": 0.2,
-   "outro": 0.6
+   "outro": 0.5
   },
-  "outroText": "GOT 5/5? HIT LIKE",
+  "outroText": "GOT 4/4? HIT LIKE",
   "outroSub": "FOLLOW – #20 TOMORROW",
   "rounds": [
    {
@@ -49,27 +48,9 @@
     "winner": "a",
     "lines": {
      "q": "Who is Japan? Left, or right?",
-     "a": "Left! A red sun on white. Bangladesh puts it on green."
+     "a": "Left! A red sun on white."
     },
-    "think": 2.6
-   },
-   {
-    "level": "MEDIUM",
-    "target": "AUSTRIA",
-    "a": {
-     "flag": "lv",
-     "name": "Latvia"
-    },
-    "b": {
-     "flag": "at",
-     "name": "Austria"
-    },
-    "winner": "b",
-    "lines": {
-     "q": "Who is Austria?",
-     "a": "Right! Brighter red, wider white stripe."
-    },
-    "think": 2.3
+    "think": 2.0
    },
    {
     "level": "HARD",
@@ -85,9 +66,9 @@
     "winner": "a",
     "lines": {
      "q": "Who is Malaysia?",
-     "a": "Left! Fourteen stripes and a crescent. Uruguay has nine stripes and a sun."
+     "a": "Left! Fourteen stripes and a crescent."
     },
-    "think": 2.0
+    "think": 1.9
    },
    {
     "level": "HARD",
@@ -103,7 +84,7 @@
     "winner": "b",
     "lines": {
      "q": "Who is Kuwait?",
-     "a": "Right! The black trapezoid. The UAE has a red bar."
+     "a": "Right! The black trapezoid."
     },
     "think": 1.9
    },
@@ -121,9 +102,9 @@
     "winner": "b",
     "lines": {
      "q": "Last one. Who is Moldova?",
-     "a": "Right! Moldova adds an eagle. Romania has none. Follow for number twenty! Go again!"
+     "a": "Right! Moldova has the eagle. Follow for number twenty!"
     },
-    "think": 1.8
+    "think": 2.2
    }
   ]
  }
