@@ -1,5 +1,100 @@
 [
  {
+  "id": "hYliGAXI5Mc",
+  "title": "This Lock Sank in 1583. Scientists Just Cracked Its Code #shorts",
+  "views": 44,
+  "start": 100,
+  "at3s": 100,
+  "mid": 31,
+  "end": 6,
+  "cliffs": [
+   {
+    "sec": 5.1,
+    "drop": 18.8,
+    "said": "Satz 1: „…Francis sank off Wales in fifteen eighty-three.…“"
+   },
+   {
+    "sec": 28.6,
+    "drop": 6.2,
+    "said": "Satz 3: „…was inside, nobody knows.…“"
+   }
+  ],
+  "curve": [
+   [
+    0.4,
+    100
+   ],
+   [
+    2.2,
+    100
+   ],
+   [
+    4.0,
+    100
+   ],
+   [
+    5.8,
+    69
+   ],
+   [
+    7.6,
+    44
+   ],
+   [
+    9.4,
+    38
+   ],
+   [
+    11.2,
+    38
+   ],
+   [
+    13.0,
+    31
+   ],
+   [
+    14.8,
+    31
+   ],
+   [
+    16.7,
+    31
+   ],
+   [
+    18.5,
+    25
+   ],
+   [
+    20.3,
+    25
+   ],
+   [
+    22.1,
+    25
+   ],
+   [
+    23.9,
+    25
+   ],
+   [
+    25.7,
+    12
+   ],
+   [
+    27.5,
+    12
+   ],
+   [
+    29.3,
+    6
+   ],
+   [
+    31.1,
+    6
+   ]
+  ]
+ },
+ {
   "id": "x2vkk4CuhS0",
   "title": "No One Had Found a Magic Bowl in Israel. Then Two Turned Up #shorts",
   "views": 65,
@@ -107,19 +202,19 @@
   "title": "Alexander's Lost Tomb? A Greek Team Says They Found It #shorts",
   "views": 103,
   "start": 107,
-  "at3s": 104,
-  "mid": 43,
+  "at3s": 100,
+  "mid": 41,
   "end": 7,
   "cliffs": [
    {
     "sec": 4.7,
-    "drop": 17.9,
+    "drop": 17.2,
     "said": "Satz 1: „…For centuries, nobody knew where Alexander the…“"
    },
    {
-    "sec": 11.2,
-    "drop": 7.2,
-    "said": "Satz 1: „…says: ten meters down, a foundation forty…“"
+    "sec": 34.0,
+    "drop": 6.9,
+    "said": "Satz 4: „…whether Alexander ever lay inside.…“"
    }
   ],
   "curve": [
@@ -129,79 +224,79 @@
    ],
    [
     2.2,
-    104
+    100
    ],
    [
     4.0,
-    104
+    100
    ],
    [
     5.8,
-    75
+    72
    ],
    [
     7.6,
-    68
+    66
    ],
    [
     9.4,
-    68
+    66
    ],
    [
     11.2,
-    61
+    59
    ],
    [
     13.0,
-    57
+    55
    ],
    [
     14.8,
-    50
+    48
    ],
    [
     16.7,
-    50
+    48
    ],
    [
     18.5,
-    43
+    41
    ],
    [
     20.3,
-    39
+    38
    ],
    [
     22.1,
-    39
+    38
    ],
    [
     23.9,
-    39
+    38
    ],
    [
     25.7,
-    39
+    38
    ],
    [
     27.5,
-    39
+    38
    ],
    [
     29.3,
-    39
+    38
    ],
    [
     31.1,
-    36
+    34
    ],
    [
     32.9,
-    25
+    24
    ],
    [
     34.8,
-    11
+    10
    ]
   ]
  },
