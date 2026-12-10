@@ -6,7 +6,7 @@ Kommentare: 13 offen → **3 Antworten**, 10 bewusst übersprungen.
 
 ## TECHNIK-PROBLEM
 - Keine Fehlläufe im Log (Uploads 10.12. FD #17 / WC #3 / RoF #13 ok, QA grün, Kommentare laufen). CTR-Abruf weiter HttpError 400 (bekannt, kein Fix nötig – Studio-Werte).
-- **Hinweis:** Am 9.12. ≈ 21:18/21:30 Berlin erschienen zwei Videos, die **nicht aus unserer Queue** stammen: Short „Can You Guess All 5 Flags Without Their Symbols?“ (Zd0TLx5-ehA, 614 Views) und Long „Guess the Flag by Visual Illusion | 53 Flags“ (TB08SPmIJ0c, 14 Views). Vermutlich Hand-Upload des Besitzers → nicht anfassen, in der Diagnose wie normale Videos mitzählen; 7-Tage-Länderregel gilt für ihre Flaggen nicht (Inhalt unbekannt).
+- **Geklärt (Besitzer, 10.12. 06:40):** Die zwei Videos vom 9.12. abends sind Hand-Uploads des Besitzers. Studio nach ≈ 9 h: Short „Can You Guess All 5 Flags Without Their Symbols?“ (Zd0TLx5-ehA, 33 s, Thumbnail „WHAT'S MISSING?“ Kenia) **863 Views, 6 Likes, 3 Kommentare**. Das ist schneller als jedes unserer Shorts vom 8./9.12. Long „Guess the Flag by Visual Illusion“ (TB08SPmIJ0c, 7:51) **49 Views, CTR 4,4 %, Ø Wiedergabedauer 2:06 (≈ 27 %)**, Platz 2 von 10. Nicht anfassen, in der Diagnose als Vergleich mitzählen.
 - report.json liefert für Videos < 2 T keine Analytics (views/stayed/subs = None) → Diagnose nur für Videos ≥ 3 T (normal).
 - vidIQ: Guthaben leer (seit 9.12.) → keine vidIQ-Abfrage heute.
 
