@@ -1,6 +1,6 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-11 08:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-11 17:43 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
@@ -11,12 +11,11 @@ Stand: 2026-12-11 08:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | Earth Is Smaller Than One Pixel in This Photo 🌍 #s | 191 | 133 | 112 | 52 | 33 | 8.4 s (−9.1) ; 4.6 s (−9.1)  |
-| Space Invaders Got Faster Because of a Hardware Li | 814 | 153 | 125 | 74 | 59 | 9.3 s (−4.8) ; 4.8 s (−3.7)  |
+| Space Invaders Got Faster Because of a Hardware Li | 816 | 153 | 125 | 74 | 59 | 9.3 s (−4.8) ; 4.8 s (−3.7)  |
 | 5 Animals That Freeze Solid and Come Back to Life  | 600 | 130 | 122 | 63 | 36 | 6.4 s (−4.9) ; 9.6 s (−2.2)  |
 | Mario Has a Mustache Because of a Pixel Problem 🍄  | 1262 | 150 | 133 | 82 | 58 | 4.6 s (−8.8) ; 26.1 s (−2.0)  |
-| Nintendo Was Founded in 1889. It Sold Playing Card | 1139 | 127 | 108 | 45 | 29 | 5.7 s (−4.0) ; 9.6 s (−2.5)  |
-| What If Earth Stopped Spinning for 5 Seconds? 🌍 #s | 1344 | 113 | 110 | 67 | 13 | 35.3 s (−7.7) ; 5.3 s (−4.4)  |
-| 5 Animals That Breathe Through Their Butts 😳 #shor | 1183 | 113 | 109 | 37 | 16 | 4.8 s (−6.3) ; 8.8 s (−3.7)  |
+| Nintendo Was Founded in 1889. It Sold Playing Card | 1140 | 127 | 108 | 45 | 29 | 5.7 s (−4.0) ; 9.6 s (−2.5)  |
+| What If Earth Stopped Spinning for 5 Seconds? 🌍 #s | 1345 | 113 | 110 | 67 | 13 | 35.3 s (−7.7) ; 5.3 s (−4.4)  |
 
 ## PERCEPT LAB
 
@@ -27,13 +26,12 @@ Stand: 2026-12-11 08:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 339 | 126 | 116 | 58 | 13 | 18.2 s (−12.3) ; 9.5 s (−5.5)  |
 | Stare at This Lightbulb for 20 Seconds, Then Look  | 439 | 135 | 110 | 73 | 38 | 31.2 s (−5.8) Satz 5: „…eyes got tired of the bright light.…“; 7.2 s (−4.2) Satz 1: „…seconds. Keep your eyes right on the…“ |
 | Which Yellow Dot Disappears? Percept Lab #005 👁️ # | 231 | 181 | 165 | 133 | 80 | 9.2 s (−7.4) ; 15.5 s (−3.2)  |
-| Can You Make the Windmill Turn Backwards? Spin Tes | 1183 | 176 | 153 | 116 | 68 | 13.3 s (−9.2) Satz 1: „…blink. Just decide.…“; 6.1 s (−2.5) Satz 1: „…blink. Just decide.…“ |
 
 ## RageLoop Clips
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| IShowSpeed Took Over Singapore 😳 | 807 | 136 | 151 | 129 | 85 | 5.4 s (−2.6) ; 8.4 s (−1.6)  |
+| IShowSpeed Took Over Singapore 😳 | 816 | 136 | 151 | 129 | 85 | 5.4 s (−2.6) ; 8.4 s (−1.6)  |
 
 ## PlotMelt
 
@@ -45,7 +43,7 @@ Stand: 2026-12-11 08:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Grandpa's Clock Stops at 3:17 Every Night. So I Op | 1015 | 147 | 129 | 70 | 54 | 4.4 s (−7.0) Satz 0: „…stops at exactly 3:17.…“; 7.9 s (−3.2) Satz 1: „…it. Still 3:17.…“ |
 | I Hear Footsteps in My Attic Every Night. So I Cli | 414 | 135 | 116 | 62 | 40 | 4.6 s (−4.9) Satz 1: „…the same twelve steps. Then it stops.…“; 8.5 s (−2.0) Satz 2: „…with a flashlight.…“ |
 | In My Town, Every Shadow Has a Color. Mine Just Tu | 1218 | 122 | 115 | 78 | 27 | 26.8 s (−5.8) Satz 10: „…yellow for part two.…“; 6.1 s (−2.9) Satz 2: „…And there is only…“ |
-| He Hired the Cheapest Plumber in Town. Big Mistake | 441 | 193 | 181 | 125 | 95 | 4.3 s (−7.9) Satz 1: „…at the leaking sink and said: stand…“; 8.4 s (−4.2) Satz 2: „…past the fridge.…“ |
+| He Hired the Cheapest Plumber in Town. Big Mistake | 442 | 193 | 181 | 125 | 95 | 4.3 s (−7.9) Satz 1: „…at the leaking sink and said: stand…“; 8.4 s (−4.2) Satz 2: „…past the fridge.…“ |
 | My Parrot Says One Name Every Night. Nobody Here H | 429 | 151 | 128 | 71 | 52 | 6.3 s (−5.6) Satz 1: „…Margaret. Not me. Not anyone.…“; 3.1 s (−2.5) Satz 0: „…says: Hello, Margaret.…“ |
 
 ## The Podcast Cut
@@ -73,9 +71,9 @@ Stand: 2026-12-11 08:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 200 | 114 | 110 | 52 | 19 | 7.9 s (−9.5) Satz 2: „…blue and purple.…“; 4.4 s (−9.5) Satz 1: „…the spot turns red.…“ |
+| How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 201 | 114 | 110 | 52 | 19 | 7.9 s (−9.5) Satz 2: „…blue and purple.…“; 4.4 s (−9.5) Satz 1: „…the spot turns red.…“ |
 | You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 982 | 142 | 113 | 65 | 48 | 6.1 s (−4.4) Satz 2: „…It slides down your…“; 12.1 s (−1.5) Satz 3: „…food, but the gum stays whole.…“ |
-| A Kidney Stone Starts as One Tiny Crystal. Then It | 433 | 124 | 110 | 44 | 29 | 5.7 s (−7.5) Satz 1: „…water. More crystals stick to it. Layer…“; 13.7 s (−2.7) Satz 3: „…ureter, the thin tube to your bladder.…“ |
+| A Kidney Stone Starts as One Tiny Crystal. Then It | 434 | 124 | 110 | 44 | 29 | 5.7 s (−7.5) Satz 1: „…water. More crystals stick to it. Layer…“; 13.7 s (−2.7) Satz 3: „…ureter, the thin tube to your bladder.…“ |
 | A Clot Breaks Off in Your Leg. Here's Where It Goe | 1292 | 131 | 111 | 66 | 35 | 6.2 s (−4.6) Satz 1: „…bigger and bigger veins.…“; 26.3 s (−2.8) Satz 6: „…this every year.…“ |
 | Your Stomach Is Digesting Itself. Right Now. 🔥 #sh | 416 | 135 | 118 | 56 | 37 | 5.0 s (−6.5) Satz 1: „…of acid, around pH two. The same…“; 13.8 s (−2.9) Satz 3: „…cells pump out bicarbonate, to keep that…“ |
 | In Space, Your Muscles Start Vanishing. Up to 20%  | 188 | 118 | 106 | 31 | 20 | 4.5 s (−12.5) Satz 1: „…fifth of them. In under two weeks.…“; 9.0 s (−7.5) Satz 2: „…to hold you up anymore.…“ |
@@ -86,7 +84,7 @@ Stand: 2026-12-11 08:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| This Lock Sank in 1583. Scientists Just Cracked It | 44 | 100 | 100 | 31 | 6 | 5.1 s (−18.8) Satz 1: „…Francis sank off Wales in fifteen eighty-three.…“; 28.6 s (−6.2) Satz 3: „…was inside, nobody knows.…“ |
+| This Lock Sank in 1583. Scientists Just Cracked It | 45 | 100 | 100 | 31 | 6 | 5.1 s (−18.8) Satz 1: „…Francis sank off Wales in fifteen eighty-three.…“; 28.6 s (−6.2) Satz 3: „…was inside, nobody knows.…“ |
 | No One Had Found a Magic Bowl in Israel. Then Two  | 65 | 129 | 121 | 61 | 32 | 6.9 s (−7.2) Satz 1: „…in Israel, researchers say. Then a dig…“; 29.0 s (−7.1) Satz 4: „…magic tradition ran unbroken for centuries.…“ |
 | Alexander's Lost Tomb? A Greek Team Says They Foun | 103 | 107 | 100 | 41 | 7 | 4.7 s (−17.2) Satz 1: „…For centuries, nobody knew where Alexander the…“; 34.0 s (−6.9) Satz 4: „…whether Alexander ever lay inside.…“ |
 | Bitcoin Lost 10% in a Day. Nobody Has Actually Bro | 35 | 145 | 127 | 45 | 45 | 7.3 s (−18.2) Satz 1: „…single day. Over a billion dollars in…“; 14.2 s (−9.1) Satz 2: „…NSA told security systems to immediately speed…“ |
