@@ -27,7 +27,7 @@ Competitors (11.12. scan, thumbnails only): Dramatic_science "can you reverse th
 017 colour swap public 11.12., 018-stare-heart uploaded (scheduled), 019-stare-sun written. Next writer number = 020.
 
 ## Next 3 episodes
-1. 020-stare-moon – STARE #9: "Stare at the Blue Moon for 20 Seconds. Then Look at the White 🌙 #shorts" – saturated blue crescent huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → yellow/orange afterimage crescent; last line "Blink. Now look again." Fact (negative afterimage) only in the description.
+1. 020-stare-moon – STARE #9: "Stare at the Blue Moon for 20 Seconds. Then Look at the White 🌙 #shorts" – saturated blue crescent huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → yellow/orange afterimage crescent; last line "Blink. Now look again." Fact (negative afterimage) only in the description. (written: 020-stare-moon)
 2. 021-see-first-2 – only if 016 ≥ 200 on 13.12., else 021-stare-cat (below). Own-drawn ambiguous figure (NOT Rubin vase; duck–rabbit style, own drawing), top card "WHAT DID YOU SEE FIRST? 👇", bottom "COMMENT A OR B", 8–14 s silent loop. Fact (Jastrow 1899) only in the description. Title "What Did You See First? A Duck or a Rabbit? #2 👀 #shorts".
 3. 022-stare-cat – STARE #10 (new subject): "Stare at This Blue Cat for 20 Seconds. Then Look at the White 🐈 #shorts" – own flat cat silhouette (sitting, tail curl) in saturated cyan-blue, huge on black → warm yellow cat afterimage on white. Same stare rules.
 
