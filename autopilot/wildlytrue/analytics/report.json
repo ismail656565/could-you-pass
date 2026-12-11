@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11T02:54",
+ "fetched": "2026-12-11T06:12",
  "channel": "WILDLY TRUE",
  "subscribers": "56",
  "audience": {
@@ -83,7 +83,7 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 7377,
+    "views": 7371,
     "engagedViews": 2848
    },
    {
@@ -135,13 +135,37 @@
  },
  "videos": [
   {
+   "id": "xAW7ot4y5Z4",
+   "title": "5 Animals That Can Regrow Their Own Body 🦎 #shorts",
+   "published": "2026-12-11T02:56:31Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 23,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "baEzPaH3h0Q",
    "title": "5 Cute Animals You Should Never Touch 😱 #shorts",
    "published": "2026-12-10T17:00:05Z",
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "66",
+   "publicViews": "77",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1209,7 +1233,7 @@
     ]
    ],
    "trafficSources": {
-    "SHORTS": 693,
+    "SHORTS": 687,
     "YT_OTHER_PAGE": 29,
     "YT_SEARCH": 11,
     "YT_CHANNEL": 1,
@@ -3908,7 +3932,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 34,
-   "publicViews": "1180",
+   "publicViews": "1183",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -4478,508 +4502,6 @@
    "likes": 4,
    "comments": 1,
    "subscribersGained": 1,
-   "retention": [
-    [
-     0.01,
-     1.243,
-     0.52
-    ],
-    [
-     0.02,
-     1.243,
-     0.497
-    ],
-    [
-     0.03,
-     1.243,
-     0.474
-    ],
-    [
-     0.04,
-     1.203,
-     0.451
-    ],
-    [
-     0.05,
-     1.176,
-     0.428
-    ],
-    [
-     0.06,
-     1.149,
-     0.407
-    ],
-    [
-     0.07,
-     1.122,
-     0.387
-    ],
-    [
-     0.08,
-     1.108,
-     0.369
-    ],
-    [
-     0.09,
-     1.108,
-     0.352
-    ],
-    [
-     0.1,
-     1.108,
-     0.336
-    ],
-    [
-     0.11,
-     1.095,
-     0.322
-    ],
-    [
-     0.12,
-     1.081,
-     0.309
-    ],
-    [
-     0.13,
-     1.081,
-     0.296
-    ],
-    [
-     0.14,
-     1.081,
-     0.285
-    ],
-    [
-     0.15,
-     1.068,
-     0.274
-    ],
-    [
-     0.16,
-     1.04,
-     0.264
-    ],
-    [
-     0.17,
-     0.973,
-     0.255
-    ],
-    [
-     0.18,
-     0.892,
-     0.246
-    ],
-    [
-     0.19,
-     0.77,
-     0.238
-    ],
-    [
-     0.2,
-     0.757,
-     0.23
-    ],
-    [
-     0.21,
-     0.73,
-     0.223
-    ],
-    [
-     0.22,
-     0.676,
-     0.216
-    ],
-    [
-     0.23,
-     0.662,
-     0.21
-    ],
-    [
-     0.24,
-     0.649,
-     0.204
-    ],
-    [
-     0.25,
-     0.635,
-     0.199
-    ],
-    [
-     0.26,
-     0.608,
-     0.193
-    ],
-    [
-     0.27,
-     0.608,
-     0.188
-    ],
-    [
-     0.28,
-     0.554,
-     0.183
-    ],
-    [
-     0.29,
-     0.54,
-     0.179
-    ],
-    [
-     0.3,
-     0.54,
-     0.174
-    ],
-    [
-     0.31,
-     0.54,
-     0.17
-    ],
-    [
-     0.32,
-     0.527,
-     0.166
-    ],
-    [
-     0.33,
-     0.486,
-     0.162
-    ],
-    [
-     0.34,
-     0.486,
-     0.159
-    ],
-    [
-     0.35,
-     0.486,
-     0.156
-    ],
-    [
-     0.36,
-     0.486,
-     0.153
-    ],
-    [
-     0.37,
-     0.486,
-     0.15
-    ],
-    [
-     0.38,
-     0.473,
-     0.148
-    ],
-    [
-     0.39,
-     0.473,
-     0.146
-    ],
-    [
-     0.4,
-     0.446,
-     0.145
-    ],
-    [
-     0.41,
-     0.432,
-     0.144
-    ],
-    [
-     0.42,
-     0.419,
-     0.143
-    ],
-    [
-     0.43,
-     0.419,
-     0.143
-    ],
-    [
-     0.44,
-     0.419,
-     0.143
-    ],
-    [
-     0.45,
-     0.419,
-     0.143
-    ],
-    [
-     0.46,
-     0.405,
-     0.144
-    ],
-    [
-     0.47,
-     0.405,
-     0.146
-    ],
-    [
-     0.48,
-     0.392,
-     0.147
-    ],
-    [
-     0.49,
-     0.378,
-     0.15
-    ],
-    [
-     0.5,
-     0.351,
-     0.152
-    ],
-    [
-     0.51,
-     0.351,
-     0.156
-    ],
-    [
-     0.52,
-     0.351,
-     0.16
-    ],
-    [
-     0.53,
-     0.351,
-     0.164
-    ],
-    [
-     0.54,
-     0.351,
-     0.169
-    ],
-    [
-     0.55,
-     0.351,
-     0.175
-    ],
-    [
-     0.56,
-     0.351,
-     0.181
-    ],
-    [
-     0.57,
-     0.351,
-     0.189
-    ],
-    [
-     0.58,
-     0.351,
-     0.196
-    ],
-    [
-     0.59,
-     0.351,
-     0.205
-    ],
-    [
-     0.6,
-     0.351,
-     0.214
-    ],
-    [
-     0.61,
-     0.338,
-     0.224
-    ],
-    [
-     0.62,
-     0.338,
-     0.234
-    ],
-    [
-     0.63,
-     0.311,
-     0.244
-    ],
-    [
-     0.64,
-     0.311,
-     0.254
-    ],
-    [
-     0.65,
-     0.297,
-     0.265
-    ],
-    [
-     0.66,
-     0.297,
-     0.275
-    ],
-    [
-     0.67,
-     0.297,
-     0.286
-    ],
-    [
-     0.68,
-     0.297,
-     0.295
-    ],
-    [
-     0.69,
-     0.297,
-     0.305
-    ],
-    [
-     0.7,
-     0.297,
-     0.314
-    ],
-    [
-     0.71,
-     0.297,
-     0.323
-    ],
-    [
-     0.72,
-     0.284,
-     0.332
-    ],
-    [
-     0.73,
-     0.27,
-     0.34
-    ],
-    [
-     0.74,
-     0.257,
-     0.348
-    ],
-    [
-     0.75,
-     0.257,
-     0.356
-    ],
-    [
-     0.76,
-     0.257,
-     0.364
-    ],
-    [
-     0.77,
-     0.257,
-     0.371
-    ],
-    [
-     0.78,
-     0.257,
-     0.378
-    ],
-    [
-     0.79,
-     0.257,
-     0.385
-    ],
-    [
-     0.8,
-     0.257,
-     0.392
-    ],
-    [
-     0.81,
-     0.257,
-     0.398
-    ],
-    [
-     0.82,
-     0.257,
-     0.404
-    ],
-    [
-     0.83,
-     0.257,
-     0.41
-    ],
-    [
-     0.84,
-     0.257,
-     0.416
-    ],
-    [
-     0.85,
-     0.257,
-     0.421
-    ],
-    [
-     0.86,
-     0.257,
-     0.426
-    ],
-    [
-     0.87,
-     0.257,
-     0.431
-    ],
-    [
-     0.88,
-     0.257,
-     0.435
-    ],
-    [
-     0.89,
-     0.257,
-     0.438
-    ],
-    [
-     0.9,
-     0.257,
-     0.442
-    ],
-    [
-     0.91,
-     0.257,
-     0.445
-    ],
-    [
-     0.92,
-     0.257,
-     0.448
-    ],
-    [
-     0.93,
-     0.257,
-     0.451
-    ],
-    [
-     0.94,
-     0.257,
-     0.453
-    ],
-    [
-     0.95,
-     0.257,
-     0.456
-    ],
-    [
-     0.96,
-     0.257,
-     0.458
-    ],
-    [
-     0.97,
-     0.257,
-     0.46
-    ],
-    [
-     0.98,
-     0.257,
-     0.462
-    ],
-    [
-     0.99,
-     0.257,
-     0.463
-    ],
-    [
-     1,
-     0.257,
-     0.465
-    ]
-   ],
    "trafficSources": {
     "SHORTS": 237,
     "YT_SEARCH": 19,
@@ -5157,13 +4679,6 @@
    "likes": 3,
    "comments": 1,
    "subscribersGained": 1,
-   "trafficSources": {
-    "SHORTS": 384,
-    "YT_SEARCH": 4,
-    "YT_OTHER_PAGE": 4,
-    "EXT_URL": 1,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 30,
    "publicViews": "393",
    "status": {
@@ -5255,7 +4770,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 27,
-   "publicViews": "98",
+   "publicViews": "99",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -7678,36 +7193,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.477
-  },
-  {
-   "id": "3uBb1k5H1L8",
-   "title": "She Survived the TITANIC — Then Another Ship Sank Under Her #shorts",
-   "published": "2026-09-15T09:08:22Z",
-   "views": 66,
-   "engagedViews": 18,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 97.07,
-   "likes": 1,
-   "comments": 0,
-   "subscribersGained": 0,
-   "durationSec": 25,
-   "publicViews": "66",
-   "status": {
-    "privacyStatus": "private",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.273
   }
  ]
 }
