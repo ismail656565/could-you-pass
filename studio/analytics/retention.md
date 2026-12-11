@@ -1,37 +1,33 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-10 20:04 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-11 08:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
-| Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
-|---|---:|---:|---:|---:|---:|---|
-| Real or Fake Flag? #12 Spot the Real Armenia – You | 1070 | 122 | 115 | 62 | 26 | 7.6 s (−4.7) ; 34.2 s (−4.3)  |
-| Black and White Flag Quiz #1: Can You Get 4/4? ⚫⚪  | 1020 | 135 | 116 | 76 | 41 | 28.8 s (−3.1) ; 5.4 s (−2.4)  |
+(noch keine Kurven – Shorts brauchen ≥ 30 Views und 1–2 Tage)
 
 ## WILDLY TRUE
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Earth Is Smaller Than One Pixel in This Photo 🌍 #s | 185 | 133 | 112 | 52 | 33 | 8.4 s (−9.1) ; 4.6 s (−9.1)  |
-| Space Invaders Got Faster Because of a Hardware Li | 813 | 153 | 125 | 74 | 59 | 9.3 s (−4.8) ; 4.8 s (−3.7)  |
+| Earth Is Smaller Than One Pixel in This Photo 🌍 #s | 191 | 133 | 112 | 52 | 33 | 8.4 s (−9.1) ; 4.6 s (−9.1)  |
+| Space Invaders Got Faster Because of a Hardware Li | 814 | 153 | 125 | 74 | 59 | 9.3 s (−4.8) ; 4.8 s (−3.7)  |
 | 5 Animals That Freeze Solid and Come Back to Life  | 600 | 130 | 122 | 63 | 36 | 6.4 s (−4.9) ; 9.6 s (−2.2)  |
 | Mario Has a Mustache Because of a Pixel Problem 🍄  | 1262 | 150 | 133 | 82 | 58 | 4.6 s (−8.8) ; 26.1 s (−2.0)  |
 | Nintendo Was Founded in 1889. It Sold Playing Card | 1139 | 127 | 108 | 45 | 29 | 5.7 s (−4.0) ; 9.6 s (−2.5)  |
 | What If Earth Stopped Spinning for 5 Seconds? 🌍 #s | 1344 | 113 | 110 | 67 | 13 | 35.3 s (−7.7) ; 5.3 s (−4.4)  |
-| 5 Animals That Breathe Through Their Butts 😳 #shor | 1180 | 113 | 109 | 37 | 16 | 4.8 s (−6.3) ; 8.8 s (−3.7)  |
+| 5 Animals That Breathe Through Their Butts 😳 #shor | 1183 | 113 | 109 | 37 | 16 | 4.8 s (−6.3) ; 8.8 s (−3.7)  |
 
 ## PERCEPT LAB
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Stare at the Spiral for 20 Seconds. Then Look at Y | 258 | 127 | 113 | 76 | 24 | 27.0 s (−8.9) Satz 5: „…Your brain is still…“; 5.4 s (−6.7) Satz 1: „…Twenty seconds. Keep your…“ |
+| Stare at the Spiral for 20 Seconds. Then Look at Y | 271 | 127 | 113 | 76 | 24 | 27.0 s (−8.9) Satz 5: „…Your brain is still…“; 5.4 s (−6.7) Satz 1: „…Twenty seconds. Keep your…“ |
 | This Sound Rises Forever. Percept Lab #007 🎧 #shor | 60 | 129 | 114 | 71 | 29 | 4.7 s (−14.3) ; 11.5 s (−7.2)  |
-| Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 338 | 126 | 116 | 58 | 13 | 18.2 s (−12.3) ; 9.5 s (−5.5)  |
+| Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 339 | 126 | 116 | 58 | 13 | 18.2 s (−12.3) ; 9.5 s (−5.5)  |
 | Stare at This Lightbulb for 20 Seconds, Then Look  | 439 | 135 | 110 | 73 | 38 | 31.2 s (−5.8) Satz 5: „…eyes got tired of the bright light.…“; 7.2 s (−4.2) Satz 1: „…seconds. Keep your eyes right on the…“ |
 | Which Yellow Dot Disappears? Percept Lab #005 👁️ # | 231 | 181 | 165 | 133 | 80 | 9.2 s (−7.4) ; 15.5 s (−3.2)  |
-| Can You Make the Windmill Turn Backwards? Spin Tes | 1181 | 176 | 153 | 116 | 68 | 13.3 s (−9.2) Satz 1: „…blink. Just decide.…“; 6.1 s (−2.5) Satz 1: „…blink. Just decide.…“ |
-| One Thing in This Room Can't Exist. Find It in 10  | 129 | 136 | 118 | 77 | 25 | 21.2 s (−12.5) Satz 3: „…Comment your time.…“; 5.7 s (−5.4) Satz 1: „…before the timer hits zero.…“ |
+| Can You Make the Windmill Turn Backwards? Spin Tes | 1183 | 176 | 153 | 116 | 68 | 13.3 s (−9.2) Satz 1: „…blink. Just decide.…“; 6.1 s (−2.5) Satz 1: „…blink. Just decide.…“ |
 
 ## RageLoop Clips
 
@@ -43,7 +39,7 @@ Stand: 2026-12-10 20:04 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Grandpa's Radio Only Plays at 4:44. So I Listened. | 1049 | 168 | 153 | 93 | 72 | 4.4 s (−6.3) Satz 0: „…on at exactly 4:44.…“; 7.8 s (−3.3) Satz 1: „…sixty-two, and then it said my name.…“ |
+| Grandpa's Radio Only Plays at 4:44. So I Listened. | 1050 | 168 | 153 | 93 | 72 | 4.4 s (−6.3) Satz 0: „…on at exactly 4:44.…“; 7.8 s (−3.3) Satz 1: „…sixty-two, and then it said my name.…“ |
 | In My Town, Every Window Has a Lantern. Ours Just  | 166 | 159 | 148 | 89 | 63 | 9.0 s (−11.1) Satz 3: „…one, every lantern on the street turned…“; 5.1 s (−7.4) Satz 2: „…Tonight, ours flickered blue.…“ |
 | When the Tutorial Guy Won't Let You Leave #shorts | 1218 | 205 | 172 | 140 | 67 | 11.3 s (−27.6) Satz 6: „…Next lesson: walking!…“; 5.8 s (−2.7) Satz 3: „…have jumped all morning.…“ |
 | Grandpa's Clock Stops at 3:17 Every Night. So I Op | 1015 | 147 | 129 | 70 | 54 | 4.4 s (−7.0) Satz 0: „…stops at exactly 3:17.…“; 7.9 s (−3.2) Satz 1: „…it. Still 3:17.…“ |
@@ -66,8 +62,8 @@ Stand: 2026-12-10 20:04 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| The Wrong Turn That Started World War I #shorts | 348 | 107 | 100 | 20 | 7 | 11.3 s (−13.3) Satz 3: „…The route was changed…“; 7.1 s (−13.3) Satz 1: „…man with a pistol.…“ |
-| He Kept Fighting World War II for 29 Years. Nobody | 472 | 171 | 165 | 84 | 70 | 6.8 s (−9.1) Satz 1: „…back to order it.…“; 26.3 s (−3.0) Satz 5: „…down his arms.…“ |
+| The Wrong Turn That Started World War I #shorts | 354 | 107 | 100 | 20 | 7 | 11.3 s (−13.3) Satz 3: „…The route was changed…“; 7.1 s (−13.3) Satz 1: „…man with a pistol.…“ |
+| He Kept Fighting World War II for 29 Years. Nobody | 471 | 171 | 165 | 84 | 70 | 6.8 s (−9.1) Satz 1: „…back to order it.…“; 26.3 s (−3.0) Satz 5: „…down his arms.…“ |
 | He Captured 42 Soldiers in WWII. With a Sword. #sh | 686 | 114 | 105 | 31 | 15 | 4.5 s (−7.1) Satz 0: „…battle with a sword.…“; 7.9 s (−2.8) Satz 2: „…Only one corporal went…“ |
 | Britain Gave a Dead Man a Fake Life. Hitler Believ | 293 | 123 | 118 | 41 | 18 | 4.6 s (−13.6) Satz 0: „…because of him.…“; 8.0 s (−6.8) Satz 1: „…off Spain, with secret letters chained to…“ |
 | On D-Day, Britain Dropped Fake Soldiers From the S | 100 | 120 | 105 | 50 | 20 | 5.9 s (−10.0) Satz 1: „…sounded like rifle fire.…“; 10.6 s (−5.0) Satz 2: „…just under three feet tall.…“ |
@@ -77,8 +73,8 @@ Stand: 2026-12-10 20:04 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 186 | 114 | 110 | 52 | 19 | 7.9 s (−9.5) Satz 2: „…blue and purple.…“; 4.4 s (−9.5) Satz 1: „…the spot turns red.…“ |
-| You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 980 | 142 | 113 | 65 | 48 | 6.1 s (−4.4) Satz 2: „…It slides down your…“; 12.1 s (−1.5) Satz 3: „…food, but the gum stays whole.…“ |
+| How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 200 | 114 | 110 | 52 | 19 | 7.9 s (−9.5) Satz 2: „…blue and purple.…“; 4.4 s (−9.5) Satz 1: „…the spot turns red.…“ |
+| You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 982 | 142 | 113 | 65 | 48 | 6.1 s (−4.4) Satz 2: „…It slides down your…“; 12.1 s (−1.5) Satz 3: „…food, but the gum stays whole.…“ |
 | A Kidney Stone Starts as One Tiny Crystal. Then It | 433 | 124 | 110 | 44 | 29 | 5.7 s (−7.5) Satz 1: „…water. More crystals stick to it. Layer…“; 13.7 s (−2.7) Satz 3: „…ureter, the thin tube to your bladder.…“ |
 | A Clot Breaks Off in Your Leg. Here's Where It Goe | 1292 | 131 | 111 | 66 | 35 | 6.2 s (−4.6) Satz 1: „…bigger and bigger veins.…“; 26.3 s (−2.8) Satz 6: „…this every year.…“ |
 | Your Stomach Is Digesting Itself. Right Now. 🔥 #sh | 416 | 135 | 118 | 56 | 37 | 5.0 s (−6.5) Satz 1: „…of acid, around pH two. The same…“; 13.8 s (−2.9) Satz 3: „…cells pump out bicarbonate, to keep that…“ |
