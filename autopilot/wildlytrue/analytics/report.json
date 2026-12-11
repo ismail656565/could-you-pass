@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T20:54",
+ "fetched": "2026-12-11T02:54",
  "channel": "WILDLY TRUE",
  "subscribers": "56",
  "audience": {
@@ -83,13 +83,13 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 7381,
-    "engagedViews": 2851
+    "views": 7377,
+    "engagedViews": 2848
    },
    {
     "deviceType": "TABLET",
-    "views": 1415,
-    "engagedViews": 604
+    "views": 1410,
+    "engagedViews": 602
    },
    {
     "deviceType": "TV",
@@ -98,7 +98,7 @@
    },
    {
     "deviceType": "DESKTOP",
-    "views": 381,
+    "views": 380,
     "engagedViews": 175
    }
   ],
@@ -141,7 +141,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "40",
+   "publicViews": "66",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,

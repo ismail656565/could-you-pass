@@ -1,0 +1,569 @@
+{
+ "hookText": "THEY GROW IT BACK.",
+ "music": "sfx/wt-pulse.wav",
+ "sources": [
+  "https://www.nih.gov/news-events/nih-research-matters/lizard-tails-give-clues-cartilage-formation",
+  "https://fws.gov/story/eight-points-about-antlers",
+  "https://oceanexplorer.noaa.gov/okeanos/explorations/ex1605/logs/jul11/media/1605seastar-arm-regeneration.html",
+  "https://www.mbl.edu/research/research-organisms/axolotl",
+  "https://wi.mit.edu/news/flatworms-yield-insights-mystery-regeneration"
+ ],
+ "beats": [
+  {
+   "text": "Five animals that grow their body back.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Ambystoma mexicanum in Ouwehands Dierenpark 01.jpg",
+    "label": "REGROW",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦎",
+     "label": "They grow it back"
+    },
+    "src": "wt/wt-5-animals-regrow-0.jpg"
+   },
+   "start": 0.25,
+   "end": 2.88
+  },
+  {
+   "text": "Five: the gecko drops its tail, then grows a new one.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Eublepharis macularius 2009 G6.jpg",
+    "label": "TAIL",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦎",
+     "label": "#5 Gecko"
+    },
+    "src": "wt/wt-5-animals-regrow-1.jpg"
+   },
+   "start": 2.88,
+   "end": 6.34
+  },
+  {
+   "text": "Four: deer grow brand new antlers every single year.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:RedDeerStag.jpg",
+    "label": "ANTLERS",
+    "focusY": 40,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦌",
+     "label": "#4 Deer"
+    },
+    "src": "wt/wt-5-animals-regrow-2.jpg"
+   },
+   "start": 6.34,
+   "end": 9.59
+  },
+  {
+   "text": "Three: a sea star can regrow a lost arm.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Common starfish - torbay.jpg",
+    "label": "ARM",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "⭐",
+     "label": "#3 Sea star"
+    },
+    "src": "wt/wt-5-animals-regrow-3.jpg"
+   },
+   "start": 9.59,
+   "end": 12.37
+  },
+  {
+   "text": "Two: the axolotl regrows legs, and even parts of its brain.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Ambystoma mexicanum 1.jpg",
+    "label": "BRAIN",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🧠",
+     "label": "#2 Axolotl"
+    },
+    "src": "wt/wt-5-animals-regrow-4.jpg"
+   },
+   "start": 12.37,
+   "end": 16.39
+  },
+  {
+   "text": "And number one: the planarian flatworm.",
+   "impact": true,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Dugesia subtentaculata.jpg",
+    "label": "WORM",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🪱",
+     "label": "#1 Flatworm"
+    },
+    "src": "wt/wt-5-animals-regrow-5.jpg"
+   },
+   "start": 16.39,
+   "end": 18.71
+  },
+  {
+   "text": "Cut one into twenty pieces, and you get twenty new worms.",
+   "visual": {
+    "type": "number",
+    "value": 20,
+    "suffix": " worms",
+    "emoji": "✂️",
+    "label": "From 1 worm"
+   },
+   "start": 18.71,
+   "end": 22.75
+  }
+ ],
+ "audio": "audio/wt-5-animals-regrow.mp3",
+ "captions": [
+  {
+   "word": "Five",
+   "start": 0.25,
+   "end": 0.544
+  },
+  {
+   "word": "animals",
+   "start": 0.569,
+   "end": 1.01
+  },
+  {
+   "word": "that",
+   "start": 1.049,
+   "end": 1.342
+  },
+  {
+   "word": "grow",
+   "start": 1.368,
+   "end": 1.662
+  },
+  {
+   "word": "their",
+   "start": 1.687,
+   "end": 2.03
+  },
+  {
+   "word": "body",
+   "start": 2.06,
+   "end": 2.354
+  },
+  {
+   "word": "back.",
+   "start": 2.38,
+   "end": 2.673
+  },
+  {
+   "word": "Five:",
+   "start": 2.879,
+   "end": 3.171
+  },
+  {
+   "word": "the",
+   "start": 3.196,
+   "end": 3.44
+  },
+  {
+   "word": "gecko",
+   "start": 3.461,
+   "end": 3.802
+  },
+  {
+   "word": "drops",
+   "start": 3.831,
+   "end": 4.172
+  },
+  {
+   "word": "its",
+   "start": 4.202,
+   "end": 4.445
+  },
+  {
+   "word": "tail,",
+   "start": 4.466,
+   "end": 4.758
+  },
+  {
+   "word": "then",
+   "start": 4.784,
+   "end": 5.076
+  },
+  {
+   "word": "grows",
+   "start": 5.101,
+   "end": 5.442
+  },
+  {
+   "word": "a",
+   "start": 5.472,
+   "end": 5.618
+  },
+  {
+   "word": "new",
+   "start": 5.63,
+   "end": 5.874
+  },
+  {
+   "word": "one.",
+   "start": 5.895,
+   "end": 6.138
+  },
+  {
+   "word": "Four:",
+   "start": 6.339,
+   "end": 6.622
+  },
+  {
+   "word": "deer",
+   "start": 6.646,
+   "end": 6.928
+  },
+  {
+   "word": "grow",
+   "start": 6.953,
+   "end": 7.235
+  },
+  {
+   "word": "brand",
+   "start": 7.26,
+   "end": 7.589
+  },
+  {
+   "word": "new",
+   "start": 7.617,
+   "end": 7.853
+  },
+  {
+   "word": "antlers",
+   "start": 7.873,
+   "end": 8.296
+  },
+  {
+   "word": "every",
+   "start": 8.333,
+   "end": 8.662
+  },
+  {
+   "word": "single",
+   "start": 8.691,
+   "end": 9.067
+  },
+  {
+   "word": "year.",
+   "start": 9.1,
+   "end": 9.382
+  },
+  {
+   "word": "Three:",
+   "start": 9.587,
+   "end": 9.935
+  },
+  {
+   "word": "a",
+   "start": 9.966,
+   "end": 10.115
+  },
+  {
+   "word": "sea",
+   "start": 10.128,
+   "end": 10.377
+  },
+  {
+   "word": "star",
+   "start": 10.399,
+   "end": 10.697
+  },
+  {
+   "word": "can",
+   "start": 10.723,
+   "end": 10.972
+  },
+  {
+   "word": "regrow",
+   "start": 10.994,
+   "end": 11.393
+  },
+  {
+   "word": "a",
+   "start": 11.427,
+   "end": 11.577
+  },
+  {
+   "word": "lost",
+   "start": 11.59,
+   "end": 11.888
+  },
+  {
+   "word": "arm.",
+   "start": 11.914,
+   "end": 12.163
+  },
+  {
+   "word": "Two:",
+   "start": 12.365,
+   "end": 12.625
+  },
+  {
+   "word": "the",
+   "start": 12.647,
+   "end": 12.907
+  },
+  {
+   "word": "axolotl",
+   "start": 12.93,
+   "end": 13.398
+  },
+  {
+   "word": "regrows",
+   "start": 13.438,
+   "end": 13.906
+  },
+  {
+   "word": "legs,",
+   "start": 13.947,
+   "end": 14.258
+  },
+  {
+   "word": "and",
+   "start": 14.285,
+   "end": 14.545
+  },
+  {
+   "word": "even",
+   "start": 14.568,
+   "end": 14.88
+  },
+  {
+   "word": "parts",
+   "start": 14.907,
+   "end": 15.271
+  },
+  {
+   "word": "of",
+   "start": 15.302,
+   "end": 15.51
+  },
+  {
+   "word": "its",
+   "start": 15.528,
+   "end": 15.788
+  },
+  {
+   "word": "brain.",
+   "start": 15.811,
+   "end": 16.174
+  },
+  {
+   "word": "And",
+   "start": 16.386,
+   "end": 16.61
+  },
+  {
+   "word": "number",
+   "start": 16.63,
+   "end": 16.989
+  },
+  {
+   "word": "one:",
+   "start": 17.02,
+   "end": 17.245
+  },
+  {
+   "word": "the",
+   "start": 17.264,
+   "end": 17.489
+  },
+  {
+   "word": "planarian",
+   "start": 17.508,
+   "end": 18.002
+  },
+  {
+   "word": "flatworm.",
+   "start": 18.045,
+   "end": 18.494
+  },
+  {
+   "word": "Cut",
+   "start": 18.713,
+   "end": 18.944
+  },
+  {
+   "word": "one",
+   "start": 18.964,
+   "end": 19.194
+  },
+  {
+   "word": "into",
+   "start": 19.214,
+   "end": 19.49
+  },
+  {
+   "word": "twenty",
+   "start": 19.515,
+   "end": 19.883
+  },
+  {
+   "word": "pieces,",
+   "start": 19.915,
+   "end": 20.284
+  },
+  {
+   "word": "and",
+   "start": 20.316,
+   "end": 20.546
+  },
+  {
+   "word": "you",
+   "start": 20.566,
+   "end": 20.797
+  },
+  {
+   "word": "get",
+   "start": 20.817,
+   "end": 21.047
+  },
+  {
+   "word": "twenty",
+   "start": 21.067,
+   "end": 21.436
+  },
+  {
+   "word": "new",
+   "start": 21.468,
+   "end": 21.698
+  },
+  {
+   "word": "worms.",
+   "start": 21.718,
+   "end": 22.041
+  }
+ ],
+ "durationInSeconds": 22.75,
+ "look": "motion",
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.78,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Ambystoma mexicanum in Ouwehands Dierenpark 01.jpg",
+    "label": "REGROW",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦎",
+     "label": "They grow it back"
+    },
+    "src": "wt/wt-5-animals-regrow-0.jpg"
+   }
+  },
+  {
+   "start": 2.78,
+   "end": 6.24,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Eublepharis macularius 2009 G6.jpg",
+    "label": "TAIL",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦎",
+     "label": "#5 Gecko"
+    },
+    "src": "wt/wt-5-animals-regrow-1.jpg"
+   }
+  },
+  {
+   "start": 6.24,
+   "end": 9.49,
+   "visual": {
+    "type": "photo",
+    "commons": "File:RedDeerStag.jpg",
+    "label": "ANTLERS",
+    "focusY": 40,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦌",
+     "label": "#4 Deer"
+    },
+    "src": "wt/wt-5-animals-regrow-2.jpg"
+   }
+  },
+  {
+   "start": 9.49,
+   "end": 12.27,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Common starfish - torbay.jpg",
+    "label": "ARM",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "⭐",
+     "label": "#3 Sea star"
+    },
+    "src": "wt/wt-5-animals-regrow-3.jpg"
+   }
+  },
+  {
+   "start": 12.27,
+   "end": 16.29,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Ambystoma mexicanum 1.jpg",
+    "label": "BRAIN",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🧠",
+     "label": "#2 Axolotl"
+    },
+    "src": "wt/wt-5-animals-regrow-4.jpg"
+   }
+  },
+  {
+   "start": 16.29,
+   "end": 18.61,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Dugesia subtentaculata.jpg",
+    "label": "WORM",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🪱",
+     "label": "#1 Flatworm"
+    },
+    "src": "wt/wt-5-animals-regrow-5.jpg"
+   }
+  },
+  {
+   "start": 18.61,
+   "end": 22.75,
+   "visual": {
+    "type": "number",
+    "value": 20,
+    "suffix": " worms",
+    "emoji": "✂️",
+    "label": "From 1 worm"
+   }
+  }
+ ],
+ "title": "5 Animals That Can Regrow Their Own Body 🦎 #shorts",
+ "script": "Five animals that grow their body back. Five: the gecko drops its tail, then grows a new one. Four: deer grow brand new antlers every single year. Three: a sea star can regrow a lost arm. Two: the axolotl regrows legs, and even parts of its brain. And number one: the planarian flatworm. Cut one into twenty pieces, and you get twenty new worms.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.11
+}
