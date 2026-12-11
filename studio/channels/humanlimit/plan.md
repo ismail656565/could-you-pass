@@ -1,7 +1,7 @@
-# Plan 2026-12-10
-Data (shorts ≥ 48 h, median ~420): Space taller 1,802, CLOT PATH 1,292, GUM PATH 978, Death zone 796, Cut-to-scar 584, Skeleton 565, Kidney small→huge 433, Stomach digesting 416; BRUISE colours (day-by-day process) 177 at 2 days < median. Breath PATH public 10.12. 17:30 (no data), stomach stretch scheduled, 018 mom-cells written.
-Verdict: PATH 3/3 ≥ 2× median → stays 1 in 2. Slow "day by day" changes (bruise 177) are weak → PROCESS only with a shocking action, not a slow colour/time change.
-Competitors (10.12. scan, thumbnails only): Morbidly Curious anglerfish 138.7×, hagfish 43×, seahorse 36.5×, prey 4× 20.6× (all in "Do not"); NEW: I Found Out yHv4KjuCb8Q 7.2× "Chimps Are 1.35x Stronger Than Us" = HUMAN vs ANIMAL with one number → adopted as experiment "Human vs Animal" with an OWN comparison where the human wins (not chimps, not their number).
+# Plan 2026-12-11
+Data (fresh stats 11.12. 17:43 UTC; shorts ≥ 48 h, median ~420): Space taller 1,802, CLOT PATH 1,292, GUM PATH 982, Death zone 796, Cut-to-scar 585, Skeleton 565, Kidney 434, Stomach digesting 416, bruise 201. BREATH PATH 4 views after ~24 h = NOT DISTRIBUTED (no verdict); stomach stretch 13 (< 24 h); mom-cells scheduled.
+Verdict: PATH stays 1 in 2 (2 distributed PATHs both ≥ 2× median). The non-distribution pattern (seen on PlotMelt) now hit this channel once → owner asked to check it in YouTube Studio.
+Competitors (11.12. scan, thumbnails only): Morbidly Curious 117.5× anglerfish fuses into the female, 37× hagfish eat a whale from the inside, 34× pregnant male seahorse – all MORBID-BIOLOGY ("nature does something disturbing to a body"), dark navy, one glowing creature, one caption word. Adopted: experiment "MORBID YOU" – the same disturbing-but-true feeling about YOUR OWN body (own topics, not theirs).
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
@@ -21,17 +21,17 @@ Competitors (10.12. scan, thumbnails only): Morbidly Curious anglerfish 138.7×,
 - Space: max 1 in 6 (3 of last 4 space shorts below median).
 
 ## Queue
-014–016 uploaded (016 breath public 10.12.), 017-stomach-stretch uploaded (scheduled), 018-mom-cells written. Next writer number = 019.
+016 breath public 10.12. (not distributed), 017 stomach stretch public 11.12., 018-mom-cells uploaded (scheduled), 019-water-path written. Next writer number = 020.
 
 ## Next 3 episodes
-1. 019-water-path (written: 019-water-path) – PATH exploit: "You Drink One Sip of Water. Here's Where It Goes. 💧 #shorts". Hook "Take a sip. Now follow it." Stops mouth → oesophagus → stomach → small intestine (most absorption, sourced) → blood → kidneys (sourced litres/day filtered) → bladder. Glowing blue droplet along the route, organ name cards. No hydration advice.
-2. 020-bones-eat-themselves – ROLE-REVERSAL experiment: "Your Bones Are Eating Themselves. Right Now. 🦴 #shorts". Osteoclasts dissolve bone, osteoblasts rebuild (remodelling) – only sourced turnover facts, 2 sources; glowing translucent femur, tiny "eater" cells carving tunnels, builder cells refilling, yellow card "EATING". Do not lead with the "new skeleton every 10 years" number (own topic 28.11.).
-3. 021-outrun-horse – EXPERIMENT Human vs Animal (I Found Out yHv4KjuCb8Q pattern, own comparison): "A Horse Beats You in a Sprint. Not Over 35 km. 🐎 #shorts". L1 "A horse beats you in a sprint. Easily." L2 "Make the race 35 kilometres in the heat – and humans have won." Then WHY: we sweat over almost the whole body (sourced), horses pant/overheat, upright running, long tendons; last line the sourced fact (Man versus Horse Marathon, Wales – humans have won it only a few times; writer verifies years + distance with 2 sources, drop numbers sources disagree on). Visual: glowing translucent runner silhouette vs. horse silhouette side by side, heat-map colours, yellow card "YOU WIN". No real faces, no challenge/dare, safety line in the description.
+1. 020-bones-eat-themselves – ROLE-REVERSAL experiment: "Your Bones Are Eating Themselves. Right Now. 🦴 #shorts". Osteoclasts dissolve bone, osteoblasts rebuild (remodelling) – only sourced turnover facts, 2 sources; glowing translucent femur, tiny "eater" cells carving tunnels, builder cells refilling, yellow card "EATING". Do not lead with the "new skeleton every 10 years" number (own topic 28.11.).
+2. 021-outrun-horse – Human vs Animal: "A Horse Beats You in a Sprint. Not Over 35 km. 🐎 #shorts" (as planned 10.12.: sweating, heat, Man versus Horse Marathon in Wales – years/distance verified with 2 sources; glowing runner vs horse silhouettes, yellow card "YOU WIN"; no challenge/dare).
+3. 022-face-mites – EXPERIMENT "MORBID YOU" (Morbidly Curious z11KybjFy_c / qOYNrwIcRpA pattern, own topic): "Tiny Mites Live in Your Face. They Come Out at Night. 🔬 #shorts". L1 "Right now, tiny animals are living in your face." L2 "At night they crawl out of your pores – to mate." Then: Demodex mites, ~0.3 mm, live head-down in hair follicles on face/eyelashes, eat skin oil, almost every adult has them, harmless for most people (all numbers/claims with 2 sources: e.g. the 2022 genome study (Univ. of Reading/Bangor, Mol. Biol. Evol.) + NIH/dermatology source). Visual: glowing translucent skin cross-section close-up, 8-legged mite (own clean drawing, not gross), moonlit timing card, yellow card "IN YOUR FACE". Last line the sourced fact. No gore, no skincare/medical advice.
 
 ## Experiments
-- PATH: PROVEN (clot 1,292, gum 978) → 1 in 2.
-- Process: only with a shocking action (bruise day-by-day 177 = slow change → weak). Small→huge: 017 decides (≥ 420 after 72 h → 1 in 4).
-- "Becomes part of you" (018), role reversal (020), Human vs Animal (021): verdict 72 h after publish (≥ 420 → 1 in 5).
+- PATH: PROVEN (clot 1,292, gum 982) → 1 in 2; breath 016 not distributed (no verdict).
+- Process: only with a shocking action. Small→huge: 017 decides (≥ 420 after 72 h → 1 in 4).
+- "Becomes part of you" (018), role reversal (020), Human vs Animal (021), MORBID YOU (022): verdict 72 h after publish (≥ 420 → 1 in 4).
 - 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from verdicts.
 - STOPPED: third-person case titles, reassuring second sentences, timelines without 2 sources, space > 1 in 6, slow colour/time-lapse processes.
 

@@ -1,7 +1,7 @@
-# Plan 2026-12-10
-Data (shorts ≥ 48 h, median ~350): Stare flag 1,399, Stare spiral (25.11.) 1,276, Spin sphere 1,253, Spin #4 windmill 1,181; Stare bulb 439, Cube 446, bar 338, dot 231; spiral remake 258 (2 days), SPIN #5 FAN 254 at ~26 h; See-First #1 13 in 2 h; Stare #6 colour swap scheduled.
-Verdict: Stare stays 1 in 2. Spin #5 fan is tracking below 350 → spin needs a more iconic object than a fan; the carousel slot becomes Stare #8 (sun). See-First verdict after 3.
-Competitors (10.12. scan, thumbnails only): GoodBoyDaily (mostly wholesome-news now, off-niche; only bmCdM--7LG4 3.3× "people spot different details" is relevant → supports See-First comment split), MindWarp op-art 2.9–3.1× unchanged. No new pattern; no copy of their visuals.
+# Plan 2026-12-11
+Data (fresh stats 11.12. 17:43 UTC; shorts ≥ 48 h, median ~300): Stare flag 1,399, Stare spiral 1,276, Spin sphere 1,253, Spin #4 windmill 1,183; Stare bulb 439, Cube 446, bar 339, SPIN #5 FAN 302 at ~2.5 days, spiral remake 271. Fresh: Stare #6 colour swap 286 in < 1 day (on track), See-First #1 136 at ~1.5 days, Stare #7 heart scheduled.
+Verdict: Stare stays 1 in 2 (and is the safest slot). Fan 302 < 350 → SPIN PAUSED until 20.12., then only iconic objects (ferris wheel). See-First #1 tracking below median → one more try (#2), then verdict.
+Competitors (11.12. scan, thumbnails only): Dramatic_science "can you reverse this spin" 2.3–2.5× (244–264K) confirms spin works for iconic objects; MindWarp op-art 2.2–2.7× (black/white concentric illusion); GoodBoyDaily off-niche (wholesome news). Adopted: nothing new to copy; spin comeback 20.12. with an iconic object.
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – EXCEPT spin/stare/op-art plates (camera must stay still there)
@@ -24,17 +24,17 @@ Competitors (10.12. scan, thumbnails only): GoodBoyDaily (mostly wholesome-news 
 - NEW: never remake an own topic, plate or title skeleton within 30 days (spiral 1,276 → remake 88). Every Stare uses a NEW subject (done: flag, spiral, B&W picture, pulse rings, bulb, colour swap).
 
 ## Queue
-014–016 uploaded (016 see-first #1 public 10.12.), 017-stare-colour-swap uploaded (scheduled), 018-stare-heart written. Next writer number = 019.
+017 colour swap public 11.12., 018-stare-heart uploaded (scheduled), 019-stare-sun written. Next writer number = 020.
 
 ## Next 3 episodes
-1. 019-stare-sun (written: 019-stare-sun) – STARE #8 (new subject): "Stare at This Sun for 20 Seconds. Then Look at the White ☀️ #shorts". Own flat yellow sun disc with rays, huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → blue/violet afterimage disc; last line "Blink. Now look again." Fact (negative afterimage) only in the description, 1 source. Never a photo of the real sun; add "do not look at the real sun" to the description.
-2. 020-see-first-2 – only if 016 ≥ 200 after 48 h, else STARE #9 (021 topic below). Own-drawn ambiguous figure (not Rubin vase again), top card "WHAT DID YOU SEE FIRST? 👇", bottom "COMMENT A OR B", 8–14 s silent loop. Fact (Jastrow 1899 duck–rabbit) only in the description.
-3. 021-stare-moon – STARE #9: "Stare at the Blue Moon for 20 Seconds. Then Look at the White 🌙 #shorts" – saturated blue crescent on black → yellow/orange afterimage on white. Same stare rules.
+1. 020-stare-moon – STARE #9: "Stare at the Blue Moon for 20 Seconds. Then Look at the White 🌙 #shorts" – saturated blue crescent huge on black, slow pulse from frame 0, white fixation dot, countdown 20→0 top, switch to pure white → yellow/orange afterimage crescent; last line "Blink. Now look again." Fact (negative afterimage) only in the description.
+2. 021-see-first-2 – only if 016 ≥ 200 on 13.12., else 021-stare-cat (below). Own-drawn ambiguous figure (NOT Rubin vase; duck–rabbit style, own drawing), top card "WHAT DID YOU SEE FIRST? 👇", bottom "COMMENT A OR B", 8–14 s silent loop. Fact (Jastrow 1899) only in the description. Title "What Did You See First? A Duck or a Rabbit? #2 👀 #shorts".
+3. 022-stare-cat – STARE #10 (new subject): "Stare at This Blue Cat for 20 Seconds. Then Look at the White 🐈 #shorts" – own flat cat silhouette (sitting, tail curl) in saturated cyan-blue, huge on black → warm yellow cat afterimage on white. Same stare rules.
 
 ## Experiments
-- Stare: PROVEN (needs a new subject each time; done: flag, spiral, B&W picture, pulse rings, bulb, colour swap, heart; next sun, moon).
-- Spin real-object: windmill 1,181, fan ~254 at day 1 (final verdict 11.12.) → if fan < 350: spin paused until 20.12., then only iconic objects (ferris wheel).
-- What Did You See First?: verdict after 3 (016, 020, 023); ≥ median → 1 in 3.
+- Stare: PROVEN (done: flag, spiral, B&W picture, pulse rings, bulb, colour swap, heart, sun; next moon, cat).
+- Spin real-object: windmill 1,183 / fan 302 → PAUSED until 20.12.; comeback = ferris wheel silhouette only.
+- What Did You See First?: #1 136 at 1.5 days; verdict after #2 – both < 300 → STOPPED.
 - 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from verdicts.
 - STOPPED: own remakes within 30 days, spot-impossible, abstract spins, audio illusions, static comparisons, "Why can't you…" titles.
 

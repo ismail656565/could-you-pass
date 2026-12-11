@@ -1,7 +1,7 @@
-# Plan 2026-12-10
-Data (shorts ≥ 48 h, median ~180): Smoky 1,015, Stigler 993, Sword 686, Panjandrum 519, Onoda order-quote 472, WRONG TURN (PATH) 330 at 2 days, Mincemeat 293; Cher Ami tiny animal 288 in ~24 h; Doss quote title 7 in 1 h (public 10.12. 18:30); Calvin Graham two-ages scheduled.
-Verdict: B "one person/tiny animal + absurd mismatch + number" stays the engine. PATH 330 ≥ 180 → PASSED (1 in 7 stays). Tiny animal 288 ≥ 180 → PASSED → 1 in 5. Spy/deception stays stopped.
-Competitors (10.12. scan, thumbnails only): AAF CJo6tJvPy6Q 10.4× "The Paratrooper Who Played Dead on a Sainte-Mère-Église Steeple" + RgNENvdZ0Uc 5.4× "The Army Gunner Who Played Dead Twice" = SURVIVAL-AGAINST-THE-ODDS pattern (one man, one impossible survival, huge faded "JUNE 1944" year behind the figure); AVC first-person titles 10.3×/8.2× (n3iBw5_2wrc 14.2× is a kill story → not usable). Adopted: 022 survival B (own story) with the YEAR card.
+# Plan 2026-12-11
+Data (fresh stats 11.12. 17:43 UTC; shorts ≥ 48 h, median ~300): Smoky 1,015, Stigler 993, DOSS QUOTE-TITLE 915 in ~24 h (best start ever), Sword 686, Panjandrum 519, Onoda 471, wrong turn 354, Cher Ami 313, Mincemeat 293. Calvin Graham two-ages 10 (< 24 h), two-bombs scheduled.
+Verdict: quote/moral-shock B ("He Refused to Carry a Gun. He Saved 75 Men.") PASSED by a mile → B with a two-sentence contrast title (refusal/absurd choice + huge number) is the new exploit core. Tiny animal + PATH stay.
+Competitors (11.12. scan, thumbnails only): American Veterans Center 33.7× "I Accidentally Turned Down The Medal Of Honor", 14.4× "I Was Ordered To Cower In A Ditch", 10.3× "farm boy with a .50 cal" – all FIRST-PERSON confession titles + yellow-highlighter text over a veteran (we use painted back-view figures + yellow box, already adopted). AAF survival 10.3×/7.5×. Adopted: "refused / turned down" choice-paradox as the B hook (own stories, on-record facts only).
 
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always (painted episodes)
@@ -12,6 +12,7 @@ Competitors (10.12. scan, thumbnails only): AAF CJo6tJvPy6Q 10.4× "The Paratroo
 - Monetisation rule (owner 01.12.): every episode visibly own work (own story/selection/explanation), no invented numbers, sources in the description, no reused content from other channels.
 
 ## Rules
+- 11.12.: inside B, the choice-paradox/quote title (Doss 915: "He Refused to Carry a Gun. He Saved 75 Men.") gets at least 1 in 3.
 - Weight: format B "One Man (or tiny animal), One Unbelievable Act" 5 of 7 (exploit), format A (absurd giant OBJECT only) 1 of 7, PATH/map experiment 1 of 7.
   B) Title "The [Role] Who [Moral shock / absurd mismatch] #shorts" or "He [did X] With [absurdly small thing]. #shorts". First frame = painted figure (back view, no likeness) + the threat/object huge + white rounded caption card 2–4 words mid-frame (AAF pattern, our own wording).
   A) "[Country] Built [absurd giant object]. [Payoff]. #shorts"; first frame = the object huge.
@@ -21,18 +22,17 @@ Competitors (10.12. scan, thumbnails only): AAF CJo6tJvPy6Q 10.4× "The Paratroo
 - NEW (AVC pattern): caption cards on frame 0 = YELLOW highlighter box with black bold text (2–5 words), not white, for B episodes from 020 on (one variable vs. 017/018 white box).
 
 ## Queue
-017 Cher Ami public 09.12., 018-one-more (Doss) public 10.12., 019-two-ages (Calvin Graham) uploaded (scheduled), 020-two-bombs written, 016-christmas-truce (hold_until 2026-12-20). Next writer number = 021.
+018 Doss public 10.12., 019-two-ages public 11.12., 020-two-bombs uploaded (scheduled), 021-flying-tank written, 016-christmas-truce (hold_until 2026-12-20). Next writer number = 022.
 
 ## Next 3 episodes
-1. 021-b-object (written: 021-flying-tank) – format A slot: "[Country] Built [absurd object]. [Payoff]. #shorts", an object no competitor covered (not Simple History's), 2 sources, frame 0 = object huge.
-2. 022-no-parachute – B SURVIVAL (AAF played-dead pattern, own story): "He Fell 18,000 Feet With No Parachute. He Walked Away. #shorts" – RAF tail gunner Nicholas Alkemade, March 1944: his Lancaster burned, his parachute burned, he jumped; pine trees and deep snow broke the fall. Writer verifies height, injuries and what happened next (captured, Germans first doubted him, then confirmed via the burnt harness) with 2 sources (IWM/RAF Museum/BBC level); "he later said" for his own account. Hook = the act ("His parachute was on fire. He jumped anyway."), line 2 = the height. Frame 0: painted airman back view falling past a burning bomber, "MARCH 1944" huge and faded (40 %) in the sky, yellow box "NO PARACHUTE". Stamp "HE LIVED" at the twist. 25–35 s.
-3. 023 – quote-B only if 018 Doss ≥ 180 after 72 h (on-record first-person quote, yellow box), else TINY ANIMAL #2 (passed): one animal + one absurd job + one number, not Smoky/Cher Ami/Wojtek/war-pigeon-missiles, 2 sources, non-violent outcome.
+1. 022-no-parachute – B SURVIVAL: "He Fell 18,000 Feet With No Parachute. He Walked Away. #shorts" – RAF tail gunner Nicholas Alkemade, March 1944: Lancaster burning, parachute burnt, he jumped; pine trees + deep snow broke the fall. Writer verifies height, injuries and aftermath (captured, Germans first doubted him, then confirmed via the burnt harness) with 2 sources (IWM/RAF Museum/BBC level); "he later said" for his own account. Hook "His parachute was on fire. He jumped anyway." Frame 0: painted airman back view falling past a burning bomber, "MARCH 1944" huge and faded (40 %), yellow box "NO PARACHUTE". Stamp "HE LIVED". 25–35 s.
+2. 023-one-word – B CHOICE-PARADOX (Doss 915 exploit + AVC "turned down" pattern, own story): "The Germans Demanded Surrender. He Answered With One Word. #shorts" – Bastogne, December 1944: Brig. Gen. Anthony McAuliffe's reply "NUTS!" to the German surrender demand; the Americans were surrounded, the town held until relief arrived (dates + who delivered/translated the reply verified with 2 sources, U.S. Army Center of Military History level). Hook "Surrounded. Out of ammo. Asked to surrender." Line 2 = the one-word reply as a huge yellow box "NUTS!". Painted snowy town, figure back view, no portrait. Seasonal fit (December). 25–35 s.
+3. 024-ship-cat – TINY ANIMAL #2 (passed 1 in 5): "A Wounded Cat Kept a Trapped Warship Going. He Got a Medal. #shorts" – Simon, ship's cat of HMS Amethyst, Yangtze 1949: wounded by shellfire, kept hunting the rats that threatened the food during the months the ship was trapped, awarded the Dickin Medal (verify dates/details with 2 sources, PDSA + 1). Non-violent focus (rats, morale). Frame 0: painted cat huge on a ship deck, yellow box "MEDAL?" → stamp "DICKIN MEDAL".
 Long 002-stigler: build by 15.12. (format "Cinematic" long, 3–5 min, meta.json "thumb" {"text": "HE LET THEM LIVE", "hl": "LIVE", "side": "left", "shot": <closeup of the two planes>}).
 
 ## Experiments
-- B mismatch: CONFIRMED. Order-quote hook: PASSED. PATH (wrong turn 330): PASSED → 1 in 7. Tiny animal (Cher Ami 288): PASSED → 1 in 5.
-- Quote title 018 / two-age 019 / YEAR card + yellow box 020: each ≥ 180 after 72 h → keep in B rotation.
-- Survival B (022): verdict 72 h after publish (≥ 180 → survival stories join B).
+- B mismatch: CONFIRMED. Quote/choice-paradox title (Doss 915): PASSED → at least 1 in 3. Order-quote hook: PASSED. PATH (wrong turn 354): 1 in 7. Tiny animal (Cher Ami 313): 1 in 5.
+- Two-age 019 / YEAR card + yellow box 020 / survival 022: each ≥ 300 after 72 h → keep in B rotation.
 - 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from verdicts.
 - STOPPED: deception/spy without object, animal-weapon stories.
 
