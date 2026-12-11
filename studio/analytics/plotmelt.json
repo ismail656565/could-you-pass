@@ -6,11 +6,20 @@
  "views": 13733,
  "videos": [
   {
+   "id": "iJRwC-A0b9Y",
+   "title": "Mom's Old Camera Had One Photo Left. It Was Dated Tomorrow. #shorts",
+   "published": "2026-12-11T19:30:36Z",
+   "seconds": 22,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "_5vJZgbu-fw",
    "title": "My Late Uncle's Compass Points at Our House. Not North. #shorts",
    "published": "2026-12-11T14:30:32Z",
    "seconds": 19,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -19,15 +28,6 @@
    "title": "When the Loading Screen Tip Lies to You #shorts",
    "published": "2026-12-11T02:45:19Z",
    "seconds": 19,
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "iJRwC-A0b9Y",
-   "title": "Mom's Old Camera Had One Photo Left. It Was Dated Tomorrow. #shorts",
-   "published": "2026-12-11T02:42:29Z",
-   "seconds": 22,
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -57,7 +57,13 @@
    "seconds": 21,
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "a_views": 0,
+   "engaged": 0,
+   "avgPct": 0,
+   "avgSec": 0,
+   "subs": 0,
+   "stayed": 0.0
   },
   {
    "id": "PbtBRu_S8U0",
@@ -66,7 +72,13 @@
    "seconds": 14,
    "views": 15,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "a_views": 1,
+   "engaged": 0,
+   "avgPct": 0,
+   "avgSec": 0,
+   "subs": 0,
+   "stayed": 0.0
   },
   {
    "id": "6qyETBD2588",
@@ -76,27 +88,27 @@
    "views": 1050,
    "likes": 20,
    "comments": 0,
-   "a_views": 1045,
+   "a_views": 1052,
    "engaged": 489,
    "avgPct": 101.6,
    "avgSec": 25,
    "subs": 1,
-   "stayed": 46.8
+   "stayed": 46.5
   },
   {
    "id": "m4SPcUUgolI",
    "title": "In My Town, Every Window Has a Lantern. Ours Just Went Out. #shorts",
    "published": "2026-12-08T14:30:16Z",
    "seconds": 18,
-   "views": 166,
+   "views": 167,
    "likes": 1,
    "comments": 0,
-   "a_views": 157,
-   "engaged": 27,
-   "avgPct": 98.7,
-   "avgSec": 17,
+   "a_views": 167,
+   "engaged": 32,
+   "avgPct": 92.7,
+   "avgSec": 16,
    "subs": 0,
-   "stayed": 17.2
+   "stayed": 19.2
   },
   {
    "id": "mSQR3Vtp4yw",
@@ -121,7 +133,7 @@
    "views": 1218,
    "likes": 7,
    "comments": 0,
-   "a_views": 1216,
+   "a_views": 1218,
    "engaged": 442,
    "avgPct": 136.7,
    "avgSec": 17,
@@ -325,9 +337,9 @@
    "views": 1117,
    "likes": 18,
    "comments": 0,
-   "a_views": 1116,
-   "engaged": 398,
-   "avgPct": 68.2,
+   "a_views": 1117,
+   "engaged": 399,
+   "avgPct": 68.1,
    "avgSec": 13,
    "subs": 0,
    "stayed": 35.7
