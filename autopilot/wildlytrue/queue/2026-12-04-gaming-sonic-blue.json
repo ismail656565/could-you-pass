@@ -1,0 +1,46 @@
+{
+ "id": "gaming-sonic-blue",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Sonic Is Blue Because of Sega's Own Logo 💙 #shorts",
+  "description": "Sonic's famous colour was a branding decision:\n• Sega built Sonic the Hedgehog (1991) as a mascot for its Mega Drive / Genesis console.\n• At a Sonic panel at GDC 2018, the developers explained it simply: Sonic is blue because Sega's logo is blue.\n• So every time players saw the character, they would think of Sega.\n• An early concept was a rabbit that grabbed things with its ears; the team switched to a hedgehog, an animal that can curl into a spiky ball.\n\n#sonic #sega #retrogaming #gaminghistory #megadrive #wildlytrue #shorts\n\nSources:\nhttps://kotaku.com/why-is-sonic-blue-because-sega-s-logo-is-blue-a-simpl-1823970593\nhttps://blog.sciencemuseum.org.uk/top-5-things-you-didnt-know-about-sonic-the-hedgehog/",
+  "tags": ["sonic", "sonic the hedgehog", "why is sonic blue", "sega", "sega genesis", "mega drive", "retro gaming", "gaming history", "wildly true", "shorts"],
+  "comment": "Sega or Nintendo as a kid? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "BLUE ON PURPOSE.",
+  "music": "sfx/wt-pulse.wav",
+  "look": "motion",
+  "theme": "retro",
+  "sources": [
+   "https://kotaku.com/why-is-sonic-blue-because-sega-s-logo-is-blue-a-simpl-1823970593",
+   "https://blog.sciencemuseum.org.uk/top-5-things-you-didnt-know-about-sonic-the-hedgehog/"
+  ],
+  "beats": [
+   {"text": "Gaming's fastest hedgehog is blue for a very sneaky reason.",
+    "visual": {"type": "photo", "commons": "File:Sega-Genesis-Mod1-Set.jpg", "focusY": 50, "label": "BLUE ON PURPOSE",
+     "fallback": {"type": "hero", "emoji": "💙", "label": "Blue on purpose"}}},
+   {"text": "Real hedgehogs are brown and spiky, not bright blue.",
+    "visual": {"type": "photo", "commons": "File:European hedgehog (Erinaceus europaeus).jpg", "focusY": 50, "label": "Real hedgehogs: brown",
+     "fallback": {"type": "emojis", "items": ["🦔", "🟤"], "label": "Real hedgehogs: brown"}}},
+   {"text": "In nineteen ninety-one, Sega needed a mascot for its new console.",
+    "visual": {"type": "photo", "commons": "File:Sega-Mega-Drive-JP-Mk1-Console-Set.png", "focusY": 50, "label": "Sega, 1991",
+     "fallback": {"type": "number", "value": 1991, "raw": true, "emoji": "🕹️", "label": "Sega, 1991"}}},
+   {"text": "The first idea was a rabbit that grabbed things with its ears.",
+    "visual": {"type": "hero", "emoji": "🐰", "label": "Plan A: a rabbit"}},
+   {"text": "They picked a hedgehog, because it can curl into a spiky ball.",
+    "visual": {"type": "photo", "commons": "File:Hedgehog.JPG", "focusY": 50, "label": "Curls into a ball",
+     "fallback": {"type": "hero", "emoji": "🦔", "label": "Curls into a ball"}}},
+   {"text": "And the colour? Sega's own logo was blue.",
+    "impact": true,
+    "visual": {"type": "text", "text": "Logo = blue", "emoji": "💙"}},
+   {"text": "So every time you saw Sonic, you were looking at Sega.",
+    "visual": {"type": "photo", "commons": "File:Sega Mega Drive and Genesis.jpg", "focusY": 50, "label": "You saw Sega",
+     "fallback": {"type": "hero", "emoji": "🎮", "label": "You saw Sega"}}},
+   {"text": "That's why gaming's fastest hedgehog is blue.",
+    "visual": {"type": "photo", "commons": "File:Sega-Genesis-Mod1-Set.jpg", "focusY": 50, "label": "BLUE ON PURPOSE",
+     "fallback": {"type": "hero", "emoji": "💙", "label": "Blue on purpose"}}}
+  ]
+ }
+}
