@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11T06:17",
+ "fetched": "2026-12-11T06:19",
  "groups": {
   "short.format": {
    "Karten-VS (TrueSize)": {
@@ -318,7 +318,7 @@
     "n": 29,
     "avgViews": 3529,
     "medianViews": 2477,
-    "bestViews": 10427,
+    "bestViews": 10421,
     "stayed": 55.7,
     "avgPct": 81.0,
     "subs": 179.0
@@ -372,9 +372,9 @@
    },
    "15:00": {
     "n": 2,
-    "avgViews": 9494,
-    "medianViews": 9494,
-    "bestViews": 10427,
+    "avgViews": 9490,
+    "medianViews": 9490,
+    "bestViews": 10421,
     "stayed": 52.6,
     "avgPct": 93.7,
     "subs": 43.0
@@ -448,9 +448,9 @@
    },
    "Geografie": {
     "n": 3,
-    "avgViews": 145,
+    "avgViews": 144,
     "medianViews": 147,
-    "bestViews": 163,
+    "bestViews": 160,
     "stayed": 74.5,
     "avgPct": 21.5,
     "subs": 2.0
@@ -533,9 +533,9 @@
    },
    "–": {
     "n": 1,
-    "avgViews": 163,
-    "medianViews": 163,
-    "bestViews": 163,
+    "avgViews": 160,
+    "medianViews": 160,
+    "bestViews": 160,
     "stayed": 71.4,
     "avgPct": 19.4,
     "subs": 1.0
@@ -544,7 +544,7 @@
   "long.slot": {
    "14:00": {
     "n": 13,
-    "avgViews": 105,
+    "avgViews": 104,
     "medianViews": 108,
     "bestViews": 240,
     "stayed": 65.0,
@@ -1895,7 +1895,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 6567.0,
+   "publicViews": 6566.0,
    "engagedShare": 0.562,
    "avgPct": 80.89,
    "subs": 11.0,
@@ -2066,7 +2066,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "15:00",
-   "publicViews": 10427.0,
+   "publicViews": 10421.0,
    "engagedShare": 0.533,
    "avgPct": 89.74,
    "subs": 36.0,
@@ -2104,7 +2104,7 @@
    "layout": "comic",
    "music": "–",
    "slot": "14:00",
-   "publicViews": 163.0,
+   "publicViews": 160.0,
    "engagedShare": 0.714,
    "avgPct": 19.39,
    "subs": 1.0,
