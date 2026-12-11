@@ -1,4 +1,4 @@
-# Scoreboard – Stand 2026-12-11T04:12 (362 Abos)
+# Scoreboard – Stand 2026-12-11T06:17 (364 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
@@ -55,7 +55,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | brain-pulse.wav | 3 | 9928 | 8819 | 14227 | 55.5 | 93.1 | 101.0 |
-| music-tension.wav | 29 | 3529 | 2477 | 10419 | 55.7 | 81.0 | 179.0 |
+| music-tension.wav | 29 | 3529 | 2477 | 10427 | 55.7 | 81.0 | 179.0 |
 | game-show.wav | 30 | 1897 | 1066 | 8551 | 52.7 | 70.8 | 129.0 |
 | world-trip.wav | 12 | 691 | 965 | 1220 | 46.5 | 71.0 | 3.0 |
 
@@ -63,19 +63,19 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 15:00 | 2 | 9489 | 9489 | 10419 | 52.6 | 93.7 | 43.0 |
-| 12:00 | 12 | 5685 | 5576 | 14227 | 56.1 | 84.3 | 166.0 |
+| 15:00 | 2 | 9494 | 9494 | 10427 | 52.6 | 93.7 | 43.0 |
+| 12:00 | 12 | 5685 | 5578 | 14227 | 56.1 | 84.3 | 166.0 |
 | 18:00 | 3 | 3989 | 2477 | 8253 | 54.7 | 77.7 | 25.0 |
 | 14:00 | 2 | 1600 | 1600 | 2024 | 56.4 | 84.5 | 11.0 |
-| 21:00 | 28 | 1662 | 1080 | 5396 | 52.3 | 75.3 | 75.0 |
+| 21:00 | 28 | 1662 | 1082 | 5396 | 52.3 | 75.3 | 75.0 |
 | 16:00 | 27 | 1793 | 1062 | 8551 | 52.0 | 70.2 | 92.0 |
 
 ### Top 8 Shorts
 
 - 14227 Views · stayed 0.558 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts
-- 10419 Views · stayed 0.533 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts
+- 10427 Views · stayed 0.533 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts
 - 8819 Views · stayed 0.553 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts
-- 8559 Views · stayed 0.518 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts
+- 8560 Views · stayed 0.518 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts
 - 8551 Views · stayed 0.583 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
 - 8435 Views · stayed 0.547 · 3 Fragen · comic · music-tension.wav · Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts
 - 8253 Views · stayed 0.567 · 3 Fragen · comic · music-tension.wav · Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts
@@ -105,7 +105,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | Can-You-Pass-Test | 1 | 203 | 203 | 203 | 45.5 | 24.9 | 0 |
-| Geografie | 3 | 144 | 147 | 160 | 74.5 | 21.5 | 2.0 |
+| Geografie | 3 | 145 | 147 | 163 | 74.5 | 21.5 | 2.0 |
 | IQ-Titel | 2 | 138 | 138 | 240 | 73.0 | 18.5 | 0 |
 | Sonstiges | 5 | 78 | 93 | 133 | 53.6 | 34.2 | 2.0 |
 | Emoji-Raten | 2 | 28 | 28 | 37 | 81.3 | 14.9 | 0 |
@@ -123,7 +123,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | music-tension.wav | 1 | 203 | 203 | 203 | 45.5 | 24.9 | 0 |
-| – | 1 | 160 | 160 | 160 | 71.4 | 19.4 | 1.0 |
+| – | 1 | 163 | 163 | 163 | 71.4 | 19.4 | 1.0 |
 | game-show.wav | 4 | 133 | 136 | 240 | 81.2 | 16.8 | 1.0 |
 | brain-pulse.wav | 3 | 79 | 93 | 108 | 63.1 | 28.4 | 0 |
 | world-trip.wav | 4 | 56 | 41 | 133 | 53.7 | 32.5 | 2.0 |
@@ -132,13 +132,13 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 14:00 | 13 | 104 | 108 | 240 | 65.0 | 25.1 | 4.0 |
+| 14:00 | 13 | 105 | 108 | 240 | 65.0 | 25.1 | 4.0 |
 
 ### Top 8 Lange Videos
 
 - 240 Views · stayed 0.775 · 12 Fragen · tvshow · game-show.wav · Test Your IQ: 12 Tricky Riddles – Can You Solve 4? 🧠
 - 203 Views · stayed 0.455 · 0 Fragen · comic · music-tension.wav · Can You Pass the Flag Test? Spot the Real Flag – 40 Rounds 🔍
-- 160 Views · stayed 0.714 · 0 Fragen · comic · – · Guess the Flag Quiz: Spot the Missing Symbol – 50 Rounds 🔍
+- 163 Views · stayed 0.714 · 0 Fragen · comic · – · Guess the Flag Quiz: Spot the Missing Symbol – 50 Rounds 🔍
 - 147 Views · stayed 0.697 · 0 Fragen · comic · game-show.wav · Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible
 - 133 Views · stayed 0.504 · 0 Fragen · comic · world-trip.wav · The True Size of Countries: 20 Maps That Lie to You 🌍 Which Is Really Bigger?
 - 125 Views · stayed 0.824 · 0 Fragen · comic · game-show.wav · Flag Quiz: 100 Flags in 3 Seconds – Can You Get 80? 🌍
