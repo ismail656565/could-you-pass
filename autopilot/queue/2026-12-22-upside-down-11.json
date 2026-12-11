@@ -1,0 +1,114 @@
+{
+ "id": "upside-down-11",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #11: Spot the Real South Korea – Can You Get 4/4? 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 South Korea, Portugal, Vietnam and Oman.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "south korea flag",
+   "portugal flag",
+   "vietnam flag",
+   "oman flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nDid the Oman one get you? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "upside-down-11",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #11",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "SOUTH KOREA",
+    "a": {
+     "flag": "fake/kr-flip",
+     "name": "South Korea"
+    },
+    "b": {
+     "flag": "kr",
+     "name": "South Korea"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "One is upside down. Which is the real South Korea?",
+     "a": "Right! Red on top of the circle."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "PORTUGAL",
+    "a": {
+     "flag": "fake/pt-flip",
+     "name": "Portugal"
+    },
+    "b": {
+     "flag": "pt",
+     "name": "Portugal"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Portugal?",
+     "a": "Right! Green goes by the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "VIETNAM",
+    "a": {
+     "flag": "vn",
+     "name": "Vietnam"
+    },
+    "b": {
+     "flag": "fake/vn-flip",
+     "name": "Vietnam"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Vietnam?",
+     "a": "Left! The star points up."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "OMAN",
+    "a": {
+     "flag": "om",
+     "name": "Oman"
+    },
+    "b": {
+     "flag": "fake/om-flip",
+     "name": "Oman"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Oman?",
+     "a": "Left! The emblem hugs the pole. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

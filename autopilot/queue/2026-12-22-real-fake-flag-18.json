@@ -1,0 +1,113 @@
+{
+ "id": "real-fake-flag-18",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #18 Spot the Real Philippines – Can You Get 4/4? 🧐 #shorts",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Philippines, Gabon, Sierra Leone and Nepal.\nComment your score out of 4 👇\n\nFollow – Real or Fake Flag #19 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "fake flag",
+   "spot the fake flag",
+   "flag quiz",
+   "philippines flag",
+   "gabon flag",
+   "sierra leone flag",
+   "nepal flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #19 soon 🔔 Comment your score /4 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-18",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #18",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW – #19 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "PHILIPPINES",
+    "a": {
+     "flag": "ph",
+     "name": "Philippines"
+    },
+    "b": {
+     "flag": "fake/ph-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Only one is real. Which is the real Philippines?",
+     "a": "Left! The triangle sits by the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "GABON",
+    "a": {
+     "flag": "fake/ga-swap",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ga",
+     "name": "Gabon"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Gabon?",
+     "a": "Right! Green, yellow, then blue."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "SIERRA LEONE",
+    "a": {
+     "flag": "fake/sl-swap",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "sl",
+     "name": "Sierra Leone"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Sierra Leone?",
+     "a": "Right! Green on top, blue below."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "NEPAL",
+    "a": {
+     "flag": "np",
+     "name": "Nepal"
+    },
+    "b": {
+     "flag": "fake/np-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Nepal?",
+     "a": "Left! The straight edge by the pole. Follow for number nineteen!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

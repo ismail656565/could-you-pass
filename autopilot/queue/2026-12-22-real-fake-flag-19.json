@@ -1,0 +1,113 @@
+{
+ "id": "real-fake-flag-19",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #19 Spot the Real USA – Can You Get 4/4? 🧐 #shorts",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 United States, Armenia, Niger and Rwanda.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "fake flag",
+   "spot the fake flag",
+   "flag quiz",
+   "united states flag",
+   "armenia flag",
+   "niger flag",
+   "rwanda flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-19",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #19",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "USA",
+    "a": {
+     "flag": "fake/us-flip",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "us",
+     "name": "United States"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Only one is real. Which is the real United States?",
+     "a": "Right! The stars sit top left."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "ARMENIA",
+    "a": {
+     "flag": "am",
+     "name": "Armenia"
+    },
+    "b": {
+     "flag": "fake/am-swap",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Armenia?",
+     "a": "Left! Red, blue, then orange."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "NIGER",
+    "a": {
+     "flag": "ne",
+     "name": "Niger"
+    },
+    "b": {
+     "flag": "fake/ne-small",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Niger?",
+     "a": "Left! The orange circle is bigger."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "RWANDA",
+    "a": {
+     "flag": "fake/rw-hoist",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "rw",
+     "name": "Rwanda"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Rwanda?",
+     "a": "Right! The sun shines on the far side. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

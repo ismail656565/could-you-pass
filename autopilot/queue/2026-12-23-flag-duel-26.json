@@ -1,0 +1,111 @@
+{
+ "id": "flag-duel-26",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #26: Which One Is Egypt? Can You Get 4/4? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Indonesia, Honduras, Jordan and Egypt.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "singapore vs indonesia",
+   "nicaragua vs honduras",
+   "jordan vs palestine",
+   "egypt vs iraq",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 Play with a friend – first to 4/4 wins!\nEgypt or Iraq – could YOU tell? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-26",
+  "type": "flagduel",
+  "title": "Who Is EGYPT? Left or Right?",
+  "kicker": "FIRST TO 4/4 WINS",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "INDONESIA",
+    "a": {
+     "flag": "sg",
+     "name": "Singapore"
+    },
+    "b": {
+     "flag": "id",
+     "name": "Indonesia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Indonesia? Left, or right?",
+     "a": "Right! Plain red over white."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "HONDURAS",
+    "a": {
+     "flag": "ni",
+     "name": "Nicaragua"
+    },
+    "b": {
+     "flag": "hn",
+     "name": "Honduras"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Honduras?",
+     "a": "Right! Five blue stars."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "JORDAN",
+    "a": {
+     "flag": "jo",
+     "name": "Jordan"
+    },
+    "b": {
+     "flag": "ps",
+     "name": "Palestine"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Jordan?",
+     "a": "Left! The white star."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "EGYPT",
+    "a": {
+     "flag": "eg",
+     "name": "Egypt"
+    },
+    "b": {
+     "flag": "iq",
+     "name": "Iraq"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. Who is Egypt?",
+     "a": "Left! The golden eagle. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-17",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #17: Spot the Real Cambodia – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Cambodia, Burkina Faso, Azerbaijan and Grenada.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "cambodia flag",
+   "burkina faso flag",
+   "azerbaijan flag",
+   "grenada flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-17",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #17",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "CAMBODIA",
+    "a": {
+     "flag": "fake/kh-detail",
+     "name": "Cambodia"
+    },
+    "b": {
+     "flag": "kh",
+     "name": "Cambodia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Something is missing. Which is the real Cambodia?",
+     "a": "Right! The temple, Angkor Wat."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "BURKINA FASO",
+    "a": {
+     "flag": "bf",
+     "name": "Burkina Faso"
+    },
+    "b": {
+     "flag": "fake/bf-detail",
+     "name": "Burkina Faso"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Burkina Faso?",
+     "a": "Left! The yellow star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "AZERBAIJAN",
+    "a": {
+     "flag": "az",
+     "name": "Azerbaijan"
+    },
+    "b": {
+     "flag": "fake/az-detail",
+     "name": "Azerbaijan"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Azerbaijan?",
+     "a": "Left! The eight-pointed star."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "GRENADA",
+    "a": {
+     "flag": "fake/gd-detail",
+     "name": "Grenada"
+    },
+    "b": {
+     "flag": "gd",
+     "name": "Grenada"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Grenada?",
+     "a": "Right! Six stars around the border. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

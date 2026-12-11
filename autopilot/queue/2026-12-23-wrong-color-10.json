@@ -1,0 +1,114 @@
+{
+ "id": "wrong-color-10",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Quiz: Which Color Is Wrong? #10 Spot the Real Peru 🎨 #shorts",
+  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 Peru, South Africa, Bahamas and Ethiopia.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), recolored versions by us. Music: original.",
+  "tags": [
+   "flag quiz",
+   "which color is wrong",
+   "flag colors quiz",
+   "guess the flag",
+   "spot the real flag",
+   "peru flag",
+   "south africa flag",
+   "bahamas flag",
+   "ethiopia flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag color do YOU always get wrong? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "wrong-color-10",
+  "type": "flagduel",
+  "title": "Wrong Color Flag Quiz #10",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "PERU",
+    "a": {
+     "flag": "pe",
+     "name": "Peru"
+    },
+    "b": {
+     "flag": "fake/pe-color",
+     "name": "Peru"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "One color is wrong. Which is the real Peru?",
+     "a": "Left! Red, white, red."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "SOUTH AFRICA",
+    "a": {
+     "flag": "za",
+     "name": "South Africa"
+    },
+    "b": {
+     "flag": "fake/za-color",
+     "name": "South Africa"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real South Africa?",
+     "a": "Left! The thin border is gold."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "BAHAMAS",
+    "a": {
+     "flag": "fake/bs-color",
+     "name": "Bahamas"
+    },
+    "b": {
+     "flag": "bs",
+     "name": "Bahamas"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Bahamas?",
+     "a": "Right! The triangle is black."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "ETHIOPIA",
+    "a": {
+     "flag": "fake/et-color",
+     "name": "Ethiopia"
+    },
+    "b": {
+     "flag": "et",
+     "name": "Ethiopia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Ethiopia?",
+     "a": "Right! The star sits on blue. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

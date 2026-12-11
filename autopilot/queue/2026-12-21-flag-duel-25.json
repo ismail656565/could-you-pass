@@ -1,0 +1,111 @@
+{
+ "id": "flag-duel-25",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flag Quiz #25: Which One Is Japan? Can You Get 4/4? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Kuwait, Senegal, Liechtenstein and Japan.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow – Flag Quiz #26 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "kuwait vs united arab emirates",
+   "senegal vs mali",
+   "haiti vs liechtenstein",
+   "bangladesh vs japan",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #26 soon 🔔 Comment your score /4 AND your country 👇 Play with a friend – first to 4/4 wins!\nJapan or Bangladesh – could YOU tell? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-25",
+  "type": "flagduel",
+  "title": "Who Is JAPAN? Left or Right?",
+  "kicker": "FIRST TO 4/4 WINS",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW – #26 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "KUWAIT",
+    "a": {
+     "flag": "kw",
+     "name": "Kuwait"
+    },
+    "b": {
+     "flag": "ae",
+     "name": "United Arab Emirates"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Kuwait? Left, or right?",
+     "a": "Left! The black trapezoid."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "SENEGAL",
+    "a": {
+     "flag": "sn",
+     "name": "Senegal"
+    },
+    "b": {
+     "flag": "ml",
+     "name": "Mali"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Senegal?",
+     "a": "Left! The green star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "LIECHTENSTEIN",
+    "a": {
+     "flag": "ht",
+     "name": "Haiti"
+    },
+    "b": {
+     "flag": "li",
+     "name": "Liechtenstein"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Liechtenstein?",
+     "a": "Right! The golden crown."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "JAPAN",
+    "a": {
+     "flag": "bd",
+     "name": "Bangladesh"
+    },
+    "b": {
+     "flag": "jp",
+     "name": "Japan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Japan?",
+     "a": "Right! The red sun on white. Follow for number twenty-six!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

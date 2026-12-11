@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-16",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #16: Spot the Real Brazil – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Brazil, Mozambique, Malawi and Turkmenistan.\nComment your score out of 4 👇\n\nFollow – Missing Symbol #17 drops soon! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "brazil flag",
+   "mozambique flag",
+   "malawi flag",
+   "turkmenistan flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Follow for #17 soon 🔔 Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-16",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #16",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW – #17 SOON",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "BRAZIL",
+    "a": {
+     "flag": "fake/br-nostars",
+     "name": "Brazil"
+    },
+    "b": {
+     "flag": "br",
+     "name": "Brazil"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Something is missing. Which is the real Brazil?",
+     "a": "Right! Twenty-seven stars and a motto."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "MOZAMBIQUE",
+    "a": {
+     "flag": "mz",
+     "name": "Mozambique"
+    },
+    "b": {
+     "flag": "fake/mz-detail",
+     "name": "Mozambique"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Mozambique?",
+     "a": "Left! The yellow star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "MALAWI",
+    "a": {
+     "flag": "mw",
+     "name": "Malawi"
+    },
+    "b": {
+     "flag": "fake/mw-detail",
+     "name": "Malawi"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Malawi?",
+     "a": "Left! The rising sun has rays."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "TURKMENISTAN",
+    "a": {
+     "flag": "fake/tm-detail",
+     "name": "Turkmenistan"
+    },
+    "b": {
+     "flag": "tm",
+     "name": "Turkmenistan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Turkmenistan?",
+     "a": "Right! Five stars, not four. Follow for number seventeen!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

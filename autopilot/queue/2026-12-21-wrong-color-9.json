@@ -1,0 +1,114 @@
+{
+ "id": "wrong-color-9",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Quiz: Which Color Is Wrong? #9 Spot the Real India 🎨 #shorts",
+  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 India, Colombia, Sweden and Iceland.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), recolored versions by us. Music: original.",
+  "tags": [
+   "flag quiz",
+   "which color is wrong",
+   "flag colors quiz",
+   "guess the flag",
+   "spot the real flag",
+   "india flag",
+   "colombia flag",
+   "sweden flag",
+   "iceland flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag color do YOU always get wrong? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "wrong-color-9",
+  "type": "flagduel",
+  "title": "Wrong Color Flag Quiz #9",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "INDIA",
+    "a": {
+     "flag": "in",
+     "name": "India"
+    },
+    "b": {
+     "flag": "fake/in-color",
+     "name": "India"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "One color is wrong. Which is the real India?",
+     "a": "Left! Saffron on top, not red."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "COLOMBIA",
+    "a": {
+     "flag": "fake/co-color",
+     "name": "Colombia"
+    },
+    "b": {
+     "flag": "co",
+     "name": "Colombia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Colombia?",
+     "a": "Right! Yellow, blue, and red."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "SWEDEN",
+    "a": {
+     "flag": "fake/se-color",
+     "name": "Sweden"
+    },
+    "b": {
+     "flag": "se",
+     "name": "Sweden"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Sweden?",
+     "a": "Right! The cross is yellow."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "ICELAND",
+    "a": {
+     "flag": "is",
+     "name": "Iceland"
+    },
+    "b": {
+     "flag": "fake/is-color",
+     "name": "Iceland"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Iceland?",
+     "a": "Left! The cross is red. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}
