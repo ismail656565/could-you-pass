@@ -52,7 +52,15 @@
      "q": "Which is the real Philippines? Left, or right?",
      "a": "Right! The sun and three stars."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 0.0,
+    "qAudio": "audio/missing-symbol-11/q1.mp3",
+    "aAudio": "audio/missing-symbol-11/a1.mp3",
+    "thinkStart": 2.61,
+    "reveal": 4.61,
+    "moveEnd": 5.31,
+    "aStart": 5.16,
+    "end": 7.11
    },
    {
     "level": "MEDIUM",
@@ -70,7 +78,15 @@
      "q": "The real Turkey?",
      "a": "Right! The star beside the crescent."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 7.11,
+    "qAudio": "audio/missing-symbol-11/q2.mp3",
+    "aAudio": "audio/missing-symbol-11/a2.mp3",
+    "thinkStart": 8.22,
+    "reveal": 10.22,
+    "moveEnd": 10.92,
+    "aStart": 10.77,
+    "end": 12.72
    },
    {
     "level": "HARD",
@@ -88,7 +104,15 @@
      "q": "The real Chile?",
      "a": "Left! The white star."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 12.72,
+    "qAudio": "audio/missing-symbol-11/q3.mp3",
+    "aAudio": "audio/missing-symbol-11/a3.mp3",
+    "thinkStart": 13.77,
+    "reveal": 15.67,
+    "moveEnd": 16.37,
+    "aStart": 16.22,
+    "end": 18.17
    },
    {
     "level": "LEGEND",
@@ -106,8 +130,43 @@
      "q": "Last one. The real Namibia?",
      "a": "Left! The golden sun. Follow for number twelve!"
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 18.17,
+    "qAudio": "audio/missing-symbol-11/q4.mp3",
+    "aAudio": "audio/missing-symbol-11/a4.mp3",
+    "thinkStart": 19.79,
+    "reveal": 21.99,
+    "moveEnd": 22.69,
+    "aStart": 22.54,
+    "end": 25.62
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 25.62
+ },
+ "qa": {
+  "lufs": -18.6,
+  "truePeak": -3.5,
+  "lra": 5.0,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 103.8,
+  "hasAudio": true,
+  "durationSec": 25.7,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-11T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "YcwqbfpU-oM",
+  "at": "2026-12-11T00:11"
  }
 }

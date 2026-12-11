@@ -1,0 +1,128 @@
+{
+ "id": "flag-duel-18",
+ "type": "flagduel",
+ "title": "Who Is BURKINA FASO? Left or Right?",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #19 TOMORROW",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "POLAND",
+   "a": {
+    "flag": "pl",
+    "name": "Poland"
+   },
+   "b": {
+    "flag": "id",
+    "name": "Indonesia"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Poland? Left, or right?",
+    "a": "Left! White on top."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-18/q1.mp3",
+   "aAudio": "audio/flag-duel-18/a1.mp3",
+   "thinkStart": 1.84,
+   "reveal": 3.84,
+   "moveEnd": 4.54,
+   "aStart": 4.39,
+   "end": 6.34
+  },
+  {
+   "level": "MEDIUM",
+   "target": "GUINEA",
+   "a": {
+    "flag": "gn",
+    "name": "Guinea"
+   },
+   "b": {
+    "flag": "ml",
+    "name": "Mali"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Guinea?",
+    "a": "Left! Red starts at the pole."
+   },
+   "think": 2.0,
+   "start": 6.34,
+   "qAudio": "audio/flag-duel-18/q2.mp3",
+   "aAudio": "audio/flag-duel-18/a2.mp3",
+   "thinkStart": 7.34,
+   "reveal": 9.34,
+   "moveEnd": 10.04,
+   "aStart": 9.89,
+   "end": 11.84
+  },
+  {
+   "level": "HARD",
+   "target": "SLOVENIA",
+   "a": {
+    "flag": "sk",
+    "name": "Slovakia"
+   },
+   "b": {
+    "flag": "si",
+    "name": "Slovenia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Slovenia?",
+    "a": "Right! The shield with three peaks."
+   },
+   "think": 1.9,
+   "start": 11.84,
+   "qAudio": "audio/flag-duel-18/q3.mp3",
+   "aAudio": "audio/flag-duel-18/a3.mp3",
+   "thinkStart": 13.05,
+   "reveal": 14.95,
+   "moveEnd": 15.65,
+   "aStart": 15.5,
+   "end": 17.45
+  },
+  {
+   "level": "LEGEND",
+   "target": "BURKINA FASO",
+   "a": {
+    "flag": "et",
+    "name": "Ethiopia"
+   },
+   "b": {
+    "flag": "bf",
+    "name": "Burkina Faso"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. Who is Burkina Faso?",
+    "a": "Right! Red, green, yellow star. Follow for number nineteen!"
+   },
+   "think": 2.2,
+   "start": 17.45,
+   "qAudio": "audio/flag-duel-18/q4.mp3",
+   "aAudio": "audio/flag-duel-18/a4.mp3",
+   "thinkStart": 19.36,
+   "reveal": 21.56,
+   "moveEnd": 22.26,
+   "aStart": 22.11,
+   "end": 25.68
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 25.68
+}

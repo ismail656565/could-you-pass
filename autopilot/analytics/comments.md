@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-10 08:55
+# Zuschauer-Kommentare – Stand 2026-12-11 00:09
 
-Letzte 21 Tage, ohne unsere eigenen. 166 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 167 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Zd0TLx5-ehA | 5/5 |
 | Zd0TLx5-ehA | 5/5 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Guess the Language #1: Which One Is Lao? 🔤 #shorts | 4/4 |
 | Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 3/4 |
 | Flag Quiz #9: Which One Is Jordan? The Last One Is Brutal 🌍  | 4/4 |
-| Missing Symbol Flag Quiz #5: Spot the Real Lesotho 🔍 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,8 +57,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (81)
+## SCORE (82)
 
+- 2026-12-10 · Real or Fake Flag? #13 Spot the Real Canada – Can  · @ObaidKhan-bh5iw · id `UgxAnk521DC1FEPJ7aR4AaABAg`  
+  „5/5 can I have 14th part“
 - 2026-12-10 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @เอเลี่ยนธาตุไฟ · id `UgzjkvnXf4h9lOkbLN54AaABAg`  
   „4/4“
 - 2026-12-09 · Zd0TLx5-ehA · @RozkieUmac · id `UgwedAbv6MvywUXFYVV4AaABAg`  
@@ -177,11 +179,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-28 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @xiavue2786 · id `UgzGy4s0nM2bnJ5SYpt4AaABAg`  
   „4/4 flags“
-- 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @miguelitoambray1683 · id `UgzmSkUzVbot34PLLv14AaABAg.Adiiu2aXLapAdjUC2e9ka0`  
-  „4/4“
 
 ## SONSTIGES (80)
 
+- 2026-12-10 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @LiamBurch-e8b · id `UgyZ21SreWOeMLcHe2p4AaABAg`  
+  „5“
 - 2026-12-09 · Flag Quiz #16: Which One Is Tanzania? Can You Get  · @KianneJovic · id `UgyK-HlWeCewd4fYIWZ4AaABAg`  
   „Hi“
 - 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @EyadMalik-f2e · id `UgyqqeD3nVvEWm8poIV4AaABAg`  
@@ -242,8 +244,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „100❤❤❤“
 - 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @efreaimealmendras9265 · id `UgyhXlQlB8vx9vB8Ojp4AaABAg`  
   „The philippines up side down mean war“
-- 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @NemanjaPolic-e1d8c **[OFFEN]** · id `UgwqwknIDJfngJf1R-54AaABAg`  
-  „Kosovo=Serbia“
 - 2026-12-04 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @LucasFreitas-k5g · id `UgzH3-lbeutK9MOKKoF4AaABAg`  
   „Whimsy😅“
 - 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @vickyrandhawa6381 · id `Ugyj6sGCz1UcXFTa-MN4AaABAg`  

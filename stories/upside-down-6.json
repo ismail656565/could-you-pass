@@ -1,0 +1,129 @@
+{
+ "id": "upside-down-6",
+ "type": "flagduel",
+ "title": "Upside Down Flag Quiz #6",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #7 SOON",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "INDIA",
+   "a": {
+    "flag": "in",
+    "name": "India"
+   },
+   "b": {
+    "flag": "fake/in-flip",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "One is upside down. Which is the real India?",
+    "a": "Left! Saffron on top."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/upside-down-6/q1.mp3",
+   "aAudio": "audio/upside-down-6/a1.mp3",
+   "thinkStart": 2.7,
+   "reveal": 4.7,
+   "moveEnd": 5.4,
+   "aStart": 5.25,
+   "end": 7.2
+  },
+  {
+   "level": "HARD",
+   "target": "SWEDEN",
+   "a": {
+    "flag": "fake/se-mirror",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "se",
+    "name": "Sweden"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Sweden?",
+    "a": "Right! The cross hugs the pole."
+   },
+   "think": 1.9,
+   "start": 7.2,
+   "qAudio": "audio/upside-down-6/q2.mp3",
+   "aAudio": "audio/upside-down-6/a2.mp3",
+   "thinkStart": 8.33,
+   "reveal": 10.23,
+   "moveEnd": 10.93,
+   "aStart": 10.78,
+   "end": 12.73
+  },
+  {
+   "level": "HARD",
+   "target": "CZECHIA",
+   "a": {
+    "flag": "fake/cz-mirror",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "cz",
+    "name": "Czechia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Czechia?",
+    "a": "Right! The triangle sits at the pole."
+   },
+   "think": 1.9,
+   "start": 12.73,
+   "qAudio": "audio/upside-down-6/q3.mp3",
+   "aAudio": "audio/upside-down-6/a3.mp3",
+   "thinkStart": 13.89,
+   "reveal": 15.79,
+   "moveEnd": 16.49,
+   "aStart": 16.34,
+   "end": 18.39
+  },
+  {
+   "level": "LEGEND",
+   "target": "MOZAMBIQUE",
+   "a": {
+    "flag": "mz",
+    "name": "Mozambique"
+   },
+   "b": {
+    "flag": "fake/mz-flip",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. The real Mozambique?",
+    "a": "Left! Green on top. Go again!"
+   },
+   "think": 2.2,
+   "start": 18.39,
+   "qAudio": "audio/upside-down-6/q4.mp3",
+   "aAudio": "audio/upside-down-6/a4.mp3",
+   "thinkStart": 20.22,
+   "reveal": 22.42,
+   "moveEnd": 23.12,
+   "aStart": 22.97,
+   "end": 25.22
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 25.22
+}
