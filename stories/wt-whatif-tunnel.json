@@ -1,0 +1,671 @@
+{
+ "hookText": "38 MINUTES.",
+ "music": "sfx/tension-loop.wav",
+ "theme": "space",
+ "sources": [
+  "https://arxiv.org/abs/1308.1342",
+  "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+  "https://phys.org/news/2015-03-fall-hole-earth.html"
+ ],
+ "beats": [
+  {
+   "text": "Jump into a tunnel straight through the Earth.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:The Earth seen from Apollo 17.jpg",
+    "label": "JUMP",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🌍",
+     "label": "Straight through"
+    },
+    "src": "wt/wt-whatif-tunnel-0.jpg"
+   },
+   "start": 0.25,
+   "end": 2.62
+  },
+  {
+   "text": "You'd come out the other side in thirty-eight minutes.",
+   "visual": {
+    "type": "number",
+    "value": 38,
+    "suffix": " min",
+    "emoji": "⏱️",
+    "label": "Fall time"
+   },
+   "start": 2.62,
+   "end": 5.43
+  },
+  {
+   "text": "Gravity pulls you faster and faster as you fall.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Earth-crust-cutaway-english.svg",
+    "label": "FASTER",
+    "focusY": 50,
+    "fallback": {
+     "type": "emojis",
+     "items": [
+      "🧍",
+      "⬇️",
+      "🌋"
+     ],
+     "label": "Faster and faster"
+    },
+    "src": "wt/wt-whatif-tunnel-1.jpg"
+   },
+   "start": 5.43,
+   "end": 8.38
+  },
+  {
+   "text": "At the centre, you pass at about eight kilometres per second.",
+   "impact": true,
+   "visual": {
+    "type": "number",
+    "value": 8,
+    "suffix": " km/s",
+    "emoji": "💨",
+    "label": "At the centre"
+   },
+   "start": 8.38,
+   "end": 11.8
+  },
+  {
+   "text": "Then gravity brakes you, and you stop right at the far side.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🌍",
+     "⬆️",
+     "🧍"
+    ],
+    "label": "Gentle stop"
+   },
+   "start": 11.8,
+   "end": 15.4
+  },
+  {
+   "text": "Old textbooks said forty-two minutes. The heavy core makes it faster.",
+   "visual": {
+    "type": "compare",
+    "a": {
+     "emoji": "📘",
+     "label": "Textbook",
+     "value": 42
+    },
+    "b": {
+     "emoji": "🌍",
+     "label": "Real Earth",
+     "value": 38
+    },
+    "unit": " min"
+   },
+   "start": 15.4,
+   "end": 19.81
+  },
+  {
+   "text": "The deepest hole we ever drilled? Just twelve kilometres.",
+   "visual": {
+    "type": "compare",
+    "a": {
+     "emoji": "🕳️",
+     "label": "Deepest hole",
+     "value": 12
+    },
+    "b": {
+     "emoji": "🌍",
+     "label": "Tunnel",
+     "value": 12742
+    },
+    "unit": " km"
+   },
+   "start": 19.81,
+   "end": 23.51
+  },
+  {
+   "text": "So for now, the trip stays a thought experiment.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Stopwatch.jpg",
+    "label": "38 MIN",
+    "focusY": 50,
+    "fallback": {
+     "type": "text",
+     "text": "Jump in?",
+     "emoji": "🌍"
+    },
+    "src": "wt/wt-whatif-tunnel-2.jpg"
+   },
+   "start": 23.51,
+   "end": 26.73
+  }
+ ],
+ "audio": "audio/wt-whatif-tunnel.mp3",
+ "captions": [
+  {
+   "word": "Jump",
+   "start": 0.25,
+   "end": 0.474
+  },
+  {
+   "word": "into",
+   "start": 0.494,
+   "end": 0.718
+  },
+  {
+   "word": "a",
+   "start": 0.737,
+   "end": 0.849
+  },
+  {
+   "word": "tunnel",
+   "start": 0.859,
+   "end": 1.158
+  },
+  {
+   "word": "straight",
+   "start": 1.184,
+   "end": 1.557
+  },
+  {
+   "word": "through",
+   "start": 1.59,
+   "end": 1.926
+  },
+  {
+   "word": "the",
+   "start": 1.955,
+   "end": 2.142
+  },
+  {
+   "word": "Earth.",
+   "start": 2.158,
+   "end": 2.42
+  },
+  {
+   "word": "You'd",
+   "start": 2.623,
+   "end": 2.861
+  },
+  {
+   "word": "come",
+   "start": 2.881,
+   "end": 3.12
+  },
+  {
+   "word": "out",
+   "start": 3.14,
+   "end": 3.339
+  },
+  {
+   "word": "the",
+   "start": 3.356,
+   "end": 3.554
+  },
+  {
+   "word": "other",
+   "start": 3.572,
+   "end": 3.85
+  },
+  {
+   "word": "side",
+   "start": 3.874,
+   "end": 4.112
+  },
+  {
+   "word": "in",
+   "start": 4.133,
+   "end": 4.291
+  },
+  {
+   "word": "thirty-eight",
+   "start": 4.305,
+   "end": 4.821
+  },
+  {
+   "word": "minutes.",
+   "start": 4.866,
+   "end": 5.223
+  },
+  {
+   "word": "Gravity",
+   "start": 5.434,
+   "end": 5.837
+  },
+  {
+   "word": "pulls",
+   "start": 5.872,
+   "end": 6.185
+  },
+  {
+   "word": "you",
+   "start": 6.212,
+   "end": 6.435
+  },
+  {
+   "word": "faster",
+   "start": 6.455,
+   "end": 6.812
+  },
+  {
+   "word": "and",
+   "start": 6.843,
+   "end": 7.067
+  },
+  {
+   "word": "faster",
+   "start": 7.086,
+   "end": 7.444
+  },
+  {
+   "word": "as",
+   "start": 7.475,
+   "end": 7.654
+  },
+  {
+   "word": "you",
+   "start": 7.669,
+   "end": 7.893
+  },
+  {
+   "word": "fall.",
+   "start": 7.912,
+   "end": 8.18
+  },
+  {
+   "word": "At",
+   "start": 8.383,
+   "end": 8.551
+  },
+  {
+   "word": "the",
+   "start": 8.566,
+   "end": 8.775
+  },
+  {
+   "word": "centre,",
+   "start": 8.793,
+   "end": 9.128
+  },
+  {
+   "word": "you",
+   "start": 9.158,
+   "end": 9.367
+  },
+  {
+   "word": "pass",
+   "start": 9.385,
+   "end": 9.637
+  },
+  {
+   "word": "at",
+   "start": 9.659,
+   "end": 9.826
+  },
+  {
+   "word": "about",
+   "start": 9.841,
+   "end": 10.134
+  },
+  {
+   "word": "eight",
+   "start": 10.16,
+   "end": 10.453
+  },
+  {
+   "word": "kilometres",
+   "start": 10.478,
+   "end": 10.981
+  },
+  {
+   "word": "per",
+   "start": 11.025,
+   "end": 11.234
+  },
+  {
+   "word": "second.",
+   "start": 11.253,
+   "end": 11.588
+  },
+  {
+   "word": "Then",
+   "start": 11.797,
+   "end": 12.063
+  },
+  {
+   "word": "gravity",
+   "start": 12.086,
+   "end": 12.485
+  },
+  {
+   "word": "brakes",
+   "start": 12.52,
+   "end": 12.874
+  },
+  {
+   "word": "you,",
+   "start": 12.905,
+   "end": 13.127
+  },
+  {
+   "word": "and",
+   "start": 13.146,
+   "end": 13.367
+  },
+  {
+   "word": "you",
+   "start": 13.387,
+   "end": 13.608
+  },
+  {
+   "word": "stop",
+   "start": 13.628,
+   "end": 13.894
+  },
+  {
+   "word": "right",
+   "start": 13.917,
+   "end": 14.227
+  },
+  {
+   "word": "at",
+   "start": 14.254,
+   "end": 14.431
+  },
+  {
+   "word": "the",
+   "start": 14.447,
+   "end": 14.668
+  },
+  {
+   "word": "far",
+   "start": 14.688,
+   "end": 14.909
+  },
+  {
+   "word": "side.",
+   "start": 14.929,
+   "end": 15.194
+  },
+  {
+   "word": "Old",
+   "start": 15.398,
+   "end": 15.643
+  },
+  {
+   "word": "textbooks",
+   "start": 15.665,
+   "end": 16.205
+  },
+  {
+   "word": "said",
+   "start": 16.252,
+   "end": 16.547
+  },
+  {
+   "word": "forty-two",
+   "start": 16.573,
+   "end": 17.064
+  },
+  {
+   "word": "minutes.",
+   "start": 17.107,
+   "end": 17.549
+  },
+  {
+   "word": "The",
+   "start": 17.768,
+   "end": 18.0
+  },
+  {
+   "word": "heavy",
+   "start": 18.02,
+   "end": 18.345
+  },
+  {
+   "word": "core",
+   "start": 18.373,
+   "end": 18.652
+  },
+  {
+   "word": "makes",
+   "start": 18.676,
+   "end": 19.001
+  },
+  {
+   "word": "it",
+   "start": 19.029,
+   "end": 19.215
+  },
+  {
+   "word": "faster.",
+   "start": 19.231,
+   "end": 19.603
+  },
+  {
+   "word": "The",
+   "start": 19.815,
+   "end": 20.035
+  },
+  {
+   "word": "deepest",
+   "start": 20.054,
+   "end": 20.449
+  },
+  {
+   "word": "hole",
+   "start": 20.484,
+   "end": 20.748
+  },
+  {
+   "word": "we",
+   "start": 20.771,
+   "end": 20.946
+  },
+  {
+   "word": "ever",
+   "start": 20.962,
+   "end": 21.225
+  },
+  {
+   "word": "drilled?",
+   "start": 21.248,
+   "end": 21.644
+  },
+  {
+   "word": "Just",
+   "start": 21.858,
+   "end": 22.172
+  },
+  {
+   "word": "twelve",
+   "start": 22.199,
+   "end": 22.616
+  },
+  {
+   "word": "kilometres.",
+   "start": 22.653,
+   "end": 23.279
+  },
+  {
+   "word": "So",
+   "start": 23.513,
+   "end": 23.68
+  },
+  {
+   "word": "for",
+   "start": 23.694,
+   "end": 23.902
+  },
+  {
+   "word": "now,",
+   "start": 23.921,
+   "end": 24.129
+  },
+  {
+   "word": "the",
+   "start": 24.147,
+   "end": 24.355
+  },
+  {
+   "word": "trip",
+   "start": 24.373,
+   "end": 24.623
+  },
+  {
+   "word": "stays",
+   "start": 24.645,
+   "end": 24.936
+  },
+  {
+   "word": "a",
+   "start": 24.961,
+   "end": 25.086
+  },
+  {
+   "word": "thought",
+   "start": 25.097,
+   "end": 25.472
+  },
+  {
+   "word": "experiment.",
+   "start": 25.504,
+   "end": 26.004
+  }
+ ],
+ "durationInSeconds": 26.73,
+ "look": "motion",
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.52,
+   "visual": {
+    "type": "photo",
+    "commons": "File:The Earth seen from Apollo 17.jpg",
+    "label": "JUMP",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🌍",
+     "label": "Straight through"
+    },
+    "src": "wt/wt-whatif-tunnel-0.jpg"
+   }
+  },
+  {
+   "start": 2.52,
+   "end": 5.33,
+   "visual": {
+    "type": "number",
+    "value": 38,
+    "suffix": " min",
+    "emoji": "⏱️",
+    "label": "Fall time"
+   }
+  },
+  {
+   "start": 5.33,
+   "end": 8.28,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Earth-crust-cutaway-english.svg",
+    "label": "FASTER",
+    "focusY": 50,
+    "fallback": {
+     "type": "emojis",
+     "items": [
+      "🧍",
+      "⬇️",
+      "🌋"
+     ],
+     "label": "Faster and faster"
+    },
+    "src": "wt/wt-whatif-tunnel-1.jpg"
+   }
+  },
+  {
+   "start": 8.28,
+   "end": 11.7,
+   "visual": {
+    "type": "number",
+    "value": 8,
+    "suffix": " km/s",
+    "emoji": "💨",
+    "label": "At the centre"
+   }
+  },
+  {
+   "start": 11.7,
+   "end": 15.3,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🌍",
+     "⬆️",
+     "🧍"
+    ],
+    "label": "Gentle stop"
+   }
+  },
+  {
+   "start": 15.3,
+   "end": 19.71,
+   "visual": {
+    "type": "compare",
+    "a": {
+     "emoji": "📘",
+     "label": "Textbook",
+     "value": 42
+    },
+    "b": {
+     "emoji": "🌍",
+     "label": "Real Earth",
+     "value": 38
+    },
+    "unit": " min"
+   }
+  },
+  {
+   "start": 19.71,
+   "end": 23.41,
+   "visual": {
+    "type": "compare",
+    "a": {
+     "emoji": "🕳️",
+     "label": "Deepest hole",
+     "value": 12
+    },
+    "b": {
+     "emoji": "🌍",
+     "label": "Tunnel",
+     "value": 12742
+    },
+    "unit": " km"
+   }
+  },
+  {
+   "start": 23.41,
+   "end": 26.73,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Stopwatch.jpg",
+    "label": "38 MIN",
+    "focusY": 50,
+    "fallback": {
+     "type": "text",
+     "text": "Jump in?",
+     "emoji": "🌍"
+    },
+    "src": "wt/wt-whatif-tunnel-2.jpg"
+   }
+  }
+ ],
+ "title": "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts",
+ "script": "Jump into a tunnel straight through the Earth. You'd come out the other side in thirty-eight minutes. Gravity pulls you faster and faster as you fall. At the centre, you pass at about eight kilometres per second. Then gravity brakes you, and you stop right at the far side. Old textbooks said forty-two minutes. The heavy core makes it faster. The deepest hole we ever drilled? Just twelve kilometres. So for now, the trip stays a thought experiment.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.08
+}
