@@ -1,12 +1,19 @@
-# Zuschauer-Kommentare – Stand 2026-12-12 10:36
+# Zuschauer-Kommentare – Stand 2026-12-12 23:05
 
-Letzte 21 Tage, ohne unsere eigenen. 176 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 184 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Flag Quiz: Which Color Is Wrong? #4 Spot the Real Germany 🎨  | 4/4 |
+| Upside Down Flag Quiz #6: Spot the Real India – Can You Get  | 4/4 |
+| Flag Quiz #13: Which One Is Finland? The Last One Is Brutal  | 4/4 |
+| Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
+| Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shor | 4/4 |
+| Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts | 4/4 |
+| Flag Quiz #19: Which One Is Malaysia? Can You Get 4/4? 🌍 #sh | 4/4 |
 | Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts | 4/4 |
 | Flag Quiz #17: Which One Is Kenya? Can You Get 5/5? 🌍 #short | 5/5 |
 | Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
@@ -30,13 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
-| Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
-| Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨  | 4/4 |
-| Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
-| Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shor | 4/4 |
-| Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shor | 4/4 |
-| Flag Quiz #11: Which One Is Cameroon? The Last One Is Brutal | 4/4 |
-| Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,9 +57,23 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (90)
+## SCORE (97)
 
-- 2026-12-12 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @susanachan446 **[OFFEN]** · id `UgzlmA6RExG7GNU4ghF4AaABAg`  
+- 2026-12-12 · Flag Quiz: Which Color Is Wrong? #4 Spot the Real  · @susanachan446 · id `Ugwxw-eD5jzNOJnuA_t4AaABAg`  
+  „4/4“
+- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @MlpLoverKitty **[OFFEN]** · id `UgwA5i03rO-wcR7AVuR4AaABAg.AeIX9axjTRWAeK7Sn255nY`  
+  „4/4“
+- 2026-12-12 · Flag Quiz #13: Which One Is Finland? The Last One  · @susanachan446 **[OFFEN]** · id `Ugy7pLFupJUFwR_dnZ14AaABAg`  
+  „4/4😊“
+- 2026-12-12 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @JohannablazyBarrete · id `UgyNr4FYvI1R4-JRkCF4AaABAg`  
+  „right right left left 4/4“
+- 2026-12-12 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @susanachan446 · id `UgwykBdULspsd1qItgN4AaABAg`  
+  „4/4“
+- 2026-12-12 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @susanachan446 · id `Ugz9aIuIQdxOy4odgax4AaABAg`  
+  „4/4“
+- 2026-12-12 · Flag Quiz #19: Which One Is Malaysia? Can You Get  · @susanachan446 · id `Ugw9NY_2pwyXQp-7m_x4AaABAg`  
+  „4/4“
+- 2026-12-12 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @susanachan446 · id `UgzlmA6RExG7GNU4ghF4AaABAg`  
   „YESSS I GOT 4/4“
 - 2026-12-12 · Flag Quiz #17: Which One Is Kenya? Can You Get 5/5 · @susanachan446 · id `UgwvA724fyf2MuCpsuh4AaABAg`  
   „5/5“
@@ -165,23 +179,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @LezjaineOliphant · id `UgwRJ3R4Tgt2FQ9tkhp4AaABAg`  
   „4/4“
-- 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @МаринДелииванов · id `UgwYXqnNAhMHT13xERx4AaABAg`  
-  „4/4“
-- 2026-11-29 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @Csabi-e9p · id `UgwVpkID9Yeg744E7uB4AaABAg`  
-  „I got 4/4!😁“
-- 2026-11-29 · Flag Quiz #7: Which One Is Cuba? The Last One Is B · @nadirbhuiyan5304 · id `Ugw13Y8Bjbp1Pt2eiVt4AaABAg`  
-  „10/10“
-- 2026-11-29 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @ms.janellie · id `UgwvxbYk_DgZfl2Z6PJ4AaABAg`  
-  „4/4😊❤❤❤“
-- 2026-11-29 · Flag Quiz #7: Which One Is Cuba? The Last One Is B · @MatthiasTaiRenJie · id `UgxCJLQW2yK631l5lfN4AaABAg`  
-  „4/4“
-- 2026-11-29 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @sumvika4466 · id `Ugx2TVGTqwbqwIyhL2p4AaABAg`  
-  „I Got 3/4“
-- 2026-11-29 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @preciousmeek6483 · id `UgzL5dLxnIFlcro57Nd4AaABAg`  
-  „4/4“
 
-## SONSTIGES (81)
+## SONSTIGES (82)
 
+- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @MlpLoverKitty · id `UgxoF5FkS02WzynrDtR4AaABAg`  
+  „1. left 2. right 3. right 4. left“
 - 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @ShayyanShayyan-q2g · id `Ugw0GMFcmLHlfwFSLtV4AaABAg`  
   „D-004“
 - 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @DoartSurdulli · id `UgyhAFw3fketvv0Fft54AaABAg`  
@@ -300,5 +302,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „L r r l“
 - 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @JaysonLogan-u2t · id `UgwN--Wzxh3sgjDGsw14AaABAg`  
   „1.left 2.right 3.left 4.right Easy bro❤🎉“
-- 2026-11-29 · Flag Quiz #7: Which One Is Cuba? The Last One Is B · @nadirbhuiyan5304 · id `Ugw13Y8Bjbp1Pt2eiVt4AaABAg.AdnAssvliWhAdnHQzoW_kD`  
-  „Let Surprise“
