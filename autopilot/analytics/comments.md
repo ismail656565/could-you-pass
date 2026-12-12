@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-12 06:31
+# Zuschauer-Kommentare – Stand 2026-12-12 07:45
 
-Letzte 21 Tage, ohne unsere eigenen. 173 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 173 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -59,7 +59,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (87)
 
-- 2026-12-12 · Zd0TLx5-ehA · @NoahMasonAgulto **[OFFEN]** · id `Ugz_lS9b36LGqRQe-zN4AaABAg`  
+- 2026-12-12 · Zd0TLx5-ehA · @NoahMasonAgulto · id `Ugz_lS9b36LGqRQe-zN4AaABAg`  
   „5/5“
 - 2026-12-11 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @RaquelBilogAquino · id `UgzQGQt33t09lLwQNiZ4AaABAg`  
   „4/4“
