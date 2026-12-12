@@ -1,12 +1,15 @@
-# Zuschauer-Kommentare – Stand 2026-12-12 07:45
+# Zuschauer-Kommentare – Stand 2026-12-12 10:36
 
-Letzte 21 Tage, ohne unsere eigenen. 173 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 176 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts | 4/4 |
+| Flag Quiz #17: Which One Is Kenya? Can You Get 5/5? 🌍 #short | 5/5 |
+| Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
 | Zd0TLx5-ehA | 5/5 |
 | Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
 | Upside Down Flag Quiz #6: Spot the Real India – Can You Get  | 3/4 |
@@ -34,9 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shor | 4/4 |
 | Flag Quiz #11: Which One Is Cameroon? The Last One Is Brutal | 4/4 |
 | Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 4/4 |
-| Flag Quiz #10: Which One Is El Salvador? The Last One Is Bru | 3/4 |
-| Guess the Language #1: Which One Is Lao? 🔤 #shorts | 2/4 |
-| Missing Symbol Flag Quiz #6: Spot the Real Brazil 🔍 #shorts | 3/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,8 +57,14 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (87)
+## SCORE (90)
 
+- 2026-12-12 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @susanachan446 **[OFFEN]** · id `UgzlmA6RExG7GNU4ghF4AaABAg`  
+  „YESSS I GOT 4/4“
+- 2026-12-12 · Flag Quiz #17: Which One Is Kenya? Can You Get 5/5 · @susanachan446 · id `UgwvA724fyf2MuCpsuh4AaABAg`  
+  „5/5“
+- 2026-12-12 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @susanachan446 · id `UgxI1YPpTAud-_9fi094AaABAg`  
+  „4/4😊“
 - 2026-12-12 · Zd0TLx5-ehA · @NoahMasonAgulto · id `Ugz_lS9b36LGqRQe-zN4AaABAg`  
   „5/5“
 - 2026-12-11 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @RaquelBilogAquino · id `UgzQGQt33t09lLwQNiZ4AaABAg`  
@@ -173,12 +179,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I Got 3/4“
 - 2026-11-29 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @preciousmeek6483 · id `UgzL5dLxnIFlcro57Nd4AaABAg`  
   „4/4“
-- 2026-11-28 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @bernadinebanda4720 · id `UgzbQ0T3T14oA8AiiEV4AaABAg`  
-  „4/4“
-- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @Maruchan_Rainbow2027 · id `Ugzle14lxv7t9FUoasJ4AaABAg`  
-  „4/4“
-- 2026-11-28 · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #short · @WildlyTrue65 · id `Ugyl7K3EuLrka8M4V2Z4AaABAg`  
-  „4/4❤“
 
 ## SONSTIGES (81)
 
