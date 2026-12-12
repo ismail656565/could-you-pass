@@ -1,0 +1,129 @@
+{
+ "id": "real-fake-flag-14",
+ "type": "flagduel",
+ "title": "Real or Fake Flag? #14 Asia Edition",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #15 SOON",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "CHINA",
+   "a": {
+    "flag": "cn",
+    "name": "China"
+   },
+   "b": {
+    "flag": "fake/cn-mirror",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Asia edition, you asked for it! Which is the real China?",
+    "a": "Left! The big star top left."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/real-fake-flag-14/q1.mp3",
+   "aAudio": "audio/real-fake-flag-14/a1.mp3",
+   "thinkStart": 3.12,
+   "reveal": 5.12,
+   "moveEnd": 5.82,
+   "aStart": 5.67,
+   "end": 7.62
+  },
+  {
+   "level": "MEDIUM",
+   "target": "MONGOLIA",
+   "a": {
+    "flag": "mn",
+    "name": "Mongolia"
+   },
+   "b": {
+    "flag": "fake/mn-swap",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Mongolia?",
+    "a": "Left! Red, blue, red."
+   },
+   "think": 2.0,
+   "start": 7.62,
+   "qAudio": "audio/real-fake-flag-14/q2.mp3",
+   "aAudio": "audio/real-fake-flag-14/a2.mp3",
+   "thinkStart": 8.91,
+   "reveal": 10.91,
+   "moveEnd": 11.61,
+   "aStart": 11.46,
+   "end": 13.41
+  },
+  {
+   "level": "HARD",
+   "target": "SRI LANKA",
+   "a": {
+    "flag": "fake/lk-mirror",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "lk",
+    "name": "Sri Lanka"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Sri Lanka?",
+    "a": "Right! The stripes sit by the pole."
+   },
+   "think": 1.9,
+   "start": 13.41,
+   "qAudio": "audio/real-fake-flag-14/q3.mp3",
+   "aAudio": "audio/real-fake-flag-14/a3.mp3",
+   "thinkStart": 14.69,
+   "reveal": 16.59,
+   "moveEnd": 17.29,
+   "aStart": 17.14,
+   "end": 19.09
+  },
+  {
+   "level": "LEGEND",
+   "target": "KYRGYZSTAN",
+   "a": {
+    "flag": "fake/kg-swap",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "kg",
+    "name": "Kyrgyzstan"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. The real Kyrgyzstan?",
+    "a": "Right! A yellow sun on red. Go again!"
+   },
+   "think": 2.2,
+   "start": 19.09,
+   "qAudio": "audio/real-fake-flag-14/q4.mp3",
+   "aAudio": "audio/real-fake-flag-14/a4.mp3",
+   "thinkStart": 20.98,
+   "reveal": 23.18,
+   "moveEnd": 23.88,
+   "aStart": 23.73,
+   "end": 26.2
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 26.2
+}

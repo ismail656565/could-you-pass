@@ -50,7 +50,15 @@
      "q": "Who is Japan? Left, or right?",
      "a": "Left! A red sun on white."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 0.0,
+    "qAudio": "audio/flag-duel-19/q1.mp3",
+    "aAudio": "audio/flag-duel-19/a1.mp3",
+    "thinkStart": 1.8,
+    "reveal": 3.8,
+    "moveEnd": 4.5,
+    "aStart": 4.35,
+    "end": 6.3
    },
    {
     "level": "HARD",
@@ -68,7 +76,15 @@
      "q": "Who is Malaysia?",
      "a": "Left! Fourteen stripes and a crescent."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 6.3,
+    "qAudio": "audio/flag-duel-19/q2.mp3",
+    "aAudio": "audio/flag-duel-19/a2.mp3",
+    "thinkStart": 7.54,
+    "reveal": 9.44,
+    "moveEnd": 10.14,
+    "aStart": 9.99,
+    "end": 12.14
    },
    {
     "level": "HARD",
@@ -86,7 +102,15 @@
      "q": "Who is Kuwait?",
      "a": "Right! The black trapezoid."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 12.14,
+    "qAudio": "audio/flag-duel-19/q3.mp3",
+    "aAudio": "audio/flag-duel-19/a3.mp3",
+    "thinkStart": 13.26,
+    "reveal": 15.16,
+    "moveEnd": 15.86,
+    "aStart": 15.71,
+    "end": 17.66
    },
    {
     "level": "LEGEND",
@@ -104,8 +128,43 @@
      "q": "Last one. Who is Moldova?",
      "a": "Right! Moldova has the eagle. Follow for number twenty!"
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 17.66,
+    "qAudio": "audio/flag-duel-19/q4.mp3",
+    "aAudio": "audio/flag-duel-19/a4.mp3",
+    "thinkStart": 19.36,
+    "reveal": 21.56,
+    "moveEnd": 22.26,
+    "aStart": 22.11,
+    "end": 25.66
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 25.66
+ },
+ "qa": {
+  "lufs": -18.3,
+  "truePeak": -3.3,
+  "lra": 5.9,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 155.9,
+  "hasAudio": true,
+  "durationSec": 25.7,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-12T12:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "lLIWPi_flPY",
+  "at": "2026-12-12T00:31"
  }
 }

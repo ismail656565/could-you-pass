@@ -1,0 +1,128 @@
+{
+ "id": "flag-duel-19",
+ "type": "flagduel",
+ "title": "Who Is MALAYSIA? Left or Right?",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #20 TOMORROW",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "JAPAN",
+   "a": {
+    "flag": "jp",
+    "name": "Japan"
+   },
+   "b": {
+    "flag": "bd",
+    "name": "Bangladesh"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Japan? Left, or right?",
+    "a": "Left! A red sun on white."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-19/q1.mp3",
+   "aAudio": "audio/flag-duel-19/a1.mp3",
+   "thinkStart": 1.8,
+   "reveal": 3.8,
+   "moveEnd": 4.5,
+   "aStart": 4.35,
+   "end": 6.3
+  },
+  {
+   "level": "HARD",
+   "target": "MALAYSIA",
+   "a": {
+    "flag": "my",
+    "name": "Malaysia"
+   },
+   "b": {
+    "flag": "uy",
+    "name": "Uruguay"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Malaysia?",
+    "a": "Left! Fourteen stripes and a crescent."
+   },
+   "think": 1.9,
+   "start": 6.3,
+   "qAudio": "audio/flag-duel-19/q2.mp3",
+   "aAudio": "audio/flag-duel-19/a2.mp3",
+   "thinkStart": 7.54,
+   "reveal": 9.44,
+   "moveEnd": 10.14,
+   "aStart": 9.99,
+   "end": 12.14
+  },
+  {
+   "level": "HARD",
+   "target": "KUWAIT",
+   "a": {
+    "flag": "ae",
+    "name": "UAE"
+   },
+   "b": {
+    "flag": "kw",
+    "name": "Kuwait"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Kuwait?",
+    "a": "Right! The black trapezoid."
+   },
+   "think": 1.9,
+   "start": 12.14,
+   "qAudio": "audio/flag-duel-19/q3.mp3",
+   "aAudio": "audio/flag-duel-19/a3.mp3",
+   "thinkStart": 13.26,
+   "reveal": 15.16,
+   "moveEnd": 15.86,
+   "aStart": 15.71,
+   "end": 17.66
+  },
+  {
+   "level": "LEGEND",
+   "target": "MOLDOVA",
+   "a": {
+    "flag": "ro",
+    "name": "Romania"
+   },
+   "b": {
+    "flag": "md",
+    "name": "Moldova"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. Who is Moldova?",
+    "a": "Right! Moldova has the eagle. Follow for number twenty!"
+   },
+   "think": 2.2,
+   "start": 17.66,
+   "qAudio": "audio/flag-duel-19/q4.mp3",
+   "aAudio": "audio/flag-duel-19/a4.mp3",
+   "thinkStart": 19.36,
+   "reveal": 21.56,
+   "moveEnd": 22.26,
+   "aStart": 22.11,
+   "end": 25.66
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 25.66
+}

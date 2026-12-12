@@ -1,0 +1,130 @@
+{
+ "id": "wrong-color-4",
+ "type": "flagduel",
+ "title": "Wrong Color Flag Quiz #4",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #5 SOON",
+ "bg": "night",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "GERMANY",
+   "a": {
+    "flag": "de",
+    "name": "Germany"
+   },
+   "b": {
+    "flag": "fake/de-color",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "One color is wrong. Which is the real Germany?",
+    "a": "Left! Black, red, and gold."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/wrong-color-4/q1.mp3",
+   "aAudio": "audio/wrong-color-4/a1.mp3",
+   "thinkStart": 2.77,
+   "reveal": 4.77,
+   "moveEnd": 5.47,
+   "aStart": 5.32,
+   "end": 7.27
+  },
+  {
+   "level": "MEDIUM",
+   "target": "MEXICO",
+   "a": {
+    "flag": "mx",
+    "name": "Mexico"
+   },
+   "b": {
+    "flag": "fake/mx-color",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Mexico?",
+    "a": "Left! Green, white, and red."
+   },
+   "think": 2.0,
+   "start": 7.27,
+   "qAudio": "audio/wrong-color-4/q2.mp3",
+   "aAudio": "audio/wrong-color-4/a2.mp3",
+   "thinkStart": 8.47,
+   "reveal": 10.47,
+   "moveEnd": 11.17,
+   "aStart": 11.02,
+   "end": 12.97
+  },
+  {
+   "level": "HARD",
+   "target": "GHANA",
+   "a": {
+    "flag": "fake/gh-color",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "gh",
+    "name": "Ghana"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Ghana?",
+    "a": "Right! The star is black."
+   },
+   "think": 1.9,
+   "start": 12.97,
+   "qAudio": "audio/wrong-color-4/q3.mp3",
+   "aAudio": "audio/wrong-color-4/a3.mp3",
+   "thinkStart": 14.06,
+   "reveal": 15.96,
+   "moveEnd": 16.66,
+   "aStart": 16.51,
+   "end": 18.46
+  },
+  {
+   "level": "LEGEND",
+   "target": "KAZAKHSTAN",
+   "a": {
+    "flag": "fake/kz-color",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "kz",
+    "name": "Kazakhstan"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. The real Kazakhstan?",
+    "a": "Right! Sky blue and gold. Go again!"
+   },
+   "think": 2.2,
+   "start": 18.46,
+   "qAudio": "audio/wrong-color-4/q4.mp3",
+   "aAudio": "audio/wrong-color-4/a4.mp3",
+   "thinkStart": 20.45,
+   "reveal": 22.65,
+   "moveEnd": 23.35,
+   "aStart": 23.2,
+   "end": 25.54
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 25.54
+}

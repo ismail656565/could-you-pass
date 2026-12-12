@@ -1,12 +1,17 @@
-# Zuschauer-Kommentare – Stand 2026-12-11 10:25
+# Zuschauer-Kommentare – Stand 2026-12-12 00:30
 
-Letzte 21 Tage, ohne unsere eigenen. 167 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 172 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
+| Upside Down Flag Quiz #6: Spot the Real India – Can You Get  | 3/4 |
+| Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 3/5 |
+| Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #s | 4/5 |
+| Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts | 10/10 |
 | Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Zd0TLx5-ehA | 5/5 |
@@ -32,11 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Guess the Language #1: Which One Is Lao? 🔤 #shorts | 2/4 |
 | Missing Symbol Flag Quiz #6: Spot the Real Brazil 🔍 #shorts | 3/4 |
 | Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #s | 4/4 |
-| Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #s | 4/4 |
-| Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 4/4 |
-| Guess the Language #1: Which One Is Lao? 🔤 #shorts | 4/4 |
-| Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 #shorts | 3/4 |
-| Flag Quiz #9: Which One Is Jordan? The Last One Is Brutal 🌍  | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,8 +57,18 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (82)
+## SCORE (86)
 
+- 2026-12-11 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @RaquelBilogAquino · id `UgzQGQt33t09lLwQNiZ4AaABAg`  
+  „4/4“
+- 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @susanachan446 · id `Ugy1KXGt438AM82wCmx4AaABAg`  
+  „Only 3/4😢“
+- 2026-12-11 · Real or Fake Flag? #13 Spot the Real Canada – Can  · @susanachan446 · id `UgzhA84oSC89470oQD14AaABAg`  
+  „3/5“
+- 2026-12-11 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @susanachan446 · id `UgxYeCxNf3upt-P5E814AaABAg`  
+  „4/5“
+- 2026-12-11 · Can You Name All 10 Flags? Flag Ladder #1 🪜 #short · @yusriahalkaff4751 · id `UgyXNXB0uhv8Y6n79Ap4AaABAg`  
+  „10/10🎉🎉🎉“
 - 2026-12-10 · Real or Fake Flag? #13 Spot the Real Canada – Can  · @ObaidKhan-bh5iw · id `UgxAnk521DC1FEPJ7aR4AaABAg`  
   „5/5 can I have 14th part“
 - 2026-12-10 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @เอเลี่ยนธาตุไฟ · id `UgzjkvnXf4h9lOkbLN54AaABAg`  
@@ -169,19 +179,17 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4❤“
 - 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @WildlyTrue65 · id `UgyV5_UMs276oUMP6WN4AaABAg`  
   „4/4❤“
-- 2026-11-28 · Flag Quiz #6: Which One Is Niger? The Last One Is  · @WildlyTrue65 **[OFFEN]** · id `Ugw_7RV37IynCx20MnN4AaABAg`  
-  „4/4“
-- 2026-11-28 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @WildlyTrue65 **[OFFEN]** · id `UgyWSE9o-5bmTUnc0lh4AaABAg`  
-  „4/4❤“
-- 2026-11-28 · Flag Quiz #7: Which One Is Cuba? The Last One Is B · @clayvonnerset9982 · id `UgxgeFsJPsEm_NoJEAd4AaABAg`  
-  „4/4“
-- 2026-11-28 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @БибигульЕлюбаева-г4е · id `UgwBU3TPuzUqKRa6eB54AaABAg`  
-  „4/4“
-- 2026-11-28 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @xiavue2786 · id `UgzGy4s0nM2bnJ5SYpt4AaABAg`  
-  „4/4 flags“
 
-## SONSTIGES (80)
+## SONSTIGES (81)
 
+- 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @ShayyanShayyan-q2g · id `Ugw0GMFcmLHlfwFSLtV4AaABAg`  
+  „D-004“
+- 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @DoartSurdulli · id `UgyhAFw3fketvv0Fft54AaABAg`  
+  „I got everything correct“
+- 2026-12-11 · Flag Quiz #18: Which One Is Burkina Faso? Can You  · @EnherdeneBaterdene-j3e · id `Ugw2KV40j6usnkF5u1d4AaABAg`  
+  „6181“
+- 2026-12-11 · zqtEgqI4m-g · @WildlyTrue65 · id `Ugy1sRUCoUPS_XKFQ9Z4AaABAg`  
+  „Hahaha 😂“
 - 2026-12-10 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @LiamBurch-e8b · id `UgyZ21SreWOeMLcHe2p4AaABAg`  
   „5“
 - 2026-12-09 · Flag Quiz #16: Which One Is Tanzania? Can You Get  · @KianneJovic · id `UgyK-HlWeCewd4fYIWZ4AaABAg`  
@@ -226,7 +234,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I got the china I asked for“
 - 2026-12-05 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MichelleFitzgerald-po6fv · id `UgyzcRMRtaz5ynnljiF4AaABAg`  
   „I got em all correct thank you for this quick quiz😊“
-- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @ILoveTrainsandBins · id `Ugy-kDdsqOr5_SeLr3N4AaABAg`  
+- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @ILoveTrainsAndBins · id `Ugy-kDdsqOr5_SeLr3N4AaABAg`  
   „St Lucia is the correct answer“
 - 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @Goose4758Leo · id `UgzSh5FqLlg4DyiMBpl4AaABAg`  
   „I got them all“
@@ -294,11 +302,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „1.left 2.right 3.left 4.right Easy bro❤🎉“
 - 2026-11-29 · Flag Quiz #7: Which One Is Cuba? The Last One Is B · @nadirbhuiyan5304 · id `Ugw13Y8Bjbp1Pt2eiVt4AaABAg.AdnAssvliWhAdnHQzoW_kD`  
   „Let Surprise“
-- 2026-11-29 · Flag Quiz #5: Which One Is Liberia? The Last One I · @GabrielAtkinskij **[OFFEN]** · id `UgziPR7pEWcpZhZA7U94AaABAg`  
-  „Zinai kad tai yra tik vienas kitas klausimas dėl savo kaltės jausmo ir kaip“
-- 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @MassinissaHassaini-c9z · id `UgwyupwySm_jYx46H8B4AaABAg`  
-  „44444444/44444444“
-- 2026-11-29 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdmruLI-ten`  
-  „I get all ❤❤​@CouldYouPassIt“
-- 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @kabasaloubaidy9870 · id `Ugz1Nlw79g9qlHWI56Z4AaABAg`  
-  „Allllllllll“
