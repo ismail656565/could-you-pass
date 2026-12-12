@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-12 04:18
+# Zuschauer-Kommentare – Stand 2026-12-12 05:48
 
-Letzte 21 Tage, ohne unsere eigenen. 172 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 173 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Zd0TLx5-ehA | 5/5 |
 | Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
 | Upside Down Flag Quiz #6: Spot the Real India – Can You Get  | 3/4 |
 | Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 3/5 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz #10: Which One Is El Salvador? The Last One Is Bru | 3/4 |
 | Guess the Language #1: Which One Is Lao? 🔤 #shorts | 2/4 |
 | Missing Symbol Flag Quiz #6: Spot the Real Brazil 🔍 #shorts | 3/4 |
-| Real or Fake Flag? #6 Can You Spot the Real Kazakhstan? 🧐 #s | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,8 +57,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (86)
+## SCORE (87)
 
+- 2026-12-12 · Zd0TLx5-ehA · @NoahMasonAgulto **[OFFEN]** · id `Ugz_lS9b36LGqRQe-zN4AaABAg`  
+  „5/5“
 - 2026-12-11 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @RaquelBilogAquino · id `UgzQGQt33t09lLwQNiZ4AaABAg`  
   „4/4“
 - 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @susanachan446 · id `Ugy1KXGt438AM82wCmx4AaABAg`  
@@ -176,8 +178,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @Maruchan_Rainbow2027 · id `Ugzle14lxv7t9FUoasJ4AaABAg`  
   „4/4“
 - 2026-11-28 · Real or Fake Flag? #2 Can You Spot All 4? 🧐 #short · @WildlyTrue65 · id `Ugyl7K3EuLrka8M4V2Z4AaABAg`  
-  „4/4❤“
-- 2026-11-28 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @WildlyTrue65 · id `UgyV5_UMs276oUMP6WN4AaABAg`  
   „4/4❤“
 
 ## SONSTIGES (81)
