@@ -1341,3 +1341,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Stayed-Werte (Vor-Diät, 10.12.): FD #17 62,0 % · RoF #13 61,9 % · WC #3 52,0 % (aber Ø angesehen 79,9 %) · Countryballs-Elevator 48,4 %.
 - **E52 Countryball-Story (Besitzer-Hand-Upload 10.12.) 1.285 Views n. ≈ 2,3 T, stayed 48,4 %, 2 Abos → Ziel ≥ 3.000 n. 3 T verfehlt → keine Serie.** Weitere Hand-Uploads im Report (Cruise Ship 57, „Dinner Bill Trade War“ 233) gehören nicht zur Queue.
 - Longs: V3-Long #1 Missing Symbol 50 = 201 Views n. 6 T (stayed 63,5 %, Ø 17,5 %); Besitzer-Long „Visual Illusion 53 Flags“ 169 n. 3,5 T (stayed 85 %, Ø 20,8 %) → beide unter Erfolgsziel 300 Views/14 T-Kurs knapp; Longs bleiben pausiert bis Besitzer-Freigabe V3 #2.
+## 2026-12-13 – Research
+- Report 13.12. 02:36: **373 Abos** (+11 in ≈ 44 h) bei ≈ 22.600 neuen Views (≈ 12.300/Tag, vorher ≈ 5.000) = **0,49 Abos/1k** (7 T: 1,19/1k). Reichweite zurück, Abo-Quote eingebrochen.
+- **E51 Längen-Diät wirkt:** 25–26-s-Shorts 11.12. n. ≈ 1,7 T: UD #6 India 9.896 · FD #18 4.316 · MS #11 3.864. Die 34–41-s-Shorts 10.12. lagen n. 2,2 T bei 1.200–1.700. Regel ≤ 30 s / 4 Runden bleibt.
+- UD #6 (Viral-Treffer) lief OHNE gesprochenen Follow-Satz (E47-Vergleichsgruppe). Ab 13.12. steht „Follow for number N+1!“ in JEDEM Short mit geplanter Folge (17 Queue-Items umgestellt). Die Vergleichsgruppe ist beendet.
+- E52 Countryball-Story (Hand-Upload 10.12.) 1.285 n. 2,2 T → ✗ (Ziel 3.000). Konkurrenz: Dopamine Quiz „F1 Track From Above“ 43× / „MotoGP Tracks From the Outline“ 14× → zweiter Beleg für E49 Shape.
+- Fehler im Pin-Text „first to 5/4 wins“ (Rest der 5→4-Umstellung) in FD #18–#20 veröffentlicht; in FD #21–#23 korrigiert. Pin bei 4 Runden immer „4/4“.
