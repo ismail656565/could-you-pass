@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-12T23:05",
+ "fetched": "2026-12-13T02:36",
  "channel": "COULD YOU PASS?",
- "subscribers": "374",
+ "subscribers": "373",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 59926,
-    "engagedViews": 34998
+    "views": 59378,
+    "engagedViews": 34716
    },
    {
     "country": "PH",
@@ -21,8 +21,8 @@
    },
    {
     "country": "GB",
-    "views": 9664,
-    "engagedViews": 5495
+    "views": 9642,
+    "engagedViews": 5483
    },
    {
     "country": "ID",
@@ -83,29 +83,29 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 106315,
-    "engagedViews": 60041
+    "views": 105923,
+    "engagedViews": 59859
    },
    {
     "deviceType": "TV",
-    "views": 51509,
-    "engagedViews": 25289
+    "views": 51446,
+    "engagedViews": 25239
    },
    {
     "deviceType": "TABLET",
-    "views": 39919,
-    "engagedViews": 24542
+    "views": 39720,
+    "engagedViews": 24429
    },
    {
     "deviceType": "DESKTOP",
-    "views": 6419,
-    "engagedViews": 4178
+    "views": 6390,
+    "engagedViews": 4161
    }
   ],
   "ageGroups": [
    {
     "ageGroup": "age13-17",
-    "viewerPercentage": 12.4
+    "viewerPercentage": 12.5
    },
    {
     "ageGroup": "age18-24",
@@ -129,7 +129,7 @@
    },
    {
     "ageGroup": "age65-",
-    "viewerPercentage": 5.3
+    "viewerPercentage": 5.2
    }
   ]
  },
@@ -141,7 +141,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 423,
-   "publicViews": "4",
+   "publicViews": "57",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +165,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 27,
-   "publicViews": "1030",
+   "publicViews": "1133",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -189,7 +189,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "1543",
+   "publicViews": "1848",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -213,7 +213,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "1487",
+   "publicViews": "1586",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -237,7 +237,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "3752",
+   "publicViews": "3864",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -261,7 +261,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "9249",
+   "publicViews": "9896",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -285,7 +285,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 314,
-   "publicViews": "227",
+   "publicViews": "233",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -309,7 +309,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "4138",
+   "publicViews": "4316",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -848,7 +848,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 40,
-   "publicViews": "1276",
+   "publicViews": "1285",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1389,7 +1389,7 @@
     "EXT_URL": 0
    },
    "durationSec": 36,
-   "publicViews": "1728",
+   "publicViews": "1731",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1427,7 +1427,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 34,
-   "publicViews": "1343",
+   "publicViews": "1348",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1464,7 +1464,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 41,
-   "publicViews": "1205",
+   "publicViews": "1207",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1502,7 +1502,7 @@
     "YT_OTHER_PAGE": 1
    },
    "durationSec": 471,
-   "publicViews": "166",
+   "publicViews": "169",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1540,7 +1540,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 33,
-   "publicViews": "1180",
+   "publicViews": "1184",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1578,7 +1578,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 37,
-   "publicViews": "1263",
+   "publicViews": "1269",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1608,7 +1608,7 @@
    "comments": 1,
    "subscribersGained": 1,
    "durationSec": 46,
-   "publicViews": "1832",
+   "publicViews": "1846",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1638,7 +1638,7 @@
    "comments": 2,
    "subscribersGained": 0,
    "durationSec": 41,
-   "publicViews": "1567",
+   "publicViews": "1570",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1668,7 +1668,7 @@
    "comments": 3,
    "subscribersGained": 0,
    "durationSec": 36,
-   "publicViews": "1108",
+   "publicViews": "1111",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1698,7 +1698,7 @@
    "comments": 1,
    "subscribersGained": 1,
    "durationSec": 30,
-   "publicViews": "1066",
+   "publicViews": "1067",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1728,7 +1728,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 36,
-   "publicViews": "1241",
+   "publicViews": "1246",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1788,7 +1788,7 @@
    "comments": 3,
    "subscribersGained": 6,
    "durationSec": 35,
-   "publicViews": "4272",
+   "publicViews": "4274",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1878,7 +1878,7 @@
    "comments": 4,
    "subscribersGained": 3,
    "durationSec": 35,
-   "publicViews": "1948",
+   "publicViews": "1950",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1968,7 +1968,7 @@
    "comments": 10,
    "subscribersGained": 7,
    "durationSec": 35,
-   "publicViews": "3857",
+   "publicViews": "3859",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2088,7 +2088,7 @@
    "comments": 6,
    "subscribersGained": 6,
    "durationSec": 49,
-   "publicViews": "2484",
+   "publicViews": "2486",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2118,7 +2118,7 @@
    "comments": 3,
    "subscribersGained": 7,
    "durationSec": 30,
-   "publicViews": "8575",
+   "publicViews": "8577",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2178,7 +2178,7 @@
    "comments": 2,
    "subscribersGained": 2,
    "durationSec": 29,
-   "publicViews": "1504",
+   "publicViews": "1506",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2268,7 +2268,7 @@
    "comments": 5,
    "subscribersGained": 18,
    "durationSec": 30,
-   "publicViews": "8445",
+   "publicViews": "8449",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2298,7 +2298,7 @@
    "comments": 1,
    "subscribersGained": 2,
    "durationSec": 29,
-   "publicViews": "2167",
+   "publicViews": "2169",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2328,7 +2328,7 @@
    "comments": 1,
    "subscribersGained": 4,
    "durationSec": 28,
-   "publicViews": "2911",
+   "publicViews": "2913",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2358,7 +2358,7 @@
    "comments": 3,
    "subscribersGained": 6,
    "durationSec": 29,
-   "publicViews": "3603",
+   "publicViews": "3605",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2388,7 +2388,7 @@
    "comments": 6,
    "subscribersGained": 2,
    "durationSec": 28,
-   "publicViews": "2242",
+   "publicViews": "2244",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2418,7 +2418,7 @@
    "comments": 3,
    "subscribersGained": 3,
    "durationSec": 29,
-   "publicViews": "1239",
+   "publicViews": "1241",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2448,7 +2448,7 @@
    "comments": 3,
    "subscribersGained": 0,
    "durationSec": 28,
-   "publicViews": "141",
+   "publicViews": "143",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2538,7 +2538,7 @@
    "comments": 5,
    "subscribersGained": 8,
    "durationSec": 29,
-   "publicViews": "2653",
+   "publicViews": "2655",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2778,7 +2778,7 @@
    "comments": 7,
    "subscribersGained": 15,
    "durationSec": 30,
-   "publicViews": "5400",
+   "publicViews": "5403",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2957,7 +2957,7 @@
    "comments": 4,
    "subscribersGained": 16,
    "durationSec": 28,
-   "publicViews": "8600",
+   "publicViews": "8602",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3377,7 +3377,7 @@
    "comments": 10,
    "subscribersGained": 20,
    "durationSec": 34,
-   "publicViews": "3884",
+   "publicViews": "3886",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -4067,7 +4067,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 55,
-   "publicViews": "421",
+   "publicViews": "423",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,

@@ -1,0 +1,486 @@
+{
+ "id": "flashlight-2",
+ "type": "flashlight",
+ "title": "Flashlight Flag Quiz #2",
+ "header": "WHO'S IN THE DARK?",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.08,
+ "timing": {
+  "sweep": 2.6,
+  "gap": 0.1,
+  "tail": 0.45,
+  "outro": 1.0
+ },
+ "cast": [
+  {
+   "flag": "us",
+   "name": "USA",
+   "voice": "am_michael"
+  },
+  {
+   "flag": "gb",
+   "name": "UK",
+   "voice": "bm_george"
+  },
+  {
+   "flag": "au",
+   "name": "AUSTRALIA",
+   "voice": "af_bella"
+  }
+ ],
+ "rounds": [
+  {
+   "flag": "kr",
+   "name": "SOUTH KOREA",
+   "radius": 0.09,
+   "path": [
+    [
+     0.12,
+     0.84
+    ],
+    [
+     0.24,
+     0.2
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.78,
+     0.18
+    ],
+    [
+     0.88,
+     0.8
+    ]
+   ],
+   "lines": {
+    "q": "Quick! Who's hiding in the dark?",
+    "a": "South Korea! Black bars around it."
+   },
+   "guesses": [
+    {
+     "who": 2,
+     "text": "Red and blue swirl! South Korea!",
+     "correct": true,
+     "audio": "audio/flashlight-2/g1-1.mp3",
+     "start": 4.38,
+     "end": 6.21
+    }
+   ],
+   "start": 0.0,
+   "qAudio": "audio/flashlight-2/q1.mp3",
+   "lightStart": 1.63,
+   "lightEnd": 4.23,
+   "reveal": 6.46,
+   "aAudio": "audio/flashlight-2/a1.mp3",
+   "aStart": 6.91,
+   "end": 9.34
+  },
+  {
+   "flag": "np",
+   "name": "NEPAL",
+   "radius": 0.085,
+   "path": [
+    [
+     0.9,
+     0.12
+    ],
+    [
+     0.6,
+     0.4
+    ],
+    [
+     0.2,
+     0.2
+    ],
+    [
+     0.3,
+     0.7
+    ],
+    [
+     0.1,
+     0.9
+    ]
+   ],
+   "lines": {
+    "q": "Flag two! Eyes open!",
+    "a": "Nepal! Not even a rectangle."
+   },
+   "guesses": [
+    {
+     "who": 0,
+     "text": "That's not even a rectangle! Nepal!",
+     "correct": true,
+     "audio": "audio/flashlight-2/g2-1.mp3",
+     "start": 13.57,
+     "end": 15.69
+    }
+   ],
+   "start": 9.34,
+   "qAudio": "audio/flashlight-2/q2.mp3",
+   "lightStart": 10.82,
+   "lightEnd": 13.42,
+   "reveal": 15.94,
+   "aAudio": "audio/flashlight-2/a2.mp3",
+   "aStart": 16.39,
+   "end": 18.46
+  },
+  {
+   "flag": "bt",
+   "name": "?",
+   "open": true,
+   "radius": 0.08,
+   "path": [
+    [
+     0.9,
+     0.84
+    ],
+    [
+     0.62,
+     0.2
+    ],
+    [
+     0.4,
+     0.62
+    ],
+    [
+     0.2,
+     0.3
+    ],
+    [
+     0.08,
+     0.8
+    ]
+   ],
+   "lines": {
+    "q": "Last one. Blink and you miss it!",
+    "a": "Who is it? Comment your answer!"
+   },
+   "guesses": [
+    {
+     "who": 0,
+     "text": "Orange and yellow... a dragon?",
+     "audio": "audio/flashlight-2/g3-1.mp3",
+     "start": 22.89,
+     "end": 24.59
+    },
+    {
+     "who": 2,
+     "text": "Not telling you, mate!",
+     "audio": "audio/flashlight-2/g3-2.mp3",
+     "start": 24.69,
+     "end": 25.6
+    }
+   ],
+   "start": 18.46,
+   "qAudio": "audio/flashlight-2/q3.mp3",
+   "lightStart": 20.14,
+   "lightEnd": 22.74,
+   "reveal": 25.85,
+   "aAudio": "audio/flashlight-2/a3.mp3",
+   "aStart": 25.95,
+   "end": 28.54
+  }
+ ],
+ "captions": [
+  {
+   "w": "Quick!",
+   "s": 0.0,
+   "e": 0.31
+  },
+  {
+   "w": "Who's",
+   "s": 0.31,
+   "e": 0.59
+  },
+  {
+   "w": "hiding",
+   "s": 0.59,
+   "e": 0.9
+  },
+  {
+   "w": "in",
+   "s": 0.9,
+   "e": 1.06
+  },
+  {
+   "w": "the",
+   "s": 1.06,
+   "e": 1.26
+  },
+  {
+   "w": "dark?",
+   "s": 1.26,
+   "e": 1.53
+  },
+  {
+   "w": "Red",
+   "s": 4.38,
+   "e": 4.61,
+   "who": 2
+  },
+  {
+   "w": "and",
+   "s": 4.61,
+   "e": 4.85,
+   "who": 2
+  },
+  {
+   "w": "blue",
+   "s": 4.85,
+   "e": 5.13,
+   "who": 2
+  },
+  {
+   "w": "swirl!",
+   "s": 5.13,
+   "e": 5.51,
+   "who": 2
+  },
+  {
+   "w": "South",
+   "s": 5.51,
+   "e": 5.83,
+   "who": 2
+  },
+  {
+   "w": "Korea!",
+   "s": 5.83,
+   "e": 6.21,
+   "who": 2
+  },
+  {
+   "w": "South",
+   "s": 6.91,
+   "e": 7.25
+  },
+  {
+   "w": "Korea!",
+   "s": 7.25,
+   "e": 7.63
+  },
+  {
+   "w": "Black",
+   "s": 7.63,
+   "e": 7.97
+  },
+  {
+   "w": "bars",
+   "s": 7.97,
+   "e": 8.26
+  },
+  {
+   "w": "around",
+   "s": 8.26,
+   "e": 8.65
+  },
+  {
+   "w": "it.",
+   "s": 8.65,
+   "e": 8.89
+  },
+  {
+   "w": "Flag",
+   "s": 9.34,
+   "e": 9.67
+  },
+  {
+   "w": "two!",
+   "s": 9.67,
+   "e": 10.0
+  },
+  {
+   "w": "Eyes",
+   "s": 10.0,
+   "e": 10.33
+  },
+  {
+   "w": "open!",
+   "s": 10.33,
+   "e": 10.72
+  },
+  {
+   "w": "That's",
+   "s": 13.57,
+   "e": 13.97,
+   "who": 0
+  },
+  {
+   "w": "not",
+   "s": 13.97,
+   "e": 14.23,
+   "who": 0
+  },
+  {
+   "w": "even",
+   "s": 14.23,
+   "e": 14.53,
+   "who": 0
+  },
+  {
+   "w": "a",
+   "s": 14.53,
+   "e": 14.68,
+   "who": 0
+  },
+  {
+   "w": "rectangle!",
+   "s": 14.68,
+   "e": 15.29,
+   "who": 0
+  },
+  {
+   "w": "Nepal!",
+   "s": 15.29,
+   "e": 15.69,
+   "who": 0
+  },
+  {
+   "w": "Nepal!",
+   "s": 16.39,
+   "e": 16.77
+  },
+  {
+   "w": "Not",
+   "s": 16.77,
+   "e": 17.01
+  },
+  {
+   "w": "even",
+   "s": 17.01,
+   "e": 17.3
+  },
+  {
+   "w": "a",
+   "s": 17.3,
+   "e": 17.44
+  },
+  {
+   "w": "rectangle.",
+   "s": 17.44,
+   "e": 18.01
+  },
+  {
+   "w": "Last",
+   "s": 18.46,
+   "e": 18.7
+  },
+  {
+   "w": "one.",
+   "s": 18.7,
+   "e": 18.93
+  },
+  {
+   "w": "Blink",
+   "s": 18.93,
+   "e": 19.21
+  },
+  {
+   "w": "and",
+   "s": 19.21,
+   "e": 19.41
+  },
+  {
+   "w": "you",
+   "s": 19.41,
+   "e": 19.61
+  },
+  {
+   "w": "miss",
+   "s": 19.61,
+   "e": 19.84
+  },
+  {
+   "w": "it!",
+   "s": 19.84,
+   "e": 20.04
+  },
+  {
+   "w": "Orange",
+   "s": 22.89,
+   "e": 23.27,
+   "who": 0
+  },
+  {
+   "w": "and",
+   "s": 23.27,
+   "e": 23.5,
+   "who": 0
+  },
+  {
+   "w": "yellow...",
+   "s": 23.5,
+   "e": 24.02,
+   "who": 0
+  },
+  {
+   "w": "a",
+   "s": 24.02,
+   "e": 24.16,
+   "who": 0
+  },
+  {
+   "w": "dragon?",
+   "s": 24.16,
+   "e": 24.59,
+   "who": 0
+  },
+  {
+   "w": "Not",
+   "s": 24.69,
+   "e": 24.86,
+   "who": 2
+  },
+  {
+   "w": "telling",
+   "s": 24.86,
+   "e": 25.16,
+   "who": 2
+  },
+  {
+   "w": "you,",
+   "s": 25.16,
+   "e": 25.36,
+   "who": 2
+  },
+  {
+   "w": "mate!",
+   "s": 25.36,
+   "e": 25.6,
+   "who": 2
+  },
+  {
+   "w": "Who",
+   "s": 25.95,
+   "e": 26.16
+  },
+  {
+   "w": "is",
+   "s": 26.16,
+   "e": 26.33
+  },
+  {
+   "w": "it?",
+   "s": 26.33,
+   "e": 26.54
+  },
+  {
+   "w": "Comment",
+   "s": 26.54,
+   "e": 26.91
+  },
+  {
+   "w": "your",
+   "s": 26.91,
+   "e": 27.16
+  },
+  {
+   "w": "answer!",
+   "s": 27.16,
+   "e": 27.54
+  }
+ ],
+ "durationInSeconds": 28.54
+}

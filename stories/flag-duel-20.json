@@ -1,0 +1,128 @@
+{
+ "id": "flag-duel-20",
+ "type": "flagduel",
+ "title": "Who Is MALTA? Left or Right?",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #21 SOON",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "BELGIUM",
+   "a": {
+    "flag": "de",
+    "name": "Germany"
+   },
+   "b": {
+    "flag": "be",
+    "name": "Belgium"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Belgium? Left, or right?",
+    "a": "Right! Belgium's stripes stand up."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-20/q1.mp3",
+   "aAudio": "audio/flag-duel-20/a1.mp3",
+   "thinkStart": 1.91,
+   "reveal": 3.91,
+   "moveEnd": 4.61,
+   "aStart": 4.46,
+   "end": 6.47
+  },
+  {
+   "level": "MEDIUM",
+   "target": "MALTA",
+   "a": {
+    "flag": "mt",
+    "name": "Malta"
+   },
+   "b": {
+    "flag": "pe",
+    "name": "Peru"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Malta?",
+    "a": "Left! The George Cross."
+   },
+   "think": 2.0,
+   "start": 6.47,
+   "qAudio": "audio/flag-duel-20/q2.mp3",
+   "aAudio": "audio/flag-duel-20/a2.mp3",
+   "thinkStart": 7.56,
+   "reveal": 9.56,
+   "moveEnd": 10.26,
+   "aStart": 10.11,
+   "end": 12.06
+  },
+  {
+   "level": "HARD",
+   "target": "HUNGARY",
+   "a": {
+    "flag": "hu",
+    "name": "Hungary"
+   },
+   "b": {
+    "flag": "bg",
+    "name": "Bulgaria"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Hungary?",
+    "a": "Left! Red on top."
+   },
+   "think": 1.9,
+   "start": 12.06,
+   "qAudio": "audio/flag-duel-20/q3.mp3",
+   "aAudio": "audio/flag-duel-20/a3.mp3",
+   "thinkStart": 13.16,
+   "reveal": 15.06,
+   "moveEnd": 15.76,
+   "aStart": 15.61,
+   "end": 17.56
+  },
+  {
+   "level": "LEGEND",
+   "target": "NIGER",
+   "a": {
+    "flag": "in",
+    "name": "India"
+   },
+   "b": {
+    "flag": "ne",
+    "name": "Niger"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. Who is Niger?",
+    "a": "Right! An orange circle. Follow for number twenty one!"
+   },
+   "think": 2.2,
+   "start": 17.56,
+   "qAudio": "audio/flag-duel-20/q4.mp3",
+   "aAudio": "audio/flag-duel-20/a4.mp3",
+   "thinkStart": 19.04,
+   "reveal": 21.24,
+   "moveEnd": 21.94,
+   "aStart": 21.79,
+   "end": 25.11
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 25.11
+}

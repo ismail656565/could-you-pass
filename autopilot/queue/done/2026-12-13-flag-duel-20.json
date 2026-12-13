@@ -50,7 +50,15 @@
      "q": "Who is Belgium? Left, or right?",
      "a": "Right! Belgium's stripes stand up."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 0.0,
+    "qAudio": "audio/flag-duel-20/q1.mp3",
+    "aAudio": "audio/flag-duel-20/a1.mp3",
+    "thinkStart": 1.91,
+    "reveal": 3.91,
+    "moveEnd": 4.61,
+    "aStart": 4.46,
+    "end": 6.47
    },
    {
     "level": "MEDIUM",
@@ -68,7 +76,15 @@
      "q": "Who is Malta?",
      "a": "Left! The George Cross."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 6.47,
+    "qAudio": "audio/flag-duel-20/q2.mp3",
+    "aAudio": "audio/flag-duel-20/a2.mp3",
+    "thinkStart": 7.56,
+    "reveal": 9.56,
+    "moveEnd": 10.26,
+    "aStart": 10.11,
+    "end": 12.06
    },
    {
     "level": "HARD",
@@ -86,7 +102,15 @@
      "q": "Who is Hungary?",
      "a": "Left! Red on top."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 12.06,
+    "qAudio": "audio/flag-duel-20/q3.mp3",
+    "aAudio": "audio/flag-duel-20/a3.mp3",
+    "thinkStart": 13.16,
+    "reveal": 15.06,
+    "moveEnd": 15.76,
+    "aStart": 15.61,
+    "end": 17.56
    },
    {
     "level": "LEGEND",
@@ -104,8 +128,43 @@
      "q": "Last one. Who is Niger?",
      "a": "Right! An orange circle. Follow for number twenty one!"
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 17.56,
+    "qAudio": "audio/flag-duel-20/q4.mp3",
+    "aAudio": "audio/flag-duel-20/a4.mp3",
+    "thinkStart": 19.04,
+    "reveal": 21.24,
+    "moveEnd": 21.94,
+    "aStart": 21.79,
+    "end": 25.11
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 25.11
+ },
+ "qa": {
+  "lufs": -18.5,
+  "truePeak": -3.4,
+  "lra": 5.1,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 147.1,
+  "hasAudio": true,
+  "durationSec": 25.2,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-13T12:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "jjG00DI7Mug",
+  "at": "2026-12-13T02:37"
  }
 }
