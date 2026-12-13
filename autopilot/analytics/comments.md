@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-13 09:10
+# Zuschauer-Kommentare – Stand 2026-12-13 22:51
 
-Letzte 21 Tage, ohne unsere eigenen. 184 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 185 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -57,7 +57,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (97)
+## SCORE (93)
 
 - 2026-12-13 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @RazeRagnarok **[OFFEN]** · id `UgxVDbyoza_7zPCW4B54AaABAg`  
   „5/5😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊“
@@ -180,8 +180,22 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @LezjaineOliphant · id `UgwRJ3R4Tgt2FQ9tkhp4AaABAg`  
   „4/4“
 
-## SONSTIGES (82)
+## SONSTIGES (87)
 
+- 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @elsiebenitez4117 **[OFFEN]** · id `Ugzltt6H9JJZnd3fhsJ4AaABAg`  
+  „“
+- 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @Stargirl-1.2.3 **[OFFEN]** · id `UgyKN52bFYgAkTwYKmN4AaABAg`  
+  „She said the n word……..“
+- 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @UKYousuf-b6u · id `UgxjIyfostt2yJX-fgJ4AaABAg`  
+  „Bhutan“
+- 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Pluzhvr2763 · id `UgwTj6XvFEff8zK3RlN4AaABAg`  
+  „It Bhutan 🇧🇹“
+- 2026-12-13 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @BaatarBatchimeg-l8m **[OFFEN]** · id `Ugxl9jlxXXK0Tekns-d4AaABAg`  
+  „🎉🐮🐷🐖🐖🦛🐷🐖😊“
+- 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @KurtRussellMCamama **[OFFEN]** · id `UgzeieSJdNru9PFhcvl4AaABAg`  
+  „“
+- 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @angelicatiberii7 · id `UgyrjslLQ5YJUExS-Vd4AaABAg`  
+  „My dumb ahhh said me on the third i ended up eating 4 chocolate coins 💀💀💀“
 - 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @MlpLoverKitty · id `UgxoF5FkS02WzynrDtR4AaABAg`  
   „1. left 2. right 3. right 4. left“
 - 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @ShayyanShayyan-q2g · id `Ugw0GMFcmLHlfwFSLtV4AaABAg`  
@@ -288,17 +302,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „cat“
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p · id `UgxFmBtQ_Js_K7_n7oZ4AaABAg`  
   „USA“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p · id `UgycCxDCdD0I5rKWJ4h4AaABAg`  
-  „JAPAN“
-- 2026-11-29 · Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 · @ally-q7k9b · id `Ugz22SQSM3GsNq87-iR4AaABAg`  
-  „Four out of four I even spot the USA ha ha ha“
-- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @OlgaTrubenko · id `UgylLQbcUpsWCEsTUxJ4AaABAg.AdnspscS2hhAdnsrwTfe_Z`  
-  „But not all of them“
-- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @OlgaTrubenko · id `UgylLQbcUpsWCEsTUxJ4AaABAg`  
-  „All of the questions are with symbols“
-- 2026-11-29 · Real or Fake Flag? #3 Can You Spot All 4? 🧐 #short · @MarkNelson-d2f · id `Ugy2FpEYnKhg6Zbuipx4AaABAg`  
-  „Like“
-- 2026-11-29 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @weiyongcheng-l6w · id `UgyZuYroXq6ZwFBn_5B4AaABAg`  
-  „L r r l“
-- 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @JaysonLogan-u2t · id `UgwN--Wzxh3sgjDGsw14AaABAg`  
-  „1.left 2.right 3.left 4.right Easy bro❤🎉“
