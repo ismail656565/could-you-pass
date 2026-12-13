@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-13 05:12
+# Zuschauer-Kommentare – Stand 2026-12-13 06:00
 
-Letzte 21 Tage, ohne unsere eigenen. 184 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 183 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -26,7 +26,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Zd0TLx5-ehA | 5/5 |
-| Zd0TLx5-ehA | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
@@ -36,6 +35,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 # | 3/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
+| Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
 | Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
 
 ## FEHLER-HINWEIS (1)
@@ -57,7 +57,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (97)
+## SCORE (96)
 
 - 2026-12-12 · Flag Quiz: Which Color Is Wrong? #4 Spot the Real  · @susanachan446 · id `Ugwxw-eD5jzNOJnuA_t4AaABAg`  
   „4/4“
@@ -95,8 +95,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5 can I have 14th part“
 - 2026-12-10 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @เอเลี่ยนธาตุไฟ · id `UgzjkvnXf4h9lOkbLN54AaABAg`  
   „4/4“
-- 2026-12-09 · Zd0TLx5-ehA · @RozkieUmac · id `UgwedAbv6MvywUXFYVV4AaABAg`  
-  „5/5“
 - 2026-12-09 · Zd0TLx5-ehA · @冯莉敏 · id `UgwEZgeHLEbUzz0pytN4AaABAg`  
   „5/5“
 - 2026-12-08 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @Goose4758Leo · id `Ugyw25L82fwXvW3RE_x4AaABAg`  
@@ -178,6 +176,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @SemmachSemmach-v7g · id `Ugx0bu6y0Vl2PDlymNx4AaABAg`  
   „4/4“
 - 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @LezjaineOliphant · id `UgwRJ3R4Tgt2FQ9tkhp4AaABAg`  
+  „4/4“
+- 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @МаринДелииванов · id `UgwYXqnNAhMHT13xERx4AaABAg`  
   „4/4“
 
 ## SONSTIGES (82)
