@@ -1,13 +1,10 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-13 06:22 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-13 17:43 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
-| Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
-|---|---:|---:|---:|---:|---:|---|
-| Countryballs Stuck in an Elevator 💀 #quiz #country | 1285 | 136 | 128 | 59 | 36 | 5.6 s (−5.7) ; 10.4 s (−2.5)  |
-| Real or Fake Flag? #13 Spot the Real Canada – Can  | 1733 | 118 | 108 | 73 | 17 | 33.5 s (−6.4) ; 6.5 s (−2.5)  |
+(noch keine Kurven – Shorts brauchen ≥ 30 Views und 1–2 Tage)
 
 ## WILDLY TRUE
 
@@ -15,21 +12,19 @@ Stand: 2026-12-13 06:22 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 |---|---:|---:|---:|---:|---:|---|
 | 5 Cute Animals You Should Never Touch 😱 #shorts | 271 | 140 | 115 | 70 | 60 | 4.7 s (−15.0) ; 20.8 s (−5.0)  |
 | Earth Is Smaller Than One Pixel in This Photo 🌍 #s | 191 | 137 | 116 | 53 | 35 | 4.6 s (−9.3) ; 8.4 s (−7.0)  |
-| Space Invaders Got Faster Because of a Hardware Li | 817 | 152 | 124 | 73 | 59 | 9.3 s (−4.7) ; 4.8 s (−4.0)  |
+| Space Invaders Got Faster Because of a Hardware Li | 818 | 152 | 124 | 73 | 59 | 9.3 s (−4.7) ; 4.8 s (−4.0)  |
 | 5 Animals That Freeze Solid and Come Back to Life  | 600 | 130 | 122 | 63 | 36 | 6.4 s (−4.9) ; 9.6 s (−2.2)  |
 | Mario Has a Mustache Because of a Pixel Problem 🍄  | 1262 | 150 | 133 | 82 | 58 | 4.6 s (−8.8) ; 26.1 s (−2.0)  |
-| Nintendo Was Founded in 1889. It Sold Playing Card | 1140 | 127 | 108 | 45 | 29 | 5.7 s (−4.0) ; 9.6 s (−2.5)  |
 
 ## PERCEPT LAB
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| What Did You See First? A Vase or Two Faces? #1 👀  | 472 | 140 | 123 | 81 | 38 | 4.1 s (−7.7) Satz 0: „…vase, or two faces?…“; 11.8 s (−3.8) Satz 0: „…or two faces?…“ |
-| Can You Make the Fan Spin Backwards? Spin Test #5  | 309 | 187 | 161 | 115 | 74 | 15.5 s (−11.2) Satz 1: „…blink. Just decide.…“; 4.6 s (−4.7) Satz 0: „…with your mind.…“ |
+| What Did You See First? A Vase or Two Faces? #1 👀  | 477 | 140 | 123 | 81 | 38 | 4.1 s (−7.7) Satz 0: „…vase, or two faces?…“; 11.8 s (−3.8) Satz 0: „…or two faces?…“ |
+| Can You Make the Fan Spin Backwards? Spin Test #5  | 311 | 187 | 161 | 115 | 74 | 15.5 s (−11.2) Satz 1: „…blink. Just decide.…“; 4.6 s (−4.7) Satz 0: „…with your mind.…“ |
 | Stare at the Spiral for 20 Seconds. Then Look at Y | 272 | 122 | 115 | 75 | 17 | 5.4 s (−7.0) Satz 1: „…Twenty seconds. Keep your…“; 27.0 s (−6.9) Satz 5: „…Your brain is still…“ |
 | This Sound Rises Forever. Percept Lab #007 🎧 #shor | 60 | 129 | 114 | 71 | 29 | 4.7 s (−14.3) ; 11.5 s (−7.2)  |
 | Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 339 | 126 | 116 | 58 | 13 | 18.2 s (−12.3) ; 9.5 s (−5.5)  |
-| Stare at This Lightbulb for 20 Seconds, Then Look  | 440 | 135 | 110 | 73 | 38 | 31.2 s (−5.8) Satz 5: „…eyes got tired of the bright light.…“; 7.2 s (−4.2) Satz 1: „…seconds. Keep your eyes right on the…“ |
 
 ## RageLoop Clips
 
@@ -46,8 +41,7 @@ Stand: 2026-12-13 06:22 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | When the Tutorial Guy Won't Let You Leave #shorts | 1218 | 205 | 172 | 140 | 67 | 11.3 s (−27.6) Satz 6: „…Next lesson: walking!…“; 5.8 s (−2.7) Satz 3: „…have jumped all morning.…“ |
 | Grandpa's Clock Stops at 3:17 Every Night. So I Op | 1016 | 147 | 129 | 70 | 54 | 4.4 s (−7.0) Satz 0: „…stops at exactly 3:17.…“; 7.9 s (−3.2) Satz 1: „…it. Still 3:17.…“ |
 | I Hear Footsteps in My Attic Every Night. So I Cli | 414 | 135 | 116 | 62 | 40 | 4.6 s (−4.9) Satz 1: „…the same twelve steps. Then it stops.…“; 8.5 s (−2.0) Satz 2: „…with a flashlight.…“ |
-| In My Town, Every Shadow Has a Color. Mine Just Tu | 1218 | 122 | 115 | 78 | 27 | 26.8 s (−5.8) Satz 10: „…yellow for part two.…“; 6.1 s (−2.9) Satz 2: „…And there is only…“ |
-| He Hired the Cheapest Plumber in Town. Big Mistake | 442 | 192 | 180 | 124 | 95 | 4.3 s (−7.8) Satz 1: „…at the leaking sink and said: stand…“; 8.4 s (−4.2) Satz 2: „…past the fridge.…“ |
+| In My Town, Every Shadow Has a Color. Mine Just Tu | 1219 | 122 | 115 | 78 | 27 | 26.8 s (−5.8) Satz 10: „…yellow for part two.…“; 6.1 s (−2.9) Satz 2: „…And there is only…“ |
 
 ## The Podcast Cut
 
@@ -63,7 +57,7 @@ Stand: 2026-12-13 06:22 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| He Refused to Carry a Gun. He Saved 75 Men. #short | 1002 | 132 | 122 | 47 | 34 | 4.7 s (−6.3) Satz 1: „…a four-hundred-foot cliff into heavy fire, with…“; 9.4 s (−3.9) Satz 2: „…unit was driven back. The wounded were…“ |
+| He Refused to Carry a Gun. He Saved 75 Men. #short | 1003 | 132 | 122 | 47 | 34 | 4.7 s (−6.3) Satz 1: „…a four-hundred-foot cliff into heavy fire, with…“; 9.4 s (−3.9) Satz 2: „…unit was driven back. The wounded were…“ |
 | The Wounded Pigeon Who Stopped an Artillery Barrag | 313 | 135 | 131 | 58 | 29 | 4.5 s (−10.1) Satz 1: „…in the chest, blind in one eye,…“; 29.6 s (−10.1) Satz 5: „…it out alive.…“ |
 | The Wrong Turn That Started World War I #shorts | 354 | 106 | 102 | 19 | 6 | 8.8 s (−6.6) Satz 2: „…morning, a bomb thrown at this same…“; 4.8 s (−6.6) Satz 1: „…back, and stopped right next to a…“ |
 | He Kept Fighting World War II for 29 Years. Nobody | 471 | 163 | 156 | 77 | 62 | 5.2 s (−9.9) Satz 1: „…stopped when his old commander came back…“; 8.4 s (−4.1) Satz 2: „…Leaflets said the war was over. He…“ |
@@ -80,7 +74,6 @@ Stand: 2026-12-13 06:22 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | A Kidney Stone Starts as One Tiny Crystal. Then It | 434 | 124 | 110 | 44 | 29 | 5.7 s (−7.5) Satz 1: „…water. More crystals stick to it. Layer…“; 13.7 s (−2.7) Satz 3: „…ureter, the thin tube to your bladder.…“ |
 | A Clot Breaks Off in Your Leg. Here's Where It Goe | 1293 | 131 | 111 | 66 | 35 | 6.2 s (−4.6) Satz 1: „…bigger and bigger veins.…“; 26.3 s (−2.9) Satz 6: „…this every year.…“ |
 | Your Stomach Is Digesting Itself. Right Now. 🔥 #sh | 416 | 135 | 118 | 56 | 37 | 5.0 s (−6.5) Satz 1: „…of acid, around pH two. The same…“; 13.8 s (−2.9) Satz 3: „…cells pump out bicarbonate, to keep that…“ |
-| In Space, Your Muscles Start Vanishing. Up to 20%  | 188 | 119 | 106 | 32 | 21 | 4.5 s (−12.3) Satz 1: „…fifth of them. In under two weeks.…“; 9.0 s (−7.4) Satz 2: „…to hold you up anymore.…“ |
 
 ## Myth Dug Up
 
@@ -92,4 +85,4 @@ Stand: 2026-12-13 06:22 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Alexander's Lost Tomb? A Greek Team Says They Foun | 103 | 107 | 100 | 41 | 7 | 4.7 s (−17.2) Satz 1: „…For centuries, nobody knew where Alexander the…“; 34.0 s (−6.9) Satz 4: „…whether Alexander ever lay inside.…“ |
 | Bitcoin Lost 10% in a Day. Nobody Has Actually Bro | 35 | 145 | 127 | 45 | 45 | 7.3 s (−18.2) Satz 1: „…single day. Over a billion dollars in…“; 14.2 s (−9.1) Satz 2: „…NSA told security systems to immediately speed…“ |
 | Looters Stripped This Maya City. They Missed Two R | 201 | 123 | 113 | 52 | 27 | 4.9 s (−9.9) Satz 1: „…looters stripped the Maya city of La…“; 8.5 s (−4.2) Satz 1: „…in Guatemala. But under its palace, two…“ |
-| Your Google Searches Could Train Its AI. Now You C | 68 | 133 | 128 | 50 | 39 | 6.6 s (−11.1) Satz 1: „…stop it was to switch off your…“; 11.6 s (−11.1) Satz 2: „…Then came pushback from two…“ |
+| Your Google Searches Could Train Its AI. Now You C | 69 | 133 | 128 | 50 | 39 | 6.6 s (−11.1) Satz 1: „…stop it was to switch off your…“; 11.6 s (−11.1) Satz 2: „…Then came pushback from two…“ |
