@@ -1,6 +1,6 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-13 17:43 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-13 19:27 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
@@ -11,7 +11,7 @@ Stand: 2026-12-13 17:43 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | 5 Cute Animals You Should Never Touch 😱 #shorts | 271 | 140 | 115 | 70 | 60 | 4.7 s (−15.0) ; 20.8 s (−5.0)  |
-| Earth Is Smaller Than One Pixel in This Photo 🌍 #s | 191 | 137 | 116 | 53 | 35 | 4.6 s (−9.3) ; 8.4 s (−7.0)  |
+| Earth Is Smaller Than One Pixel in This Photo 🌍 #s | 192 | 137 | 116 | 53 | 35 | 4.6 s (−9.3) ; 8.4 s (−7.0)  |
 | Space Invaders Got Faster Because of a Hardware Li | 818 | 152 | 124 | 73 | 59 | 9.3 s (−4.7) ; 4.8 s (−4.0)  |
 | 5 Animals That Freeze Solid and Come Back to Life  | 600 | 130 | 122 | 63 | 36 | 6.4 s (−4.9) ; 9.6 s (−2.2)  |
 | Mario Has a Mustache Because of a Pixel Problem 🍄  | 1262 | 150 | 133 | 82 | 58 | 4.6 s (−8.8) ; 26.1 s (−2.0)  |
@@ -24,7 +24,7 @@ Stand: 2026-12-13 17:43 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Can You Make the Fan Spin Backwards? Spin Test #5  | 311 | 187 | 161 | 115 | 74 | 15.5 s (−11.2) Satz 1: „…blink. Just decide.…“; 4.6 s (−4.7) Satz 0: „…with your mind.…“ |
 | Stare at the Spiral for 20 Seconds. Then Look at Y | 272 | 122 | 115 | 75 | 17 | 5.4 s (−7.0) Satz 1: „…Twenty seconds. Keep your…“; 27.0 s (−6.9) Satz 5: „…Your brain is still…“ |
 | This Sound Rises Forever. Percept Lab #007 🎧 #shor | 60 | 129 | 114 | 71 | 29 | 4.7 s (−14.3) ; 11.5 s (−7.2)  |
-| Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 339 | 126 | 116 | 58 | 13 | 18.2 s (−12.3) ; 9.5 s (−5.5)  |
+| Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 340 | 126 | 116 | 58 | 13 | 18.2 s (−12.3) ; 9.5 s (−5.5)  |
 
 ## RageLoop Clips
 
@@ -57,13 +57,12 @@ Stand: 2026-12-13 17:43 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| He Refused to Carry a Gun. He Saved 75 Men. #short | 1003 | 132 | 122 | 47 | 34 | 4.7 s (−6.3) Satz 1: „…a four-hundred-foot cliff into heavy fire, with…“; 9.4 s (−3.9) Satz 2: „…unit was driven back. The wounded were…“ |
+| He Refused to Carry a Gun. He Saved 75 Men. #short | 1005 | 132 | 122 | 47 | 34 | 4.7 s (−6.3) Satz 1: „…a four-hundred-foot cliff into heavy fire, with…“; 9.4 s (−3.9) Satz 2: „…unit was driven back. The wounded were…“ |
 | The Wounded Pigeon Who Stopped an Artillery Barrag | 313 | 135 | 131 | 58 | 29 | 4.5 s (−10.1) Satz 1: „…in the chest, blind in one eye,…“; 29.6 s (−10.1) Satz 5: „…it out alive.…“ |
 | The Wrong Turn That Started World War I #shorts | 354 | 106 | 102 | 19 | 6 | 8.8 s (−6.6) Satz 2: „…morning, a bomb thrown at this same…“; 4.8 s (−6.6) Satz 1: „…back, and stopped right next to a…“ |
 | He Kept Fighting World War II for 29 Years. Nobody | 471 | 163 | 156 | 77 | 62 | 5.2 s (−9.9) Satz 1: „…stopped when his old commander came back…“; 8.4 s (−4.1) Satz 2: „…Leaflets said the war was over. He…“ |
 | He Captured 42 Soldiers in WWII. With a Sword. #sh | 686 | 114 | 105 | 31 | 15 | 4.5 s (−7.1) Satz 0: „…battle with a sword.…“; 7.9 s (−2.8) Satz 2: „…Only one corporal went…“ |
 | Britain Gave a Dead Man a Fake Life. Hitler Believ | 293 | 123 | 118 | 41 | 18 | 4.6 s (−13.6) Satz 0: „…because of him.…“; 8.0 s (−6.8) Satz 1: „…off Spain, with secret letters chained to…“ |
-| On D-Day, Britain Dropped Fake Soldiers From the S | 100 | 120 | 105 | 50 | 20 | 5.9 s (−10.0) Satz 1: „…sounded like rifle fire.…“; 10.6 s (−5.0) Satz 2: „…just under three feet tall.…“ |
 
 ## HUMAN LIMIT
 
