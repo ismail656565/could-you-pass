@@ -2,9 +2,8 @@
   "name": "Myth Dug Up",
   "enabled": true,
   "voice": "bm_george",
-  "shorts_per_day": 2,
+  "shorts_per_day": 1,
   "slots": [
-    "13:00",
     "19:30"
   ],
   "warn_below": 6,
