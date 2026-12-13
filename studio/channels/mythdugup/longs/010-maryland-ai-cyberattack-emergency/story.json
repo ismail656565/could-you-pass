@@ -1,0 +1,1674 @@
+{
+ "title": "AI Cyberattacks Hit 17 States",
+ "mood": "tense",
+ "cast": {
+  "moore": {
+   "skin": "brown",
+   "outfit": "suit",
+   "color": "#23324A",
+   "tie": "#8C2F39",
+   "hair": "short",
+   "hair_col": "#1C1B22"
+  },
+  "savage": {
+   "skin": "fair",
+   "outfit": "dress",
+   "color": "#3B4660",
+   "hair": "long",
+   "hair_col": "#7A4A2A",
+   "glasses": true
+  },
+  "talcove": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "tie": "#3E7CB1",
+   "hair": "short",
+   "hair_col": "#B8B8B8",
+   "glasses": true
+  },
+  "hacker": {
+   "skin": "tan",
+   "outfit": "hoodie",
+   "color": "#1C1B22",
+   "hair": "short",
+   "hair_col": "#2A2A2A"
+  },
+  "claimant": {
+   "skin": "light",
+   "outfit": "tshirt",
+   "color": "#4A5D3A",
+   "hair": "curly",
+   "hair_col": "#5A3A22",
+   "beard": true
+  },
+  "official": {
+   "skin": "olive",
+   "outfit": "suit",
+   "color": "#3B4660",
+   "tie": "#C0392B",
+   "hair": "slick",
+   "hair_col": "#2A2A2A"
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "walk",
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "moore"
+    }
+   ],
+   "tag": "DECEMBER 11, 2026",
+   "labels": [
+    {
+     "text": "FRIDAY",
+     "at": "friday",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    0
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "moore",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "STATE OF EMERGENCY",
+     "at": "emergency",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "WES MOORE",
+    "sub": "GOVERNOR OF MARYLAND",
+    "at": "moore"
+   },
+   "s": [
+    1
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "house",
+     "label": "NO STORM",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "NO FLOOD",
+     "at": 0.25
+    },
+    {
+     "name": "laptop",
+     "label": "CYBERATTACK",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "MARYLAND"
+    },
+    {
+     "name": "UNITED STATES"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1,
+   "s": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hacker",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "DEAD PEOPLE",
+     "at": "dead",
+     "color": "red"
+    }
+   ],
+   "s": [
+    7,
+    8
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "AI HELPED?",
+     "at": "artificial",
+     "color": "red"
+    }
+   ],
+   "s": [
+    9
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "hacker",
+    "title": "WHO DID IT?",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "ava",
+    "title": "HOW MUCH IS AI?",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "s": [
+    10
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PROVEN OR DEBATED?",
+     "at": "proven",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Week the Portals Went Dark",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "claimant",
+     "x": 960,
+     "emotion": "sad",
+     "pose": "stressed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "LOST JOB",
+     "at": "job",
+     "color": "red"
+    }
+   ],
+   "s": [
+    14,
+    15
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "ONE SITE PER STATE",
+     "at": 0.04
+    },
+    {
+     "name": "shopping",
+     "label": "CLAIMS + PAY",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    16,
+    17
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "NAMES",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "WAGES",
+     "at": 0.25
+    },
+    {
+     "name": "lock",
+     "label": "SSN PARTS",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "BANK DETAILS",
+     "at": "bank",
+     "color": "red"
+    }
+   ],
+   "s": [
+    22
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "ATTACKS BEGIN",
+     "at": 0.04,
+     "top": "DEC",
+     "text": "4"
+    },
+    {
+     "name": "clock",
+     "label": "NOBODY NOTICED",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    23,
+    24
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "official",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "STRANGE PATTERNS",
+     "at": "patterns",
+     "color": "red"
+    }
+   ],
+   "s": [
+    25,
+    26
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "WARNING SIGN 1",
+     "text": "CLAIMS FOR THE DEAD",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "SPIKE",
+    "at": "spike",
+    "color": "red"
+   },
+   "s": [
+    27
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "WARNING SIGN 2",
+     "text": "EMAIL + BANK CHANGES",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "UNUSUAL",
+    "at": "unusual",
+    "color": "red"
+   },
+   "s": [
+    28
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "claimant",
+   "set": "home",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "SWAPPED ACCOUNT",
+     "at": "swap",
+     "color": "red"
+    }
+   ],
+   "s": [
+    29,
+    30
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "claimant",
+     "x": 960,
+     "emotion": "sad",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NEVER ARRIVES",
+     "at": "never",
+     "color": "red"
+    }
+   ],
+   "s": [
+    31
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "LABOR MEETING",
+     "at": 0.04,
+     "top": "DEC",
+     "text": "9"
+    },
+    {
+     "name": "house",
+     "label": "FEDERAL",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    32,
+    33
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 17,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "STATES HIT IN SIX DAYS",
+   "icon": "warning",
+   "s": [
+    34
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 7,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "+"
+   },
+   "caption": "PORTALS TAKEN OFFLINE",
+   "icon": "lock",
+   "s": [
+    35
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 9,
+   "emotion": "worried",
+   "at": 0.05,
+   "s": [
+    36,
+    37
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "KANSAS"
+    },
+    {
+     "name": "TEXAS"
+    },
+    {
+     "name": "NEW JERSEY"
+    },
+    {
+     "name": "WISCONSIN"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1,
+   "s": [
+    38
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NOT CLEAR",
+     "at": "clear",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    39,
+    40
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "official",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PRECAUTION",
+     "at": "precaution",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    41,
+    42
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Inside Maryland",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "skyline",
+   "time": "night",
+   "tag": "BALTIMORE · MARYLAND",
+   "s": [
+    43
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "DECEMBER 8",
+     "text": "BEACON TAKEN OFFLINE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "SHUT DOWN",
+    "at": "shut",
+    "color": "red"
+   },
+   "s": [
+    44
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "phone",
+     "title": "GOVERNOR MOORE",
+     "text": "EVERY PRECAUTION",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "POSTED",
+    "at": "posted",
+    "color": "gold"
+   },
+   "s": [
+    45
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "NO NEW CLAIMS",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "NOWHERE TO FILE",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 90,
+    "at": 0.06,
+    "prefix": "~",
+    "suffix": "%"
+   },
+   "caption": "FILED BEFORE SHUTDOWN",
+   "icon": "heart",
+   "s": [
+    49,
+    50
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "claimant",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHECKS COMING",
+     "at": "checks",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    51
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "moore",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "EMERGENCY",
+     "at": "emergency",
+     "color": "red"
+    }
+   ],
+   "s": [
+    52,
+    53
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "BALTIMORE BANNER",
+     "text": "EVERY DOLLAR YOU ARE OWED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROMISE",
+    "at": "dollar",
+    "color": "lime"
+   },
+   "s": [
+    54
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "NEW RULES FAST",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "RESOURCES",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    55,
+    56,
+    57
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "UP TO",
+     "at": 0.04,
+     "top": "DAYS",
+     "text": "30"
+    },
+    {
+     "name": "hourglass",
+     "label": "EXTENDABLE",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    58
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "official",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NATIONAL GUARD",
+     "at": "guard",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    59,
+    60
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "claimant",
+    "title": "MONEY STOLEN?",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "official",
+    "title": "NO ANSWER",
+    "emotion": "nervous",
+    "at": 0.5
+   },
+   "s": [
+    61,
+    62,
+    63
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "savage",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "lower_third": {
+    "name": "KATIE SAVAGE",
+    "sub": "MARYLAND TECH SECRETARY",
+    "at": "savage"
+   },
+   "labels": [
+    {
+     "text": "DIFFERENT VENDORS",
+     "at": "vendor",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    64,
+    65
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "savage",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "REMOVE ATTACKER",
+     "at": "remove",
+     "color": "red"
+    }
+   ],
+   "s": [
+    66,
+    67
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "State by State",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CLEAREST NUMBERS",
+     "at": "numbers",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    68,
+    69
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "SOUTH CAROLINA"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1,
+   "s": [
+    70
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 2400,
+    "at": 0.06,
+    "prefix": "~",
+    "suffix": ""
+   },
+   "caption": "PEOPLE'S DATA SEEN",
+   "icon": "warning",
+   "s": [
+    71
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "HOLE FIXED",
+     "at": 0.04
+    },
+    {
+     "name": "clock",
+     "label": "BACK MONDAY",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    72,
+    73
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 112,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "NEW JERSEY RECORDS HIT",
+   "icon": "warning",
+   "s": [
+    74
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "500,000 CLAIMS",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "BANKS SAFE",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    75,
+    76
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "official",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NO FRAUD FOUND",
+     "at": "fraud",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    77,
+    78
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "KANSAS",
+     "text": "NO NEW CLAIMS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "STUCK",
+    "at": "claims",
+    "color": "red"
+   },
+   "s": [
+    79
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "official",
+   "set": "office",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "celebrate",
+   "labels": [
+    {
+     "text": "HELD THE LINE",
+     "at": "line",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    80,
+    81
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SECOND STORY",
+     "at": "second",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    82
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "MONTREAL"
+    },
+    {
+     "name": "ARIZONA"
+    },
+    {
+     "name": "ILLINOIS"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1,
+   "s": [
+    83,
+    84
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "CGI",
+     "text": "INVESTIGATING AN INCIDENT",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "CONTAINED",
+    "at": "contain",
+    "color": "gold"
+   },
+   "s": [
+    85,
+    86
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "PAYROLL RERUN",
+     "at": 0.04,
+     "top": "WEEKS",
+     "text": "2"
+    },
+    {
+     "name": "warning",
+     "label": "WRONG AMOUNTS",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    87
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "hacker",
+    "title": "ONE ATTACK?",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "official",
+    "title": "TWO STORIES?",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "s": [
+    88,
+    89
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "TWO STORIES",
+     "at": "two stories",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    90,
+    91
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Where the AI Comes In",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hacker",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "AI ASSISTED?",
+     "at": "assisted",
+     "color": "red"
+    }
+   ],
+   "s": [
+    92,
+    93
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "OFFICIALS",
+     "text": "BELIEVED · SOME",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "CAREFUL",
+    "at": "careful",
+    "color": "gold"
+   },
+   "s": [
+    94,
+    95,
+    96,
+    97
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WHICH TOOLS?",
+     "at": "tools",
+     "color": "red"
+    }
+   ],
+   "s": [
+    98
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "FAKE CLAIMS?",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "WEAK SPOTS?",
+     "at": 0.25
+    },
+    {
+     "name": "shopping",
+     "label": "BANK SWAPS?",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    99,
+    100,
+    101,
+    102
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "SPEED",
+     "at": 0.04
+    },
+    {
+     "name": "brain",
+     "label": "SCALE",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    103
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 1000,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "s"
+   },
+   "caption": "REPEATS BY SOFTWARE",
+   "icon": "clock",
+   "s": [
+    104,
+    105
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "talcove",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "lower_third": {
+    "name": "HAYWOOD TALCOVE",
+    "sub": "LEXISNEXIS RISK SOLUTIONS",
+    "at": "talcove"
+   },
+   "labels": [
+    {
+     "text": "BLOCK AI AGENTS",
+     "at": "block",
+     "color": "red"
+    }
+   ],
+   "s": [
+    106,
+    107
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "UNITED STATES"
+    },
+    {
+     "name": "EUROPE"
+    },
+    {
+     "name": "ASIA"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1,
+   "s": [
+    108
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "ASSOCIATED PRESS",
+     "text": "INFRASTRUCTURE IS BEING ATTACKED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "FIRST TIME",
+    "at": "first time",
+    "color": "red"
+   },
+   "s": [
+    109
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "house",
+     "label": "CANADA",
+     "at": 0.04
+    },
+    {
+     "name": "book",
+     "label": "UK PENSIONS",
+     "at": 0.25
+    },
+    {
+     "name": "lock",
+     "label": "CIA SYSTEM",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    110,
+    111
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "TWIST",
+     "at": "twist",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    112,
+    113
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "PATCH RUSH",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "NEW GLITCHES",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    114,
+    115,
+    116
+   ]
+  },
+  {
+   "kind": "walk",
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "moore"
+    }
+   ],
+   "tag": "TO WASHINGTON",
+   "labels": [
+    {
+     "text": "REGULATE AI",
+     "at": "regulate",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    117,
+    118
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "official",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CRIMINAL PROBE",
+     "at": "criminal",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "LABOR DEPARTMENT",
+    "sub": "LEADS INVESTIGATION",
+    "at": "labor"
+   },
+   "s": [
+    119,
+    120
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SORT THE FACTS",
+     "at": "facts",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    121
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "DECEMBER 11",
+     "text": "FIRST STATE EMERGENCY",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   },
+   "s": [
+    122,
+    123
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 17,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "PROVEN: STATES ATTACKED",
+   "icon": "warning",
+   "s": [
+    124
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "2,400 SC",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "112 NJ",
+     "at": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   },
+   "s": [
+    125
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "AI ROLE?",
+     "at": 0.04
+    },
+    {
+     "name": "hourglass",
+     "label": "NO DETAILS",
+     "at": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   },
+   "s": [
+    126,
+    127
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "hacker",
+    "title": "AT HOME?",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "hacker",
+    "title": "OVERSEAS?",
+    "emotion": "smug",
+    "at": 0.4
+   },
+   "s": [
+    128,
+    129,
+    130
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "photo",
+     "title": "MONEY STOLEN?",
+     "text": "NO TOTAL",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   },
+   "s": [
+    131,
+    132
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "TAX OFFICES",
+     "at": 0.04
+    },
+    {
+     "name": "heart",
+     "label": "HOSPITALS",
+     "at": 0.25
+    },
+    {
+     "name": "bulb",
+     "label": "POWER GRIDS",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    133,
+    134
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "OFFICIAL SITES ONLY",
+     "at": "official",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    135,
+    136,
+    137
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "STILL BEING DUG UP"
+   },
+   "s": [
+    138,
+    139
+   ]
+  }
+ ]
+}

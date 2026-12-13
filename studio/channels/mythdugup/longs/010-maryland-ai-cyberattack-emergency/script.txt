@@ -1,0 +1,49 @@
+On Friday, December eleventh, the governor of Maryland did something no American governor had ever done. Wes Moore declared a state of emergency. Not because of a storm. Not because of a flood. Because of a cyberattack.
+And Maryland was not alone. According to the Associated Press, attackers went after the unemployment systems of at least seventeen states in less than a week. Websites went dark. Claims were filed in the names of dead people. And officials believe artificial intelligence helped the attackers move faster than ever before.
+So who is behind it, what did they actually get, and how much of the AI story is real? Some of it is proven. Some of it is still debated. By the end of this video, you'll know exactly which is which.
+# The Week the Portals Went Dark
+Let's start with what an unemployment portal actually is. When someone in America loses their job, they usually apply for benefits online. Each state runs its own website. People log in, file claims, and tell the state where to send the money.
+That means these websites hold a lot of valuable things. Names. Wages. Parts of Social Security numbers. And, most importantly for a criminal, bank account details.
+According to officials, the attacks began on Friday, December fourth. At first, nobody outside the agencies noticed. Then strange patterns started to show up in the data.
+An official in one affected state told the Associated Press about two warning signs. The first was a spike in unemployment claims filed in the names of people who had died. The second was an unusual number of changes to claimants' email addresses and banking information.
+Think about what that second sign means. If someone can quietly swap your bank account for theirs, your benefit check lands in their pocket. You might not notice until the money never arrives.
+On Wednesday, December ninth, states told the federal Labor Department about the attacks at a meeting. The number that came out of that meeting was striking. At least seventeen states had been hit in six days. At least seven had taken their portals offline.
+That same evening, the Associated Press checked the websites itself. It found unemployment sites offline in at least nine states. Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin.
+But here is an important detail. The Associated Press said it was not clear whether every one of those outages was related to the attacks. Some may have been taken down as a precaution. So the map of victims is still being drawn.
+# Inside Maryland
+Maryland's unemployment system is called BEACON. On Tuesday evening, December eighth, the state shut it down as a security precaution.
+The next day, Governor Moore posted that the state was taking every precaution to keep its system secure. But shutting the door has a cost. While BEACON is offline, Maryland cannot accept new claims. Anyone who lost a job that week had nowhere to file online.
+The state did have some good news. About ninety percent of current claimants had already sent in their paperwork before the shutdown. Officials said those people would still get their checks that week.
+Then came Friday. Moore stood in front of reporters and declared a state of emergency. According to the Baltimore Banner, he said, "Every Marylander will receive every dollar that you are owed."
+So what does an emergency actually do here? It lets the state change rules and regulations right away, without the usual waiting time. It lets the governor pull in state resources fast. Under Maryland law, it can last up to thirty days, and it can be extended.
+Moore also sent in members of the Maryland National Guard who specialize in cybersecurity. Soldiers, in other words, defending a website.
+Reporters asked the obvious question. Was any state money stolen? Officials did not say. And Maryland's technology secretary, Katie Savage, explained why the cleanup is hard. Every state uses a different vendor for its system. So there is no single fix. Her team wanted to remove the attacker completely before turning BEACON back on.
+# State by State
+Maryland made headlines with its emergency. But the clearest numbers came from other states.
+In South Carolina, an unauthorized user got into the unemployment tax system. According to reports, they saw full names, partial Social Security numbers and wage information for about two thousand four hundred people. A vendor fixed a security hole that nobody had known about before. The system came back on Monday night.
+In New Jersey, the information of one hundred twelve people was compromised. That sounds small, until you remember the state handles about half a million claims a year. Officials said bank account details were not exposed.
+Wisconsin took its portal down after it heard about attacks elsewhere. So far, it says it has found no fraudulent payments. Kansas said it cannot process new claims until its technology problems are fixed.
+And then there are the states that held the line. Michigan and Wyoming said they spotted the attacks, handled them, and kept their websites running the whole time.
+Now, there is a second story running at the same time, and it is easy to mix them up. Several states, including Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming, reported problems with their payment systems. Those systems are run by CGI, an information technology company based in Montreal.
+CGI confirmed it is investigating a cybersecurity incident that affects some of its state and local clients. It said it has taken steps to contain the incident. In Arizona, the state had to rerun payroll from two weeks earlier, so some workers might get the wrong amount.
+Is the CGI incident connected to the unemployment attacks? Nobody has said so. Maryland's own officials described a separate nationwide event that hit other, unrelated state servers. So for now, treat these as two stories, not one.
+# Where the AI Comes In
+This is the part that made the story go around the world. The attacks are believed to have been assisted by artificial intelligence tools. Officials believe AI was used in at least some of the breaches.
+But notice the careful words. Believed. Some. No official has publicly explained which AI tools were used, or exactly what they did. Was AI writing fake claims? Scanning for weak spots? Changing bank details at scale? We simply don't know yet.
+What experts do say is that AI changes speed and scale. A task that once took a team of criminals days can now be repeated thousands of times by software. That is why one attack can suddenly look like seventeen.
+Haywood Talcove leads a government fraud unit at LexisNexis Risk Solutions. He told the Associated Press that agencies need to block AI agents, at least for now. He said the attackers could be overseas. And he said, "Now we have a situation for the first time that's generally public where infrastructure is being attacked."
+This also did not come out of nowhere. According to the Associated Press, it follows AI linked cyberattacks last month on the Canadian government, on Britain's pensions department, and on an unclassified system at the CIA.
+There is a twist inside the twist. New AI models have become very good at finding security holes in software. That has sparked a rush to patch old systems. But patches can cause new glitches of their own. So not every glitch in this story is necessarily an attack.
+Governor Moore used the moment to send a message to Washington. He called on the federal government to regulate the AI industry, and to require AI labs to share known threats with states faster.
+Meanwhile, the federal Labor Department is leading a criminal investigation and coordinating with other departments. The department said it will keep supporting states as they bring their systems back online.
+# What We Still Don't Know
+Let's sort the facts the way we always do.
+Proven: Maryland declared a state of emergency on December eleventh, the first state to do so over these attacks. Its BEACON portal was shut down on December eighth and was still offline on Friday.
+Proven: According to the Associated Press, at least seventeen states saw attacks on their unemployment systems within six days, and a federal criminal investigation is underway.
+Proven: South Carolina says about two thousand four hundred people had personal data viewed, and New Jersey says one hundred twelve people were affected, without bank details exposed.
+Debated: how big a role AI really played. Officials say they believe it helped, but nobody has shown the details.
+Debated: who is behind it, and whether all these attacks are even connected. The attackers could be at home or overseas. Nobody has been named.
+Debated: how much money, if any, was stolen. Maryland officials did not answer that question, and no state has given a total.
+And one more open question hangs over everything. If an AI assisted attack can knock out benefit systems in seventeen states in six days, what happens when it targets tax offices, hospitals or power grids next?
+For now, the advice from officials is simple. Watch out for scam messages and phishing. And trust only official state websites with your benefits.
+When new facts come out, we'll dig them up. Subscribe, so you don't miss the next chapter.
