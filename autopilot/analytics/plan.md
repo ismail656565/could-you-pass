@@ -5,6 +5,9 @@ Report 11.12. 06:19 → 13.12. 02:36 (≈ 44 h): **373 Abos** (+11) bei **≈ 22
 **Neues Problem: Die Abo-Quote bricht ein.** Der Viral-Treffer UD #6 hatte KEINEN gesprochenen Follow-Satz (Vergleichsgruppe „Go again!“). **Änderung ab heute:** Der Satz „Follow for number N+1!“ steht in jedem Queue-Short, dessen Folge schon geplant ist (17 Items 14.–21.12. umgestellt). Die Vergleichsgruppe ist damit beendet.
 Kommentare: 2 beantwortet, 9 übersprungen (Spam, leer, eigener Studio-Kanal). Keine neuen Fehler-Hinweise.
 
+
+> **Nachtrag 06:25 (zweiter Manager-Lauf):** Keine neuen Daten seit dem Plan von 04:56 (Report 03:55: weiter **373 Abos**; UD #6 India 10.181 · FD #18 4.316 · MS #11 3.938 · WC #4 1.960 · FD #19 1.591 · RoF #14 1.133). Kommentare: 0 neue offene – die 4 [OFFEN] sind Spam/leer/„/“/„cat“ und bleiben bewusst unbeantwortet. Log 13.12. ohne Fehler, 3 Shorts für heute geplant. Plan unten bleibt unverändert gültig.
+
 ## TECHNIK-PROBLEM
 - **Manager-Lauf 12.12. fehlte** (kein Plan-Commit am 12.12.). Die Produktion lief trotzdem: Queue lückenlos bis 23.12., alle Autopilot-Läufe 11.–13.12. grün, 3 Shorts für den 13.12. hochgeladen und geplant (QA 25,2–28,6 s).
 - **Behoben (Fehler im Pin-Kommentar):** „Play with a friend – first to **5/4** wins!“ (Rest der 5→4-Runden-Umstellung). Das steht in den schon veröffentlichten FD #18–#20 (dort bleibt es, ist harmlos). In FD #21/#22/#23 (Queue) ist es jetzt auf „4/4“ korrigiert.
