@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-13 03:55
+# Zuschauer-Kommentare – Stand 2026-12-13 04:20
 
-Letzte 21 Tage, ohne unsere eigenen. 184 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 184 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -61,9 +61,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 - 2026-12-12 · Flag Quiz: Which Color Is Wrong? #4 Spot the Real  · @susanachan446 · id `Ugwxw-eD5jzNOJnuA_t4AaABAg`  
   „4/4“
-- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @MlpLoverKitty **[OFFEN]** · id `UgwA5i03rO-wcR7AVuR4AaABAg.AeIX9axjTRWAeK7Sn255nY`  
+- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @MlpLoverKitty · id `UgwA5i03rO-wcR7AVuR4AaABAg.AeIX9axjTRWAeK7Sn255nY`  
   „4/4“
-- 2026-12-12 · Flag Quiz #13: Which One Is Finland? The Last One  · @susanachan446 **[OFFEN]** · id `Ugy7pLFupJUFwR_dnZ14AaABAg`  
+- 2026-12-12 · Flag Quiz #13: Which One Is Finland? The Last One  · @susanachan446 · id `Ugy7pLFupJUFwR_dnZ14AaABAg`  
   „4/4😊“
 - 2026-12-12 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @JohannablazyBarrete · id `UgyNr4FYvI1R4-JRkCF4AaABAg`  
   „right right left left 4/4“
