@@ -1347,3 +1347,8 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - UD #6 (Viral-Treffer) lief OHNE gesprochenen Follow-Satz (E47-Vergleichsgruppe). Ab 13.12. steht „Follow for number N+1!“ in JEDEM Short mit geplanter Folge (17 Queue-Items umgestellt). Die Vergleichsgruppe ist beendet.
 - E52 Countryball-Story (Hand-Upload 10.12.) 1.285 n. 2,2 T → ✗ (Ziel 3.000). Konkurrenz: Dopamine Quiz „F1 Track From Above“ 43× / „MotoGP Tracks From the Outline“ 14× → zweiter Beleg für E49 Shape.
 - Fehler im Pin-Text „first to 5/4 wins“ (Rest der 5→4-Umstellung) in FD #18–#20 veröffentlicht; in FD #21–#23 korrigiert. Pin bei 4 Runden immer „4/4“.
+
+## 2026-12-13 10:05 – Besitzer-Screenshot (Studio-App)
+- Kanal: **372 Abos** (Studio; Report 02:36 sagte 373 → ±1 Abbestellung), 28 T: **214,4k Views** (10.12.: 194,7k), **1,0k Std. Wiedergabezeit** (Studio-Gesamtwert inkl. Shorts, nicht YPP-Long-Stunden).
+- **Hand-Long „12 Countryballs vs a Sinking Cruise Ship — Only 6 Seats!“ (XT-ncfSAjTI): 389 Views n. 10:47 h, CTR 6,0 %, Ø Wiedergabe 2:02, Rang 1 von 10** → bester Long-Start des Kanals (V3-Long #1 Missing Symbol: 16 Views n. 11 h, 201 n. 6 T; „Visual Illusion 53 Flags“ 49 n. ≈ 9 h, CTR 4,4 %). Countryball-Story funktioniert als LONG (Klick + Neugier-Thumbnail „ONLY 6 SEATS“), nicht als Short (Elevator 1.285 n. 2,3 T, stayed 48,4 %). Verdict nach 3 T (16.12.): ≥ 1.000 Views → Besitzer Countryball-Long-Serie vorschlagen (Hand-Uploads nicht anfassen).
+- RoF #14 Asia (Mongolia) 1,2k n. 13 h, 6 Likes, 1 Kommentar (Report: 1.133) – im Rahmen der 21:00-Slots.
