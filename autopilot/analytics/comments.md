@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-13 06:00
+# Zuschauer-Kommentare – Stand 2026-12-13 08:45
 
-Letzte 21 Tage, ohne unsere eigenen. 183 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 184 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #s | 5/5 |
 | Flag Quiz: Which Color Is Wrong? #4 Spot the Real Germany 🎨  | 4/4 |
 | Upside Down Flag Quiz #6: Spot the Real India – Can You Get  | 4/4 |
 | Flag Quiz #13: Which One Is Finland? The Last One Is Brutal  | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
-| Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 # | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,8 +57,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (96)
+## SCORE (97)
 
+- 2026-12-13 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @RazeRagnarok **[OFFEN]** · id `UgxVDbyoza_7zPCW4B54AaABAg`  
+  „5/5😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊“
 - 2026-12-12 · Flag Quiz: Which Color Is Wrong? #4 Spot the Real  · @susanachan446 · id `Ugwxw-eD5jzNOJnuA_t4AaABAg`  
   „4/4“
 - 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @MlpLoverKitty · id `UgwA5i03rO-wcR7AVuR4AaABAg.AeIX9axjTRWAeK7Sn255nY`  
@@ -176,8 +178,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @SemmachSemmach-v7g · id `Ugx0bu6y0Vl2PDlymNx4AaABAg`  
   „4/4“
 - 2026-11-29 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @LezjaineOliphant · id `UgwRJ3R4Tgt2FQ9tkhp4AaABAg`  
-  „4/4“
-- 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @МаринДелииванов · id `UgwYXqnNAhMHT13xERx4AaABAg`  
   „4/4“
 
 ## SONSTIGES (82)
