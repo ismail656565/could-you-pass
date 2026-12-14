@@ -1,227 +1,330 @@
 [
  {
-  "id": "D9vEiqSwjMs",
-  "title": "What Did You See First? A Vase or Two Faces? #1 👀 #shorts",
-  "views": 477,
-  "start": 140,
+  "id": "NGY1RPEJxS8",
+  "title": "Stare for 20 Seconds and the Colours Swap. Stare Test #6 🔴 #shorts",
+  "views": 1075,
+  "start": 150,
   "at3s": 123,
-  "mid": 81,
-  "end": 38,
+  "mid": 79,
+  "end": 50,
   "cliffs": [
    {
-    "sec": 4.1,
-    "drop": 7.7,
-    "said": "Satz 0: „…vase, or two faces?…“"
+    "sec": 4.7,
+    "drop": 4.3,
+    "said": "Satz 0: „…colours. Don't blink.…“"
    },
    {
-    "sec": 11.8,
-    "drop": 3.8,
+    "sec": 8.2,
+    "drop": 2.1,
+    "said": "Satz 1: „…Keep your eyes right on the dot.…“"
+   }
+  ],
+  "curve": [
+   [
+    0.4,
+    150
+   ],
+   [
+    2.1,
+    131
+   ],
+   [
+    3.9,
+    118
+   ],
+   [
+    5.7,
+    103
+   ],
+   [
+    7.5,
+    97
+   ],
+   [
+    9.3,
+    91
+   ],
+   [
+    11.1,
+    86
+   ],
+   [
+    12.9,
+    83
+   ],
+   [
+    14.7,
+    81
+   ],
+   [
+    16.5,
+    79
+   ],
+   [
+    18.3,
+    79
+   ],
+   [
+    20.0,
+    79
+   ],
+   [
+    21.8,
+    78
+   ],
+   [
+    23.6,
+    78
+   ],
+   [
+    25.4,
+    77
+   ],
+   [
+    27.2,
+    75
+   ],
+   [
+    29.0,
+    70
+   ],
+   [
+    30.8,
+    63
+   ],
+   [
+    32.6,
+    56
+   ],
+   [
+    34.4,
+    51
+   ]
+  ]
+ },
+ {
+  "id": "D9vEiqSwjMs",
+  "title": "What Did You See First? A Vase or Two Faces? #1 👀 #shorts",
+  "views": 478,
+  "start": 127,
+  "at3s": 114,
+  "mid": 76,
+  "end": 29,
+  "cliffs": [
+   {
+    "sec": 4.7,
+    "drop": 4.0,
+    "said": "Satz 0: „…or two faces?…“"
+   },
+   {
+    "sec": 10.8,
+    "drop": 3.0,
     "said": "Satz 0: „…or two faces?…“"
    }
   ],
   "curve": [
    [
     0.1,
-    140
-   ],
-   [
-    0.8,
-    135
-   ],
-   [
-    1.5,
-    129
-   ],
-   [
-    2.1,
     127
    ],
    [
-    2.8,
-    125
-   ],
-   [
-    3.5,
+    0.8,
     123
    ],
    [
-    4.1,
+    1.5,
+    118
+   ],
+   [
+    2.1,
+    117
+   ],
+   [
+    2.8,
+    115
+   ],
+   [
+    3.5,
     113
    ],
    [
+    4.1,
+    109
+   ],
+   [
     4.8,
-    104
+    101
    ],
    [
     5.4,
-    96
+    94
    ],
    [
     6.1,
-    87
+    85
    ],
    [
     6.8,
-    81
+    76
    ],
    [
     7.4,
-    75
+    71
    ],
    [
     8.1,
-    69
+    63
    ],
    [
     8.8,
-    67
+    57
    ],
    [
     9.4,
-    62
+    53
    ],
    [
     10.1,
-    54
+    46
    ],
    [
     10.8,
-    48
-   ],
-   [
-    11.4,
-    44
-   ],
-   [
-    12.1,
     40
    ],
    [
+    11.4,
+    37
+   ],
+   [
+    12.1,
+    33
+   ],
+   [
     12.8,
-    38
+    30
    ]
   ]
  },
  {
   "id": "S4ZK3qWwEOI",
   "title": "Can You Make the Fan Spin Backwards? Spin Test #5 🧠 #shorts",
-  "views": 311,
-  "start": 187,
-  "at3s": 161,
-  "mid": 115,
-  "end": 74,
+  "views": 317,
+  "start": 184,
+  "at3s": 159,
+  "mid": 114,
+  "end": 71,
   "cliffs": [
    {
     "sec": 15.5,
-    "drop": 11.2,
+    "drop": 10.8,
     "said": "Satz 1: „…blink. Just decide.…“"
    },
    {
-    "sec": 4.6,
-    "drop": 4.7,
-    "said": "Satz 0: „…with your mind.…“"
+    "sec": 5.4,
+    "drop": 4.5,
+    "said": "Satz 1: „…Don't blink. Just decide.…“"
    }
   ],
   "curve": [
    [
     0.2,
-    187
+    184
    ],
    [
     1.0,
-    176
+    173
    ],
    [
     1.8,
-    169
+    167
    ],
    [
     2.6,
-    163
+    160
    ],
    [
     3.4,
-    159
+    157
    ],
    [
     4.2,
-    154
+    152
    ],
    [
     5.0,
-    143
+    141
    ],
    [
     5.9,
-    133
+    131
    ],
    [
     6.7,
-    126
+    124
    ],
    [
     7.5,
-    122
+    121
    ],
    [
     8.3,
-    115
+    114
    ],
    [
     9.1,
-    107
-   ],
-   [
-    9.9,
     105
    ],
    [
+    9.9,
+    104
+   ],
+   [
     10.7,
-    100
+    99
    ],
    [
     11.6,
-    97
+    96
    ],
    [
     12.4,
-    97
+    96
    ],
    [
     13.2,
-    94
+    93
    ],
    [
     14.0,
-    92
-   ],
-   [
-    14.8,
     90
    ],
    [
+    14.8,
+    86
+   ],
+   [
     15.6,
-    74
+    71
    ]
   ]
  },
  {
   "id": "y8FUWkVqAt4",
   "title": "Stare at the Spiral for 20 Seconds. Then Look at Your Hand 🌀 #shorts",
-  "views": 272,
+  "views": 274,
   "start": 122,
   "at3s": 115,
-  "mid": 75,
-  "end": 17,
+  "mid": 74,
+  "end": 18,
   "cliffs": [
    {
-    "sec": 5.4,
-    "drop": 7.0,
-    "said": "Satz 1: „…Twenty seconds. Keep your…“"
+    "sec": 5.1,
+    "drop": 8.1,
+    "said": "Satz 0: „…Don't look away.…“"
    },
    {
     "sec": 27.0,
-    "drop": 6.9,
+    "drop": 6.8,
     "said": "Satz 5: „…Your brain is still…“"
    }
   ],
@@ -232,7 +335,7 @@
    ],
    [
     2.0,
-    117
+    116
    ],
    [
     3.7,
@@ -240,27 +343,27 @@
    ],
    [
     5.4,
-    99
+    97
    ],
    [
     7.1,
-    93
+    92
    ],
    [
     8.8,
-    86
+    85
    ],
    [
     10.5,
-    81
+    80
    ],
    [
     12.1,
-    81
+    80
    ],
    [
     13.8,
-    79
+    78
    ],
    [
     15.5,
@@ -268,15 +371,15 @@
    ],
    [
     17.2,
-    75
+    74
    ],
    [
     18.9,
-    71
+    70
    ],
    [
     20.6,
-    71
+    70
    ],
    [
     22.3,
@@ -300,18 +403,18 @@
    ],
    [
     30.7,
-    25
+    26
    ],
    [
     32.4,
-    18
+    19
    ]
   ]
  },
  {
   "id": "l55Cune7Ze0",
   "title": "This Sound Rises Forever. Percept Lab #007 🎧 #shorts",
-  "views": 60,
+  "views": 63,
   "start": 129,
   "at3s": 114,
   "mid": 71,
@@ -414,7 +517,7 @@
  {
   "id": "HWPiAiac3rY",
   "title": "Which Bar Is Faster? Percept Lab #006 👁️ #shorts",
-  "views": 340,
+  "views": 343,
   "start": 126,
   "at3s": 116,
   "mid": 58,

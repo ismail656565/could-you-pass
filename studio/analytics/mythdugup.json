@@ -1,16 +1,25 @@
 {
  "id": "mythdugup",
  "name": "Myth Dug Up",
- "checked": "2026-12-13",
+ "checked": "2026-12-14",
  "subs": 2,
  "views": 2809,
  "videos": [
+  {
+   "id": "fMSE_9hPXYw",
+   "title": "AI Cyberattacks Hit 17 States: Why Maryland Declared the First Cyber State of Emergency",
+   "published": "2026-12-13T22:36:57Z",
+   "seconds": 631,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "iSMFgJIQ8No",
    "title": "Hittites Were 'Just a Legend'. Then 30,000 Tablets Turned Up #shorts",
    "published": "2026-12-12T18:30:09Z",
    "seconds": 38,
-   "views": 7,
+   "views": 6,
    "likes": 0,
    "comments": 0
   },
@@ -19,7 +28,7 @@
    "title": "Mycenae's Gold Was 'Just a Poem'. Then the Graves Opened. #shorts",
    "published": "2026-12-12T12:00:07Z",
    "seconds": 38,
-   "views": 112,
+   "views": 114,
    "likes": 0,
    "comments": 0
   },
@@ -30,7 +39,13 @@
    "seconds": 35,
    "views": 8,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "a_views": 3,
+   "engaged": 1,
+   "avgPct": 101.8,
+   "avgSec": 35,
+   "subs": 0,
+   "stayed": 33.3
   },
   {
    "id": "Qns5QIjVgcA",
@@ -39,31 +54,43 @@
    "seconds": 614,
    "views": 2,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "a_views": 1,
+   "engaged": 1,
+   "avgPct": 107.9,
+   "avgSec": 662,
+   "subs": 0,
+   "stayed": 100.0
   },
   {
    "id": "0yKih4qHoKA",
    "title": "El Dorado's Gold Wasn't Just for Kings, Scientists Say #shorts",
    "published": "2026-12-11T12:00:33Z",
    "seconds": 35,
-   "views": 5,
+   "views": 6,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "a_views": 4,
+   "engaged": 4,
+   "avgPct": 34.1,
+   "avgSec": 11,
+   "subs": 0,
+   "stayed": 100.0
   },
   {
    "id": "uUd7ZSMU6ts",
    "title": "What If Earth Stopped Spinning for 1 Second? 🌍 #history #money #spacexstarship #archaeology #facts",
    "published": "2026-12-10T22:39:43Z",
    "seconds": 43,
-   "views": 66,
+   "views": 65,
    "likes": 0,
    "comments": 0,
-   "a_views": 62,
-   "engaged": 17,
-   "avgPct": 72.8,
+   "a_views": 64,
+   "engaged": 18,
+   "avgPct": 74.3,
    "avgSec": 31,
    "subs": 0,
-   "stayed": 27.4
+   "stayed": 28.1
   },
   {
    "id": "lAIMb7jdHXk",
@@ -73,12 +100,12 @@
    "views": 22,
    "likes": 0,
    "comments": 0,
-   "a_views": 20,
-   "engaged": 10,
-   "avgPct": 60.5,
-   "avgSec": 21,
+   "a_views": 21,
+   "engaged": 11,
+   "avgPct": 57.3,
+   "avgSec": 20,
    "subs": 0,
-   "stayed": 50.0
+   "stayed": 52.4
   },
   {
    "id": "OOaFA-HzNZg",
@@ -88,12 +115,12 @@
    "views": 4,
    "likes": 1,
    "comments": 0,
-   "a_views": 2,
-   "engaged": 2,
-   "avgPct": 42.5,
-   "avgSec": 15,
+   "a_views": 4,
+   "engaged": 3,
+   "avgPct": 33.4,
+   "avgSec": 12,
    "subs": 0,
-   "stayed": 100.0
+   "stayed": 75.0
   },
   {
    "id": "_PEuunjEJ2U",
@@ -115,7 +142,7 @@
    "title": "Your Bank Won't Cover Your AI Agent Now. Here's Why. #shorts",
    "published": "2026-12-09T12:00:30Z",
    "seconds": 33,
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "a_views": 1,
@@ -133,12 +160,12 @@
    "views": 47,
    "likes": 0,
    "comments": 0,
-   "a_views": 44,
-   "engaged": 18,
-   "avgPct": 32.6,
-   "avgSec": 12,
+   "a_views": 46,
+   "engaged": 19,
+   "avgPct": 31.1,
+   "avgSec": 11,
    "subs": 0,
-   "stayed": 40.9
+   "stayed": 41.3
   },
   {
    "id": "8qZYJ39h2pk",
@@ -463,12 +490,12 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
-   "a_views": 4,
+   "a_views": 5,
    "engaged": 3,
    "avgPct": 12.3,
    "avgSec": 76,
    "subs": 0,
-   "stayed": 75.0
+   "stayed": 60.0
   },
   {
    "id": "fRWesCZ_YIs",
@@ -649,7 +676,7 @@
    "title": "This Eagle Hunted Birds 15x Heavier Than Itself. It Was Real.",
    "published": "2026-10-04T21:08:12Z",
    "seconds": 38,
-   "views": 329,
+   "views": 331,
    "likes": 0,
    "comments": 0,
    "a_views": 328,

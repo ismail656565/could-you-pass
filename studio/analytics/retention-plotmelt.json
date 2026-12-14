@@ -106,50 +106,50 @@
   "id": "m4SPcUUgolI",
   "title": "In My Town, Every Window Has a Lantern. Ours Just Went Out. #shorts",
   "views": 167,
-  "start": 153,
-  "at3s": 141,
-  "mid": 81,
-  "end": 59,
+  "start": 152,
+  "at3s": 139,
+  "mid": 82,
+  "end": 61,
   "cliffs": [
    {
     "sec": 9.0,
-    "drop": 9.4,
+    "drop": 9.1,
     "said": "Satz 3: „…one, every lantern on the street turned…“"
    },
    {
-    "sec": 5.8,
-    "drop": 6.2,
-    "said": "Satz 2: „…Tonight, ours flickered blue. Then it went…“"
+    "sec": 5.1,
+    "drop": 6.1,
+    "said": "Satz 2: „…Tonight, ours flickered blue.…“"
    }
   ],
   "curve": [
    [
     0.2,
-    153
+    152
    ],
    [
     1.1,
-    153
+    152
    ],
    [
     1.9,
-    141
+    139
    ],
    [
     2.8,
-    141
+    139
    ],
    [
     3.7,
-    141
+    139
    ],
    [
     4.6,
-    128
+    127
    ],
    [
     5.5,
-    116
+    115
    ],
    [
     6.4,
@@ -165,43 +165,43 @@
    ],
    [
     9.0,
-    81
+    82
    ],
    [
     9.9,
-    72
+    73
    ],
    [
     10.8,
-    69
+    70
    ],
    [
     11.6,
-    69
+    70
    ],
    [
     12.5,
-    66
+    67
    ],
    [
     13.4,
-    66
+    67
    ],
    [
     14.3,
-    66
+    67
    ],
    [
     15.2,
-    62
+    64
    ],
    [
     16.1,
-    59
+    61
    ],
    [
     16.9,
-    59
+    61
    ]
   ]
  },
