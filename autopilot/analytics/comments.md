@@ -1,4 +1,4 @@
-# Zuschauer-Kommentare – Stand 2026-12-14 03:44
+# Zuschauer-Kommentare – Stand 2026-12-14 04:22
 
 Letzte 21 Tage, ohne unsere eigenen. 183 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
