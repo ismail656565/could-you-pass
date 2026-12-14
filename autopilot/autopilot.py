@@ -270,6 +270,18 @@ def kokoro_voice(voice):
     return sum(vs[n].astype('float32') * (w / tot) for n, w in parts)
 
 
+# Aussprache-Korrekturen nur für die Stimme (Bildschirmtext bleibt unverändert).
+# 14.12.: Zuschauer hörte bei „Niger“ (FD #20) ein Schimpfwort → französische Aussprache „Nee-zhair“.
+SPEECH_FIXES = [(r'\bNiger\b', 'Nee-zhair')]
+
+
+def speech_fix(text):
+    import re
+    for pat, rep in SPEECH_FIXES:
+        text = re.sub(pat, rep, text, flags=re.I)
+    return text
+
+
 def kokoro_wav(text, voice, speed=1.0):
     """Kostenlose Stimme (Kokoro, Apache-2.0) – Modell liegt in models/ (vom Workflow geladen)"""
     global _KOKORO
@@ -279,6 +291,7 @@ def kokoro_wav(text, voice, speed=1.0):
         from kokoro_onnx import Kokoro
         m = ROOT / 'models'
         _KOKORO = Kokoro(str(m / 'kokoro-v1.0.onnx'), str(m / 'voices-v1.0.bin'))
+    text = speech_fix(text)
     samples, sr = _KOKORO.create(text, voice=kokoro_voice(voice), speed=speed, lang='en-gb' if voice.startswith('b') else 'en-us')
     buf = io.BytesIO()
     sf.write(buf, samples, sr, format='WAV')
