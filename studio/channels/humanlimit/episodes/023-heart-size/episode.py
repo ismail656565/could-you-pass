@@ -100,7 +100,7 @@ def adult_plate(stage):
     if stage == 0:
         im = heart(im, 720, 1380, 470)
     else:
-        im = heart(im, 950, 1420, 320)
+        im = heart(im, 920, 1420, 310)
         im = neon(im, lambda d, c, w: fist(d, c, w, 420, 1300, 1.15), CYAN, 10, 22)
     return im
 
