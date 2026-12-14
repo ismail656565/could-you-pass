@@ -1,0 +1,129 @@
+{
+ "id": "upside-down-7",
+ "type": "flagduel",
+ "title": "Upside Down Flag Quiz #7",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #8 SOON",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "BRAZIL",
+   "a": {
+    "flag": "br",
+    "name": "Brazil"
+   },
+   "b": {
+    "flag": "fake/br-flip",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "One is upside down. Which is the real Brazil?",
+    "a": "Left! The banner reads Order and Progress."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/upside-down-7/q1.mp3",
+   "aAudio": "audio/upside-down-7/a1.mp3",
+   "thinkStart": 2.69,
+   "reveal": 4.69,
+   "moveEnd": 5.39,
+   "aStart": 5.24,
+   "end": 7.57
+  },
+  {
+   "level": "MEDIUM",
+   "target": "COLOMBIA",
+   "a": {
+    "flag": "co",
+    "name": "Colombia"
+   },
+   "b": {
+    "flag": "fake/co-flip",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Colombia?",
+    "a": "Left! Yellow on top."
+   },
+   "think": 2.0,
+   "start": 7.57,
+   "qAudio": "audio/upside-down-7/q2.mp3",
+   "aAudio": "audio/upside-down-7/a2.mp3",
+   "thinkStart": 8.77,
+   "reveal": 10.77,
+   "moveEnd": 11.47,
+   "aStart": 11.32,
+   "end": 13.27
+  },
+  {
+   "level": "HARD",
+   "target": "BAHAMAS",
+   "a": {
+    "flag": "fake/bs-mirror",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "bs",
+    "name": "Bahamas"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Bahamas?",
+    "a": "Right! The triangle sits at the pole."
+   },
+   "think": 1.9,
+   "start": 13.27,
+   "qAudio": "audio/upside-down-7/q3.mp3",
+   "aAudio": "audio/upside-down-7/a3.mp3",
+   "thinkStart": 14.55,
+   "reveal": 16.45,
+   "moveEnd": 17.15,
+   "aStart": 17.0,
+   "end": 19.05
+  },
+  {
+   "level": "LEGEND",
+   "target": "BANGLADESH",
+   "a": {
+    "flag": "fake/bd-mirror",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "bd",
+    "name": "Bangladesh"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. The real Bangladesh?",
+    "a": "Right! The disc leans to the pole. Follow for number eight!"
+   },
+   "think": 2.2,
+   "start": 19.05,
+   "qAudio": "audio/upside-down-7/q4.mp3",
+   "aAudio": "audio/upside-down-7/a4.mp3",
+   "thinkStart": 20.84,
+   "reveal": 23.04,
+   "moveEnd": 23.74,
+   "aStart": 23.59,
+   "end": 26.97
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 26.97
+}

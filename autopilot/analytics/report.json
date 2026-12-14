@@ -1,33 +1,33 @@
 {
- "fetched": "2026-12-13T22:51",
+ "fetched": "2026-12-14T02:25",
  "channel": "COULD YOU PASS?",
  "subscribers": "383",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 60688,
-    "engagedViews": 35452
+    "views": 60357,
+    "engagedViews": 35283
    },
    {
     "country": "PH",
-    "views": 27927,
-    "engagedViews": 15197
+    "views": 27895,
+    "engagedViews": 15181
    },
    {
     "country": "IN",
-    "views": 11485,
-    "engagedViews": 6174
+    "views": 11465,
+    "engagedViews": 6164
    },
    {
     "country": "GB",
-    "views": 10104,
-    "engagedViews": 5733
+    "views": 10077,
+    "engagedViews": 5722
    },
    {
     "country": "ID",
-    "views": 9788,
-    "engagedViews": 5079
+    "views": 9741,
+    "engagedViews": 5057
    },
    {
     "country": "MY",
@@ -36,8 +36,8 @@
    },
    {
     "country": "CA",
-    "views": 4671,
-    "engagedViews": 2743
+    "views": 4636,
+    "engagedViews": 2731
    },
    {
     "country": "DE",
@@ -71,8 +71,8 @@
    },
    {
     "country": "AU",
-    "views": 2316,
-    "engagedViews": 1412
+    "views": 2302,
+    "engagedViews": 1402
    },
    {
     "country": "VN",
@@ -83,23 +83,23 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 110628,
-    "engagedViews": 62448
+    "views": 110116,
+    "engagedViews": 62204
    },
    {
     "deviceType": "TV",
-    "views": 54686,
-    "engagedViews": 26673
+    "views": 54666,
+    "engagedViews": 26655
    },
    {
     "deviceType": "TABLET",
-    "views": 41309,
-    "engagedViews": 25366
+    "views": 41192,
+    "engagedViews": 25312
    },
    {
     "deviceType": "DESKTOP",
-    "views": 6576,
-    "engagedViews": 4280
+    "views": 6526,
+    "engagedViews": 4243
    }
   ],
   "ageGroups": [
@@ -129,7 +129,7 @@
    },
    {
     "ageGroup": "age65-",
-    "viewerPercentage": 5.1
+    "viewerPercentage": 5
    }
   ]
  },
@@ -141,7 +141,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 27,
-   "publicViews": "1071",
+   "publicViews": "1287",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +165,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "1344",
+   "publicViews": "1607",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -189,7 +189,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "2289",
+   "publicViews": "2390",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -213,7 +213,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 423,
-   "publicViews": "1702",
+   "publicViews": "1721",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -237,7 +237,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 27,
-   "publicViews": "2382",
+   "publicViews": "2418",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -261,7 +261,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "3251",
+   "publicViews": "3272",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -285,7 +285,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "2017",
+   "publicViews": "2088",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -824,7 +824,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 26,
-   "publicViews": "4222",
+   "publicViews": "4252",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1364,7 +1364,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 26,
-   "publicViews": "13756",
+   "publicViews": "13843",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1903,7 +1903,7 @@
     "EXT_URL": 1
    },
    "durationSec": 314,
-   "publicViews": "281",
+   "publicViews": "297",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1940,7 +1940,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 26,
-   "publicViews": "4623",
+   "publicViews": "4638",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1979,7 +1979,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 40,
-   "publicViews": "1338",
+   "publicViews": "1339",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2018,7 +2018,7 @@
     "EXT_URL": 0
    },
    "durationSec": 36,
-   "publicViews": "1771",
+   "publicViews": "1770",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2123,7 +2123,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 471,
-   "publicViews": "175",
+   "publicViews": "178",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2145,8 +2145,8 @@
    "id": "Zd0TLx5-ehA",
    "title": "Can You Guess All 5 Flags Without Their Symbols? 🌍 #shorts  #quiz #countryballs #geography #flagquiz",
    "published": "2026-12-09T20:18:46Z",
-   "views": 1142,
-   "engagedViews": 510,
+   "views": 1135,
+   "engagedViews": 509,
    "averageViewDuration": 22,
    "averageViewPercentage": 68.16,
    "likes": 9,
@@ -2169,13 +2169,13 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.447
+   "engagedShare": 0.448
   },
   {
    "id": "mTr-8RDKnoY",
    "title": "Missing Symbol Flag Quiz #10: Spot the Real Lebanon – Can You Get 5/5? 🔍 #shorts",
    "published": "2026-12-09T20:00:02Z",
-   "views": 1254,
+   "views": 1247,
    "engagedViews": 756,
    "averageViewDuration": 26,
    "averageViewPercentage": 70.87,
@@ -2199,13 +2199,13 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.603
+   "engagedShare": 0.606
   },
   {
    "id": "ADWQzjGbbN0",
    "title": "Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts",
    "published": "2026-12-09T15:00:07Z",
-   "views": 1773,
+   "views": 1771,
    "engagedViews": 782,
    "averageViewDuration": 29,
    "averageViewPercentage": 63.470000000000006,
@@ -2213,7 +2213,7 @@
    "comments": 2,
    "subscribersGained": 1,
    "durationSec": 46,
-   "publicViews": "1873",
+   "publicViews": "1872",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2229,14 +2229,14 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.441
+   "engagedShare": 0.442
   },
   {
    "id": "mKZGEFd2JsU",
    "title": "Flag Quiz #16: Which One Is Tanzania? Can You Get 5/5? 🌍 #shorts",
    "published": "2026-12-09T11:00:24Z",
-   "views": 1567,
-   "engagedViews": 949,
+   "views": 1566,
+   "engagedViews": 948,
    "averageViewDuration": 24,
    "averageViewPercentage": 60.36,
    "likes": 8,
@@ -2259,13 +2259,13 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.606
+   "engagedShare": 0.605
   },
   {
    "id": "CLOjzzs6UJo",
    "title": "Real or Fake Flag? #12 Spot the Real Armenia – You Asked for It 🧐 #shorts",
    "published": "2026-12-08T20:00:28Z",
-   "views": 1104,
+   "views": 1103,
    "engagedViews": 636,
    "averageViewDuration": 23,
    "averageViewPercentage": 65.17,
@@ -2289,7 +2289,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.576
+   "engagedShare": 0.577
   },
   {
    "id": "lFOyibHFXGU",
@@ -2325,7 +2325,7 @@
    "id": "eQ0IwchBLq0",
    "title": "Missing Symbol Flag Quiz #9: Spot the Real Kenya – Can You Get 5/5? 🔍 #shorts",
    "published": "2026-12-08T11:00:22Z",
-   "views": 1240,
+   "views": 1238,
    "engagedViews": 684,
    "averageViewDuration": 26,
    "averageViewPercentage": 72.32,
@@ -2349,14 +2349,14 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.552
+   "engagedShare": 0.553
   },
   {
    "id": "u3em-PQZx_U",
    "title": "Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts",
    "published": "2026-12-07T20:00:33Z",
-   "views": 3720,
-   "engagedViews": 2193,
+   "views": 3713,
+   "engagedViews": 2191,
    "averageViewDuration": 26,
    "averageViewPercentage": 85.58,
    "likes": 36,
@@ -2385,7 +2385,7 @@
    "id": "KSGSBEMzqn8",
    "title": "Flag Quiz: Which Color Is Wrong? #2 Spot the Real Sweden 🎨 #shorts",
    "published": "2026-12-07T15:00:10Z",
-   "views": 4266,
+   "views": 4262,
    "engagedViews": 2469,
    "averageViewDuration": 29,
    "averageViewPercentage": 84.3,
@@ -2415,7 +2415,7 @@
    "id": "-3u73GL9nC4",
    "title": "Guess the Flag Quiz: Spot the Missing Symbol – 50 Rounds 🔍",
    "published": "2026-12-07T13:00:29Z",
-   "views": 190,
+   "views": 189,
    "engagedViews": 123,
    "averageViewDuration": 100,
    "averageViewPercentage": 17.46,
@@ -2439,13 +2439,13 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.647
+   "engagedShare": 0.651
   },
   {
    "id": "375F9yrOa6c",
    "title": "Flag Quiz #15: Which One Is Luxembourg? Can You Get 5/5? 🌍 #shorts",
    "published": "2026-12-07T11:00:11Z",
-   "views": 4626,
+   "views": 4620,
    "engagedViews": 2766,
    "averageViewDuration": 27,
    "averageViewPercentage": 76.72,
@@ -2453,7 +2453,7 @@
    "comments": 4,
    "subscribersGained": 9,
    "durationSec": 36,
-   "publicViews": "4627",
+   "publicViews": "4628",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2469,7 +2469,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.598
+   "engagedShare": 0.599
   },
   {
    "id": "UUPptbyvlGM",
@@ -2505,7 +2505,7 @@
    "id": "_8Au-PDBN10",
    "title": "Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts",
    "published": "2026-12-06T14:00:07Z",
-   "views": 10443,
+   "views": 10442,
    "engagedViews": 5608,
    "averageViewDuration": 25,
    "averageViewPercentage": 89.58,
@@ -2655,7 +2655,7 @@
    "id": "vDtHr1pinuk",
    "title": "Flag Quiz #13: Which One Is Finland? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-12-05T11:00:13Z",
-   "views": 7736,
+   "views": 7735,
    "engagedViews": 4089,
    "averageViewDuration": 24,
    "averageViewPercentage": 85.7,
@@ -2723,7 +2723,7 @@
    "comments": 3,
    "subscribersGained": 7,
    "durationSec": 30,
-   "publicViews": "8581",
+   "publicViews": "8584",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2745,7 +2745,7 @@
    "id": "m3Ce_ouqrBM",
    "title": "Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-12-04T11:00:26Z",
-   "views": 6573,
+   "views": 6571,
    "engagedViews": 3691,
    "averageViewDuration": 22,
    "averageViewPercentage": 80.89,
@@ -3208,7 +3208,7 @@
    "comments": 2,
    "subscribersGained": 7,
    "durationSec": 29,
-   "publicViews": "2526",
+   "publicViews": "2529",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3350,7 +3350,7 @@
    "id": "WHQWeLuNKD8",
    "title": "Real or Fake Flag? #4 Can You Spot the Real USA? 🧐 #shorts",
    "published": "2026-11-28T20:00:30Z",
-   "views": 5401,
+   "views": 5400,
    "engagedViews": 3090,
    "averageViewDuration": 26,
    "averageViewPercentage": 89.94,
@@ -3537,7 +3537,7 @@
    "comments": 4,
    "subscribersGained": 16,
    "durationSec": 28,
-   "publicViews": "8622",
+   "publicViews": "8626",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,

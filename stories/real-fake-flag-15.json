@@ -1,0 +1,129 @@
+{
+ "id": "real-fake-flag-15",
+ "type": "flagduel",
+ "title": "Real or Fake Flag? #15",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #16 SOON",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "BAHRAIN",
+   "a": {
+    "flag": "fake/bh-points",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "bh",
+    "name": "Bahrain"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Count the points. Which is the real Bahrain?",
+    "a": "Right! Five white points."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/real-fake-flag-15/q1.mp3",
+   "aAudio": "audio/real-fake-flag-15/a1.mp3",
+   "thinkStart": 2.4,
+   "reveal": 4.4,
+   "moveEnd": 5.1,
+   "aStart": 4.95,
+   "end": 6.9
+  },
+  {
+   "level": "HARD",
+   "target": "QATAR",
+   "a": {
+    "flag": "qa",
+    "name": "Qatar"
+   },
+   "b": {
+    "flag": "fake/qa-points",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Qatar? Count again.",
+    "a": "Left! Nine white points."
+   },
+   "think": 1.9,
+   "start": 6.9,
+   "qAudio": "audio/real-fake-flag-15/q2.mp3",
+   "aAudio": "audio/real-fake-flag-15/a2.mp3",
+   "thinkStart": 8.6,
+   "reveal": 10.5,
+   "moveEnd": 11.2,
+   "aStart": 11.05,
+   "end": 13.0
+  },
+  {
+   "level": "HARD",
+   "target": "TONGA",
+   "a": {
+    "flag": "to",
+    "name": "Tonga"
+   },
+   "b": {
+    "flag": "fake/to-mirror",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Tonga?",
+    "a": "Left! The cross sits by the pole."
+   },
+   "think": 1.9,
+   "start": 13.0,
+   "qAudio": "audio/real-fake-flag-15/q3.mp3",
+   "aAudio": "audio/real-fake-flag-15/a3.mp3",
+   "thinkStart": 14.14,
+   "reveal": 16.04,
+   "moveEnd": 16.74,
+   "aStart": 16.59,
+   "end": 18.54
+  },
+  {
+   "level": "LEGEND",
+   "target": "ST KITTS & NEVIS",
+   "a": {
+    "flag": "fake/kn-mirror",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "kn",
+    "name": "Saint Kitts and Nevis"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. The real Saint Kitts and Nevis?",
+    "a": "Right! The band rises from bottom left. Follow for number sixteen!"
+   },
+   "think": 2.2,
+   "start": 18.54,
+   "qAudio": "audio/real-fake-flag-15/q4.mp3",
+   "aAudio": "audio/real-fake-flag-15/a4.mp3",
+   "thinkStart": 20.65,
+   "reveal": 22.85,
+   "moveEnd": 23.55,
+   "aStart": 23.4,
+   "end": 27.47
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 27.47
+}
