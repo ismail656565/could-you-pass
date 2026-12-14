@@ -42,6 +42,9 @@ def add(buf, x, t0):
     i = int(t0 * SR)
     if i >= len(buf): return
     if x.ndim == 1: x = np.stack([x, x], 1)
+    if i < 0:  # event before t=0 (e.g. cue shifted by a negative offset): drop the part before the start
+        x = x[-i:]; i = 0
+        if not len(x): return
     j = min(len(buf), i + len(x)); buf[i:j] += x[:j - i]
 
 # ---------------------------------------------------------------- instruments
@@ -189,7 +192,7 @@ def render_score(T, sections, events, seed=0):
         elif k == "rewind": add(fx, reverb(tape_rewind(e["dur"]) * 0.42 * lvl, 0.15), e["t"])
         elif k == "blip": add(fx, reverb(pan(blip(e.get("f", 988)) * 0.12 * lvl, e.get("pan", 0)), 0.3), e["t"])
         elif k == "chime": add(fx, reverb(chime(e.get("f", 659.25)) * 0.13 * lvl, 0.45), e["t"])
-        elif k == "tick": add(fx, pan(tick(0.12 * lvl, seed=int(e["t"] * 100)), e.get("pan", 0)), e["t"])
+        elif k == "tick": add(fx, pan(tick(0.12 * lvl, seed=abs(int(e["t"] * 100))), e.get("pan", 0)), e["t"])
         elif k == "mute":  # duck the music bed (e.g. during a rewind)
             i0, i1 = int(e["t"] * SR), int((e["t"] + e["dur"]) * SR)
             ramp = np.ones(i1 - i0); m = int(0.08 * SR)
