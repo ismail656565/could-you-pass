@@ -25,7 +25,7 @@ Competitors (14.12. scan, thumbnails only): Dramatic_science 2.6× / 2.5× (~260
 018 heart, 019 sun, 020 moon public; 021-see-first-2 uploaded (scheduled 14./15.12.), 022-stare-cat written. Next writer number = 023.
 
 ## Next 3 episodes
-1. 023-stare-tree – STARE #11, SEASONAL (`hold_until` 2026-12-18): "Stare at This Green Tree for 20 Seconds. Then Look at the White 🎄 #shorts" – own simple fir-tree silhouette (stacked triangles + star) in saturated green with the star in saturated blue, huge on black, slow pulse → pink/magenta tree with a yellow star afterimage on white. Fact (negative afterimage, opponent-process) only in the description.
+1. 023-stare-tree (written: 023-stare-tree) – STARE #11, SEASONAL (`hold_until` 2026-12-18): "Stare at This Green Tree for 20 Seconds. Then Look at the White 🎄 #shorts" – own simple fir-tree silhouette (stacked triangles + star) in saturated green with the star in saturated blue, huge on black, slow pulse → pink/magenta tree with a yellow star afterimage on white. Fact (negative afterimage, opponent-process) only in the description.
 2. 024-spin-ferris – SPIN COMEBACK (`hold_until` 2026-12-20; Dramatic_science sA560vEf1oU pattern = real object): "Can You Make the Ferris Wheel Spin Backwards? Spin Test #6 🎡 #shorts" – own bold black/white ferris-wheel silhouette (no shading, ambiguous direction), top card "SPIN TEST #6 · LEVEL: HARD", 12–18 s silent loop after line 2. No camera punch.
 3. 025-stare-snowflake – STARE #12, winter subject: "Stare at This Orange Snowflake for 20 Seconds. Then Look at the White ❄️ #shorts" – own 6-arm snowflake silhouette in saturated orange, huge on black, slow pulse, white fixation dot, countdown 20→0 → cyan-blue snowflake afterimage on white. Never reuse a used subject.
 
