@@ -1,8 +1,7 @@
-# Plan 2026-12-13
-Data (fresh stats 13.12. 17:43 UTC; shorts ≥ 48 h, median ~430): Space taller 1,802, CLOT PATH 1,293, GUM PATH 983, STOMACH STRETCH (small→huge) 965 at ~2 days, Death zone 796, Cut-to-scar 585, Skeleton 565, Kidney 434, Stomach digesting 416, bruise 201. Fresh: MOM CELLS ("becomes part of you") 332 at ~1 day (on track), WATER PATH 106 at a few hours, bones-eat-themselves scheduled. Breath PATH 5 = not distributed.
-Verdict: small→huge PASSED (stomach 965 ≥ 420) → 1 in 4. PATH stays 1 in 2 (water 019 decides whether a third PATH in a row is too much). "You"-titles are the whole engine: every distributed short ≥ 400 starts with "You/Your".
-Competitors (13.12. scan, thumbnails only): Morbidly Curious 114.8× anglerfish fuses into the female, 57.8× octopus poisons his partner, 45.6× pregnant male seahorse, 36.8× hagfish eat a whale from the inside – dark navy, ONE glowing translucent creature, ONE yellow/white caption word ("DOWN"). I Found Out 7.3× human-vs-animal (chimp strength). Adopted: keep MORBID YOU (022) + Human vs Animal (021) as the two running experiments; frame-0 look = one glowing translucent organ on navy + one yellow word (already our rule).
-
+# Plan 2026-12-14
+Data (fresh stats 14.12. 17:43 UTC; shorts ≥ 48 h, median ~430): Space taller 1,802, CLOT PATH 1,293, GUM PATH 984, STOMACH STRETCH (small→huge) 966, Death zone 796, MOM CELLS ("becomes part of you") 487 at ~2 days, Cut-to-scar 585, Skeleton 565, Kidney 434. WATER PATH 407 at ~1.5 days (on track, PATH #4). Bones-eat-themselves 15 (just public). Breath PATH 5 = not distributed.
+Verdict: "becomes part of you" PASSED (mom cells 487 ≥ 430) → its own lane 1 in 6 (025 virus DNA). PATH stays 1 in 2, small→huge 1 in 4. Every distributed short ≥ 400 starts with "You/Your".
+Competitors (14.12. scan, thumbnails only): Morbidly Curious 103.7× anglerfish fuses into the female, 70.1× octopus poisons his partner, 43.8× pregnant male seahorse, 34× hagfish – fusion / role-reversal / inside-out biology, dark navy + ONE glowing translucent creature + ONE yellow caption word. I Found Out 7.3× human-vs-animal. Adopted: FUSION/"part of you" angle in our human version (025), MORBID YOU (022) + Human vs Animal (021) keep running.
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -21,18 +20,19 @@ Competitors (13.12. scan, thumbnails only): Morbidly Curious 114.8× anglerfish 
 - End with the real study/number; safety line in the description. All facts 2 sources (NIH/NHS/NASA/Cleveland Clinic/Mayo level). Myths get "Myth:" / "Fact:" only with sources.
 
 ## Queue
-018 mom cells (332) + 019 water PATH public, 020-bones-eat-themselves uploaded (scheduled). Next writer number = 021.
+018 mom cells (487) + 019 water PATH (407) public, 020 bones public 14.12., 021-outrun-horse + 022-face-mites written. Next writer number = 023.
 
 ## Next 3 episodes
-1. 021-outrun-horse – HUMAN vs ANIMAL experiment (I Found Out 7.3× pattern, own topic): "A Horse Beats You in a Sprint. Not Over 35 km. 🐎 #shorts" (sweating, heat dumping, Man versus Horse Marathon in Wales – years/distance/winners verified with 2 sources; glowing runner vs horse silhouettes, yellow card "YOU WIN"; no challenge/dare). (written: 021-outrun-horse)
-2. 022-face-mites – EXPERIMENT "MORBID YOU" (Morbidly Curious pattern, own topic): "Tiny Mites Live in Your Face. They Come Out at Night. 🔬 #shorts". L1 "Right now, tiny animals are living in your face." L2 "At night they crawl out of your pores – to mate." Demodex mites, ~0.3 mm, head-down in hair follicles on face/eyelashes, eat skin oil, almost every adult has them, harmless for most people (2 sources: the 2022 genome study, Univ. of Reading/Bangor, Mol. Biol. Evol. + NIH/dermatology source). Glowing translucent skin cross-section, own clean 8-legged mite drawing (not gross), moonlit card, yellow card "IN YOUR FACE". No gore, no skincare/medical advice. (written: 022-face-mites)
-3. 023-heart-size – SMALL→HUGE #2 (exploit, stomach 965): "Your Heart Starts Smaller Than a Rice Grain. Then It Grows. ❤️ #shorts" (writer verifies the embryo heart size/timing – e.g. heart begins beating ~day 22 at a few mm – and the adult size "about the size of a fist" / weight with 2 sources: NHS/Cleveland Clinic/embryology text; if the "rice grain" comparison isn't supported, use the sourced size with a matching everyday object and adjust the title). Glowing translucent heart on navy, scale objects popping in beside it (grain → blueberry → plum → fist), yellow card "TINY". 25–35 s. Last line the sourced lifetime beat count (2 sources) or adult size.
+1. 023-heart-size – SMALL→HUGE #2 (exploit, stomach 966): "Your Heart Starts Smaller Than a Rice Grain. Then It Grows. ❤️ #shorts" (writer verifies the embryo heart size/timing – heart begins beating ~day 22 at a few mm – and the adult size "about the size of a fist" with 2 sources: NHS/Cleveland Clinic/embryology text; if "rice grain" isn't supported, use the sourced size with a matching everyday object and adjust the title). Glowing translucent heart on navy, scale objects popping in (grain → blueberry → plum → fist), yellow card "TINY". 25–35 s. Last line = sourced lifetime beat count or adult size.
+2. 024-bee-sting-path – PATH #5 (exploit): "A Bee Stings You. Here's Where the Venom Goes. 🐝 #shorts" – stops: stinger + venom sac keeps pumping (why you scrape it out fast), skin (melittin, pain), local swelling/histamine, lymph/blood carries it away, liver/kidneys clear it; last line one sourced number (e.g. how long the sac keeps pumping or venom amount per sting, 2 sources). Moving glowing dot along the route, organ name cards. Safety line in the description (allergy = emergency). No medical advice in the video beyond what the sources state. 30–40 s.
+3. 025-virus-dna – "BECOMES PART OF YOU" #2 (PASSED with mom cells, Morbidly Curious fusion pattern, own human topic): "About 8% of Your DNA Came From Ancient Viruses. 🧬 #shorts" (writer checks the share – endogenous retroviruses ~8% of the human genome – with 2 sources: NIH/NHGRI + a peer-reviewed review; adjust the number if sources differ). L1 "Part of your DNA isn't really… yours." L2 "Millions of years ago, viruses wrote themselves into our ancestors' DNA." Payoff: one of them helps build the placenta (syncytin, 2 sources). Glowing translucent DNA helix on navy with virus-coloured segments lighting up, yellow card "8% VIRUS". 25–35 s.
 
 ## Experiments
-- PATH: PROVEN (clot 1,293, gum 983) → 1 in 2; breath 016 not distributed; water 019 verdict 16.12.
-- Small→huge: PASSED (stomach 965) → 1 in 4.
-- "Becomes part of you" (018 mom cells 332 at 1 day), role reversal (020 bones), Human vs Animal (021), MORBID YOU (022): verdict 72 h after publish (≥ 430 → 1 in 4).
-- 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from verdicts.
+- PATH: PROVEN (clot 1,293, gum 984, water 407 on track) → 1 in 2; breath not distributed.
+- Small→huge: PASSED (966) → 1 in 4.
+- Becomes part of you: PASSED (mom cells 487) → 1 in 6.
+- Role reversal (020 bones), Human vs Animal (021), MORBID YOU (022): verdict 72 h after publish (≥ 430 → 1 in 4).
+- 0-VIEW RULE: an upload with < 20 views 24 h after its publish time counts as "not distributed" and is excluded from verdicts.
 - STOPPED: third-person case titles, reassuring second sentences, timelines without 2 sources, space > 1 in 6, slow colour/time-lapse processes (bruise 201).
 
 ## Do not

@@ -1,9 +1,8 @@
-# Plan 2026-12-13
+# Plan 2026-12-14
 
-Data (fresh stats 13.12. 17:43 UTC; shorts ≥ 48 h, median ~800): What If Earth stopped 1,345, Pac-Man name 1,302, Mario mustache 1,262, LIST #4 REGROW 1,201 (comeback), list #1 butt-breathers 1,184, Nintendo cards 1,140, Space Invaders 817, Hubble 731, list #2 freeze-solid 600, list #3 never-touch 271, pale blue dot 191. Fresh: WHAT-IF #2 TUNNEL 835 at ~1 day (passed ≥ 800), Konami 32 (hours).
-Verdict: lists are not dead – the POWER promise ("can regrow their own body" 1,201) works, the CUTE promise ("cute animals you should never touch" 271) does not → lists back to 1 in 4, power/danger promise only. Gaming name/look secrets stay the engine. What-If 3D stays 1 per week.
-Competitors (13.12. scan, thumbnails only): E. FRANK 42.3× (4.0M) "5 Animals That Actually Hunt Humans", 17.8× "Abilities That Defy Physics", 14.2× "Fastest Animals" – full-bleed animal face looking into the lens + ONE white word ("HUMAN"); Facts Retold 10.4× "Everyday Products That Secretly Got Worse" (huge 2-line yellow/white text "SAME BRAND, LESS INSIDE" over the product); Wildest Dose 10.1× look-alike danger. Adopted: list #5 with a SUPERPOWER promise in our own topic (animal vision), frame = animal eye/face full-bleed + one white word.
-
+Data (fresh stats 14.12. 17:43 UTC; shorts ≥ 48 h, median ~820): What If Earth stopped 1,345, Pac-Man name 1,302, Mario mustache 1,262, KONAMI CODE 1,257 at ~1 day (made-for-a-bad-player secret = PASSED early), list #4 regrow 1,198, list #1 butt-breathers 1,184, Nintendo cards 1,140, What-If #2 tunnel 857, Space Invaders 818, list #2 600, list #3 cute never-touch 269, pale blue dot 192. Liberty chains public today (4 views, too early).
+Verdict: gaming name/look/"made this way" secrets are 5 of the 6 best shorts → gaming ~50 %. Lists 1 in 4 with power/danger promise only. What-If 3D 1 per week (owner pipeline).
+Competitors (14.12. scan, thumbnails only): E. FRANK 18.8× (1.7M) "5 Animals With Abilities That Defy Physics", 15.3× "5 Fastest Animals Alive" – superpower lists, animal face full-bleed + one white word; Facts Retold 10.8× "Everyday Products That Secretly Got Worse" (thumb: product photo + huge 2-line "SAME BRAND, LESS INSIDE" white/yellow); Wildest Dose 10.1× look-alike danger; ferawild 9.1× "Animal Facts So Insane That Nature Kept It a Secret". Adopted: superpower list #5 (list-see-more) stays next; gaming name secret #3 (Zelda) added.
 ## VISUAL RULES (owner 30.11.: "more motion")
 - Every beat a NEW visual (hero/number/compare/emojis), never the same visual twice in a row; beats ≤ 3 s in the first 6 s.
 - Hero subject huge and bright, one clear object; max one text element besides subtitles in the first 3 s.
@@ -19,20 +18,20 @@ Competitors (13.12. scan, thumbnails only): E. FRANK 42.3× (4.0M) "5 Animals Th
 - Titles: Title case, never slugs; ≥ 2 sources per fact; no own title remake within 30 days.
 
 ## Queue
-Queued: 2026-12-03-liberty-chains, 2026-12-04-gaming-sonic-blue. Not yet written: stonefish-rock, gaming-donkey-kong-name, list-see-more.
+Queued: 2026-12-04-gaming-sonic-blue, 2026-12-05-stonefish-rock (liberty-chains public 14.12.). Not yet written: gaming-donkey-kong-name, list-see-more, gaming-zelda-name.
 
 ## Next 3 episodes
-1. stonefish-rock – EXPERIMENT look-alike danger (Wildest Dose pattern, own animal): "Why You Should Never Mistake This for a Rock 🪨 #shorts" – full-bleed Commons photo, hookText "IT'S NOT A ROCK", most venomous fish known per 2 sources, shallow reefs, water shoes; first aid only as the sources state it; last beat loops to the "rock". (written: autopilot/wildlytrue/queue/2026-12-05-stonefish-rock.json)
-2. gaming-donkey-kong-name – gaming name secret (exploit): "Donkey Kong's Name Was Supposed to Mean 'Stubborn Ape' 🦍 #shorts" – verify Miyamoto's own explanation (interview) + 1 outlet; if the sources disagree, the writer picks another verified name/look secret (not Tetris/Pac-Man/Mario/Nintendo/Space Invaders/Game Boy/PlayStation/Konami/Sonic). Real photos only (arcade cabinet photo from Commons).
-3. list-see-more – LIST #5 POWER promise (E. FRANK fSIlQncWQ2k/MM11D58da28 pattern = superpower list, own topic): "5 Animals That Can See Things You Can't 👁️ #shorts". Count down 5→1, best last; candidates (writer keeps 5 that 2 sources support): reindeer see UV light, bees see UV patterns on flowers, pit vipers "see" heat with pit organs, cuttlefish/octopus detect polarised light, mantis shrimp with 12–16 photoreceptor types (#1). Full-bleed eye close-up photos (Commons), ONE white word each ("UV", "HEAT", …), hookText "THEY SEE MORE". No claims like "mantis shrimp see more colours than us" unless the sources say so (studies show they are worse at colour discrimination – say that honestly if used).
-Then publish order: liberty-chains, sonic, stonefish, donkey-kong, list-see-more; What-If #3 in the week of 19.12. (owner pipeline).
+1. gaming-donkey-kong-name – gaming name secret (exploit): "Donkey Kong's Name Was Supposed to Mean 'Stubborn Ape' 🦍 #shorts" – verify Miyamoto's own explanation (interview) + 1 outlet; if the sources disagree, the writer picks another verified name/look secret (not Tetris/Pac-Man/Mario/Nintendo/Space Invaders/Game Boy/PlayStation/Konami/Sonic/Zelda). Real photos only (arcade cabinet photo from Commons).
+2. list-see-more – LIST #5 POWER promise (E. FRANK MM11D58da28 18.8× superpower-list pattern, own topic): "5 Animals That Can See Things You Can't 👁️ #shorts". Count down 5→1, best last; candidates (writer keeps 5 that 2 sources support): reindeer see UV light, bees see UV patterns on flowers, pit vipers "see" heat with pit organs, cuttlefish/octopus detect polarised light, mantis shrimp with 12–16 photoreceptor types (#1). Full-bleed eye close-up photos (Commons), ONE white word each ("UV", "HEAT", …), hookText "THEY SEE MORE". No "mantis shrimp see more colours" claim (studies show worse colour discrimination – say that honestly if used). 25–30 s.
+3. gaming-zelda-name – gaming name secret (exploit): "Princess Zelda Was Named After a Real Woman 👑 #shorts" – Miyamoto/Nintendo said the name came from Zelda Fitzgerald (wife of F. Scott Fitzgerald) because it sounded pleasant and significant; verify with 2 sources (Nintendo interview/Iwata Asks or a reputable gaming outlet quoting Miyamoto + 1). Real photos only (Commons: Zelda Fitzgerald photo is public domain if pre-1929 – writer checks the licence; otherwise a period cartridge/box shot from Commons, no game screenshots). hookText "SHE WAS REAL". 20–25 s.
+Then publish order: sonic, stonefish, donkey-kong, list-see-more, zelda; What-If #3 in the week of 19.12. (owner pipeline).
 
 ## Experiments
-- What If 3D: PASSED (1,345 / tunnel 835 at 1 day) → 1 per week.
-- Lists: 1,184 / 600 / 271 (cute) / 1,201 (power) → 1 in 4, power/danger only.
-- Gaming: look/name secrets PROVEN (40–50 %); abstract tech STOPPED. Konami (made-for-a-bad-player) verdict 16.12.
-- Famous Thing Hidden Detail (liberty-chains) and Look-alike danger (stonefish): verdict 72 h after publish (≥ 800 → 1 in 5).
-- 0-VIEW RULE: an upload with < 20 views after 24 h counts as "not distributed" and is excluded from verdicts.
+- What If 3D: PASSED (1,345 / tunnel 857) → 1 per week.
+- Lists: 1,184 / 600 / 269 (cute) / 1,198 (power) → 1 in 4, power/danger only.
+- Gaming: look/name/"made this way" secrets PROVEN (Konami 1,257 at 1 day) → ~50 %; abstract tech STOPPED.
+- Famous Thing Hidden Detail (liberty-chains, public 14.12.) and Look-alike danger (stonefish): verdict 72 h after publish (≥ 800 → 1 in 5).
+- 0-VIEW RULE: an upload with < 20 views 24 h after its publish time counts as "not distributed" and is excluded from verdicts.
 - STOPPED: single-animal biography stories (crows, shrimp, shark), ancient history/disasters, gaming object-trivia, abstract hardware explanations, "not for resale", space mystery, cute-animal list promises.
 
 ## Do not
