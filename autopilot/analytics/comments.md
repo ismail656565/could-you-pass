@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-14 04:22
+# Zuschauer-Kommentare – Stand 2026-12-14 05:44
 
-Letzte 21 Tage, ohne unsere eigenen. 183 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 183 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -59,7 +59,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (91)
 
-- 2026-12-13 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @RazeRagnarok **[OFFEN]** · id `UgxVDbyoza_7zPCW4B54AaABAg`  
+- 2026-12-13 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @RazeRagnarok · id `UgxVDbyoza_7zPCW4B54AaABAg`  
   „5/5😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊“
 - 2026-12-12 · Flag Quiz: Which Color Is Wrong? #4 Spot the Real  · @susanachan446 · id `Ugwxw-eD5jzNOJnuA_t4AaABAg`  
   „4/4“
@@ -184,7 +184,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 - 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @elsiebenitez4117 **[OFFEN]** · id `Ugzltt6H9JJZnd3fhsJ4AaABAg`  
   „“
-- 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @Stargirl-1.2.3 **[OFFEN]** · id `UgyKN52bFYgAkTwYKmN4AaABAg`  
+- 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @Stargirl-1.2.3 · id `UgyKN52bFYgAkTwYKmN4AaABAg`  
   „She said the n word……..“
 - 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @UKYousuf-b6u · id `UgxjIyfostt2yJX-fgJ4AaABAg`  
   „Bhutan“
