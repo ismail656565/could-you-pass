@@ -1,0 +1,743 @@
+{
+ "hookText": "LOOK AT HER FEET",
+ "music": "sfx/tension-loop.wav",
+ "look": "motion",
+ "sources": [
+  "https://www.nps.gov/stli/learn/historyculture/abolition.htm",
+  "https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm",
+  "https://blogs.loc.gov/loc/?p=21498"
+ ],
+ "beats": [
+  {
+   "text": "Look closely at the Statue of Liberty's feet.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:New York City (New York, USA), Statue of Liberty -- 2012 -- 6673.jpg",
+    "focusY": 35,
+    "label": "LOOK AT HER FEET",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🗽",
+     "label": "Look at her feet"
+    },
+    "src": "wt/wt-liberty-chains-0.jpg"
+   },
+   "start": 0.25,
+   "end": 2.8
+  },
+  {
+   "text": "A broken shackle and chain lie at her right foot.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Broken shackles, axe head and right foot at base. May 1984. - Statue of Liberty, Liberty Island, Manhattan, New York, New York County, NY HAER NY,31-NEYO,89-54.tif",
+    "focusY": 70,
+    "label": "Broken shackle",
+    "fallback": {
+     "type": "emojis",
+     "items": [
+      "⛓️",
+      "💥"
+     ],
+     "label": "Broken shackle"
+    },
+    "src": "wt/wt-liberty-chains-1.jpg"
+   },
+   "start": 2.8,
+   "end": 5.57
+  },
+  {
+   "text": "The chain slides under her robe, and comes out at her left foot, broken.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "⛓️",
+     "👗",
+     "💥"
+    ],
+    "label": "Under her robe"
+   },
+   "start": 5.57,
+   "end": 9.74
+  },
+  {
+   "text": "And her right foot is raised. She is stepping forward.",
+   "visual": {
+    "type": "hero",
+    "emoji": "🦶",
+    "label": "Stepping forward"
+   },
+   "start": 9.74,
+   "end": 13.06
+  },
+  {
+   "text": "The idea came from Édouard de Laboulaye, who led France's Anti-Slavery Society.",
+   "visual": {
+    "type": "flag",
+    "iso": "fr",
+    "label": "Anti-Slavery Society"
+   },
+   "start": 13.06,
+   "end": 18.36
+  },
+  {
+   "text": "The chains stand for the end of slavery.",
+   "visual": {
+    "type": "text",
+    "text": "Freedom",
+    "emoji": "⛓️"
+   },
+   "start": 18.36,
+   "end": 20.73
+  },
+  {
+   "text": "In a very early design, she even held a broken chain in her hand.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "✋",
+     "⛓️"
+    ],
+    "label": "Early design"
+   },
+   "start": 20.73,
+   "end": 24.83
+  },
+  {
+   "text": "Then Bartholdi moved it down to her feet.",
+   "impact": true,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Broken shackles, axe head and right foot at base. May 1984. - Statue of Liberty, Liberty Island, Manhattan, New York, New York County, NY HAER NY,31-NEYO,89-54.tif",
+    "focusY": 75,
+    "label": "Moved to her feet",
+    "fallback": {
+     "type": "text",
+     "text": "Moved to her feet",
+     "emoji": "⛓️"
+    },
+    "src": "wt/wt-liberty-chains-1.jpg"
+   },
+   "start": 24.83,
+   "end": 27.41
+  },
+  {
+   "text": "So next time you see her, look at her feet.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:New York City (New York, USA), Statue of Liberty -- 2012 -- 6673.jpg",
+    "focusY": 35,
+    "label": "LOOK AT HER FEET",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🗽",
+     "label": "Look at her feet"
+    },
+    "src": "wt/wt-liberty-chains-0.jpg"
+   },
+   "start": 27.41,
+   "end": 30.36
+  }
+ ],
+ "audio": "audio/wt-liberty-chains.mp3",
+ "captions": [
+  {
+   "word": "Look",
+   "start": 0.25,
+   "end": 0.501
+  },
+  {
+   "word": "closely",
+   "start": 0.523,
+   "end": 0.9
+  },
+  {
+   "word": "at",
+   "start": 0.933,
+   "end": 1.101
+  },
+  {
+   "word": "the",
+   "start": 1.115,
+   "end": 1.325
+  },
+  {
+   "word": "Statue",
+   "start": 1.343,
+   "end": 1.678
+  },
+  {
+   "word": "of",
+   "start": 1.707,
+   "end": 1.875
+  },
+  {
+   "word": "Liberty's",
+   "start": 1.889,
+   "end": 2.308
+  },
+  {
+   "word": "feet.",
+   "start": 2.345,
+   "end": 2.596
+  },
+  {
+   "word": "A",
+   "start": 2.798,
+   "end": 2.919
+  },
+  {
+   "word": "broken",
+   "start": 2.93,
+   "end": 3.253
+  },
+  {
+   "word": "shackle",
+   "start": 3.281,
+   "end": 3.644
+  },
+  {
+   "word": "and",
+   "start": 3.676,
+   "end": 3.877
+  },
+  {
+   "word": "chain",
+   "start": 3.895,
+   "end": 4.178
+  },
+  {
+   "word": "lie",
+   "start": 4.202,
+   "end": 4.404
+  },
+  {
+   "word": "at",
+   "start": 4.422,
+   "end": 4.583
+  },
+  {
+   "word": "her",
+   "start": 4.597,
+   "end": 4.799
+  },
+  {
+   "word": "right",
+   "start": 4.817,
+   "end": 5.099
+  },
+  {
+   "word": "foot.",
+   "start": 5.124,
+   "end": 5.366
+  },
+  {
+   "word": "The",
+   "start": 5.567,
+   "end": 5.786
+  },
+  {
+   "word": "chain",
+   "start": 5.805,
+   "end": 6.11
+  },
+  {
+   "word": "slides",
+   "start": 6.137,
+   "end": 6.487
+  },
+  {
+   "word": "under",
+   "start": 6.517,
+   "end": 6.823
+  },
+  {
+   "word": "her",
+   "start": 6.85,
+   "end": 7.068
+  },
+  {
+   "word": "robe,",
+   "start": 7.087,
+   "end": 7.35
+  },
+  {
+   "word": "and",
+   "start": 7.372,
+   "end": 7.591
+  },
+  {
+   "word": "comes",
+   "start": 7.61,
+   "end": 7.916
+  },
+  {
+   "word": "out",
+   "start": 7.942,
+   "end": 8.161
+  },
+  {
+   "word": "at",
+   "start": 8.18,
+   "end": 8.355
+  },
+  {
+   "word": "her",
+   "start": 8.37,
+   "end": 8.589
+  },
+  {
+   "word": "left",
+   "start": 8.608,
+   "end": 8.87
+  },
+  {
+   "word": "foot,",
+   "start": 8.893,
+   "end": 9.155
+  },
+  {
+   "word": "broken.",
+   "start": 9.178,
+   "end": 9.527
+  },
+  {
+   "word": "And",
+   "start": 9.738,
+   "end": 9.946
+  },
+  {
+   "word": "her",
+   "start": 9.964,
+   "end": 10.172
+  },
+  {
+   "word": "right",
+   "start": 10.19,
+   "end": 10.482
+  },
+  {
+   "word": "foot",
+   "start": 10.507,
+   "end": 10.757
+  },
+  {
+   "word": "is",
+   "start": 10.779,
+   "end": 10.946
+  },
+  {
+   "word": "raised.",
+   "start": 10.96,
+   "end": 11.293
+  },
+  {
+   "word": "She",
+   "start": 11.502,
+   "end": 11.728
+  },
+  {
+   "word": "is",
+   "start": 11.748,
+   "end": 11.928
+  },
+  {
+   "word": "stepping",
+   "start": 11.944,
+   "end": 12.396
+  },
+  {
+   "word": "forward.",
+   "start": 12.435,
+   "end": 12.842
+  },
+  {
+   "word": "The",
+   "start": 13.057,
+   "end": 13.325
+  },
+  {
+   "word": "idea",
+   "start": 13.348,
+   "end": 13.669
+  },
+  {
+   "word": "came",
+   "start": 13.697,
+   "end": 14.018
+  },
+  {
+   "word": "from",
+   "start": 14.046,
+   "end": 14.368
+  },
+  {
+   "word": "Édouard",
+   "start": 14.396,
+   "end": 14.877
+  },
+  {
+   "word": "de",
+   "start": 14.919,
+   "end": 15.133
+  },
+  {
+   "word": "Laboulaye,",
+   "start": 15.152,
+   "end": 15.741
+  },
+  {
+   "word": "who",
+   "start": 15.792,
+   "end": 16.06
+  },
+  {
+   "word": "led",
+   "start": 16.083,
+   "end": 16.351
+  },
+  {
+   "word": "France's",
+   "start": 16.374,
+   "end": 16.856
+  },
+  {
+   "word": "Anti-Slavery",
+   "start": 16.898,
+   "end": 17.594
+  },
+  {
+   "word": "Society.",
+   "start": 17.654,
+   "end": 18.136
+  },
+  {
+   "word": "The",
+   "start": 18.358,
+   "end": 18.568
+  },
+  {
+   "word": "chains",
+   "start": 18.586,
+   "end": 18.922
+  },
+  {
+   "word": "stand",
+   "start": 18.951,
+   "end": 19.245
+  },
+  {
+   "word": "for",
+   "start": 19.27,
+   "end": 19.48
+  },
+  {
+   "word": "the",
+   "start": 19.498,
+   "end": 19.708
+  },
+  {
+   "word": "end",
+   "start": 19.726,
+   "end": 19.936
+  },
+  {
+   "word": "of",
+   "start": 19.955,
+   "end": 20.122
+  },
+  {
+   "word": "slavery.",
+   "start": 20.137,
+   "end": 20.515
+  },
+  {
+   "word": "In",
+   "start": 20.727,
+   "end": 20.913
+  },
+  {
+   "word": "a",
+   "start": 20.929,
+   "end": 21.068
+  },
+  {
+   "word": "very",
+   "start": 21.08,
+   "end": 21.357
+  },
+  {
+   "word": "early",
+   "start": 21.382,
+   "end": 21.706
+  },
+  {
+   "word": "design,",
+   "start": 21.734,
+   "end": 22.104
+  },
+  {
+   "word": "she",
+   "start": 22.136,
+   "end": 22.368
+  },
+  {
+   "word": "even",
+   "start": 22.388,
+   "end": 22.666
+  },
+  {
+   "word": "held",
+   "start": 22.69,
+   "end": 22.968
+  },
+  {
+   "word": "a",
+   "start": 22.992,
+   "end": 23.131
+  },
+  {
+   "word": "broken",
+   "start": 23.143,
+   "end": 23.513
+  },
+  {
+   "word": "chain",
+   "start": 23.545,
+   "end": 23.869
+  },
+  {
+   "word": "in",
+   "start": 23.898,
+   "end": 24.083
+  },
+  {
+   "word": "her",
+   "start": 24.099,
+   "end": 24.33
+  },
+  {
+   "word": "hand.",
+   "start": 24.35,
+   "end": 24.628
+  },
+  {
+   "word": "Then",
+   "start": 24.832,
+   "end": 25.102
+  },
+  {
+   "word": "Bartholdi",
+   "start": 25.126,
+   "end": 25.621
+  },
+  {
+   "word": "moved",
+   "start": 25.664,
+   "end": 25.979
+  },
+  {
+   "word": "it",
+   "start": 26.006,
+   "end": 26.186
+  },
+  {
+   "word": "down",
+   "start": 26.202,
+   "end": 26.471
+  },
+  {
+   "word": "to",
+   "start": 26.495,
+   "end": 26.675
+  },
+  {
+   "word": "her",
+   "start": 26.691,
+   "end": 26.916
+  },
+  {
+   "word": "feet.",
+   "start": 26.935,
+   "end": 27.205
+  },
+  {
+   "word": "So",
+   "start": 27.409,
+   "end": 27.569
+  },
+  {
+   "word": "next",
+   "start": 27.583,
+   "end": 27.824
+  },
+  {
+   "word": "time",
+   "start": 27.845,
+   "end": 28.086
+  },
+  {
+   "word": "you",
+   "start": 28.107,
+   "end": 28.308
+  },
+  {
+   "word": "see",
+   "start": 28.325,
+   "end": 28.526
+  },
+  {
+   "word": "her,",
+   "start": 28.544,
+   "end": 28.744
+  },
+  {
+   "word": "look",
+   "start": 28.762,
+   "end": 29.003
+  },
+  {
+   "word": "at",
+   "start": 29.024,
+   "end": 29.184
+  },
+  {
+   "word": "her",
+   "start": 29.198,
+   "end": 29.399
+  },
+  {
+   "word": "feet.",
+   "start": 29.417,
+   "end": 29.658
+  }
+ ],
+ "durationInSeconds": 30.36,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.7,
+   "visual": {
+    "type": "photo",
+    "commons": "File:New York City (New York, USA), Statue of Liberty -- 2012 -- 6673.jpg",
+    "focusY": 35,
+    "label": "LOOK AT HER FEET",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🗽",
+     "label": "Look at her feet"
+    },
+    "src": "wt/wt-liberty-chains-0.jpg"
+   }
+  },
+  {
+   "start": 2.7,
+   "end": 5.47,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Broken shackles, axe head and right foot at base. May 1984. - Statue of Liberty, Liberty Island, Manhattan, New York, New York County, NY HAER NY,31-NEYO,89-54.tif",
+    "focusY": 70,
+    "label": "Broken shackle",
+    "fallback": {
+     "type": "emojis",
+     "items": [
+      "⛓️",
+      "💥"
+     ],
+     "label": "Broken shackle"
+    },
+    "src": "wt/wt-liberty-chains-1.jpg"
+   }
+  },
+  {
+   "start": 5.47,
+   "end": 9.64,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "⛓️",
+     "👗",
+     "💥"
+    ],
+    "label": "Under her robe"
+   }
+  },
+  {
+   "start": 9.64,
+   "end": 12.96,
+   "visual": {
+    "type": "hero",
+    "emoji": "🦶",
+    "label": "Stepping forward"
+   }
+  },
+  {
+   "start": 12.96,
+   "end": 18.26,
+   "visual": {
+    "type": "flag",
+    "iso": "fr",
+    "label": "Anti-Slavery Society"
+   }
+  },
+  {
+   "start": 18.26,
+   "end": 20.63,
+   "visual": {
+    "type": "text",
+    "text": "Freedom",
+    "emoji": "⛓️"
+   }
+  },
+  {
+   "start": 20.63,
+   "end": 24.73,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "✋",
+     "⛓️"
+    ],
+    "label": "Early design"
+   }
+  },
+  {
+   "start": 24.73,
+   "end": 27.31,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Broken shackles, axe head and right foot at base. May 1984. - Statue of Liberty, Liberty Island, Manhattan, New York, New York County, NY HAER NY,31-NEYO,89-54.tif",
+    "focusY": 75,
+    "label": "Moved to her feet",
+    "fallback": {
+     "type": "text",
+     "text": "Moved to her feet",
+     "emoji": "⛓️"
+    },
+    "src": "wt/wt-liberty-chains-1.jpg"
+   }
+  },
+  {
+   "start": 27.31,
+   "end": 30.36,
+   "visual": {
+    "type": "photo",
+    "commons": "File:New York City (New York, USA), Statue of Liberty -- 2012 -- 6673.jpg",
+    "focusY": 35,
+    "label": "LOOK AT HER FEET",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🗽",
+     "label": "Look at her feet"
+    },
+    "src": "wt/wt-liberty-chains-0.jpg"
+   }
+  }
+ ],
+ "title": "The Statue of Liberty Is Hiding Broken Chains 🗽 #shorts",
+ "script": "Look closely at the Statue of Liberty's feet. A broken shackle and chain lie at her right foot. The chain slides under her robe, and comes out at her left foot, broken. And her right foot is raised. She is stepping forward. The idea came from Édouard de Laboulaye, who led France's Anti-Slavery Society. The chains stand for the end of slavery. In a very early design, she even held a broken chain in her hand. Then Bartholdi moved it down to her feet. So next time you see her, look at her feet.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.08
+}
