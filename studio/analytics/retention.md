@@ -1,13 +1,10 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-14 06:21 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-14 17:43 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
-| Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
-|---|---:|---:|---:|---:|---:|---|
-| Missing Symbol Flag Quiz #11: Spot the Real Philip | 4262 | 156 | 122 | 93 | 71 | 24.7 s (−1.8) ; 7.0 s (−1.6)  |
-| Upside Down Flag Quiz #6: Spot the Real India – Ca | 13875 | 166 | 126 | 93 | 48 | 25.2 s (−22.5) ; 6.8 s (−2.2)  |
+(noch keine Kurven – Shorts brauchen ≥ 30 Views und 1–2 Tage)
 
 ## WILDLY TRUE
 
@@ -24,18 +21,17 @@ Stand: 2026-12-14 06:21 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Stare for 20 Seconds and the Colours Swap. Stare T | 1075 | 150 | 123 | 79 | 50 | 4.7 s (−4.3) Satz 0: „…colours. Don't blink.…“; 8.2 s (−2.1) Satz 1: „…Keep your eyes right on the dot.…“ |
-| What Did You See First? A Vase or Two Faces? #1 👀  | 478 | 127 | 114 | 76 | 29 | 4.7 s (−4.0) Satz 0: „…or two faces?…“; 10.8 s (−3.0) Satz 0: „…or two faces?…“ |
-| Can You Make the Fan Spin Backwards? Spin Test #5  | 317 | 184 | 159 | 114 | 71 | 15.5 s (−10.8) Satz 1: „…blink. Just decide.…“; 5.4 s (−4.5) Satz 1: „…Don't blink. Just decide.…“ |
+| Stare for 20 Seconds and the Colours Swap. Stare T | 1076 | 150 | 123 | 79 | 50 | 4.7 s (−4.3) Satz 0: „…colours. Don't blink.…“; 8.2 s (−2.1) Satz 1: „…Keep your eyes right on the dot.…“ |
+| What Did You See First? A Vase or Two Faces? #1 👀  | 479 | 127 | 114 | 76 | 29 | 4.7 s (−4.0) Satz 0: „…or two faces?…“; 10.8 s (−3.0) Satz 0: „…or two faces?…“ |
+| Can You Make the Fan Spin Backwards? Spin Test #5  | 318 | 184 | 159 | 114 | 71 | 15.5 s (−10.8) Satz 1: „…blink. Just decide.…“; 5.4 s (−4.5) Satz 1: „…Don't blink. Just decide.…“ |
 | Stare at the Spiral for 20 Seconds. Then Look at Y | 274 | 122 | 115 | 74 | 18 | 5.1 s (−8.1) Satz 0: „…Don't look away.…“; 27.0 s (−6.8) Satz 5: „…Your brain is still…“ |
 | This Sound Rises Forever. Percept Lab #007 🎧 #shor | 63 | 129 | 114 | 71 | 29 | 4.7 s (−14.3) ; 11.5 s (−7.2)  |
-| Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 343 | 126 | 116 | 58 | 13 | 18.2 s (−12.3) ; 9.5 s (−5.5)  |
 
 ## RageLoop Clips
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| IShowSpeed Took Over Singapore 😳 | 821 | 136 | 150 | 128 | 85 | 5.4 s (−2.6) ; 8.4 s (−1.5)  |
+| IShowSpeed Took Over Singapore 😳 | 823 | 136 | 150 | 128 | 85 | 5.4 s (−2.6) ; 8.4 s (−1.5)  |
 
 ## PlotMelt
 
@@ -74,7 +70,7 @@ Stand: 2026-12-14 06:21 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Your Stomach Starts the Size of a Fist. Then It St | 965 | 120 | 111 | 40 | 23 | 7.9 s (−5.0) Satz 2: „…lining is crumpled into deep folds called…“; 4.3 s (−2.8) Satz 1: „…it can stretch to hold up to…“ |
+| Your Stomach Starts the Size of a Fist. Then It St | 966 | 120 | 111 | 40 | 23 | 7.9 s (−5.0) Satz 2: „…lining is crumpled into deep folds called…“; 4.3 s (−2.8) Satz 1: „…it can stretch to hold up to…“ |
 | How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 201 | 119 | 109 | 62 | 23 | 4.4 s (−6.4) Satz 1: „…the spot turns red.…“; 7.9 s (−6.4) Satz 2: „…blue and purple.…“ |
 | You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 984 | 142 | 113 | 65 | 48 | 6.1 s (−4.5) Satz 2: „…It slides down your…“; 12.1 s (−1.4) Satz 3: „…food, but the gum stays whole.…“ |
 | A Kidney Stone Starts as One Tiny Crystal. Then It | 434 | 124 | 110 | 44 | 29 | 5.7 s (−7.5) Satz 1: „…water. More crystals stick to it. Layer…“; 13.7 s (−2.7) Satz 3: „…ureter, the thin tube to your bladder.…“ |
@@ -86,9 +82,9 @@ Stand: 2026-12-14 06:21 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | What If Earth Stopped Spinning for 1 Second? 🌍 #hi | 65 | 144 | 117 | 67 | 44 | 5.2 s (−11.1) ; 42.1 s (−5.6)  |
-| This Lock Sank in 1583. Scientists Just Cracked It | 47 | 100 | 95 | 26 | 5 | 5.1 s (−15.8) Satz 1: „…Francis sank off Wales in fifteen eighty-three.…“; 28.6 s (−5.3) Satz 3: „…was inside, nobody knows.…“ |
+| This Lock Sank in 1583. Scientists Just Cracked It | 51 | 100 | 95 | 26 | 5 | 5.1 s (−15.8) Satz 1: „…Francis sank off Wales in fifteen eighty-three.…“; 28.6 s (−5.3) Satz 3: „…was inside, nobody knows.…“ |
 | No One Had Found a Magic Bowl in Israel. Then Two  | 65 | 129 | 121 | 61 | 32 | 6.9 s (−7.2) Satz 1: „…in Israel, researchers say. Then a dig…“; 29.0 s (−7.1) Satz 4: „…magic tradition ran unbroken for centuries.…“ |
-| Alexander's Lost Tomb? A Greek Team Says They Foun | 103 | 107 | 100 | 41 | 7 | 4.7 s (−17.2) Satz 1: „…For centuries, nobody knew where Alexander the…“; 34.0 s (−6.9) Satz 4: „…whether Alexander ever lay inside.…“ |
+| Alexander's Lost Tomb? A Greek Team Says They Foun | 104 | 107 | 100 | 41 | 7 | 4.7 s (−17.2) Satz 1: „…For centuries, nobody knew where Alexander the…“; 34.0 s (−6.9) Satz 4: „…whether Alexander ever lay inside.…“ |
 | Bitcoin Lost 10% in a Day. Nobody Has Actually Bro | 35 | 145 | 127 | 45 | 45 | 7.3 s (−18.2) Satz 1: „…single day. Over a billion dollars in…“; 14.2 s (−9.1) Satz 2: „…NSA told security systems to immediately speed…“ |
 | Looters Stripped This Maya City. They Missed Two R | 201 | 123 | 113 | 52 | 27 | 4.9 s (−9.9) Satz 1: „…looters stripped the Maya city of La…“; 8.5 s (−4.2) Satz 1: „…in Guatemala. But under its palace, two…“ |
 | Your Google Searches Could Train Its AI. Now You C | 69 | 133 | 128 | 50 | 39 | 6.6 s (−11.1) Satz 1: „…stop it was to switch off your…“; 11.6 s (−11.1) Satz 2: „…Then came pushback from two…“ |
