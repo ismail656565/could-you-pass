@@ -1366,3 +1366,10 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Lebensdauer: Shorts wachsen nach ≈ 48 h kaum noch (UD #6 India +226/24 h, 14.069 gesamt). Der Countryball-Long „Cruise Ship“ steht bei 1.734 (+13/24 h): Verdict ✓ (≥ 1.000 n. 3 T), aber er ist flach.
 - Abos/1k je Format: MS 2,63 · Flashlight 2,41 · RoF 1,87 · WC 1,79 · UD 1,67 · FD 1,35. FD ist das schwächste Abo-Format und kommt nur noch mit LEGEND-Paar in den 12:00-Slot.
 - Konkurrenz neu: Chauncey Asks „Name the script“ / „Language reading challenge“ 2,4–3,3 Mio (Duo-Format). E53 Flag Zoom #1 (Quibby-Muster „Ausschnitt“, 292×) ist für 26.12. 16:00 angesetzt. Flashlight #2: 2 Zuschauer haben die Lösung Bhutan richtig.
+
+## 2026-12-15 – Produktion (Tages-Agent)
+- 24.–26.12. angelegt (9 Shorts, alle 4 Runden, think 2,0/2,0/1,9/2,2). Neue Fakes per Kontaktbogen geprüft: sa-detail (Schwert fehlt), ly-mirror, it-mirror, fr-color (Rot→Grün, NICHT Blau→Grün = Italien!), gr-detail (Kreuz fehlt) – keiner ergibt eine echte Flagge.
+- Plan-Abweichung: Frankreich-Fake Blau→Grün hätte exakt Italien ergeben → stattdessen Rot→Grün (Blau-Weiß-Grün).
+- 7-T-Regel: Island lief am 21.12. (WC #9) → FD #27 LEGEND Norway/Iceland ist eine bewusste Ausnahme (4 T, Plan-Vorgabe, einziges echtes Look-alike-Paar).
+- Growth-QA erlaubt für flagzoom jetzt 4 oder 5 Runden (vorher nur 5 → E53 mit 4 Runden wäre beim Render gescheitert).
+- Flag Zoom #1: Argentinien-Sonne ohne Uruguay-Option, Chile-Stern ohne Liberia/Puerto-Rico-Option (sonst wäre der Ausschnitt mehrdeutig).

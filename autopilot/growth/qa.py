@@ -26,9 +26,9 @@ def check_story(st):
     e = []
     rounds = st.get('rounds') or []
     typ = st.get('type')
-    want = {'flagzoom': 5, 'flagblitzshort': 10}.get(typ)
-    if want and len(rounds) != want:
-        e.append(f'{len(rounds)} Runden statt {want}')
+    want = {'flagzoom': (4, 5), 'flagblitzshort': (10,)}.get(typ)  # Zoom: 4 Runden (≤ 30-s-Regel E51) oder 5
+    if want and len(rounds) not in want:
+        e.append(f'{len(rounds)} Runden statt {"/".join(map(str, want))}')
     flags = [r.get('flag') for r in rounds]
     if len(set(flags)) != len(flags):
         e.append('doppelte Flagge im Video')

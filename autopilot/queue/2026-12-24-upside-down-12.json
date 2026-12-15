@@ -1,0 +1,114 @@
+{
+ "id": "upside-down-12",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #12: Spot the Real Canada – Can You Get 4/4? 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Canada, China, Cyprus and Brunei.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "flags of the world",
+   "canada flag",
+   "china flag",
+   "cyprus flag",
+   "brunei flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nDid Brunei flip you? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "upside-down-12",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #12",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "CANADA",
+    "a": {
+     "flag": "fake/ca-flip",
+     "name": "Canada"
+    },
+    "b": {
+     "flag": "ca",
+     "name": "Canada"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "One flag is upside down. Which is the real Canada?",
+     "a": "Right! The stem points down."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "CHINA",
+    "a": {
+     "flag": "cn",
+     "name": "China"
+    },
+    "b": {
+     "flag": "fake/cn-flip",
+     "name": "China"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real China?",
+     "a": "Left! The big star sits top left."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "CYPRUS",
+    "a": {
+     "flag": "fake/cy-flip",
+     "name": "Cyprus"
+    },
+    "b": {
+     "flag": "cy",
+     "name": "Cyprus"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Cyprus?",
+     "a": "Right! The island sits above the branches."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "BRUNEI",
+    "a": {
+     "flag": "bn",
+     "name": "Brunei"
+    },
+    "b": {
+     "flag": "fake/bn-flip",
+     "name": "Brunei"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Brunei?",
+     "a": "Left! The stripes start high at the pole. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

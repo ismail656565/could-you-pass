@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-19",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #19: Spot the Real Greece – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Greece, Malaysia, Sri Lanka and Zimbabwe.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "greece flag",
+   "malaysia flag",
+   "sri lanka flag",
+   "zimbabwe flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-19",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #19",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR MORE",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "GREECE",
+    "a": {
+     "flag": "gr",
+     "name": "Greece"
+    },
+    "b": {
+     "flag": "fake/gr-detail",
+     "name": "Greece"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Something is missing. Which is the real Greece?",
+     "a": "Left! A white cross in the corner."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "MALAYSIA",
+    "a": {
+     "flag": "fake/my-detail",
+     "name": "Malaysia"
+    },
+    "b": {
+     "flag": "my",
+     "name": "Malaysia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Malaysia?",
+     "a": "Right! A crescent and a star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "SRI LANKA",
+    "a": {
+     "flag": "fake/lk-detail",
+     "name": "Sri Lanka"
+    },
+    "b": {
+     "flag": "lk",
+     "name": "Sri Lanka"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Sri Lanka?",
+     "a": "Right! A lion holding a sword."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "ZIMBABWE",
+    "a": {
+     "flag": "zw",
+     "name": "Zimbabwe"
+    },
+    "b": {
+     "flag": "fake/zw-detail",
+     "name": "Zimbabwe"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Zimbabwe?",
+     "a": "Left! The bird on the red star. Go again!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}
