@@ -1,0 +1,25 @@
+{
+ "at": "2026-12-15T14:01:35+00:00",
+ "mode": "dryrun",
+ "stopped": false,
+ "ingested": 0,
+ "created": [],
+ "planned": [],
+ "queued": 0,
+ "errors": [],
+ "rate": {
+  "15m": {
+   "remaining": 141,
+   "resetSec": 704
+  },
+  "24h": {
+   "remaining": 550,
+   "resetSec": 83180
+  },
+  "30d": {
+   "remaining": 950,
+   "resetSec": 2588780
+  }
+ },
+ "requests": 3
+}
