@@ -78,10 +78,22 @@ def cmd_check(args):
         step('schema Post', {'id', 'text', 'dueAt', 'channelId'} <= pf, missing=sorted({'id', 'text', 'dueAt', 'channelId'} - pf))
         svc = c.type_fields('Service') or {}
         step('schema Service enum', True, tiktokValue=[e['name'] for e in svc.get('enumValues') or [] if 'tiktok' in e['name'].lower()])
+        dp = c.graphql('query D { __schema { mutationType { fields { name type { name kind ofType { name } } } } } }')
+        dtype = next((_unwrap(f['type']) for f in ((dp.get('__schema') or {}).get('mutationType') or {}).get('fields') or []
+                      if f['name'] == 'deletePost'), None)
+        poss = c.graphql('query P { __type(name: %s) { possibleTypes { name } } }' % bc.gql_literal(dtype or '')).get('__type') or {}
+        names = [x['name'] for x in poss.get('possibleTypes') or []]
+        step('schema deletePost result', 'DeletePostSuccess' in names or not names, returnType=dtype, members=names)
         if tiktok:
             o, ch = tiktok[0]
             sched = c.posts(o, statuses=('scheduled',), channel_ids=[ch['id']])
             step('tiktok queue (scheduled posts)', True, count=len(sched))
+            for stt in ('draft', 'sent', 'error'):  # used by reconciliation / sent tracking
+                try:
+                    n = len(c.posts(o, statuses=(stt,), channel_ids=[ch['id']], max_pages=1))
+                    step(f'posts filter status={stt}', True, count=n)
+                except bc.BufferError as ex:
+                    step(f'posts filter status={stt}', False, code=ex.code, message=str(ex)[:200])
         rep['ok'] = all(x['ok'] for x in rep['steps'])
     except bc.BufferError as ex:
         step('api', False, code=ex.code, message=str(ex)[:300])

@@ -1,77 +1,14 @@
 {
- "at": "2026-12-15T13:07:59+00:00",
+ "at": "2026-12-15T13:09:01+00:00",
  "mode": "dryrun",
  "emergencyStop": false,
- "keyConfigured": true,
- "ok": true,
+ "keyConfigured": false,
+ "ok": false,
  "steps": [
   {
-   "step": "organizations",
-   "ok": true,
-   "count": 1
-  },
-  {
-   "step": "channels",
-   "ok": true,
-   "organization": "6b1fd2046243a1c0467f7207",
-   "channels": [
-    {
-     "service": "tiktok",
-     "name": "couldyoupass.quiz",
-     "id": "6b1fd2c4ce80d47a49ae52a3",
-     "queuePaused": false
-    }
-   ]
-  },
-  {
-   "step": "tiktok channel",
-   "ok": true,
-   "found": 1,
-   "hint": null
-  },
-  {
-   "step": "schema createPost",
-   "ok": true,
-   "inputType": "CreatePostInput",
-   "missing": []
-  },
-  {
-   "step": "schema deletePost",
-   "ok": true,
-   "inputType": "DeletePostInput",
-   "missing": []
-  },
-  {
-   "step": "schema Post",
-   "ok": true,
-   "missing": []
-  },
-  {
-   "step": "schema Service enum",
-   "ok": true,
-   "tiktokValue": [
-    "tiktok"
-   ]
-  },
-  {
-   "step": "tiktok queue (scheduled posts)",
-   "ok": true,
-   "count": 0
+   "step": "api key",
+   "ok": false,
+   "hint": "set BUFFER_API_KEY (GitHub secret or autopilot/.env)"
   }
- ],
- "rate": {
-  "15m": {
-   "remaining": 147,
-   "resetSec": 900
-  },
-  "24h": {
-   "remaining": 597,
-   "resetSec": 86400
-  },
-  "30d": {
-   "remaining": 997,
-   "resetSec": 2592000
-  }
- },
- "requests": 8
+ ]
 }
