@@ -1,14 +1,101 @@
 {
- "at": "2026-12-15T13:09:01+00:00",
+ "at": "2026-12-15T13:09:26+00:00",
  "mode": "dryrun",
  "emergencyStop": false,
- "keyConfigured": false,
- "ok": false,
+ "keyConfigured": true,
+ "ok": true,
  "steps": [
   {
-   "step": "api key",
-   "ok": false,
-   "hint": "set BUFFER_API_KEY (GitHub secret or autopilot/.env)"
+   "step": "organizations",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "step": "channels",
+   "ok": true,
+   "organization": "6b1fd2046243a1c0467f7207",
+   "channels": [
+    {
+     "service": "tiktok",
+     "name": "couldyoupass.quiz",
+     "id": "6b1fd2c4ce80d47a49ae52a3",
+     "queuePaused": false
+    }
+   ]
+  },
+  {
+   "step": "tiktok channel",
+   "ok": true,
+   "found": 1,
+   "hint": null
+  },
+  {
+   "step": "schema createPost",
+   "ok": true,
+   "inputType": "CreatePostInput",
+   "missing": []
+  },
+  {
+   "step": "schema deletePost",
+   "ok": true,
+   "inputType": "DeletePostInput",
+   "missing": []
+  },
+  {
+   "step": "schema Post",
+   "ok": true,
+   "missing": []
+  },
+  {
+   "step": "schema Service enum",
+   "ok": true,
+   "tiktokValue": [
+    "tiktok"
+   ]
+  },
+  {
+   "step": "schema deletePost result",
+   "ok": true,
+   "returnType": "DeletePostPayload",
+   "members": [
+    "DeletePostSuccess",
+    "VoidMutationError"
+   ]
+  },
+  {
+   "step": "tiktok queue (scheduled posts)",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "step": "posts filter status=draft",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "step": "posts filter status=sent",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "step": "posts filter status=error",
+   "ok": true,
+   "count": 0
   }
- ]
+ ],
+ "rate": {
+  "15m": {
+   "remaining": 141,
+   "resetSec": 812
+  },
+  "24h": {
+   "remaining": 591,
+   "resetSec": 86312
+  },
+  "30d": {
+   "remaining": 991,
+   "resetSec": 2591912
+  }
+ },
+ "requests": 13
 }
