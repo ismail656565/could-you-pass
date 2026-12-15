@@ -31,15 +31,24 @@ or exception messages, and a unit test checks this.
 In Buffer, connect the TikTok account as a channel. The code finds the organization and the TikTok channel
 by itself. If there are several TikTok channels, set the repository variable `BUFFER_TIKTOK_CHANNEL_ID`.
 
-## 3. Modes (repository variable `TIKTOK_MODE`)
+## 3. Modes
+The mode comes from the repository variable `TIKTOK_MODE` if it is set. Otherwise it comes from the
+committed file `autopilot/tiktok/mode.txt`, which currently says **`dryrun`**.
+
 | value | what happens |
 |---|---|
-| unset / `off` | Default. Nothing happens; the pipeline behaves exactly as before. |
-| `dryrun` | Shorts are collected and checked. Read-only API calls plan the slots. **Nothing is created on Buffer.** |
+| `off` | Nothing happens; the pipeline behaves exactly as before. |
+| `dryrun` | New Shorts are collected and checked, and read-only API calls plan their slots (`reports/last-run.json`). **Nothing is created on Buffer.** A dry-run Short is final (`dryrun`) and is never posted later. |
 | `draft` | Shorts are uploaded and saved as Buffer **drafts**. Drafts are never published. |
-| `live` | Shorts are uploaded and scheduled into the free slots. They publish automatically. |
+| `live` | Shorts are uploaded and scheduled into the free slots, then published automatically. |
 
-Recommended order: `dryrun` (a few days) → `draft` → `live`, but only after the owner approves.
+**Only newly produced Shorts.** The module never scans old videos. It only takes Shorts that the
+production run hands over right after their QA, and only if that was **no more than 2 days ago**
+(`TIKTOK_MAX_AGE_DAYS`). Anything older is marked `skipped – no backfill`.
+
+**Frequency = production.** Production uploads 3 Shorts a day, and TikTok has 3 slots a day (12:00,
+17:00, 21:00). Each new Short takes the next free slot. Nothing is ever repeated or filled in, so on a
+day with fewer Shorts TikTok simply gets fewer posts.
 
 ## 4. Emergency stop and cancelling scheduled posts
 **Stop new scheduling.** Any one of these stops every write immediately:

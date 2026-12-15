@@ -1027,7 +1027,11 @@ def produce_one(p):
             raise RuntimeError('Rendern fehlgeschlagen: ' + (r.stdout[-1500:] + r.stderr[-1500:]).replace('\n', ' | '))
         log('Gerendert')
         qa_check(mp4, item)
-        if (os.environ.get('TIKTOK_MODE') or 'off').strip().lower() != 'off':
+        try:  # Modus: Repo-Variable TIKTOK_MODE, sonst autopilot/tiktok/mode.txt, sonst aus
+            tiktok_mode = (os.environ.get('TIKTOK_MODE') or (AP / 'tiktok' / 'mode.txt').read_text(encoding='utf-8')).strip().lower()
+        except OSError:
+            tiktok_mode = 'off'
+        if tiktok_mode != 'off':
             # TikTok via Buffer (autopilot/tiktok): QA-geprüften Short nur vormerken – eigener Schritt, eigener Status,
             # kann den YouTube-Upload nie blockieren
             try:

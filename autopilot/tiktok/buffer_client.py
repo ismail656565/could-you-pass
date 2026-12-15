@@ -353,7 +353,7 @@ class BufferClient:
 
     def create_post(self, post_input):
         q = ('mutation CreatePost { createPost(input: %s) { '
-             '... on PostActionSuccess { post { id dueAt } } '
+             '... on PostActionSuccess { post { id dueAt schedulingType } } '
              '... on MutationError { message } } }' % gql_literal(post_input))
         res = self.graphql(q, write=True).get('createPost')
         if not res:

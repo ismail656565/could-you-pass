@@ -17,6 +17,7 @@ ROOT = AP.parent
 STATE_DIR = HERE / 'state'            # committed: SQLite history (no secrets inside)
 PENDING_DIR = HERE / 'pending'        # gitignored: MP4s waiting for a free slot
 REPORTS_DIR = HERE / 'reports'        # committed: redacted run reports
+MODE_FILE = HERE / 'mode.txt'         # committed default mode (repo variable TIKTOK_MODE overrides it)
 STOP_FILE = HERE / 'STOP'             # emergency stop: if this file exists, nothing is sent to Buffer
 LOG_FILE = AP / 'log.txt'             # shared pipeline log
 DOTENV = AP / '.env'
@@ -68,6 +69,7 @@ class Settings:
     channel_id: str = ''                # optional pin; otherwise the single TikTok channel
     thumbnail_offset_ms: int = 0        # 0 = let TikTok/Buffer choose
     rate_floor: int = 10                # stop before the 15-min quota falls below this
+    max_age_days: float = 2.0           # only fresh Shorts: never backfill older videos
     extra: dict = field(default_factory=dict)
 
     @property
@@ -79,8 +81,15 @@ class Settings:
         return self.mode in ('draft', 'live') and not self.stopped
 
 
+def mode_from_file():
+    try:
+        return MODE_FILE.read_text(encoding='utf-8').strip().lower() or None
+    except OSError:
+        return None
+
+
 def load():
-    mode = (os.environ.get('TIKTOK_MODE') or 'dryrun').strip().lower()
+    mode = (os.environ.get('TIKTOK_MODE') or mode_from_file() or 'dryrun').strip().lower()
     if mode not in ('off', 'dryrun', 'draft', 'live'):
         mode = 'dryrun'
     slots = tuple(s.strip() for s in (os.environ.get('TIKTOK_SLOTS') or ','.join(DEFAULT_SLOTS)).split(',') if s.strip())
@@ -91,4 +100,5 @@ def load():
         organization_id=os.environ.get('BUFFER_ORGANIZATION_ID', ''),
         channel_id=os.environ.get('BUFFER_TIKTOK_CHANNEL_ID', ''),
         thumbnail_offset_ms=int(os.environ.get('TIKTOK_THUMBNAIL_OFFSET_MS') or 0),
+        max_age_days=float(os.environ.get('TIKTOK_MAX_AGE_DAYS') or 2),
     )

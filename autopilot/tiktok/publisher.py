@@ -144,6 +144,10 @@ def ingest(store, settings, pending_dir=None):
         item_id = meta.get('name') or mp4.stem
         if not why and store.item_published(item_id):
             why = ['duplicate: this queue item is already on Buffer']
+        stashed = slots.parse_iso(meta.get('stashedAt'))
+        age_days = (dt.datetime.now(dt.timezone.utc) - stashed).total_seconds() / 86400 if stashed else None
+        if not why and (age_days is None or age_days > settings.max_age_days):
+            why = [f'not newly produced (older than {settings.max_age_days:g} days) – no backfill']
         vid = store.add(sha256=sha, item_id=item_id, status='skipped' if why else 'pending',
                         item_date=meta.get('date'), publish_at=(item.get('publishAt') or ''), mp4_name=mp4.name,
                         title=(item.get('youtube') or {}).get('title'), width=info['width'], height=info['height'],
@@ -295,8 +299,11 @@ def publish_one(client, store, row, org, channel, settings, *, due=None, mode='l
             store.update(row['id'], tiktok_status='failed')
             return 'failed'
         return 'uploaded'
-    store.update(row['id'], tiktok_status=target, post_id=post.get('id'),
+    store.update(row['id'], tiktok_status=target, post_id=post.get('id'), scheduling_type=post.get('schedulingType'),
                  due_at=post.get('dueAt') or (slots.to_buffer(due) if due else None), last_error=None)
+    if post.get('schedulingType') and post['schedulingType'] != 'automatic':
+        store.event(row['id'], 'error', f"post uses {post['schedulingType']} publishing – manual step needed")
+        log(f"{row['item_id']}: WARNUNG – Buffer plant mit {post['schedulingType']} statt automatic")
     store.event(row['id'], 'info', f"{target}: post {post.get('id')} {post.get('dueAt') or ''}")
     log(f"{row['item_id']}: Buffer-{'Entwurf' if mode == 'draft' else 'Post'} angelegt"
         + (f" für {slots.parse_iso(post.get('dueAt') or slots.to_buffer(due)).astimezone(_berlin()):%d.%m. %H:%M}" if mode != 'draft' else ''))
@@ -382,9 +389,15 @@ def run(settings=None, *, client=None, store=None, now=None, pending_dir=None):
         refresh_sent(client, store, org, channel, now)
         scheduled = client.posts(org, statuses=('scheduled',), channel_ids=[channel])
         taken = [slots.parse_iso(p.get('dueAt')) for p in scheduled]
-        taken += [slots.parse_iso(r['due_at']) for r in store.with_status('scheduled', 'uncertain') if r['due_at']]
+        taken += [slots.parse_iso(r['due_at']) for r in store.with_status('scheduled', 'uncertain', 'dryrun') if r['due_at']]
+        sim = sum(1 for r in store.with_status('dryrun') if r['due_at'] and slots.parse_iso(r['due_at']) > now)
         queued = max(len(scheduled), sum(1 for r in store.with_status('scheduled')
-                                         if r['due_at'] and slots.parse_iso(r['due_at']) > now))
+                                         if r['due_at'] and slots.parse_iso(r['due_at']) > now)) + sim
+        if settings.writes_allowed:
+            ch = client.channel(channel) or {}
+            report['channel'] = {k: ch.get(k) for k in ('isDisconnected', 'isLocked', 'isQueuePaused')}
+            if ch.get('isDisconnected') or ch.get('isLocked'):
+                raise bc.BufferError('TikTok channel disconnected or locked in Buffer – reconnect it there', code='CHANNEL')
         report['queued'] = queued
         free = max(0, settings.max_queued - queued)
         if settings.writes_allowed:
@@ -416,6 +429,12 @@ def run(settings=None, *, client=None, store=None, now=None, pending_dir=None):
             if settings.mode == 'dryrun' or not settings.writes_allowed:
                 report['planned'].append(entry)
                 log(f"Probelauf: {row['item_id']} → {due.astimezone(_berlin()):%d.%m. %H:%M}")
+                if settings.mode == 'dryrun' and not settings.stopped:
+                    # terminal: a dry-run Short is never posted later (no backfill when switching to live)
+                    store.update(row['id'], tiktok_status='dryrun', due_at=slots.to_buffer(due))
+                    store.event(row['id'], 'info', f'dry run: would schedule {slots.to_buffer(due)}')
+                    if pending_dir.resolve() == config.PENDING_DIR.resolve():
+                        _drop_pending(pending_dir / row['mp4_name'])
                 continue
             try:
                 st = publish_one(client, store, row, org, channel, settings, due=due,

@@ -124,7 +124,7 @@ class FakeBuffer:
         if mode == 'uncertain-lost':
             raise bc.UncertainError('timeout', code='NETWORK')
         self.posts_db.append(post)
-        return {'id': post['id'], 'dueAt': post['dueAt']}
+        return {'id': post['id'], 'dueAt': post['dueAt'], 'schedulingType': str(inp['schedulingType'])}
 
 
 def item(name, title='Flag Quiz #99: Which One Is Peru? Can You Get 4/4? 🌍 #shorts', fmt='short', blocked=None):
@@ -647,11 +647,65 @@ class TestReadiness(Base):
 class TestPipelineHook(unittest.TestCase):
     def test_autopilot_hook_is_guarded(self):
         src = (config.AP / 'autopilot.py').read_text(encoding='utf-8')
-        i = src.index('qa_check(mp4, item)\n        if (os.environ.get(\'TIKTOK_MODE\')')
-        block = src[i:i + 700]
-        self.assertIn("!= 'off'", block)
-        self.assertIn('except Exception', block)
+        i = src.index('qa_check(mp4, item)\n        try:  # Modus')
+        block = src[i:i + 900]
+        self.assertIn("tiktok_mode = 'off'", block)       # unreadable mode → off
+        self.assertIn("if tiktok_mode != 'off':", block)
+        self.assertIn('except Exception', block)           # stash errors never reach the YouTube upload
         self.assertLess(i, src.index('vid = upload(item, mp4)'))
+
+    def test_committed_mode_is_dryrun(self):
+        self.assertEqual(config.MODE_FILE.read_text(encoding='utf-8').strip(), 'dryrun')
+
+
+class TestRollout(Base):
+    def test_dryrun_rows_are_terminal_no_backfill_on_live(self):
+        fb = FakeBuffer()
+        self.add_pending('2026-12-20-a')
+        rep = publisher.run(self.settings('dryrun'), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        self.assertEqual(len(rep['planned']), 1)
+        self.assertEqual(self.store.all()[0]['tiktok_status'], 'dryrun')
+        self.assertEqual(list(self.pending.glob('*')), [])
+        publisher.run(self.settings('live'), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        self.assertEqual((fb.created, fb.uploads), ([], 0))
+
+    def test_dryrun_simulates_queue_and_frequency(self):
+        fb = FakeBuffer()
+        for d in range(4):  # four production days × 3 Shorts
+            for k in 'abc':
+                self.add_pending(f'2026-12-2{d}-{k}')
+            publisher.run(self.settings('dryrun'), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        dues = sorted(r['due_at'] for r in self.store.with_status('dryrun'))
+        self.assertEqual(len(dues), 10)               # capped at the 10-post queue
+        self.assertEqual(len(set(d[:10] for d in dues)), 4)  # 3 per day = production rate
+        self.assertEqual(len(self.store.with_status('pending')), 2)
+
+    def test_old_stash_is_not_backfilled(self):
+        fb = FakeBuffer()
+        self.add_pending('2026-12-10-old')
+        meta = self.pending / '2026-12-10-old.json'
+        m = json.loads(meta.read_text())
+        m['stashedAt'] = (dt.datetime.now(UTC) - dt.timedelta(days=5)).isoformat()
+        meta.write_text(json.dumps(m))
+        publisher.run(self.settings('live'), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        self.assertEqual(fb.created, [])
+        self.assertIn('no backfill', self.store.all()[0]['last_error'])
+
+    def test_disconnected_channel_blocks_writes(self):
+        fb = FakeBuffer()
+        fb.channel = lambda cid: {'id': cid, 'isDisconnected': True}
+        self.add_pending('2026-12-20-a')
+        rep = publisher.run(self.settings('live'), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        self.assertEqual(fb.created, [])
+        self.assertEqual(rep['errors'][0]['code'], 'CHANNEL')
+
+    def test_notification_publishing_is_flagged(self):
+        fb = FakeBuffer()
+        orig = fb.create_post
+        fb.create_post = lambda inp: dict(orig(inp), schedulingType='notification')
+        self.add_pending('2026-12-20-a')
+        publisher.run(self.settings('live'), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        self.assertTrue(any('manual step' in e['message'] for e in self.store.events()))
 
 
 if __name__ == '__main__':

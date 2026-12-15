@@ -102,7 +102,7 @@ jobs:
           ls -la models
 
       - name: TikTok – wartende Shorts wiederherstellen (Cache)
-        if: vars.TIKTOK_MODE && vars.TIKTOK_MODE != 'off' && env.MODE == 'all'
+        if: vars.TIKTOK_MODE != 'off' && env.MODE == 'all'
         continue-on-error: true
         uses: actions/cache/restore@v4
         with:
@@ -113,7 +113,7 @@ jobs:
       - name: Analytics + Video produzieren + hochladen
         if: env.MODE != 'keywords'
         env:
-          TIKTOK_MODE: ${{ vars.TIKTOK_MODE || 'off' }}
+          TIKTOK_MODE: ${{ vars.TIKTOK_MODE }}   # leer = autopilot/tiktok/mode.txt
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           LTX_API_KEY: ${{ secrets.LTX_API_KEY }}
           LTX_MAX_CLIPS: ${{ vars.LTX_MAX_CLIPS || '6' }}
@@ -125,7 +125,7 @@ jobs:
         run: python autopilot/autopilot.py $MODE ${{ github.event.inputs.args }}
 
       - name: TikTok über Buffer (eigener Status, blockiert YouTube nie)
-        if: always() && vars.TIKTOK_MODE && vars.TIKTOK_MODE != 'off' && env.MODE == 'all'
+        if: always() && vars.TIKTOK_MODE != 'off' && env.MODE == 'all'
         continue-on-error: true
         timeout-minutes: 30
         env:
@@ -136,7 +136,7 @@ jobs:
         run: python -m autopilot.tiktok run
 
       - name: TikTok – wartende Shorts sichern (Cache)
-        if: always() && vars.TIKTOK_MODE && vars.TIKTOK_MODE != 'off' && env.MODE == 'all'
+        if: always() && vars.TIKTOK_MODE != 'off' && env.MODE == 'all'
         continue-on-error: true
         uses: actions/cache/save@v4
         with:

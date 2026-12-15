@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: tiktok-buffer-test
+  group: autopilot   # dieselbe Gruppe wie der Autopilot: nie zwei Schreiber auf die TikTok-Historie
   cancel-in-progress: false
 
 jobs:
