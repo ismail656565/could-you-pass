@@ -1,0 +1,14 @@
+{
+ "at": "2026-12-15T13:01:59+00:00",
+ "mode": "dryrun",
+ "emergencyStop": false,
+ "keyConfigured": false,
+ "ok": false,
+ "steps": [
+  {
+   "step": "api key",
+   "ok": false,
+   "hint": "set BUFFER_API_KEY (GitHub secret or autopilot/.env)"
+  }
+ ]
+}
