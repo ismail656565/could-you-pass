@@ -41,14 +41,26 @@ by itself. If there are several TikTok channels, set the repository variable `BU
 
 Recommended order: `dryrun` (a few days) → `draft` → `live`, but only after the owner approves.
 
-## 4. Emergency stop
-Any one of these stops all writes immediately:
-- the repository variable `TIKTOK_STOP=1`
-- the file `autopilot/tiktok/STOP` (`python -m autopilot.tiktok stop`, undo with `resume`)
-- `TIKTOK_MODE=off`
+## 4. Emergency stop and cancelling scheduled posts
+**Stop new scheduling.** Any one of these stops every write immediately:
+- set the repository variable `TIKTOK_STOP=1` (Settings → Secrets and variables → Actions → Variables)
+- create the file `autopilot/tiktok/STOP` (`python -m autopilot.tiktok stop`; undo with `resume`)
+- set `TIKTOK_MODE=off`
 
-Posts that are already scheduled stay in Buffer. To delete OUR scheduled posts:
-`python -m autopilot.tiktok cancel-scheduled --yes`. This keeps the history and the uploaded assets.
+Tested on 2026-12-15 with the real key in `live` mode with one eligible Short waiting: no new post, no
+upload, no draft, no test post, and **0 HTTP requests to Buffer** (`reports/stop-test.json`).
+
+**Posts that are already scheduled are NOT removed by the stop.** Buffer still publishes them on time.
+To cancel them:
+1. **Buffer website (fastest):** publish.buffer.com → TikTok channel → Queue → each post → Delete. Or use
+   the channel menu → "Pause queue": nothing goes out until you resume it.
+2. **Command line:** `python -m autopilot.tiktok cancel-scheduled --yes` (needs `BUFFER_API_KEY`). It
+   deletes only the posts this module created (`deletePost`, verified in the schema). The history row goes
+   back to `uploaded`, so the video is scheduled again only after you lift the stop.
+3. **GitHub:** Actions → "TikTok Buffer – Test" → Run workflow → action `cancel` (available once the
+   workflow is on main).
+
+Turn the stop on first, then cancel. Otherwise the next run refills the queue.
 
 ## 5. Commands
 ```
@@ -104,7 +116,39 @@ Reports without secrets are written to `autopilot/tiktok/reports/` (`check.json`
   Short, runs the production QA and saves it as a Buffer draft. The reports are committed back to the
   branch.
 
-## 8. Known limitations
+## 8. History and recovery
+- **History** lives in the repository, not in a cache:
+  - `state/tiktok_publish.sqlite3`
+  - `state/tiktok_history.json`, a readable mirror that is rewritten on every change
+  Both are committed by the autopilot after each run. If the database is ever missing or empty, it is
+  rebuilt automatically from the JSON mirror.
+- **Second safety net:** before creating any post, the run lists the channel's scheduled, sent and draft
+  posts on Buffer. A Short whose exact caption is already there is adopted, not created again. Even a lost
+  history cannot produce a duplicate.
+- **Missing cached videos** (Actions cache evicted):
+  1. If the row already has a Buffer asset that Buffer still holds, the post is created from that asset:
+     no upload, no render.
+  2. Otherwise the Short is re-rendered from the committed story and audio (no new voice, no cost) and
+     goes through the same `qa_check` as production. The new SHA-256 is stored on the **same** history
+     row (`recovered_from_sha`), so it can't become a second post.
+  3. If neither works, the row becomes `failed` with the reason. It is never posted blindly.
+- A queue item is matched with and without its date prefix (`2026-12-15-flag-duel-21` = `flag-duel-21`).
+
+## 9. Production readiness test (2026-12-15)
+| check | result |
+|---|---|
+| Draft content | The downloaded Buffer asset is byte-identical to the render (same SHA-256): H.264 1080×1920, 25.3 s, AAC 48 kHz stereo, −14.3 LUFS, no silent or black stretch, exact caption |
+| Single test post | `editPost` turned that same draft into a scheduled post (same post id, same asset: no new post, no new upload) |
+| Publishing type | `schedulingType: automatic`, `notificationStatus: null`; the channel holds TikTok's `video.publish` scope and has no member device |
+| Result | `sent` at 2026-12-15 13:30:33 UTC → https://tiktok.com/@couldyoupass.quiz/video/7719522479479459105 (TikTok id 7719522479479459105) |
+| Day count after the test | 1 sent, 0 scheduled (Buffer `dailyPostingLimits`, limit 30/day) |
+| Emergency stop | 0 requests with the real key in `live` mode |
+| Capacity | 3 Shorts uploaded every day for the last 14 days, and 3/day queued through 26.12. → matches 3 TikTok slots/day |
+
+`publish-test` can only run once. A lock in the history (`test_publication_post_id`) refuses a second
+test publication, even after an unclear API answer.
+
+## 10. Known limitations
 - Buffer's API documents no idempotency key. Reconciliation relies on the exact caption text, which is
   unique because YouTube titles are unique.
 - The `schedulingType` is `automatic`. If Buffer requires `notification` for this TikTok account (a
