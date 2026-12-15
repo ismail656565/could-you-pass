@@ -33,6 +33,7 @@ jobs:
           r = json.load(open('autopilot/tiktok/ci_request.json'))
           print('action=' + r.get('action', 'none'))
           print('item=' + r.get('item', ''))
+          print('types=' + ' '.join(r.get('types', [])))
           PY
       - name: Python-Pakete
         run: pip install -q requests imageio-ffmpeg
@@ -48,7 +49,7 @@ jobs:
         if: steps.req.outputs.action == 'schema'
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: python -m autopilot.tiktok schema
+        run: python -m autopilot.tiktok schema --types ${{ steps.req.outputs.types }}
       - uses: actions/setup-node@v4
         if: steps.req.outputs.action == 'draft'
         with:
