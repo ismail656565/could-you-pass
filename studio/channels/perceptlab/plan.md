@@ -1,7 +1,7 @@
-# Plan 2026-12-14
-Data (fresh stats 14.12. 17:43 UTC; shorts ≥ 48 h, median ~450): Stare flag 1,399, Stare spiral 1,276, Spin sphere 1,253, windmill 1,185, STARE COLOUR SWAP 1,076, STARE SUN 1,071, STARE HEART 1,066, STARE MOON 838 within < 1 day, See-First #1 479, fan spin 318, spiral remake 274.
-Verdict: 6 of 6 new-subject stares distributed and ≥ 750 – Stare is the channel (2 in 3). See-First #2 (duck/rabbit) publishes now and decides that lane. Spin comeback stays 20.12. (ferris wheel only).
-Competitors (14.12. scan, thumbnails only): Dramatic_science 2.6× / 2.5× (~260K each) "can you reverse this spin using your brain?" – real-object spin still pulls for them (supports the 20.12. comeback); MindWarp 3D op-art 2.5–2.7× ×4; GoodBoyDaily 6× off-niche (ignored). Nothing new to adopt beyond seasonal own subjects.
+# Plan 2026-12-15
+Data (stats 15.12. 12:35 UTC; shorts ≥ 48 h, median ~450): STARE MOON 1,297 (best stare yet), Stare flag 1,399, spiral 1,276, spin sphere 1,253, windmill 1,185, colour swap 1,080, sun 1,075, heart 1,072. See-First #2 (duck/rabbit, 021) still 0 = not public yet / pending. 022 cat publishes 15.12.
+Verdict: Stare 7/7 new-subject stares ≥ 750 → stays 2 in 3 (exploit). Spin comeback = ferris wheel 20.12. (Dramatic_science umbrella 2.3× / 223K confirms: REAL everyday object spins still win).
+Competitors (15.12. scan, thumbnails only): Dramatic_science 2.7× / 2.6× / 2.3× real-object spins (umbrella new), MindWarp op-art 2.7× ×6. GoodBoyDaily (off-niche) replaced by @grandillusions (no outliers yet).
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – EXCEPT spin/stare/op-art plates (camera must stay still there)
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -22,16 +22,16 @@ Competitors (14.12. scan, thumbnails only): Dramatic_science 2.6× / 2.5× (~260
 - Never remake an own topic, plate or title skeleton within 30 days (spiral 1,276 → remake 88). Stare subjects used: flag, spiral, B&W picture, pulse rings, bulb, colour swap, heart, sun, moon, cat (+ tree, snowflake planned).
 
 ## Queue
-018 heart, 019 sun, 020 moon public; 021-see-first-2 uploaded (scheduled 14./15.12.), 022-stare-cat written. Next writer number = 023.
+021-see-first-2 uploaded (pending), 022-stare-cat (15.12.), 023-stare-tree written (hold 18.12.). Next writer number = 024.
 
 ## Next 3 episodes
-1. 023-stare-tree (written: 023-stare-tree) – STARE #11, SEASONAL (`hold_until` 2026-12-18): "Stare at This Green Tree for 20 Seconds. Then Look at the White 🎄 #shorts" – own simple fir-tree silhouette (stacked triangles + star) in saturated green with the star in saturated blue, huge on black, slow pulse → pink/magenta tree with a yellow star afterimage on white. Fact (negative afterimage, opponent-process) only in the description.
-2. 024-spin-ferris – SPIN COMEBACK (`hold_until` 2026-12-20; Dramatic_science sA560vEf1oU pattern = real object): "Can You Make the Ferris Wheel Spin Backwards? Spin Test #6 🎡 #shorts" – own bold black/white ferris-wheel silhouette (no shading, ambiguous direction), top card "SPIN TEST #6 · LEVEL: HARD", 12–18 s silent loop after line 2. No camera punch.
-3. 025-stare-snowflake – STARE #12, winter subject: "Stare at This Orange Snowflake for 20 Seconds. Then Look at the White ❄️ #shorts" – own 6-arm snowflake silhouette in saturated orange, huge on black, slow pulse, white fixation dot, countdown 20→0 → cyan-blue snowflake afterimage on white. Never reuse a used subject.
+1. 024-spin-ferris – SPIN COMEBACK (`hold_until` 2026-12-20; Dramatic_science sA560vEf1oU / r8LP4X5IK4Q pattern = real everyday object): "Can You Make the Ferris Wheel Spin Backwards? Spin Test #6 🎡 #shorts" – own bold black/white ferris-wheel silhouette (no shading, ambiguous direction), top card "SPIN TEST #6 · LEVEL: HARD", 12–18 s silent loop after line 2. No camera punch.
+2. 025-stare-snowflake – STARE #12 (exploit), winter subject: "Stare at This Orange Snowflake for 20 Seconds. Then Look at the White ❄️ #shorts" – own 6-arm snowflake silhouette in saturated orange, huge on black, slow pulse, white fixation dot, countdown 20→0 → cyan-blue snowflake afterimage on white.
+3. 026-stare-candy-cane – STARE #13 (exploit, seasonal, `hold_until` 2026-12-22): "Stare at This Red Candy Cane for 20 Seconds. Then Look at the White 🍬 #shorts" – own thick candy-cane shape, saturated red stripes on a saturated yellow-white base (NOT pure white – the stripes must make the afterimage: red → cyan stripes), huge and diagonal so it fills ≥ half the frame, slow pulse, fixation dot on the hook bend, countdown 20→0 → white. Fact (negative afterimage) only in the description.
 
 ## Experiments
-- Stare: PROVEN (6/6 new-subject stares 754–1,076) → 2 in 3.
-- What Did You See First?: #1 479; #2 (021) decides – < 300 after 72 h → STOPPED, ≥ 450 → 1 in 4.
+- Stare: PROVEN (7/7 new-subject stares 1,072–1,297) → 2 in 3.
+- What Did You See First?: #1 479; #2 (021) decides 72 h after it goes PUBLIC – < 300 → STOPPED, ≥ 450 → 1 in 4.
 - Spin real-object: windmill 1,185 / fan 318 → PAUSED until 20.12.; comeback = ferris wheel (024) only; ≥ 500 → 1 in 4.
 - 0-VIEW RULE: an upload with < 20 views 24 h after its publish time counts as "not distributed" and is excluded from verdicts.
 - STOPPED: own remakes within 30 days, spot-impossible, abstract spins, audio illusions, static comparisons, "Why can't you…" titles.

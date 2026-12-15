@@ -1,7 +1,7 @@
-# Plan 2026-12-14
-Data (fresh stats 14.12. 17:43 UTC; shorts ≥ 48 h, median ~430): Space taller 1,802, CLOT PATH 1,293, GUM PATH 984, STOMACH STRETCH (small→huge) 966, Death zone 796, MOM CELLS ("becomes part of you") 487 at ~2 days, Cut-to-scar 585, Skeleton 565, Kidney 434. WATER PATH 407 at ~1.5 days (on track, PATH #4). Bones-eat-themselves 15 (just public). Breath PATH 5 = not distributed.
-Verdict: "becomes part of you" PASSED (mom cells 487 ≥ 430) → its own lane 1 in 6 (025 virus DNA). PATH stays 1 in 2, small→huge 1 in 4. Every distributed short ≥ 400 starts with "You/Your".
-Competitors (14.12. scan, thumbnails only): Morbidly Curious 103.7× anglerfish fuses into the female, 70.1× octopus poisons his partner, 43.8× pregnant male seahorse, 34× hagfish – fusion / role-reversal / inside-out biology, dark navy + ONE glowing translucent creature + ONE yellow caption word. I Found Out 7.3× human-vs-animal. Adopted: FUSION/"part of you" angle in our human version (025), MORBID YOU (022) + Human vs Animal (021) keep running.
+# Plan 2026-12-15
+Data (stats 15.12. 12:35 UTC; shorts ≥ 48 h, median ~430): Space taller 1,802, CLOT PATH 1,293, GUM PATH 984, STOMACH STRETCH 968, Death zone 796, Cut-to-scar 585, WATER PATH 501, MOM CELLS 500. Bones-eat-themselves (role reversal) 104 at ~1 day (weak start). Horse 021 publishes 15.12.
+Verdict: PATH stays 1 in 2 (4 of 4 distributed ≥ 400), small→huge 1 in 4, "part of you" 1 in 6 (mom cells 500 ≥ median). Role reversal decides 17.12.
+Competitors (15.12. scan, thumbnails only): Morbidly Curious 103.2× anglerfish fusion, 83.4× octopus, 45.1× seahorse, 35× hagfish – unchanged; their topics stay on the Do-not list, the pattern (dark navy, ONE glowing translucent creature, ONE yellow word) is already our first-frame rule.
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -20,18 +20,18 @@ Competitors (14.12. scan, thumbnails only): Morbidly Curious 103.7× anglerfish 
 - End with the real study/number; safety line in the description. All facts 2 sources (NIH/NHS/NASA/Cleveland Clinic/Mayo level). Myths get "Myth:" / "Fact:" only with sources.
 
 ## Queue
-018 mom cells (487) + 019 water PATH (407) public, 020 bones public 14.12., 021-outrun-horse + 022-face-mites written. Next writer number = 023.
+021-outrun-horse (15.12.), 022-face-mites, 023-heart-size written. Next writer number = 024.
 
 ## Next 3 episodes
-1. 023-heart-size (written: 023-heart-size) – SMALL→HUGE #2 (exploit, stomach 966): "Your Heart Starts Smaller Than a Rice Grain. Then It Grows. ❤️ #shorts" (writer verifies the embryo heart size/timing – heart begins beating ~day 22 at a few mm – and the adult size "about the size of a fist" with 2 sources: NHS/Cleveland Clinic/embryology text; if "rice grain" isn't supported, use the sourced size with a matching everyday object and adjust the title). Glowing translucent heart on navy, scale objects popping in (grain → blueberry → plum → fist), yellow card "TINY". 25–35 s. Last line = sourced lifetime beat count or adult size.
-2. 024-bee-sting-path – PATH #5 (exploit): "A Bee Stings You. Here's Where the Venom Goes. 🐝 #shorts" – stops: stinger + venom sac keeps pumping (why you scrape it out fast), skin (melittin, pain), local swelling/histamine, lymph/blood carries it away, liver/kidneys clear it; last line one sourced number (e.g. how long the sac keeps pumping or venom amount per sting, 2 sources). Moving glowing dot along the route, organ name cards. Safety line in the description (allergy = emergency). No medical advice in the video beyond what the sources state. 30–40 s.
-3. 025-virus-dna – "BECOMES PART OF YOU" #2 (PASSED with mom cells, Morbidly Curious fusion pattern, own human topic): "About 8% of Your DNA Came From Ancient Viruses. 🧬 #shorts" (writer checks the share – endogenous retroviruses ~8% of the human genome – with 2 sources: NIH/NHGRI + a peer-reviewed review; adjust the number if sources differ). L1 "Part of your DNA isn't really… yours." L2 "Millions of years ago, viruses wrote themselves into our ancestors' DNA." Payoff: one of them helps build the placenta (syncytin, 2 sources). Glowing translucent DNA helix on navy with virus-coloured segments lighting up, yellow card "8% VIRUS". 25–35 s.
+1. 024-bee-sting-path – PATH #5 (exploit): "A Bee Stings You. Here's Where the Venom Goes. 🐝 #shorts" – stops: stinger + venom sac keeps pumping (why you scrape it out fast), skin (melittin, pain), local swelling/histamine, lymph/blood carries it away, liver/kidneys clear it; last line one sourced number (2 sources). Moving glowing dot along the route, organ name cards. Safety line in the description (allergy = emergency). 30–40 s.
+2. 025-virus-dna – "BECOMES PART OF YOU" #2: "About 8% of Your DNA Came From Ancient Viruses. 🧬 #shorts" (writer checks ~8% endogenous retroviruses with 2 sources: NIH/NHGRI + peer-reviewed review; adjust the number if sources differ). L1 "Part of your DNA isn't really… yours." L2 "Millions of years ago, viruses wrote themselves into our ancestors' DNA." Payoff: one of them helps build the placenta (syncytin, 2 sources). Glowing translucent DNA helix on navy with virus-coloured segments lighting up, yellow card "8% VIRUS". 25–35 s.
+3. 026-chili-path – PATH #6 (exploit, never two PATHs in a row → after 025): "You Eat a Hot Chili. Here's Where the Burn Goes. 🌶️ #shorts" – stops: tongue (capsaicin hits the TRPV1 heat receptors – no real heat, the nerve is tricked), mouth/nose (tears, runny nose), stomach, small intestine (absorbed), liver (breaks it down), the exit (the second burn, same receptor). Last line one sourced number (e.g. Scoville value of the pepper or how fast capsaicin is absorbed – 2 sources: NIH/PubChem + review). Glowing red dot along the route, organ name cards, yellow card "FAKE HEAT". No eating challenge, no "how much can you eat", safety line in the description. 30–40 s.
 
 ## Experiments
-- PATH: PROVEN (clot 1,293, gum 984, water 407 on track) → 1 in 2; breath not distributed.
-- Small→huge: PASSED (966) → 1 in 4.
-- Becomes part of you: PASSED (mom cells 487) → 1 in 6.
-- Role reversal (020 bones), Human vs Animal (021), MORBID YOU (022): verdict 72 h after publish (≥ 430 → 1 in 4).
+- PATH: PROVEN (clot 1,293, gum 984, water 501) → 1 in 2; breath not distributed.
+- Small→huge: PASSED (968) → 1 in 4 (heart-size 023 = #2).
+- Becomes part of you: PASSED (mom cells 500) → 1 in 6.
+- Role reversal (020 bones, 104 at ~1 day), Human vs Animal (021 horse), MORBID YOU (022 face mites): verdict 72 h after publish (≥ 430 → 1 in 4, < 250 → stopped).
 - 0-VIEW RULE: an upload with < 20 views 24 h after its publish time counts as "not distributed" and is excluded from verdicts.
 - STOPPED: third-person case titles, reassuring second sentences, timelines without 2 sources, space > 1 in 6, slow colour/time-lapse processes (bruise 201).
 
