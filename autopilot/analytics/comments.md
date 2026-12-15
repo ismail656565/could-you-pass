@@ -1,4 +1,4 @@
-# Zuschauer-Kommentare – Stand 2026-12-15 03:36
+# Zuschauer-Kommentare – Stand 2026-12-15 04:59
 
 Letzte 21 Tage, ohne unsere eigenen. 181 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
@@ -63,7 +63,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊“
 - 2026-12-12 · Flag Quiz: Which Color Is Wrong? #4 Spot the Real  · @susanachan446 · id `Ugwxw-eD5jzNOJnuA_t4AaABAg`  
   „4/4“
-- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @MlpLoverKitty · id `UgwA5i03rO-wcR7AVuR4AaABAg.AeIX9axjTRWAeK7Sn255nY`  
+- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @KyleBroflovskiFan8765 · id `UgwA5i03rO-wcR7AVuR4AaABAg.AeIX9axjTRWAeK7Sn255nY`  
   „4/4“
 - 2026-12-12 · Flag Quiz #13: Which One Is Finland? The Last One  · @susanachan446 · id `Ugy7pLFupJUFwR_dnZ14AaABAg`  
   „4/4😊“
@@ -200,7 +200,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „“
 - 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @angelicatiberii7 · id `UgyrjslLQ5YJUExS-Vd4AaABAg`  
   „My dumb ahhh said me on the third i ended up eating 4 chocolate coins 💀💀💀“
-- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @MlpLoverKitty · id `UgxoF5FkS02WzynrDtR4AaABAg`  
+- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @KyleBroflovskiFan8765 · id `UgxoF5FkS02WzynrDtR4AaABAg`  
   „1. left 2. right 3. right 4. left“
 - 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @ShayyanShayyan-q2g · id `Ugw0GMFcmLHlfwFSLtV4AaABAg`  
   „D-004“
