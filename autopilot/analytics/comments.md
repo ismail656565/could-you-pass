@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-15 04:59
+# Zuschauer-Kommentare – Stand 2026-12-15 06:16
 
-Letzte 21 Tage, ohne unsere eigenen. 181 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 181 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -182,9 +182,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (87)
 
-- 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Tristandelossantos2017 **[OFFEN]** · id `Ugy5CRgGOd-YcH8VkRN4AaABAg`  
+- 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Tristandelossantos2017 · id `Ugy5CRgGOd-YcH8VkRN4AaABAg`  
   „Bhutan“
-- 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @ThakshilaPriyadarshani-u1l **[OFFEN]** · id `UgwoUS7Tuj8jdcsRq9t4AaABAg`  
+- 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @ThakshilaPriyadarshani-u1l · id `UgwoUS7Tuj8jdcsRq9t4AaABAg`  
   „Its bhutan“
 - 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @elsiebenitez4117 **[OFFEN]** · id `Ugzltt6H9JJZnd3fhsJ4AaABAg`  
   „“
