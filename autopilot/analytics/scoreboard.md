@@ -1,4 +1,4 @@
-# Scoreboard – Stand 2026-12-15T06:18 (387 Abos)
+# Scoreboard – Stand 2026-12-15T08:21 (387 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
@@ -49,7 +49,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | brain-pulse.wav | 3 | 9935 | 8825 | 14234 | 55.5 | 93.1 | 101.0 |
-| music-tension.wav | 40 | 3540 | 2404 | 14072 | 55.4 | 81.7 | 205.0 |
+| music-tension.wav | 40 | 3541 | 2404 | 14072 | 55.4 | 81.7 | 205.0 |
 | ladder-groove.wav | 1 | 1881 | 1881 | 1881 | 44.3 | 64.1 | 1.0 |
 | game-show.wav | 25 | 2170 | 1342 | 8635 | 53.7 | 73.7 | 125.0 |
 | world-trip.wav | 7 | 828 | 1031 | 1221 | 48.2 | 74.6 | 3.0 |
@@ -58,7 +58,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 15:00 | 2 | 9527 | 9527 | 10466 | 52.8 | 93.6 | 43.0 |
+| 15:00 | 2 | 9529 | 9529 | 10470 | 52.8 | 93.6 | 43.0 |
 | 12:00 | 16 | 4888 | 4120 | 14234 | 56.5 | 84.0 | 170.0 |
 | 18:00 | 3 | 3999 | 2492 | 8263 | 54.7 | 77.7 | 25.0 |
 | 21:00 | 27 | 2003 | 1783 | 5406 | 53.6 | 78.4 | 86.0 |
@@ -69,7 +69,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 - 14234 Views · stayed 0.558 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts
 - 14072 Views · stayed 0.485 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #6: Spot the Real India – Can You Get 4/4? 🙃 #shorts
-- 10466 Views · stayed 0.537 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts
+- 10470 Views · stayed 0.537 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts
 - 8825 Views · stayed 0.553 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts
 - 8635 Views · stayed 0.581 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
 - 8588 Views · stayed 0.518 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts

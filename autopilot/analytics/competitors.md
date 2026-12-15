@@ -7,62 +7,62 @@ Nutzen: IDEEN übernehmen (Thema, Format, Titel-Muster, Länge, Thumbnail-Prinzi
 
 | × Median | Views | Länge | Titel | Kanal (Abos) | Datum |
 |---|---|---|---|---|---|
-| 293.1 | 100,253 | 8:00 | [Can You Name The TV Show By a Car? / Guess All 35 TV Shows](https://youtube.com/watch?v=8YuHjtkdJwI) | Quibby (312) | 2026-11-25 |
-| 112.7 | 609,866 | 15:10 | [Gabby’s Dollhouse Characters as DOGS ~ Guess the Voice Quiz / Gabby, DJ Catnip, Pandy Paws...](https://youtube.com/watch?v=TAQ6voRcNGA) | Quiz Phoenix (7,890) | 2026-10-26 |
-| 96.3 | 132,961 | 8:59 | [TEST YOUR IQ IN 9 MIN ](https://youtube.com/watch?v=dHOAx85LrDA) | Clear Think  (8,550) | 2026-11-22 |
-| 89.8 | 436,254 | 0:55 | [guess the correct missing latter #quiz](https://youtube.com/watch?v=FHF8RtrusYQ) | Math Quiz  (8,250) | 2026-11-25 |
+| 293.8 | 100,467 | 8:00 | [Can You Name The TV Show By a Car? / Guess All 35 TV Shows](https://youtube.com/watch?v=8YuHjtkdJwI) | Quibby (312) | 2026-11-25 |
+| 112.7 | 610,290 | 15:10 | [Gabby’s Dollhouse Characters as DOGS ~ Guess the Voice Quiz / Gabby, DJ Catnip, Pandy Paws...](https://youtube.com/watch?v=TAQ6voRcNGA) | Quiz Phoenix (7,900) | 2026-10-26 |
+| 96.5 | 133,217 | 8:59 | [TEST YOUR IQ IN 9 MIN ](https://youtube.com/watch?v=dHOAx85LrDA) | Clear Think  (8,550) | 2026-11-22 |
+| 89.8 | 436,286 | 0:55 | [guess the correct missing latter #quiz](https://youtube.com/watch?v=FHF8RtrusYQ) | Math Quiz  (8,250) | 2026-11-25 |
 | 81.2 | 47,581 | 7:14 | [ 🧠 Your Brain Is Ageless! Take This 10-Question IQ Quiz and Test Your Mind](https://youtube.com/watch?v=KnpEj3aAsiM) | GK STUDIO PRO  (2,050) | 2026-10-27 |
-| 50.3 | 117,814 | 20:25 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](https://youtube.com/watch?v=Xb_dGPdGwUg) | Quiz Daily (1,100) | 2026-11-18 |
-| 48.1 | 1,981,275 | 1:05 | [Smarty pants #smart #korean #testandlearn #school #generalknowledge #learn #quiz #students](https://youtube.com/watch?v=poiTlJse5Dk) | Your.bummy.quizzes (6,220) | 2026-11-23 |
-| 47.1 | 52,785 | 9:38 | [Only 1% Can Make These Impossible Choices! 🤔Would You Rather? 🤔 The Ultimate 40-Question Challenge!](https://youtube.com/watch?v=wjRKNqRYIV8) | Quiz Dolphy (1,320) | 2026-10-28 |
-| 43.4 | 31,905 | 8:50 | [Can You Name F1 Track From Above? — F1 Track Quiz Part 3🏎️🏁](https://youtube.com/watch?v=r0CKWpjxxKU) | Dopamine Quiz (461) | 2026-10-31 |
-| 42.5 | 280,555 | 1:13 | [WALES’ STUPIDEST ANSWERS EVER! (Copy) #shorts](https://youtube.com/watch?v=37Kd4EjN04c) | FlameTimer (46,200) | 2026-12-04 |
+| 50.6 | 118,432 | 20:25 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](https://youtube.com/watch?v=Xb_dGPdGwUg) | Quiz Daily (1,100) | 2026-11-18 |
+| 48.2 | 1,986,316 | 1:05 | [Smarty pants #smart #korean #testandlearn #school #generalknowledge #learn #quiz #students](https://youtube.com/watch?v=poiTlJse5Dk) | Your.bummy.quizzes (6,230) | 2026-11-23 |
+| 47.1 | 52,786 | 9:38 | [Only 1% Can Make These Impossible Choices! 🤔Would You Rather? 🤔 The Ultimate 40-Question Challenge!](https://youtube.com/watch?v=wjRKNqRYIV8) | Quiz Dolphy (1,320) | 2026-10-28 |
+| 43.4 | 31,904 | 8:50 | [Can You Name F1 Track From Above? — F1 Track Quiz Part 3🏎️🏁](https://youtube.com/watch?v=r0CKWpjxxKU) | Dopamine Quiz (461) | 2026-10-31 |
+| 42.0 | 281,633 | 1:13 | [WALES’ STUPIDEST ANSWERS EVER! (Copy) #shorts](https://youtube.com/watch?v=37Kd4EjN04c) | FlameTimer (46,200) | 2026-12-04 |
 | 32.5 | 38,039 | 8:22 | [12 Puzzles That Expose How Easily You Get Tricked!](https://youtube.com/watch?v=hYXzSBtFRc0) | Quiz Guy (499) | 2026-10-18 |
 | 31.6 | 153,691 | 1:11 | [English Quizz IQ test time #quiz #learnanewwordtoday](https://youtube.com/watch?v=yq8BuOAJjSY) | Math Quiz  (8,250) | 2026-10-17 |
-| 27.7 | 134,734 | 1:21 | [correct missing latter #quiz #learnanewwordtoday](https://youtube.com/watch?v=TifeCDv-RVM) | Math Quiz  (8,250) | 2026-11-26 |
+| 27.7 | 134,735 | 1:21 | [correct missing latter #quiz #learnanewwordtoday](https://youtube.com/watch?v=TifeCDv-RVM) | Math Quiz  (8,250) | 2026-11-26 |
 | 25.5 | 123,672 | 1:20 | [English QuizZ iq test time #quiz #learnanewwordtoday](https://youtube.com/watch?v=1c-uhNYhOwk) | Math Quiz  (8,250) | 2026-11-02 |
 | 21.4 | 23,974 | 15:58 | [🤯 Would You Rather? 70 Hardest Choices Ever! 🔥 / 😈 Only 1% Can Make These 70 Impossible Choices! ](https://youtube.com/watch?v=fv0mh3XKrYw) | Quiz Dolphy (1,320) | 2026-11-28 |
 | 21.2 | 15,613 | 6:54 | [Guess 25 Football Stadiums from Google Earth! – Football Stadium Quiz⚽️🏟️](https://youtube.com/watch?v=sTpEU6bNlmo) | Dopamine Quiz (461) | 2026-10-17 |
 | 20.5 | 101,038 | 1:57 | [First To Connect The Words Wins 🚨 #wordgames](https://youtube.com/watch?v=WOGi9nOhFUY) | Studio Seven (1,580) | 2026-11-14 |
-| 20.3 | 206,381 | 15:50 | [Can You Pass the NEW U.S. Citizenship Test?](https://youtube.com/watch?v=lNPaqD36i9U) | Trivia Square (4,770) | 2026-10-16 |
-| 18.1 | 119,823 | 0:16 | [Quick Weight Conversions, No Hesitation #shorts](https://youtube.com/watch?v=BZyBWS1Er-U) | FlameTimer (46,200) | 2026-12-12 |
+| 20.3 | 206,395 | 15:50 | [Can You Pass the NEW U.S. Citizenship Test?](https://youtube.com/watch?v=lNPaqD36i9U) | Trivia Square (4,770) | 2026-10-16 |
+| 17.9 | 119,893 | 0:16 | [Quick Weight Conversions, No Hesitation #shorts](https://youtube.com/watch?v=BZyBWS1Er-U) | FlameTimer (46,200) | 2026-12-12 |
 | 17.6 | 10,308 | 7:14 | [Your IQ Is Legendary If You Score 4 Out of 10! Can You Beat This Tricky Quiz?](https://youtube.com/watch?v=A6BebvY9wiI) | GK STUDIO PRO  (2,050) | 2026-11-13 |
 | 15.3 | 154,982 | 18:17 | [Name the Gold State: 50 U.S. Map Questions, Easy to Hard](https://youtube.com/watch?v=es4Mwg0osbE) | Trivia Square (4,770) | 2026-10-26 |
-| 15.2 | 3,350,249 | 3:00 | [Language reading challenge w/ @jakelyonsgeo](https://youtube.com/watch?v=3NHMJGXeWG0) | Chauncey Asks (30,600) | 2026-12-02 |
+| 15.2 | 3,353,213 | 3:00 | [Language reading challenge w/ @jakelyonsgeo](https://youtube.com/watch?v=3NHMJGXeWG0) | Chauncey Asks (30,700) | 2026-12-02 |
 | 14.3 | 70,466 | 1:56 | [Are You Smarter Than A 12 Year Old? 🤔 #trivia #quiz](https://youtube.com/watch?v=lu60ENf3_kI) | Studio Seven (1,580) | 2026-11-10 |
-| 14.1 | 10,331 | 10:59 | [Can You Name 25 MotoGP Tracks From the Outline? – MotoGP Track Quiz🏍️🏁](https://youtube.com/watch?v=pDnTz7qtPAM) | Dopamine Quiz (461) | 2026-11-06 |
+| 14.1 | 10,333 | 10:59 | [Can You Name 25 MotoGP Tracks From the Outline? – MotoGP Track Quiz🏍️🏁](https://youtube.com/watch?v=pDnTz7qtPAM) | Dopamine Quiz (461) | 2026-11-06 |
 | 13.9 | 68,336 | 1:04 | [First To Connect The Words Wins 🔗🚨 #shorts #wordgames](https://youtube.com/watch?v=VWVsbdjj9I4) | Studio Seven (1,580) | 2026-11-04 |
-| 13.1 | 123,353 | 17:35 | [Can You Guess the Anime from These Bad Drawings?](https://youtube.com/watch?v=Sxe27N9asMw) | Clue Senpai (1,950) | 2026-10-29 |
+| 13.1 | 123,383 | 17:35 | [Can You Guess the Anime from These Bad Drawings?](https://youtube.com/watch?v=Sxe27N9asMw) | Clue Senpai (1,950) | 2026-10-29 |
 | 13.0 | 63,115 | 1:05 | [English Quizz IQ test time](https://youtube.com/watch?v=b25y17DtgPI) | Math Quiz  (8,250) | 2026-10-21 |
 | 12.2 | 8,989 | 6:30 | [Guess the F1 Team by Its Old Name — F1 Team Quiz🏎️🏁](https://youtube.com/watch?v=8uBQ79eb6WQ) | Dopamine Quiz (461) | 2026-11-21 |
 | 12.0 | 59,195 | 1:21 | [First To Connect The Words Wins 🔗🚨 #wordgames](https://youtube.com/watch?v=DcYQ3eCZOZw) | Studio Seven (1,580) | 2026-11-05 |
-| 10.8 | 2,384,014 | 2:58 | [Name the script](https://youtube.com/watch?v=W59J1oyquzM) | Chauncey Asks (30,600) | 2026-11-24 |
+| 10.8 | 2,386,303 | 2:58 | [Name the script](https://youtube.com/watch?v=W59J1oyquzM) | Chauncey Asks (30,700) | 2026-11-24 |
 | 10.5 | 51,521 | 1:38 | [First To Connect The Words Wins 🚨 #wordgame](https://youtube.com/watch?v=6nviV2RKV7c) | Studio Seven (1,580) | 2026-12-09 |
-| 10.0 | 5,850 | 7:14 | [This Quiz Is Brutally Hard! 🔥 Can You Get 10/10? / Ultimate Brain Challenge](https://youtube.com/watch?v=gS6RYetpEqE) | GK STUDIO PRO  (2,050) | 2026-10-26 |
-| 9.5 | 62,569 | 0:49 | [Funniest UK Interviews #shorts](https://youtube.com/watch?v=S5ICWGVwX4A) | FlameTimer (46,200) | 2026-12-07 |
+| 10.0 | 5,852 | 7:14 | [This Quiz Is Brutally Hard! 🔥 Can You Get 10/10? / Ultimate Brain Challenge](https://youtube.com/watch?v=gS6RYetpEqE) | GK STUDIO PRO  (2,050) | 2026-10-26 |
+| 9.4 | 62,752 | 0:49 | [Funniest UK Interviews #shorts](https://youtube.com/watch?v=S5ICWGVwX4A) | FlameTimer (46,200) | 2026-12-07 |
+| 9.1 | 49,335 | 17:09 | [Guess Who’s Singing with NO MUSIC 🎤 Descendants Quiz / Red, Pink, Maddox Hatter, Chloe…](https://youtube.com/watch?v=xtIe6ToOpak) | Quiz Phoenix (7,900) | 2026-11-30 |
 | 9.1 | 9,833 | 1:06 | [Trivia challenge video for quiz experts](https://youtube.com/watch?v=-qoRAoxX364) | Think Nova (2,600) | 2026-10-21 |
-| 9.1 | 49,260 | 17:09 | [Guess Who’s Singing with NO MUSIC 🎤 Descendants Quiz / Red, Pink, Maddox Hatter, Chloe…](https://youtube.com/watch?v=xtIe6ToOpak) | Quiz Phoenix (7,890) | 2026-11-30 |
 | 8.4 | 41,318 | 2:57 | [First To Connect The Words Wins 🚨 #wordgames #shorts](https://youtube.com/watch?v=YjwwkvNgxiA) | Studio Seven (1,580) | 2026-11-09 |
-| 7.9 | 42,922 | 10:18 | [NAME A PLAYER FROM A TO Z! ⚽ WORLD CUP 2026 😱 Neymar 💛 CR7 ❤️ Messi 💙](https://youtube.com/watch?v=L97o_T82h_s) | FootyMind Quiz (5,040) | 2026-10-23 |
+| 7.9 | 42,955 | 10:18 | [NAME A PLAYER FROM A TO Z! ⚽ WORLD CUP 2026 😱 Neymar 💛 CR7 ❤️ Messi 💙](https://youtube.com/watch?v=L97o_T82h_s) | FootyMind Quiz (5,040) | 2026-10-23 |
 | 7.9 | 3,624 | 6:42 | [🤯Most Seniors FAIL THIS! Can You Score More Than 2?  ](https://youtube.com/watch?v=wVJpZox3gX0) | QuizNova (1,480) | 2026-10-29 |
-| 7.8 | 13,059 | 0:12 | [#423 90% FAILED HERE - Find the Difference  #quiz  #iqtest  #quiztime  #gk  #usa #shorts](https://youtube.com/watch?v=_gP-BFbUMDg) | IQ Mazz (1,030) | 2026-11-18 |
+| 7.8 | 13,062 | 0:12 | [#423 90% FAILED HERE - Find the Difference  #quiz  #iqtest  #quiztime  #gk  #usa #shorts](https://youtube.com/watch?v=_gP-BFbUMDg) | IQ Mazz (1,030) | 2026-11-18 |
 | 7.7 | 37,494 | 1:14 | [English QuizZ iq test time](https://youtube.com/watch?v=NO5f0JIyXks) | Math Quiz  (8,250) | 2026-12-01 |
 
 ## Kanäle
 
 | Kanal | Abos | Format | Median-Views | Uploads/Woche | bestes Video |
 |---|---|---|---|---|---|
-| Chauncey Asks | 30,600 | short | 220,701 | 7.0 | Language reading challenge w/ @jakelyonsgeo |
+| Chauncey Asks | 30,700 | short | 221,287 | 7.0 | Language reading challenge w/ @jakelyonsgeo |
 | Treble / Quiz | 1,750 | long | 62,849 | 0.0 | Guess The Player From Their Transfers - 2026/27 / Football Quiz |
-| Your.bummy.quizzes | 6,220 | short | 41,181 | 10.5 | Smarty pants #smart #korean #testandlearn #school #generalknowledge #l |
+| Your.bummy.quizzes | 6,230 | short | 41,181 | 10.5 | Smarty pants #smart #korean #testandlearn #school #generalknowledge #l |
 | Quiz Bunny  | 5,440 | long | 26,252 | 0.0 | 40 Movies Hidden in Emojis 🍿 / Bunny’s Movie Night |
 | comicnutz | 6,990 | short | 15,874 | 0.5 | Man Trivia with @Needlenuts  #comics #marvel #dc #superhero #guessingg |
-| Trivia Square | 4,770 | long | 10,150 | 0.5 | Can You Pass the U.S. Citizenship Test? / 50 Questions |
+| Trivia Square | 4,770 | long | 10,150 | 0.8 | Can You Pass the U.S. Citizenship Test? / 50 Questions |
 | Clue Senpai | 1,950 | long | 9,389 | 0.2 | Can You Guess the Anime from These Bad Drawings? |
-| FlameTimer | 46,200 | short | 6,602 | 12.2 | WALES’ STUPIDEST ANSWERS EVER! (Copy) #shorts |
+| FlameTimer | 46,200 | short | 6,700 | 12.2 | WALES’ STUPIDEST ANSWERS EVER! (Copy) #shorts |
 | FootyMind Quiz | 5,040 | long | 5,457 | 0.0 | Guess a Football Player for Every Letter A–Z! 🧠⚽ / World Cup 2026 🏆 /  |
-| Quiz Phoenix | 7,890 | long | 5,413 | 3.0 | Guess 25 DISNEY Songs 🎙️🌈🎶 Guess Who's Singing / Inside Out 2, Encanto |
-| Studio Seven | 1,580 | short | 4,925 | 6.5 | First To Connect The Words Wins 🚨 #wordgames |
+| Quiz Phoenix | 7,900 | long | 5,413 | 3.0 | Guess 25 DISNEY Songs 🎙️🌈🎶 Guess Who's Singing / Inside Out 2, Encanto |
+| Studio Seven | 1,580 | short | 4,926 | 6.5 | First To Connect The Words Wins 🚨 #wordgames |
 | Math Quiz  | 8,250 | short | 4,858 | 4.8 | guess the correct missing latter #quiz |
 | Treble / Quiz | 1,750 | short | 2,445 | 0.0 | Goalkeeper Award 🧤 |
 | Quiz Daily | 1,100 | long | 2,342 | 7.0 | HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ |
@@ -70,17 +70,17 @@ Nutzen: IDEEN übernehmen (Thema, Format, Titel-Muster, Länge, Thumbnail-Prinzi
 | QuizKoala | 1,390 | short | 2,178 | 0.0 | Guess the Player! ⚽🔥 |
 | IQ Mazz | 1,030 | short | 1,680 | 8.2 | #423 90% FAILED HERE - Find the Difference  #quiz  #iqtest  #quiztime  |
 | Clear Think  | 8,550 | long | 1,380 | 1.0 | Test Your iQ in just 7 minutes  |
-| Clear Think  | 8,550 | short | 1,318 | 0.0 | IQ Test: Test Your Brain 🧠  |
+| Clear Think  | 8,550 | short | 1,321 | 0.0 | IQ Test: Test Your Brain 🧠  |
 | Math Quiz  | 8,250 | long | 1,229 | 0.2 | English Flag Quizz IQ test time#titviaquiz#quiz #trivia #learnanewword |
 | FlameTimer | 46,200 | long | 1,225 | 0.2 | I Asked Brits How Many Sides a Square Has... 😂 UK IQ Test |
 | Quiz Guy | 499 | long | 1,169 | 0.0 | You’re Not Smart Enough to Solve These 12 Puzzles! |
-| Quiz Dolphy | 1,320 | long | 1,120 | 2.0 | Only 1% Can Get 50/50 on This Animal Quiz! 🤯 The Ultimate Animal Gener |
+| Quiz Dolphy | 1,320 | long | 1,120 | 1.8 | Only 1% Can Get 50/50 on This Animal Quiz! 🤯 The Ultimate Animal Gener |
 | Quiz Dolphy | 1,320 | short | 1,115 | 0.0 | Only Smart People Guess The Animals. |
 | Think Nova | 2,600 | short | 1,082 | 0.2 | trivia challenge quiz 😌 |
 | QuizKoala | 1,390 | long | 1,058 | 0.2 | GUESS THE PLAYER BY THE CELEBRATION ⚽WORLD CUP 2026 😱 Neymar 💛 CR7 ❤️  |
 | Dopamine Quiz | 461 | long | 735 | 1.0 | Guess the F1 Track No Longer in 2027 Calendar! – F1 Track Quiz🏎️🏁 |
 | GK STUDIO PRO  | 2,050 | long | 586 | 7.0 |  🧠 Your Brain Is Ageless! Take This 10-Question IQ Quiz and Test Your  |
-| Studio Seven | 1,580 | long | 569 | 0.2 | We Tried A Period Pain Simulator... Is It Really That Bad? |
+| Studio Seven | 1,580 | long | 571 | 0.2 | We Tried A Period Pain Simulator... Is It Really That Bad? |
 | QuizNova | 1,480 | long | 460 | 5.2 | 🤯Most Seniors FAIL THIS! Can You Score More Than 2?   |
 | Quibby | 312 | long | 342 | 1.0 | Name the Movie By The Car Trivia Quiz / Can You Name All 30 Movies By  |
 | ألغاز ديبو  | 220 | long | 294 | 2.2 | 18 Hard Riddles That Will Test Your IQ 🧠🔥 Can You Solve Them All? |
