@@ -1,4 +1,4 @@
-# Scoreboard – Stand 2026-12-15T06:16 (387 Abos)
+# Scoreboard – Stand 2026-12-15T06:18 (387 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
