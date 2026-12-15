@@ -1,0 +1,1940 @@
+{
+ "title": "81 Government Servers in 13 Hours",
+ "mood": "tense",
+ "cast": {
+  "hacker": {
+   "skin": "tan",
+   "outfit": "hoodie",
+   "color": "#1C1B22",
+   "hair": "short",
+   "hair_col": "#2A2A2A"
+  },
+  "agent": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#23324A",
+   "tie": "#8C2F39",
+   "hair": "short",
+   "hair_col": "#4A3A2A"
+  },
+  "researcher": {
+   "skin": "fair",
+   "outfit": "sweater",
+   "color": "#3E6B5A",
+   "hair": "curly",
+   "hair_col": "#7A4A2A",
+   "glasses": true
+  },
+  "spokes": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "tie": "#C0392B",
+   "hair": "slick",
+   "hair_col": "#1C1B22",
+   "glasses": true
+  },
+  "president": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#1F2A44",
+   "tie": "#B03A2E",
+   "hair": "slick",
+   "hair_col": "#D9B45A"
+  },
+  "admin": {
+   "skin": "brown",
+   "outfit": "tshirt",
+   "color": "#4A5D3A",
+   "hair": "curly",
+   "hair_col": "#1C1B22",
+   "beard": true
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "walk",
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hacker"
+    }
+   ],
+   "tag": "DECEMBER 9, 2026",
+   "labels": [
+    {
+     "text": "AMERICAN SERVERS",
+     "at": "american",
+     "color": "red"
+    }
+   ],
+   "s": [
+    0
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 81,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "GOVERNMENT SERVERS",
+   "icon": "lock",
+   "s": [
+    1,
+    2
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "house",
+     "label": "FEDERAL",
+     "at": 0.04
+    },
+    {
+     "name": "book",
+     "label": "COURTS",
+     "at": 0.25
+    },
+    {
+     "name": "target",
+     "label": "CITY HALLS",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "researcher",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NOT BY HAND",
+     "at": "hand",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    7
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hacker",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "AI TOOL?",
+     "at": "artificial",
+     "color": "red"
+    }
+   ],
+   "s": [
+    8
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "ARTEX",
+     "at": "artex",
+     "color": "red"
+    }
+   ],
+   "s": [
+    9
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "hacker",
+    "title": "WHO DID IT?",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "ava",
+    "title": "HOW MUCH AI?",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "s": [
+    10
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PROVEN OR DEBATED?",
+     "at": "proven",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "A Tool Called ARTEX",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ONE MONTH BACK",
+     "at": "month",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    14
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "FBI ALERT",
+     "at": 0.04,
+     "top": "NOV",
+     "text": "13"
+    },
+    {
+     "name": "warning",
+     "label": "GROWING THREAT",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    15,
+    16
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "AGENTIC",
+     "at": "agentic",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "FBI ALERT",
+    "sub": "NOVEMBER 13, 2026",
+    "at": "artex"
+   },
+   "s": [
+    17,
+    18
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "BREAK IT DOWN",
+     "at": "break",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    19
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "AI AGENT",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "TAKES ACTIONS",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    20,
+    21
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hacker",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "TOOLKIT",
+     "at": "toolkit",
+     "color": "red"
+    }
+   ],
+   "s": [
+    22
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "SCAN",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "BREAK IN",
+     "at": 0.25
+    },
+    {
+     "name": "bulb",
+     "label": "DECIDE",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    23
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "JUST GIVE A GOAL",
+     "at": "goal",
+     "color": "red"
+    }
+   ],
+   "s": [
+    24
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "MICROSOFT",
+     "text": "CHINA-ALIGNED GROUP USED ARTEX",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "REPORTED",
+    "at": "reported",
+    "color": "red"
+   },
+   "s": [
+    25
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "UNITED STATES"
+    },
+    {
+     "name": "EUROPE"
+    },
+    {
+     "name": "ASIA"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1,
+   "s": [
+    26
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NOT PROOF",
+     "at": "important",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    27,
+    28
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FBI ALERT",
+     "text": "NO LINK · NO BLAME",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "DANGER",
+    "at": "danger",
+    "color": "red"
+   },
+   "s": [
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PILING UP",
+     "at": "piling",
+     "color": "red"
+    }
+   ],
+   "s": [
+    32,
+    33
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Breaches Nobody Could Explain",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "agent",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "POSSIBLE BREACH",
+     "at": "breach",
+     "color": "red"
+    }
+   ],
+   "s": [
+    34
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "CRIME DATABASE",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "POLICE CHECKS",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    35
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "NOTHING CONFIRMED",
+     "at": "taken",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    36
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "ASSOCIATED PRESS",
+     "text": "CIA · NO CLASSIFIED INFO",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "RESOLVED",
+    "at": "resolved",
+    "color": "lime"
+   },
+   "s": [
+    37,
+    38
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "house",
+     "label": "AGRICULTURE",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "IN THE REPORTS",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    39
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "NEW YORK TIMES",
+     "text": "CHINA-LINKED HACKERS MAY HAVE USED ARTEX",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "BOMBSHELL",
+    "at": "bombshell",
+    "color": "red"
+   },
+   "s": [
+    40,
+    41
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "FIRST TIME",
+     "at": "first time",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    42
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "hacker",
+    "title": "CONFIRMED?",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "agent",
+    "title": "NOT VERIFIED",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "s": [
+    43,
+    44
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "phone",
+     "label": "NO REPLY",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "NO COMMENT",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    45,
+    46
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "spokes",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHINA ANSWERS",
+     "at": "china",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    47
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "spokes",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "DISINFORMATION",
+     "at": "disinformation",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "LIU CHANG",
+    "sub": "CHINESE EMBASSY SPOKESPERSON",
+    "at": "liu"
+   },
+   "s": [
+    48
+   ]
+  },
+  {
+   "kind": "skyline",
+   "time": "day",
+   "tag": "WASHINGTON",
+   "s": [
+    49
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "president",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "PLAYED DOWN",
+     "at": "played",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "PRESIDENT TRUMP",
+    "sub": "FOX NEWS INTERVIEW",
+    "at": "trump"
+   },
+   "s": [
+    50,
+    51
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "phone",
+     "title": "PRESIDENT TRUMP",
+     "text": "WE SPY ON CHINA, THEY SPY ON US",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "QUOTE",
+    "at": "spy",
+    "color": "gold"
+   },
+   "s": [
+    52
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "SUSPICIONS",
+     "at": 0.04
+    },
+    {
+     "name": "phone",
+     "label": "DENIALS",
+     "at": 0.25
+    },
+    {
+     "name": "hourglass",
+     "label": "FEW FACTS",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    53,
+    54
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "PAPER TRAIL",
+     "at": "paper",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    55,
+    56
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Thirteen Hours in December",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WEB SERVER",
+     "at": "web server",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    57,
+    58
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "admin",
+   "set": "office",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "IT ANSWERS YOU",
+     "at": "answers",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    59
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "MICROSOFT IIS",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "HOLE FIXED",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    60,
+    61
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "MICROSOFT UPDATE",
+     "text": "SECURITY FIX",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "NEMESIIS",
+    "at": "nemesiis",
+    "color": "gold"
+   },
+   "s": [
+    62
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "admin",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHERE TO LOOK",
+     "at": "look",
+     "color": "red"
+    }
+   ],
+   "s": [
+    63,
+    64
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "admin",
+   "set": "office",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "EXPOSED",
+     "at": "exposed",
+     "color": "red"
+    }
+   ],
+   "s": [
+    65
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "FIX RELEASED",
+     "at": 0.04,
+     "top": "DAY",
+     "text": "0"
+    },
+    {
+     "name": "clock",
+     "label": "ATTACK NEXT DAY",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    66
+   ]
+  },
+  {
+   "kind": "walk",
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hacker"
+    }
+   ],
+   "tag": "DECEMBER 9 AND 10",
+   "labels": [
+    {
+     "text": "EXPLOIT CODE",
+     "at": "exploit",
+     "color": "red"
+    }
+   ],
+   "s": [
+    67
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 13,
+    "at": 0.06,
+    "prefix": "<",
+    "suffix": ""
+   },
+   "caption": "HOURS · UNDER",
+   "icon": "clock",
+   "s": [
+    68
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "HOW DO WE KNOW?",
+     "at": "know",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    69
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ATTACKER'S RECORDS",
+     "at": "records",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "INFRAWATCH",
+    "sub": "BRITISH SECURITY FIRM",
+    "at": "infrawatch"
+   },
+   "s": [
+    70,
+    71
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "INFRAWATCH · DECEMBER 11",
+     "text": "FINDINGS SENT TO CISA",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PUBLISHED",
+    "at": "published",
+    "color": "gold"
+   },
+   "s": [
+    72
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "researcher",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "STRIKING",
+     "at": "striking",
+     "color": "red"
+    }
+   ],
+   "s": [
+    73
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 81,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "SERVERS WITH BACKDOORS",
+   "icon": "lock",
+   "s": [
+    74
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 65,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "ORGANIZATIONS",
+   "icon": "house",
+   "s": [
+    75
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "house",
+     "label": "7 FEDERAL",
+     "at": 0.04
+    },
+    {
+     "name": "book",
+     "label": "3 COURTS",
+     "at": 0.25
+    },
+    {
+     "name": "target",
+     "label": "10 STATE",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 45,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "CITIES, COUNTIES, TOWNS",
+   "icon": "house",
+   "s": [
+    79
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "WASHINGTON"
+    },
+    {
+     "name": "UNITED STATES"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1,
+   "s": [
+    80,
+    81
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "WEB SHELL",
+     "at": "shell",
+     "color": "red"
+    }
+   ],
+   "s": [
+    82,
+    83
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 123,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "WORKING WEB SHELLS",
+   "icon": "warning",
+   "s": [
+    84
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 31,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "SERVERS FULLY CONTROLLED",
+   "icon": "lock",
+   "s": [
+    85,
+    86
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SOMETHING ELSE",
+     "at": "else",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    87
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 928,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "+"
+   },
+   "caption": "TASKS RUN",
+   "icon": "clock",
+   "s": [
+    88,
+    89
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "FIND",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "BREAK IN",
+     "at": 0.25
+    },
+    {
+     "name": "laptop",
+     "label": "PLANT + TEST",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    90
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "idle",
+   "labels": [
+    {
+     "text": "NEVER TIRED",
+     "at": "tired",
+     "color": "red"
+    }
+   ],
+   "s": [
+    91
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "A LIMIT",
+     "at": "limit",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    92
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "hacker",
+    "title": "MILITARY?",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "agent",
+    "title": "NOT BROKEN",
+    "emotion": "confident",
+    "at": 0.4
+   },
+   "s": [
+    93
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "house",
+     "label": "EDGES HIT",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "CORE SAFE",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    94
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Names Come Out",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHICH AGENCIES?",
+     "at": "agencies",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    95
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "DECEMBER 14",
+     "text": "THE NAMES LEAK",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "BIGGER",
+    "at": "bigger",
+    "color": "red"
+   },
+   "s": [
+    96,
+    97
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "bulb",
+     "label": "SPACE",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "ENERGY",
+     "at": 0.25
+    },
+    {
+     "name": "book",
+     "label": "PATENTS",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    98
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "THE REGISTER",
+     "text": "NASA AND ENERGY DEPARTMENT",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "TARGETED",
+    "at": "nasa",
+    "color": "red"
+   },
+   "s": [
+    99
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 80,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "+"
+   },
+   "caption": "AGENCIES TARGETED",
+   "icon": "warning",
+   "s": [
+    100
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 9,
+   "emotion": "worried",
+   "at": 0.05,
+   "s": [
+    101
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "TWIST",
+     "at": "twist",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    102
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "photo",
+     "title": "INFRAWATCH FILES",
+     "text": "PARTLY IN CHINESE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "CLUE",
+    "at": "chinese",
+    "color": "gold"
+   },
+   "s": [
+    103,
+    104
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "researcher",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "CLUE ONLY",
+     "at": "clue",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    105,
+    106
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "MORE CAREFUL",
+     "at": "careful",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    107,
+    108
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "MICROSOFT: NO NAME",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "NO OFFICIAL BLAME",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    109,
+    110
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "hacker",
+    "title": "AI RAN IT?",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "hacker",
+    "title": "WHO WAS BEHIND?",
+    "emotion": "smug",
+    "at": 0.4
+   },
+   "s": [
+    111,
+    112,
+    113,
+    114
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "admin",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "GOOD NEWS",
+     "at": "good news",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    115,
+    116,
+    117
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "FIX RELEASED",
+     "at": 0.04,
+     "top": "DAY",
+     "text": "0"
+    },
+    {
+     "name": "hourglass",
+     "label": "INSTALLED WHEN?",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    118,
+    119
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 1,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "DAY THE ATTACKER NEEDED",
+   "icon": "clock",
+   "s": [
+    120
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NOT CONFIRMED",
+     "at": "confirmed",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    121,
+    122
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SORT THE FACTS",
+     "at": "facts",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    123,
+    124
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "MICROSOFT",
+     "text": "IIS FLAW FIXED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   },
+   "s": [
+    125
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FBI ALERT",
+     "text": "ARTEX · NOVEMBER 13",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   },
+   "s": [
+    126
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "INFRAWATCH",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "SENT TO OFFICIALS",
+     "at": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   },
+   "s": [
+    127
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "DECEMBER 14",
+     "text": "REUTERS · POLITICO · REGISTER",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   },
+   "s": [
+    128
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 81,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "DEBATED: VICTIM COUNT",
+   "icon": "warning",
+   "s": [
+    129,
+    130
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "AI ROLE?",
+     "at": 0.04
+    },
+    {
+     "name": "hourglass",
+     "label": "EVIDENCE SPLIT",
+     "at": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   },
+   "s": [
+    131,
+    132
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "hacker",
+    "title": "CHINESE-SPEAKING?",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "spokes",
+    "title": "CHINA DENIES",
+    "emotion": "confident",
+    "at": 0.4
+   },
+   "s": [
+    133,
+    134
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "photo",
+     "title": "DATA TAKEN?",
+     "text": "NOBODY SAYS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   },
+   "s": [
+    135,
+    136
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "BIGGER PICTURE",
+     "at": "bigger",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    137,
+    138
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "admin",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PATCH NOW",
+     "at": "patching",
+     "color": "red"
+    }
+   ],
+   "s": [
+    139
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "STILL BEING DUG UP"
+   },
+   "s": [
+    140,
+    141
+   ]
+  }
+ ]
+}

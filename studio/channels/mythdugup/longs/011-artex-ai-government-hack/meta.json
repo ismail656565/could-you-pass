@@ -1,0 +1,22 @@
+{
+ "title": "AI Hacking Tool ARTEX Suspected in 81 US Government Server Breaches in 13 Hours",
+ "description": "In under 13 hours on December 9 and 10, 2026, an attacker planted backdoors on 81 American government servers through a freshly patched Microsoft IIS flaw. Researchers suspect the AI hacking framework ARTEX did much of the work. Here is the timeline and what is still unknown.\nProven: Microsoft fixed the IIS flaw nicknamed NemesIIS in early December and exploitation began about a day later; the FBI warned about ARTEX on November 13; Infrawatch published its findings on December 11 and passed them to CISA; Reuters, Politico and The Register reported on December 14 that federal agencies were targeted.\nDebated: the exact victim count (81 servers, 65 organizations, per Infrawatch, not confirmed by the government), how big AI's role was, who is behind it (Infrawatch calls the Chinese-language material a linguistic clue only; China denies earlier accusations), and whether any data was taken.\nSources: Reuters, Politico, The Register, The New York Times, Associated Press, Infrawatch, IBTimes, Crypto Briefing, WJLA.\nAnimated with code, narration is synthetic. Facts as of Dec 15, 2026.",
+ "tags": [
+  "artex",
+  "ai hacking",
+  "government hack",
+  "nemesiis",
+  "microsoft iis vulnerability",
+  "infrawatch",
+  "cyberattack news",
+  "chinese hackers",
+  "cybersecurity news",
+  "news explained"
+ ],
+ "thumb": {
+  "text": "AI HACKED WASHINGTON?",
+  "hl": "AI",
+  "shot": 5,
+  "side": "left"
+ }
+}

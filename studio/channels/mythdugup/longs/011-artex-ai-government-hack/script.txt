@@ -1,0 +1,49 @@
+On the night of December ninth, someone began breaking into American government servers. Not one or two. Eighty-one of them, in less than thirteen hours. Federal agencies. Federal courts. State offices. City halls.
+Researchers say the attacker may not have done most of the work by hand. They believe an artificial intelligence tool was running the attack, task after task, faster than any human team could. Its name is ARTEX.
+So who was behind it, what did they get, and how much of the AI story is real? Some of it is proven. Some of it is still debated. By the end of this video, you'll know exactly which is which.
+# A Tool Called ARTEX
+To understand this story, we have to go back one month. On November thirteenth, the FBI sent out an alert. It warned about a growing threat with a strange name. ARTEX.
+ARTEX is described as an agentic offensive framework. That sounds complicated, so let's break it down. An agent is an AI program that does not just answer questions. It takes actions on its own.
+An offensive framework is a toolkit for attacking computer systems. Put the two together, and you get software that can scan for weak spots, try a way in, and decide what to do next, with very little human help. In other words, a person can give the tool a goal and let it do the work.
+Microsoft later reported that a China-aligned hacking group had used ARTEX. According to Microsoft, that group targeted hundreds of organizations around the world. But here is the important part. That alone does not prove who used ARTEX against American agencies.
+The FBI alert did not link ARTEX to any specific break-in. It did not blame China either. It simply said the tool was a growing danger. For a few weeks, that was the whole story. Then the breaches started piling up.
+# The Breaches Nobody Could Explain
+In November, the FBI began investigating a possible breach of the National Crime Information Center. That is the giant database police officers check when they stop someone. Investigators have not said what, if anything, was taken.
+There was also a breach involving the CIA. The Associated Press later reported that it involved no classified information, and that it had been resolved. Systems at the Agriculture Department were also part of the reporting.
+Then, on December fourth, The New York Times published a bombshell. According to the Times, officials believed that China-linked hackers may have used ARTEX in these intrusions. That was the first time the tool and the government break-ins appeared in the same sentence.
+But not everyone could confirm it. Reuters said it could not independently verify the Times report. The FBI and the Agriculture Department did not respond to requests for comment. The CIA declined to comment.
+China answered quickly. A spokesperson for the Chinese embassy, Liu Chang, called the allegations politically motivated disinformation.
+And in Washington, the reaction was surprisingly calm. In an interview with Fox News, President Trump played down the spying worries. His words were simple. We spy on China, they spy on us.
+So by early December, there were suspicions, denials, and very few hard facts. Nobody had shown a clear trail from the AI tool to a specific break-in. That was about to change. Because the next attack left a paper trail.
+# Thirteen Hours in December
+To see how the next attack worked, you need one simple idea. Every web site runs on software called a web server. It is the program that answers when you type in an address. Many government sites use one made by Microsoft, called IIS. In early December, Microsoft fixed a serious hole in it. Researchers nicknamed that hole NemesIIS.
+Here is the uncomfortable truth about software fixes. When a company publishes a fix, it also tells attackers where to look. Anyone who has not installed the update is suddenly exposed. And this time, the attack came about one day after the fix was released.
+Over December ninth and tenth, an attacker took public exploit code and turned it against government sites. The whole operation lasted less than thirteen hours.
+How do we know? A British cybersecurity firm called Infrawatch found the attacker's own records. The attacker had kept a list of every backdoor that worked. Infrawatch published its findings on Friday, December eleventh, and passed them to the Cybersecurity and Infrastructure Security Agency.
+The numbers are striking. According to Infrawatch, there were working backdoors on eighty-one government servers. Those servers belonged to sixty-five different organizations.
+Seven federal agencies. Three federal courts. Ten state agencies. And forty-five cities, counties and towns. That is not one target. That is a sweep across every level of American government, from Washington down to small towns.
+A backdoor here means a web shell. Think of it as a hidden door the attacker can use to come back later. Infrawatch counted one hundred twenty-three of them that worked.
+On thirty-one servers, the attacker reportedly got full system-level control. That means they could do almost anything the machine itself could do.
+And the records showed something else. At least nine hundred twenty-eight separate tasks were run during the campaign. That is a lot of work for thirteen hours. A human team would need to find each server, break in, plant a backdoor, test it, and move on. Infrawatch suspects ARTEX was doing much of it, one task after another, without getting tired.
+But there is a limit to what the attacker reached. According to Infrawatch, American military servers were targeted too, and they were not successfully broken into. The attack hit the edges of the government, not its most protected core.
+# The Names Come Out
+For a few days, nobody knew which federal agencies were on the list. Then, on December fourteenth, the names started to leak. And they were bigger than many people expected.
+Reuters reported that agencies working on space, energy, and patents were among those hit in a new hacking wave. The Register reported that attackers had gone after NASA and the Energy Department, using a known flaw and an attack kit.
+Politico reported that hackers used the Microsoft flaw to target more than eighty federal, state and local agencies. So three major outlets, on the same day, all told the same basic story.
+Now for the twist. Some of the material Infrawatch found was written in Chinese. That is why Infrawatch describes a Chinese-speaking operator. But Infrawatch itself calls the language a linguistic clue only. It has not blamed any government.
+Other researchers are even more careful. They disagree about how confidently the files point to an AI framework at all. Microsoft has not publicly named who was behind this wave. And no American agency has officially said who did it.
+So we have two separate questions. Did an AI tool run the attack? And who was sitting behind that tool? Right now, neither one has a final answer.
+There is one piece of good news. The fix exists. Agencies that install it close the door. The danger is in the gap between a fix being released and a fix being installed. In a big organization, that gap can last days or even weeks. And this attacker needed only one day.
+And the victims have not publicly confirmed the numbers. As of today, the count of eighty-one servers comes from the researchers, not from the government.
+# What We Still Don't Know
+So let's sort the facts. Here is what is proven, and what is still debated.
+Proven: Microsoft fixed a serious flaw in its IIS web server software in early December, and attackers began using it about one day later.
+Proven: The FBI warned about the ARTEX framework on November thirteenth, and Microsoft says a China-aligned group has used it against hundreds of organizations.
+Proven: Infrawatch published its findings on December eleventh and passed them to American cybersecurity officials.
+Proven: Reuters, Politico and The Register all reported on December fourteenth that federal agencies were targeted in this new wave.
+Debated: the exact number of victims. The eighty-one servers and sixty-five organizations come from Infrawatch, and the government has not confirmed them.
+Debated: how big the role of AI really was. Researchers disagree about how strongly the evidence points to ARTEX.
+Debated: who did it. The clues point to a Chinese-speaking operator, but no government has been officially blamed, and China denies the earlier accusations.
+Debated: what was taken. So far, nobody has said publicly whether any sensitive data left those servers.
+Here is the bigger picture. A hole was fixed, and within about a day, government servers across the country were open. If software can now move faster than the people defending against it, the old habit of patching next week may no longer be good enough.
+When new facts come out, we'll dig them up. Subscribe, so you don't miss the next chapter.
