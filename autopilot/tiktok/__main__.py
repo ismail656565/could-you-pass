@@ -231,6 +231,21 @@ def cmd_publish_test(args):
     return 0 if (res.get('final') or {}).get('status') == 'sent' else 1
 
 
+def cmd_post_now(args):
+    if not args.i_authorize_one_public_post:
+        print('refusing: pass --i-authorize-one-public-post')
+        return 1
+    item = json.loads(Path(args.item).read_text(encoding='utf-8'))
+    try:
+        res = publisher.post_now(Path(args.mp4), item, item_id=args.name)
+    except bc.BufferError as ex:
+        res = {'status': 'error', 'code': ex.code, 'message': str(ex)[:300]}
+    res['item'] = args.name
+    print(json.dumps(res, indent=1, ensure_ascii=False, default=str))
+    print('report:', _write_report('post-now', res))
+    return 0 if (res.get('final') or {}).get('status') == 'sent' else 1
+
+
 def cmd_stoptest(args):
     """Proves TIKTOK_STOP=1 blocks every write with the REAL key: live mode, one eligible pending Short,
     isolated temp DB/pending folder. Counts HTTP requests (must be 0)."""
@@ -414,6 +429,11 @@ def main(argv=None):
     pt.add_argument('--i-authorize-one-public-post', action='store_true')
     pt.add_argument('--minutes', type=int, default=6)
     sub.add_parser('stoptest')
+    pn = sub.add_parser('post-now')
+    pn.add_argument('--item', required=True)
+    pn.add_argument('--mp4', required=True)
+    pn.add_argument('--name', required=True)
+    pn.add_argument('--i-authorize-one-public-post', action='store_true')
     sub.add_parser('capacity')
     sub.add_parser('stop')
     sub.add_parser('resume')
@@ -421,7 +441,7 @@ def main(argv=None):
     c.add_argument('--yes', action='store_true')
     a = ap.parse_args(argv)
     fn = {'check': cmd_check, 'schema': cmd_schema, 'verify': cmd_verify, 'publish-test': cmd_publish_test,
-          'stoptest': cmd_stoptest, 'capacity': cmd_capacity, 'plan': lambda x: cmd_run(x, True), 'run': cmd_run, 'draft': cmd_draft,
+          'stoptest': cmd_stoptest, 'post-now': cmd_post_now, 'capacity': cmd_capacity, 'plan': lambda x: cmd_run(x, True), 'run': cmd_run, 'draft': cmd_draft,
           'status': cmd_status, 'stop': cmd_stop, 'resume': cmd_resume, 'cancel-scheduled': cmd_cancel}[a.cmd]
     return fn(a)
 

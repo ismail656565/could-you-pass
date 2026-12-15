@@ -644,6 +644,27 @@ class TestReadiness(Base):
         self.assertIsNone(publisher.tiktok_video_id(None))
 
 
+class TestPostNow(Base):
+    def test_post_now_once_automatic(self):
+        fb = FakeBuffer()
+        mp4 = self.tmp / 'missing-symbol-13.mp4'
+        mp4.write_bytes(b'ms13' * 100)
+        it = item('2026-12-15-missing-symbol-13')
+
+        def sleep(_):
+            fb.posts_db[-1].update(status='sent', externalLink='https://tiktok.com/@x/video/7719999999999999999')
+        res = publisher.post_now(mp4, it, client=fb, store=self.store, settings=self.settings('live'),
+                                 item_id='2026-12-15-missing-symbol-13', sleep=sleep)
+        self.assertEqual(res['final']['status'], 'sent')
+        self.assertEqual(str(fb.created[0]['schedulingType']), 'automatic')
+        self.assertTrue(mp4.exists())  # source render is never deleted
+        with self.assertRaises(bc.BufferError) as e:
+            publisher.post_now(mp4, it, client=fb, store=self.store, settings=self.settings('live'),
+                               item_id='missing-symbol-13', sleep=sleep)
+        self.assertEqual(e.exception.code, 'DUPLICATE')
+        self.assertEqual(len(fb.created), 1)
+
+
 class TestPipelineHook(unittest.TestCase):
     def test_autopilot_hook_is_guarded(self):
         src = (config.AP / 'autopilot.py').read_text(encoding='utf-8')

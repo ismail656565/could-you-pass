@@ -10,9 +10,13 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'check | verify | stoptest | cancel (cancel = delete OUR scheduled posts)'
+        description: 'check | verify | stoptest | cancel (cancel = delete OUR scheduled posts) | post-now'
         required: false
         default: 'check'
+      item:
+        description: 'nur für post-now: queue/done-Name, z. B. 2026-12-15-missing-symbol-13'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -34,13 +38,14 @@ jobs:
         id: req
         env:
           INPUT_ACTION: ${{ github.event.inputs.action }}
+          INPUT_ITEM: ${{ github.event.inputs.item }}
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import json
           import os
           r = json.load(open('autopilot/tiktok/ci_request.json'))
           print('action=' + (os.environ.get('INPUT_ACTION') or r.get('action', 'none')))
-          print('item=' + r.get('item', ''))
+          print('item=' + (os.environ.get('INPUT_ITEM') or r.get('item', '')))
           print('types=' + ' '.join(r.get('types', [])))
           PY
       - name: Python-Pakete
@@ -93,12 +98,12 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python -m autopilot.tiktok schema --types ${{ steps.req.outputs.types }}
       - uses: actions/setup-node@v4
-        if: steps.req.outputs.action == 'draft'
+        if: steps.req.outputs.action == 'draft' || steps.req.outputs.action == 'post-now'
         with:
           node-version: 20
           cache: npm
       - name: Short rendern (aus vorhandener Story, ohne neue Stimme)
-        if: steps.req.outputs.action == 'draft'
+        if: steps.req.outputs.action == 'draft' || steps.req.outputs.action == 'post-now'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-noto-core && fc-cache -f
           npm ci && npx remotion browser ensure
@@ -121,6 +126,16 @@ jobs:
         run: |
           ITEM="${{ steps.req.outputs.item }}"; NAME="${ITEM#????-??-??-}"
           python -m autopilot.tiktok draft --item out/qa-item.json --mp4 "out/${NAME}.mp4" --name "$ITEM" || true
+      - name: Einen Short jetzt auf TikTok posten (vom Besitzer freigegeben)
+        if: steps.req.outputs.action == 'post-now'
+        continue-on-error: true
+        timeout-minutes: 45
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          TIKTOK_MODE: live
+        run: |
+          ITEM="${{ steps.req.outputs.item }}"; NAME="${ITEM#????-??-??-}"
+          python -m autopilot.tiktok post-now --item out/qa-item.json --mp4 "out/${NAME}.mp4" --name "$ITEM" --i-authorize-one-public-post
       - name: Ergebnisse zurück auf den Zweig
         if: always()
         run: |
@@ -128,4 +143,5 @@ jobs:
           git config user.email "autopilot@users.noreply.github.com"
           for d in autopilot/tiktok/reports autopilot/tiktok/state; do [ -d "$d" ] && git add -A "$d"; done
           git commit -m "TikTok-Buffer-Test: ${{ steps.req.outputs.action }} [skip ci]" || exit 0
-          for i in 1 2 3; do git push && exit 0; git pull --rebase origin feature/tiktok-buffer; sleep 5; done
+          B="${GITHUB_REF_NAME}"
+          for i in 1 2 3; do git push origin "HEAD:$B" && exit 0; git pull --rebase origin "$B"; sleep 5; done

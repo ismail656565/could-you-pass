@@ -645,3 +645,61 @@ def publish_test(client, store, settings, *, minutes=6, poll=True, sleep=None, n
                                                     'notificationStatus', 'via', 'error', 'shareMode')},
                   tiktokVideoId=tiktok_video_id(url))
     return result
+
+
+def post_now(mp4, item, *, client=None, store=None, settings=None, item_id=None, minutes=6, poll=True, sleep=None):
+    """Owner-approved single post of one specific Short (outside the slots). Same safety as the pipeline:
+    eligibility, SHA-256 + item duplicate check, Buffer caption check, automatic publishing, no blind retry."""
+    import time
+    sleep = sleep or time.sleep
+    settings = settings or config.load()
+    store = store or Store()
+    if settings.stopped:
+        raise bc.BufferError('emergency stop active', code='STOPPED')
+    mp4 = Path(mp4)
+    info = probe(mp4)
+    why = eligibility(item, info, settings)
+    if why:
+        raise bc.BufferError('not eligible: ' + '; '.join(why), code='NOT_ELIGIBLE')
+    item_id = item_id or mp4.stem
+    sha = sha256_file(mp4)
+    if store.by_sha(sha) or store.item_published(item_id):
+        raise bc.BufferError(f'{item_id} is already in the TikTok history – not posted twice', code='DUPLICATE')
+    client = client or bc.BufferClient(config.api_key(), rate_floor=settings.rate_floor, log=log)
+    org, channel = discover(client, settings, store)
+    ch = client.channel(channel) or {}
+    if ch.get('isDisconnected') or ch.get('isLocked'):
+        raise bc.BufferError('TikTok channel disconnected or locked in Buffer', code='CHANNEL')
+    caption = captions.build(item)
+    hit, stt = find_post_by_text(client, org, channel, caption, statuses=('scheduled', 'sent', 'draft'))
+    if hit:
+        raise bc.BufferError(f'same caption already {stt} on Buffer ({hit.get("id")})', code='DUPLICATE')
+    up = item.get('uploaded') or {}
+    vid = store.add(sha256=sha, item_id=item_id, item_date=item_id[:10], publish_at=item.get('publishAt') or '',
+                    mp4_name=mp4.name, title=(item.get('youtube') or {}).get('title'), width=info['width'],
+                    height=info['height'], duration=info['duration'], qa_json=item.get('qa') or {}, caption=caption,
+                    youtube_video_id=up.get('videoId'), youtube_status='uploaded' if up.get('videoId') else None)
+    store.event(vid, 'info', 'owner-approved single post (post-now)')
+    due = dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=minutes)
+    st = publish_one(client, store, store.get(vid), org, channel, settings, due=due, mode='live', pending_dir=mp4.parent)
+    row = store.get(vid)
+    res = {'status': st, 'postId': row['post_id'], 'dueAt': row['due_at'], 'schedulingType': row['scheduling_type'],
+           'caption': caption}
+    if not poll or st != 'scheduled':
+        return res
+    final, waited = {}, 0
+    while waited <= (minutes + 30) * 60:
+        sleep(60)
+        waited += 60
+        final = client.get_post(row['post_id']) or {}
+        if final.get('status') in ('sent', 'error'):
+            break
+    status = final.get('status') or 'scheduled'
+    url = final.get('externalLink')
+    store.update(vid, tiktok_status=status if status in ('sent', 'error') else 'scheduled', tiktok_url=url,
+                 sent_at=final.get('sentAt'), scheduling_type=final.get('schedulingType') or row['scheduling_type'],
+                 last_error=(final.get('error') or {}).get('message'))
+    store.event(vid, 'info' if status == 'sent' else 'warn', f'post-now final status {status} {url or ""}')
+    res.update(final={k: final.get(k) for k in ('status', 'sentAt', 'externalLink', 'schedulingType', 'notificationStatus', 'error')},
+               tiktokVideoId=tiktok_video_id(url))
+    return res
