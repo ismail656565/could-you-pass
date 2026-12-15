@@ -1,0 +1,17 @@
+{
+ "run": {
+  "mode": "live",
+  "stopped": true,
+  "note": "emergency stop active",
+  "created": [],
+  "planned": [],
+  "errors": []
+ },
+ "make_draft": "STOPPED",
+ "publish_test": "STOPPED",
+ "historyStatus": [
+  "pending"
+ ],
+ "httpRequestsToBuffer": 0,
+ "ok": true
+}
