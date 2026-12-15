@@ -1,25 +1,7 @@
 {
- "fetched": "2026-12-14T02:25",
+ "fetched": "2026-12-15T03:36",
  "groups": {
   "short.format": {
-   "6+ Fragen": {
-    "n": 12,
-    "avgViews": 531,
-    "medianViews": 254,
-    "bestViews": 1071,
-    "stayed": 47.6,
-    "avgPct": 55.2,
-    "subs": 4.0
-   },
-   "VS-Vergleich": {
-    "n": 2,
-    "avgViews": 181,
-    "medianViews": 181,
-    "bestViews": 200,
-    "stayed": 44.0,
-    "avgPct": 54.3,
-    "subs": 0
-   },
    "Karten-VS (TrueSize)": {
     "n": 7,
     "avgViews": 939,
@@ -29,14 +11,32 @@
     "avgPct": 78.4,
     "subs": 3.0
    },
+   "6+ Fragen": {
+    "n": 11,
+    "avgViews": 565,
+    "medianViews": 303,
+    "bestViews": 1071,
+    "stayed": 48.1,
+    "avgPct": 56.6,
+    "subs": 4.0
+   },
+   "VS-Vergleich": {
+    "n": 1,
+    "avgViews": 162,
+    "medianViews": 162,
+    "bestViews": 162,
+    "stayed": 46.9,
+    "avgPct": 47.6,
+    "subs": 0
+   },
    "3 Fragen": {
-    "n": 54,
-    "avgViews": 3917,
-    "medianViews": 2628,
-    "bestViews": 14233,
-    "stayed": 56.0,
-    "avgPct": 83.3,
-    "subs": 419.0
+    "n": 57,
+    "avgViews": 3853,
+    "medianViews": 2600,
+    "bestViews": 14234,
+    "stayed": 55.7,
+    "avgPct": 84.1,
+    "subs": 426.0
    },
    "Wahr/Falsch": {
     "n": 1,
@@ -58,32 +58,14 @@
    }
   },
   "short.topic": {
-   "EUROPE QUIZ": {
-    "n": 1,
-    "avgViews": 163,
-    "medianViews": 163,
-    "bestViews": 163,
-    "stayed": 42.9,
-    "avgPct": 39.6,
-    "subs": 0
-   },
-   "WHICH HAS MORE PEOPLE?": {
-    "n": 1,
-    "avgViews": 200,
-    "medianViews": 200,
-    "bestViews": 200,
-    "stayed": 41.0,
-    "avgPct": 61.0,
-    "subs": 0
-   },
    "–": {
-    "n": 60,
-    "avgViews": 3594,
-    "medianViews": 2404,
-    "bestViews": 14233,
-    "stayed": 55.1,
-    "avgPct": 82.9,
-    "subs": 416.0
+    "n": 63,
+    "avgViews": 3551,
+    "medianViews": 2481,
+    "bestViews": 14234,
+    "stayed": 54.8,
+    "avgPct": 83.7,
+    "subs": 423.0
    },
    "ANIMAL QUIZ": {
     "n": 1,
@@ -204,9 +186,9 @@
    },
    "WHO'S IN THE DARK?": {
     "n": 1,
-    "avgViews": 2487,
-    "medianViews": 2487,
-    "bestViews": 2487,
+    "avgViews": 2490,
+    "medianViews": 2490,
+    "bestViews": 2490,
     "stayed": 61.5,
     "avgPct": 70.1,
     "subs": 6.0
@@ -222,23 +204,23 @@
    }
   },
   "short.layout": {
-   "atlas": {
-    "n": 9,
-    "avgViews": 345,
-    "medianViews": 163,
-    "bestViews": 1051,
-    "stayed": 44.2,
-    "avgPct": 56.3,
-    "subs": 1.0
-   },
    "comic": {
-    "n": 61,
-    "avgViews": 3575,
-    "medianViews": 2487,
-    "bestViews": 14233,
-    "stayed": 55.2,
-    "avgPct": 82.7,
-    "subs": 422.0
+    "n": 64,
+    "avgViews": 3535,
+    "medianViews": 2486,
+    "bestViews": 14234,
+    "stayed": 54.9,
+    "avgPct": 83.4,
+    "subs": 429.0
+   },
+   "atlas": {
+    "n": 7,
+    "avgViews": 392,
+    "medianViews": 162,
+    "bestViews": 1051,
+    "stayed": 44.9,
+    "avgPct": 58.0,
+    "subs": 1.0
    },
    "pop": {
     "n": 3,
@@ -269,125 +251,116 @@
    }
   },
   "short.music": {
-   "game-show.wav": {
-    "n": 28,
-    "avgViews": 1955,
-    "medianViews": 1068,
-    "bestViews": 8626,
-    "stayed": 52.8,
-    "avgPct": 70.4,
-    "subs": 125.0
-   },
    "world-trip.wav": {
-    "n": 9,
-    "avgViews": 771,
-    "medianViews": 991,
+    "n": 8,
+    "avgViews": 842,
+    "medianViews": 1011,
     "bestViews": 1221,
-    "stayed": 47.8,
-    "avgPct": 73.1,
+    "stayed": 48.6,
+    "avgPct": 74.6,
     "subs": 3.0
+   },
+   "game-show.wav": {
+    "n": 27,
+    "avgViews": 2022,
+    "medianViews": 1071,
+    "bestViews": 8632,
+    "stayed": 53.2,
+    "avgPct": 71.6,
+    "subs": 125.0
    },
    "brain-pulse.wav": {
     "n": 3,
-    "avgViews": 9933,
-    "medianViews": 8823,
-    "bestViews": 14233,
+    "avgViews": 9934,
+    "medianViews": 8824,
+    "bestViews": 14234,
     "stayed": 55.5,
     "avgPct": 93.1,
     "subs": 101.0
    },
    "music-tension.wav": {
-    "n": 36,
-    "avgViews": 3656,
-    "medianViews": 2402,
-    "bestViews": 13843,
-    "stayed": 55.8,
-    "avgPct": 80.6,
-    "subs": 196.0
+    "n": 39,
+    "avgViews": 3582,
+    "medianViews": 2481,
+    "bestViews": 14069,
+    "stayed": 55.4,
+    "avgPct": 81.9,
+    "subs": 203.0
    },
    "ladder-groove.wav": {
     "n": 1,
-    "avgViews": 1872,
-    "medianViews": 1872,
-    "bestViews": 1872,
-    "stayed": 44.2,
-    "avgPct": 63.5,
+    "avgViews": 1878,
+    "medianViews": 1878,
+    "bestViews": 1878,
+    "stayed": 44.3,
+    "avgPct": 64.1,
     "subs": 1.0
    }
   },
   "short.slot": {
-   "16:00": {
-    "n": 28,
-    "avgViews": 2274,
-    "medianViews": 1207,
-    "bestViews": 13843,
-    "stayed": 52.1,
-    "avgPct": 70.3,
-    "subs": 96.0
-   },
    "21:00": {
     "n": 28,
-    "avgViews": 1873,
-    "medianViews": 1391,
-    "bestViews": 5403,
-    "stayed": 53.3,
-    "avgPct": 77.5,
-    "subs": 83.0
+    "avgViews": 1963,
+    "medianViews": 1644,
+    "bestViews": 5405,
+    "stayed": 53.5,
+    "avgPct": 78.2,
+    "subs": 86.0
+   },
+   "16:00": {
+    "n": 28,
+    "avgViews": 2398,
+    "medianViews": 1370,
+    "bestViews": 14069,
+    "stayed": 52.4,
+    "avgPct": 72.1,
+    "subs": 100.0
    },
    "12:00": {
     "n": 15,
-    "avgViews": 5055,
-    "medianViews": 4628,
-    "bestViews": 14233,
-    "stayed": 56.7,
-    "avgPct": 82.0,
-    "subs": 169.0
+    "avgViews": 5090,
+    "medianViews": 4632,
+    "bestViews": 14234,
+    "stayed": 56.5,
+    "avgPct": 84.6,
+    "subs": 168.0
    },
    "14:00": {
-    "n": 1,
-    "avgViews": 2024,
-    "medianViews": 2024,
+    "n": 2,
+    "avgViews": 1600,
+    "medianViews": 1600,
     "bestViews": 2024,
-    "stayed": 55.8,
-    "avgPct": 84.6,
-    "subs": 10.0
+    "stayed": 56.4,
+    "avgPct": 84.3,
+    "subs": 11.0
    },
    "18:00": {
     "n": 3,
-    "avgViews": 3996,
-    "medianViews": 2487,
-    "bestViews": 8261,
+    "avgViews": 3998,
+    "medianViews": 2490,
+    "bestViews": 8262,
     "stayed": 54.7,
-    "avgPct": 77.8,
+    "avgPct": 77.7,
     "subs": 25.0
    },
    "15:00": {
     "n": 2,
-    "avgViews": 9523,
-    "medianViews": 9523,
-    "bestViews": 10462,
+    "avgViews": 9526,
+    "medianViews": 9526,
+    "bestViews": 10465,
     "stayed": 52.8,
     "avgPct": 93.6,
     "subs": 43.0
    }
   },
   "long.format": {
-   "30 Fragen": {
-    "n": 2,
-    "avgViews": 24,
-    "medianViews": 24,
-    "bestViews": 37,
-    "stayed": 58.8,
-    "avgPct": 32.7,
-    "subs": 0
-   },
    "0 Fragen": {
     "n": 5,
-    "avgViews": 151,
-    "medianViews": 156,
-    "bestViews": 216,
-    "stayed": 62.0,
-    "avgPct": 23.1,
+    "avgViews": 154,
+    "medianViews": 160,
+    "bestViews": 215,
+    "stayed": 62.2,
+    "avgPct": 23.6,
     "subs": 4.0
    },
    "12 Fragen": {
@@ -401,31 +374,22 @@
    },
    "50 Fragen": {
     "n": 2,
-    "avgViews": 102,
-    "medianViews": 102,
+    "avgViews": 103,
+    "medianViews": 103,
     "bestViews": 108,
-    "stayed": 60.6,
-    "avgPct": 29.8,
+    "stayed": 60.8,
+    "avgPct": 29.5,
     "subs": 0
    }
   },
   "long.topic": {
-   "Emoji-Raten": {
-    "n": 1,
-    "avgViews": 37,
-    "medianViews": 37,
-    "bestViews": 37,
-    "stayed": 67.6,
-    "avgPct": 18.9,
-    "subs": 0
-   },
    "Sonstiges": {
-    "n": 4,
-    "avgViews": 65,
-    "medianViews": 70,
+    "n": 3,
+    "avgViews": 84,
+    "medianViews": 98,
     "bestViews": 108,
-    "stayed": 54.5,
-    "avgPct": 34.0,
+    "stayed": 56.1,
+    "avgPct": 29.7,
     "subs": 2.0
    },
    "IQ-Titel": {
@@ -439,169 +403,112 @@
    },
    "Geografie": {
     "n": 3,
-    "avgViews": 169,
-    "medianViews": 156,
-    "bestViews": 216,
-    "stayed": 72.4,
-    "avgPct": 20.1,
+    "avgViews": 173,
+    "medianViews": 160,
+    "bestViews": 215,
+    "stayed": 72.7,
+    "avgPct": 20.9,
     "subs": 2.0
    },
    "Can-You-Pass-Test": {
     "n": 1,
-    "avgViews": 204,
-    "medianViews": 204,
-    "bestViews": 204,
-    "stayed": 46.0,
-    "avgPct": 25.3,
+    "avgViews": 205,
+    "medianViews": 205,
+    "bestViews": 205,
+    "stayed": 46.3,
+    "avgPct": 25.1,
     "subs": 0
    }
   },
   "long.layout": {
-   "tvshow": {
-    "n": 3,
-    "avgViews": 128,
-    "medianViews": 108,
-    "bestViews": 240,
-    "stayed": 66.9,
-    "avgPct": 18.5,
-    "subs": 0
-   },
    "comic": {
     "n": 5,
-    "avgViews": 151,
-    "medianViews": 156,
-    "bestViews": 216,
-    "stayed": 62.0,
-    "avgPct": 23.1,
+    "avgViews": 154,
+    "medianViews": 160,
+    "bestViews": 215,
+    "stayed": 62.2,
+    "avgPct": 23.6,
     "subs": 4.0
    },
+   "tvshow": {
+    "n": 2,
+    "avgViews": 174,
+    "medianViews": 174,
+    "bestViews": 240,
+    "stayed": 66.5,
+    "avgPct": 18.2,
+    "subs": 0
+   },
    "exam": {
-    "n": 3,
-    "avgViews": 47,
-    "medianViews": 35,
-    "bestViews": 95,
-    "stayed": 61.4,
-    "avgPct": 35.5,
+    "n": 2,
+    "avgViews": 66,
+    "medianViews": 66,
+    "bestViews": 98,
+    "stayed": 67.3,
+    "avgPct": 29.7,
     "subs": 0
    }
   },
   "long.music": {
    "world-trip.wav": {
-    "n": 3,
-    "avgViews": 31,
-    "medianViews": 37,
+    "n": 1,
+    "avgViews": 45,
+    "medianViews": 45,
     "bestViews": 45,
-    "stayed": 54.8,
-    "avgPct": 31.9,
+    "stayed": 46.7,
+    "avgPct": 30.1,
     "subs": 2.0
    },
    "game-show.wav": {
     "n": 3,
-    "avgViews": 177,
-    "medianViews": 156,
+    "avgViews": 181,
+    "medianViews": 160,
     "bestViews": 240,
     "stayed": 76.5,
-    "avgPct": 18.0,
+    "avgPct": 18.9,
     "subs": 1.0
    },
    "brain-pulse.wav": {
     "n": 3,
-    "avgViews": 79,
-    "medianViews": 95,
+    "avgViews": 80,
+    "medianViews": 98,
     "bestViews": 108,
-    "stayed": 63.3,
-    "avgPct": 28.3,
+    "stayed": 63.4,
+    "avgPct": 28.2,
     "subs": 0
    },
    "music-tension.wav": {
     "n": 1,
-    "avgViews": 204,
-    "medianViews": 204,
-    "bestViews": 204,
-    "stayed": 46.0,
-    "avgPct": 25.3,
+    "avgViews": 205,
+    "medianViews": 205,
+    "bestViews": 205,
+    "stayed": 46.3,
+    "avgPct": 25.1,
     "subs": 0
    },
    "–": {
     "n": 1,
-    "avgViews": 216,
-    "medianViews": 216,
-    "bestViews": 216,
-    "stayed": 65.1,
-    "avgPct": 17.5,
+    "avgViews": 215,
+    "medianViews": 215,
+    "bestViews": 215,
+    "stayed": 65.9,
+    "avgPct": 17.3,
     "subs": 1.0
    }
   },
   "long.slot": {
    "14:00": {
-    "n": 11,
-    "avgViews": 117,
-    "medianViews": 108,
+    "n": 9,
+    "avgViews": 139,
+    "medianViews": 143,
     "bestViews": 240,
-    "stayed": 63.2,
-    "avgPct": 25.2,
+    "stayed": 64.3,
+    "avgPct": 23.7,
     "subs": 4.0
    }
   }
  },
  "videos": [
-  {
-   "file": "2026-11-11-country-emoji-30-1.json",
-   "id": "country-emoji-30-1",
-   "videoId": "8AUQEyKrHwQ",
-   "kind": "long",
-   "title": "Guess the Country by Emoji: 30 Rounds From Easy to Legend 🌍",
-   "format": "30 Fragen",
-   "topic": "Emoji-Raten",
-   "layout": "tvshow",
-   "music": "world-trip.wav",
-   "slot": "14:00",
-   "publicViews": 37.0,
-   "engagedShare": 0.676,
-   "avgPct": 18.95,
-   "subs": 0.0,
-   "durationSec": 424,
-   "ageDays": 29.8,
-   "search": null
-  },
-  {
-   "file": "2026-11-13-six-q-genius-europe.json",
-   "id": "six-q-genius-europe",
-   "videoId": "L65ciJxD4Xc",
-   "kind": "short",
-   "title": "Only Geniuses Get 6/6 🧠 Europe Quiz #shorts",
-   "format": "6+ Fragen",
-   "topic": "EUROPE QUIZ",
-   "layout": "atlas",
-   "music": "game-show.wav",
-   "slot": "16:00",
-   "publicViews": 163.0,
-   "engagedShare": 0.429,
-   "avgPct": 39.56,
-   "subs": 0.0,
-   "durationSec": 58,
-   "ageDays": 30.8,
-   "search": null
-  },
-  {
-   "file": "2026-11-13-vs-more-people-3.json",
-   "id": "vs-more-people-3",
-   "videoId": "mQZpr4jsaog",
-   "kind": "short",
-   "title": "Which Country Has More People? Round 3 – 90% Fail 👥 #shorts",
-   "format": "VS-Vergleich",
-   "topic": "WHICH HAS MORE PEOPLE?",
-   "layout": "atlas",
-   "music": "world-trip.wav",
-   "slot": "21:00",
-   "publicViews": 200.0,
-   "engagedShare": 0.41,
-   "avgPct": 61.03000000000001,
-   "subs": 0.0,
-   "durationSec": 42,
-   "ageDays": 30.5,
-   "search": null
-  },
   {
    "file": "2026-11-14-map-lie-2.json",
    "id": "map-lie-2",
@@ -618,7 +525,7 @@
    "avgPct": 74.1,
    "subs": 0.0,
    "durationSec": 38,
-   "ageDays": 29.5,
+   "ageDays": 30.3,
    "search": null
   },
   {
@@ -637,7 +544,7 @@
    "avgPct": 46.52,
    "subs": 0.0,
    "durationSec": 50,
-   "ageDays": 29.8,
+   "ageDays": 30.5,
    "search": null
   },
   {
@@ -656,7 +563,7 @@
    "avgPct": 43.49,
    "subs": 0.0,
    "durationSec": 55,
-   "ageDays": 28.8,
+   "ageDays": 29.5,
    "search": null
   },
   {
@@ -675,7 +582,7 @@
    "avgPct": 47.57,
    "subs": 0.0,
    "durationSec": 42,
-   "ageDays": 28.5,
+   "ageDays": 29.3,
    "search": null
   },
   {
@@ -694,7 +601,7 @@
    "avgPct": 33.85,
    "subs": 0.0,
    "durationSec": 56,
-   "ageDays": 27.8,
+   "ageDays": 28.5,
    "search": null
   },
   {
@@ -713,7 +620,7 @@
    "avgPct": 57.830000000000005,
    "subs": 0.0,
    "durationSec": 55,
-   "ageDays": 27.5,
+   "ageDays": 28.3,
    "search": null
   },
   {
@@ -732,7 +639,7 @@
    "avgPct": 30.130000000000003,
    "subs": 2.0,
    "durationSec": 217,
-   "ageDays": 26.8,
+   "ageDays": 27.6,
    "search": null
   },
   {
@@ -751,7 +658,7 @@
    "avgPct": 80.06,
    "subs": 0.0,
    "durationSec": 58,
-   "ageDays": 26.8,
+   "ageDays": 27.5,
    "search": null
   },
   {
@@ -770,7 +677,7 @@
    "avgPct": 56.31,
    "subs": 0.0,
    "durationSec": 50,
-   "ageDays": 26.5,
+   "ageDays": 27.3,
    "search": null
   },
   {
@@ -789,7 +696,7 @@
    "avgPct": 71.19,
    "subs": 2.0,
    "durationSec": 38,
-   "ageDays": 25.8,
+   "ageDays": 26.5,
    "search": null
   },
   {
@@ -808,7 +715,7 @@
    "avgPct": 68.68,
    "subs": 1.0,
    "durationSec": 41,
-   "ageDays": 25.5,
+   "ageDays": 26.3,
    "search": null
   },
   {
@@ -827,7 +734,7 @@
    "avgPct": 11.43,
    "subs": 0.0,
    "durationSec": 400,
-   "ageDays": 24.7,
+   "ageDays": 25.4,
    "search": null
   },
   {
@@ -846,7 +753,7 @@
    "avgPct": 71.87,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 24.5,
+   "ageDays": 25.3,
    "search": null
   },
   {
@@ -865,7 +772,7 @@
    "avgPct": 61.85000000000001,
    "subs": 0.0,
    "durationSec": 43,
-   "ageDays": 24.7,
+   "ageDays": 25.5,
    "search": null
   },
   {
@@ -884,7 +791,7 @@
    "avgPct": 73.69,
    "subs": 1.0,
    "durationSec": 36,
-   "ageDays": 23.5,
+   "ageDays": 24.3,
    "search": null
   },
   {
@@ -903,7 +810,7 @@
    "avgPct": 60.760000000000005,
    "subs": 1.0,
    "durationSec": 44,
-   "ageDays": 23.8,
+   "ageDays": 24.5,
    "search": null
   },
   {
@@ -922,7 +829,7 @@
    "avgPct": 74.29,
    "subs": 1.0,
    "durationSec": 36,
-   "ageDays": 22.5,
+   "ageDays": 23.3,
    "search": null
   },
   {
@@ -941,7 +848,7 @@
    "avgPct": 42.05,
    "subs": 0.0,
    "durationSec": 42,
-   "ageDays": 22.8,
+   "ageDays": 23.5,
    "search": null
   },
   {
@@ -960,7 +867,7 @@
    "avgPct": 24.99,
    "subs": 0.0,
    "durationSec": 664,
-   "ageDays": 22.8,
+   "ageDays": 23.6,
    "search": null
   },
   {
@@ -979,7 +886,7 @@
    "avgPct": 84.37,
    "subs": 20.0,
    "durationSec": 34,
-   "ageDays": 21.8,
+   "ageDays": 22.5,
    "search": null
   },
   {
@@ -998,7 +905,7 @@
    "avgPct": 80.27,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 21.5,
+   "ageDays": 22.3,
    "search": null
   },
   {
@@ -1012,12 +919,12 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "16:00",
-   "publicViews": 2814.0,
+   "publicViews": 2815.0,
    "engagedShare": 0.551,
    "avgPct": 80.74,
    "subs": 13.0,
    "durationSec": 34,
-   "ageDays": 20.8,
+   "ageDays": 21.5,
    "search": null
   },
   {
@@ -1036,7 +943,7 @@
    "avgPct": 83.83,
    "subs": 1.0,
    "durationSec": 36,
-   "ageDays": 20.5,
+   "ageDays": 21.3,
    "search": null
   },
   {
@@ -1055,7 +962,7 @@
    "avgPct": 94.32,
    "subs": 2.0,
    "durationSec": 35,
-   "ageDays": 19.8,
+   "ageDays": 20.5,
    "search": null
   },
   {
@@ -1074,7 +981,7 @@
    "avgPct": 25.480000000000004,
    "subs": 0.0,
    "durationSec": 270,
-   "ageDays": 19.8,
+   "ageDays": 20.6,
    "search": null
   },
   {
@@ -1093,7 +1000,7 @@
    "avgPct": 90.81,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 19.5,
+   "ageDays": 20.3,
    "search": null
   },
   {
@@ -1108,11 +1015,11 @@
    "music": "game-show.wav",
    "slot": "21:00",
    "publicViews": 3980.0,
-   "engagedShare": 0.602,
-   "avgPct": 89.4,
+   "engagedShare": 0.601,
+   "avgPct": 89.41,
    "subs": 4.0,
    "durationSec": 29,
-   "ageDays": 18.6,
+   "ageDays": 19.3,
    "search": null
   },
   {
@@ -1131,7 +1038,7 @@
    "avgPct": 55.99000000000001,
    "subs": 0.0,
    "durationSec": 44,
-   "ageDays": 18.8,
+   "ageDays": 19.5,
    "search": null
   },
   {
@@ -1145,12 +1052,12 @@
    "layout": "exam",
    "music": "brain-pulse.wav",
    "slot": "14:00",
-   "publicViews": 95.0,
-   "engagedShare": 0.656,
-   "avgPct": 34.53,
+   "publicViews": 98.0,
+   "engagedShare": 0.66,
+   "avgPct": 34.01,
    "subs": 0.0,
    "durationSec": 662,
-   "ageDays": 17.8,
+   "ageDays": 18.6,
    "search": null
   },
   {
@@ -1164,12 +1071,12 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "16:00",
-   "publicViews": 5094.0,
+   "publicViews": 5096.0,
    "engagedShare": 0.569,
    "avgPct": 88.18,
    "subs": 5.0,
    "durationSec": 28,
-   "ageDays": 17.8,
+   "ageDays": 18.5,
    "search": null
   },
   {
@@ -1188,7 +1095,7 @@
    "avgPct": 99.25,
    "subs": 8.0,
    "durationSec": 30,
-   "ageDays": 17.5,
+   "ageDays": 18.3,
    "search": null
   },
   {
@@ -1207,7 +1114,7 @@
    "avgPct": 88.99,
    "subs": 6.0,
    "durationSec": 29,
-   "ageDays": 17.6,
+   "ageDays": 18.4,
    "search": null
   },
   {
@@ -1221,12 +1128,12 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "16:00",
-   "publicViews": 8626.0,
+   "publicViews": 8632.0,
    "engagedShare": 0.581,
-   "avgPct": 91.67,
+   "avgPct": 91.63,
    "subs": 16.0,
    "durationSec": 28,
-   "ageDays": 16.8,
+   "ageDays": 17.5,
    "search": null
   },
   {
@@ -1240,12 +1147,12 @@
    "layout": "comic",
    "music": "brain-pulse.wav",
    "slot": "12:00",
-   "publicViews": 14233.0,
+   "publicViews": 14234.0,
    "engagedShare": 0.558,
-   "avgPct": 90.79,
+   "avgPct": 90.78,
    "subs": 59.0,
    "durationSec": 30,
-   "ageDays": 16.9,
+   "ageDays": 17.7,
    "search": null
   },
   {
@@ -1264,7 +1171,7 @@
    "avgPct": 89.57,
    "subs": 9.0,
    "durationSec": 29,
-   "ageDays": 16.5,
+   "ageDays": 17.3,
    "search": null
   },
   {
@@ -1278,12 +1185,12 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "14:00",
-   "publicViews": 156.0,
-   "engagedShare": 0.702,
-   "avgPct": 25.650000000000002,
+   "publicViews": 160.0,
+   "engagedShare": 0.699,
+   "avgPct": 27.690000000000005,
    "subs": 0.0,
    "durationSec": 646,
-   "ageDays": 15.8,
+   "ageDays": 16.6,
    "search": null
   },
   {
@@ -1302,7 +1209,7 @@
    "avgPct": 84.96,
    "subs": 6.0,
    "durationSec": 29,
-   "ageDays": 15.8,
+   "ageDays": 16.5,
    "search": null
   },
   {
@@ -1321,7 +1228,7 @@
    "avgPct": 92.91,
    "subs": 7.0,
    "durationSec": 29,
-   "ageDays": 15.9,
+   "ageDays": 16.7,
    "search": null
   },
   {
@@ -1335,12 +1242,12 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "21:00",
-   "publicViews": 5403.0,
+   "publicViews": 5405.0,
    "engagedShare": 0.572,
-   "avgPct": 89.94,
+   "avgPct": 89.93,
    "subs": 15.0,
    "durationSec": 30,
-   "ageDays": 15.5,
+   "ageDays": 16.3,
    "search": null
   },
   {
@@ -1359,7 +1266,7 @@
    "avgPct": 99.5,
    "subs": 0.0,
    "durationSec": 27,
-   "ageDays": 14.8,
+   "ageDays": 15.5,
    "search": null
   },
   {
@@ -1373,12 +1280,12 @@
    "layout": "comic",
    "music": "brain-pulse.wav",
    "slot": "12:00",
-   "publicViews": 8823.0,
+   "publicViews": 8824.0,
    "engagedShare": 0.553,
-   "avgPct": 95.66,
+   "avgPct": 95.65,
    "subs": 35.0,
    "durationSec": 28,
-   "ageDays": 14.9,
+   "ageDays": 15.7,
    "search": null
   },
   {
@@ -1394,10 +1301,10 @@
    "slot": "21:00",
    "publicViews": 3490.0,
    "engagedShare": 0.605,
-   "avgPct": 88.84,
+   "avgPct": 88.83,
    "subs": 7.0,
    "durationSec": 28,
-   "ageDays": 14.5,
+   "ageDays": 15.3,
    "search": null
   },
   {
@@ -1416,7 +1323,7 @@
    "avgPct": 84.57,
    "subs": 10.0,
    "durationSec": 29,
-   "ageDays": 14.8,
+   "ageDays": 15.6,
    "search": null
   },
   {
@@ -1435,7 +1342,7 @@
    "avgPct": 86.49,
    "subs": 3.0,
    "durationSec": 27,
-   "ageDays": 13.8,
+   "ageDays": 14.5,
    "search": null
   },
   {
@@ -1449,12 +1356,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 2529.0,
+   "publicViews": 2530.0,
    "engagedShare": 0.564,
    "avgPct": 89.14,
    "subs": 7.0,
    "durationSec": 29,
-   "ageDays": 13.9,
+   "ageDays": 14.7,
    "search": null
   },
   {
@@ -1470,10 +1377,29 @@
    "slot": "21:00",
    "publicViews": 2655.0,
    "engagedShare": 0.582,
-   "avgPct": 84.72,
+   "avgPct": 84.7,
    "subs": 8.0,
    "durationSec": 29,
-   "ageDays": 13.5,
+   "ageDays": 14.3,
+   "search": null
+  },
+  {
+   "file": "2026-11-30-upside-down-2.json",
+   "id": "upside-down-2",
+   "videoId": "CC7DgW6xbGQ",
+   "kind": "short",
+   "title": "Upside Down Flag Quiz #2: Spot the Real UK Flag 🙃 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "14:00",
+   "publicViews": 1175.0,
+   "engagedShare": 0.57,
+   "avgPct": 84.09,
+   "subs": 1.0,
+   "durationSec": 30,
+   "ageDays": 14.6,
    "search": null
   },
   {
@@ -1488,11 +1414,11 @@
    "music": "music-tension.wav",
    "slot": "16:00",
    "publicViews": 145.0,
-   "engagedShare": 0.418,
-   "avgPct": 78.5,
+   "engagedShare": 0.42,
+   "avgPct": 77.73,
    "subs": 0.0,
    "durationSec": 28,
-   "ageDays": 12.8,
+   "ageDays": 13.5,
    "search": null
   },
   {
@@ -1508,29 +1434,10 @@
    "slot": "18:00",
    "publicViews": 1241.0,
    "engagedShare": 0.459,
-   "avgPct": 70.89,
+   "avgPct": 70.81,
    "subs": 3.0,
    "durationSec": 29,
-   "ageDays": 12.7,
-   "search": null
-  },
-  {
-   "file": "2026-12-01-missing-symbol-5.json",
-   "id": "missing-symbol-5",
-   "videoId": "EDry2ZADEww",
-   "kind": "short",
-   "title": "Missing Symbol Flag Quiz #5: Spot the Real Lesotho 🔍 #shorts",
-   "format": "3 Fragen",
-   "topic": "–",
-   "layout": "comic",
-   "music": "music-tension.wav",
-   "slot": "12:00",
-   "publicViews": 1805.0,
-   "engagedShare": 0.565,
-   "avgPct": 75.85,
-   "subs": 2.0,
-   "durationSec": 28,
-   "ageDays": 12.9,
+   "ageDays": 13.4,
    "search": null
   },
   {
@@ -1544,31 +1451,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 2244.0,
+   "publicViews": 2249.0,
    "engagedShare": 0.562,
-   "avgPct": 81.49,
+   "avgPct": 81.51,
    "subs": 2.0,
    "durationSec": 28,
-   "ageDays": 12.5,
-   "search": null
-  },
-  {
-   "file": "2026-12-01-science-quiz-30-1.json",
-   "id": "science-quiz-30-1",
-   "videoId": "h1pQb-z0jc0",
-   "kind": "long",
-   "title": "Science Quiz in 6 Minutes: Can You Get 20/30? 🔬",
-   "format": "30 Fragen",
-   "topic": "Sonstiges",
-   "layout": "exam",
-   "music": "world-trip.wav",
-   "slot": "14:00",
-   "publicViews": 12.0,
-   "engagedShare": 0.5,
-   "avgPct": 46.49,
-   "subs": 0.0,
-   "durationSec": 366,
-   "ageDays": 12.8,
+   "ageDays": 13.3,
    "search": null
   },
   {
@@ -1587,7 +1475,7 @@
    "avgPct": 81.17,
    "subs": 4.0,
    "durationSec": 28,
-   "ageDays": 11.8,
+   "ageDays": 12.5,
    "search": null
   },
   {
@@ -1603,10 +1491,10 @@
    "slot": "12:00",
    "publicViews": 3605.0,
    "engagedShare": 0.556,
-   "avgPct": 83.5,
+   "avgPct": 83.48,
    "subs": 6.0,
    "durationSec": 29,
-   "ageDays": 11.9,
+   "ageDays": 12.7,
    "search": null
   },
   {
@@ -1625,7 +1513,7 @@
    "avgPct": 80.86,
    "subs": 2.0,
    "durationSec": 29,
-   "ageDays": 11.5,
+   "ageDays": 12.3,
    "search": null
   },
   {
@@ -1639,12 +1527,12 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "14:00",
-   "publicViews": 135.0,
-   "engagedShare": 0.818,
-   "avgPct": 17.05,
+   "publicViews": 143.0,
+   "engagedShare": 0.822,
+   "avgPct": 17.57,
    "subs": 1.0,
    "durationSec": 644,
-   "ageDays": 10.8,
+   "ageDays": 11.6,
    "search": null
   },
   {
@@ -1658,12 +1546,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 8450.0,
+   "publicViews": 8451.0,
    "engagedShare": 0.547,
-   "avgPct": 89.72,
+   "avgPct": 89.7,
    "subs": 18.0,
    "durationSec": 30,
-   "ageDays": 10.9,
+   "ageDays": 11.7,
    "search": null
   },
   {
@@ -1677,12 +1565,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1506.0,
+   "publicViews": 1507.0,
    "engagedShare": 0.56,
-   "avgPct": 73.32,
+   "avgPct": 73.26,
    "subs": 2.0,
    "durationSec": 29,
-   "ageDays": 10.5,
+   "ageDays": 11.3,
    "search": null
   },
   {
@@ -1696,12 +1584,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "18:00",
-   "publicViews": 8261.0,
+   "publicViews": 8262.0,
    "engagedShare": 0.567,
    "avgPct": 92.27,
    "subs": 16.0,
    "durationSec": 29,
-   "ageDays": 10.7,
+   "ageDays": 11.4,
    "search": null
   },
   {
@@ -1715,12 +1603,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 6572.0,
+   "publicViews": 6574.0,
    "engagedShare": 0.562,
    "avgPct": 80.89,
    "subs": 11.0,
    "durationSec": 28,
-   "ageDays": 9.9,
+   "ageDays": 10.7,
    "search": null
   },
   {
@@ -1734,12 +1622,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "18:00",
-   "publicViews": 2487.0,
+   "publicViews": 2490.0,
    "engagedShare": 0.615,
-   "avgPct": 70.1,
+   "avgPct": 70.08,
    "subs": 6.0,
    "durationSec": 49,
-   "ageDays": 9.7,
+   "ageDays": 10.4,
    "search": null
   },
   {
@@ -1753,12 +1641,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "15:00",
-   "publicViews": 8584.0,
+   "publicViews": 8587.0,
    "engagedShare": 0.518,
-   "avgPct": 97.65,
+   "avgPct": 97.6,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 9.8,
+   "ageDays": 10.6,
    "search": null
   },
   {
@@ -1772,12 +1660,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 7757.0,
-   "engagedShare": 0.529,
-   "avgPct": 85.7,
+   "publicViews": 7759.0,
+   "engagedShare": 0.528,
+   "avgPct": 85.68,
    "subs": 11.0,
    "durationSec": 29,
-   "ageDays": 8.9,
+   "ageDays": 9.7,
    "search": null
   },
   {
@@ -1791,12 +1679,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 2316.0,
+   "publicViews": 2317.0,
    "engagedShare": 0.578,
-   "avgPct": 68.76,
+   "avgPct": 68.8,
    "subs": 3.0,
    "durationSec": 38,
-   "ageDays": 8.8,
+   "ageDays": 9.5,
    "search": null
   },
   {
@@ -1810,12 +1698,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 3864.0,
+   "publicViews": 3872.0,
    "engagedShare": 0.594,
-   "avgPct": 85.57,
+   "avgPct": 85.56,
    "subs": 7.0,
    "durationSec": 35,
-   "ageDays": 8.5,
+   "ageDays": 9.3,
    "search": null
   },
   {
@@ -1829,12 +1717,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "14:00",
-   "publicViews": 204.0,
-   "engagedShare": 0.46,
-   "avgPct": 25.28,
+   "publicViews": 205.0,
+   "engagedShare": 0.463,
+   "avgPct": 25.05,
    "subs": 0.0,
    "durationSec": 327,
-   "ageDays": 8.8,
+   "ageDays": 9.6,
    "search": null
   },
   {
@@ -1850,10 +1738,10 @@
    "slot": "12:00",
    "publicViews": 1990.0,
    "engagedShare": 0.595,
-   "avgPct": 78.5,
+   "avgPct": 78.49,
    "subs": 1.0,
    "durationSec": 29,
-   "ageDays": 7.9,
+   "ageDays": 8.7,
    "search": null
   },
   {
@@ -1867,12 +1755,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1951.0,
+   "publicViews": 1952.0,
    "engagedShare": 0.604,
-   "avgPct": 73.21,
+   "avgPct": 73.16,
    "subs": 3.0,
    "durationSec": 35,
-   "ageDays": 7.5,
+   "ageDays": 8.3,
    "search": null
   },
   {
@@ -1886,12 +1774,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "15:00",
-   "publicViews": 10462.0,
+   "publicViews": 10465.0,
    "engagedShare": 0.537,
-   "avgPct": 89.58,
+   "avgPct": 89.57,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 7.8,
+   "ageDays": 8.6,
    "search": null
   },
   {
@@ -1905,12 +1793,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 4628.0,
+   "publicViews": 4632.0,
    "engagedShare": 0.599,
-   "avgPct": 76.72,
+   "avgPct": 76.68,
    "subs": 9.0,
    "durationSec": 36,
-   "ageDays": 6.9,
+   "ageDays": 7.7,
    "search": null
   },
   {
@@ -1924,12 +1812,12 @@
    "layout": "comic",
    "music": "–",
    "slot": "14:00",
-   "publicViews": 216.0,
-   "engagedShare": 0.651,
-   "avgPct": 17.46,
+   "publicViews": 215.0,
+   "engagedShare": 0.659,
+   "avgPct": 17.34,
    "subs": 1.0,
    "durationSec": 578,
-   "ageDays": 6.8,
+   "ageDays": 7.6,
    "search": null
   },
   {
@@ -1943,12 +1831,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 3722.0,
-   "engagedShare": 0.59,
-   "avgPct": 85.58,
+   "publicViews": 3728.0,
+   "engagedShare": 0.591,
+   "avgPct": 85.57,
    "subs": 6.0,
    "durationSec": 31,
-   "ageDays": 6.5,
+   "ageDays": 7.3,
    "search": null
   },
   {
@@ -1962,12 +1850,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 4280.0,
+   "publicViews": 4284.0,
    "engagedShare": 0.579,
-   "avgPct": 84.3,
+   "avgPct": 84.34,
    "subs": 6.0,
    "durationSec": 35,
-   "ageDays": 6.8,
+   "ageDays": 7.5,
    "search": null
   },
   {
@@ -1981,12 +1869,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 1072.0,
+   "publicViews": 1078.0,
    "engagedShare": 0.5,
-   "avgPct": 82.0,
+   "avgPct": 81.94,
    "subs": 1.0,
    "durationSec": 30,
-   "ageDays": 5.8,
+   "ageDays": 6.5,
    "search": null
   },
   {
@@ -2000,12 +1888,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1250.0,
-   "engagedShare": 0.553,
-   "avgPct": 72.32,
+   "publicViews": 1258.0,
+   "engagedShare": 0.55,
+   "avgPct": 80.66,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 5.9,
+   "ageDays": 6.7,
    "search": null
   },
   {
@@ -2019,12 +1907,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1117.0,
-   "engagedShare": 0.577,
-   "avgPct": 65.17,
+   "publicViews": 1124.0,
+   "engagedShare": 0.576,
+   "avgPct": 65.24,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 5.5,
+   "ageDays": 6.3,
    "search": null
   },
   {
@@ -2038,12 +1926,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1576.0,
-   "engagedShare": 0.605,
-   "avgPct": 60.36,
+   "publicViews": 1583.0,
+   "engagedShare": 0.604,
+   "avgPct": 60.47,
    "subs": 0.0,
    "durationSec": 41,
-   "ageDays": 4.9,
+   "ageDays": 5.7,
    "search": null
   },
   {
@@ -2057,12 +1945,12 @@
    "layout": "comic",
    "music": "ladder-groove.wav",
    "slot": "16:00",
-   "publicViews": 1872.0,
-   "engagedShare": 0.442,
-   "avgPct": 63.470000000000006,
+   "publicViews": 1878.0,
+   "engagedShare": 0.443,
+   "avgPct": 64.09,
    "subs": 1.0,
    "durationSec": 46,
-   "ageDays": 4.8,
+   "ageDays": 5.5,
    "search": null
   },
   {
@@ -2076,12 +1964,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1276.0,
-   "engagedShare": 0.606,
-   "avgPct": 70.87,
+   "publicViews": 1288.0,
+   "engagedShare": 0.607,
+   "avgPct": 71.02,
    "subs": 1.0,
    "durationSec": 37,
-   "ageDays": 4.5,
+   "ageDays": 5.3,
    "search": null
   },
   {
@@ -2095,13 +1983,13 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1222.0,
-   "engagedShare": 0.609,
-   "avgPct": 68.5,
+   "publicViews": 1230.0,
+   "engagedShare": 0.607,
+   "avgPct": 68.19,
    "subs": 2.0,
    "durationSec": 41,
-   "ageDays": 3.9,
-   "search": 64
+   "ageDays": 4.7,
+   "search": null
   },
   {
    "file": "2026-12-10-real-fake-flag-13.json",
@@ -2114,13 +2002,13 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1770.0,
-   "engagedShare": 0.609,
-   "avgPct": 75.53,
+   "publicViews": 1780.0,
+   "engagedShare": 0.612,
+   "avgPct": 75.78,
    "subs": 2.0,
    "durationSec": 36,
-   "ageDays": 3.5,
-   "search": 73
+   "ageDays": 4.3,
+   "search": null
   },
   {
    "file": "2026-12-10-wrong-color-3.json",
@@ -2133,13 +2021,13 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 1389.0,
-   "engagedShare": 0.53,
-   "avgPct": 78.46,
+   "publicViews": 1397.0,
+   "engagedShare": 0.532,
+   "avgPct": 78.75,
    "subs": 4.0,
    "durationSec": 34,
-   "ageDays": 3.8,
-   "search": 49
+   "ageDays": 4.5,
+   "search": null
   },
   {
    "file": "2026-12-11-flag-duel-18.json",
@@ -2152,13 +2040,13 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 4638.0,
-   "engagedShare": 0.557,
-   "avgPct": 89.18,
-   "subs": 1.0,
+   "publicViews": 4736.0,
+   "engagedShare": 0.564,
+   "avgPct": 88.35,
+   "subs": 2.0,
    "durationSec": 26,
-   "ageDays": 2.9,
-   "search": 97
+   "ageDays": 3.7,
+   "search": 233
   },
   {
    "file": "2026-12-11-missing-symbol-11.json",
@@ -2171,13 +2059,13 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 4252.0,
-   "engagedShare": 0.518,
-   "avgPct": 96.17,
-   "subs": 3.0,
+   "publicViews": 4450.0,
+   "engagedShare": 0.515,
+   "avgPct": 94.02,
+   "subs": 5.0,
    "durationSec": 26,
-   "ageDays": 2.5,
-   "search": 143
+   "ageDays": 3.3,
+   "search": 244
   },
   {
    "file": "2026-12-11-upside-down-6.json",
@@ -2190,13 +2078,70 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 13843.0,
-   "engagedShare": 0.476,
-   "avgPct": 97.06,
-   "subs": 3.0,
+   "publicViews": 14069.0,
+   "engagedShare": 0.485,
+   "avgPct": 94.3,
+   "subs": 7.0,
    "durationSec": 26,
-   "ageDays": 2.8,
-   "search": 151
+   "ageDays": 3.5,
+   "search": 553
+  },
+  {
+   "file": "2026-12-12-flag-duel-19.json",
+   "id": "flag-duel-19",
+   "videoId": "lLIWPi_flPY",
+   "kind": "short",
+   "title": "Flag Quiz #19: Which One Is Malaysia? Can You Get 4/4? 🌍 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "12:00",
+   "publicViews": 2207.0,
+   "engagedShare": 0.539,
+   "avgPct": 107.22,
+   "subs": 0.0,
+   "durationSec": 26,
+   "ageDays": 2.7,
+   "search": 80
+  },
+  {
+   "file": "2026-12-12-real-fake-flag-14.json",
+   "id": "real-fake-flag-14",
+   "videoId": "WCGLbPpnjLw",
+   "kind": "short",
+   "title": "Real or Fake Flag? #14 Asia Edition – You Asked for It 🧐 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "21:00",
+   "publicViews": 2481.0,
+   "engagedShare": 0.453,
+   "avgPct": 83.82,
+   "subs": 1.0,
+   "durationSec": 27,
+   "ageDays": 2.3,
+   "search": 33
+  },
+  {
+   "file": "2026-12-12-wrong-color-4.json",
+   "id": "wrong-color-4",
+   "videoId": "IOZp2fk_F7o",
+   "kind": "short",
+   "title": "Flag Quiz: Which Color Is Wrong? #4 Spot the Real Germany 🎨 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "16:00",
+   "publicViews": 3402.0,
+   "engagedShare": 0.505,
+   "avgPct": 92.4,
+   "subs": 0.0,
+   "durationSec": 26,
+   "ageDays": 2.5,
+   "search": 97
   },
   {
    "file": "auto-2026-11-28-short-4.json",
@@ -2214,7 +2159,7 @@
    "avgPct": 0.0,
    "subs": 0.0,
    "durationSec": 8,
-   "ageDays": 15.7,
+   "ageDays": 16.5,
    "search": null
   }
  ]

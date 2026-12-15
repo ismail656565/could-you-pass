@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-14 09:00
+# Zuschauer-Kommentare – Stand 2026-12-15 03:36
 
-Letzte 21 Tage, ohne unsere eigenen. 183 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 181 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -57,7 +57,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (91)
+## SCORE (89)
 
 - 2026-12-13 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @RazeRagnarok · id `UgxVDbyoza_7zPCW4B54AaABAg`  
   „5/5😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊“
@@ -182,6 +182,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (87)
 
+- 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Tristandelossantos2017 **[OFFEN]** · id `Ugy5CRgGOd-YcH8VkRN4AaABAg`  
+  „Bhutan“
+- 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @ThakshilaPriyadarshani-u1l **[OFFEN]** · id `UgwoUS7Tuj8jdcsRq9t4AaABAg`  
+  „Its bhutan“
 - 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @elsiebenitez4117 **[OFFEN]** · id `Ugzltt6H9JJZnd3fhsJ4AaABAg`  
   „“
 - 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @Stargirl-1.2.3 · id `UgyKN52bFYgAkTwYKmN4AaABAg`  
@@ -298,7 +302,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/444“
 - 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar · id `UgwaVWOgKJoCe8cX_qd4AaABAg`  
   „China next pls“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p **[OFFEN]** · id `UgwUOE1HHqQumxvhGNV4AaABAg`  
-  „cat“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @AmirAmal-u6p · id `UgxFmBtQ_Js_K7_n7oZ4AaABAg`  
-  „USA“

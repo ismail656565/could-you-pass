@@ -50,7 +50,15 @@
      "q": "Who is Ireland? Left, or right?",
      "a": "Left! Green at the pole."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 0.0,
+    "qAudio": "audio/flag-duel-21/q1.mp3",
+    "aAudio": "audio/flag-duel-21/a1.mp3",
+    "thinkStart": 1.84,
+    "reveal": 3.84,
+    "moveEnd": 4.54,
+    "aStart": 4.39,
+    "end": 6.34
    },
    {
     "level": "MEDIUM",
@@ -68,7 +76,15 @@
      "q": "Who is Cuba?",
      "a": "Right! Blue stripes, red triangle."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 6.34,
+    "qAudio": "audio/flag-duel-21/q2.mp3",
+    "aAudio": "audio/flag-duel-21/a2.mp3",
+    "thinkStart": 7.39,
+    "reveal": 9.39,
+    "moveEnd": 10.09,
+    "aStart": 9.94,
+    "end": 11.97
    },
    {
     "level": "HARD",
@@ -86,7 +102,15 @@
      "q": "Who is Thailand?",
      "a": "Right! The wide blue band."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 11.97,
+    "qAudio": "audio/flag-duel-21/q3.mp3",
+    "aAudio": "audio/flag-duel-21/a3.mp3",
+    "thinkStart": 13.11,
+    "reveal": 15.01,
+    "moveEnd": 15.71,
+    "aStart": 15.56,
+    "end": 17.51
    },
    {
     "level": "LEGEND",
@@ -104,8 +128,43 @@
      "q": "Last one. Who is Nicaragua?",
      "a": "Left! No green wreath. Follow for number twenty two!"
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 17.51,
+    "qAudio": "audio/flag-duel-21/q4.mp3",
+    "aAudio": "audio/flag-duel-21/a4.mp3",
+    "thinkStart": 19.21,
+    "reveal": 21.41,
+    "moveEnd": 22.11,
+    "aStart": 21.96,
+    "end": 25.19
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 25.19
+ },
+ "qa": {
+  "lufs": -18.6,
+  "truePeak": -3.4,
+  "lra": 4.7,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 164.3,
+  "hasAudio": true,
+  "durationSec": 25.3,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-15T12:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "SZ25amnjLUY",
+  "at": "2026-12-15T03:38"
  }
 }
