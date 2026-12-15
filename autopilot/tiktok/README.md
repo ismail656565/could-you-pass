@@ -1,0 +1,119 @@
+# TikTok cross-posting via Buffer
+
+Every Short that the YouTube autopilot renders, and that passes its quality check, is also posted to TikTok
+through the Buffer API. TikTok publishes in three daily slots: **12:00, 17:00 and 21:00 Europe/Berlin**.
+The YouTube pipeline stays unchanged. TikTok runs as its own step with its own status and can never block
+a YouTube upload.
+
+```
+render → qa_check ──► YouTube upload (unchanged)
+              └──► stash → autopilot/tiktok/pending/   (only if TIKTOK_MODE ≠ off)
+                     └──► python -m autopilot.tiktok run
+                          intake: SHA-256 dedupe, vertical?, QA passed?, Short?
+                          → tus upload to uploads.buffer.com → wait until asset "ready"
+                          → createPost(customScheduled, dueAt = next free slot)   max. 10 queued
+                          → SQLite history autopilot/tiktok/state/tiktok_publish.sqlite3
+```
+
+## 1. API key (never commit it)
+
+1. Buffer → https://publish.buffer.com/settings/api → create a key. It must be allowed to post and to
+   upload media (scope `assets:write`).
+2. **GitHub Actions:** Repository → Settings → Secrets and variables → Actions → *New repository secret*.
+   Name it `BUFFER_API_KEY`.
+3. **Local (optional):** add the line `BUFFER_API_KEY=...` to `autopilot/.env`. That file is already in
+   `.gitignore`.
+
+The key is only ever sent in the `Authorization` header. It never appears in logs, reports, the database
+or exception messages, and a unit test checks this.
+
+## 2. Connect TikTok in Buffer
+In Buffer, connect the TikTok account as a channel. The code finds the organization and the TikTok channel
+by itself. If there are several TikTok channels, set the repository variable `BUFFER_TIKTOK_CHANNEL_ID`.
+
+## 3. Modes (repository variable `TIKTOK_MODE`)
+| value | what happens |
+|---|---|
+| unset / `off` | Default. Nothing happens; the pipeline behaves exactly as before. |
+| `dryrun` | Shorts are collected and checked. Read-only API calls plan the slots. **Nothing is created on Buffer.** |
+| `draft` | Shorts are uploaded and saved as Buffer **drafts**. Drafts are never published. |
+| `live` | Shorts are uploaded and scheduled into the free slots. They publish automatically. |
+
+Recommended order: `dryrun` (a few days) → `draft` → `live`, but only after the owner approves.
+
+## 4. Emergency stop
+Any one of these stops all writes immediately:
+- the repository variable `TIKTOK_STOP=1`
+- the file `autopilot/tiktok/STOP` (`python -m autopilot.tiktok stop`, undo with `resume`)
+- `TIKTOK_MODE=off`
+
+Posts that are already scheduled stay in Buffer. To delete OUR scheduled posts:
+`python -m autopilot.tiktok cancel-scheduled --yes`. This keeps the history and the uploaded assets.
+
+## 5. Commands
+```
+python -m autopilot.tiktok check        # read-only: key, organization, TikTok channel, schema, queue, rate limits
+python -m autopilot.tiktok plan         # dry run: which Short goes into which slot
+python -m autopilot.tiktok run          # one pass in TIKTOK_MODE
+python -m autopilot.tiktok draft --item autopilot/queue/done/2026-12-15-flag-duel-21.json --mp4 out/flag-duel-21.mp4
+python -m autopilot.tiktok status       # YouTube and TikTok status side by side
+python -m unittest autopilot.tiktok.tests.test_tiktok   # mocked tests, no network
+```
+Reports without secrets are written to `autopilot/tiktok/reports/` (`check.json`, `plan.json`,
+`last-run.json`, `draft-test.json`).
+
+## 6. Rules built in
+- **Eligibility:** only `format != long`, a QA result without `blocked`, an audio track, vertical video
+  (height > width) and a duration of 180 s or less. Anything else is marked `skipped` with the reason.
+- **Duplicates:** the SHA-256 of the MP4 is unique in SQLite. A second render of the same queue item is
+  skipped too, once the first one reached Buffer.
+- **Queue:** at most 10 scheduled posts on the TikTok channel. Buffer's own queue is counted, including
+  posts added by hand. Each run refills free places with the oldest waiting Shorts. A slot counts as taken
+  if any post is due within ±10 minutes of it. The earliest slot is 20 minutes after "now".
+- **Retries:** read queries are retried on network errors, 5xx and `UNEXPECTED`. Uploads are retried too:
+  an unattached asset is deleted by Buffer after 7 days, so a retry is harmless. `createPost` is **never**
+  retried blindly.
+- **Uncertain responses:** after a timeout, 5xx or `UNEXPECTED` on `createPost`, the row is marked
+  `uncertain`. The run then searches the channel's posts for the exact caption. If the post exists, its ID
+  is saved; only if it doesn't is it created again. This happens immediately and again on every run.
+- **Rate limits:** the `RateLimit` header is tracked and the run stops while 10 or more requests are still
+  left in the 15-minute window. On a 429 the run waits for `Retry-After` if that is 90 s or less. A longer
+  wait ends the run, and the next scheduled run continues.
+- **Rejected posts:** a typed `MutationError` (for example "TikTok needs notification scheduling") is
+  logged and retried on later runs, at most 3 attempts. After that the status is `failed`.
+- **Status:** `pending → uploading → uploaded → scheduled|draft → sent|error`, plus `uncertain`,
+  `skipped` and `failed`. YouTube status (`youtube_video_id`) is copied read-only from `queue/done`.
+- **Log:** lines prefixed `TikTok:` in `autopilot/log.txt`, and per-video events in the SQLite `events`
+  table.
+
+## 7. GitHub Actions
+- `autopilot.yml` (only when `TIKTOK_MODE` ≠ off):
+  1. Waiting MP4s are restored from the Actions cache (`tiktok-pending-*`).
+  2. `autopilot.py` stashes each new Short after QA.
+  3. The step `python -m autopilot.tiktok run` runs with `continue-on-error`, so it can never turn the
+     YouTube run red.
+  4. The pending MP4s are saved back to the cache. The SQLite history is committed together with the
+     other autopilot results.
+
+  TikTok runs only in the `all` runs (main run 08:15 and backup 12:00 Berlin, plus manual dispatches).
+  The 10-post queue covers about 3 days, so two runs a day keep it full while staying inside the
+  free plan's 30-day request limit.
+- `tiktok-buffer.yml` (test branch only): write `{"action": "check"}` or
+  `{"action": "draft", "item": "2026-12-15-flag-duel-21"}` to `autopilot/tiktok/ci_request.json` and push.
+  The workflow runs the mocked tests and the read-only check. For `draft` it also renders that existing
+  Short, runs the production QA and saves it as a Buffer draft. The reports are committed back to the
+  branch.
+
+## 8. Known limitations
+- Buffer's API documents no idempotency key. Reconciliation relies on the exact caption text, which is
+  unique because YouTube titles are unique.
+- The `schedulingType` is `automatic`. If Buffer requires `notification` for this TikTok account (a
+  personal profile), `createPost` is rejected with a clear message. Switch the TikTok account to a
+  business account in Buffer, or adapt `build_post_input`.
+- The `deletePost` result type (`DeletePostSuccess`) is not shown in the docs. `check` verifies the
+  mutation through introspection before `cancel-scheduled` is ever needed.
+- Waiting MP4s live in the Actions cache. GitHub evicts caches unused for 7 days; with 3 Shorts per day
+  and 3 slots per day the backlog stays small. Evicted files are logged as missing (`NO_FILE`), never posted.
+- Free Buffer plan: 1 API key; 150 requests per 15 minutes, 600 per 24 hours, 1,000 per channel per
+  30 days. An idle run uses about 3 requests and each published Short about 5 (upload, asset polls,
+  createPost). With 2 runs a day and 3 Shorts a day that is about 20 requests a day, or 600 a month.
