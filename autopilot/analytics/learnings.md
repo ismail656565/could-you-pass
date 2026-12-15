@@ -1359,3 +1359,10 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - **Hand-Long Countryballs „Sinking Cruise Ship — Only 6 Seats!“ 1.721 Views n. ≈ 28 h (7:03)** = bester Long des Kanals (V3-Long #1: 216 n. 7 T). Verdict-Schwelle 1.000 n. 1,2 T erreicht → Countryball-Story = Long-Format (als Short ✗, E52).
 - **Fehler in FD #20 Malta (13.12.): Kokoro sprach „Niger“ englisch („NIGH-jer“), Zuschauerin hörte ein Schimpfwort.** Fix: `speech_fix()`/`SPEECH_FIXES` in autopilot.py → Stimme sagt „Nee-zhair“ (Bildschirmtext unverändert). Regel: anstößig klingende Ländernamen nur über SPEECH_FIXES korrigieren.
 - Frühwarnung: MS #12 Somalia 1.287 n. 10 h, Flashlight #2 1.607 n. 15 h → bei MS nur bekannte Titelländer. vidIQ weiter ohne Guthaben.
+
+## 2026-12-15 – Research
+- Report 15.12. 03:36: **388 Abos** (+5 in ≈ 25 h) bei ≈ 8.000 neuen Views = **0,63 Abos/1k**. Die Reichweite fällt wieder (Vortag ≈ 13.400). Das KPI-Ziel ≥ 2,0 zum 15.12. ist **verfehlt**.
+- **E51-Verdict ✓:** Die Diät-Shorts 11.–13.12. (25–29 s) haben einen Median von 3.402 Views (n=9). Die 34–46-s-Shorts 8.–10.12. lagen bei 1.078–1.878. **≤ 30 s / 4 Runden ist feste Regel.**
+- Lebensdauer: Shorts wachsen nach ≈ 48 h kaum noch (UD #6 India +226/24 h, 14.069 gesamt). Der Countryball-Long „Cruise Ship“ steht bei 1.734 (+13/24 h): Verdict ✓ (≥ 1.000 n. 3 T), aber er ist flach.
+- Abos/1k je Format: MS 2,63 · Flashlight 2,41 · RoF 1,87 · WC 1,79 · UD 1,67 · FD 1,35. FD ist das schwächste Abo-Format und kommt nur noch mit LEGEND-Paar in den 12:00-Slot.
+- Konkurrenz neu: Chauncey Asks „Name the script“ / „Language reading challenge“ 2,4–3,3 Mio (Duo-Format). E53 Flag Zoom #1 (Quibby-Muster „Ausschnitt“, 292×) ist für 26.12. 16:00 angesetzt. Flashlight #2: 2 Zuschauer haben die Lösung Bhutan richtig.
