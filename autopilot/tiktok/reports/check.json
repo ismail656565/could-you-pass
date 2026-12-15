@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T13:09:26+00:00",
+ "at": "2026-12-15T13:11:44+00:00",
  "mode": "dryrun",
  "emergencyStop": false,
  "keyConfigured": true,
@@ -70,7 +70,7 @@
   {
    "step": "posts filter status=draft",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "step": "posts filter status=sent",
@@ -85,16 +85,16 @@
  ],
  "rate": {
   "15m": {
-   "remaining": 141,
-   "resetSec": 812
+   "remaining": 131,
+   "resetSec": 674
   },
   "24h": {
-   "remaining": 591,
-   "resetSec": 86312
+   "remaining": 581,
+   "resetSec": 86174
   },
   "30d": {
-   "remaining": 991,
-   "resetSec": 2591912
+   "remaining": 981,
+   "resetSec": 2591774
   }
  },
  "requests": 13
