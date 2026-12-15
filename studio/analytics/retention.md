@@ -1,20 +1,19 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-14 21:29 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-15 12:35 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Real or Fake Flag? #14 Asia Edition – You Asked fo | 2475 | 149 | 113 | 81 | 51 | 26.2 s (−3.8) ; 3.0 s (−1.9)  |
-| Flag Quiz: Which Color Is Wrong? #4 Spot the Real  | 3389 | 159 | 121 | 88 | 65 | 4.7 s (−2.4) ; 24.2 s (−2.3)  |
+| Real or Fake Flag? #14 Asia Edition – You Asked fo | 2497 | 149 | 113 | 81 | 51 | 26.2 s (−3.8) ; 3.0 s (−1.9)  |
 
 ## WILDLY TRUE
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| What If You Jumped Into a Tunnel Through the Earth | 863 | 122 | 109 | 46 | 30 | 7.3 s (−5.9) ; 11.1 s (−1.6)  |
-| 5 Animals That Can Regrow Their Own Body 🦎 #shorts | 1198 | 122 | 108 | 40 | 25 | 4.8 s (−7.4) ; 8.0 s (−3.8)  |
+| What If You Jumped Into a Tunnel Through the Earth | 864 | 122 | 109 | 46 | 30 | 7.3 s (−5.9) ; 11.1 s (−1.6)  |
+| 5 Animals That Can Regrow Their Own Body 🦎 #shorts | 1197 | 122 | 108 | 40 | 25 | 4.8 s (−7.5) ; 8.0 s (−3.9)  |
 | 5 Cute Animals You Should Never Touch 😱 #shorts | 269 | 128 | 113 | 61 | 45 | 4.7 s (−7.5) ; 9.6 s (−4.5)  |
 | Earth Is Smaller Than One Pixel in This Photo 🌍 #s | 192 | 137 | 116 | 53 | 35 | 4.6 s (−9.3) ; 8.4 s (−7.0)  |
 | Space Invaders Got Faster Because of a Hardware Li | 818 | 152 | 124 | 73 | 59 | 9.3 s (−4.7) ; 4.8 s (−4.0)  |
@@ -24,10 +23,10 @@ Stand: 2026-12-14 21:29 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Stare at This Red Heart. Then Look at the White ❤️ | 1068 | 167 | 130 | 87 | 69 | 4.7 s (−5.0) Satz 0: „…heart. Don't blink.…“; 30.0 s (−2.9) Satz 5: „…eyes made that colour. Blink. Now look…“ |
-| Stare for 20 Seconds and the Colours Swap. Stare T | 1078 | 152 | 124 | 79 | 52 | 4.7 s (−4.6) Satz 0: „…colours. Don't blink.…“; 31.1 s (−2.0) Satz 5: „…filled in the opposite colours. Blink. Now…“ |
-| What Did You See First? A Vase or Two Faces? #1 👀  | 482 | 128 | 115 | 77 | 30 | 5.8 s (−3.9) Satz 0: „…or two faces?…“; 10.8 s (−2.3) Satz 0: „…or two faces?…“ |
-| Can You Make the Fan Spin Backwards? Spin Test #5  | 318 | 183 | 157 | 112 | 71 | 15.5 s (−10.5) Satz 1: „…blink. Just decide.…“; 4.6 s (−4.4) Satz 0: „…with your mind.…“ |
+| Stare at This Red Heart. Then Look at the White ❤️ | 1072 | 167 | 130 | 87 | 69 | 4.7 s (−5.0) Satz 0: „…heart. Don't blink.…“; 30.0 s (−2.9) Satz 5: „…eyes made that colour. Blink. Now look…“ |
+| Stare for 20 Seconds and the Colours Swap. Stare T | 1080 | 152 | 124 | 79 | 52 | 4.7 s (−4.6) Satz 0: „…colours. Don't blink.…“; 31.1 s (−2.0) Satz 5: „…filled in the opposite colours. Blink. Now…“ |
+| What Did You See First? A Vase or Two Faces? #1 👀  | 484 | 128 | 115 | 77 | 30 | 5.8 s (−3.9) Satz 0: „…or two faces?…“; 10.8 s (−2.3) Satz 0: „…or two faces?…“ |
+| Can You Make the Fan Spin Backwards? Spin Test #5  | 320 | 183 | 157 | 112 | 71 | 15.5 s (−10.5) Satz 1: „…blink. Just decide.…“; 4.6 s (−4.4) Satz 0: „…with your mind.…“ |
 | Stare at the Spiral for 20 Seconds. Then Look at Y | 274 | 122 | 115 | 74 | 18 | 5.1 s (−8.1) Satz 0: „…Don't look away.…“; 27.0 s (−6.8) Satz 5: „…Your brain is still…“ |
 | This Sound Rises Forever. Percept Lab #007 🎧 #shor | 64 | 129 | 114 | 71 | 29 | 4.7 s (−14.3) ; 11.5 s (−7.2)  |
 
@@ -35,13 +34,13 @@ Stand: 2026-12-14 21:29 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| IShowSpeed Took Over Singapore 😳 | 823 | 136 | 150 | 128 | 85 | 5.4 s (−2.6) ; 8.4 s (−1.5)  |
+| IShowSpeed Took Over Singapore 😳 | 825 | 136 | 150 | 128 | 85 | 5.4 s (−2.6) ; 8.4 s (−1.5)  |
 
 ## PlotMelt
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| When the Loading Screen Tip Lies to You #shorts | 868 | 143 | 128 | 90 | 48 | 4.6 s (−4.6) Satz 1: „…hello there, little guy. You're so cute.…“; 10.1 s (−2.8) Satz 3: „…my helmet in there?…“ |
+| When the Loading Screen Tip Lies to You #shorts | 870 | 143 | 128 | 90 | 48 | 4.6 s (−4.6) Satz 1: „…hello there, little guy. You're so cute.…“; 10.1 s (−2.8) Satz 3: „…my helmet in there?…“ |
 | Grandpa's Radio Only Plays at 4:44. So I Listened. | 1051 | 168 | 153 | 93 | 72 | 4.4 s (−6.3) Satz 0: „…on at exactly 4:44.…“; 7.8 s (−3.3) Satz 1: „…sixty-two, and then it said my name.…“ |
 | In My Town, Every Window Has a Lantern. Ours Just  | 167 | 152 | 139 | 82 | 61 | 9.0 s (−9.1) Satz 3: „…one, every lantern on the street turned…“; 5.1 s (−6.1) Satz 2: „…Tonight, ours flickered blue.…“ |
 | When the Tutorial Guy Won't Let You Leave #shorts | 1218 | 205 | 172 | 140 | 67 | 11.3 s (−27.6) Satz 6: „…Next lesson: walking!…“; 5.8 s (−2.7) Satz 3: „…have jumped all morning.…“ |
@@ -62,19 +61,19 @@ Stand: 2026-12-14 21:29 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| He Went to War at 12. Then the Navy Took His Medal | 384 | 132 | 114 | 53 | 40 | 4.9 s (−10.7) Satz 1: „…He shaved, wore his big brother's clothes,…“; 12.2 s (−2.0) Satz 2: „…and he was wounded.…“ |
+| He Went to War at 12. Then the Navy Took His Medal | 383 | 133 | 115 | 54 | 41 | 4.9 s (−11.8) Satz 1: „…He shaved, wore his big brother's clothes,…“; 10.9 s (−2.0) Satz 2: „…battle his ship was hit, and he…“ |
 | He Refused to Carry a Gun. He Saved 75 Men. #short | 1007 | 130 | 120 | 44 | 32 | 4.7 s (−5.9) Satz 1: „…a four-hundred-foot cliff into heavy fire, with…“; 9.4 s (−4.0) Satz 2: „…unit was driven back. The wounded were…“ |
 | The Wounded Pigeon Who Stopped an Artillery Barrag | 313 | 135 | 131 | 58 | 29 | 4.5 s (−10.1) Satz 1: „…in the chest, blind in one eye,…“; 29.6 s (−10.1) Satz 5: „…it out alive.…“ |
 | The Wrong Turn That Started World War I #shorts | 354 | 106 | 102 | 19 | 6 | 8.8 s (−6.6) Satz 2: „…morning, a bomb thrown at this same…“; 4.8 s (−6.6) Satz 1: „…back, and stopped right next to a…“ |
 | He Kept Fighting World War II for 29 Years. Nobody | 471 | 163 | 156 | 77 | 62 | 5.2 s (−9.9) Satz 1: „…stopped when his old commander came back…“; 8.4 s (−4.1) Satz 2: „…Leaflets said the war was over. He…“ |
-| He Captured 42 Soldiers in WWII. With a Sword. #sh | 686 | 114 | 105 | 31 | 15 | 4.5 s (−7.1) Satz 0: „…battle with a sword.…“; 7.9 s (−2.8) Satz 2: „…Only one corporal went…“ |
+| He Captured 42 Soldiers in WWII. With a Sword. #sh | 688 | 114 | 105 | 31 | 15 | 4.5 s (−7.1) Satz 0: „…battle with a sword.…“; 7.9 s (−2.8) Satz 2: „…Only one corporal went…“ |
 
 ## HUMAN LIMIT
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Your Mom's Cells Are Still Living Inside You. 🧬 #s | 499 | 291 | 283 | 203 | 192 | 6.0 s (−7.8) Satz 2: „…Before you were born, cells crossed the…“; 9.7 s (−3.9) Satz 3: „…Some of hers settled in your…“ |
-| Your Stomach Starts the Size of a Fist. Then It St | 966 | 122 | 111 | 44 | 26 | 7.9 s (−5.1) Satz 2: „…lining is crumpled into deep folds called…“; 4.3 s (−2.3) Satz 1: „…it can stretch to hold up to…“ |
+| Your Mom's Cells Are Still Living Inside You. 🧬 #s | 500 | 291 | 283 | 203 | 192 | 6.0 s (−7.8) Satz 2: „…Before you were born, cells crossed the…“; 9.7 s (−3.9) Satz 3: „…Some of hers settled in your…“ |
+| Your Stomach Starts the Size of a Fist. Then It St | 968 | 122 | 111 | 44 | 26 | 7.9 s (−5.1) Satz 2: „…lining is crumpled into deep folds called…“; 4.3 s (−2.3) Satz 1: „…it can stretch to hold up to…“ |
 | How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 201 | 119 | 109 | 62 | 23 | 4.4 s (−6.4) Satz 1: „…the spot turns red.…“; 7.9 s (−6.4) Satz 2: „…blue and purple.…“ |
 | You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 984 | 142 | 113 | 65 | 48 | 6.1 s (−4.5) Satz 2: „…It slides down your…“; 12.1 s (−1.4) Satz 3: „…food, but the gum stays whole.…“ |
 | A Kidney Stone Starts as One Tiny Crystal. Then It | 434 | 124 | 110 | 44 | 29 | 5.7 s (−7.5) Satz 1: „…water. More crystals stick to it. Layer…“; 13.7 s (−2.7) Satz 3: „…ureter, the thin tube to your bladder.…“ |
@@ -84,7 +83,7 @@ Stand: 2026-12-14 21:29 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Mycenae's Gold Was 'Just a Poem'. Then the Graves  | 114 | 104 | 102 | 28 | 15 | 4.9 s (−17.4) Satz 1: „…three thousand years, that was just a…“; 8.3 s (−4.4) Satz 1: „…a poem. King Agamemnon's city of gold…“ |
+| Mycenae's Gold Was 'Just a Poem'. Then the Graves  | 115 | 104 | 102 | 28 | 15 | 4.9 s (−17.4) Satz 1: „…three thousand years, that was just a…“; 8.3 s (−4.4) Satz 1: „…a poem. King Agamemnon's city of gold…“ |
 | What If Earth Stopped Spinning for 1 Second? 🌍 #hi | 65 | 142 | 116 | 63 | 42 | 5.2 s (−10.5) ; 31.8 s (−5.3)  |
 | This Lock Sank in 1583. Scientists Just Cracked It | 51 | 100 | 95 | 25 | 5 | 5.1 s (−15.0) Satz 1: „…Francis sank off Wales in fifteen eighty-three.…“; 33.0 s (−5.0) Satz 4: „…code. Debated: why the owner chose those…“ |
 | No One Had Found a Magic Bowl in Israel. Then Two  | 65 | 129 | 121 | 61 | 32 | 6.9 s (−7.2) Satz 1: „…in Israel, researchers say. Then a dig…“; 29.0 s (−7.1) Satz 4: „…magic tradition ran unbroken for centuries.…“ |
