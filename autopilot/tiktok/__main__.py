@@ -104,6 +104,25 @@ def cmd_check(args):
     return 0 if rep['ok'] else 1
 
 
+def cmd_schema(args):
+    """Read-only introspection dump of the types this module relies on → reports/schema.json"""
+    c = bc.BufferClient(config.api_key(), log=publisher.log)
+    tq = ('fragment T on __Type { name kind ofType { name kind ofType { name kind ofType { name kind } } } } '
+          'query X($n: String!) { __type(name: $n) { name kind fields { name args { name type { ...T } } type { ...T } } '
+          'inputFields { name type { ...T } } enumValues { name } possibleTypes { name } } }')
+    out = {}
+    for n in ['Query', 'Mutation', 'Post', 'Channel', 'PostStatus', 'Service', 'EditPostInput', 'CreatePostInput',
+              'PostInput', 'PostActionPayload', 'Asset', 'VideoAsset', 'PostAsset', 'SchedulingType', 'ShareMode',
+              'PostMetadata'] + (args.types or []):
+        try:
+            out[n] = c.graphql(tq, {'n': n}).get('__type')
+        except bc.BufferError as ex:
+            out[n] = {'error': ex.code}
+    out['_requests'] = c.requests_made
+    print('report:', _write_report('schema', out))
+    return 0
+
+
 def cmd_run(args, force_dry=False):
     s = config.load()
     if force_dry:
@@ -187,6 +206,8 @@ def main(argv=None):
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest='cmd', required=True)
     sub.add_parser('check')
+    sc = sub.add_parser('schema')
+    sc.add_argument('--types', nargs='*')
     sub.add_parser('plan')
     sub.add_parser('run')
     d = sub.add_parser('draft')
@@ -199,7 +220,7 @@ def main(argv=None):
     c = sub.add_parser('cancel-scheduled')
     c.add_argument('--yes', action='store_true')
     a = ap.parse_args(argv)
-    fn = {'check': cmd_check, 'plan': lambda x: cmd_run(x, True), 'run': cmd_run, 'draft': cmd_draft,
+    fn = {'check': cmd_check, 'schema': cmd_schema, 'plan': lambda x: cmd_run(x, True), 'run': cmd_run, 'draft': cmd_draft,
           'status': cmd_status, 'stop': cmd_stop, 'resume': cmd_resume, 'cancel-scheduled': cmd_cancel}[a.cmd]
     return fn(a)
 

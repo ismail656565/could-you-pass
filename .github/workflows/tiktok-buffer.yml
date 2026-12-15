@@ -44,6 +44,11 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python -m autopilot.tiktok check
+      - name: Schema (nur lesend)
+        if: steps.req.outputs.action == 'schema'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok schema
       - uses: actions/setup-node@v4
         if: steps.req.outputs.action == 'draft'
         with:
