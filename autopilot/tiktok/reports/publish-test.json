@@ -1,0 +1,24 @@
+{
+ "method": "editPost(draft → scheduled)",
+ "postId": "6b213c61ca9abb0f9aba555e",
+ "scheduledFor": "2026-12-15T13:29:42.000Z",
+ "afterEdit": {
+  "id": "6b213c61ca9abb0f9aba555e",
+  "status": "scheduled",
+  "dueAt": "2026-12-15T13:29:42.000Z",
+  "schedulingType": "automatic",
+  "shareMode": "customScheduled"
+ },
+ "final": {
+  "status": "sent",
+  "sentAt": "2026-12-15T13:30:33.966Z",
+  "externalLink": "https://tiktok.com/@couldyoupass.quiz/video/7719522479479459105",
+  "schedulingType": "automatic",
+  "notificationStatus": null,
+  "via": "buffer",
+  "error": null,
+  "shareMode": "customScheduled"
+ },
+ "tiktokVideoId": "7719522479479459105",
+ "requests": 13
+}
