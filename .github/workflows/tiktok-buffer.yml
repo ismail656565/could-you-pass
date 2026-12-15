@@ -1,0 +1,131 @@
+name: TikTok Buffer – Test
+
+# Nur für den Testzweig feature/tiktok-buffer: läuft, wenn autopilot/tiktok/ci_request.json geändert wird.
+# Aktionen (Feld "action"): "check" = nur lesender API-Check, "draft" = einen vorhandenen Short als Buffer-ENTWURF
+# anlegen (wird nie veröffentlicht). Ergebnisse (ohne Schlüssel) landen in autopilot/tiktok/reports/ auf dem Zweig.
+on:
+  push:
+    branches: [feature/tiktok-buffer]
+    paths: [autopilot/tiktok/ci_request.json]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'check | verify | stoptest | cancel (cancel = delete OUR scheduled posts)'
+        required: false
+        default: 'check'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot   # dieselbe Gruppe wie der Autopilot: nie zwei Schreiber auf die TikTok-Historie
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Anfrage lesen
+        id: req
+        env:
+          INPUT_ACTION: ${{ github.event.inputs.action }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          import os
+          r = json.load(open('autopilot/tiktok/ci_request.json'))
+          print('action=' + (os.environ.get('INPUT_ACTION') or r.get('action', 'none')))
+          print('item=' + r.get('item', ''))
+          print('types=' + ' '.join(r.get('types', [])))
+          PY
+      - name: Python-Pakete
+        run: pip install -q requests imageio-ffmpeg
+      - name: Mock-Tests (ohne Netz)
+        run: python -m unittest autopilot.tiktok.tests.test_tiktok
+      - name: Lesender API-Check
+        if: steps.req.outputs.action == 'check' || steps.req.outputs.action == 'draft'
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok check
+      - name: ffmpeg (Prüfung des Buffer-Videos)
+        if: contains(fromJSON('["verify","publish-test","stoptest"]'), steps.req.outputs.action)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Entwurf prüfen (nur lesend)
+        if: steps.req.outputs.action == 'verify' || steps.req.outputs.action == 'publish-test'
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok verify --name verify-before
+      - name: EIN öffentlicher Test-Post (vom Besitzer am 15.12. freigegeben)
+        if: steps.req.outputs.action == 'publish-test'
+        continue-on-error: true
+        timeout-minutes: 50
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          TIKTOK_MODE: live
+        run: python -m autopilot.tiktok publish-test --i-authorize-one-public-post --minutes 6
+      - name: Veröffentlichten Post prüfen (nur lesend)
+        if: steps.req.outputs.action == 'publish-test'
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok verify --name verify-after
+      - name: Not-Aus-Test (echter Schlüssel, live, TIKTOK_STOP=1 → 0 Anfragen)
+        if: steps.req.outputs.action == 'stoptest'
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok stoptest
+      - name: Geplante Posts löschen (Not-Aus)
+        if: steps.req.outputs.action == 'cancel'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok cancel-scheduled --yes
+      - name: Schema (nur lesend)
+        if: steps.req.outputs.action == 'schema'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok schema --types ${{ steps.req.outputs.types }}
+      - uses: actions/setup-node@v4
+        if: steps.req.outputs.action == 'draft'
+        with:
+          node-version: 20
+          cache: npm
+      - name: Short rendern (aus vorhandener Story, ohne neue Stimme)
+        if: steps.req.outputs.action == 'draft'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-noto-core && fc-cache -f
+          npm ci && npx remotion browser ensure
+          ITEM="${{ steps.req.outputs.item }}"; NAME="${ITEM#????-??-??-}"
+          node scripts/render.mjs "stories/${NAME}.json"
+          cd autopilot && python - <<PY
+          import json, sys
+          from pathlib import Path
+          sys.path.insert(0, '.')
+          import autopilot as ap
+          item = json.loads(Path('queue/done/${ITEM}.json').read_text(encoding='utf-8'))
+          ap.qa_check(Path('../out/${NAME}.mp4'), item)   # dieselbe QA wie in der Produktion
+          Path('../out/qa-item.json').write_text(json.dumps(item, ensure_ascii=False), encoding='utf-8')
+          PY
+      - name: Buffer-Entwurf anlegen (keine Veröffentlichung)
+        if: steps.req.outputs.action == 'draft'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          TIKTOK_MODE: draft
+        run: |
+          ITEM="${{ steps.req.outputs.item }}"; NAME="${ITEM#????-??-??-}"
+          python -m autopilot.tiktok draft --item out/qa-item.json --mp4 "out/${NAME}.mp4" --name "$ITEM" || true
+      - name: Ergebnisse zurück auf den Zweig
+        if: always()
+        run: |
+          git config user.name "quiz-autopilot"
+          git config user.email "autopilot@users.noreply.github.com"
+          for d in autopilot/tiktok/reports autopilot/tiktok/state; do [ -d "$d" ] && git add -A "$d"; done
+          git commit -m "TikTok-Buffer-Test: ${{ steps.req.outputs.action }} [skip ci]" || exit 0
+          for i in 1 2 3; do git push && exit 0; git pull --rebase origin feature/tiktok-buffer; sleep 5; done

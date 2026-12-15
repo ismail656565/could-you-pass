@@ -1,0 +1,171 @@
+{
+ "item": "2026-12-15-flag-duel-21",
+ "postId": "6b213c61ca9abb0f9aba555e",
+ "history": {
+  "sha256": "325e6d943c96f851fba76752d1548b035f110a0ed905e2fde2eefced60bcca9d",
+  "width": 1080,
+  "height": 1920,
+  "duration": 25.3,
+  "youtube_video_id": "SZ25amnjLUY",
+  "tiktok_status": "sent",
+  "asset_id": "6b213c60f01e00e2934df7bb",
+  "due_at": "2026-12-15T13:29:42.000Z"
+ },
+ "post": {
+  "id": "6b213c61ca9abb0f9aba555e",
+  "status": "sent",
+  "text": "Flag Quiz #21: Which One Is Cuba? Can You Get 4/4? 🌍\n\nComment your score 👇 Follow for a new quiz every day!\n\n#flagquiz #flags #geography #quiz #trivia #fyp",
+  "dueAt": "2026-12-15T13:29:42.000Z",
+  "sentAt": "2026-12-15T13:30:33.966Z",
+  "createdAt": "2026-12-15T13:10:57.818Z",
+  "schedulingType": "automatic",
+  "shareMode": "customScheduled",
+  "isCustomScheduled": true,
+  "notificationStatus": null,
+  "externalLink": "https://tiktok.com/@couldyoupass.quiz/video/7719522479479459105",
+  "via": "buffer",
+  "channelId": "6b1fd2c4ce80d47a49ae52a3",
+  "channelService": "tiktok",
+  "error": null,
+  "assets": [
+   {
+    "id": "6b213c60f01e00e2934df7bb",
+    "type": "video",
+    "status": "ready",
+    "mimeType": "video/mp4",
+    "source": "https://buffer-media-uploads.s3.amazonaws.com/6b1fd2046243a1c0467f7207/6b213c60f01e00e2934df7bb",
+    "thumbnail": "https://images.buffer.com/thumbnail/THiG5hg4VOCWC3GVWmctF6PtTsq0xQ5bGsRj2onoML4?url=https%3A%2F%2Fbuffer-media-uploads.s3.amazonaws.com%2F6b1fd2046243a1c0467f7207%2F6b213c60f01e00e2934df7bb",
+    "video": {
+     "durationMs": 25300,
+     "width": 1080,
+     "height": 1920,
+     "audioCodec": "aac",
+     "videoCodec": "h264",
+     "frameRate": null,
+     "fileSize": 7890519,
+     "containerFormat": null,
+     "isVideoProcessing": false,
+     "isTranscodingRequired": false
+    }
+   }
+  ],
+  "metadata": {
+   "title": null,
+   "isAiGenerated": false,
+   "isBrandedContent": false,
+   "isBrandOrganic": false,
+   "type": "post"
+  }
+ },
+ "captionMatches": true,
+ "channel": {
+  "id": "6b1fd2c4ce80d47a49ae52a3",
+  "name": "couldyoupass.quiz",
+  "service": "tiktok",
+  "type": "account",
+  "isDisconnected": false,
+  "isLocked": false,
+  "isQueuePaused": false,
+  "hasActiveMemberDevice": false,
+  "scopes": [
+   "comment.list.manage",
+   "user.info.username",
+   "user.insights",
+   "video.insights",
+   "video.list",
+   "video.publish",
+   "user.info.basic",
+   "comment.list",
+   "user.info.stats"
+  ],
+  "timezone": "Europe/Berlin",
+  "allowedActions": [
+   "reconnectChannel",
+   "manageIntegrations",
+   "removeChannel",
+   "backfillChannel",
+   "viewChannel",
+   "viewCapabilities",
+   "manageCapabilities",
+   "viewInsights",
+   "exportInsights",
+   "interactWithTakeaways",
+   "viewUpdates",
+   "viewPublish",
+   "readUpdates",
+   "manageUpdates",
+   "scheduleUpdates",
+   "approvePosts",
+   "managePostingSchedule",
+   "manageChannelSettings",
+   "shuffleQueue",
+   "emptyQueue",
+   "cleanQueue",
+   "deleteDrafts",
+   "viewComments",
+   "manageComments"
+  ]
+ },
+ "dailyLimits": [
+  {
+   "channelId": "6b1fd2c4ce80d47a49ae52a3",
+   "isAtLimit": false,
+   "limit": 30,
+   "scheduled": 0,
+   "sent": 1
+  }
+ ],
+ "videoAssets": 1,
+ "download": {
+  "bytes": 7890519,
+  "sha256": "325e6d943c96f851fba76752d1548b035f110a0ed905e2fde2eefced60bcca9d",
+  "identicalToUploaded": true
+ },
+ "ffprobe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1080,
+    "height": 1920,
+    "duration": "25.200000",
+    "nb_frames": "756",
+    "side_data_list": [
+     {}
+    ]
+   },
+   {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "25.300000",
+    "nb_frames": "1183"
+   }
+  ],
+  "format": {
+   "duration": "25.300000",
+   "size": "7890519"
+  }
+ },
+ "audio": {
+  "integratedLUFS": -14.3,
+  "truePeak": -1.4,
+  "blackSegments": 0,
+  "silentSegments": 0
+ },
+ "checks": {
+  "playableVideoStream": true,
+  "vertical": true,
+  "audioStream": true,
+  "audioNotSilent": true,
+  "durationMatches": true,
+  "captionMatches": true
+ },
+ "ok": true,
+ "requests": 3
+}
