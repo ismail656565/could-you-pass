@@ -2,13 +2,13 @@
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (76 Videos)
+## Shorts (77 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 58 | 3820 | 2566 | 14234 | 55.7 | 83.9 | 428.0 |
+| 3 Fragen | 59 | 3821 | 2601 | 14234 | 55.7 | 83.9 | 428.0 |
 | Karten-VS (TrueSize) | 6 | 939 | 1034 | 1221 | 48.4 | 79.1 | 3.0 |
 | 6+ Fragen | 9 | 650 | 961 | 1071 | 48.4 | 59.2 | 4.0 |
 | VS-Vergleich | 1 | 162 | 162 | 162 | 46.9 | 47.6 | 0 |
@@ -20,7 +20,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | WHO'S IN THE DARK? | 1 | 2492 | 2492 | 2492 | 61.5 | 70.1 | 6.0 |
-| – | 63 | 3567 | 2489 | 14234 | 54.9 | 83.7 | 425.0 |
+| – | 64 | 3572 | 2490 | 14234 | 54.9 | 83.7 | 425.0 |
 | WHICH CAME FIRST? | 1 | 1071 | 1071 | 1071 | 59.7 | 42.0 | 0 |
 | CAPITALS QUIZ | 1 | 1066 | 1066 | 1066 | 52.9 | 71.2 | 2.0 |
 | GEOGRAPHY TRIVIA | 1 | 1051 | 1051 | 1051 | 46.1 | 61.9 | 0 |
@@ -38,7 +38,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 64 | 3550 | 2490 | 14234 | 55.0 | 83.5 | 431.0 |
+| comic | 65 | 3555 | 2492 | 14234 | 55.0 | 83.5 | 431.0 |
 | tvshow | 3 | 746 | 1032 | 1071 | 54.9 | 52.9 | 1.0 |
 | pop | 3 | 509 | 303 | 1066 | 49.2 | 53.8 | 2.0 |
 | atlas | 5 | 476 | 162 | 1051 | 44.3 | 63.2 | 1.0 |
@@ -49,7 +49,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | brain-pulse.wav | 3 | 9935 | 8825 | 14234 | 55.5 | 93.1 | 101.0 |
-| music-tension.wav | 40 | 3541 | 2404 | 14072 | 55.4 | 81.7 | 205.0 |
+| music-tension.wav | 41 | 3549 | 2489 | 14072 | 55.4 | 81.7 | 205.0 |
 | ladder-groove.wav | 1 | 1881 | 1881 | 1881 | 44.3 | 64.1 | 1.0 |
 | game-show.wav | 25 | 2170 | 1342 | 8635 | 53.7 | 73.7 | 125.0 |
 | world-trip.wav | 7 | 828 | 1031 | 1221 | 48.2 | 74.6 | 3.0 |
@@ -59,7 +59,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | 15:00 | 2 | 9529 | 9529 | 10470 | 52.8 | 93.6 | 43.0 |
-| 12:00 | 16 | 4888 | 4120 | 14234 | 56.5 | 84.0 | 170.0 |
+| 12:00 | 17 | 4829 | 3881 | 14234 | 56.5 | 84.0 | 170.0 |
 | 18:00 | 3 | 3999 | 2492 | 8263 | 54.7 | 77.7 | 25.0 |
 | 21:00 | 27 | 2003 | 1783 | 5406 | 53.6 | 78.4 | 86.0 |
 | 16:00 | 26 | 2570 | 1640 | 14072 | 52.9 | 74.2 | 100.0 |
