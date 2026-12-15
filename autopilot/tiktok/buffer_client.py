@@ -319,7 +319,38 @@ class BufferClient:
             delay = min(delay * 2, 60)
         raise BufferError(f'asset {asset_id} not ready after {max_total} s', code='ASSET_TIMEOUT', retryable=True)
 
+    POST_FIELDS = ('id status text dueAt sentAt createdAt schedulingType shareMode isCustomScheduled notificationStatus '
+                   'externalLink via channelId channelService error { message rawError supportUrl } '
+                   'assets { id type status mimeType source thumbnail ... on VideoAsset { video { durationMs width height '
+                   'audioCodec videoCodec frameRate fileSize containerFormat isVideoProcessing isTranscodingRequired } } } '
+                   'metadata { ... on TiktokPostMetadata { title isAiGenerated isBrandedContent isBrandOrganic type } }')
+
+    def get_post(self, post_id):
+        q = 'query GetPost { post(input: {id: %s}) { %s } }' % (gql_literal(post_id), self.POST_FIELDS)
+        return self.graphql(q).get('post')
+
+    def channel(self, channel_id):
+        q = ('query GetChannel { channel(input: {id: %s}) { id name service type isDisconnected isLocked '
+             'isQueuePaused hasActiveMemberDevice scopes timezone allowedActions } }' % gql_literal(channel_id))
+        return self.graphql(q).get('channel')
+
+    def daily_limits(self, channel_id):
+        q = ('query L { dailyPostingLimits(input: {channelIds: [%s]}) { channelId isAtLimit limit scheduled sent } }'
+             % gql_literal(channel_id))
+        return self.graphql(q).get('dailyPostingLimits') or []
+
     # ------------------------------------------------------------------ writes
+    def edit_post(self, post_input):
+        q = ('mutation EditPost { editPost(input: %s) { '
+             '... on PostActionSuccess { post { id status dueAt schedulingType shareMode } } '
+             '... on MutationError { message } } }' % gql_literal(post_input))
+        res = self.graphql(q, write=True).get('editPost')
+        if not res:
+            raise UncertainError('editPost returned no result', code='EMPTY')
+        if res.get('post'):
+            return res['post']
+        raise MutationFailed(res.get('message') or 'editPost rejected', code='MUTATION_ERROR')
+
     def create_post(self, post_input):
         q = ('mutation CreatePost { createPost(input: %s) { '
              '... on PostActionSuccess { post { id dueAt } } '

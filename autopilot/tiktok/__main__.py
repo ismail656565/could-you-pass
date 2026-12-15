@@ -123,6 +123,198 @@ def cmd_schema(args):
     return 0
 
 
+def _ffprobe_json(path):
+    import shutil as sh
+    import subprocess
+    exe = sh.which('ffprobe')
+    if not exe:
+        return {'error': 'ffprobe not installed'}
+    r = subprocess.run([exe, '-v', 'error', '-show_entries',
+                        'stream=index,codec_type,codec_name,width,height,sample_rate,channels,duration,nb_frames:format=duration,size',
+                        '-of', 'json', str(path)], capture_output=True, text=True, timeout=120)
+    return json.loads(r.stdout or '{}')
+
+
+def _loudness(path):
+    import re
+    import shutil as sh
+    import subprocess
+    ff = sh.which('ffmpeg')
+    if not ff:
+        return {}
+    e = subprocess.run([ff, '-hide_banner', '-nostats', '-i', str(path), '-af', 'ebur128=peak=true', '-f', 'null', '-'],
+                       capture_output=True, text=True, timeout=600).stderr
+    summ = e[e.rfind('Summary:'):]
+    out = {}
+    for k, rx in (('integratedLUFS', r'I:\s*(-?[\d.]+) LUFS'), ('truePeak', r'Peak:\s*(-?[\d.]+) dBFS')):
+        m = re.search(rx, summ)
+        if m:
+            out[k] = float(m.group(1))
+    d = subprocess.run([ff, '-hide_banner', '-i', str(path), '-vf', 'fps=2,scale=120:-1,blackdetect=d=1:pix_th=0.1',
+                        '-af', 'silencedetect=n=-50dB:d=2', '-f', 'null', '-'], capture_output=True, text=True, timeout=600).stderr
+    out['blackSegments'] = len(re.findall(r'black_start', d))
+    out['silentSegments'] = len(re.findall(r'silence_start', d))
+    return out
+
+
+def cmd_verify(args):
+    """Read-only: the Buffer post (draft or published) + its stored video, downloaded and measured."""
+    import hashlib
+    import requests
+    s = config.load()
+    st = Store()
+    row = next((r for r in st.all() if r['post_id'] and (not args.post or r['post_id'] == args.post)), None)
+    if not row:
+        print('no post in history')
+        return 1
+    c = bc.BufferClient(config.api_key(), log=publisher.log)
+    rep = {'item': row['item_id'], 'postId': row['post_id'], 'history': {k: row[k] for k in row.keys()
+           if k in ('tiktok_status', 'sha256', 'width', 'height', 'duration', 'youtube_video_id', 'asset_id', 'due_at')}}
+    post = c.get_post(row['post_id']) or {}
+    rep['post'] = post
+    rep['captionMatches'] = (post.get('text') or '').strip() == (row['caption'] or '').strip()
+    org, ch = publisher.discover(c, s, st)
+    rep['channel'] = c.channel(ch)
+    try:
+        rep['dailyLimits'] = c.daily_limits(ch)
+    except bc.BufferError as ex:
+        rep['dailyLimits'] = {'error': ex.code}
+    vids = [a for a in post.get('assets') or [] if a.get('type') == 'video' or a.get('video')]
+    rep['videoAssets'] = len(vids)
+    if vids and vids[0].get('source'):
+        dst = config.ROOT / 'out' / 'buffer-verify.mp4'
+        dst.parent.mkdir(exist_ok=True)
+        with requests.get(vids[0]['source'], stream=True, timeout=120) as r:  # public CDN URL – no auth header
+            r.raise_for_status()
+            h = hashlib.sha256()
+            with open(dst, 'wb') as f:
+                for b in r.iter_content(1 << 20):
+                    f.write(b)
+                    h.update(b)
+        rep['download'] = {'bytes': dst.stat().st_size, 'sha256': h.hexdigest(),
+                           'identicalToUploaded': h.hexdigest() == row['sha256']}
+        rep['ffprobe'] = _ffprobe_json(dst)
+        rep['audio'] = _loudness(dst)
+        streams = rep['ffprobe'].get('streams') or []
+        v = next((x for x in streams if x.get('codec_type') == 'video'), {})
+        a = next((x for x in streams if x.get('codec_type') == 'audio'), {})
+        dur = float((rep['ffprobe'].get('format') or {}).get('duration') or 0)
+        rep['checks'] = {
+            'playableVideoStream': bool(v) and int(v.get('nb_frames') or 1) > 0,
+            'vertical': int(v.get('height') or 0) > int(v.get('width') or 0),
+            'audioStream': bool(a),
+            'audioNotSilent': rep['audio'].get('integratedLUFS', -70) > -40,
+            'durationMatches': abs(dur - (row['duration'] or 0)) < 0.5,
+            'captionMatches': rep['captionMatches'],
+        }
+        rep['ok'] = all(rep['checks'].values())
+    rep['requests'] = c.requests_made
+    print(json.dumps({k: rep.get(k) for k in ('checks', 'ok', 'download')}, indent=1))
+    print('report:', _write_report(args.name or 'verify', rep))
+    return 0 if rep.get('ok') else 1
+
+
+def cmd_publish_test(args):
+    if not args.i_authorize_one_public_post:
+        print('refusing: pass --i-authorize-one-public-post')
+        return 1
+    s = config.load()
+    st = Store()
+    c = bc.BufferClient(config.api_key(), log=publisher.log)
+    try:
+        res = publisher.publish_test(c, st, s, minutes=args.minutes)
+    except bc.BufferError as ex:
+        res = {'error': ex.code, 'message': str(ex)[:300]}
+    res['requests'] = c.requests_made
+    print(json.dumps(res, indent=1, ensure_ascii=False, default=str))
+    print('report:', _write_report('publish-test', res))
+    return 0 if (res.get('final') or {}).get('status') == 'sent' else 1
+
+
+def cmd_stoptest(args):
+    """Proves TIKTOK_STOP=1 blocks every write with the REAL key: live mode, one eligible pending Short,
+    isolated temp DB/pending folder. Counts HTTP requests (must be 0)."""
+    import os
+    import shutil as sh
+    import subprocess
+    import tempfile
+    from unittest import mock
+    tmp = Path(tempfile.mkdtemp())
+    pend = tmp / 'pending'
+    pend.mkdir()
+    mp4 = tmp / 'stoptest.mp4'
+    ff = sh.which('ffmpeg')
+    subprocess.run([ff, '-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=c=red:s=108x192:d=6', '-f', 'lavfi', '-i',
+                    'sine=f=440:d=6', '-shortest', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', str(mp4)], check=True)
+    item = {'id': 'stoptest', 'youtube': {'title': 'STOP TEST – must never be posted'},
+            'qa': {'hasAudio': True, 'blocked': []}, 'story': {'type': 'flagduel', 'format': 'short'}}
+    calls = []
+    real_post = __import__('requests').Session.post
+
+    def spy(self, *a, **kw):
+        calls.append(a[0] if a else kw.get('url'))
+        return real_post(self, *a, **kw)
+
+    out = {}
+    with mock.patch.object(config, 'PENDING_DIR', pend), mock.patch.dict(os.environ, {'TIKTOK_MODE': 'live', 'TIKTOK_STOP': '1'}), \
+            mock.patch('requests.Session.post', spy), mock.patch('requests.Session.patch', spy):
+        publisher.stash(mp4, item, 'stoptest')
+        st = Store(tmp / 'db.sqlite3')
+        sett = config.load()
+        rep = publisher.run(sett, store=st, pending_dir=pend)
+        out['run'] = {k: rep.get(k) for k in ('mode', 'stopped', 'note', 'created', 'planned', 'errors')}
+        for name, fn in (('make_draft', lambda: publisher.make_draft(mp4, item, store=st, settings=sett)),
+                         ('publish_test', lambda: publisher.publish_test(None, st, sett, poll=False))):
+            try:
+                fn()
+                out[name] = 'NOT BLOCKED'
+            except bc.BufferError as ex:
+                out[name] = ex.code
+        out['historyStatus'] = [r['tiktok_status'] for r in st.all()]
+        st.close()
+    out['httpRequestsToBuffer'] = len(calls)
+    out['ok'] = (out['run']['stopped'] and not out['run']['created'] and out['make_draft'] == 'STOPPED'
+                 and out['publish_test'] == 'STOPPED' and not calls)
+    sh.rmtree(tmp, ignore_errors=True)
+    print(json.dumps(out, indent=1))
+    print('report:', _write_report('stop-test', out))
+    return 0 if out['ok'] else 1
+
+
+def cmd_capacity(args):
+    """Real Short production per day (queue/done uploads) vs. TikTok slots."""
+    from collections import Counter
+    done = Counter()
+    planned = Counter()
+    for p in (config.AP / 'queue' / 'done').glob('*.json'):
+        try:
+            it = json.loads(p.read_text(encoding='utf-8'))
+        except Exception:
+            continue
+        if (it.get('story') or {}).get('format') == 'long':
+            continue
+        day = ((it.get('uploaded') or {}).get('at') or '')[:10]
+        if day:
+            done[day] += 1
+    for p in (config.AP / 'queue').glob('????-??-??-*.json'):
+        try:
+            it = json.loads(p.read_text(encoding='utf-8'))
+        except Exception:
+            continue
+        if (it.get('story') or {}).get('format') != 'long':
+            planned[p.name[:10]] += 1
+    s = config.load()
+    last14 = sorted(done)[-14:]
+    rep = {'shortsUploadedPerDay(last14)': {d: done[d] for d in last14},
+           'avgLast7': round(sum(done[d] for d in last14[-7:]) / max(1, len(last14[-7:])), 2),
+           'shortsQueuedPerDay(upcoming)': dict(sorted(planned.items())),
+           'tiktokSlotsPerDay': len(s.slots), 'tiktokSlots': list(s.slots), 'maxQueued': s.max_queued}
+    rep['match'] = rep['avgLast7'] >= rep['tiktokSlotsPerDay']
+    print(json.dumps(rep, indent=1))
+    print('report:', _write_report('capacity', rep))
+    return 0
+
+
 def cmd_run(args, force_dry=False):
     s = config.load()
     if force_dry:
@@ -215,12 +407,21 @@ def main(argv=None):
     d.add_argument('--mp4', help='rendered MP4 (default out/<id>.mp4)')
     d.add_argument('--name', help='history name (default: item file name)')
     sub.add_parser('status')
+    v = sub.add_parser('verify')
+    v.add_argument('--post')
+    v.add_argument('--name')
+    pt = sub.add_parser('publish-test')
+    pt.add_argument('--i-authorize-one-public-post', action='store_true')
+    pt.add_argument('--minutes', type=int, default=6)
+    sub.add_parser('stoptest')
+    sub.add_parser('capacity')
     sub.add_parser('stop')
     sub.add_parser('resume')
     c = sub.add_parser('cancel-scheduled')
     c.add_argument('--yes', action='store_true')
     a = ap.parse_args(argv)
-    fn = {'check': cmd_check, 'schema': cmd_schema, 'plan': lambda x: cmd_run(x, True), 'run': cmd_run, 'draft': cmd_draft,
+    fn = {'check': cmd_check, 'schema': cmd_schema, 'verify': cmd_verify, 'publish-test': cmd_publish_test,
+          'stoptest': cmd_stoptest, 'capacity': cmd_capacity, 'plan': lambda x: cmd_run(x, True), 'run': cmd_run, 'draft': cmd_draft,
           'status': cmd_status, 'stop': cmd_stop, 'resume': cmd_resume, 'cancel-scheduled': cmd_cancel}[a.cmd]
     return fn(a)
 

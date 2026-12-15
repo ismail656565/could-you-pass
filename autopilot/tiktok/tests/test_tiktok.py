@@ -85,6 +85,31 @@ class FakeBuffer:
     def wait_asset_ready(self, org, aid):
         return {'id': aid, 'status': 'ready'}
 
+    expired = set()
+
+    def assets(self, org, ids):
+        return [{'id': i, 'status': 'ready'} for i in ids if i.startswith('asset') and i not in self.expired]
+
+    def channel(self, cid):
+        return {'id': cid, 'service': 'tiktok', 'isDisconnected': False, 'isLocked': False}
+
+    def get_post(self, pid):
+        for p in self.posts_db:
+            if p['id'] == pid:
+                return dict(p, schedulingType='automatic')
+        return None
+
+    edit_mode = None
+
+    def edit_post(self, inp):
+        if self.edit_mode == 'uncertain':
+            raise bc.UncertainError('timeout', code='NETWORK')
+        for p in self.posts_db:
+            if p['id'] == inp['id']:
+                p.update(status='scheduled', dueAt=inp['dueAt'])
+                return {'id': p['id'], 'status': 'scheduled', 'dueAt': inp['dueAt'], 'schedulingType': 'automatic'}
+        raise bc.MutationFailed('not found')
+
     def create_post(self, inp):
         self.created.append(inp)
         mode = self.fail_next_create
@@ -466,6 +491,157 @@ class TestPublisher(Base):
         publisher.log(f'oops {FAKE_KEY}')
         dump = json.dumps(rep) + (self.tmp / 'log.txt').read_text() + json.dumps([dict(r) for r in self.store.all()])
         self.assertNotIn(FAKE_KEY, dump)
+
+
+class TestReadiness(Base):
+    def draft_row(self, fb):
+        src = self.tmp / 'out'
+        src.mkdir(exist_ok=True)
+        mp4 = src / 'flag-duel-21.mp4'
+        mp4.write_bytes(b'video' * 100)
+        publisher.make_draft(mp4, item('2026-12-15-flag-duel-21'), client=fb, store=self.store,
+                             settings=self.settings('draft'), item_id='2026-12-15-flag-duel-21')
+        return mp4
+
+    def test_publish_test_converts_draft_once(self):
+        fb = FakeBuffer()
+        self.draft_row(fb)
+        fired = []
+
+        def sleep(_):
+            fired.append(1)
+            fb.posts_db[0].update(status='sent', externalLink='https://www.tiktok.com/@couldyoupass.quiz/video/7451234567890123456')
+        res = publisher.publish_test(fb, self.store, self.settings('live'), sleep=sleep, now=self.now())
+        self.assertEqual(len(fb.created), 1)  # only the draft ever created – no new post
+        self.assertEqual(res['postId'], 'post1')
+        self.assertEqual(res['final']['status'], 'sent')
+        self.assertEqual(res['tiktokVideoId'], '7451234567890123456')
+        row = self.store.all()[0]
+        self.assertEqual((row['tiktok_status'], row['scheduling_type']), ('sent', 'automatic'))
+        with self.assertRaises(bc.BufferError) as e:
+            publisher.publish_test(fb, self.store, self.settings('live'), sleep=sleep)
+        self.assertIn(e.exception.code, ('ALREADY_DONE', 'NO_DRAFT'))
+
+    def test_publish_test_uncertain_not_retried(self):
+        fb = FakeBuffer()
+        self.draft_row(fb)
+        fb.edit_mode = 'uncertain'
+        with self.assertRaises(bc.BufferError) as e:
+            publisher.publish_test(fb, self.store, self.settings('live'), poll=False)
+        self.assertEqual(e.exception.code, 'UNCERTAIN')
+        with self.assertRaises(bc.BufferError) as e:  # lock is set before the write
+            publisher.publish_test(fb, self.store, self.settings('live'), poll=False)
+        self.assertEqual(e.exception.code, 'ALREADY_DONE')
+
+    def test_publish_test_blocked_by_stop(self):
+        fb = FakeBuffer()
+        self.draft_row(fb)
+        with mock.patch.dict(os.environ, {'TIKTOK_STOP': '1'}):
+            with self.assertRaises(bc.BufferError) as e:
+                publisher.publish_test(fb, self.store, self.settings('live'), poll=False)
+        self.assertEqual(e.exception.code, 'STOPPED')
+        self.assertEqual(fb.posts_db[0]['status'], 'draft')
+
+    def test_stop_blocks_run_with_queue(self):
+        fb = FakeBuffer()
+        self.add_pending('2026-12-20-a')
+        with mock.patch.dict(os.environ, {'TIKTOK_STOP': '1'}):
+            publisher.run(self.settings(), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        self.assertEqual((fb.created, fb.uploads), ([], 0))
+        self.assertEqual(self.store.all()[0]['tiktok_status'], 'pending')
+
+    def test_history_lost_adopts_existing_post(self):
+        fb = FakeBuffer()
+        self.add_pending('2026-12-20-a', content=b'A' * 300)
+        publisher.run(self.settings(), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        fresh = Store(':memory:')  # simulate a lost database
+        self.add_pending('2026-12-20-a', content=b'A' * 300)
+        publisher.run(self.settings(), client=fb, store=fresh, now=self.now(), pending_dir=self.pending)
+        self.assertEqual(len(fb.created), 1)
+        self.assertEqual(fresh.all()[0]['tiktok_status'], 'scheduled')
+        self.assertEqual(fresh.all()[0]['post_id'], 'post1')
+
+    def test_mirror_rebuilds_database(self):
+        db = self.tmp / 'state' / 'h.sqlite3'
+        db.parent.mkdir()
+        st = Store(db)
+        st.add(sha256='abc', item_id='2026-12-20-a', status='sent', post_id='p9')
+        st.set_meta('channel_id', 'ch-tt')
+        st.close()
+        db.unlink()
+        st2 = Store(db)
+        self.assertEqual(st2.all()[0]['post_id'], 'p9')
+        self.assertEqual(st2.get_meta('channel_id'), 'ch-tt')
+        st2.close()
+
+    def test_item_id_with_and_without_date(self):
+        self.store.add(sha256='x1', item_id='2026-12-15-flag-duel-21', status='sent')
+        self.assertTrue(self.store.item_published('flag-duel-21'))
+
+    def test_missing_video_with_live_asset_needs_no_upload(self):
+        fb = FakeBuffer(scheduled=10)  # queue full → row waits with an asset
+        self.add_pending('2026-12-20-a')
+        publisher.run(self.settings(), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        r = self.store.all()[0]
+        self.store.update(r['id'], asset_id='asset77', tiktok_status='uploaded')
+        for f in self.pending.glob('*'):
+            f.unlink()  # cache evicted
+        fb.posts_db = fb.posts_db[:5]  # slots free again
+        rend = mock.Mock(side_effect=AssertionError('must not re-render'))
+        with mock.patch.object(publisher, 'render_from_repo', rend):
+            publisher.run(self.settings(), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        self.assertEqual(fb.uploads, 0)
+        self.assertEqual(fb.created[-1]['assets'][0]['video']['id'], 'asset77')
+        self.assertEqual(self.store.all()[0]['tiktok_status'], 'scheduled')
+
+    def test_missing_video_is_rerendered_once(self):
+        fb = FakeBuffer()
+        self.add_pending('2026-12-20-a', content=b'orig' * 50)
+        publisher.ingest(self.store, self.settings(), self.pending)
+        for f in self.pending.glob('*'):
+            f.unlink()
+        new = self.tmp / 'rerender.mp4'
+        new.write_bytes(b'rerender' * 50)
+        calls = []
+
+        def fake_render(item_id):
+            calls.append(item_id)
+            return new, item('a')
+        with mock.patch.object(publisher, 'render_from_repo', fake_render):
+            publisher.run(self.settings(), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+            publisher.run(self.settings(), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        self.assertEqual(len(calls), 1)
+        self.assertEqual((fb.uploads, len(fb.created)), (1, 1))
+        r = self.store.all()[0]
+        self.assertEqual(r['tiktok_status'], 'scheduled')
+        self.assertTrue(r['recovered_from_sha'])
+
+    def test_unrecoverable_is_failed_not_posted(self):
+        fb = FakeBuffer()
+        self.add_pending('2026-12-20-a')
+        publisher.ingest(self.store, self.settings(), self.pending)
+        for f in self.pending.glob('*'):
+            f.unlink()
+        with mock.patch.object(publisher, 'render_from_repo', side_effect=bc.BufferError('x', code='NO_SOURCE')):
+            publisher.run(self.settings(), client=fb, store=self.store, now=self.now(), pending_dir=self.pending)
+        self.assertEqual(fb.created, [])
+        self.assertEqual(self.store.all()[0]['tiktok_status'], 'failed')
+
+    def test_expired_asset_is_uploaded_again(self):
+        fb = FakeBuffer()
+        self.add_pending('2026-12-20-a')
+        r = self.store
+        publisher.ingest(r, self.settings(), self.pending)
+        row = r.all()[0]
+        r.update(row['id'], asset_id='asset55', tiktok_status='uploaded')
+        fb.expired.add('asset55')
+        publisher.run(self.settings(), client=fb, store=r, now=self.now(), pending_dir=self.pending)
+        self.assertEqual(fb.uploads, 1)
+        self.assertEqual(fb.created[0]['assets'][0]['video']['id'], 'asset1')
+
+    def test_tiktok_video_id(self):
+        self.assertEqual(publisher.tiktok_video_id('https://www.tiktok.com/@a/video/7451234567890123456?x=1'), '7451234567890123456')
+        self.assertIsNone(publisher.tiktok_video_id(None))
 
 
 class TestPipelineHook(unittest.TestCase):

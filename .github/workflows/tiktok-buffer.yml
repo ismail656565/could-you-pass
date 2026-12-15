@@ -8,6 +8,11 @@ on:
     branches: [feature/tiktok-buffer]
     paths: [autopilot/tiktok/ci_request.json]
   workflow_dispatch:
+    inputs:
+      action:
+        description: 'check | verify | stoptest | cancel (cancel = delete OUR scheduled posts)'
+        required: false
+        default: 'check'
 
 permissions:
   contents: write
@@ -19,7 +24,7 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,11 +32,14 @@ jobs:
           python-version: '3.12'
       - name: Anfrage lesen
         id: req
+        env:
+          INPUT_ACTION: ${{ github.event.inputs.action }}
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import json
+          import os
           r = json.load(open('autopilot/tiktok/ci_request.json'))
-          print('action=' + r.get('action', 'none'))
+          print('action=' + (os.environ.get('INPUT_ACTION') or r.get('action', 'none')))
           print('item=' + r.get('item', ''))
           print('types=' + ' '.join(r.get('types', [])))
           PY
@@ -45,6 +53,40 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python -m autopilot.tiktok check
+      - name: ffmpeg (Prüfung des Buffer-Videos)
+        if: contains(fromJSON('["verify","publish-test","stoptest"]'), steps.req.outputs.action)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Entwurf prüfen (nur lesend)
+        if: steps.req.outputs.action == 'verify' || steps.req.outputs.action == 'publish-test'
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok verify --name verify-before
+      - name: EIN öffentlicher Test-Post (vom Besitzer am 15.12. freigegeben)
+        if: steps.req.outputs.action == 'publish-test'
+        continue-on-error: true
+        timeout-minutes: 50
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          TIKTOK_MODE: live
+        run: python -m autopilot.tiktok publish-test --i-authorize-one-public-post --minutes 6
+      - name: Veröffentlichten Post prüfen (nur lesend)
+        if: steps.req.outputs.action == 'publish-test'
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok verify --name verify-after
+      - name: Not-Aus-Test (echter Schlüssel, live, TIKTOK_STOP=1 → 0 Anfragen)
+        if: steps.req.outputs.action == 'stoptest'
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok stoptest
+      - name: Geplante Posts löschen (Not-Aus)
+        if: steps.req.outputs.action == 'cancel'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m autopilot.tiktok cancel-scheduled --yes
       - name: Schema (nur lesend)
         if: steps.req.outputs.action == 'schema'
         env:

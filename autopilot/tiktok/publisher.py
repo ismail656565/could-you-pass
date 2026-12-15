@@ -241,9 +241,23 @@ def build_post_input(channel_id, caption, asset_id, *, mode, due=None, thumbnail
     return inp
 
 
+def asset_alive(client, org, asset_id):
+    """Unattached Buffer assets are deleted after 7 days – reuse one only if Buffer still has it."""
+    try:
+        nodes = client.assets(org, [asset_id])
+    except bc.RateLimited:
+        raise
+    except bc.BufferError:
+        return False
+    return bool(nodes) and nodes[0].get('status') in ('ready', 'processing')
+
+
 def _ensure_asset(client, store, row, org, pending_dir):
     if row['asset_id']:
-        return row['asset_id']
+        if asset_alive(client, org, row['asset_id']):
+            return row['asset_id']  # no second upload
+        store.update(row['id'], asset_id=None)
+        store.event(row['id'], 'warn', f"asset {row['asset_id']} no longer on Buffer – upload again")
     mp4 = Path(pending_dir) / row['mp4_name']
     if not mp4.exists():
         raise bc.BufferError(f"MP4 {row['mp4_name']} not available on this machine", code='NO_FILE')
@@ -373,7 +387,28 @@ def run(settings=None, *, client=None, store=None, now=None, pending_dir=None):
                                          if r['due_at'] and slots.parse_iso(r['due_at']) > now))
         report['queued'] = queued
         free = max(0, settings.max_queued - queued)
-        candidates = [r for r in store.with_status('uploaded', 'pending')][:free]
+        if settings.writes_allowed:
+            recover_missing(client, store, org, pending_dir, settings)
+        existing = {(p.get('text') or '').strip(): (p, 'scheduled') for p in scheduled}
+        for stt in ('sent', 'draft'):
+            try:
+                existing.update({(p.get('text') or '').strip(): (p, stt)
+                                 for p in client.posts(org, statuses=(stt,), channel_ids=[channel])})
+            except bc.RateLimited:
+                raise
+            except bc.BufferError:
+                pass
+        waiting = []
+        for r in store.with_status('uploaded', 'pending'):
+            hit = existing.get((r['caption'] or '').strip())
+            if hit:  # already on Buffer (e.g. history lost) → adopt, never create a second post
+                p, stt = hit
+                store.update(r['id'], tiktok_status=stt, post_id=p.get('id'), due_at=p.get('dueAt'), last_error=None)
+                store.event(r['id'], 'info', f"adopted existing Buffer post {p.get('id')} ({stt})")
+                log(f"{r['item_id']}: schon auf Buffer ({stt}) – übernommen, kein neuer Post")
+                continue
+            waiting.append(r)
+        candidates = waiting[:free]
         due_list = slots.next_free_slots(now, taken, len(candidates), slots=settings.slots, tz=settings.tz,
                                          lead_minutes=settings.min_lead_minutes)
         for row, due in zip(candidates, due_list):
@@ -435,3 +470,159 @@ def make_draft(mp4, item, *, client=None, store=None, settings=None, item_id=Non
     st = publish_one(client, store, row, org, channel, settings, mode='draft', pending_dir=mp4.parent)
     row = store.get(row['id'])
     return {'status': st, 'postId': row['post_id'], 'assetId': row['asset_id'], 'caption': row['caption']}
+
+
+# ------------------------------------------------------------------ recovery of missing cached videos
+def _load_autopilot():
+    """autopilot/autopilot.py as a module (for the production qa_check), without touching its behaviour."""
+    import importlib.util
+    import sys
+    if str(config.AP) not in sys.path:
+        sys.path.insert(0, str(config.AP))
+    spec = importlib.util.spec_from_file_location('autopilot_main', config.AP / 'autopilot.py')
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def render_from_repo(item_id):
+    """Re-render a Short from the committed story + audio (no new voice, no new API cost) and run the
+    production QA. Returns (mp4_path, item) or raises BufferError."""
+    from .store import norm_item
+    name = norm_item(item_id)
+    story = config.ROOT / 'stories' / f'{name}.json'
+    done = sorted((config.AP / 'queue' / 'done').glob(f'*{name}.json'))
+    if not story.exists() or not done:
+        raise bc.BufferError(f'cannot recover {name}: story or queue/done file missing', code='NO_SOURCE')
+    if not shutil.which('node') or not (config.ROOT / 'node_modules').exists():
+        raise bc.BufferError('cannot recover: node/remotion not installed in this run', code='NO_RENDERER')
+    r = subprocess.run(['node', 'scripts/render.mjs', f'stories/{name}.json'], cwd=config.ROOT,
+                       capture_output=True, text=True, timeout=1800)
+    mp4 = config.ROOT / 'out' / f'{name}.mp4'
+    if r.returncode != 0 or not mp4.exists():
+        raise bc.BufferError('re-render failed', code='RENDER_FAILED')
+    item = json.loads(done[-1].read_text(encoding='utf-8'))
+    try:
+        _load_autopilot().qa_check(mp4, item)
+    except RuntimeError as ex:
+        raise bc.BufferError(f'QA failed after re-render: {str(ex)[:200]}', code='QA_FAILED')
+    return mp4, item
+
+
+def recover_missing(client, store, org, pending_dir, settings, *, renderer=None, max_items=3):
+    """Rows waiting for TikTok whose MP4 vanished (Actions cache evicted). Order of preference:
+    1) asset still on Buffer → nothing to do (no upload, no render)
+    2) re-render from the repository + production QA → new file, same history row (no duplicate)
+    3) otherwise mark failed with the reason."""
+    renderer = renderer or render_from_repo
+    pending_dir = Path(pending_dir)
+    done = 0
+    for row in store.with_status('pending', 'uploaded'):
+        if (pending_dir / row['mp4_name']).exists():
+            continue
+        if row['asset_id'] and asset_alive(client, org, row['asset_id']):
+            continue
+        if done >= max_items:
+            break
+        done += 1
+        try:
+            mp4, item = renderer(row['item_id'])
+            info = probe(mp4)
+            why = eligibility(item, info, settings)
+            if why:
+                raise bc.BufferError('not eligible after re-render: ' + '; '.join(why), code='NOT_ELIGIBLE')
+            new_sha = sha256_file(mp4)
+            other = store.by_sha(new_sha)
+            if other and other['id'] != row['id']:
+                raise bc.BufferError('re-rendered file equals another history entry', code='DUPLICATE')
+            pending_dir.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(str(mp4), str(pending_dir / row['mp4_name']))
+            store.update(row['id'], sha256=new_sha, recovered_from_sha=row['sha256'], asset_id=None,
+                         width=info['width'], height=info['height'], duration=info['duration'],
+                         qa_json=json.dumps(item.get('qa') or {}, ensure_ascii=False), last_error=None)
+            store.event(row['id'], 'info', f"recovered by re-render (sha {row['sha256'][:12]} → {new_sha[:12]})")
+            log(f"{row['item_id']}: fehlendes Video neu gerendert und geprüft")
+        except bc.BufferError as ex:
+            store.update(row['id'], tiktok_status='failed', last_error=f'recovery: {ex.code}: {str(ex)[:200]}')
+            store.event(row['id'], 'error', f'recovery failed: {ex.code}')
+            log(f"{row['item_id']}: Video fehlt und ist nicht wiederherstellbar ({ex.code})")
+
+
+# ------------------------------------------------------------------ production readiness: verify + one test post
+def tiktok_video_id(url):
+    import re
+    m = re.search(r'/video/(\d{8,})', url or '')
+    return m.group(1) if m else None
+
+
+def publish_test(client, store, settings, *, minutes=6, poll=True, sleep=None, now=None, max_wait_min=30):
+    """Exactly ONE authorised public test post: turn the existing draft into a scheduled post (same post id,
+    same asset – no duplicate). Refuses if a test publication was already made."""
+    import time
+    sleep = sleep or time.sleep
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if settings.stopped:
+        raise bc.BufferError('emergency stop active', code='STOPPED')
+    if store.get_meta('test_publication_post_id'):
+        raise bc.BufferError('a test publication was already made – refusing a second one', code='ALREADY_DONE')
+    drafts = store.with_status('draft')
+    if len(drafts) != 1 or not drafts[0]['post_id']:
+        raise bc.BufferError(f'expected exactly one draft in the history, found {len(drafts)}', code='NO_DRAFT')
+    row = drafts[0]
+    org, channel = discover(client, settings, store)
+    ch = client.channel(channel)
+    if ch.get('isDisconnected') or ch.get('isLocked'):
+        raise bc.BufferError('TikTok channel disconnected or locked in Buffer', code='CHANNEL')
+    post = client.get_post(row['post_id'])
+    if not post or post.get('status') != 'draft':
+        raise bc.BufferError(f"Buffer post is not a draft (status {post and post.get('status')})", code='NOT_DRAFT')
+    for stt in ('scheduled', 'sent', 'sending'):
+        try:
+            for p in client.posts(org, statuses=(stt,), channel_ids=[channel]):
+                if (p.get('text') or '').strip() == (row['caption'] or '').strip():
+                    raise bc.BufferError(f"same caption already {stt} on TikTok ({p.get('id')})", code='DUPLICATE')
+        except bc.RateLimited:
+            raise
+        except bc.BufferError as ex:
+            if ex.code == 'DUPLICATE':
+                raise
+    due = now + dt.timedelta(minutes=minutes)
+    inp = {'id': row['post_id'], 'mode': bc.Enum('customScheduled'), 'dueAt': slots.to_buffer(due),
+           'schedulingType': bc.Enum('automatic'), 'saveToDraft': False}
+    store.set_meta('test_publication_post_id', row['post_id'])  # set BEFORE the write: never a second attempt
+    method = 'editPost(draft → scheduled)'
+    try:
+        res = client.edit_post(inp)
+        post_id = res.get('id') or row['post_id']
+    except bc.UncertainError:
+        res = client.get_post(row['post_id']) or {}
+        post_id = row['post_id']
+        if res.get('status') == 'draft':
+            raise bc.BufferError('editPost outcome unknown and post is still a draft – not retried', code='UNCERTAIN')
+    store.update(row['id'], tiktok_status='scheduled', post_id=post_id, due_at=res.get('dueAt') or slots.to_buffer(due),
+                 scheduling_type=res.get('schedulingType'))
+    store.event(row['id'], 'info', f"TEST: {method} {post_id} due {res.get('dueAt')} schedulingType {res.get('schedulingType')}")
+    log(f"{row['item_id']}: Test-Post geplant ({res.get('schedulingType')}) für {slots.to_buffer(due)}")
+    result = {'method': method, 'postId': post_id, 'scheduledFor': res.get('dueAt'), 'afterEdit': res}
+    if not poll:
+        return result
+    final = None
+    deadline = max_wait_min * 60 + minutes * 60
+    waited = 0
+    while waited <= deadline:
+        sleep(60)
+        waited += 60
+        final = client.get_post(post_id) or {}
+        if final.get('status') in ('sent', 'error'):
+            break
+    final = final or {}
+    url = final.get('externalLink')
+    status = final.get('status') or 'unknown'
+    store.update(row['id'], tiktok_status=status if status in ('sent', 'error') else 'scheduled',
+                 tiktok_url=url, sent_at=final.get('sentAt'), scheduling_type=final.get('schedulingType'),
+                 last_error=(final.get('error') or {}).get('message'))
+    store.event(row['id'], 'info' if status == 'sent' else 'warn', f'TEST final status {status} {url or ""}')
+    result.update(final={k: final.get(k) for k in ('status', 'sentAt', 'externalLink', 'schedulingType',
+                                                    'notificationStatus', 'via', 'error', 'shareMode')},
+                  tiktokVideoId=tiktok_video_id(url))
+    return result

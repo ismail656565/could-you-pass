@@ -55,6 +55,15 @@ CREATE TABLE IF NOT EXISTS events (
 );
 CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT);
 """
+# columns added after the first version (migrated in place, old databases keep working)
+EXTRA_COLUMNS = {'tiktok_url': 'TEXT', 'scheduling_type': 'TEXT', 'sent_at': 'TEXT', 'recovered_from_sha': 'TEXT'}
+MIRROR = config.STATE_DIR / 'tiktok_history.json'
+
+
+def norm_item(item_id):
+    """'2026-12-15-flag-duel-21' and 'flag-duel-21' are the same queue item."""
+    s = str(item_id or '')
+    return s[11:] if len(s) > 11 and s[:4].isdigit() and s[4] == '-' and s[7] == '-' and s[10] == '-' else s
 
 
 def now_iso():
@@ -69,7 +78,14 @@ class Store:
         self.db = sqlite3.connect(str(path))
         self.db.row_factory = sqlite3.Row
         self.db.executescript(SCHEMA)
+        have = {r['name'] for r in self.db.execute('PRAGMA table_info(videos)')}
+        for col, typ in EXTRA_COLUMNS.items():
+            if col not in have:
+                self.db.execute(f'ALTER TABLE videos ADD COLUMN {col} {typ}')
         self.db.commit()
+        self.mirror = None if str(path) == ':memory:' else Path(path).with_name(MIRROR.name)
+        if self.mirror and not self.all() and self.mirror.exists():
+            self.import_json(self.mirror)  # database lost (e.g. merge accident) → rebuild from the text mirror
 
     def close(self):
         self.db.close()
@@ -83,8 +99,9 @@ class Store:
 
     def item_published(self, item_id):
         """True if this queue item already reached Buffer (other file hash, e.g. a re-render)."""
-        q = 'SELECT 1 FROM videos WHERE item_id=? AND tiktok_status IN (%s) LIMIT 1' % ','.join('?' * len(DONE + ('uncertain',)))
-        return self.db.execute(q, (item_id, *DONE, 'uncertain')).fetchone() is not None
+        q = 'SELECT item_id FROM videos WHERE tiktok_status IN (%s)' % ','.join('?' * len(DONE + ('uncertain',)))
+        want = norm_item(item_id)
+        return any(norm_item(r['item_id']) == want for r in self.db.execute(q, (*DONE, 'uncertain')))
 
     def add(self, *, sha256, item_id, status='pending', **fields):
         t = now_iso()
@@ -94,12 +111,32 @@ class Store:
         keys = ','.join(cols)
         cur = self.db.execute(f'INSERT INTO videos ({keys}) VALUES ({",".join("?" * len(cols))})', tuple(cols.values()))
         self.db.commit()
+        self.export_json()
         return cur.lastrowid
 
     def update(self, vid, **fields):
         fields['updated_at'] = now_iso()
         sets = ','.join(f'{k}=?' for k in fields)
         self.db.execute(f'UPDATE videos SET {sets} WHERE id=?', (*fields.values(), vid))
+        self.db.commit()
+        self.export_json()
+
+    # ---------------------------------------------------------------- text mirror (git-friendly backup)
+    def export_json(self):
+        if not self.mirror:
+            return
+        data = {'videos': [dict(r) for r in self.all()],
+                'meta': {r['k']: r['v'] for r in self.db.execute('SELECT k, v FROM meta')}}
+        self.mirror.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding='utf-8')
+
+    def import_json(self, path):
+        data = json.loads(Path(path).read_text(encoding='utf-8'))
+        cols = {r['name'] for r in self.db.execute('PRAGMA table_info(videos)')}
+        for v in data.get('videos', []):
+            v = {k: x for k, x in v.items() if k in cols}
+            self.db.execute(f'INSERT OR IGNORE INTO videos ({",".join(v)}) VALUES ({",".join("?" * len(v))})', tuple(v.values()))
+        for k, v in (data.get('meta') or {}).items():
+            self.db.execute('INSERT OR IGNORE INTO meta (k, v) VALUES (?, ?)', (k, v))
         self.db.commit()
 
     def with_status(self, *statuses):
@@ -122,6 +159,7 @@ class Store:
     def set_meta(self, k, v):
         self.db.execute('INSERT INTO meta (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', (k, str(v)))
         self.db.commit()
+        self.export_json()
 
     def get_meta(self, k, default=None):
         r = self.db.execute('SELECT v FROM meta WHERE k=?', (k,)).fetchone()
