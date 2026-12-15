@@ -1,0 +1,717 @@
+{
+ "id": "gaming-sonic-blue",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Sonic Is Blue Because of Sega's Own Logo 💙 #shorts",
+  "description": "Sonic's famous colour was a branding decision:\n• Sega built Sonic the Hedgehog (1991) as a mascot for its Mega Drive / Genesis console.\n• At a Sonic panel at GDC 2018, the developers explained it simply: Sonic is blue because Sega's logo is blue.\n• So every time players saw the character, they would think of Sega.\n• An early concept was a rabbit that grabbed things with its ears; the team switched to a hedgehog, an animal that can curl into a spiky ball.\n\n#sonic #sega #retrogaming #gaminghistory #megadrive #wildlytrue #shorts\n\nSources:\nhttps://kotaku.com/why-is-sonic-blue-because-sega-s-logo-is-blue-a-simpl-1823970593\nhttps://blog.sciencemuseum.org.uk/top-5-things-you-didnt-know-about-sonic-the-hedgehog/\n\nPhotos via Wikimedia Commons: Sega-Genesis-Mod1-Set – Evan-Amos (Public domain); European hedgehog (Erinaceus europaeus) – Gaudete (CC BY-SA 2.5); Sega-Mega-Drive-JP-Mk1-Console-Set – Evan-Amos (Public domain); Hedgehog – unknown (CC BY-SA 3.0); Sega Mega Drive and Genesis – User:Evan-Amos (CC BY 3.0)",
+  "tags": [
+   "sonic",
+   "sonic the hedgehog",
+   "why is sonic blue",
+   "sega",
+   "sega genesis",
+   "mega drive",
+   "retro gaming",
+   "gaming history",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Sega or Nintendo as a kid? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "BLUE ON PURPOSE.",
+  "music": "sfx/wt-pulse.wav",
+  "look": "motion",
+  "theme": "retro",
+  "sources": [
+   "https://kotaku.com/why-is-sonic-blue-because-sega-s-logo-is-blue-a-simpl-1823970593",
+   "https://blog.sciencemuseum.org.uk/top-5-things-you-didnt-know-about-sonic-the-hedgehog/"
+  ],
+  "beats": [
+   {
+    "text": "Gaming's fastest hedgehog is blue for a very sneaky reason.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Sega-Genesis-Mod1-Set.jpg",
+     "focusY": 50,
+     "label": "BLUE ON PURPOSE",
+     "fallback": {
+      "type": "hero",
+      "emoji": "💙",
+      "label": "Blue on purpose"
+     },
+     "src": "wt/wt-gaming-sonic-blue-0.jpg"
+    },
+    "start": 0.25,
+    "end": 4.06
+   },
+   {
+    "text": "Real hedgehogs are brown and spiky, not bright blue.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:European hedgehog (Erinaceus europaeus).jpg",
+     "focusY": 50,
+     "label": "Real hedgehogs: brown",
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🦔",
+       "🟤"
+      ],
+      "label": "Real hedgehogs: brown"
+     },
+     "src": "wt/wt-gaming-sonic-blue-1.jpg"
+    },
+    "start": 4.06,
+    "end": 7.63
+   },
+   {
+    "text": "In nineteen ninety-one, Sega needed a mascot for its new console.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Sega-Mega-Drive-JP-Mk1-Console-Set.png",
+     "focusY": 50,
+     "label": "Sega, 1991",
+     "fallback": {
+      "type": "number",
+      "value": 1991,
+      "raw": true,
+      "emoji": "🕹️",
+      "label": "Sega, 1991"
+     },
+     "src": "wt/wt-gaming-sonic-blue-2.jpg"
+    },
+    "start": 7.63,
+    "end": 11.77
+   },
+   {
+    "text": "The first idea was a rabbit that grabbed things with its ears.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🐰",
+     "label": "Plan A: a rabbit"
+    },
+    "start": 11.77,
+    "end": 15.5
+   },
+   {
+    "text": "They picked a hedgehog, because it can curl into a spiky ball.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Hedgehog.JPG",
+     "focusY": 50,
+     "label": "Curls into a ball",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦔",
+      "label": "Curls into a ball"
+     },
+     "src": "wt/wt-gaming-sonic-blue-3.jpg"
+    },
+    "start": 15.5,
+    "end": 19.03
+   },
+   {
+    "text": "And the colour? Sega's own logo was blue.",
+    "impact": true,
+    "visual": {
+     "type": "text",
+     "text": "Logo = blue",
+     "emoji": "💙"
+    },
+    "start": 19.03,
+    "end": 22.19
+   },
+   {
+    "text": "So every time you saw Sonic, you were looking at Sega.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Sega Mega Drive and Genesis.jpg",
+     "focusY": 50,
+     "label": "You saw Sega",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🎮",
+      "label": "You saw Sega"
+     },
+     "src": "wt/wt-gaming-sonic-blue-4.jpg"
+    },
+    "start": 22.19,
+    "end": 25.44
+   },
+   {
+    "text": "That's why gaming's fastest hedgehog is blue.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Sega-Genesis-Mod1-Set.jpg",
+     "focusY": 50,
+     "label": "BLUE ON PURPOSE",
+     "fallback": {
+      "type": "hero",
+      "emoji": "💙",
+      "label": "Blue on purpose"
+     },
+     "src": "wt/wt-gaming-sonic-blue-0.jpg"
+    },
+    "start": 25.44,
+    "end": 28.71
+   }
+  ],
+  "audio": "audio/wt-gaming-sonic-blue.mp3",
+  "captions": [
+   {
+    "word": "Gaming's",
+    "start": 0.25,
+    "end": 0.691
+   },
+   {
+    "word": "fastest",
+    "start": 0.73,
+    "end": 1.171
+   },
+   {
+    "word": "hedgehog",
+    "start": 1.21,
+    "end": 1.7
+   },
+   {
+    "word": "is",
+    "start": 1.743,
+    "end": 1.939
+   },
+   {
+    "word": "blue",
+    "start": 1.956,
+    "end": 2.25
+   },
+   {
+    "word": "for",
+    "start": 2.276,
+    "end": 2.521
+   },
+   {
+    "word": "a",
+    "start": 2.542,
+    "end": 2.69
+   },
+   {
+    "word": "very",
+    "start": 2.702,
+    "end": 2.997
+   },
+   {
+    "word": "sneaky",
+    "start": 3.022,
+    "end": 3.415
+   },
+   {
+    "word": "reason.",
+    "start": 3.449,
+    "end": 3.841
+   },
+   {
+    "word": "Real",
+    "start": 4.055,
+    "end": 4.368
+   },
+   {
+    "word": "hedgehogs",
+    "start": 4.395,
+    "end": 4.968
+   },
+   {
+    "word": "are",
+    "start": 5.017,
+    "end": 5.278
+   },
+   {
+    "word": "brown",
+    "start": 5.3,
+    "end": 5.665
+   },
+   {
+    "word": "and",
+    "start": 5.696,
+    "end": 5.957
+   },
+   {
+    "word": "spiky,",
+    "start": 5.979,
+    "end": 6.344
+   },
+   {
+    "word": "not",
+    "start": 6.375,
+    "end": 6.636
+   },
+   {
+    "word": "bright",
+    "start": 6.658,
+    "end": 7.075
+   },
+   {
+    "word": "blue.",
+    "start": 7.111,
+    "end": 7.423
+   },
+   {
+    "word": "In",
+    "start": 7.631,
+    "end": 7.827
+   },
+   {
+    "word": "nineteen",
+    "start": 7.844,
+    "end": 8.336
+   },
+   {
+    "word": "ninety-one,",
+    "start": 8.379,
+    "end": 8.92
+   },
+   {
+    "word": "Sega",
+    "start": 8.967,
+    "end": 9.262
+   },
+   {
+    "word": "needed",
+    "start": 9.288,
+    "end": 9.681
+   },
+   {
+    "word": "a",
+    "start": 9.716,
+    "end": 9.863
+   },
+   {
+    "word": "mascot",
+    "start": 9.876,
+    "end": 10.269
+   },
+   {
+    "word": "for",
+    "start": 10.304,
+    "end": 10.55
+   },
+   {
+    "word": "its",
+    "start": 10.571,
+    "end": 10.817
+   },
+   {
+    "word": "new",
+    "start": 10.838,
+    "end": 11.084
+   },
+   {
+    "word": "console.",
+    "start": 11.105,
+    "end": 11.548
+   },
+   {
+    "word": "The",
+    "start": 11.767,
+    "end": 11.987
+   },
+   {
+    "word": "first",
+    "start": 12.007,
+    "end": 12.316
+   },
+   {
+    "word": "idea",
+    "start": 12.343,
+    "end": 12.608
+   },
+   {
+    "word": "was",
+    "start": 12.631,
+    "end": 12.852
+   },
+   {
+    "word": "a",
+    "start": 12.871,
+    "end": 13.003
+   },
+   {
+    "word": "rabbit",
+    "start": 13.015,
+    "end": 13.368
+   },
+   {
+    "word": "that",
+    "start": 13.399,
+    "end": 13.664
+   },
+   {
+    "word": "grabbed",
+    "start": 13.687,
+    "end": 14.085
+   },
+   {
+    "word": "things",
+    "start": 14.119,
+    "end": 14.473
+   },
+   {
+    "word": "with",
+    "start": 14.503,
+    "end": 14.768
+   },
+   {
+    "word": "its",
+    "start": 14.791,
+    "end": 15.012
+   },
+   {
+    "word": "ears.",
+    "start": 15.031,
+    "end": 15.296
+   },
+   {
+    "word": "They",
+    "start": 15.5,
+    "end": 15.753
+   },
+   {
+    "word": "picked",
+    "start": 15.775,
+    "end": 16.113
+   },
+   {
+    "word": "a",
+    "start": 16.143,
+    "end": 16.269
+   },
+   {
+    "word": "hedgehog,",
+    "start": 16.28,
+    "end": 16.703
+   },
+   {
+    "word": "because",
+    "start": 16.74,
+    "end": 17.12
+   },
+   {
+    "word": "it",
+    "start": 17.153,
+    "end": 17.322
+   },
+   {
+    "word": "can",
+    "start": 17.337,
+    "end": 17.548
+   },
+   {
+    "word": "curl",
+    "start": 17.566,
+    "end": 17.82
+   },
+   {
+    "word": "into",
+    "start": 17.842,
+    "end": 18.095
+   },
+   {
+    "word": "a",
+    "start": 18.117,
+    "end": 18.244
+   },
+   {
+    "word": "spiky",
+    "start": 18.255,
+    "end": 18.551
+   },
+   {
+    "word": "ball.",
+    "start": 18.577,
+    "end": 18.83
+   },
+   {
+    "word": "And",
+    "start": 19.032,
+    "end": 19.262
+   },
+   {
+    "word": "the",
+    "start": 19.282,
+    "end": 19.512
+   },
+   {
+    "word": "colour?",
+    "start": 19.532,
+    "end": 19.899
+   },
+   {
+    "word": "Sega's",
+    "start": 20.111,
+    "end": 20.532
+   },
+   {
+    "word": "own",
+    "start": 20.569,
+    "end": 20.869
+   },
+   {
+    "word": "logo",
+    "start": 20.895,
+    "end": 21.256
+   },
+   {
+    "word": "was",
+    "start": 21.287,
+    "end": 21.588
+   },
+   {
+    "word": "blue.",
+    "start": 21.614,
+    "end": 21.975
+   },
+   {
+    "word": "So",
+    "start": 22.186,
+    "end": 22.363
+   },
+   {
+    "word": "every",
+    "start": 22.378,
+    "end": 22.688
+   },
+   {
+    "word": "time",
+    "start": 22.715,
+    "end": 22.98
+   },
+   {
+    "word": "you",
+    "start": 23.003,
+    "end": 23.225
+   },
+   {
+    "word": "saw",
+    "start": 23.244,
+    "end": 23.465
+   },
+   {
+    "word": "Sonic,",
+    "start": 23.484,
+    "end": 23.794
+   },
+   {
+    "word": "you",
+    "start": 23.821,
+    "end": 24.042
+   },
+   {
+    "word": "were",
+    "start": 24.061,
+    "end": 24.326
+   },
+   {
+    "word": "looking",
+    "start": 24.349,
+    "end": 24.747
+   },
+   {
+    "word": "at",
+    "start": 24.782,
+    "end": 24.959
+   },
+   {
+    "word": "Sega.",
+    "start": 24.974,
+    "end": 25.24
+   },
+   {
+    "word": "That's",
+    "start": 25.443,
+    "end": 25.776
+   },
+   {
+    "word": "why",
+    "start": 25.805,
+    "end": 26.043
+   },
+   {
+    "word": "gaming's",
+    "start": 26.064,
+    "end": 26.492
+   },
+   {
+    "word": "fastest",
+    "start": 26.53,
+    "end": 26.958
+   },
+   {
+    "word": "hedgehog",
+    "start": 26.996,
+    "end": 27.472
+   },
+   {
+    "word": "is",
+    "start": 27.513,
+    "end": 27.704
+   },
+   {
+    "word": "blue.",
+    "start": 27.72,
+    "end": 28.006
+   }
+  ],
+  "durationInSeconds": 28.71,
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 3.96,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Sega-Genesis-Mod1-Set.jpg",
+     "focusY": 50,
+     "label": "BLUE ON PURPOSE",
+     "fallback": {
+      "type": "hero",
+      "emoji": "💙",
+      "label": "Blue on purpose"
+     },
+     "src": "wt/wt-gaming-sonic-blue-0.jpg"
+    }
+   },
+   {
+    "start": 3.96,
+    "end": 7.53,
+    "visual": {
+     "type": "photo",
+     "commons": "File:European hedgehog (Erinaceus europaeus).jpg",
+     "focusY": 50,
+     "label": "Real hedgehogs: brown",
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🦔",
+       "🟤"
+      ],
+      "label": "Real hedgehogs: brown"
+     },
+     "src": "wt/wt-gaming-sonic-blue-1.jpg"
+    }
+   },
+   {
+    "start": 7.53,
+    "end": 11.67,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Sega-Mega-Drive-JP-Mk1-Console-Set.png",
+     "focusY": 50,
+     "label": "Sega, 1991",
+     "fallback": {
+      "type": "number",
+      "value": 1991,
+      "raw": true,
+      "emoji": "🕹️",
+      "label": "Sega, 1991"
+     },
+     "src": "wt/wt-gaming-sonic-blue-2.jpg"
+    }
+   },
+   {
+    "start": 11.67,
+    "end": 15.4,
+    "visual": {
+     "type": "hero",
+     "emoji": "🐰",
+     "label": "Plan A: a rabbit"
+    }
+   },
+   {
+    "start": 15.4,
+    "end": 18.93,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Hedgehog.JPG",
+     "focusY": 50,
+     "label": "Curls into a ball",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦔",
+      "label": "Curls into a ball"
+     },
+     "src": "wt/wt-gaming-sonic-blue-3.jpg"
+    }
+   },
+   {
+    "start": 18.93,
+    "end": 22.09,
+    "visual": {
+     "type": "text",
+     "text": "Logo = blue",
+     "emoji": "💙"
+    }
+   },
+   {
+    "start": 22.09,
+    "end": 25.34,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Sega Mega Drive and Genesis.jpg",
+     "focusY": 50,
+     "label": "You saw Sega",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🎮",
+      "label": "You saw Sega"
+     },
+     "src": "wt/wt-gaming-sonic-blue-4.jpg"
+    }
+   },
+   {
+    "start": 25.34,
+    "end": 28.71,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Sega-Genesis-Mod1-Set.jpg",
+     "focusY": 50,
+     "label": "BLUE ON PURPOSE",
+     "fallback": {
+      "type": "hero",
+      "emoji": "💙",
+      "label": "Blue on purpose"
+     },
+     "src": "wt/wt-gaming-sonic-blue-0.jpg"
+    }
+   }
+  ],
+  "title": "Sonic Is Blue Because of Sega's Own Logo 💙 #shorts",
+  "script": "Gaming's fastest hedgehog is blue for a very sneaky reason. Real hedgehogs are brown and spiky, not bright blue. In nineteen ninety-one, Sega needed a mascot for its new console. The first idea was a rabbit that grabbed things with its ears. They picked a hedgehog, because it can curl into a spiky ball. And the colour? Sega's own logo was blue. So every time you saw Sonic, you were looking at Sega. That's why gaming's fastest hedgehog is blue.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "qa": {
+  "lufs": -23.5,
+  "truePeak": -6.1,
+  "lra": 2.8,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 76.2,
+  "hasAudio": true,
+  "durationSec": 28.8,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "scheduledFor": "2026-12-15T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "wERHK_iYhBM",
+  "at": "2026-12-15T07:06"
+ }
+}
