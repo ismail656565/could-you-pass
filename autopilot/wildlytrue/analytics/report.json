@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-16T16:00",
+ "fetched": "2026-12-16T19:39",
  "channel": "WILDLY TRUE",
- "subscribers": "59",
+ "subscribers": "60",
  "audience": {
   "countries": [
    {
@@ -137,13 +137,13 @@
   {
    "id": "ydYiKMKrDdE",
    "title": "Why You Should Never Mistake This for a Rock 🪨 #shorts",
-   "published": "2026-12-16T01:14:44Z",
+   "published": "2026-12-16T17:00:25Z",
    "retention": [],
    "trafficSources": {},
    "durationSec": 32,
-   "publicViews": "0",
+   "publicViews": "89",
    "status": {
-    "privacyStatus": "private",
+    "privacyStatus": "public",
     "madeForKids": false,
     "selfDeclaredMadeForKids": false,
     "embeddable": true,
@@ -165,7 +165,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "547",
+   "publicViews": "587",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -189,7 +189,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 31,
-   "publicViews": "288",
+   "publicViews": "317",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -726,7 +726,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 30,
-   "publicViews": "1268",
+   "publicViews": "1271",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -748,12 +748,12 @@
    "id": "CammbpcqalQ",
    "title": "What If You Jumped Into a Tunnel Through the Earth? 🌍 #shorts",
    "published": "2026-12-12T17:00:30Z",
-   "views": 857,
-   "engagedViews": 328,
+   "views": 852,
+   "engagedViews": 327,
    "averageViewDuration": 15,
    "averageViewPercentage": 56.59,
    "likes": 9,
-   "comments": 0,
+   "comments": 1,
    "subscribersGained": 2,
    "retention": [
     [
@@ -1281,14 +1281,14 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.383
+   "engagedShare": 0.384
   },
   {
    "id": "xAW7ot4y5Z4",
    "title": "5 Animals That Can Regrow Their Own Body 🦎 #shorts",
    "published": "2026-12-11T17:00:24Z",
-   "views": 1200,
-   "engagedViews": 362,
+   "views": 1197,
+   "engagedViews": 361,
    "averageViewDuration": 12,
    "averageViewPercentage": 54.96,
    "likes": 8,
@@ -1796,12 +1796,7 @@
      0.699
     ]
    ],
-   "trafficSources": {
-    "SHORTS": 1174,
-    "YT_SEARCH": 21,
-    "YT_OTHER_PAGE": 2,
-    "NO_LINK_OTHER": 0
-   },
+   "trafficError": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2020-01-01&endDate=2026-12-16&metric",
    "durationSec": 23,
    "publicViews": "1197",
    "status": {
@@ -1825,7 +1820,7 @@
    "id": "baEzPaH3h0Q",
    "title": "5 Cute Animals You Should Never Touch 😱 #shorts",
    "published": "2026-12-10T17:00:05Z",
-   "views": 271,
+   "views": 269,
    "engagedViews": 67,
    "averageViewDuration": 18,
    "averageViewPercentage": 70.42,
@@ -2356,7 +2351,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.247
+   "engagedShare": 0.249
   },
   {
    "id": "xEEjpLLiqRw",
@@ -6516,7 +6511,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 24,
-   "publicViews": "483",
+   "publicViews": "485",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
