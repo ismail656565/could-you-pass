@@ -1373,3 +1373,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - 7-T-Regel: Island lief am 21.12. (WC #9) → FD #27 LEGEND Norway/Iceland ist eine bewusste Ausnahme (4 T, Plan-Vorgabe, einziges echtes Look-alike-Paar).
 - Growth-QA erlaubt für flagzoom jetzt 4 oder 5 Runden (vorher nur 5 → E53 mit 4 Runden wäre beim Render gescheitert).
 - Flag Zoom #1: Argentinien-Sonne ohne Uruguay-Option, Chile-Stern ohne Liberia/Puerto-Rico-Option (sonst wäre der Ausschnitt mehrdeutig).
+
+## 2026-12-16 – Research
+- Report 16.12. 04:57: **390 Abos (+2 in ≈ 25 h)** bei ≈ 7.000 neuen Views = **≈ 0,3 Abos/1k**; Reichweite fällt den 3. Tag (13,4k → 8k → 7k/Tag). 12:00-Short FD #21 Cuba nur 1.260 n. 18 h.
+- Abos/1k je Format (≥ 3 T): MS 2,60 · FL 2,41 · RoF 1,89 · UD 1,67 · WC 1,55 · FD 1,34 · Countryball-Hand-Uploads 0,96. Mediane: UD 6.158 · WC 3.854 · MS 3.069 · FD 2.601 · RoF 2.272.
+- E48 Flag Detective #1: 916 n. 14 h (16:00) → Kurs ✗. Konkurrenz neu: FlameTimer „Quick Weight Conversions“ 0:16, 121k/16× (Tempo-Muster); Alien Quiz „Odd One Out – Christmas Edition“ 920k/648×.
+- Maßnahme: Follow-Aufruf ab 17.12. zusätzlich im Outro-Bild („FOLLOW – #N+1 TOMORROW“); 29.12. 12:00 UD #14 UK (bekannteste Upside-down-Falle).
