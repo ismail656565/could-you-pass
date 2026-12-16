@@ -1,27 +1,27 @@
 # Studio – Status aller Kanäle
 
-Stand: 2026-12-16 01:35 UTC · verbunden: **9/9**
+Stand: 2026-12-16 16:19 UTC · verbunden: **9/9**
 
 | Kanal | Zugang | Abos | Videos | Views | Pipeline |
 |---|---|---:|---:|---:|---|
-| COULD YOU PASS? | ✅ verbunden | 390 | 187 | 289536 | live (Quiz Autopilot) |
-| WILDLY TRUE | ✅ verbunden | 58 | 147 | 89779 | fertig (wartet nur auf Token) |
-| PERCEPT LAB | ✅ verbunden | 13 | 40 | 24437 | geplant |
+| COULD YOU PASS? | ✅ verbunden | 394 | 190 | 295520 | live (Quiz Autopilot) |
+| WILDLY TRUE | ✅ verbunden | 59 | 147 | 90358 | fertig (wartet nur auf Token) |
+| PERCEPT LAB | ✅ verbunden | 16 | 41 | 24859 | geplant |
 | RageLoop Clips | ✅ verbunden | 1 | 5 | 854 | geplant (Clipping-Kampagnen) |
-| PlotMelt | ✅ verbunden | 14 | 35 | 16375 | geplant |
+| PlotMelt | ✅ verbunden | 14 | 35 | 16524 | geplant |
 | The Podcast Cut | ✅ verbunden | 1 | 8 | 2142 | geplant (Clipping-Kampagnen) |
-| HiddenFrontlines | ✅ verbunden | 3 | 27 | 7416 | geplant |
-| HUMAN LIMIT | ✅ verbunden | 8 | 23 | 10093 | geplant |
-| Myth Dug Up | ✅ verbunden | 2 | 49 | 2831 | geplant |
+| HiddenFrontlines | ✅ verbunden | 3 | 27 | 7472 | geplant |
+| HUMAN LIMIT | ✅ verbunden | 8 | 23 | 10290 | geplant |
+| Myth Dug Up | ✅ verbunden | 2 | 50 | 2837 | geplant |
 
 Token fehlt → einmalig lokal `autopilot/kanaele-anmelden.bat` (Windows) bzw. `kanaele-anmelden.command` (Mac).
 
 ## COULD YOU PASS? 
 Typ: original
 > Think you're smart? Prove it. 🧠  Quick quizzes with real test questions: citizenship tests, IQ puzzles, general knowledge, history, geography and trick questions. 3 seconds per question. No googling.  Count your score and drop it in the com
-- 2026-12-15 · Countryballs vs. a Roller Coaster in a Storm!
-- 2026-12-15 · Countryballs vs. a Christmas Zombie Apocalypse!
-- 2026-12-15 · Missing Symbol Flag Quiz #13: Spot the Real Liberia – Can You Get 4/4? 🔍 #shorts
+- 2026-12-16 · Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerland 🎨 #shorts
+- 2026-12-16 · Countryballs vs. a Christmas Zombie Apocalypse!
+- 2026-12-16 · Upside Down Flag Quiz #8: Spot the Real Finland – Can You Get 4/4? 🙃 #shorts
 
 ## WILDLY TRUE @WildlyTrue65
 Typ: original
@@ -33,9 +33,9 @@ Typ: original
 ## PERCEPT LAB @PERCEPTLAB
 Typ: original
 > Your eyes don't show you reality. They show you your brain's best guess.  PERCEPT LAB explores visual illusions, perception experiments and strange ways your brain interprets the world.  Watch closely. Make your guess. Then see what's reall
+- 2026-12-16 · Stare at This Blue Cat for 20 Seconds. Then Look at the White 🐈 #shorts
 - 2026-12-15 · What Did You See First? A Duck or a Rabbit? #2 👀 #shorts
 - 2026-12-14 · Stare at the Blue Moon for 20 Seconds. Then Look at the White 🌙 #shorts
-- 2026-12-13 · Stare at This Sun for 20 Seconds. Then Look at the White ☀️ #shorts
 
 ## RageLoop Clips @RageLoopClips1
 Typ: clips
@@ -75,6 +75,6 @@ Typ: original
 ## Myth Dug Up @MythDugUp
 Typ: original
 > Stories that sounded like myths. Then someone started digging.  Myth Dug Up follows legends, lost cities and vanished civilizations that archaeologists later found to be real: a giant eagle from Māori stories, a Hittite empire once known on
+- 2026-12-16 · AI Hacking Tool ARTEX Suspected in 81 US Government Server Breaches in 13 Hours
 - 2026-12-15 · Everyone Said the Minotaur's Maze Was a Myth. Then They Dug. #shorts
 - 2026-12-14 · AI Cyberattacks Hit 17 States: Why Maryland Declared the First Cyber State of Emergency
-- 2026-12-12 · Hittites Were 'Just a Legend'. Then 30,000 Tablets Turned Up #shorts
