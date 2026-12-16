@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-16 05:05
+# Zuschauer-Kommentare – Stand 2026-12-16 05:53
 
-Letzte 21 Tage, ohne unsere eigenen. 176 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 176 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -59,9 +59,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (87)
 
-- 2026-12-15 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations **[OFFEN]** · id `Ugz3o-LyKQBKMLcfBO94AaABAg`  
+- 2026-12-15 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations · id `Ugz3o-LyKQBKMLcfBO94AaABAg`  
   „I got all right“
-- 2026-12-15 · Flag Quiz: Which Color Is Wrong? #5 Spot the Real  · @susanachan446 **[OFFEN]** · id `UgzjoGYTcHMva77kq2d4AaABAg`  
+- 2026-12-15 · Flag Quiz: Which Color Is Wrong? #5 Spot the Real  · @susanachan446 · id `UgzjoGYTcHMva77kq2d4AaABAg`  
   „4/4“
 - 2026-12-13 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @RazeRagnarok · id `UgxVDbyoza_7zPCW4B54AaABAg`  
   „5/5😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊“
