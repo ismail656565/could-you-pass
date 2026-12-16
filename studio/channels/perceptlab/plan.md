@@ -26,7 +26,7 @@ Competitors (16.12. scan, thumbnails only): Dramatic_science 2.9× / 2.8× / 2.4
 
 ## Next 3 episodes
 1. 024-spin-ferris – SPIN COMEBACK (`hold_until` 2026-12-20; Dramatic_science sA560vEf1oU / r8LP4X5IK4Q pattern = real everyday object): "Can You Make the Ferris Wheel Spin Backwards? Spin Test #6 🎡 #shorts" – own bold black/white ferris-wheel silhouette (no shading, ambiguous direction), top card "SPIN TEST #6 · LEVEL: HARD", 12–18 s silent loop after line 2. No camera punch.
-2. 025-stare-snowflake – STARE #12 (exploit), winter subject: "Stare at This Orange Snowflake for 20 Seconds. Then Look at the White ❄️ #shorts" – own 6-arm snowflake silhouette in saturated orange, huge on black, slow pulse, white fixation dot, countdown 20→0 → cyan-blue snowflake afterimage on white.
+2. 025-stare-snowflake – STARE #12 (exploit), winter subject: "Stare at This Orange Snowflake for 20 Seconds. Then Look at the White ❄️ #shorts" – own 6-arm snowflake silhouette in saturated orange, huge on black, slow pulse, white fixation dot, countdown 20→0 → cyan-blue snowflake afterimage on white. (written: 025-stare-snowflake)
 3. 026-stare-candy-cane – STARE #13 (exploit, seasonal, `hold_until` 2026-12-22): "Stare at This Red Candy Cane for 20 Seconds. Then Look at the White 🍬 #shorts" – own thick candy-cane shape, saturated red stripes on a saturated yellow-white base (NOT pure white – the stripes must make the afterimage: red → cyan stripes), huge and diagonal so it fills ≥ half the frame, slow pulse, fixation dot on the hook bend, countdown 20→0 → white. Fact (negative afterimage) only in the description.
 
 ## Experiments
