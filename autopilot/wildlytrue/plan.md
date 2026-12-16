@@ -1,15 +1,15 @@
-# Plan 2026-12-15
+# Plan 2026-12-16
 
-Data (stats 15.12. 12:35 UTC; shorts ≥ 48 h, median ~820): What If Earth stopped 1,346, Pac-Man name 1,303, KONAMI CODE 1,268 (gaming "made this way" PASSED), Mario mustache 1,264, list #4 regrow 1,197, list #1 butt-breathers 1,185, Nintendo cards 1,141, What-If #2 tunnel 864, Space Invaders 818. Liberty chains (FAMOUS THING HIDDEN DETAIL) 215 at ~1 day – weak start. Sonic publishes 15.12.
-Verdict: gaming name/look/"made this way" secrets = 5 of the 7 best → stay ~50 %. Hidden-detail lane decides 17.12.; < 400 there → stopped.
-Competitors (15.12. scan, thumbnails only): E. FRANK 18.5× "5 Animals With Abilities That Defy Physics", 15.4× "5 Fastest Animals Alive" – superpower lists; Wildest Dose 10.2× look-alike danger ("Why you shouldn't mistake THIS for a RAT"); ferawild 8.6×; Facts Retold 4.2× "America Once Had Three-Cent Coins". Kept: superpower list #5 (see-more) next; look-alike danger (stonefish) queued.
+Data (stats 16.12. 15:36 UTC; shorts ≥ 48 h, median ~820): What If Earth stopped 1,346, Pac-Man name 1,303, KONAMI CODE 1,268, Mario mustache 1,264, list #4 regrow 1,197, list #1 butt-breathers 1,185, Nintendo cards 1,141. Sonic/Sega logo 549 at ~1 day (OK start). Liberty chains (FAMOUS THING HIDDEN DETAIL) 267 at ~2.5 days. Stonefish (look-alike danger) published 16.12.
+Verdict: gaming name/look/"made this way" secrets stay ~50 %. Hidden-detail lane STOPPED now (267, cannot reach 400 by 72 h). Its slot goes to gaming + lists.
+Competitors (16.12. scan): E. FRANK 18.5× "5 Animals With Abilities That Defy Physics", 15.7× "5 Fastest Animals Alive" – superpower lists (→ list-see-more next); Wildest Dose 10.2× look-alike danger (= our stonefish test); ferawild 10.3× is AI-generated fake creatures (thumb looked at: a monster with a human face) – NOT adoptable, facts must be real.
 ## VISUAL RULES (owner 30.11.: "more motion")
 - Every beat a NEW visual (hero/number/compare/emojis), never the same visual twice in a row; beats ≤ 3 s in the first 6 s.
 - Hero subject huge and bright, one clear object; max one text element besides subtitles in the first 3 s.
 - Monetisation rule (owner 01.12.): own selection + explanation every episode, sources in the description, no invented numbers, no brand mascots as images.
 
 ## Rules
-- Mix (13.12.): ~45 % gaming look/name/made-this-way secrets, lists 1 in 4 (POWER or DANGER promise only, never "cute"), ~15 % FAMOUS THING HIDDEN DETAIL (experiment), ~10 % LOOK-ALIKE DANGER (experiment), What-If 3D 1 per week.
+- Mix (16.12.): ~50 % gaming look/name/made-this-way secrets, lists 1 in 4 (POWER or DANGER promise only, never "cute"), ~10 % LOOK-ALIKE DANGER (experiment), What-If 3D 1 per week. FAMOUS THING HIDDEN DETAIL: STOPPED (liberty chains 267).
 - Beat 1 (< 2.5 s): surprising result / list promise, hookText ≤ 4 words, all caps. Beat 2 (2.5–6 s): first item or a number – never background/date.
 - Lists: 5 items, 1 beat each (≤ 10 words), count DOWN 5→1, best item last, 25–30 s, full-bleed `photo` (animal eye toward camera) + ONE-WORD white label with black outline; item 5 starts at 2.5 s. Title "5 Animals That [Can Do a Superpower / Danger] [emoji] #shorts".
 - Gaming: 25–35 s, 5–7 beats ≤ 14 words, WHY a famous game/console LOOKS / is NAMED / was MADE this way, a person or visible thing in the answer (no hardware-speed/abstract tech); real photos only; one "impact": true at the twist; last beat loops. theme "retro".
@@ -18,19 +18,21 @@ Competitors (15.12. scan, thumbnails only): E. FRANK 18.5× "5 Animals With Abil
 - Titles: Title case, never slugs; ≥ 2 sources per fact; no own title remake within 30 days.
 
 ## Queue
-Queued: 2026-12-05-stonefish-rock, 2026-12-06-gaming-donkey-kong-name (sonic publishes 15.12.). Not yet written: list-see-more, gaming-zelda-name, gaming-xbox-name.
+Queued: 2026-12-06-gaming-donkey-kong-name (stonefish public 16.12., sonic public 15.12.). Not yet written: list-see-more, gaming-zelda-name, gaming-xbox-name.
 
 ## Next 3 episodes
 1. list-see-more – LIST #5 POWER promise (E. FRANK MM11D58da28 superpower-list pattern, own topic): "5 Animals That Can See Things You Can't 👁️ #shorts". Count down 5→1, best last; candidates (keep 5 that 2 sources support): reindeer see UV light, bees see UV patterns on flowers, pit vipers sense heat with pit organs, cuttlefish/octopus detect polarised light, mantis shrimp with 12–16 photoreceptor types (#1 – but say honestly that their colour discrimination is NOT better). Full-bleed eye close-up photos (Commons), ONE white word each ("UV", "HEAT", …), hookText "THEY SEE MORE". 25–30 s.
 2. gaming-zelda-name – gaming name secret (exploit): "Princess Zelda Was Named After a Real Woman 👑 #shorts" – Miyamoto said the name came from Zelda Fitzgerald because it sounded pleasant and significant (2 sources: Nintendo interview or reputable outlet quoting Miyamoto + 1). Real photos only (Zelda Fitzgerald photo only if public domain per Commons licence; otherwise a period cartridge/box shot from Commons; no game screenshots, no character art). hookText "SHE WAS REAL". 20–25 s.
 3. gaming-xbox-name – gaming name secret (exploit): "The Xbox Was Almost Called Something Much Weirder 🎮 #shorts" – the console's name came from "DirectX Box", the team's working name; marketing tested other names but testers preferred Xbox (writer verifies each step with 2 sources: Microsoft/Xbox Wire history + 1 reputable outlet; drop any detail without 2 sources). Real photos only (original console from Commons), hookText "DIRECTX BOX?", one "impact" beat at the reveal. 20–30 s.
-Then publish order: stonefish, donkey-kong, list-see-more, zelda, xbox; What-If #3 in the week of 19.12. (owner pipeline).
+Then publish order: donkey-kong, list-see-more, zelda, xbox; What-If #3 in the week of 19.12. (owner pipeline).
 
 ## Experiments
 - What If 3D: PASSED (1,346 / tunnel 864) → 1 per week.
 - Lists: 1,185 / 600 / 269 (cute) / 1,197 (power) → 1 in 4, power/danger only.
 - Gaming: look/name/"made this way" secrets PROVEN (Konami 1,268) → ~50 %; abstract tech STOPPED.
-- Famous Thing Hidden Detail (liberty-chains 215 at ~1 day) and Look-alike danger (stonefish): verdict 72 h after publish (≥ 800 → 1 in 5; < 400 → stopped).
+- Famous Thing Hidden Detail: STOPPED 16.12. (liberty chains 267 at ~2.5 days). Do not write new hidden-detail episodes.
+- Look-alike danger (stonefish, public 16.12.): verdict 72 h after publish (≥ 800 → 1 in 5; < 400 → stopped).
+- Sonic/Sega logo (549 at ~1 day): counts toward the gaming median at 72 h.
 - 0-VIEW RULE: an upload with < 20 views 24 h after its publish time counts as "not distributed" and is excluded from verdicts.
 - STOPPED: single-animal biography stories (crows, shrimp, shark), ancient history/disasters, gaming object-trivia, abstract hardware explanations, "not for resale", space mystery, cute-animal list promises.
 

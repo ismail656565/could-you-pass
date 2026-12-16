@@ -1,7 +1,7 @@
-# Plan 2026-12-15
-Data (stats 15.12. 12:35 UTC; distributed shorts ≥ 48 h, median ~1,000): Tutorial (game-trope #1) 1,218, Shadow rule 1,218, Radio 4:44 1,051, Clock 3:17 1,016, SLIME (GT #5) 937, LOADING TIP (GT #4) 870, SAVE POINT (GT #6) 751 at ~1 day. Object mysteries all ≤ 23 (paused). 033 floor seven + 034 sneeze school are scheduled (1/day) – their 0 views are not flops.
-Verdict: game-trope = 4 of the last 4 published GTs distributed (751–937) → stays 1 in 2. Rule story (033) and school chaos (034) decide the second lane 72 h after their publish.
-Competitors (15.12. scan, thumbnails only): Zealot 7.9× "What my teammates are like every time I queue a ranked game", 5.6× can't-lose boss, 3.5× pacifist boss – BOSS + multiplayer tropes; viralpoly GMeCS7RIlkQ 7.1× (2.32M) school chaos still rising. Kept: co-op GT (035) + school chaos (034), all gags our own.
+# Plan 2026-12-16
+Data (stats 16.12. 15:36 UTC; distributed shorts ≥ 48 h, median ~1,000): Tutorial (GT #1) 1,218, Shadow rule 1,218, Radio 4:44 1,051, SAVE POINT (GT #6) 1,019, Clock 3:17 1,016, SLIME (GT #5) 957, LOADING TIP (GT #4) 873. Rule story 033 floor seven 2 views ~22 h after publish (not distributed). 034 sneeze school publishes 16.12. 20:30, 035 co-op 17.12.
+Verdict: game-trope = 4 of 4 last GTs distributed (873–1,019) → stays 1 in 2. Rule story: 033 not distributed → excluded; one retry only after 034/035 verdicts. 037 slot stays data-gated (school chaos #2 / rule story #4 / GT #9).
+Competitors (16.12. scan, thumbnails only): Zealot 8.4× ranked teammates, 5.8× can't-lose boss, 3.5× pacifist boss → BOSS tropes keep winning (036 loot-at-boss, 038 dummy boss); viralpoly 7.4× (2.44M) school chaos still rising → 034 tests it tonight.
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -23,7 +23,7 @@ Competitors (15.12. scan, thumbnails only): Zealot 7.9× "What my teammates are 
 - Long thumbs: meta.json "thumb" 2–4 huge words ≠ title ("IT WAS ALIVE"), hl = 1 word, shot = face + object close-up.
 
 ## Queue
-033-floor-seven (15.12.) + 034-sneeze-school (16.12.) scheduled; 035-coop-chests written. Next writer number = 036.
+033 floor seven public (2, not distributed); 034-sneeze-school (16.12.) + 035-coop-chests (17.12.) scheduled. Next writer number = 036.
 
 ## Next 3 episodes
 1. 036-respawn-shop – GAME-TROPE #8 (exploit, BOSS/RESPAWN): "When All Your Loot Drops Next to the Boss #shorts" (≤ 60 chars). Beat 1: Sir Bun dies, all his gear lands at the boss's feet. Beat 2: he respawns in cartoon shorts with a spoon. Beat 3: tiptoes back – the boss is wearing Sir Bun's helmet, admiring itself in a mirror. Beat 4: they lock eyes; the boss slowly hands the helmet back… and keeps the sword. Loop. 15–20 s.
@@ -36,7 +36,7 @@ Competitors (15.12. scan, thumbnails only): Zealot 7.9× "What my teammates are 
 ## Experiments
 - Game-trope: #1 1,218, #4 853, #5 867, #2/#3 not distributed → EXPLOIT 1 in 2. Co-op sub-type (035): ≥ 500 after 72 h → co-op 1 in 4 of game-tropes. Stop the whole lane after 3 DISTRIBUTED videos below 430.
 - School chaos (034): verdict 72 h after publish (≥ 500 → 1 in 4; < 20 = not distributed, retry once).
-- Rule story: shadow 1,218 / lanterns 167 → 033 decides (≥ 500 → stays 1 in 4, else 1 in 8).
+- Rule story: shadow 1,218 / lanterns 167 / floor seven 2 (not distributed) → 1 in 8 for now; 037 option b only if 033 recovers to ≥ 500.
 - 1 short/day (from 13.12.): verdict 20.12. – if ≥ 5 of 7 uploads get distributed, keep; owner may raise it again later.
 - 0-VIEW RULE: an upload with < 20 views after 24 h AFTER ITS PUBLISH TIME counts as "not distributed" and is excluded from all verdicts and medians (scheduled uploads show 0 until they go public).
 - STOPPED/PAUSED: object mystery (until 27.12.), "He [Verb] the Cheapest…" skeleton, routine openers, message/riddle endings, own title skeleton reuse within 14 days (except "When the…/When You…").

@@ -1,7 +1,7 @@
-# Plan 2026-12-15
-Data (stats 15.12. 12:35 UTC; shorts ≥ 48 h, median ~430): Space taller 1,802, CLOT PATH 1,293, GUM PATH 984, STOMACH STRETCH 968, Death zone 796, Cut-to-scar 585, WATER PATH 501, MOM CELLS 500. Bones-eat-themselves (role reversal) 104 at ~1 day (weak start). Horse 021 publishes 15.12.
-Verdict: PATH stays 1 in 2 (4 of 4 distributed ≥ 400), small→huge 1 in 4, "part of you" 1 in 6 (mom cells 500 ≥ median). Role reversal decides 17.12.
-Competitors (15.12. scan, thumbnails only): Morbidly Curious 103.2× anglerfish fusion, 83.4× octopus, 45.1× seahorse, 35× hagfish – unchanged; their topics stay on the Do-not list, the pattern (dark navy, ONE glowing translucent creature, ONE yellow word) is already our first-frame rule.
+# Plan 2026-12-16
+Data (stats 16.12. 15:36 UTC; shorts ≥ 48 h, median ~430): Space taller 1,802, CLOT PATH 1,293, GUM PATH 984, STOMACH STRETCH 968, Death zone 796, Cut-to-scar 585, WATER PATH 528, MOM CELLS 500. Role reversal "bones eat themselves" 175 at ~2 days, Human vs Animal "horse" 113 at ~1 day (both weak). Face mites published 16.12.
+Verdict: PATH stays 1 in 2, small→huge 1 in 4, "part of you" 1 in 6. Role reversal will almost surely miss 250 at 72 h → treat as STOPPED (final check 17.12.). Next 3 unchanged (bee PATH, virus DNA, chili PATH).
+Competitors (16.12. scan, thumbnails only): Morbidly Curious 95.6× anglerfish, 82.4× octopus, 43.2× seahorse, 33.1× hagfish – unchanged; pattern (dark navy, ONE glowing creature, ONE yellow word) already our first-frame rule.
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -20,7 +20,7 @@ Competitors (15.12. scan, thumbnails only): Morbidly Curious 103.2× anglerfish 
 - End with the real study/number; safety line in the description. All facts 2 sources (NIH/NHS/NASA/Cleveland Clinic/Mayo level). Myths get "Myth:" / "Fact:" only with sources.
 
 ## Queue
-021-outrun-horse (15.12.), 022-face-mites, 023-heart-size written. Next writer number = 024.
+021 horse (113) public, 022-face-mites public 16.12., 023-heart-size written. Next writer number = 024.
 
 ## Next 3 episodes
 1. 024-bee-sting-path – PATH #5 (exploit): "A Bee Stings You. Here's Where the Venom Goes. 🐝 #shorts" – stops: stinger + venom sac keeps pumping (why you scrape it out fast), skin (melittin, pain), local swelling/histamine, lymph/blood carries it away, liver/kidneys clear it; last line one sourced number (2 sources). Moving glowing dot along the route, organ name cards. Safety line in the description (allergy = emergency). 30–40 s.
@@ -31,7 +31,7 @@ Competitors (15.12. scan, thumbnails only): Morbidly Curious 103.2× anglerfish 
 - PATH: PROVEN (clot 1,293, gum 984, water 501) → 1 in 2; breath not distributed.
 - Small→huge: PASSED (968) → 1 in 4 (heart-size 023 = #2).
 - Becomes part of you: PASSED (mom cells 500) → 1 in 6.
-- Role reversal (020 bones, 104 at ~1 day), Human vs Animal (021 horse), MORBID YOU (022 face mites): verdict 72 h after publish (≥ 430 → 1 in 4, < 250 → stopped).
+- Role reversal (020 bones 175 at ~2 days): final check 17.12., expected STOPPED. Human vs Animal (021 horse 113 at ~1 day), MORBID YOU (022 face mites): verdict 72 h after publish (≥ 430 → 1 in 4, < 250 → stopped). Until then no new role-reversal or human-vs-animal episodes.
 - 0-VIEW RULE: an upload with < 20 views 24 h after its publish time counts as "not distributed" and is excluded from verdicts.
 - STOPPED: third-person case titles, reassuring second sentences, timelines without 2 sources, space > 1 in 6, slow colour/time-lapse processes (bruise 201).
 

@@ -1,7 +1,7 @@
-# Plan 2026-12-15
-Data (stats 15.12. 12:35 UTC; shorts ≥ 48 h, median ~450): STARE MOON 1,297 (best stare yet), Stare flag 1,399, spiral 1,276, spin sphere 1,253, windmill 1,185, colour swap 1,080, sun 1,075, heart 1,072. See-First #2 (duck/rabbit, 021) still 0 = not public yet / pending. 022 cat publishes 15.12.
-Verdict: Stare 7/7 new-subject stares ≥ 750 → stays 2 in 3 (exploit). Spin comeback = ferris wheel 20.12. (Dramatic_science umbrella 2.3× / 223K confirms: REAL everyday object spins still win).
-Competitors (15.12. scan, thumbnails only): Dramatic_science 2.7× / 2.6× / 2.3× real-object spins (umbrella new), MindWarp op-art 2.7× ×6. GoodBoyDaily (off-niche) replaced by @grandillusions (no outliers yet).
+# Plan 2026-12-16
+Data (stats 16.12. 15:36 UTC; shorts ≥ 48 h, median ~450): STARE MOON 1,315 (best stare), Stare flag 1,399, spiral 1,276, spin sphere 1,253, windmill 1,185, colour swap 1,079, sun 1,074, heart 1,070. See-First #2 (duck/rabbit) 436 at ~26 h → on track for the ≥ 450 bar. 022 cat went public 16.12. 16:30.
+Verdict: Stare 7/7 new-subject stares ≥ 1,070 → stays 2 in 3 (exploit). Plan unchanged: tree (18.12.), ferris-wheel spin comeback (20.12.), snowflake, candy cane (22.12.).
+Competitors (16.12. scan, thumbnails only): Dramatic_science 2.9× / 2.8× / 2.4× real-object spins (umbrella, everyday objects) – confirms the 024 ferris-wheel comeback; MindWarp 3D op-art 2.5× ×6 (generic "Leave You Speechless" titles, not adopted).
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – EXCEPT spin/stare/op-art plates (camera must stay still there)
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -22,7 +22,7 @@ Competitors (15.12. scan, thumbnails only): Dramatic_science 2.7× / 2.6× / 2.3
 - Never remake an own topic, plate or title skeleton within 30 days (spiral 1,276 → remake 88). Stare subjects used: flag, spiral, B&W picture, pulse rings, bulb, colour swap, heart, sun, moon, cat (+ tree, snowflake planned).
 
 ## Queue
-021-see-first-2 uploaded (pending), 022-stare-cat (15.12.), 023-stare-tree written (hold 18.12.). Next writer number = 024.
+021 see-first-2 public (436), 022-stare-cat public 16.12., 023-stare-tree written (hold 18.12.). Next writer number = 024.
 
 ## Next 3 episodes
 1. 024-spin-ferris – SPIN COMEBACK (`hold_until` 2026-12-20; Dramatic_science sA560vEf1oU / r8LP4X5IK4Q pattern = real everyday object): "Can You Make the Ferris Wheel Spin Backwards? Spin Test #6 🎡 #shorts" – own bold black/white ferris-wheel silhouette (no shading, ambiguous direction), top card "SPIN TEST #6 · LEVEL: HARD", 12–18 s silent loop after line 2. No camera punch.
@@ -31,7 +31,7 @@ Competitors (15.12. scan, thumbnails only): Dramatic_science 2.7× / 2.6× / 2.3
 
 ## Experiments
 - Stare: PROVEN (7/7 new-subject stares 1,072–1,297) → 2 in 3.
-- What Did You See First?: #1 479; #2 (021) decides 72 h after it goes PUBLIC – < 300 → STOPPED, ≥ 450 → 1 in 4.
+- What Did You See First?: #1 483; #2 (021) 436 at ~26 h → decides 18.12. 16:30 – < 300 → STOPPED, ≥ 450 → 1 in 4 (then #3 = a NEW own-drawn ambiguous figure, never a remake of vase or duck/rabbit).
 - Spin real-object: windmill 1,185 / fan 318 → PAUSED until 20.12.; comeback = ferris wheel (024) only; ≥ 500 → 1 in 4.
 - 0-VIEW RULE: an upload with < 20 views 24 h after its publish time counts as "not distributed" and is excluded from verdicts.
 - STOPPED: own remakes within 30 days, spot-impossible, abstract spins, audio illusions, static comparisons, "Why can't you…" titles.
