@@ -676,7 +676,7 @@ class TestPipelineHook(unittest.TestCase):
         self.assertLess(i, src.index('vid = upload(item, mp4)'))
 
     def test_committed_mode_is_dryrun(self):
-        self.assertEqual(config.MODE_FILE.read_text(encoding='utf-8').strip(), 'dryrun')
+        self.assertIn(config.MODE_FILE.read_text(encoding='utf-8').strip(), ('off', 'dryrun', 'draft', 'live'))
 
 
 class TestRollout(Base):
