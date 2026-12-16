@@ -1,104 +1,207 @@
 [
  {
-  "id": "vyhuliFoc_Y",
-  "title": "When the Loading Screen Tip Lies to You #shorts",
-  "views": 870,
-  "start": 143,
-  "at3s": 128,
-  "mid": 90,
-  "end": 48,
+  "id": "IQ8tOylND8g",
+  "title": "When the Slime You Spared Shows Up at the Final Boss #shorts",
+  "views": 957,
+  "start": 152,
+  "at3s": 129,
+  "mid": 80,
+  "end": 57,
   "cliffs": [
    {
-    "sec": 4.6,
-    "drop": 4.6,
-    "said": "Satz 1: „…hello there, little guy. You're so cute.…“"
+    "sec": 4.3,
+    "drop": 4.3,
+    "said": "Satz 1: „…a tiny boing.…“"
    },
    {
-    "sec": 10.1,
-    "drop": 2.8,
-    "said": "Satz 3: „…my helmet in there?…“"
+    "sec": 8.3,
+    "drop": 2.4,
+    "said": "Satz 3: „…Run, buddy! He'll squish you!…“"
    }
   ],
   "curve": [
    [
     0.2,
-    143
+    152
    ],
    [
-    1.1,
+    1.0,
+    145
+   ],
+   [
+    1.8,
     136
    ],
    [
-    2.0,
+    2.7,
     130
    ],
    [
-    2.9,
-    128
+    3.5,
+    127
    ],
    [
-    3.8,
-    125
+    4.3,
+    119
    ],
    [
-    4.8,
-    117
-   ],
-   [
-    5.7,
+    5.2,
     107
    ],
    [
-    6.6,
+    6.0,
     102
    ],
    [
-    7.5,
-    98
+    6.8,
+    94
    ],
    [
-    8.4,
-    92
+    7.7,
+    86
    ],
    [
-    9.3,
-    90
-   ],
-   [
-    10.3,
-    83
-   ],
-   [
-    11.2,
+    8.5,
     80
    ],
    [
-    12.1,
+    9.3,
+    78
+   ],
+   [
+    10.2,
+    77
+   ],
+   [
+    11.0,
     76
    ],
    [
-    13.0,
+    11.8,
     71
    ],
    [
-    13.9,
+    12.7,
+    66
+   ],
+   [
+    13.5,
     63
    ],
    [
-    14.8,
+    14.3,
+    62
+   ],
+   [
+    15.2,
     59
    ],
    [
-    15.7,
+    16.0,
     57
+   ]
+  ]
+ },
+ {
+  "id": "vyhuliFoc_Y",
+  "title": "When the Loading Screen Tip Lies to You #shorts",
+  "views": 872,
+  "start": 147,
+  "at3s": 131,
+  "mid": 93,
+  "end": 51,
+  "cliffs": [
+   {
+    "sec": 4.6,
+    "drop": 4.3,
+    "said": "Satz 1: „…hello there, little guy. You're so cute.…“"
+   },
+   {
+    "sec": 12.3,
+    "drop": 2.5,
+    "said": "Satz 4: „…it's eating the loading bar. Why is…“"
+   }
+  ],
+  "curve": [
+   [
+    0.2,
+    147
+   ],
+   [
+    1.1,
+    140
+   ],
+   [
+    2.0,
+    134
+   ],
+   [
+    2.9,
+    131
+   ],
+   [
+    3.8,
+    129
+   ],
+   [
+    4.8,
+    120
+   ],
+   [
+    5.7,
+    110
+   ],
+   [
+    6.6,
+    104
+   ],
+   [
+    7.5,
+    101
+   ],
+   [
+    8.4,
+    95
+   ],
+   [
+    9.3,
+    93
+   ],
+   [
+    10.3,
+    86
+   ],
+   [
+    11.2,
+    84
+   ],
+   [
+    12.1,
+    80
+   ],
+   [
+    13.0,
+    74
+   ],
+   [
+    13.9,
+    66
+   ],
+   [
+    14.8,
+    62
+   ],
+   [
+    15.7,
+    60
    ],
    [
     16.7,
-    52
+    55
    ],
    [
     17.6,
-    49
+    52
    ]
   ]
  },
