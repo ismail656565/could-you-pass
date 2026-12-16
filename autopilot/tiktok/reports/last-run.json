@@ -1,37 +1,24 @@
 {
- "at": "2026-12-16T03:00:04+00:00",
+ "at": "2026-12-16T04:58:00+00:00",
  "mode": "dryrun",
  "stopped": false,
- "ingested": 3,
+ "ingested": 0,
  "created": [],
- "planned": [
-  {
-   "item": "upside-down-8",
-   "dueAt": "2026-12-16T11:00:00.000Z"
-  },
-  {
-   "item": "wrong-color-6",
-   "dueAt": "2026-12-16T16:00:00.000Z"
-  },
-  {
-   "item": "real-fake-flag-16",
-   "dueAt": "2026-12-16T20:00:00.000Z"
-  }
- ],
- "queued": 0,
+ "planned": [],
+ "queued": 3,
  "errors": [],
  "rate": {
   "15m": {
    "remaining": 147,
-   "resetSec": 898
+   "resetSec": 900
   },
   "24h": {
-   "remaining": 529,
-   "resetSec": 36470
+   "remaining": 526,
+   "resetSec": 29399
   },
   "30d": {
-   "remaining": 929,
-   "resetSec": 2542070
+   "remaining": 926,
+   "resetSec": 2534999
   }
  },
  "requests": 3
