@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-16 06:32
+# Zuschauer-Kommentare – Stand 2026-12-16 07:24
 
-Letzte 21 Tage, ohne unsere eigenen. 176 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 177 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -180,8 +180,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @gaurdsolar · id `Ugxx9rY82E9C5Gy2kGZ4AaABAg`  
   „4/4“
 
-## SONSTIGES (84)
+## SONSTIGES (85)
 
+- 2026-12-16 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @Thewoodtouch63 **[OFFEN]** · id `UgyexqjdTi-Qpe2xUqJ4AaABAg`  
+  „Broly did you said tygo instead of Togo“
 - 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Tristandelossantos2017 · id `Ugy5CRgGOd-YcH8VkRN4AaABAg`  
   „Bhutan“
 - 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @ThakshilaPriyadarshani-u1l · id `UgwoUS7Tuj8jdcsRq9t4AaABAg`  
@@ -300,5 +302,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Yellow not orange“
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @TuanDungNguyen-r9s · id `UgyhKC_A3Dd2brLdIlF4AaABAg`  
   „4/444“
-- 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar · id `UgwaVWOgKJoCe8cX_qd4AaABAg`  
-  „China next pls“
