@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-21",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #21: Spot the Real Portugal – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Portugal, Namibia, Suriname and Togo.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "portugal flag",
+   "namibia flag",
+   "suriname flag",
+   "togo flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-21",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #21",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #22",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "PORTUGAL",
+    "a": {
+     "flag": "pt",
+     "name": "Portugal"
+    },
+    "b": {
+     "flag": "fake/pt-detail",
+     "name": "Portugal"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Something is missing. Which is the real Portugal?",
+     "a": "Left! Coat of arms on the line."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "NAMIBIA",
+    "a": {
+     "flag": "fake/na-detail",
+     "name": "Namibia"
+    },
+    "b": {
+     "flag": "na",
+     "name": "Namibia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Namibia?",
+     "a": "Right! A golden sun, top left."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "SURINAME",
+    "a": {
+     "flag": "fake/sr-detail",
+     "name": "Suriname"
+    },
+    "b": {
+     "flag": "sr",
+     "name": "Suriname"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Suriname?",
+     "a": "Right! A yellow star in the red."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "TOGO",
+    "a": {
+     "flag": "tg",
+     "name": "Togo"
+    },
+    "b": {
+     "flag": "fake/tg-detail",
+     "name": "Togo"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Togo?",
+     "a": "Left! A white star on red. Follow for number twenty two!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

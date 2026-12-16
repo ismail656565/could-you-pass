@@ -8,7 +8,7 @@ Kommentare: 2 beantwortet, 6 übersprungen (leer/Emoji/Spam), kein neuer Fehler-
 ## TECHNIK-PROBLEM
 - Keins. Log 15./16.12.: alle Läufe grün. Die 3 Shorts für heute sind hochgeladen und geplant (UD #8 Finland 12:00 · WC #6 Switzerland 16:00 · RoF #16 Vatican 21:00; QA ≤ 28 s). Kommentar-Abruf läuft (176 Kommentare, 14 unbeantwortet, davon 12 leer/Spam/alt). vidIQ ohne Guthaben → kein Abruf.
 - Hinweis: report-2026-12-15.json wurde vom 14:01-Lauf überschrieben (Morgen-Stand fehlt). Für Tagesvergleiche die Abo-Zahl aus learnings.md nehmen.
-- Queue lückenlos bis 26.12. (30 Items). **Heute werden 27.–29.12. angelegt (Tabelle unten).**
+- Queue lückenlos bis 26.12. (30 Items). **27.–29.12. angelegt (07:45, Abweichungen in learnings.md).**
 
 ## Zuschauer
 - Beantwortet (2): @mikeymusicanimations „I got all right“ (MS #13 Liberia) und @susanachan446 „4/4“ (WC #5 USA) – Lob + Gegenfrage.

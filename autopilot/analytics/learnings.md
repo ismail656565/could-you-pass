@@ -1379,3 +1379,11 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Abos/1k je Format (≥ 3 T): MS 2,60 · FL 2,41 · RoF 1,89 · UD 1,67 · WC 1,55 · FD 1,34 · Countryball-Hand-Uploads 0,96. Mediane: UD 6.158 · WC 3.854 · MS 3.069 · FD 2.601 · RoF 2.272.
 - E48 Flag Detective #1: 916 n. 14 h (16:00) → Kurs ✗. Konkurrenz neu: FlameTimer „Quick Weight Conversions“ 0:16, 121k/16× (Tempo-Muster); Alien Quiz „Odd One Out – Christmas Edition“ 920k/648×.
 - Maßnahme: Follow-Aufruf ab 17.12. zusätzlich im Outro-Bild („FOLLOW – #N+1 TOMORROW“); 29.12. 12:00 UD #14 UK (bekannteste Upside-down-Falle).
+
+## 2026-12-16 07:45 – Produktion (Plan 16.12. umgesetzt: 27.–29.12.)
+- Technik: alle Läufe 15./16.12. grün; heute 3 Shorts hochgeladen/geplant (UD #8, WC #6, RoF #16). Kein Long (Pause laut STRATEGIE 06.12.) → kein Fix nötig.
+- Angelegt (9): **UD #13 Mexico** (27. 12:00) · **Flashlight #3** (27. 16:00, Mystery Albanien, Auflösung Bhutan in Beschreibung/Pin) · **RoF #22 Spain** (27. 21:00) · **MS #20 India** (28. 12:00) · **WC #12 Sweden** (28. 16:00) · **FD #29 New Zealand** (28. 21:00, LEGEND NZ/AU, „FIRST TO 4/4 WINS“) · **UD #14 UK** (29. 12:00) · **RoF #23 Kazakhstan** (29. 16:00) · **MS #21 Portugal** (29. 21:00).
+- **Planabweichungen (7-T-Regel per Skript):** Pakistan lief 26.12. (FD #28) → UD #13 = **Mexico**; Sri Lanka lief 26.12. (MS #19) → Flashlight-Mystery = **Albanien**; Türkei lief 25.12. (WC #11) → MS #20 = **India** (neuer Fake `in-missing`: Rad fehlt). dk-color (weißes Kreuz auf Blau) sah aus wie se-color am Folgetag → RoF #22 nimmt bo-swap. ma/gt/me-detail sind Detail-/Farbänderungen statt „fehlt“ → MS #21 nimmt na/sr/tg-detail.
+- **UD #14 UK: gb-flip im Kontaktbogen nur knapp sichtbar → UK in Runde 4 (LEGEND)**, Titel bleibt (Plan-Fallback). Lösungsmuster: abba · baab · bbaa · baab · abba · baab · bbaa · abba (nie abab).
+- Neue Fakes gesichtet: pt-detail (Grün/Rot ohne Wappen), in-missing (Safran/Weiß/Grün ohne Rad) – beide keine aktuelle Nationalflagge.
+- Outro-Bild (E54): `outroSub` in 26 Queue-Items 17.–26.12. auf „FOLLOW – #N+1 TOMORROW“ (Folge am Folgetag: FD #24/#27, WC #8, MS #17, RoF #20, FD #22) bzw. „FOLLOW FOR #N+1“ umgestellt; Detective #2/#3 `outro.sub` → „FOLLOW FOR #3/#4“. Gesprochene Zeilen der Alt-Items unverändert.

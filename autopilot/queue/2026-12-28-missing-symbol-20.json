@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-20",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #20: Spot the Real India – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 India, Croatia, Cameroon and Antigua and Barbuda.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "india flag",
+   "croatia flag",
+   "cameroon flag",
+   "antigua and barbuda flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-20",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #20",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW – #21 TOMORROW",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "INDIA",
+    "a": {
+     "flag": "fake/in-missing",
+     "name": "India"
+    },
+    "b": {
+     "flag": "in",
+     "name": "India"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Something is missing. Which is the real India?",
+     "a": "Right! The blue wheel in the middle."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "CROATIA",
+    "a": {
+     "flag": "fake/hr-detail",
+     "name": "Croatia"
+    },
+    "b": {
+     "flag": "hr",
+     "name": "Croatia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Croatia?",
+     "a": "Right! A crown of five shields."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "CAMEROON",
+    "a": {
+     "flag": "cm",
+     "name": "Cameroon"
+    },
+    "b": {
+     "flag": "fake/cm-detail",
+     "name": "Cameroon"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Cameroon?",
+     "a": "Left! A gold star in the middle."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "ANTIGUA AND BARBUDA",
+    "a": {
+     "flag": "ag",
+     "name": "Antigua and Barbuda"
+    },
+    "b": {
+     "flag": "fake/ag-detail",
+     "name": "Antigua and Barbuda"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Antigua and Barbuda?",
+     "a": "Left! A rising golden sun. Follow, number twenty one drops tomorrow!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

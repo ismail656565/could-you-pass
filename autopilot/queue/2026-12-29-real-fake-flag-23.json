@@ -1,0 +1,113 @@
+{
+ "id": "real-fake-flag-23",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #23 Spot the Real Kazakhstan – Can You Get 4/4? 🧐 #shorts",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Kazakhstan, Japan, the Dominican Republic and Tonga.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "fake flag",
+   "spot the fake flag",
+   "flag quiz",
+   "kazakhstan flag",
+   "japan flag",
+   "dominican republic flag",
+   "tonga flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-23",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #23",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #24",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "KAZAKHSTAN",
+    "a": {
+     "flag": "fake/kz-mirror",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "kz",
+     "name": "Kazakhstan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Only one is real. Which is the real Kazakhstan?",
+     "a": "Right! The pattern hugs the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "JAPAN",
+    "a": {
+     "flag": "fake/jp-color",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "jp",
+     "name": "Japan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Japan?",
+     "a": "Right! A red sun on white."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "DOMINICAN REPUBLIC",
+    "a": {
+     "flag": "do",
+     "name": "Dominican Republic"
+    },
+    "b": {
+     "flag": "fake/do-swap",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Dominican Republic?",
+     "a": "Left! Blue in the top corner."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "TONGA",
+    "a": {
+     "flag": "to",
+     "name": "Tonga"
+    },
+    "b": {
+     "flag": "fake/to-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Tonga?",
+     "a": "Left! The cross sits by the pole. Follow for number twenty four!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}
