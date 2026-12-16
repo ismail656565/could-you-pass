@@ -1,36 +1,36 @@
 # Eigene Kanäle – Zahlen
 
-Stand: 2026-12-16 07:40 UTC. Stayed = engagedViews/views (≈ „Stayed to watch“). Analytics-Zahlen hängen 1–2 Tage hinterher, Views (live) kommen direkt aus der Data-API.
+Stand: 2026-12-16 15:36 UTC. Stayed = engagedViews/views (≈ „Stayed to watch“). Analytics-Zahlen hängen 1–2 Tage hinterher, Views (live) kommen direkt aus der Data-API.
 
-## COULD YOU PASS? – 391 Abos, 292828 Views
+## COULD YOU PASS? – 393 Abos, 295520 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | Short | Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerlan | 0 | – | – | – | 0 |
-| 2026-12-16 | Short | Upside Down Flag Quiz #8: Spot the Real Finland – Can You Ge | 0 | – | – | – | 0 |
+| 2026-12-16 | Short | Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerlan | 85 | – | – | – | 1 |
+| 2026-12-16 | Long 7m | Countryballs vs. a Christmas Zombie Apocalypse! | 69 | – | – | – | 1 |
+| 2026-12-16 | Short | Upside Down Flag Quiz #8: Spot the Real Finland – Can You Ge | 963 | – | – | – | 7 |
 | 2026-12-16 | Short | Real or Fake Flag? #16 Spot the Real Vatican City – You Aske | 0 | – | – | – | 0 |
-| 2026-12-15 | Long 5m | Countryballs vs. a Roller Coaster in a Storm! | 83 | – | – | – | 2 |
-| 2026-12-15 | Long 7m | Countryballs vs. a Christmas Zombie Apocalypse! | 0 | – | – | – | 0 |
-| 2026-12-15 | Short | Missing Symbol Flag Quiz #13: Spot the Real Liberia – Can Yo | 1365 | – | – | – | 10 |
-| 2026-12-15 | Short | Flag Detective #1: Can You Solve All 5 Cases? 🔎 #shorts | 914 | – | – | – | 7 |
-| 2026-12-15 | Short | Flag Quiz #21: Which One Is Cuba? Can You Get 4/4? 🌍 #shorts | 1255 | – | – | – | 6 |
-| 2026-12-14 | Short | Real or Fake Flag? #15 Spot the Real Bahrain – Can You Get 4 | 1283 | – | – | – | 3 |
-| 2026-12-14 | Short | Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #sho | 2474 | – | – | – | 18 |
-| 2026-12-14 | Short | Upside Down Flag Quiz #7: Spot the Real Brazil – Can You Get | 3369 | – | – | – | 15 |
-| 2026-12-13 | Short | Missing Symbol Flag Quiz #12: Spot the Real Somalia – Can Yo | 1919 | 53.7 | 83.0 | 3 | 7 |
-| 2026-12-13 | Short | Flashlight Flag Quiz #2: Who's Hiding in the Dark? 🔦 #shorts | 2039 | 56.8 | 89.4 | 2 | 16 |
-| 2026-12-13 | Short | Flag Quiz #20: Which One Is Malta? Can You Get 4/4? 🌍 #short | 4082 | 54.3 | 86.6 | 5 | 32 |
-| 2026-12-12 | Long 7m | 12 Countryballs vs a Sinking Cruise Ship — Only 6 Seats! | 1756 | 82.1 | 18.6 | 1 | 6 |
+| 2026-12-15 | Long 5m | Countryballs vs. a Roller Coaster in a Storm! | 129 | – | – | – | 1 |
+| 2026-12-15 | Short | Missing Symbol Flag Quiz #13: Spot the Real Liberia – Can Yo | 1584 | – | – | – | 14 |
+| 2026-12-15 | Short | Flag Detective #1: Can You Solve All 5 Cases? 🔎 #shorts | 1035 | – | – | – | 9 |
+| 2026-12-15 | Short | Flag Quiz #21: Which One Is Cuba? Can You Get 4/4? 🌍 #shorts | 1310 | – | – | – | 7 |
+| 2026-12-14 | Short | Real or Fake Flag? #15 Spot the Real Bahrain – Can You Get 4 | 1338 | – | – | – | 6 |
+| 2026-12-14 | Short | Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #sho | 2494 | – | – | – | 19 |
+| 2026-12-14 | Short | Upside Down Flag Quiz #7: Spot the Real Brazil – Can You Get | 3557 | – | – | – | 16 |
+| 2026-12-13 | Short | Missing Symbol Flag Quiz #12: Spot the Real Somalia – Can Yo | 1929 | 53.7 | 83.0 | 3 | 7 |
+| 2026-12-13 | Short | Flashlight Flag Quiz #2: Who's Hiding in the Dark? 🔦 #shorts | 2060 | 56.8 | 89.4 | 2 | 16 |
+| 2026-12-13 | Short | Flag Quiz #20: Which One Is Malta? Can You Get 4/4? 🌍 #short | 4188 | 54.3 | 86.6 | 5 | 33 |
+| 2026-12-12 | Long 7m | 12 Countryballs vs a Sinking Cruise Ship — Only 6 Seats! | 1760 | 82.1 | 18.6 | 1 | 6 |
 
-## WILDLY TRUE – 58 Abos, 90160 Views
+## WILDLY TRUE – 58 Abos, 90358 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
 | 2026-12-16 | Short | Why You Should Never Mistake This for a Rock 🪨 #shorts | 0 | – | – | – | 0 |
-| 2026-12-15 | Short | Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 509 | – | – | – | 12 |
-| 2026-12-14 | Short | The Statue of Liberty Is Hiding Broken Chains 🗽 #shorts | 257 | – | – | – | 4 |
+| 2026-12-15 | Short | Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 549 | – | – | – | 13 |
+| 2026-12-14 | Short | The Statue of Liberty Is Hiding Broken Chains 🗽 #shorts | 267 | – | – | – | 4 |
 | 2026-12-13 | Short | The Konami Code Was Made for a Bad Player 🎮 #shorts | 1268 | 44.9 | 69.3 | 0 | 23 |
-| 2026-12-12 | Short | What If You Jumped Into a Tunnel Through the Earth? 🌍 #short | 862 | 38.3 | 56.6 | 2 | 10 |
+| 2026-12-12 | Short | What If You Jumped Into a Tunnel Through the Earth? 🌍 #short | 863 | 38.3 | 56.6 | 2 | 10 |
 | 2026-12-11 | Short | 5 Animals That Can Regrow Their Own Body 🦎 #shorts | 1197 | 30.2 | 55.0 | 3 | 8 |
 | 2026-12-10 | Short | 5 Cute Animals You Should Never Touch 😱 #shorts | 269 | 24.7 | 70.4 | 0 | 10 |
 | 2026-12-08 | Short | Earth Is Smaller Than One Pixel in This Photo 🌍 #shorts | 192 | 22.4 | 61.9 | 0 | 5 |
@@ -42,13 +42,13 @@ Stand: 2026-12-16 07:40 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-12-03 | Short | 5 Animals That Breathe Through Their Butts 😳 #shorts | 1185 | 36.3 | 48.9 | 0 | 12 |
 | 2026-12-02 | Short | Pac-Man's First Name Had to Be Changed 🟡 #shorts | 1303 | 45.0 | 79.8 | 3 | 28 |
 
-## PERCEPT LAB – 14 Abos, 24751 Views
+## PERCEPT LAB – 14 Abos, 24859 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-15 | Short | What Did You See First? A Duck or a Rabbit? #2 👀 #shorts | 380 | – | – | – | 1 |
-| 2026-12-15 | Short | Stare at This Blue Cat for 20 Seconds. Then Look at the Whit | 0 | – | – | – | 0 |
-| 2026-12-14 | Short | Stare at the Blue Moon for 20 Seconds. Then Look at the Whit | 1313 | – | – | – | 19 |
+| 2026-12-16 | Short | Stare at This Blue Cat for 20 Seconds. Then Look at the Whit | 13 | – | – | – | 0 |
+| 2026-12-15 | Short | What Did You See First? A Duck or a Rabbit? #2 👀 #shorts | 436 | – | – | – | 2 |
+| 2026-12-14 | Short | Stare at the Blue Moon for 20 Seconds. Then Look at the Whit | 1315 | – | – | – | 19 |
 | 2026-12-13 | Short | Stare at This Sun for 20 Seconds. Then Look at the White ☀️  | 1074 | 42.1 | 83.2 | 1 | 10 |
 | 2026-12-12 | Short | Stare at This Red Heart. Then Look at the White ❤️ #shorts | 1070 | 40.4 | 92.1 | 1 | 15 |
 | 2026-12-11 | Short | Stare for 20 Seconds and the Colours Swap. Stare Test #6 🔴 # | 1079 | 47.2 | 83.4 | 0 | 10 |
@@ -80,10 +80,10 @@ Stand: 2026-12-16 07:40 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-12-16 | Short | When Your Co-op Partner Opens Every Chest First #shorts | 0 | – | – | – | 0 |
 | 2026-12-15 | Short | Nobody in Our Building Presses 7. My Brother Did. #shorts | 2 | – | – | – | 0 |
 | 2026-12-15 | Short | The New Kid Sneezed ONCE. School Got EVACUATED. 🤣 #shorts | 0 | – | – | – | 0 |
-| 2026-12-14 | Short | When You Skip the Save Point Right Before the Boss #shorts | 946 | – | – | – | 10 |
+| 2026-12-14 | Short | When You Skip the Save Point Right Before the Boss #shorts | 1019 | – | – | – | 10 |
 | 2026-12-13 | Short | When the Slime You Spared Shows Up at the Final Boss #shorts | 957 | 35.7 | 90 | 0 | 12 |
 | 2026-12-12 | Short | My Late Aunt's Map Has an X on Our Backyard. So I Dug. #shor | 5 | 40.0 | 80.1 | 0 | 0 |
-| 2026-12-12 | Short | When the Loading Screen Tip Lies to You #shorts | 872 | 38.7 | 90.0 | 1 | 11 |
+| 2026-12-12 | Short | When the Loading Screen Tip Lies to You #shorts | 873 | 38.7 | 90.0 | 1 | 11 |
 | 2026-12-11 | Short | Mom's Old Camera Had One Photo Left. It Was Dated Tomorrow.  | 2 | 0.0 | 0 | 0 | 0 |
 | 2026-12-11 | Short | My Late Uncle's Compass Points at Our House. Not North. #sho | 3 | 66.7 | 42.2 | 0 | 0 |
 | 2026-12-10 | Short | When the Escort NPC Walks Slower Than You Can Stand Still #s | 0 | – | – | – | 0 |
@@ -112,11 +112,11 @@ Stand: 2026-12-16 07:40 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-09-06 | Short | This Number Changes The Story | The Future of Humanity in th | 229 | 40.2 | 56.7 | 0 | 6 |
 | 2026-09-06 | Short | The Podcast Cut - Private Upload Test | 0 | – | – | – | 0 |
 
-## HiddenFrontlines – 3 Abos, 7458 Views
+## HiddenFrontlines – 3 Abos, 7472 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-15 | Short | A Wounded Cat Kept a Trapped Warship Going. He Got a Medal.  | 37 | – | – | – | 1 |
+| 2026-12-15 | Short | A Wounded Cat Kept a Trapped Warship Going. He Got a Medal.  | 45 | – | – | – | 1 |
 | 2026-12-14 | Short | He Fell 18,000 Feet With No Parachute. He Walked Away. #shor | 82 | – | – | – | 0 |
 | 2026-12-13 | Short | The Soviets Built a Flying Tank. It Flew Once. #shorts | 280 | 22.2 | 40.5 | 0 | 2 |
 | 2026-12-13 | Long 4m | The Strait That Holds the World Economy Hostage | 0 | – | – | – | 0 |
@@ -137,9 +137,9 @@ Stand: 2026-12-16 07:40 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
 | 2026-12-16 | Short | Tiny Mites Live in Your Face. They Come Out at Night. 🔬 #sho | 0 | – | – | – | 0 |
-| 2026-12-15 | Short | A Horse Beats You in a Sprint. Over 35 km, You Can Win. 🐎 #s | 97 | – | – | – | 1 |
-| 2026-12-14 | Short | Your Bones Are Eating Themselves. Right Now. 🦴 #shorts | 169 | – | – | – | 1 |
-| 2026-12-13 | Short | You Drink One Sip of Water. Here's Where It Goes. 💧 #shorts | 527 | 34.3 | 64.4 | 0 | 1 |
+| 2026-12-15 | Short | A Horse Beats You in a Sprint. Over 35 km, You Can Win. 🐎 #s | 113 | – | – | – | 1 |
+| 2026-12-14 | Short | Your Bones Are Eating Themselves. Right Now. 🦴 #shorts | 175 | – | – | – | 1 |
+| 2026-12-13 | Short | You Drink One Sip of Water. Here's Where It Goes. 💧 #shorts | 528 | 34.3 | 64.4 | 0 | 1 |
 | 2026-12-12 | Short | Your Mom's Cells Are Still Living Inside You. 🧬 #shorts | 500 | 38.9 | 123.3 | 0 | 6 |
 | 2026-12-11 | Short | Your Stomach Starts the Size of a Fist. Then It Stretches. 🎈 | 968 | 36.7 | 58.4 | 1 | 12 |
 | 2026-12-10 | Short | You Take One Breath. Here's Where the Oxygen Goes. 🫁 #shorts | 5 | 0.0 | 0 | 0 | 0 |
@@ -152,7 +152,7 @@ Stand: 2026-12-16 07:40 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-12-02 | Short | How a Cut Becomes a Scar. It Never Fully Heals. 🩹 #shorts | 585 | 26.8 | 44.9 | 0 | 2 |
 | 2026-11-30 | Short | In Space, Your Eyeballs Get Squashed. Some Stay That Way. 👁️ | 126 | 33.3 | 59.8 | 0 | 1 |
 
-## Myth Dug Up – 2 Abos, 2836 Views
+## Myth Dug Up – 2 Abos, 2837 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|

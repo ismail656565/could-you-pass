@@ -1,20 +1,17 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-16 07:40 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-16 15:36 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
-| Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
-|---|---:|---:|---:|---:|---:|---|
-| Missing Symbol Flag Quiz #12: Spot the Real Somali | 1919 | 134 | 111 | 81 | 48 | 24.6 s (−3.6) ; 6.5 s (−2.0)  |
-| Flashlight Flag Quiz #2: Who's Hiding in the Dark? | 2039 | 140 | 123 | 86 | 51 | 27.8 s (−6.7) ; 8.4 s (−3.2)  |
+(noch keine Kurven – Shorts brauchen ≥ 30 Views und 1–2 Tage)
 
 ## WILDLY TRUE
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | The Konami Code Was Made for a Bad Player 🎮 #short | 1268 | 143 | 120 | 56 | 46 | 4.5 s (−3.9) ; 9.0 s (−3.9)  |
-| What If You Jumped Into a Tunnel Through the Earth | 862 | 121 | 109 | 45 | 29 | 7.3 s (−5.5) ; 11.1 s (−1.5)  |
+| What If You Jumped Into a Tunnel Through the Earth | 863 | 121 | 109 | 45 | 29 | 7.3 s (−5.5) ; 11.1 s (−1.5)  |
 | 5 Animals That Can Regrow Their Own Body 🦎 #shorts | 1197 | 122 | 108 | 40 | 25 | 4.8 s (−7.5) ; 8.0 s (−3.9)  |
 | 5 Cute Animals You Should Never Touch 😱 #shorts | 269 | 128 | 113 | 61 | 45 | 4.7 s (−7.5) ; 9.6 s (−4.5)  |
 | Earth Is Smaller Than One Pixel in This Photo 🌍 #s | 192 | 137 | 116 | 53 | 35 | 4.6 s (−9.3) ; 8.4 s (−7.0)  |
@@ -42,7 +39,7 @@ Stand: 2026-12-16 07:40 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | When the Slime You Spared Shows Up at the Final Bo | 957 | 152 | 129 | 80 | 57 | 4.3 s (−4.3) Satz 1: „…a tiny boing.…“; 8.3 s (−2.4) Satz 3: „…Run, buddy! He'll squish you!…“ |
-| When the Loading Screen Tip Lies to You #shorts | 872 | 147 | 131 | 93 | 51 | 4.6 s (−4.3) Satz 1: „…hello there, little guy. You're so cute.…“; 12.3 s (−2.5) Satz 4: „…it's eating the loading bar. Why is…“ |
+| When the Loading Screen Tip Lies to You #shorts | 873 | 147 | 131 | 93 | 51 | 4.6 s (−4.3) Satz 1: „…hello there, little guy. You're so cute.…“; 12.3 s (−2.5) Satz 4: „…it's eating the loading bar. Why is…“ |
 | Grandpa's Radio Only Plays at 4:44. So I Listened. | 1051 | 168 | 153 | 93 | 72 | 4.4 s (−6.3) Satz 0: „…on at exactly 4:44.…“; 7.8 s (−3.3) Satz 1: „…sixty-two, and then it said my name.…“ |
 | In My Town, Every Window Has a Lantern. Ours Just  | 168 | 152 | 139 | 82 | 61 | 9.0 s (−9.1) Satz 3: „…one, every lantern on the street turned…“; 5.1 s (−6.1) Satz 2: „…Tonight, ours flickered blue.…“ |
 | When the Tutorial Guy Won't Let You Leave #shorts | 1218 | 205 | 172 | 140 | 67 | 11.3 s (−27.6) Satz 6: „…Next lesson: walking!…“; 5.8 s (−2.7) Satz 3: „…have jumped all morning.…“ |
@@ -74,7 +71,7 @@ Stand: 2026-12-16 07:40 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| You Drink One Sip of Water. Here's Where It Goes.  | 527 | 135 | 117 | 52 | 38 | 4.8 s (−10.0) Satz 1: „…your esophagus and splashes into your stomach.…“; 8.4 s (−5.0) Satz 2: „…on, into the coils of your small…“ |
+| You Drink One Sip of Water. Here's Where It Goes.  | 528 | 135 | 117 | 52 | 38 | 4.8 s (−10.0) Satz 1: „…your esophagus and splashes into your stomach.…“; 8.4 s (−5.0) Satz 2: „…on, into the coils of your small…“ |
 | Your Mom's Cells Are Still Living Inside You. 🧬 #s | 500 | 192 | 187 | 107 | 95 | 6.0 s (−5.3) Satz 2: „…Before you were born, cells crossed the…“; 9.9 s (−3.5) Satz 3: „…Some of hers settled in your…“ |
 | Your Stomach Starts the Size of a Fist. Then It St | 968 | 122 | 110 | 44 | 26 | 7.9 s (−5.4) Satz 2: „…lining is crumpled into deep folds called…“; 4.3 s (−2.3) Satz 1: „…it can stretch to hold up to…“ |
 | How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 201 | 119 | 109 | 62 | 23 | 4.4 s (−6.4) Satz 1: „…the spot turns red.…“; 7.9 s (−6.4) Satz 2: „…blue and purple.…“ |
