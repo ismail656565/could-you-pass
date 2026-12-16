@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T04:33",
+ "fetched": "2026-12-16T06:09",
  "channel": "WILDLY TRUE",
  "subscribers": "58",
  "audience": {
@@ -83,13 +83,13 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 10328,
-    "engagedViews": 3864
+    "views": 10320,
+    "engagedViews": 3863
    },
    {
     "deviceType": "TABLET",
-    "views": 1902,
-    "engagedViews": 783
+    "views": 1900,
+    "engagedViews": 782
    },
    {
     "deviceType": "TV",
@@ -165,7 +165,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 29,
-   "publicViews": "454",
+   "publicViews": "495",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1258,8 +1258,8 @@
     ]
    ],
    "trafficSources": {
-    "SHORTS": 844,
-    "YT_SEARCH": 9,
+    "SHORTS": 838,
+    "YT_SEARCH": 10,
     "YT_OTHER_PAGE": 3,
     "EXT_URL": 1,
     "NO_LINK_OTHER": 0
@@ -1797,7 +1797,7 @@
     ]
    ],
    "trafficSources": {
-    "SHORTS": 1177,
+    "SHORTS": 1174,
     "YT_SEARCH": 21,
     "YT_OTHER_PAGE": 2,
     "NO_LINK_OTHER": 0
@@ -2335,7 +2335,7 @@
     ]
    ],
    "trafficSources": {
-    "SHORTS": 269,
+    "SHORTS": 267,
     "YT_SEARCH": 2,
     "NO_LINK_OTHER": 0
    },
