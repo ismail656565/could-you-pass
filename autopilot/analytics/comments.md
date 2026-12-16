@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-16 18:53
+# Zuschauer-Kommentare – Stand 2026-12-16 19:25
 
-Letzte 21 Tage, ohne unsere eigenen. 180 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 179 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -37,11 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts | 4/4 |
 | Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 # | 3/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
-
-## FEHLER-HINWEIS (1)
-
-- 2026-11-25 · This Map Is Lying To You #8 🌍 Which Is REALLY Bigg · @s_1keb · id `UgyqsndOtJeulTqVu1J4AaABAg`  
-  „Ohhh , so by the map fools you , you meant the map has bigger proportions for some countries , but a real one would show it actually smaller . Cuz those shi aint bigger“
 
 ## WUNSCH (1)
 
