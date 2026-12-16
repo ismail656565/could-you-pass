@@ -1,0 +1,130 @@
+{
+ "id": "list-see-more",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "5 Animals That Can See Things You Can't 👁️ #shorts",
+  "description": "Five animals that see what human eyes miss:\n5. Reindeer can see ultraviolet light – a UCL study (2011) suggests it helps them spot lichen and wolves against Arctic snow.\n4. Honeybees see ultraviolet, and many flowers carry UV patterns (\"nectar guides\") that are invisible to us.\n3. Pit vipers such as rattlesnakes sense infrared heat with pit organs between eye and nostril – a heat-sensitive channel (TRPA1) makes it work (Nature, 2010).\n2. Cuttlefish see polarized light, a property of light humans can't perceive.\n1. Mantis shrimp have 12 types of colour receptors (we have 3) – yet a 2014 study in Science found they are actually worse than us at telling similar colours apart. They use a fast, different way of seeing colour.\n\n#animals #animalfacts #mantisshrimp #vision #nature #wildlytrue #shorts\n\nSources:\nhttps://www.ucl.ac.uk/news/headlines/2011/may/reindeer-gained-uv-vision-after-moving-arctic\nhttps://www.fs.usda.gov/wildflowers/pollinators/Plant_Strategies/visualcues.shtml\nhttps://pubmed.ncbi.nlm.nih.gov/20228791/\nhttps://www.amnh.org/explore/news-blogs/news-posts/pit-vipers-can-detect-prey-via-heat\nhttps://phys.org/news/2012-02-cuttlefish-high-definition-polarization-vision.pdf\nhttps://news.uq.edu.au/2014-01-24-shrimp-gives-insight-colour-vision",
+  "tags": [
+   "animals that see",
+   "animal vision",
+   "mantis shrimp",
+   "ultraviolet",
+   "reindeer",
+   "pit viper",
+   "cuttlefish",
+   "animal facts",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Which of these would you want for one day? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "THEY SEE MORE.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://www.ucl.ac.uk/news/headlines/2011/may/reindeer-gained-uv-vision-after-moving-arctic",
+   "https://www.fs.usda.gov/wildflowers/pollinators/Plant_Strategies/visualcues.shtml",
+   "https://pubmed.ncbi.nlm.nih.gov/20228791/",
+   "https://phys.org/news/2012-02-cuttlefish-high-definition-polarization-vision.pdf",
+   "https://news.uq.edu.au/2014-01-24-shrimp-gives-insight-colour-vision"
+  ],
+  "beats": [
+   {
+    "text": "Five animals that see things you can't.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:OdontodactylusScyllarus.jpg",
+     "label": "THEY SEE MORE",
+     "focusY": 45,
+     "fallback": {
+      "type": "hero",
+      "emoji": "👁️",
+      "label": "They see more"
+     }
+    }
+   },
+   {
+    "text": "Five: reindeer see ultraviolet light in the Arctic snow.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Reindeer Ljungris October 2014 02.jpg",
+     "label": "UV",
+     "focusY": 40,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦌",
+      "label": "#5 UV"
+     }
+    }
+   },
+   {
+    "text": "Four: bees see secret ultraviolet patterns on flowers.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Apis mellifera 2 Luc Viatour.JPG",
+     "label": "PATTERNS",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐝",
+      "label": "#4 Patterns"
+     }
+    }
+   },
+   {
+    "text": "Three: pit vipers sense your body heat in the dark.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Bamboo pit viper - head profile.jpg",
+     "label": "HEAT",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐍",
+      "label": "#3 Heat"
+     }
+    }
+   },
+   {
+    "text": "Two: cuttlefish see polarized light, invisible to us.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2021-09-07, DD 04.jpg",
+     "label": "POLARIZED",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦑",
+      "label": "#2 Polarized"
+     }
+    }
+   },
+   {
+    "text": "One: mantis shrimp have twelve colour receptors. We have three.",
+    "impact": true,
+    "visual": {
+     "type": "number",
+     "value": 12,
+     "raw": true,
+     "emoji": "🦐",
+     "label": "Colour receptors"
+    }
+   },
+   {
+    "text": "The twist? They're worse than you at telling colours apart.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Curious mantis shrimp from Gilli Banta reef.JPG",
+     "label": "TWIST",
+     "focusY": 45,
+     "fallback": {
+      "type": "text",
+      "text": "Worse at colours",
+      "emoji": "🦐"
+     }
+    }
+   }
+  ]
+ }
+}
