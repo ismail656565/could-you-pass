@@ -1,6 +1,17 @@
 {
- "status": "error",
- "code": "DUPLICATE",
- "message": "2026-12-16-upside-down-8 is already in the TikTok history – not posted twice",
- "item": "2026-12-16-upside-down-8"
+ "status": "scheduled",
+ "postId": "6b2271f18a243a38de3a284a",
+ "dueAt": "2026-12-16T11:17:44.000Z",
+ "schedulingType": "automatic",
+ "caption": "Upside Down Flag Quiz #6: Spot the Real India – Can You Get 4/4? 🙃\n\nComment your score 👇 Follow for a new quiz every day!\n\n#flagquiz #flags #geography #quiz #trivia #fyp",
+ "final": {
+  "status": "sent",
+  "sentAt": "2026-12-16T11:19:27.719Z",
+  "externalLink": "https://tiktok.com/@couldyoupass.quiz/video/7719859571543543079",
+  "schedulingType": "automatic",
+  "notificationStatus": null,
+  "error": null
+ },
+ "tiktokVideoId": "7719859571543543079",
+ "item": "2026-12-11-upside-down-6"
 }
