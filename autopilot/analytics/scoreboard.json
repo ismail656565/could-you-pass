@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T04:57",
+ "fetched": "2026-12-16T06:16",
  "groups": {
   "short.format": {
    "6+ Fragen": {
@@ -22,7 +22,7 @@
    },
    "3 Fragen": {
     "n": 61,
-    "avgViews": 3768,
+    "avgViews": 3769,
     "medianViews": 2531,
     "bestViews": 14237,
     "stayed": 55.7,
@@ -78,7 +78,7 @@
    },
    "–": {
     "n": 65,
-    "avgViews": 3553,
+    "avgViews": 3554,
     "medianViews": 2492,
     "bestViews": 14237,
     "stayed": 54.9,
@@ -161,7 +161,7 @@
    },
    "comic": {
     "n": 67,
-    "avgViews": 3514,
+    "avgViews": 3515,
     "medianViews": 2491,
     "bestViews": 14237,
     "stayed": 55.0,
@@ -217,18 +217,18 @@
    },
    "music-tension.wav": {
     "n": 43,
-    "avgViews": 3485,
+    "avgViews": 3486,
     "medianViews": 2317,
-    "bestViews": 14110,
+    "bestViews": 14114,
     "stayed": 55.4,
     "avgPct": 81.9,
     "subs": 218.0
    },
    "ladder-groove.wav": {
     "n": 1,
-    "avgViews": 1881,
-    "medianViews": 1881,
-    "bestViews": 1881,
+    "avgViews": 1882,
+    "medianViews": 1882,
+    "bestViews": 1882,
     "stayed": 44.4,
     "avgPct": 64.1,
     "subs": 1.0
@@ -238,7 +238,7 @@
    "21:00": {
     "n": 26,
     "avgViews": 2148,
-    "medianViews": 1936,
+    "medianViews": 1937,
     "bestViews": 5406,
     "stayed": 54.6,
     "avgPct": 80.5,
@@ -248,15 +248,15 @@
     "n": 25,
     "avgViews": 2746,
     "medianViews": 2039,
-    "bestViews": 14110,
+    "bestViews": 14114,
     "stayed": 53.7,
     "avgPct": 76.2,
     "subs": 103.0
    },
    "12:00": {
     "n": 17,
-    "avgViews": 4843,
-    "medianViews": 4048,
+    "avgViews": 4846,
+    "medianViews": 4088,
     "bestViews": 14237,
     "stayed": 56.4,
     "avgPct": 84.0,
@@ -311,9 +311,9 @@
    },
    "0 Fragen": {
     "n": 3,
-    "avgViews": 197,
+    "avgViews": 198,
     "medianViews": 213,
-    "bestViews": 217,
+    "bestViews": 221,
     "stayed": 61.1,
     "avgPct": 23.8,
     "subs": 1.0
@@ -349,9 +349,9 @@
    },
    "Geografie": {
     "n": 2,
-    "avgViews": 188,
-    "medianViews": 188,
-    "bestViews": 217,
+    "avgViews": 190,
+    "medianViews": 190,
+    "bestViews": 221,
     "stayed": 68.3,
     "avgPct": 22.9,
     "subs": 1.0
@@ -387,9 +387,9 @@
    },
    "comic": {
     "n": 3,
-    "avgViews": 197,
+    "avgViews": 198,
     "medianViews": 213,
-    "bestViews": 217,
+    "bestViews": 221,
     "stayed": 61.1,
     "avgPct": 23.8,
     "subs": 1.0
@@ -434,9 +434,9 @@
    },
    "–": {
     "n": 1,
-    "avgViews": 217,
-    "medianViews": 217,
-    "bestViews": 217,
+    "avgViews": 221,
+    "medianViews": 221,
+    "bestViews": 221,
     "stayed": 66.7,
     "avgPct": 18.2,
     "subs": 1.0
@@ -445,7 +445,7 @@
   "long.slot": {
    "14:00": {
     "n": 8,
-    "avgViews": 136,
+    "avgViews": 137,
     "medianViews": 136,
     "bestViews": 240,
     "stayed": 62.7,
@@ -566,7 +566,7 @@
    "avgPct": 61.85000000000001,
    "subs": 0.0,
    "durationSec": 43,
-   "ageDays": 26.5,
+   "ageDays": 26.6,
    "search": null
   },
   {
@@ -1231,7 +1231,7 @@
    "avgPct": 70.81,
    "subs": 3.0,
    "durationSec": 29,
-   "ageDays": 14.5,
+   "ageDays": 14.6,
    "search": null
   },
   {
@@ -1402,7 +1402,7 @@
    "avgPct": 92.27,
    "subs": 16.0,
    "durationSec": 29,
-   "ageDays": 12.5,
+   "ageDays": 12.6,
    "search": null
   },
   {
@@ -1440,7 +1440,7 @@
    "avgPct": 70.06,
    "subs": 6.0,
    "durationSec": 49,
-   "ageDays": 11.5,
+   "ageDays": 11.6,
    "search": null
   },
   {
@@ -1625,7 +1625,7 @@
    "layout": "comic",
    "music": "–",
    "slot": "14:00",
-   "publicViews": 217.0,
+   "publicViews": 221.0,
    "engagedShare": 0.667,
    "avgPct": 18.17,
    "subs": 1.0,
@@ -1739,7 +1739,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1585.0,
+   "publicViews": 1586.0,
    "engagedShare": 0.604,
    "avgPct": 60.45,
    "subs": 0.0,
@@ -1758,7 +1758,7 @@
    "layout": "comic",
    "music": "ladder-groove.wav",
    "slot": "16:00",
-   "publicViews": 1881.0,
+   "publicViews": 1882.0,
    "engagedShare": 0.444,
    "avgPct": 64.07,
    "subs": 1.0,
@@ -1777,7 +1777,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1294.0,
+   "publicViews": 1297.0,
    "engagedShare": 0.607,
    "avgPct": 71.04,
    "subs": 1.0,
@@ -1796,7 +1796,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1234.0,
+   "publicViews": 1235.0,
    "engagedShare": 0.607,
    "avgPct": 68.29,
    "subs": 2.0,
@@ -1815,7 +1815,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1791.0,
+   "publicViews": 1792.0,
    "engagedShare": 0.609,
    "avgPct": 75.9,
    "subs": 2.0,
@@ -1834,7 +1834,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 1404.0,
+   "publicViews": 1406.0,
    "engagedShare": 0.534,
    "avgPct": 78.94,
    "subs": 5.0,
@@ -1891,7 +1891,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 14110.0,
+   "publicViews": 14114.0,
    "engagedShare": 0.485,
    "avgPct": 93.8,
    "subs": 7.0,
@@ -1910,7 +1910,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 2240.0,
+   "publicViews": 2243.0,
    "engagedShare": 0.537,
    "avgPct": 104.54999999999998,
    "subs": 0.0,
@@ -1929,7 +1929,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 2515.0,
+   "publicViews": 2516.0,
    "engagedShare": 0.467,
    "avgPct": 82.22,
    "subs": 2.0,
@@ -1948,7 +1948,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 3423.0,
+   "publicViews": 3426.0,
    "engagedShare": 0.499,
    "avgPct": 92.53,
    "subs": 0.0,
@@ -1967,7 +1967,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 4048.0,
+   "publicViews": 4088.0,
    "engagedShare": 0.543,
    "avgPct": 86.63,
    "subs": 5.0,
@@ -2005,7 +2005,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1919.0,
+   "publicViews": 1920.0,
    "engagedShare": 0.537,
    "avgPct": 83.02,
    "subs": 3.0,
