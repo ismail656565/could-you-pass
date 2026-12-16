@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-16 09:14
+# Zuschauer-Kommentare – Stand 2026-12-16 17:58
 
-Letzte 21 Tage, ohne unsere eigenen. 177 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 180 Kommentare, 15 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerlan | 4/4 |
 | Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #sho | 4/4 |
 | Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #s | 5/5 |
 | Flag Quiz: Which Color Is Wrong? #4 Spot the Real Germany 🎨  | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts | 4/4 |
 | Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 # | 3/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
-| Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -57,8 +57,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (87)
+## SCORE (88)
 
+- 2026-12-16 · Flag Quiz: Which Color Is Wrong? #6 Spot the Real  · @susanachan446 **[OFFEN]** · id `Ugy_qya1EEkgyLY7PZl4AaABAg`  
+  „4/4“
 - 2026-12-15 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations · id `Ugz3o-LyKQBKMLcfBO94AaABAg`  
   „I got all right“
 - 2026-12-15 · Flag Quiz: Which Color Is Wrong? #5 Spot the Real  · @susanachan446 · id `UgzjoGYTcHMva77kq2d4AaABAg`  
@@ -177,11 +179,13 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Ezzz 4/4“
 - 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @gaurdsolar · id `Ugzhd8I1eJMgoTqH21d4AaABAg`  
   „3/4“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @gaurdsolar · id `Ugxx9rY82E9C5Gy2kGZ4AaABAg`  
-  „4/4“
 
-## SONSTIGES (85)
+## SONSTIGES (87)
 
+- 2026-12-16 · Upside Down Flag Quiz #8: Spot the Real Finland –  · @GrovesKids-n2s · id `UgyS5ltFWBvTaA0HBP54AaABAg`  
+  „First comment 😁“
+- 2026-12-16 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations **[OFFEN]** · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeU-XL1mslJ`  
+  „@CouldYouPassItI genuinely do not know, they were all pretty easy“
 - 2026-12-16 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @Thewoodtouch63 **[OFFEN]** · id `UgyexqjdTi-Qpe2xUqJ4AaABAg`  
   „Broly did you said tygo instead of Togo“
 - 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Tristandelossantos2017 · id `Ugy5CRgGOd-YcH8VkRN4AaABAg`  
@@ -228,7 +232,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „yes  we can do you want you find the time for the word of your dreams in a day to make you must have lost or plant you with your heart to the country's greatest and most of your time goes on you can be the only is is a good time ah and no worries at nag if I get the chance or if they are going out o“
 - 2026-12-08 · Flag Quiz: Which Color Is Wrong? #2 Spot the Real  · @juji5649 · id `UgwvWPN265MsOiTkT7R4AaABAg`  
   „“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @MehdiDeyan **[OFFEN]** · id `UgyxB-uRVIVyfHJCQIl4AaABAg`  
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @Musytayh67 **[OFFEN]** · id `UgyxB-uRVIVyfHJCQIl4AaABAg`  
   „“
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @patricenelson9164 · id `Ugy0CnW-Zr-DrxHOKox4AaABAg`  
   „“
@@ -298,7 +302,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „/“
 - 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @ツKai · id `UgxidrvSEZNkeSA2MYl4AaABAg`  
   „I love mongolia“
-- 2026-11-30 · Missing Symbol Flag Quiz #4: Spot the Real Sri Lan · @joelramirez4773 · id `UgxwxPEb_HepMa4oYTd4AaABAg`  
-  „Yellow not orange“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @TuanDungNguyen-r9s · id `UgyhKC_A3Dd2brLdIlF4AaABAg`  
-  „4/444“

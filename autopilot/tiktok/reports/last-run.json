@@ -1,25 +1,30 @@
 {
- "at": "2026-12-16T06:17:09+00:00",
- "mode": "dryrun",
+ "at": "2026-12-16T17:58:54+00:00",
+ "mode": "live",
  "stopped": false,
  "ingested": 0,
  "created": [],
  "planned": [],
- "queued": 3,
+ "queued": 1,
  "errors": [],
+ "channel": {
+  "isDisconnected": false,
+  "isLocked": false,
+  "isQueuePaused": false
+ },
  "rate": {
   "15m": {
-   "remaining": 147,
+   "remaining": 146,
    "resetSec": 900
   },
   "24h": {
-   "remaining": 523,
-   "resetSec": 24650
+   "remaining": 596,
+   "resetSec": 86400
   },
   "30d": {
-   "remaining": 923,
-   "resetSec": 2530250
+   "remaining": 905,
+   "resetSec": 2488145
   }
  },
- "requests": 3
+ "requests": 4
 }
