@@ -1,32 +1,32 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-16 23:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-17 11:13 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Real or Fake Flag? #15 Spot the Real Bahrain – Can | 1364 | 130 | 117 | 74 | 36 | 6.4 s (−3.9) ; 12.6 s (−2.8)  |
-| Flag Quiz: Which Color Is Wrong? #5 Spot the Real  | 2512 | 172 | 144 | 109 | 80 | 26.2 s (−5.0) ; 6.2 s (−2.2)  |
+| Real or Fake Flag? #15 Spot the Real Bahrain – Can | 1407 | 130 | 117 | 74 | 36 | 6.4 s (−3.9) ; 12.6 s (−2.8)  |
+| Flag Quiz: Which Color Is Wrong? #5 Spot the Real  | 2551 | 172 | 144 | 109 | 80 | 26.2 s (−5.0) ; 6.2 s (−2.2)  |
 
 ## WILDLY TRUE
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | The Statue of Liberty Is Hiding Broken Chains 🗽 #s | 318 | 110 | 107 | 22 | 12 | 7.4 s (−10.3) ; 15.5 s (−6.9)  |
-| The Konami Code Was Made for a Bad Player 🎮 #short | 1269 | 143 | 120 | 56 | 46 | 4.5 s (−4.1) ; 9.0 s (−3.8)  |
+| The Konami Code Was Made for a Bad Player 🎮 #short | 1273 | 139 | 117 | 52 | 43 | 4.5 s (−4.2) ; 9.0 s (−3.8)  |
 | What If You Jumped Into a Tunnel Through the Earth | 862 | 121 | 109 | 45 | 29 | 7.3 s (−5.5) ; 11.1 s (−1.5)  |
-| 5 Animals That Can Regrow Their Own Body 🦎 #shorts | 1197 | 122 | 108 | 40 | 25 | 4.8 s (−7.5) ; 8.0 s (−3.9)  |
+| 5 Animals That Can Regrow Their Own Body 🦎 #shorts | 1198 | 122 | 108 | 40 | 25 | 4.8 s (−7.5) ; 8.0 s (−3.9)  |
 | 5 Cute Animals You Should Never Touch 😱 #shorts | 269 | 128 | 113 | 61 | 45 | 4.7 s (−7.5) ; 9.6 s (−4.5)  |
-| Earth Is Smaller Than One Pixel in This Photo 🌍 #s | 192 | 137 | 116 | 53 | 35 | 4.6 s (−9.3) ; 8.4 s (−7.0)  |
+| Earth Is Smaller Than One Pixel in This Photo 🌍 #s | 193 | 137 | 116 | 53 | 35 | 4.6 s (−9.3) ; 8.4 s (−7.0)  |
 
 ## PERCEPT LAB
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Stare at the Blue Moon for 20 Seconds. Then Look a | 1321 | 154 | 122 | 75 | 55 | 5.0 s (−3.6) Satz 0: „…moon. Don't blink.…“; 9.7 s (−1.8) Satz 1: „…on the dot.…“ |
-| Stare at This Sun for 20 Seconds. Then Look at the | 1074 | 154 | 121 | 76 | 55 | 4.7 s (−4.1) Satz 0: „…sun. Don't blink.…“; 8.5 s (−2.2) Satz 1: „…eyes right on the dot.…“ |
-| Stare at This Red Heart. Then Look at the White ❤️ | 1070 | 167 | 131 | 87 | 69 | 4.7 s (−4.9) Satz 0: „…heart. Don't blink.…“; 30.0 s (−2.8) Satz 5: „…eyes made that colour. Blink. Now look…“ |
+| Stare at the Blue Moon for 20 Seconds. Then Look a | 1323 | 154 | 122 | 75 | 55 | 5.0 s (−3.6) Satz 0: „…moon. Don't blink.…“; 9.7 s (−1.8) Satz 1: „…on the dot.…“ |
+| Stare at This Sun for 20 Seconds. Then Look at the | 1079 | 154 | 121 | 76 | 55 | 4.7 s (−4.2) Satz 0: „…sun. Don't blink.…“; 30.5 s (−2.2) Satz 5: „…made that colour. Blink. Now look again.…“ |
+| Stare at This Red Heart. Then Look at the White ❤️ | 1072 | 167 | 131 | 87 | 69 | 4.7 s (−4.9) Satz 0: „…heart. Don't blink.…“; 30.0 s (−2.8) Satz 5: „…eyes made that colour. Blink. Now look…“ |
 | Stare for 20 Seconds and the Colours Swap. Stare T | 1079 | 152 | 124 | 79 | 52 | 4.7 s (−4.5) Satz 0: „…colours. Don't blink.…“; 31.1 s (−2.0) Satz 5: „…filled in the opposite colours. Blink. Now…“ |
 | What Did You See First? A Vase or Two Faces? #1 👀  | 483 | 128 | 115 | 77 | 30 | 4.7 s (−3.9) Satz 0: „…or two faces?…“; 8.5 s (−2.3) Satz 0: „…or two faces?…“ |
 | Can You Make the Fan Spin Backwards? Spin Test #5  | 320 | 182 | 157 | 113 | 68 | 15.5 s (−11.8) Satz 1: „…blink. Just decide.…“; 5.2 s (−4.2) Satz 1: „…Don't blink. Just decide.…“ |
@@ -41,10 +41,10 @@ Stand: 2026-12-16 23:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| When You Skip the Save Point Right Before the Boss | 1040 | 134 | 122 | 58 | 35 | 4.6 s (−5.9) Satz 1: „…Full health. Let's go.…“; 16.3 s (−1.8) Satz 5: „…the save crystal whispered: told you.…“ |
-| When the Slime You Spared Shows Up at the Final Bo | 957 | 150 | 125 | 77 | 55 | 4.3 s (−3.9) Satz 1: „…a tiny boing.…“; 12.2 s (−1.8) Satz 4: „…A hundred friends.…“ |
-| When the Loading Screen Tip Lies to You #shorts | 873 | 154 | 139 | 99 | 58 | 4.6 s (−4.1) Satz 1: „…hello there, little guy. You're so cute.…“; 12.3 s (−2.4) Satz 4: „…it's eating the loading bar. Why is…“ |
-| Grandpa's Radio Only Plays at 4:44. So I Listened. | 1051 | 168 | 153 | 93 | 72 | 4.4 s (−6.3) Satz 0: „…on at exactly 4:44.…“; 7.8 s (−3.3) Satz 1: „…sixty-two, and then it said my name.…“ |
+| When You Skip the Save Point Right Before the Boss | 1043 | 134 | 122 | 58 | 35 | 4.6 s (−5.9) Satz 1: „…Full health. Let's go.…“; 16.3 s (−1.8) Satz 5: „…the save crystal whispered: told you.…“ |
+| When the Slime You Spared Shows Up at the Final Bo | 958 | 150 | 125 | 77 | 54 | 4.3 s (−4.0) Satz 1: „…a tiny boing.…“; 8.2 s (−1.8) Satz 3: „…Run, buddy! He'll squish…“ |
+| When the Loading Screen Tip Lies to You #shorts | 874 | 154 | 139 | 99 | 58 | 4.6 s (−4.1) Satz 1: „…hello there, little guy. You're so cute.…“; 12.3 s (−2.4) Satz 4: „…it's eating the loading bar. Why is…“ |
+| Grandpa's Radio Only Plays at 4:44. So I Listened. | 1053 | 168 | 153 | 93 | 72 | 4.4 s (−6.3) Satz 0: „…on at exactly 4:44.…“; 7.8 s (−3.3) Satz 1: „…sixty-two, and then it said my name.…“ |
 | In My Town, Every Window Has a Lantern. Ours Just  | 168 | 152 | 139 | 82 | 61 | 9.0 s (−9.1) Satz 3: „…one, every lantern on the street turned…“; 5.1 s (−6.1) Satz 2: „…Tonight, ours flickered blue.…“ |
 | When the Tutorial Guy Won't Let You Leave #shorts | 1218 | 205 | 172 | 140 | 67 | 11.3 s (−27.6) Satz 6: „…Next lesson: walking!…“; 5.8 s (−2.7) Satz 3: „…have jumped all morning.…“ |
 | Grandpa's Clock Stops at 3:17 Every Night. So I Op | 1016 | 147 | 129 | 70 | 54 | 4.4 s (−7.0) Satz 0: „…stops at exactly 3:17.…“; 7.9 s (−3.2) Satz 1: „…it. Still 3:17.…“ |
@@ -57,7 +57,7 @@ Stand: 2026-12-16 23:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | The Truth at the Center of This Conversation | 1276 | 130 | 120 | 48 | 31 | 5.9 s (−5.2) ; 10.3 s (−4.2)  |
 | This Warning Is Easy to Miss — Joe Rogan | 212 | 140 | 128 | 59 | 41 | 6.5 s (−7.8) ; 9.9 s (−3.5)  |
 | The Real Reason Behind What Happened | 108 | 105 | 100 | 10 | 5 | 6.7 s (−12.2) ; 13.0 s (−2.4)  |
-| This Number Changes The Story | The Future of Huma | 229 | 133 | 115 | 52 | 33 | 6.7 s (−7.6) ; 23.5 s (−3.3)  |
+| This Number Changes The Story | The Future of Huma | 231 | 133 | 115 | 52 | 33 | 6.7 s (−7.6) ; 23.5 s (−3.3)  |
 
 ## HiddenFrontlines
 
@@ -75,9 +75,9 @@ Stand: 2026-12-16 23:00 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Your Bones Are Eating Themselves. Right Now. 🦴 #sh | 179 | 116 | 112 | 40 | 24 | 4.6 s (−16.0) Satz 1: „…seal onto the bone and pour acid…“; 9.0 s (−4.0) Satz 2: „…hard mineral. Enzymes chew up what's left.…“ |
+| Your Bones Are Eating Themselves. Right Now. 🦴 #sh | 180 | 116 | 112 | 40 | 24 | 4.6 s (−16.0) Satz 1: „…seal onto the bone and pour acid…“; 9.0 s (−4.0) Satz 2: „…hard mineral. Enzymes chew up what's left.…“ |
 | You Drink One Sip of Water. Here's Where It Goes.  | 528 | 134 | 114 | 55 | 36 | 4.8 s (−7.9) Satz 1: „…your esophagus and splashes into your stomach.…“; 8.1 s (−4.0) Satz 2: „…moves on, into the coils of your…“ |
-| Your Mom's Cells Are Still Living Inside You. 🧬 #s | 501 | 177 | 173 | 92 | 79 | 6.0 s (−5.9) Satz 2: „…Before you were born, cells crossed the…“; 9.9 s (−2.9) Satz 3: „…Some of hers settled in your…“ |
+| Your Mom's Cells Are Still Living Inside You. 🧬 #s | 502 | 177 | 173 | 92 | 79 | 6.0 s (−5.9) Satz 2: „…Before you were born, cells crossed the…“; 9.9 s (−2.9) Satz 3: „…Some of hers settled in your…“ |
 | Your Stomach Starts the Size of a Fist. Then It St | 968 | 122 | 110 | 44 | 26 | 7.9 s (−5.3) Satz 2: „…lining is crumpled into deep folds called…“; 4.7 s (−2.2) Satz 1: „…stretch to hold up to four litres.…“ |
 | How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 201 | 119 | 109 | 62 | 23 | 4.4 s (−6.4) Satz 1: „…the spot turns red.…“; 7.9 s (−6.4) Satz 2: „…blue and purple.…“ |
 | You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 986 | 142 | 112 | 65 | 48 | 6.1 s (−4.5) Satz 2: „…It slides down your…“; 12.1 s (−1.4) Satz 3: „…food, but the gum stays whole.…“ |
