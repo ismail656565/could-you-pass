@@ -1,79 +1,72 @@
-# Plan – 2026-12-16 (Mi)
+# Plan – 2026-12-17 (Do)
 
-Report 15.12. 03:36 → 16.12. 04:57 (≈ 25 h): **390 Abos (+2)** bei nur ≈ 7.000 neuen Views = **≈ 0,3 Abos/1.000** – der schlechteste Wert seit Wochen. Die Reichweite fällt den dritten Tag in Folge (13,4k → 8k → ≈ 7k/Tag).
-Ursache Nr. 1: Der 12:00-Short war gestern ein FD ohne Falle (FD #21 Cuba: 1.260 n. 18 h, 12:00-Schnitt ≈ 4.000). Ursache Nr. 2: Seit ≈ 16 Tagen sieht jedes Short gleich aus (flagduel-Look); neue Looks zünden bei uns, Folgefolgen fallen auf 1–3k.
-Änderung heute: **Der Follow-Aufruf kommt jetzt auch ins Bild** (Outro-Zeile „FOLLOW – #N+1 TOMORROW“, Backlog #4 vorgezogen), und 29.12. 12:00 bekommt mit **Upside Down UK** den stärksten Fallen-Hook des Monats.
-Kommentare: 2 beantwortet, 6 übersprungen (leer/Emoji/Spam), kein neuer Fehler-Hinweis.
+Report 15.12. 14:01 → 16.12. 20:11 (≈ 30 h): **396 Abos (+9)** bei ≈ 7.800 neuen Views = **≈ 1,16 Abos/1.000** (Vortag ≈ 0,3) – die Abo-Quote erholt sich, die Reichweite nicht (≈ 6.200 Views/Tag, 4. Tag in Folge fallend: 13,4k → 8k → 7k → 6,2k).
+Ursache: Formatmüdigkeit (seit ≈ 17 Tagen derselbe flagduel-Look) + schwache Titelländer im 12:00-Slot (UD #8 Finland 978 n. 8 h, UD-Median 6.160).
+Änderung heute: **Neujahrs-Paket 30.12.–1.1.** mit dem stärksten Fakten-Hook des Monats (Philippinen-Flagge kopfüber = Kriegszustand, belegt) und einer Event-Folge „Kiribati = erstes Land in 2027“; Flag Zoom wird als 2. Folge eingeplant (E53), damit ab 26.12. alle 4 Tage ein anderer Look läuft.
+Kommentare: 3 beantwortet, 11 übersprungen (leer/Emoji-Spam/Spam/eigener Kanal), kein Fehler bestätigt.
 
 ## TECHNIK-PROBLEM
-- Keins. Log 15./16.12.: alle Läufe grün. Die 3 Shorts für heute sind hochgeladen und geplant (UD #8 Finland 12:00 · WC #6 Switzerland 16:00 · RoF #16 Vatican 21:00; QA ≤ 28 s). Kommentar-Abruf läuft (176 Kommentare, 14 unbeantwortet, davon 12 leer/Spam/alt). vidIQ ohne Guthaben → kein Abruf.
-- Hinweis: report-2026-12-15.json wurde vom 14:01-Lauf überschrieben (Morgen-Stand fehlt). Für Tagesvergleiche die Abo-Zahl aus learnings.md nehmen.
-- Queue lückenlos bis 26.12. (30 Items). **27.–29.12. angelegt (07:45, Abweichungen in learnings.md).**
+- Keins. Log 16./17.12.: alle Läufe grün, Kommentar-Posts für UD #8, WC #6, RoF #16 erledigt, Kommentar-Abruf 01:28 ok (177 Kommentare, 14 unbeantwortet → 3 Antworten in replies.json, Rest Spam/leer).
+- Togo-Aussprache (Zuschauer „tygo“) lokal geprüft: Kokoro-Phoneme sind korrekt (en-us tˈoʊɡoʊ / en-gb tˈəʊɡəʊ) – nur der britische Akzent. **Kein SPEECH_FIX nötig**; MS #21 (29.12., tg-detail) bleibt.
+- Queue lückenlos bis 29.12. (39 Items). Heute 30.12.–1.1. anlegen.
 
 ## Zuschauer
-- Beantwortet (2): @mikeymusicanimations „I got all right“ (MS #13 Liberia) und @susanachan446 „4/4“ (WC #5 USA) – Lob + Gegenfrage.
-- Übersprungen (6, wie gestern): leere Kommentare (@elsiebenitez4117, @KurtRussellMCamama, @MehdiDeyan), Emoji-Kette (@BaatarBatchimeg-l8m), Spam (@ionlyhaveswag), „/“ (@undraaundraa6072).
-- Fehler-Hinweise: keine neuen (der Eintrag vom 25.11. ist erledigt).
-- Wünsche: keine neuen. Vatikan läuft heute 21:00 („You Asked for It“), Mexiko am 19.12.
+- Beantwortet (3): @mikeymusicanimations („all pretty easy“ → Teaser auf schwerere Fallen + Wunschfrage), @Thewoodtouch63 („tygo statt Togo?“ → Togo bestätigt, Akzent erklärt), @BaatarBatchimeg-l8m (Emoji-Parade → 4/4-Frage).
+- Übersprungen (11): leer (@elsiebenitez4117, @KurtRussellMCamama, @Musytayh67), „/“, „cat“, Spam/Kauderwelsch (@ionlyhaveswag, @GabrielAtkinskij, @AxelElvano-o9i, @michaeltomassi5202), 2× @WildlyTrue65 (eigener Kanal).
+- Fehler-Hinweise: keine (Togo = Akzent, kein Fehler). Wünsche: keine neuen.
 
-## Diagnose (Videos ≥ 3 T; Format-Mediane ab 15.11.: UD 6.158 · WC 3.854 · MS 3.069 · FD 2.601 · FL 2.491 · RoF 2.272)
-- **FD #19 Malaysia (12.12. 12:00) 2.240** < FD-Median. Ursache: leichtes Land ohne Fehl-Moment. Fix: FD nur noch mit LEGEND-Paar (gilt ab 25.12.).
-- **WC #4 Germany (12.12.) 3.423** knapp unter WC-Median (der Median ist durch 1 Ausreißer hoch) → kein Flop.
-- **Flashlight #2 (13.12. 16:00) 2.039** < FL-Median 2.491. Ursache: 16:00-Slot + Mystery-Land (Bhutan) zu exotisch für den Feed, aber 2,41 Abos/1k. Fix: Flashlight #3 mit bekannterem Motiv (Sri Lanka Löwe) und Titel mit Zahl.
-- **MS #12 Somalia (13.12. 21:00) 1.919 n. 2,5 T** < MS-Median. Ursache: unbekanntes Titelland. Regel „nur bekannte Titelländer bei MS“ gilt schon (MS #13 Liberia mit 1.300 n. 9 h läuft besser).
-- **Frühwarnung (< 3 T):** FD #21 Cuba 1.260 n. 18 h im 12:00-Slot; RoF #15 Bahrain 1.273 n. 1,4 T (unbekanntes Land); **Flag Detective #1 (E48) 916 n. 14 h** (16:00-Schnitt ≈ 1.500 n. 14 h) → E48 auf Kurs ✗, Verdict nach #3 (19.12.).
-- **Abos/1.000 je Format (Videos ≥ 3 T):** MS 2,60 · Flashlight 2,41 · RoF 1,89 · UD 1,67 · WC 1,55 · FD 1,34 · Countryball-Hand-Uploads 0,96. Kein Format < 0,5 → nichts streichen; FD bleibt Schlusslicht.
-- **Kanal-KPI ≈ 0,3/1k (Ziel 2,0 verfehlt).** Ursache: 95–99 % Shorts-Feed, nur der gesprochene Follow-Satz, kein sichtbarer Grund zum Abonnieren. Fix 1: Outro-Bild „FOLLOW – #N+1 TOMORROW“ in allen Queue-Items ab 17.12. Fix 2: 12:00 immer UD/MS mit sichtbarer Falle. Fix 3: E53 Flag Zoom (26.12.) als neuer Look.
-- Ziel 500 Abos bis 31.12. braucht ≈ 7/Tag – aktuell 2–10/Tag ✗.
+## Diagnose (Videos ≥ 3 T; Format-Mediane ab 15.11.: UD 6.160 · WC 3.866 · MS 3.071 · FD ≈ 2.600 · FL 2.491 · RoF ≈ 2.270)
+- **MS #12 Somalia (13.12. 21:00) 1.938** < MS-Median. Ursache: unbekanntes Titelland. Fix gilt bereits (nur bekannte Titelländer).
+- **Flashlight #2 (13.12. 16:00) 2.062** < FL-Median. Ursache: Mystery zu exotisch (Bhutan) + 16:00. Fix: Flashlight #3 (27.12.) mit Zahl im Titel; #4 (1.1.) löst Albanien auf → Serien-Bindung.
+- **RoF #15 Bahrain (14.12. 21:00) 1.358** < RoF-Median. Ursache: kleines Land + „Count the points“ = zu feines Detail. Fix: RoF nur mit großen Ländern (Egypt/Brazil im Plan).
+- **WC #5 USA (14.12. 16:00) 2.503** < WC-Median (3.866, durch WC #1 aufgebläht) → im 16:00-Rahmen, kein Flop.
+- **Frühwarnung (< 3 T):** UD #8 Finland 978 n. 8 h im 12:00-Slot (UD sonst 3.500–14.000) → Ursache: kleines Publikum + 5. UD in 10 T. Fix: UD nur noch mit Großland oder Fakten-Hook (Philippinen, UK). FD #21 Cuba 1.324 n. 1,4 T; Flag Detective #1 1.065 n. 1,2 T (E48 Kurs ✗).
+- **Abos/1.000 je Format (letzter Stand):** MS 2,60 · FL 2,41 · RoF 1,89 · UD 1,67 · WC 1,55 · FD 1,34. Kein Format < 0,5. Kanal 1,16/1k (Ziel 2,0 ✗).
+- **500 Abos bis 31.12.** braucht ≈ 7,2/Tag; aktuell ≈ 7,2/Tag (30-h-Fenster) → knapp auf Kurs, nur wenn die Reichweite nicht weiter fällt.
 
-## Konkurrenz-Gewinner heute (competitors.md 16.12., 24 Kanäle)
+## Konkurrenz-Gewinner heute (competitors.md 16.12.)
 | # | Video (Kanal) | Views / × | Länge | Muster | → unser Slot |
 |---|---|---|---|---|---|
-| 1 | „Can You Name The TV Show By a Car?“ (Quibby, 315 Abos) | 101k / 301× | 8:00 | Ausschnitt statt Ganzes | E53 Flag Zoom #1 (26.12.), Flashlight #3 (27.12.) |
-| 2 | „guess the correct missing latter“ (Math Quiz) | 437k / 90× | 0:55 | ein Element fehlt | MS #20 Turkey, MS #21 Portugal |
-| 3 | „Quick Weight Conversions, No Hesitation“ (FlameTimer, NEU) | 121k / 16× | 0:16 | extrem kurz, Tempo-Versprechen | Backlog #5 „Flags in 1 Second“ (≤ 20 s) |
-| 4 | „Find the ODD One Out – Christmas Edition“ (Alien Quiz, Outlier) | 920k / 648× | 20:54 | Saison-Rahmen + Odd One Out | Backlog #3 Odd One Out (Renderer fehlt) |
-| 5 | „First To Connect The Words Wins 🚨“ (Studio Seven) | 101k / 21× | 1:57 | Duell-Rahmen | Kicker „FIRST TO 4/4 WINS“ bei FD #29 |
+| 1 | „Can You Name The TV Show By a Car?“ (Quibby) | 101k / 303× | 8:00 | Ausschnitt statt Ganzes | Flag Zoom #2 (30.12. 16:00) |
+| 2 | „guess the correct missing latter“ (Math Quiz) | 437k / 88× | 0:55 | ein Element fehlt | MS #22 South Korea, MS #23 Turkey |
+| 3 | „#448 90% FAILED HERE – Find the Difference“ (IQ Mazz) | 12,7k / 7,6× | 0:12 | extrem kurz, ein Unterschied | UD #15 Philippines (ein Dreh = Bedeutung) |
+| 4 | „Name the movie from the Latin title“ (Chauncey Asks) | 1,69 Mio / 7,3× | 2:58 | Wissens-Twist an Bekanntem | FD #30 New Year Edition („first into 2027“) |
+| 5 | „First To Connect The Words Wins 🚨“ (Studio Seven) | 101k / 21,6× | 1:57 | Wettkampf-Rahmen | Kicker „FIRST TO 4/4 WINS“ bei FD #30 |
 
-## 3-Tage-Plan – NEU anzulegen: 27.–29.12.
-Feste Regeln für alle Items:
-- flagduel-Renderer (Ausnahme: Flashlight #3 = Flashlight-Typ wie Flashlight #2), sfx/music-tension.wav, 4 Runden, ≤ 30 s
-- think 2,0/2,0/1,9/2,2, Antwortzeile ≤ 6 Wörter
-- Pin „Comment your score /4 AND your country 👇“
-- 7-Tage-Regel per Skript prüfen (auch Nebenländer), Fake ≠ echte Flagge (Kontaktbogen)
-- Letzte gesprochene Zeile „Follow – number N+1 drops tomorrow!“ nur bei Folge am Folgetag, sonst „Follow for number N+1!“
-- **NEU:** `outroSub` = „FOLLOW – #N+1 TOMORROW“ (Folge am Folgetag) bzw. „FOLLOW FOR #N+1“
+## 3-Tage-Plan – NEU anzulegen: 30.12.–1.1.
+Feste Regeln für alle Items (unverändert): flagduel-Renderer (Ausnahmen: Flag Zoom = flagzoom, Flashlight = flashlight), sfx/music-tension.wav, 4 Runden, ≤ 30 s, think 2,0/2,0/1,9/2,2, Antwortzeile ≤ 6 Wörter, Pin „Comment your score /4 AND your country 👇“, 7-T-Regel per Skript (auch Nebenländer), Fake ≠ echte Flagge (Kontaktbogen), nie streng abwechselnde Lösungsseiten. Gesprochene letzte Zeile „Follow for number N+1!“ (keine Folge am Folgetag in diesem Block) und `outroSub` „FOLLOW FOR #N+1“.
 
 | Datum / Slot | Format | Inhalt | Titel | Hook / 1. Frage | Warum | Erfolg |
 |---|---|---|---|---|---|---|
-| **27.12. (So) 12:00** | Upside Down #13 | Titelland **Pakistan** (pk-flip, Mondsichel unten) + 3 Flips freier Länder | Upside Down Flag Quiz #13: Spot the Real Pakistan – Can You Get 4/4? 🙃 #shorts | „One flag is upside down. Which is the real Pakistan?“ | UD = bester Median (6.158); PK = großes Publikum (IN/PK); Exploit | ≥ 4.000 n. 3 T |
-| 27.12. 16:00 | Flashlight #3 | Mystery-Flagge **Sri Lanka** (Löwe mit Schwert im Lichtkegel) | Flashlight Flag Quiz #3: Who's Hiding in the Dark? 🔦 #shorts | „Only a flashlight. Whose flag is hiding here?“ | FL = 2. beste Abo-Quote (2,41); Kommentare lieben Mystery (Bhutan) | ≥ 2.300 n. 3 T |
-| 27.12. 21:00 | Real or Fake #22 | Titelland **Spain** (Wappen gespiegelt/kopfüber, es-flip) | Real or Fake Flag? #22 Spot the Real Spain – Can You Get 4/4? 🧐 #shorts | „Only one is real. Which is the real Spain?“ | bekanntes Land, RoF-Abos 1,89/1k; #23 am 29.12. | ≥ 2.300 n. 3 T |
-| **28.12. (Mo) 12:00** | Missing Symbol #20 | Titelland **Turkey** (tr-detail: Stern fehlt, Halbmond bleibt) | Missing Symbol Flag Quiz #20: Spot the Real Turkey – Can You Get 4/4? 🔍 #shorts | „Something is missing. Which is the real Turkey?“ | MS = höchste Abo-Quote 2,60; TR = großes Land; Konkurrenz #2 | ≥ 3.500 n. 3 T |
-| 28.12. 16:00 | Wrong Color #12 | Titelland **Sweden** (se-color; prüfen ≠ echte Flagge) + 3 freie Länder | Flag Quiz: Which Color Is Wrong? #12 Spot the Real Sweden 🎨 #shorts | „One color is wrong. Which is the real Sweden?“ | WC ≤ 30 s Median 3.854 | ≥ 2.500 n. 3 T |
-| 28.12. 21:00 | Flag Duel #29 | Titelland **New Zealand** (LEGEND New Zealand/Australia), Kicker „FIRST TO 4/4 WINS“ | Flag Quiz #29: Which One Is New Zealand? Can You Get 4/4? 🌍 #shorts | „Which one is <EASY-Land>? Left, or right?“ | Look-alike-Paar = Fehl-Moment; Konkurrenz #5 Duell-Rahmen | ≥ 2.300 n. 3 T |
-| **29.12. (Di) 12:00** | Upside Down #14 | Titelland **United Kingdom** (gb-flip: breite weiße Diagonale am Mast unten statt oben) als Runde 1, danach 3 Flips freier Länder (leicht → schwer) | Upside Down Flag Quiz #14: Spot the Real UK – Most People Get It Wrong 🙃 #shorts | „One flag is upside down. Which is the real UK?“ (Titelrunde zuerst, dann 3 weitere) | UK hat die bekannteste „Upside-down“-Falle; US/GB = Top-Zuschauerländer | ≥ 5.000 n. 3 T |
-| 29.12. 16:00 | Real or Fake #23 | Titelland **Kazakhstan** (kz-mirror: Ornament auf der falschen Seite) | Real or Fake Flag? #23 Spot the Real Kazakhstan – Can You Get 4/4? 🧐 #shorts | „Only one is real. Which is the real Kazakhstan?“ | RoF #6 Kazakhstan lief gut; Ersatz für Detective #4, falls E48 ✗ | ≥ 2.300 n. 3 T |
-| 29.12. 21:00 | Missing Symbol #21 | Titelland **Portugal** (Wappen/Armillarsphäre fehlt; pt-detail neu bauen, prüfen ≠ echte Flagge) | Missing Symbol Flag Quiz #21: Spot the Real Portugal – Can You Get 4/4? 🔍 #shorts | „Something is missing. Which is the real Portugal?“ | MS #1 Portugal = Serienstart (bekannt); MS-Abos 2,60 | ≥ 2.500 n. 3 T |
+| **30.12. (Mi) 12:00** | Missing Symbol #22 | Titelland **South Korea** (kr-detail: Taegeuk fehlt, Trigramme bleiben) + 3 bekannte Länder | Missing Symbol Flag Quiz #22: Spot the Real South Korea – Can You Get 4/4? 🔍 #shorts | „Something is missing. Which is the real South Korea?“ | MS = höchste Abo-Quote (2,60); KR 8 T frei; Konkurrenz #2 | ≥ 3.500 n. 3 T |
+| 30.12. 16:00 | **Flag Zoom #2** (E53 Folge 2) | 4 Flaggen mit eindeutigem Detail (Vorschlag: Brazil-Himmelskugel, Canada-Ahorn, Nepal-Zacken, Mexico-Adler; 7-T-Regel prüfen) | Zoomed In Flag Quiz #2: Can You Guess It Before It Zooms Out? 🔎 #shorts | „Name this flag before it zooms out!“ | neuer Look gegen Formatmüdigkeit; Konkurrenz #1 | ≥ 2.300 n. 3 T UND stayed ≥ 60 % |
+| 30.12. 21:00 | Real or Fake #24 | Titelland **Egypt** (Adler gespiegelt oder Farbe falsch, eg-color existiert schon → anderen Fake bauen) | Real or Fake Flag? #24 Spot the Real Egypt – Can You Get 4/4? 🧐 #shorts | „Only one is real. Which is the real Egypt?“ | großes Land (EG 7 T frei), RoF-Abos 1,89/1k | ≥ 2.300 n. 3 T |
+| **31.12. (Do, Silvester) 12:00** | Upside Down #15 | Titelland **Philippines** (ph-flip: Rot oben) als Runde 1, danach 3 Flips großer Länder | Upside Down Flag Quiz #15: Spot the Real Philippines – This Flip Means War 🙃 #shorts | „Flip this flag and it means war. Which is the real Philippines?“ – Antwort: „Left! Blue on top means peace.“ (Seite anpassen) | belegter Fakt (Republic Act 8491: Rot oben = Kriegszustand) = stärkster Hook; PH = großes Publikum + viele Kommentare | ≥ 5.000 n. 3 T |
+| 31.12. 16:00 | Wrong Color #13 | Titelland **Canada** (ca-color, z. B. Ahorn blau; darf keine echte Flagge ergeben) + 3 freie Länder | Flag Quiz: Which Color Is Wrong? #13 Spot the Real Canada 🎨 #shorts | „One color is wrong. Which is the real Canada?“ | CA 7 T frei, Top-Zuschauerland | ≥ 2.500 n. 3 T |
+| 31.12. 21:00 | Flag Duel #30 **New Year Edition** | Titelland **Kiribati** (Kiritimati UTC+14 = erstes Land in 2027), weitere Runden mit frühen Ländern (Samoa, Tonga = UTC+13), LEGEND **Fiji/Tuvalu**; Kicker „FIRST TO 4/4 WINS“ | Flag Quiz #30: Which One Is Kiribati? First Country Into 2027 🎆 #shorts | „Kiribati hits 2027 first. Which flag is it? Left, or right?“ | Event (Silvester-Abend, Feed voller Neujahr-Suchen); Konkurrenz #4/#5 | ≥ 2.500 n. 3 T |
+| **1.1. (Fr) 12:00** | Missing Symbol #23 | Titelland **Turkey** (tr-detail: Stern fehlt, Halbmond bleibt) | Missing Symbol Flag Quiz #23: Spot the Real Turkey – Can You Get 4/4? 🔍 #shorts | „Something is missing. Which is the real Turkey?“ | großes Publikum; TR ab 1.1. wieder frei (7 T nach WC #11) | ≥ 3.500 n. 3 T |
+| 1.1. 16:00 | Flashlight #4 | Runde 1 löst **Albanien** (Mystery aus #3) auf, neue Mystery-Flagge eines bekannten Landes (Vorschlag: Mexico oder Kenya, 7-T-Regel prüfen) | Flashlight Flag Quiz #4: Who's Hiding in the Dark? 🔦 #shorts | „Last time's mystery – did you get it? Now: whose flag is hiding here?“ | FL = 2. beste Abo-Quote (2,41); Auflösung bindet Serie | ≥ 2.300 n. 3 T |
+| 1.1. 21:00 | Real or Fake #25 | Titelland **Brazil** (Sternenhimmel gespiegelt / Banner-Text weg; darf nicht identisch mit br-nostars sein) | Real or Fake Flag? #25 Spot the Real Brazil – Can You Get 4/4? 🧐 #shorts | „Only one is real. Which is the real Brazil?“ | BR 11 T frei, großes Publikum | ≥ 2.300 n. 3 T |
 
-Kein automatischer Long (Pause bis Besitzer-Freigabe). Die Countryball-Longs (Roller Coaster, Christmas Zombie, 15.12.) sind Hand-Uploads des Besitzers.
+Kein automatischer Long (Pause laut STRATEGIE 06.12.; Countryball-Longs = Hand-Uploads des Besitzers).
 
 ## Ideen-Backlog (gerankt)
-1. **Upside Down UK als eigener 1-Frage-Ego-Hook** (≤ 15 s, „90 % fly it wrong“ nur ohne erfundene Zahl) – falls UD #14 ≥ 5.000.
-2. **Countryball-Story-Long (Besitzer, Hand)** – „Cruise Ship“ 1.749 = bester Long; Nachfolger kamen 15.12.; Verdict 18.12.
+1. **„This Flip Means War“ als eigener 1-Frage-Ego-Hook** (≤ 15 s) – falls UD #15 ≥ 5.000.
+2. **Flag Zoom als feste Serie (alle 4 T)** – wenn E53 ✓ (Verdict 29.12.).
 3. **Odd One Out** (3–4 Flaggen, eine passt nicht) – Alien Quiz Christmas 648×; Renderer fehlt.
-4. **E49 Guess the Country by Its Shape** – Dopamine Quiz 14–43×; Shape-Renderer fehlt.
-5. **Flags in 1 Second** (≤ 20 s, FlameTimer-Tempo-Muster 16×).
-6. **Flag Zoom als Serie** – nur bei E53 ✓ (Verdict 29.12.).
-7. **Guess the Badly Drawn Flag** (Clue Senpai 13×).
-8. **New Year Edition** (31.12./1.1.: Länder, die zuerst ins neue Jahr starten – Kiribati, Samoa, Neuseeland) – nächster Plan.
-9. **Name the Script als „Flag + Script“-Doppelrätsel** (Chauncey Asks 2,4–3,3 Mio).
-10. **V3-Long #2 „Guess the Flag – 50 Rounds“** – nur mit Besitzer-Freigabe.
+4. **E49 Guess the Country by Its Shape** – Hecate 23×; Shape-Renderer fehlt.
+5. **Find the Difference in 12 Seconds** (IQ Mazz 7,6×): eine Flagge, zwei Versionen, ein Unterschied – Bausteine aus Upside Down/Missing Symbol vorhanden.
+6. **Flags in 1 Second** (≤ 20 s, FlameTimer-Tempo 15×).
+7. **New Year Last Place** (2.1.: „Which country enters 2027 LAST?“ – Amerikanisch-Samoa/Niue, UTC−11; vorher prüfen).
+8. **Countryball-Story-Long (Besitzer, Hand)** – Cruise Ship 1.761 = bester Long.
+9. **Name the Script als „Flag + Script“-Doppelrätsel** (Chauncey Asks 2,4–3,4 Mio).
+10. **Guess the Badly Drawn Flag** (Clue Senpai 13×).
 
-## Für den Produktions-Agenten (heute, 16.12.)
-1. **Lege 27.–29.12. an** (9 Items laut Tabelle). Danach steht die Queue lückenlos bis 29.12.
-2. **Outro-Bild in ALLEN Queue-Items 17.–29.12. umstellen:** `story.outroSub` = „FOLLOW – #N+1 TOMORROW“, wenn #N+1 derselben Serie am Folgetag läuft, sonst „FOLLOW FOR #N+1“. `outroText` bleibt („GOT 4/4? HIT LIKE“). Flag Zoom #1 und Detective-Folgen gleich behandeln. Nichts anderes an bestehenden Items ändern.
-3. **UD #14 UK:** gb-flip vorher im Kontaktbogen prüfen (Unterschied = Lage der breiten weißen Diagonalen; muss bei 1080 px sichtbar sein). Antwortzeile z. B. „Left! Wide white on top by the pole.“ Wenn der Unterschied zu klein wirkt: UK in Runde 4 statt 1 und Titel bleibt.
-4. **Neue/zu prüfende Fakes:** pt-detail (Wappen fehlt → grün-rote Fläche, darf keine echte Flagge ergeben), se-color (darf nicht Finnland/andere echte Flagge ergeben), tr-detail (Stern fehlt), kz-mirror, es-flip.
-5. 7-T-Regel per Skript: bekannt sind NP 22.12., ID 23.12., LK 19.12. (→ 8 T, ok), SE 21.12. (→ 7 T, ok), NZ 17.12., AU 20.12. (→ 8 T, ok).
-6. Regeln aus „3-Tage-Plan“ gelten (4 Runden, ≤ 30 s, Pin 4/4, SPEECH_FIXES nicht zurückdrehen). Hand-Uploads des Besitzers (Countryballs, Dinner Bill, Zd0TLx5-ehA, TB08SPmIJ0c) nicht anfassen.
+## Für den Produktions-Agenten (heute, 17.12.)
+1. **Lege 30.12.–1.1. an** (9 Items laut Tabelle). Danach Queue lückenlos bis 1.1.
+2. **UD #15 Philippines:** Fakt im Beschreibungstext: „Flown with red on top, the Philippine flag signals a state of war.“ Keine erfundenen Prozentzahlen. Runde 1 = Philippines; ph-flip im Kontaktbogen prüfen.
+3. **FD #30 Kiribati:** Kiribati ist am 26.12. Nebenland in Flag Zoom #1 (5 T) → bewusste Event-Ausnahme. Beschreibung: „Kiribati's Line Islands (UTC+14) are the first place on Earth to reach 2027.“ Nicht behaupten, Samoa/Tonga seien „erste“.
+4. **Flag Zoom #2:** Ausschnitte nur dort, wo das Detail eindeutig ist (keine Option darf denselben Ausschnitt haben, Regel wie #1). `outro.sub` „FOLLOW FOR #3“.
+5. **Flashlight #4:** Auflösung Albanien in Runde 1 + Pin „#3 mystery was Albania 🇦🇱 – did you get it?“ (nur ein Emoji).
+6. 7-T-Regel per Skript für alle Nebenländer (USA lief 29.12., Japan/Tonga 29.12., Germany 27.12.).
+7. Hand-Uploads des Besitzers nicht anfassen. SPEECH_FIXES nicht zurückdrehen.

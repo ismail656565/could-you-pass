@@ -1387,3 +1387,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - **UD #14 UK: gb-flip im Kontaktbogen nur knapp sichtbar → UK in Runde 4 (LEGEND)**, Titel bleibt (Plan-Fallback). Lösungsmuster: abba · baab · bbaa · baab · abba · baab · bbaa · abba (nie abab).
 - Neue Fakes gesichtet: pt-detail (Grün/Rot ohne Wappen), in-missing (Safran/Weiß/Grün ohne Rad) – beide keine aktuelle Nationalflagge.
 - Outro-Bild (E54): `outroSub` in 26 Queue-Items 17.–26.12. auf „FOLLOW – #N+1 TOMORROW“ (Folge am Folgetag: FD #24/#27, WC #8, MS #17, RoF #20, FD #22) bzw. „FOLLOW FOR #N+1“ umgestellt; Detective #2/#3 `outro.sub` → „FOLLOW FOR #3/#4“. Gesprochene Zeilen der Alt-Items unverändert.
+
+## 2026-12-17 – Research
+- Report 16.12. 20:11: **396 Abos** (+9 in ≈ 30 h) bei ≈ 7.800 neuen Views = **≈ 1,16 Abos/1k** (Vortag 0,3); Reichweite fällt den 4. Tag (≈ 6.200/Tag). UD #8 Finland nur 978 n. 8 h im 12:00-Slot → UD nur noch mit Großland oder Fakten-Hook.
+- Zuschauer „tygo statt Togo“: Kokoro-Phoneme geprüft (en-gb tˈəʊɡəʊ) = korrekt, nur Akzent → kein Fehler, kein SPEECH_FIX.
+- Fakten für Neujahrs-Block geprüft: Kiribati (Line Islands, UTC+14) erreicht das neue Jahr zuerst; Philippinen-Flagge mit Rot oben = Kriegszustand (Republic Act 8491). Plan 30.12.–1.1.: UD #15 Philippines „This Flip Means War“, FD #30 New Year Edition Kiribati, Flag Zoom #2 (E53).
+- Konkurrenz neu im Blick: IQ Mazz „90% FAILED HERE – Find the Difference“ 0:12 (7,6–7,9×), Chauncey Asks „Name the movie from the Latin title“ 1,69 Mio. vidIQ heute nicht genutzt (kein Guthaben).
