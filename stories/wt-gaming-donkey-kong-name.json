@@ -1,0 +1,652 @@
+{
+ "hookText": "NOT A TYPO.",
+ "music": "sfx/wt-pulse.wav",
+ "look": "motion",
+ "theme": "retro",
+ "sources": [
+  "https://www.snopes.com/fact-check/donkey-wrong/",
+  "https://www.mentalfloss.com/article/63838/13-things-you-might-not-know-about-donkey-kong"
+ ],
+ "beats": [
+  {
+   "text": "Donkey Kong is a gorilla. So why is he called donkey?",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Donkey Kong arcade.jpg",
+    "focusY": 45,
+    "label": "NOT A TYPO",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦍",
+     "label": "Not a typo"
+    },
+    "src": "wt/wt-gaming-donkey-kong-name-0.jpg"
+   },
+   "start": 0.25,
+   "end": 4.03
+  },
+  {
+   "text": "In nineteen eighty-one, Nintendo wanted a Popeye game, but couldn't get the rights.",
+   "visual": {
+    "type": "number",
+    "value": 1981,
+    "raw": true,
+    "emoji": "🕹️",
+    "label": "No Popeye rights"
+   },
+   "start": 4.03,
+   "end": 8.75
+  },
+  {
+   "text": "So designer Shigeru Miyamoto invented his own big ape.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Silverback.JPG",
+    "focusY": 40,
+    "label": "A brand-new ape",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦍",
+     "label": "A brand-new ape"
+    },
+    "src": "wt/wt-gaming-donkey-kong-name-1.jpg"
+   },
+   "start": 8.75,
+   "end": 12.72
+  },
+  {
+   "text": "Kong was his word for a giant, scary gorilla.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Eastern lowland gorilla.jpg",
+    "focusY": 40,
+    "label": "Kong = big ape",
+    "fallback": {
+     "type": "text",
+     "text": "Kong = big ape",
+     "emoji": "🦍"
+    },
+    "src": "wt/wt-gaming-donkey-kong-name-2.jpg"
+   },
+   "start": 12.72,
+   "end": 15.68
+  },
+  {
+   "text": "And donkey? He thought it meant stupid, or stubborn, in English.",
+   "impact": true,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Donkey animal equus africanus asinus.jpg",
+    "focusY": 40,
+    "label": "Donkey = stubborn",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🫏",
+     "label": "Donkey = stubborn"
+    },
+    "src": "wt/wt-gaming-donkey-kong-name-3.jpg"
+   },
+   "start": 15.68,
+   "end": 19.57
+  },
+  {
+   "text": "The famous fax-typo story? There's no evidence for it.",
+   "visual": {
+    "type": "text",
+    "text": "Fax typo? No proof",
+    "emoji": "📠"
+   },
+   "start": 19.57,
+   "end": 23.27
+  },
+  {
+   "text": "Even the hero had another name back then: Jumpman.",
+   "visual": {
+    "type": "hero",
+    "emoji": "🔨",
+    "label": "Mario = Jumpman"
+   },
+   "start": 23.27,
+   "end": 26.47
+  },
+  {
+   "text": "So Donkey Kong simply means a stubborn, goofy ape.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Donkey Kong arcade.jpg",
+    "focusY": 45,
+    "label": "NOT A TYPO",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦍",
+     "label": "Not a typo"
+    },
+    "src": "wt/wt-gaming-donkey-kong-name-0.jpg"
+   },
+   "start": 26.47,
+   "end": 30.2
+  }
+ ],
+ "audio": "audio/wt-gaming-donkey-kong-name.mp3",
+ "captions": [
+  {
+   "word": "Donkey",
+   "start": 0.25,
+   "end": 0.673
+  },
+  {
+   "word": "Kong",
+   "start": 0.71,
+   "end": 1.027
+  },
+  {
+   "word": "is",
+   "start": 1.054,
+   "end": 1.266
+  },
+  {
+   "word": "a",
+   "start": 1.284,
+   "end": 1.443
+  },
+  {
+   "word": "gorilla.",
+   "start": 1.457,
+   "end": 1.932
+  },
+  {
+   "word": "So",
+   "start": 2.154,
+   "end": 2.343
+  },
+  {
+   "word": "why",
+   "start": 2.359,
+   "end": 2.596
+  },
+  {
+   "word": "is",
+   "start": 2.616,
+   "end": 2.806
+  },
+  {
+   "word": "he",
+   "start": 2.822,
+   "end": 3.011
+  },
+  {
+   "word": "called",
+   "start": 3.028,
+   "end": 3.406
+  },
+  {
+   "word": "donkey?",
+   "start": 3.439,
+   "end": 3.817
+  },
+  {
+   "word": "In",
+   "start": 4.03,
+   "end": 4.212
+  },
+  {
+   "word": "nineteen",
+   "start": 4.228,
+   "end": 4.682
+  },
+  {
+   "word": "eighty-one,",
+   "start": 4.722,
+   "end": 5.221
+  },
+  {
+   "word": "Nintendo",
+   "start": 5.265,
+   "end": 5.719
+  },
+  {
+   "word": "wanted",
+   "start": 5.759,
+   "end": 6.122
+  },
+  {
+   "word": "a",
+   "start": 6.154,
+   "end": 6.29
+  },
+  {
+   "word": "Popeye",
+   "start": 6.302,
+   "end": 6.665
+  },
+  {
+   "word": "game,",
+   "start": 6.697,
+   "end": 6.969
+  },
+  {
+   "word": "but",
+   "start": 6.993,
+   "end": 7.22
+  },
+  {
+   "word": "couldn't",
+   "start": 7.24,
+   "end": 7.649
+  },
+  {
+   "word": "get",
+   "start": 7.685,
+   "end": 7.912
+  },
+  {
+   "word": "the",
+   "start": 7.931,
+   "end": 8.159
+  },
+  {
+   "word": "rights.",
+   "start": 8.178,
+   "end": 8.542
+  },
+  {
+   "word": "So",
+   "start": 8.753,
+   "end": 8.974
+  },
+  {
+   "word": "designer",
+   "start": 8.994,
+   "end": 9.546
+  },
+  {
+   "word": "Shigeru",
+   "start": 9.594,
+   "end": 10.092
+  },
+  {
+   "word": "Miyamoto",
+   "start": 10.135,
+   "end": 10.687
+  },
+  {
+   "word": "invented",
+   "start": 10.735,
+   "end": 11.288
+  },
+  {
+   "word": "his",
+   "start": 11.336,
+   "end": 11.612
+  },
+  {
+   "word": "own",
+   "start": 11.636,
+   "end": 11.913
+  },
+  {
+   "word": "big",
+   "start": 11.937,
+   "end": 12.213
+  },
+  {
+   "word": "ape.",
+   "start": 12.237,
+   "end": 12.513
+  },
+  {
+   "word": "Kong",
+   "start": 12.717,
+   "end": 13.007
+  },
+  {
+   "word": "was",
+   "start": 13.032,
+   "end": 13.273
+  },
+  {
+   "word": "his",
+   "start": 13.294,
+   "end": 13.535
+  },
+  {
+   "word": "word",
+   "start": 13.556,
+   "end": 13.845
+  },
+  {
+   "word": "for",
+   "start": 13.87,
+   "end": 14.112
+  },
+  {
+   "word": "a",
+   "start": 14.133,
+   "end": 14.277
+  },
+  {
+   "word": "giant,",
+   "start": 14.29,
+   "end": 14.627
+  },
+  {
+   "word": "scary",
+   "start": 14.657,
+   "end": 14.994
+  },
+  {
+   "word": "gorilla.",
+   "start": 15.024,
+   "end": 15.458
+  },
+  {
+   "word": "And",
+   "start": 15.676,
+   "end": 16.016
+  },
+  {
+   "word": "donkey?",
+   "start": 16.045,
+   "end": 16.59
+  },
+  {
+   "word": "He",
+   "start": 16.817,
+   "end": 16.978
+  },
+  {
+   "word": "thought",
+   "start": 16.992,
+   "end": 17.353
+  },
+  {
+   "word": "it",
+   "start": 17.385,
+   "end": 17.545
+  },
+  {
+   "word": "meant",
+   "start": 17.559,
+   "end": 17.84
+  },
+  {
+   "word": "stupid,",
+   "start": 17.865,
+   "end": 18.186
+  },
+  {
+   "word": "or",
+   "start": 18.214,
+   "end": 18.375
+  },
+  {
+   "word": "stubborn,",
+   "start": 18.389,
+   "end": 18.79
+  },
+  {
+   "word": "in",
+   "start": 18.825,
+   "end": 18.986
+  },
+  {
+   "word": "English.",
+   "start": 19.0,
+   "end": 19.361
+  },
+  {
+   "word": "The",
+   "start": 19.572,
+   "end": 19.86
+  },
+  {
+   "word": "famous",
+   "start": 19.885,
+   "end": 20.344
+  },
+  {
+   "word": "fax-typo",
+   "start": 20.384,
+   "end": 20.901
+  },
+  {
+   "word": "story?",
+   "start": 20.946,
+   "end": 21.349
+  },
+  {
+   "word": "There's",
+   "start": 21.564,
+   "end": 21.926
+  },
+  {
+   "word": "no",
+   "start": 21.957,
+   "end": 22.138
+  },
+  {
+   "word": "evidence",
+   "start": 22.154,
+   "end": 22.606
+  },
+  {
+   "word": "for",
+   "start": 22.646,
+   "end": 22.872
+  },
+  {
+   "word": "it.",
+   "start": 22.892,
+   "end": 23.073
+  },
+  {
+   "word": "Even",
+   "start": 23.269,
+   "end": 23.556
+  },
+  {
+   "word": "the",
+   "start": 23.581,
+   "end": 23.82
+  },
+  {
+   "word": "hero",
+   "start": 23.841,
+   "end": 24.128
+  },
+  {
+   "word": "had",
+   "start": 24.153,
+   "end": 24.393
+  },
+  {
+   "word": "another",
+   "start": 24.414,
+   "end": 24.845
+  },
+  {
+   "word": "name",
+   "start": 24.882,
+   "end": 25.17
+  },
+  {
+   "word": "back",
+   "start": 25.194,
+   "end": 25.482
+  },
+  {
+   "word": "then:",
+   "start": 25.507,
+   "end": 25.794
+  },
+  {
+   "word": "Jumpman.",
+   "start": 25.819,
+   "end": 26.25
+  },
+  {
+   "word": "So",
+   "start": 26.468,
+   "end": 26.661
+  },
+  {
+   "word": "Donkey",
+   "start": 26.678,
+   "end": 27.066
+  },
+  {
+   "word": "Kong",
+   "start": 27.1,
+   "end": 27.391
+  },
+  {
+   "word": "simply",
+   "start": 27.416,
+   "end": 27.804
+  },
+  {
+   "word": "means",
+   "start": 27.837,
+   "end": 28.176
+  },
+  {
+   "word": "a",
+   "start": 28.206,
+   "end": 28.351
+  },
+  {
+   "word": "stubborn,",
+   "start": 28.364,
+   "end": 28.849
+  },
+  {
+   "word": "goofy",
+   "start": 28.891,
+   "end": 29.23
+  },
+  {
+   "word": "ape.",
+   "start": 29.26,
+   "end": 29.502
+  }
+ ],
+ "durationInSeconds": 30.2,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.93,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Donkey Kong arcade.jpg",
+    "focusY": 45,
+    "label": "NOT A TYPO",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦍",
+     "label": "Not a typo"
+    },
+    "src": "wt/wt-gaming-donkey-kong-name-0.jpg"
+   }
+  },
+  {
+   "start": 3.93,
+   "end": 8.65,
+   "visual": {
+    "type": "number",
+    "value": 1981,
+    "raw": true,
+    "emoji": "🕹️",
+    "label": "No Popeye rights"
+   }
+  },
+  {
+   "start": 8.65,
+   "end": 12.62,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Silverback.JPG",
+    "focusY": 40,
+    "label": "A brand-new ape",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦍",
+     "label": "A brand-new ape"
+    },
+    "src": "wt/wt-gaming-donkey-kong-name-1.jpg"
+   }
+  },
+  {
+   "start": 12.62,
+   "end": 15.58,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Eastern lowland gorilla.jpg",
+    "focusY": 40,
+    "label": "Kong = big ape",
+    "fallback": {
+     "type": "text",
+     "text": "Kong = big ape",
+     "emoji": "🦍"
+    },
+    "src": "wt/wt-gaming-donkey-kong-name-2.jpg"
+   }
+  },
+  {
+   "start": 15.58,
+   "end": 19.47,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Donkey animal equus africanus asinus.jpg",
+    "focusY": 40,
+    "label": "Donkey = stubborn",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🫏",
+     "label": "Donkey = stubborn"
+    },
+    "src": "wt/wt-gaming-donkey-kong-name-3.jpg"
+   }
+  },
+  {
+   "start": 19.47,
+   "end": 23.17,
+   "visual": {
+    "type": "text",
+    "text": "Fax typo? No proof",
+    "emoji": "📠"
+   }
+  },
+  {
+   "start": 23.17,
+   "end": 26.37,
+   "visual": {
+    "type": "hero",
+    "emoji": "🔨",
+    "label": "Mario = Jumpman"
+   }
+  },
+  {
+   "start": 26.37,
+   "end": 30.2,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Donkey Kong arcade.jpg",
+    "focusY": 45,
+    "label": "NOT A TYPO",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦍",
+     "label": "Not a typo"
+    },
+    "src": "wt/wt-gaming-donkey-kong-name-0.jpg"
+   }
+  }
+ ],
+ "title": "Donkey Kong's Name Was Meant to Mean 'Stubborn Ape' 🦍 #shorts",
+ "script": "Donkey Kong is a gorilla. So why is he called donkey? In nineteen eighty-one, Nintendo wanted a Popeye game, but couldn't get the rights. So designer Shigeru Miyamoto invented his own big ape. Kong was his word for a giant, scary gorilla. And donkey? He thought it meant stupid, or stubborn, in English. The famous fax-typo story? There's no evidence for it. Even the hero had another name back then: Jumpman. So Donkey Kong simply means a stubborn, goofy ape.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.11
+}
