@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-23",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #23: Spot the Real Turkey – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Turkey, Azerbaijan, Rwanda and Cape Verde.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "turkey flag",
+   "azerbaijan flag",
+   "rwanda flag",
+   "cape verde flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-23",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #23",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #24",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "TURKEY",
+    "a": {
+     "flag": "tr",
+     "name": "Turkey"
+    },
+    "b": {
+     "flag": "fake/tr-detail",
+     "name": "Turkey"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Something is missing. Which is the real Turkey?",
+     "a": "Left! The star beside the crescent."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "AZERBAIJAN",
+    "a": {
+     "flag": "fake/az-detail",
+     "name": "Azerbaijan"
+    },
+    "b": {
+     "flag": "az",
+     "name": "Azerbaijan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Azerbaijan?",
+     "a": "Right! The eight-pointed star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "RWANDA",
+    "a": {
+     "flag": "fake/rw-detail",
+     "name": "Rwanda"
+    },
+    "b": {
+     "flag": "rw",
+     "name": "Rwanda"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Rwanda?",
+     "a": "Right! The golden sun."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "CAPE VERDE",
+    "a": {
+     "flag": "cv",
+     "name": "Cape Verde"
+    },
+    "b": {
+     "flag": "fake/cv-detail",
+     "name": "Cape Verde"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Cape Verde?",
+     "a": "Left! Ten stars, one per island. Follow for number twenty four!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

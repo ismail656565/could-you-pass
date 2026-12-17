@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-22",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #22: Spot the Real South Korea – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 South Korea, Liberia, Honduras and Uzbekistan.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "south korea flag",
+   "liberia flag",
+   "honduras flag",
+   "uzbekistan flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-22",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #22",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #23",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "SOUTH KOREA",
+    "a": {
+     "flag": "fake/kr-detail",
+     "name": "South Korea"
+    },
+    "b": {
+     "flag": "kr",
+     "name": "South Korea"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Something is missing. Which is the real South Korea?",
+     "a": "Right! The red and blue circle."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "LIBERIA",
+    "a": {
+     "flag": "lr",
+     "name": "Liberia"
+    },
+    "b": {
+     "flag": "fake/lr-detail",
+     "name": "Liberia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Liberia?",
+     "a": "Left! One white star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "HONDURAS",
+    "a": {
+     "flag": "hn",
+     "name": "Honduras"
+    },
+    "b": {
+     "flag": "fake/hn-detail",
+     "name": "Honduras"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Honduras?",
+     "a": "Left! Five stars, not four."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "UZBEKISTAN",
+    "a": {
+     "flag": "fake/uz-detail",
+     "name": "Uzbekistan"
+    },
+    "b": {
+     "flag": "uz",
+     "name": "Uzbekistan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Uzbekistan?",
+     "a": "Right! Twelve stars, not eleven. Follow for number twenty three!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}
