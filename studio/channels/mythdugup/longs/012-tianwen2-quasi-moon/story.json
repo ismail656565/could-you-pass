@@ -1,0 +1,1651 @@
+{
+ "title": "A Piece of Our Moon?",
+ "mood": "mystery",
+ "cast": {
+  "astronomer": {
+   "skin": "tan",
+   "outfit": "sweater",
+   "color": "#3E5A7A",
+   "hair": "curly",
+   "hair_col": "#2A2A2A",
+   "glasses": true
+  },
+  "skeptic": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "tie": "#3E6B5A",
+   "hair": "short",
+   "hair_col": "#7A5A3A",
+   "beard": true
+  },
+  "scientist": {
+   "skin": "light",
+   "outfit": "hoodie",
+   "color": "#5A3E6B",
+   "hair": "short",
+   "hair_col": "#4A3A2A"
+  },
+  "researcher": {
+   "skin": "brown",
+   "outfit": "dress",
+   "color": "#8C2F39",
+   "hair": "long",
+   "hair_col": "#1C1B22"
+  },
+  "engineer": {
+   "skin": "light",
+   "outfit": "tshirt",
+   "color": "#4A5D3A",
+   "hair": "short",
+   "hair_col": "#1C1B22",
+   "glasses": true
+  },
+  "official": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1F2A44",
+   "tie": "#B03A2E",
+   "hair": "slick",
+   "hair_col": "#1C1B22"
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "skyline",
+   "time": "night",
+   "tag": "DECEMBER 5, 2026",
+   "s": [
+    0
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 60,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": " M"
+   },
+   "caption": "METERS OR LESS",
+   "icon": "target",
+   "s": [
+    1
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "28 MINUTES",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "FOLLOWS EARTH",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    2,
+    3
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "astronomer",
+   "set": "office",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "PIECE OF THE MOON?",
+     "at": "moon",
+     "color": "red"
+    }
+   ],
+   "s": [
+    4
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "astronomer",
+    "title": "MOON ROCK",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "skeptic",
+    "title": "ORDINARY ASTEROID",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "s": [
+    5
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "TIANWEN TWO",
+     "at": "tianwen",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    6
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "bulb",
+     "label": "WHAT?",
+     "at": 0.04
+    },
+    {
+     "name": "brain",
+     "label": "WHY SO HARD?",
+     "at": 0.25
+    },
+    {
+     "name": "target",
+     "label": "FROM THE MOON?",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    7
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "ava",
+    "title": "PROVEN",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "ava",
+    "title": "DEBATED",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "s": [
+    8,
+    9
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "office",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "tiphat",
+   "s": [
+    10
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Earth's Strange Companion",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "HAWAII"
+    },
+    {
+     "name": "HALEAKALA"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1,
+   "s": [
+    11
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "astronomer",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "tag": "HAWAII · APRIL 2016",
+   "labels": [
+    {
+     "text": "PAN-STARRS",
+     "at": "telescope",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    12
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "astronomer",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "A FAINT DOT",
+     "at": "faint",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    13
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "NO SECOND MOON",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "NOT BOUND",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    14,
+    15
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ORBITS THE SUN",
+     "at": "sun",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    16
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "stamp": {
+    "text": "QUASI-MOON",
+    "at": "quasi",
+    "color": "red"
+   },
+   "s": [
+    17
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "KAMO'OALEWA",
+     "text": "A WOBBLING CELESTIAL FRAGMENT",
+     "at": 0.04
+    }
+   ],
+   "s": [
+    18,
+    19
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "point",
+   "s": [
+    20
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "TINY",
+     "at": 0.04
+    },
+    {
+     "name": "bulb",
+     "label": "VERY FAINT",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    21
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 60,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": " M"
+   },
+   "caption": "OLDER ESTIMATE",
+   "icon": "target",
+   "s": [
+    22
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 18,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": " M"
+   },
+   "caption": "NEWER WEBB ESTIMATE",
+   "icon": "target",
+   "s": [
+    23,
+    24
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "scientist",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "lower_third": {
+    "name": "TEDDY KARETA",
+    "sub": "VILLANOVA UNIVERSITY",
+    "at": "kareta"
+   },
+   "s": [
+    25
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "astronomer",
+     "x": 700,
+     "emotion": "thinking",
+     "pose": "think"
+    },
+    {
+     "id": "researcher",
+     "x": 1220,
+     "emotion": "nervous",
+     "pose": "idle"
+    }
+   ],
+   "tag": "ARIZONA · 2021",
+   "s": [
+    26
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "astronomer",
+    "title": "TYPICAL ASTEROID",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "researcher",
+    "title": "MOON ROCKS",
+    "emotion": "shocked",
+    "at": 0.5
+   },
+   "s": [
+    27,
+    28
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "astronomer",
+   "set": "office",
+   "time": "night",
+   "emotion": "excited",
+   "pose": "celebrate",
+   "s": [
+    29
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "KNOCKED OFF THE MOON",
+     "at": "knocked",
+     "color": "red"
+    }
+   ],
+   "s": [
+    30
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "s": [
+    31
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "A Crater on the Far Side",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "closeup",
+   "who": "researcher",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "s": [
+    32
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "STUDY 2024",
+     "text": "GIORDANO BRUNO CRATER",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "FAR SIDE",
+    "at": "far",
+    "color": "red"
+   },
+   "s": [
+    33,
+    34
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 22,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": " KM"
+   },
+   "caption": "KILOMETERS WIDE",
+   "icon": "target",
+   "s": [
+    35
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "YOUNG CRATER",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "ROCK THROWN OUT",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    36,
+    37
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 700,
+     "emotion": "happy",
+     "pose": "present"
+    },
+    {
+     "id": "official",
+     "x": 1220,
+     "emotion": "confident",
+     "pose": "arms_crossed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "GO AND CHECK",
+     "at": "check",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    38,
+    39
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "point"
+    }
+   ],
+   "tag": "XICHANG · MAY 29, 2025",
+   "labels": [
+    {
+     "text": "LONG MARCH",
+     "at": "march",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    40
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "official",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "lower_third": {
+    "name": "TIANWEN TWO",
+    "sub": "CHINA'S ASTEROID SAMPLE MISSION",
+    "at": "tianwen"
+   },
+   "s": [
+    41
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "ARRIVAL",
+     "at": 0.04,
+     "text": "2026",
+     "top": "MID"
+    },
+    {
+     "name": "clock",
+     "label": "MONTHS OF STUDY",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    42,
+    43
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "SHAPE",
+     "at": 0.04
+    },
+    {
+     "name": "clock",
+     "label": "SPIN",
+     "at": 0.3
+    },
+    {
+     "name": "house",
+     "label": "LANDING SPOT",
+     "at": 0.5
+    }
+   ],
+   "s": [
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "engineer",
+   "set": "office",
+   "time": "night",
+   "emotion": "stressed",
+   "pose": "stressed",
+   "s": [
+    47
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "scientist",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "side": "right",
+   "labels": [
+    {
+     "text": "ROUGHEST DETAILS",
+     "at": "roughest",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    48
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "SPACE AGENCY",
+     "text": "FLYING, SURVEYING, DESIGNING, DECIDING",
+     "at": 0.04
+    }
+   ],
+   "s": [
+    49
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 700,
+     "emotion": "nervous",
+     "pose": "think"
+    },
+    {
+     "id": "official",
+     "x": 1220,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "s": [
+    50
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Touch",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "skyline",
+   "time": "night",
+   "tag": "DECEMBER 5",
+   "s": [
+    51
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 28,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": " MIN"
+   },
+   "caption": "MINUTES PER SPIN",
+   "icon": "clock",
+   "s": [
+    52
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 30,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": " M"
+   },
+   "caption": "METERS ABOVE",
+   "icon": "target",
+   "s": [
+    53
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "engineer",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "TOUCH-AND-GO",
+     "at": "touch",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    54,
+    55
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "PRESS",
+     "at": 0.04
+    },
+    {
+     "name": "gift",
+     "label": "COLLECT",
+     "at": 0.25
+    },
+    {
+     "name": "warning",
+     "label": "PULL AWAY",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    56
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "photo",
+     "title": "FOOTAGE",
+     "text": "DEVICE ON THE SURFACE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "RELEASED",
+    "at": "released",
+    "color": "red"
+   },
+   "s": [
+    57,
+    58
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "DEBRIS",
+     "at": "debris",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    59
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 3,
+    "at": 0.06,
+    "prefix": "#",
+    "suffix": ""
+   },
+   "caption": "COUNTRIES THAT SAMPLED AN ASTEROID",
+   "icon": "trophy",
+   "s": [
+    60
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "JAPAN"
+    },
+    {
+     "name": "UNITED STATES"
+    },
+    {
+     "name": "CHINA"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1,
+   "s": [
+    61,
+    62
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "point",
+   "s": [
+    63
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "official",
+   "set": "office",
+   "time": "day",
+   "emotion": "embarrassed",
+   "pose": "shrug",
+   "stamp": {
+    "text": "NOT DISCLOSED",
+    "at": "collected",
+    "color": "red"
+   },
+   "s": [
+    64
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "engineer",
+    "title": "A HANDFUL?",
+    "emotion": "happy",
+    "at": 0.05
+   },
+   "right": {
+    "who": "engineer",
+    "title": "A FEW GRAINS?",
+    "emotion": "worried",
+    "at": 0.45
+   },
+   "s": [
+    65,
+    66
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "official",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "arms_crossed",
+   "s": [
+    67
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "A Second Try",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SECOND SAMPLE",
+     "at": "second",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    68,
+    69
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "engineer",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "pose": "explain",
+   "stamp": {
+    "text": "NEVER TESTED",
+    "at": "anchor",
+    "color": "red"
+   },
+   "s": [
+    70
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "NO QUICK TAP",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "HOLD ON",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    71
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "PAPER 2021",
+     "text": "EXTREMELY SENSITIVE TO THE SURFACE",
+     "at": 0.04
+    }
+   ],
+   "s": [
+    72
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "engineer",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "stressed",
+   "s": [
+    73
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "phone",
+     "label": "SIGNAL DELAY",
+     "at": 0.04
+    },
+    {
+     "name": "brain",
+     "label": "DECIDES ALONE",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    74,
+    75
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "engineer",
+    "title": "A FIRST",
+    "emotion": "excited",
+    "at": 0.05
+   },
+   "right": {
+    "who": "engineer",
+    "title": "ALL IT GETS",
+    "emotion": "sad",
+    "at": 0.45
+   },
+   "s": [
+    76,
+    77
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "official",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CAPSULE HOME",
+     "at": "capsule",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    78
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 2020,
+    "to": 2027,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "EXPECTED RETURN",
+   "icon": "calendar",
+   "s": [
+    79,
+    80
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "EARTH"
+    },
+    {
+     "name": "MARS"
+    },
+    {
+     "name": "MAIN BELT"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1,
+   "s": [
+    81,
+    82
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "MAIN-BELT COMET",
+     "at": 0.04
+    },
+    {
+     "name": "calendar",
+     "label": "ARRIVAL",
+     "at": 0.35,
+     "text": "2030s",
+     "top": "MID"
+    }
+   ],
+   "s": [
+    83,
+    84
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Moon Question",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "FROM THE MOON?",
+     "at": "moon",
+     "color": "red"
+    }
+   ],
+   "s": [
+    85,
+    86
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "astronomer",
+    "title": "THEN: LIKELY",
+    "emotion": "happy",
+    "at": 0.05
+   },
+   "right": {
+    "who": "skeptic",
+    "title": "NOW: UNCERTAIN",
+    "emotion": "thinking",
+    "at": 0.5
+   },
+   "s": [
+    87,
+    88
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "skeptic",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "tag": "OCTOBER 2026",
+   "labels": [
+    {
+     "text": "JAMES WEBB",
+     "at": "webb",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    89
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "LIVE SCIENCE",
+     "text": "LOOKS LIKE A SILICATE-RICH ASTEROID",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "MAIN BELT?",
+    "at": "belt",
+    "color": "red"
+   },
+   "s": [
+    90,
+    91
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "skeptic",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "MUCH SMALLER",
+     "at": "smaller",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    92
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "astronomer",
+   "set": "office",
+   "time": "night",
+   "emotion": "sad",
+   "pose": "shrug",
+   "s": [
+    93
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "LIMITS",
+     "at": 0.04
+    },
+    {
+     "name": "bulb",
+     "label": "HARD TO READ",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    94,
+    95
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SUNLIGHT + IMPACTS",
+     "at": "sunlight",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    96
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "stamp": {
+    "text": "ONLY A SAMPLE",
+    "at": "sample",
+    "color": "red"
+   },
+   "s": [
+    97,
+    98
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "text": "LABORATORY",
+     "at": "laboratory",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    99
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "NEAR SIDE",
+     "at": 0.04,
+     "text": "2020",
+     "top": "MOON"
+    },
+    {
+     "name": "calendar",
+     "label": "FAR SIDE",
+     "at": 0.3,
+     "text": "2024",
+     "top": "MOON"
+    }
+   ],
+   "s": [
+    100,
+    101
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "researcher",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "SAME SIDE",
+     "at": "same",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    102
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "astronomer",
+    "title": "MATCHES THE MOON",
+    "emotion": "excited",
+    "at": 0.05
+   },
+   "right": {
+    "who": "skeptic",
+    "title": "ORDINARY ASTEROID",
+    "emotion": "confident",
+    "at": 0.5
+   },
+   "s": [
+    103,
+    104
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 9,
+   "emotion": "excited",
+   "at": 0.05,
+   "s": [
+    105
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER SIX"
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "s": [
+    106,
+    107
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    108
+   ],
+   "number": 1,
+   "text": "TOUCHED ON DECEMBER 5",
+   "who": "engineer",
+   "emotion": "happy"
+  },
+  {
+   "kind": "list",
+   "s": [
+    109
+   ],
+   "number": 2,
+   "text": "THIRD COUNTRY",
+   "who": "official",
+   "emotion": "confident"
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "QUASI-MOON",
+     "at": 0.04
+    },
+    {
+     "name": "clock",
+     "label": "28-MINUTE SPIN",
+     "at": 0.35
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "red"
+   },
+   "s": [
+    110,
+    111
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "official",
+   "set": "office",
+   "time": "day",
+   "emotion": "embarrassed",
+   "pose": "shrug",
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   },
+   "s": [
+    112,
+    113
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "astronomer",
+    "title": "GIORDANO BRUNO",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "skeptic",
+    "title": "ASTEROID BELT",
+    "emotion": "confident",
+    "at": 0.4
+   },
+   "s": [
+    114,
+    115
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "TRUE SIZE",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "SECOND TRY",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    116
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "CAPSULE RETURN",
+     "at": 0.04,
+     "text": "2027",
+     "top": "BY"
+    }
+   ],
+   "s": [
+    117,
+    118
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "s": [
+    119,
+    120
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "researcher",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ON ITS WAY HOME",
+     "at": "home",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    121,
+    122
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "THE QUASI-MOON CASE"
+   },
+   "s": [
+    123,
+    124
+   ]
+  }
+ ]
+}
