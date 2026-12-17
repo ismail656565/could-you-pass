@@ -1,4 +1,4 @@
-# Zuschauer-Kommentare – Stand 2026-12-17 15:01
+# Zuschauer-Kommentare – Stand 2026-12-17 15:45
 
 Letzte 21 Tage, ohne unsere eigenen. 178 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
@@ -177,6 +177,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (88)
 
+- 2026-12-17 · 0qQgXuCo-u4 · @brainyfactsplus **[OFFEN]** · id `UgwUEG4KhCT3hB6C98Z4AaABAg`  
+  „Nice Video, Full video watching done“
 - 2026-12-17 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg`  
   „Pls put Estonia in a vid“
 - 2026-12-17 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations **[OFFEN]** · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeWXrQQ3PvM`  
@@ -295,5 +297,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Son“
 - 2026-12-03 · Missing Symbol Flag Quiz #6: Spot the Real Brazil  · @CasielynYoriApolonio · id `UgzfqgMqKz3uqTm3TlR4AaABAg`  
   „4“
-- 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwUIpaNyOtB_migoGx4AaABAg`  
-  „“
