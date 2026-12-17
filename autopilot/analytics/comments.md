@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-17 14:21
+# Zuschauer-Kommentare – Stand 2026-12-17 15:01
 
-Letzte 21 Tage, ohne unsere eigenen. 179 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 178 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -52,7 +52,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (87)
+## SCORE (86)
 
 - 2026-12-16 · Flag Quiz: Which Color Is Wrong? #6 Spot the Real  · @susanachan446 · id `Ugy_qya1EEkgyLY7PZl4AaABAg`  
   „4/4“
