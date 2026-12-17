@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-17 15:45
+# Zuschauer-Kommentare – Stand 2026-12-17 17:07
 
-Letzte 21 Tage, ohne unsere eigenen. 178 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 178 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -177,7 +177,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (88)
 
-- 2026-12-17 · 0qQgXuCo-u4 · @brainyfactsplus **[OFFEN]** · id `UgwUEG4KhCT3hB6C98Z4AaABAg`  
+- 2026-12-17 · 0qQgXuCo-u4 · @brainyfactsplus · id `UgwUEG4KhCT3hB6C98Z4AaABAg`  
   „Nice Video, Full video watching done“
 - 2026-12-17 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg`  
   „Pls put Estonia in a vid“

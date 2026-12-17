@@ -1,11 +1,11 @@
 {
- "at": "2026-12-17T14:21:50+00:00",
+ "at": "2026-12-17T17:07:15+00:00",
  "mode": "live",
  "stopped": false,
  "ingested": 0,
  "created": [],
  "planned": [],
- "queued": 2,
+ "queued": 1,
  "errors": [],
  "channel": {
   "isDisconnected": false,
@@ -18,12 +18,12 @@
    "resetSec": 900
   },
   "24h": {
-   "remaining": 576,
-   "resetSec": 13023
+   "remaining": 570,
+   "resetSec": 3098
   },
   "30d": {
-   "remaining": 885,
-   "resetSec": 2414768
+   "remaining": 879,
+   "resetSec": 2404844
   }
  },
  "requests": 6

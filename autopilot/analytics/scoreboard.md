@@ -1,4 +1,4 @@
-# Scoreboard – Stand 2026-12-17T14:21 (402 Abos)
+# Scoreboard – Stand 2026-12-17T17:07 (404 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
@@ -19,7 +19,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | – | 70 | 3453 | 2404 | 14240 | 54.9 | 84.4 | 439.0 |
-| WHO'S IN THE DARK? | 2 | 2286 | 2286 | 2493 | 58.8 | 79.8 | 9.0 |
+| WHO'S IN THE DARK? | 2 | 2288 | 2288 | 2493 | 58.8 | 79.8 | 9.0 |
 | WHICH CAME FIRST? | 1 | 1071 | 1071 | 1071 | 59.7 | 42.0 | 0 |
 | GEOGRAPHY TRIVIA | 1 | 1051 | 1051 | 1051 | 46.1 | 61.9 | 0 |
 | IQ QUIZ | 1 | 1032 | 1032 | 1032 | 53.9 | 60.8 | 1.0 |
@@ -40,8 +40,8 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | brain-pulse.wav | 3 | 9940 | 8828 | 14240 | 55.5 | 93.1 | 101.0 |
-| game-show.wav | 19 | 2715 | 2492 | 8652 | 56.3 | 77.6 | 122.0 |
-| music-tension.wav | 47 | 3394 | 2317 | 14181 | 55.3 | 83.1 | 222.0 |
+| game-show.wav | 19 | 2715 | 2492 | 8653 | 56.3 | 77.6 | 122.0 |
+| music-tension.wav | 47 | 3395 | 2317 | 14181 | 55.3 | 83.1 | 222.0 |
 | ladder-groove.wav | 1 | 1887 | 1887 | 1887 | 44.3 | 64.1 | 1.0 |
 | – | 1 | 1117 | 1117 | 1117 | – | – | 0 |
 | world-trip.wav | 6 | 939 | 1035 | 1221 | 48.4 | 79.1 | 3.0 |
@@ -51,9 +51,9 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | 15:00 | 2 | 9534 | 9534 | 10474 | 52.8 | 93.6 | 43.0 |
-| 12:00 | 19 | 4619 | 3722 | 14240 | 56.1 | 85.3 | 175.0 |
+| 12:00 | 19 | 4619 | 3732 | 14240 | 56.1 | 85.3 | 175.0 |
 | 18:00 | 3 | 3999 | 2493 | 8262 | 54.7 | 77.7 | 25.0 |
-| 16:00 | 26 | 2747 | 2077 | 14181 | 53.6 | 77.8 | 102.0 |
+| 16:00 | 26 | 2747 | 2079 | 14181 | 53.6 | 77.8 | 102.0 |
 | 21:00 | 25 | 2245 | 1956 | 5408 | 55.2 | 81.9 | 93.0 |
 | 14:00 | 2 | 1602 | 1602 | 2027 | 56.4 | 84.3 | 11.0 |
 
@@ -63,7 +63,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 - 14181 Views · stayed 0.485 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #6: Spot the Real India – Can You Get 4/4? 🙃 #shorts
 - 10474 Views · stayed 0.537 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts
 - 8828 Views · stayed 0.553 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts
-- 8652 Views · stayed 0.58 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
+- 8653 Views · stayed 0.58 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
 - 8593 Views · stayed 0.518 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts
 - 8458 Views · stayed 0.547 · 3 Fragen · comic · music-tension.wav · Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts
 - 8262 Views · stayed 0.567 · 3 Fragen · comic · music-tension.wav · Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts
@@ -82,9 +82,9 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 0 Fragen | 4 | 192 | 190 | 223 | 66.4 | 22.4 | 2.0 |
+| 0 Fragen | 4 | 192 | 191 | 223 | 66.4 | 22.4 | 2.0 |
 | 12 Fragen | 2 | 138 | 138 | 240 | 73.0 | 18.5 | 0 |
-| 50 Fragen | 2 | 109 | 109 | 113 | 61.1 | 29.9 | 0 |
+| 50 Fragen | 2 | 110 | 110 | 116 | 61.1 | 29.9 | 0 |
 | 30 Fragen | 1 | 12 | 12 | 12 | 50.0 | 39.5 | 0 |
 
 ### Lange Videos nach Thema/Titeltyp
@@ -92,16 +92,16 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | Can-You-Pass-Test | 1 | 215 | 215 | 215 | 46.8 | 25.6 | 0 |
-| Geografie | 3 | 184 | 166 | 223 | 73.0 | 21.4 | 2.0 |
+| Geografie | 3 | 185 | 167 | 223 | 73.0 | 21.4 | 2.0 |
 | IQ-Titel | 2 | 138 | 138 | 240 | 73.0 | 18.5 | 0 |
-| Sonstiges | 3 | 77 | 105 | 113 | 57.4 | 33.1 | 0 |
+| Sonstiges | 3 | 78 | 105 | 116 | 57.4 | 33.1 | 0 |
 
 ### Lange Videos nach Layout
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 4 | 192 | 190 | 223 | 66.4 | 22.4 | 2.0 |
-| tvshow | 2 | 176 | 176 | 240 | 66.7 | 19.2 | 0 |
+| comic | 4 | 192 | 191 | 223 | 66.4 | 22.4 | 2.0 |
+| tvshow | 2 | 178 | 178 | 240 | 66.7 | 19.2 | 0 |
 | exam | 3 | 51 | 37 | 105 | 61.6 | 32.5 | 0 |
 
 ### Lange Videos nach Musik
@@ -110,31 +110,31 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | – | 1 | 223 | 223 | 223 | 66.7 | 18.2 | 1.0 |
 | music-tension.wav | 1 | 215 | 215 | 215 | 46.8 | 25.6 | 0 |
-| game-show.wav | 3 | 190 | 166 | 240 | 76.6 | 19.2 | 1.0 |
-| brain-pulse.wav | 3 | 85 | 105 | 113 | 63.6 | 28.4 | 0 |
+| game-show.wav | 3 | 191 | 167 | 240 | 76.6 | 19.2 | 1.0 |
+| brain-pulse.wav | 3 | 86 | 105 | 116 | 63.6 | 28.4 | 0 |
 | world-trip.wav | 1 | 12 | 12 | 12 | 50.0 | 39.5 | 0 |
 
 ### Lange Videos nach Sendezeit
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 14:00 | 9 | 142 | 164 | 240 | 64.9 | 25.1 | 2.0 |
+| 14:00 | 9 | 142 | 165 | 240 | 64.9 | 25.1 | 2.0 |
 
 ### Top 8 Lange Videos
 
 - 240 Views · stayed 0.775 · 12 Fragen · tvshow · game-show.wav · Test Your IQ: 12 Tricky Riddles – Can You Solve 4? 🧠
 - 223 Views · stayed 0.667 · 0 Fragen · comic · – · Guess the Flag Quiz: Spot the Missing Symbol – 50 Rounds 🔍
 - 215 Views · stayed 0.468 · 0 Fragen · comic · music-tension.wav · Can You Pass the Flag Test? Spot the Real Flag – 40 Rounds 🔍
-- 166 Views · stayed 0.828 · 0 Fragen · comic · game-show.wav · Flag Quiz: 100 Flags in 3 Seconds – Can You Get 80? 🌍
-- 164 Views · stayed 0.694 · 0 Fragen · comic · game-show.wav · Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible
-- 113 Views · stayed 0.559 · 50 Fragen · tvshow · brain-pulse.wav · Thanksgiving Trivia Quiz 🦃 50 Questions – Can You Get 40?
+- 167 Views · stayed 0.828 · 0 Fragen · comic · game-show.wav · Flag Quiz: 100 Flags in 3 Seconds – Can You Get 80? 🌍
+- 165 Views · stayed 0.694 · 0 Fragen · comic · game-show.wav · Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible
+- 116 Views · stayed 0.559 · 50 Fragen · tvshow · brain-pulse.wav · Thanksgiving Trivia Quiz 🦃 50 Questions – Can You Get 40?
 - 105 Views · stayed 0.663 · 50 Fragen · exam · brain-pulse.wav · Christmas Quiz 2026 🎄 50 Questions – Can You Get 40?
 - 37 Views · stayed 0.686 · 12 Fragen · exam · brain-pulse.wav · Test Your IQ: 12 Hard Riddles – Can You Solve 5? 🧠
 
 ### Flop 5 Lange Videos
 
-- 164 Views · 0 Fragen · Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible
-- 113 Views · 50 Fragen · Thanksgiving Trivia Quiz 🦃 50 Questions – Can You Get 40?
+- 165 Views · 0 Fragen · Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible
+- 116 Views · 50 Fragen · Thanksgiving Trivia Quiz 🦃 50 Questions – Can You Get 40?
 - 105 Views · 50 Fragen · Christmas Quiz 2026 🎄 50 Questions – Can You Get 40?
 - 37 Views · 12 Fragen · Test Your IQ: 12 Hard Riddles – Can You Solve 5? 🧠
 - 12 Views · 30 Fragen · Science Quiz in 6 Minutes: Can You Get 20/30? 🔬
