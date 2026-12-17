@@ -1,56 +1,56 @@
 # Eigene Kanäle – Zahlen
 
-Stand: 2026-12-17 11:13 UTC. Stayed = engagedViews/views (≈ „Stayed to watch“). Analytics-Zahlen hängen 1–2 Tage hinterher, Views (live) kommen direkt aus der Data-API.
+Stand: 2026-12-17 20:29 UTC. Stayed = engagedViews/views (≈ „Stayed to watch“). Analytics-Zahlen hängen 1–2 Tage hinterher, Views (live) kommen direkt aus der Data-API.
 
-## COULD YOU PASS? – 401 Abos, 299701 Views
-
-| Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
-|---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-17 | Short | Flag Quiz #22: Which One Is the Netherlands? Can You Get 4/4 | 7 | – | – | – | 0 |
-| 2026-12-17 | Short | Missing Symbol Flag Quiz #14: Spot the Real New Zealand – Ca | 0 | – | – | – | 0 |
-| 2026-12-17 | Short | Flag Detective #2: Can You Solve All 5 Cases? 🔎 #shorts | 0 | – | – | – | 0 |
-| 2026-12-16 | Short | Real or Fake Flag? #16 Spot the Real Vatican City – You Aske | 787 | – | – | – | 7 |
-| 2026-12-16 | Short | Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerlan | 1946 | – | – | – | 12 |
-| 2026-12-16 | Long 7m | Countryballs vs. a Christmas Zombie Apocalypse! | 1325 | – | – | – | 7 |
-| 2026-12-16 | Short | Upside Down Flag Quiz #8: Spot the Real Finland – Can You Ge | 1093 | – | – | – | 7 |
-| 2026-12-15 | Long 5m | Countryballs vs. a Roller Coaster in a Storm! | 197 | – | – | – | 2 |
-| 2026-12-15 | Short | Missing Symbol Flag Quiz #13: Spot the Real Liberia – Can Yo | 1850 | – | – | – | 15 |
-| 2026-12-15 | Short | Flag Detective #1: Can You Solve All 5 Cases? 🔎 #shorts | 1111 | – | – | – | 9 |
-| 2026-12-15 | Short | Flag Quiz #21: Which One Is Cuba? Can You Get 4/4? 🌍 #shorts | 1410 | – | – | – | 7 |
-| 2026-12-14 | Short | Real or Fake Flag? #15 Spot the Real Bahrain – Can You Get 4 | 1407 | 59.2 | 77.9 | 3 | 6 |
-| 2026-12-14 | Short | Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #sho | 2551 | 51.6 | 111.8 | 0 | 19 |
-| 2026-12-14 | Short | Upside Down Flag Quiz #7: Spot the Real Brazil – Can You Get | 3696 | 54.0 | 106.8 | 0 | 16 |
-| 2026-12-13 | Short | Missing Symbol Flag Quiz #12: Spot the Real Somalia – Can Yo | 1946 | 54.1 | 86.4 | 3 | 7 |
-
-## WILDLY TRUE – 60 Abos, 90641 Views
+## COULD YOU PASS? – 404 Abos, 302321 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | Short | Why You Should Never Mistake This for a Rock 🪨 #shorts | 221 | – | – | – | 0 |
-| 2026-12-15 | Short | Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 641 | – | – | – | 17 |
-| 2026-12-14 | Short | The Statue of Liberty Is Hiding Broken Chains 🗽 #shorts | 318 | 27.5 | 41.0 | 0 | 4 |
-| 2026-12-13 | Short | The Konami Code Was Made for a Bad Player 🎮 #shorts | 1273 | 45.1 | 69.0 | 0 | 23 |
-| 2026-12-12 | Short | What If You Jumped Into a Tunnel Through the Earth? 🌍 #short | 862 | 38.1 | 56.7 | 2 | 10 |
-| 2026-12-11 | Short | 5 Animals That Can Regrow Their Own Body 🦎 #shorts | 1198 | 30.2 | 54.9 | 3 | 8 |
+| 2026-12-17 | Short | Missing Symbol Flag Quiz #14: Spot the Real New Zealand – Ca | 13 | – | – | – | 0 |
+| 2026-12-17 | Short | Flag Detective #2: Can You Solve All 5 Cases? 🔎 #shorts | 894 | – | – | – | 2 |
+| 2026-12-17 | Short | Flag Quiz #22: Which One Is the Netherlands? Can You Get 4/4 | 1624 | – | – | – | 7 |
+| 2026-12-16 | Short | Real or Fake Flag? #16 Spot the Real Vatican City – You Aske | 951 | – | – | – | 8 |
+| 2026-12-16 | Short | Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerlan | 2295 | – | – | – | 15 |
+| 2026-12-16 | Long 7m | Countryballs vs. a Christmas Zombie Apocalypse! | 2000 | – | – | – | 7 |
+| 2026-12-16 | Short | Upside Down Flag Quiz #8: Spot the Real Finland – Can You Ge | 1157 | – | – | – | 7 |
+| 2026-12-15 | Long 5m | Countryballs vs. a Roller Coaster in a Storm! | 236 | 82.5 | 25.6 | 1 | 2 |
+| 2026-12-15 | Short | Missing Symbol Flag Quiz #13: Spot the Real Liberia – Can Yo | 1919 | 55.9 | 76.4 | 2 | 15 |
+| 2026-12-15 | Short | Flag Detective #1: Can You Solve All 5 Cases? 🔎 #shorts | 1135 | 51.2 | 71.1 | 0 | 9 |
+| 2026-12-15 | Short | Flag Quiz #21: Which One Is Cuba? Can You Get 4/4? 🌍 #shorts | 1439 | 54.6 | 80.5 | 0 | 7 |
+| 2026-12-14 | Short | Real or Fake Flag? #15 Spot the Real Bahrain – Can You Get 4 | 1417 | 58.1 | 88.5 | 3 | 6 |
+| 2026-12-14 | Short | Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #sho | 2575 | 51.3 | 118.5 | 0 | 19 |
+| 2026-12-14 | Short | Upside Down Flag Quiz #7: Spot the Real Brazil – Can You Get | 3731 | 52.8 | 107.0 | 0 | 16 |
+| 2026-12-13 | Short | Missing Symbol Flag Quiz #12: Spot the Real Somalia – Can Yo | 1951 | 54.0 | 86.4 | 3 | 7 |
+
+## WILDLY TRUE – 60 Abos, 90775 Views
+
+| Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
+|---|---|---|---:|---:|---:|---:|---:|
+| 2026-12-17 | Short | Donkey Kong's Name Was Meant to Mean 'Stubborn Ape' 🦍 #short | 73 | – | – | – | 2 |
+| 2026-12-16 | Short | Why You Should Never Mistake This for a Rock 🪨 #shorts | 335 | – | – | – | 3 |
+| 2026-12-15 | Short | Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 648 | 25.3 | 201.2 | 0 | 16 |
+| 2026-12-14 | Short | The Statue of Liberty Is Hiding Broken Chains 🗽 #shorts | 318 | 28.1 | 41.3 | 0 | 4 |
+| 2026-12-13 | Short | The Konami Code Was Made for a Bad Player 🎮 #shorts | 1275 | 45.1 | 69.0 | 0 | 23 |
+| 2026-12-12 | Short | What If You Jumped Into a Tunnel Through the Earth? 🌍 #short | 862 | 38.0 | 56.7 | 2 | 10 |
+| 2026-12-11 | Short | 5 Animals That Can Regrow Their Own Body 🦎 #shorts | 1202 | 30.2 | 54.9 | 3 | 8 |
 | 2026-12-10 | Short | 5 Cute Animals You Should Never Touch 😱 #shorts | 269 | 24.9 | 70.4 | 0 | 10 |
 | 2026-12-08 | Short | Earth Is Smaller Than One Pixel in This Photo 🌍 #shorts | 193 | 22.4 | 61.9 | 0 | 5 |
-| 2026-12-07 | Short | Space Invaders Got Faster Because of a Hardware Limit 👾 #sho | 825 | 36.7 | 82.3 | 0 | 18 |
+| 2026-12-07 | Short | Space Invaders Got Faster Because of a Hardware Limit 👾 #sho | 828 | 36.7 | 82.2 | 0 | 18 |
 | 2026-12-06 | Short | 5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts | 600 | 37.7 | 69.3 | 0 | 4 |
 | 2026-12-05 | Short | Mario Has a Mustache Because of a Pixel Problem 🍄 #shorts | 1264 | 36.1 | 86.2 | 2 | 18 |
 | 2026-12-04 | Short | Nintendo Was Founded in 1889. It Sold Playing Cards. 🃏 #shor | 1141 | 35.5 | 56.6 | 0 | 20 |
 | 2026-12-03 | Short | What If Earth Stopped Spinning for 5 Seconds? 🌍 #shorts | 1346 | 58.1 | 67.2 | 2 | 16 |
-| 2026-12-03 | Short | 5 Animals That Breathe Through Their Butts 😳 #shorts | 1185 | 36.3 | 48.9 | 0 | 12 |
-| 2026-12-02 | Short | Pac-Man's First Name Had to Be Changed 🟡 #shorts | 1303 | 45.0 | 79.8 | 3 | 28 |
+| 2026-12-03 | Short | 5 Animals That Breathe Through Their Butts 😳 #shorts | 1186 | 36.3 | 48.9 | 0 | 12 |
 
-## PERCEPT LAB – 15 Abos, 26351 Views
+## PERCEPT LAB – 16 Abos, 26494 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-17 | Short | Stare at This Green Tree for 20 Seconds. Then Look at the Wh | 0 | – | – | – | 0 |
-| 2026-12-16 | Short | Stare at This Blue Cat for 20 Seconds. Then Look at the Whit | 1358 | – | – | – | 9 |
-| 2026-12-15 | Short | What Did You See First? A Duck or a Rabbit? #2 👀 #shorts | 633 | – | – | – | 4 |
-| 2026-12-14 | Short | Stare at the Blue Moon for 20 Seconds. Then Look at the Whit | 1323 | 47.0 | 81.2 | 1 | 19 |
-| 2026-12-13 | Short | Stare at This Sun for 20 Seconds. Then Look at the White ☀️  | 1079 | 42.2 | 82.4 | 1 | 10 |
+| 2026-12-17 | Short | Stare at This Green Tree for 20 Seconds. Then Look at the Wh | 1296 | – | – | – | 15 |
+| 2026-12-16 | Short | Stare at This Blue Cat for 20 Seconds. Then Look at the Whit | 1356 | – | – | – | 9 |
+| 2026-12-15 | Short | What Did You See First? A Duck or a Rabbit? #2 👀 #shorts | 657 | 44.1 | 72.3 | 1 | 3 |
+| 2026-12-14 | Short | Stare at the Blue Moon for 20 Seconds. Then Look at the Whit | 1324 | 47.3 | 80.7 | 1 | 19 |
+| 2026-12-13 | Short | Stare at This Sun for 20 Seconds. Then Look at the White ☀️  | 1081 | 42.2 | 82.4 | 1 | 10 |
 | 2026-12-12 | Short | Stare at This Red Heart. Then Look at the White ❤️ #shorts | 1072 | 40.0 | 92.6 | 1 | 15 |
 | 2026-12-11 | Short | Stare for 20 Seconds and the Colours Swap. Stare Test #6 🔴 # | 1079 | 47.1 | 83.3 | 0 | 10 |
 | 2026-12-10 | Short | What Did You See First? A Vase or Two Faces? #1 👀 #shorts | 483 | 53.3 | 76.5 | 1 | 4 |
@@ -71,29 +71,29 @@ Stand: 2026-12-17 11:13 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-09-13 | Short | Speed FINALLY Scored at Wembley 😳 | 0 | – | – | – | 0 |
 | 2026-09-12 | Short | Building a Mob Farm and Enchanting Gear: Getting Ready for t | 16 | 31.2 | 37.6 | 0 | 1 |
 | 2026-09-12 | Short | Building a Mob Farm and Enchanting Gear: Getting Ready for t | 8 | 37.5 | 25.8 | 0 | 0 |
-| 2026-09-12 | Short | IShowSpeed Took Over Singapore 😳 | 826 | 47.6 | 121.5 | 1 | 3 |
+| 2026-09-12 | Short | IShowSpeed Took Over Singapore 😳 | 827 | 47.6 | 121.5 | 1 | 3 |
 
-## PlotMelt – 17 Abos, 17676 Views
+## PlotMelt – 17 Abos, 18114 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
+| 2026-12-17 | Short | When Your Co-op Partner Opens Every Chest First #shorts | 84 | – | – | – | 1 |
 | 2026-12-17 | Short | When All Your Loot Drops Next to the Boss #shorts | 0 | – | – | – | 0 |
-| 2026-12-16 | Short | The New Kid Sneezed ONCE. School Got EVACUATED. 🤣 #shorts | 1468 | – | – | – | 12 |
-| 2026-12-16 | Short | When Your Co-op Partner Opens Every Chest First #shorts | 0 | – | – | – | 0 |
-| 2026-12-15 | Short | Nobody in Our Building Presses 7. My Brother Did. #shorts | 5 | – | – | – | 0 |
-| 2026-12-14 | Short | When You Skip the Save Point Right Before the Boss #shorts | 1043 | 29.5 | 68.1 | 0 | 10 |
-| 2026-12-13 | Short | When the Slime You Spared Shows Up at the Final Boss #shorts | 958 | 35.3 | 86.5 | 0 | 12 |
+| 2026-12-16 | Short | The New Kid Sneezed ONCE. School Got EVACUATED. 🤣 #shorts | 1478 | – | – | – | 12 |
+| 2026-12-15 | Short | Nobody in Our Building Presses 7. My Brother Did. #shorts | 5 | 0.0 | 0 | 0 | 0 |
+| 2026-12-14 | Short | When You Skip the Save Point Right Before the Boss #shorts | 1043 | 28.4 | 67.7 | 0 | 10 |
+| 2026-12-13 | Short | When the Slime You Spared Shows Up at the Final Boss #shorts | 958 | 35.1 | 86.3 | 0 | 12 |
 | 2026-12-12 | Short | My Late Aunt's Map Has an X on Our Backyard. So I Dug. #shor | 6 | 40.0 | 80.1 | 0 | 0 |
-| 2026-12-12 | Short | When the Loading Screen Tip Lies to You #shorts | 874 | 38.8 | 97.0 | 1 | 11 |
+| 2026-12-12 | Short | When the Loading Screen Tip Lies to You #shorts | 874 | 38.9 | 96.7 | 1 | 11 |
 | 2026-12-11 | Short | Mom's Old Camera Had One Photo Left. It Was Dated Tomorrow.  | 3 | 0.0 | 0 | 0 | 0 |
 | 2026-12-11 | Short | My Late Uncle's Compass Points at Our House. Not North. #sho | 7 | 66.7 | 42.2 | 0 | 0 |
 | 2026-12-10 | Short | When the Escort NPC Walks Slower Than You Can Stand Still #s | 1 | – | – | – | 0 |
-| 2026-12-10 | Short | Grandma's Music Box Plays One Extra Note. So I Followed It.  | 24 | 26.1 | 75.8 | 0 | 1 |
+| 2026-12-10 | Short | Grandma's Music Box Plays One Extra Note. So I Followed It.  | 25 | 26.1 | 75.8 | 0 | 1 |
 | 2026-12-09 | Short | She Paid $3 for a Mirror. It Copies Her One Second Late. #sh | 2 | – | – | – | 0 |
 | 2026-12-09 | Short | When the Shopkeeper Remembers Everything You Stole #shorts | 16 | 20.0 | 128.4 | 0 | 0 |
 | 2026-12-08 | Short | Grandpa's Radio Only Plays at 4:44. So I Listened. #shorts | 1053 | 46.4 | 101.7 | 1 | 20 |
 
-## The Podcast Cut – 1 Abos, 2142 Views
+## The Podcast Cut – 1 Abos, 2144 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
@@ -112,19 +112,19 @@ Stand: 2026-12-17 11:13 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-09-06 | Short | This Number Changes The Story | The Future of Humanity in th | 231 | 40.2 | 56.7 | 0 | 6 |
 | 2026-09-06 | Short | The Podcast Cut - Private Upload Test | 0 | – | – | – | 0 |
 
-## HiddenFrontlines – 3 Abos, 7480 Views
+## HiddenFrontlines – 3 Abos, 7488 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-17 | Short | Everyone Tried to Escape Auschwitz. He Got Himself Sent IN.  | 0 | – | – | – | 0 |
-| 2026-12-15 | Short | A Wounded Cat Kept a Trapped Warship Going. He Got a Medal.  | 56 | – | – | – | 1 |
+| 2026-12-17 | Short | Everyone Tried to Escape Auschwitz. He Got Himself Sent IN.  | 2 | – | – | – | 0 |
+| 2026-12-15 | Short | A Wounded Cat Kept a Trapped Warship Going. He Got a Medal.  | 64 | 22.5 | 145.7 | 0 | 1 |
 | 2026-12-14 | Short | He Fell 18,000 Feet With No Parachute. He Walked Away. #shor | 82 | 15.7 | 33.1 | 0 | 0 |
-| 2026-12-13 | Short | The Soviets Built a Flying Tank. It Flew Once. #shorts | 280 | 21.5 | 41.2 | 0 | 2 |
+| 2026-12-13 | Short | The Soviets Built a Flying Tank. It Flew Once. #shorts | 280 | 21.9 | 39.9 | 0 | 2 |
 | 2026-12-13 | Long 4m | The Strait That Holds the World Economy Hostage | 0 | – | – | – | 0 |
 | 2026-12-12 | Short | He Survived Both Atomic Bombs. Three Days Apart. #shorts | 0 | – | – | – | 0 |
 | 2026-12-11 | Short | He Went to War at 12. Then the Navy Took His Medals. #shorts | 382 | 32.5 | 62.2 | 1 | 7 |
 | 2026-12-10 | Short | He Refused to Carry a Gun. He Saved 75 Men. #shorts | 1007 | 42.3 | 58.0 | 0 | 18 |
-| 2026-12-09 | Short | The Wounded Pigeon Who Stopped an Artillery Barrage #shorts | 313 | 31.6 | 67.8 | 0 | 4 |
+| 2026-12-09 | Short | The Wounded Pigeon Who Stopped an Artillery Barrage #shorts | 314 | 31.6 | 67.8 | 0 | 4 |
 | 2026-12-08 | Short | The Wrong Turn That Started World War I #shorts | 354 | 34.2 | 35.2 | 0 | 0 |
 | 2026-12-07 | Short | He Kept Fighting World War II for 29 Years. Nobody Told Him. | 471 | 25.7 | 89.3 | 0 | 2 |
 | 2026-12-06 | Short | He Captured 42 Soldiers in WWII. With a Sword. #shorts | 688 | 31.0 | 44.7 | 0 | 4 |
@@ -132,15 +132,15 @@ Stand: 2026-12-17 11:13 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-12-04 | Short | Britain Gave a Dead Man a Fake Life. Hitler Believed It. #sh | 293 | 15.0 | 51.4 | 1 | 1 |
 | 2026-12-03 | Short | On D-Day, Britain Dropped Fake Soldiers From the Sky. #short | 100 | 20.0 | 53.6 | 0 | 2 |
 
-## HUMAN LIMIT – 8 Abos, 10429 Views
+## HUMAN LIMIT – 8 Abos, 10437 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-17 | Short | Your Heart Started Beating Smaller Than a Rice Grain. ❤️ #sh | 0 | – | – | – | 0 |
-| 2026-12-16 | Short | Tiny Mites Live in Your Face. They Come Out at Night. 🔬 #sho | 107 | – | – | – | 0 |
-| 2026-12-15 | Short | A Horse Beats You in a Sprint. Over 35 km, You Can Win. 🐎 #s | 134 | – | – | – | 3 |
-| 2026-12-14 | Short | Your Bones Are Eating Themselves. Right Now. 🦴 #shorts | 180 | 25.8 | 53.7 | 0 | 1 |
-| 2026-12-13 | Short | You Drink One Sip of Water. Here's Where It Goes. 💧 #shorts | 528 | 35.2 | 63.7 | 0 | 1 |
+| 2026-12-17 | Short | Your Heart Started Beating Smaller Than a Rice Grain. ❤️ #sh | 20 | – | – | – | 0 |
+| 2026-12-16 | Short | Tiny Mites Live in Your Face. They Come Out at Night. 🔬 #sho | 105 | – | – | – | 0 |
+| 2026-12-15 | Short | A Horse Beats You in a Sprint. Over 35 km, You Can Win. 🐎 #s | 137 | 36.4 | 67.4 | 0 | 3 |
+| 2026-12-14 | Short | Your Bones Are Eating Themselves. Right Now. 🦴 #shorts | 180 | 30.8 | 45.6 | 1 | 1 |
+| 2026-12-13 | Short | You Drink One Sip of Water. Here's Where It Goes. 💧 #shorts | 528 | 36.0 | 62.2 | 0 | 1 |
 | 2026-12-12 | Short | Your Mom's Cells Are Still Living Inside You. 🧬 #shorts | 502 | 40.7 | 108.6 | 0 | 6 |
 | 2026-12-11 | Short | Your Stomach Starts the Size of a Fist. Then It Stretches. 🎈 | 968 | 36.9 | 58.5 | 1 | 12 |
 | 2026-12-10 | Short | You Take One Breath. Here's Where the Oxygen Goes. 🫁 #shorts | 5 | 0.0 | 0 | 0 | 0 |
@@ -152,21 +152,21 @@ Stand: 2026-12-17 11:13 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-12-03 | Short | In Space, Your Muscles Start Vanishing. Up to 20% in 11 Days | 188 | 43.1 | 48.2 | 1 | 1 |
 | 2026-12-02 | Short | How a Cut Becomes a Scar. It Never Fully Heals. 🩹 #shorts | 585 | 26.8 | 44.9 | 0 | 2 |
 
-## Myth Dug Up – 2 Abos, 2852 Views
+## Myth Dug Up – 2 Abos, 2854 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
+| 2026-12-17 | Short | Vesuvius Burned These Scrolls to Coal. Now AI Is Reading The | 22 | – | – | – | 0 |
 | 2026-12-17 | Short | Everyone Said Noah's Flood Was Unique. Then a Tablet Was Rea | 0 | – | – | – | 0 |
 | 2026-12-16 | Short | King David Was 'Just a Legend'. Then This Stone Turned Up. # | 14 | – | – | – | 0 |
-| 2026-12-16 | Long 10m | AI Hacking Tool ARTEX Suspected in 81 US Government Server B | 2 | – | – | – | 0 |
-| 2026-12-16 | Short | Vesuvius Burned These Scrolls to Coal. Now AI Is Reading The | 0 | – | – | – | 0 |
-| 2026-12-15 | Short | Everyone Said the Minotaur's Maze Was a Myth. Then They Dug. | 4 | – | – | – | 0 |
-| 2026-12-14 | Long 10m | AI Cyberattacks Hit 17 States: Why Maryland Declared the Fir | 6 | 20.0 | 11.5 | 0 | 0 |
+| 2026-12-16 | Long 10m | AI Hacking Tool ARTEX Suspected in 81 US Government Server B | 3 | – | – | – | 0 |
+| 2026-12-15 | Short | Everyone Said the Minotaur's Maze Was a Myth. Then They Dug. | 4 | 75.0 | 43.1 | 0 | 0 |
+| 2026-12-14 | Long 10m | AI Cyberattacks Hit 17 States: Why Maryland Declared the Fir | 6 | 16.7 | 11.5 | 0 | 0 |
 | 2026-12-12 | Short | Hittites Were 'Just a Legend'. Then 30,000 Tablets Turned Up | 8 | 50.0 | 46.0 | 0 | 0 |
 | 2026-12-12 | Short | Mycenae's Gold Was 'Just a Poem'. Then the Graves Opened. #s | 115 | 40.0 | 39.6 | 0 | 0 |
 | 2026-12-11 | Short | Older Than the Pyramids: Lima's Mummy Is 6,800 Years Old #sh | 9 | 44.4 | 38.8 | 0 | 0 |
 | 2026-12-11 | Long 10m | Microsoft Says AI Is 'Slipping Beyond Our Control': Brad Smi | 2 | 50.0 | 107.9 | 0 | 1 |
-| 2026-12-11 | Short | El Dorado's Gold Wasn't Just for Kings, Scientists Say #shor | 9 | 57.1 | 34.1 | 0 | 0 |
+| 2026-12-11 | Short | El Dorado's Gold Wasn't Just for Kings, Scientists Say #shor | 9 | 50.0 | 34.1 | 0 | 0 |
 | 2026-12-10 | Short | What If Earth Stopped Spinning for 1 Second? 🌍 #history #mon | 65 | 29.2 | 71.4 | 0 | 0 |
 | 2026-12-10 | Short | The Colosseum's Missing Letters. Laser Scans Read a New Name | 22 | 50.0 | 57.3 | 0 | 0 |
 | 2026-12-10 | Short | Romans Built an Arena Here. 390 Skulls Lay Underneath. #shor | 4 | 75.0 | 33.4 | 0 | 1 |
