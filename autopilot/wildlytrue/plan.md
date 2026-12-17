@@ -1,8 +1,8 @@
-# Plan 2026-12-16
+# Plan 2026-12-17
 
-Data (stats 16.12. 15:36 UTC; shorts ≥ 48 h, median ~820): What If Earth stopped 1,346, Pac-Man name 1,303, KONAMI CODE 1,268, Mario mustache 1,264, list #4 regrow 1,197, list #1 butt-breathers 1,185, Nintendo cards 1,141. Sonic/Sega logo 549 at ~1 day (OK start). Liberty chains (FAMOUS THING HIDDEN DETAIL) 267 at ~2.5 days. Stonefish (look-alike danger) published 16.12.
-Verdict: gaming name/look/"made this way" secrets stay ~50 %. Hidden-detail lane STOPPED now (267, cannot reach 400 by 72 h). Its slot goes to gaming + lists.
-Competitors (16.12. scan): E. FRANK 18.5× "5 Animals With Abilities That Defy Physics", 15.7× "5 Fastest Animals Alive" – superpower lists (→ list-see-more next); Wildest Dose 10.2× look-alike danger (= our stonefish test); ferawild 10.3× is AI-generated fake creatures (thumb looked at: a monster with a human face) – NOT adoptable, facts must be real.
+Data (stats 17.12. 11:13 UTC; shorts ≥ 48 h, median ~860): What If Earth stopped 1,346, Pac-Man name 1,303, KONAMI 1,273, Mario mustache 1,264, list #4 regrow 1,198, list #1 butt-breathers 1,185, Nintendo cards 1,141. Sonic/Sega logo 641 at ~2 days (below gaming median). Look-alike danger (stonefish "Never Mistake This for a Rock") 221 at ~1 day. Liberty chains stopped (318).
+Verdict: gaming name/look secrets still the backbone (~50 %), but Sonic shows logo/colour angles are weaker than NAME angles (Pac-Man, Konami, Zelda) → prefer NAME ORIGIN. Look-alike verdict 19.12. (looks like a miss).
+Competitors (17.12. scan, thumbnails looked at): E. FRANK 21.6× / 18.5× / 5.5× superpower lists – frame 0 = full-bleed animal close-up, eye to camera, ONE white word mid-frame (= our list rule); Wildest Dose 10.2× look-alike ("…THIS for a RAT", baby-goat close-up); ferawild 11.5× = AI fake creatures – not adoptable. Facts Retold 7.6× "America Once Had Three-Cent Coins" (old-object surprise) – idea bank only.
 ## VISUAL RULES (owner 30.11.: "more motion")
 - Every beat a NEW visual (hero/number/compare/emojis), never the same visual twice in a row; beats ≤ 3 s in the first 6 s.
 - Hero subject huge and bright, one clear object; max one text element besides subtitles in the first 3 s.
@@ -18,26 +18,25 @@ Competitors (16.12. scan): E. FRANK 18.5× "5 Animals With Abilities That Defy P
 - Titles: Title case, never slugs; ≥ 2 sources per fact; no own title remake within 30 days.
 
 ## Queue
-Queued: 2026-12-06-gaming-donkey-kong-name (stonefish public 16.12., sonic public 15.12.). Not yet written: list-see-more, gaming-zelda-name, gaming-xbox-name.
+Queued: 2026-12-06-gaming-donkey-kong-name, 2026-12-07-list-see-more, 2026-12-08-gaming-zelda-name (Sonic public 15.12., stonefish public 16.12.). Not yet written: gaming-xbox-name, gaming-tetris-name, list-tiny-strong.
 
 ## Next 3 episodes
-1. list-see-more – LIST #5 POWER promise (E. FRANK MM11D58da28 superpower-list pattern, own topic): "5 Animals That Can See Things You Can't 👁️ #shorts". Count down 5→1, best last; candidates (keep 5 that 2 sources support): reindeer see UV light, bees see UV patterns on flowers, pit vipers sense heat with pit organs, cuttlefish/octopus detect polarised light, mantis shrimp with 12–16 photoreceptor types (#1 – but say honestly that their colour discrimination is NOT better). Full-bleed eye close-up photos (Commons), ONE white word each ("UV", "HEAT", …), hookText "THEY SEE MORE". 25–30 s. (written: 2026-12-07-list-see-more.json)
-2. gaming-zelda-name – gaming name secret (exploit): "Princess Zelda Was Named After a Real Woman 👑 #shorts" – Miyamoto said the name came from Zelda Fitzgerald because it sounded pleasant and significant (2 sources: Nintendo interview or reputable outlet quoting Miyamoto + 1). Real photos only (Zelda Fitzgerald photo only if public domain per Commons licence; otherwise a period cartridge/box shot from Commons; no game screenshots, no character art). hookText "SHE WAS REAL". 20–25 s. (written: 2026-12-08-gaming-zelda-name.json)
-3. gaming-xbox-name – gaming name secret (exploit): "The Xbox Was Almost Called Something Much Weirder 🎮 #shorts" – the console's name came from "DirectX Box", the team's working name; marketing tested other names but testers preferred Xbox (writer verifies each step with 2 sources: Microsoft/Xbox Wire history + 1 reputable outlet; drop any detail without 2 sources). Real photos only (original console from Commons), hookText "DIRECTX BOX?", one "impact" beat at the reveal. 20–30 s.
-Then publish order: donkey-kong, list-see-more, zelda, xbox; What-If #3 in the week of 19.12. (owner pipeline).
+1. gaming-xbox-name – gaming NAME secret (exploit): "The Xbox Was Almost Called Something Much Weirder 🎮 #shorts" – the name came from "DirectX Box", the team's working name; marketing tested other names but testers preferred Xbox (writer verifies each step with 2 sources: Microsoft/Xbox Wire history + 1 reputable outlet; drop any detail without 2 sources). Real photos only (original console from Commons), hookText "DIRECTX BOX?", one "impact" beat at the reveal. 20–30 s.
+2. gaming-tetris-name – gaming NAME secret (exploit): "Tetris Is Named After a Number and a Sport 🧱 #shorts" – Alexey Pajitnov (1984, Moscow computer centre) combined "tetra" (Greek four – every piece has 4 squares) and "tennis", his favourite sport (2 sources: The Tetris Company/official history + 1 reputable outlet). Beats: hookText "4 + TENNIS?", then the four-square pieces, then tennis, impact beat at "Tetris". Real photos only (Electronika-60-type computer or tennis ball from Commons; no game screenshots, no person photos). 20–30 s. theme "retro".
+3. list-tiny-strong – LIST #6 POWER promise (own topic, not an E. FRANK title): "5 Tiny Animals That Are Stronger Than You 💪 #shorts" – count down 5→1 by strength relative to body weight, best last; candidates (keep 5 with 2 sources each): leafcutter ant, rhinoceros beetle, dung beetle (Onthophagus taurus, often cited ~1,141× its body weight – #1 if 2 sources), oribatid mite, froghopper jump force. Full-bleed close-up photos (Commons), ONE white word each ("50×", "LIFT", …), hookText "TINY BUT STRONG". 25–30 s.
+Then publish order: donkey-kong, list-see-more, zelda, xbox, tetris, tiny-strong; What-If #3 in the week of 19.12. (owner pipeline).
 
 ## Experiments
-- What If 3D: PASSED (1,346 / tunnel 864) → 1 per week.
-- Lists: 1,185 / 600 / 269 (cute) / 1,197 (power) → 1 in 4, power/danger only.
-- Gaming: look/name/"made this way" secrets PROVEN (Konami 1,268) → ~50 %; abstract tech STOPPED.
-- Famous Thing Hidden Detail: STOPPED 16.12. (liberty chains 267 at ~2.5 days). Do not write new hidden-detail episodes.
-- Look-alike danger (stonefish, public 16.12.): verdict 72 h after publish (≥ 800 → 1 in 5; < 400 → stopped).
-- Sonic/Sega logo (549 at ~1 day): counts toward the gaming median at 72 h.
+- What If 3D: PASSED (1,346 / tunnel 862) → 1 per week.
+- Lists: 1,185 / 600 / 269 (cute) / 1,198 (power) → 1 in 4, power/danger only.
+- Gaming: NAME-origin secrets strongest (Pac-Man 1,303, Konami 1,273, Mario 1,264) → ~50 %, prefer NAME over logo/colour (Sonic 641); abstract tech STOPPED.
+- Look-alike danger (stonefish 221 at ~1 day): verdict 19.12. (≥ 800 → 1 in 5; < 400 → stopped). No new look-alike episode before.
+- Famous Thing Hidden Detail: STOPPED 16.12.
 - 0-VIEW RULE: an upload with < 20 views 24 h after its publish time counts as "not distributed" and is excluded from verdicts.
-- STOPPED: single-animal biography stories (crows, shrimp, shark), ancient history/disasters, gaming object-trivia, abstract hardware explanations, "not for resale", space mystery, cute-animal list promises.
+- STOPPED: hidden detail, single-animal biography stories, ancient history/disasters, gaming object-trivia, abstract hardware explanations, "not for resale", space mystery, cute-animal list promises.
 
 ## Do not
-- No lowercase/slug titles, no real-person faces, no brand mascots or agency logos as images, no old-disaster stories, no background in beat 2, no copied E. FRANK lists ("hunt humans", "defy physics", "fastest", "deadliest in America", "strangest natural enemies", "bully apex predators", "criminal gangs", "bizarre secret", "without sleep"), no Wildest Dose "rat"/"fish" look-alikes, no ferawild "nature kept it a secret" titles, no Facts Retold objects (White House scars, Air Force One operating room, shrinking products, American house features, old breakfasts), no fictional trends as fact.
+- No lowercase/slug titles, no real-person faces, no brand mascots or agency logos as images, no old-disaster stories, no background in beat 2, no copied E. FRANK lists ("stronger than you" is OK only with our own 5 picks; never "hunt humans", "defy physics", "fastest", "deadliest in America", "strangest natural enemies", "bully apex predators", "criminal gangs", "bizarre secret", "without sleep"), no Wildest Dose "rat"/"fish" look-alikes, no ferawild "nature kept it a secret" titles, no Facts Retold objects (White House scars, Air Force One operating room, shrinking products, American house features, old breakfasts), no fictional trends as fact.
 
 ## STRATEGIE 24.11. (Besitzer: „Videos gefallen mir nicht“) – GILT AB SOFORT
 - **Kein Wikimedia-B-Roll mehr.** Grund: Laborvideos mit eingebranntem Messtext, Skalenbalken, unscharf, Motiv passt nicht (Sternhimmel bei „lava“).

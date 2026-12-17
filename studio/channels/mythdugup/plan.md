@@ -1,7 +1,7 @@
-# Plan 2026-12-16
-Data (stats 16.12. 15:36 UTC): all-time best "Everyone Said Troy Was a Myth" 912. LEGEND PROVEN: 037 Mycenae 115 (distributed), 038 Hittites 8, 039 Minotaur 4 at ~23 h after publish (both NOT distributed). 040 House of David publishes 16.12. 19:30, 041 Herculaneum 17.12. News longs (separate task) 0–6 views each (Maryland 6, ARTEX 0).
-Verdict: 3 of the last 4 shorts not distributed → channel-level distribution problem, not a topic problem. The 18.12. run makes the final call: if 040 also has < 20 views 24 h after publish, the owner gets told the channel needs a restart/new concept (the AI-news longs on the same channel are the most likely cause of the confused audience signal).
-Competitors (16.12. scan, thumbnails only, unchanged): Stefan Milo 9.7× age-contrast thumb (adopted for 044), World of Antiquity 4.8× "myths busted" (idea bank), toldinstone 2.3× engineering ("How the Romans made 200-ton columns"). No new pattern adopted.
+# Plan 2026-12-17
+Data (stats 17.12. 11:13 UTC): all-time best "Everyone Said Troy Was a Myth" 912. LEGEND PROVEN: 037 Mycenae 115 (distributed); 038 Hittites 8, 039 Minotaur 4, 040 House of David 14 at ~16 h after publish → 3 in a row not distributed. 041 Herculaneum publishes 17.12. 19:30. News longs (separate task) still uploading: Maryland 6, ARTEX 2 views.
+Verdict: channel-level distribution failure (topic-independent: the same LEGEND format got 912 and 115 before). Most likely cause: the channel's audience signal is split between archaeology shorts and AI/tech news longs. Final call 18.12. – if 040 is still < 20 at 24 h, the owner is told the channel needs a restart/new concept, and short WRITING pauses (queue 041–043 still publishes).
+Competitors (17.12. scan, thumbnails looked at): Stefan Milo 9.9× (3.14M) age-contrast thumb "300,000 years old" vs "12,000 years old" with red underlines (adopted for 044), World of Antiquity 4.9× "myths busted" (idea bank), Logically Answered 8.2× business-collapse longs (only relevant to the separate news-long task).
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -21,17 +21,16 @@ Competitors (16.12. scan, thumbnails only, unchanged): Stefan Milo 9.7× age-con
 - Real people: generic figures/text only.
 
 ## Queue
-037 Mycenae (115) public; 038 (8) + 039 (4) not distributed; 040 House of David (16.12.) + 041 Herculaneum (17.12.) scheduled; 042-gilgamesh-flood written. Next writer number = 043 (043 Sutton Hoo, 044 Göbekli Tepe below).
+037 Mycenae (115) public; 038 (8), 039 (4), 040 (14) not distributed; 041 Herculaneum (17.12.) scheduled; 042-gilgamesh-flood + 043-sutton-hoo written. Next writer number = 044.
 
 ## Next 3 episodes
-1. 042-gilgamesh-flood – WRITTEN (publishes after 041). Nothing to do.
-2. 043-sutton-hoo – LEGEND PROVEN ("…'Just a Poem'" skeleton): "Beowulf's Gold Halls Were 'Just a Poem'. Then Sutton Hoo Was Dug. #shorts" – 1939, Basil Brown digs a mound at Sutton Hoo: a 27 m ship burial with gold-and-garnet treasure and the helmet, matching the ship funerals and gold of Beowulf-era poetry (2 sources: British Museum + National Trust). Last line "Proven: kings were buried like in the poem. Debated: who the king was (Rædwald?)." Vase-painting/mosaic style; frame 0 card "JUST A POEM?" over the helmet (own drawing).
-3. 044-gobekli-tepe – LEGEND PROVEN variant + AGE-CONTRAST first frame (experiment, Stefan Milo FxrCigeDQKw pattern, own topic/wording): "Everyone Said Farmers Built the First Temples. Then Göbekli Tepe Was Dug. #shorts" (≤ 70 chars; writer may shorten to "Temples Came After Farming. Then Göbekli Tepe Was Dug."). Facts (2 sources: Deutsches Archäologisches Institut + UNESCO): carved stone pillars ~11,600–12,000 years old built by hunter-gatherers, ~6,000+ years older than Stonehenge (writer computes from sourced dates), Klaus Schmidt's excavations from 1995. Frame 0: two big cards with a hand-drawn red underline "STONEHENGE: 5,000 YEARS" (small, top) and "THIS: 11,600 YEARS" (huge) over an own-drawn T-pillar with animal reliefs; green "PROVEN" stamp at the reveal. Last line "Proven: hunters built monuments first. Debated: what they used them for." Notebook style. No pseudo-archaeology (no lost-civilisation/alien claims).
-
-4. 045 – ONLY after the 18.12. verdict and only if LEGEND PROVEN is kept: MYTH BUSTED reverse format (idea bank). Do not write it before.
+GATE: before writing anything, check stats.md. If 040 House of David has < 20 views 24 h after its publish (16.12. 19:30) AND 041 is also < 20 at 24 h → DO NOT WRITE new shorts for this channel (the 3 queued shorts are enough until the owner decides). Otherwise write 044.
+1. 044-gobekli-tepe – LEGEND PROVEN variant + AGE-CONTRAST first frame (experiment, Stefan Milo FxrCigeDQKw pattern, own topic/wording): "Everyone Said Farmers Built the First Temples. Then Göbekli Tepe Was Dug. #shorts" (≤ 70 chars; writer may shorten to "Temples Came After Farming. Then Göbekli Tepe Was Dug."). Facts (2 sources: Deutsches Archäologisches Institut + UNESCO): carved stone pillars ~11,600–12,000 years old built by hunter-gatherers, ~6,000+ years older than Stonehenge (computed from sourced dates), Klaus Schmidt's excavations from 1995. Frame 0: two big cards with a hand-drawn red underline "STONEHENGE: 5,000 YEARS" (small, top) and "THIS: 11,600 YEARS" (huge) over an own-drawn T-pillar with animal reliefs; green "PROVEN" stamp at the reveal. Last line "Proven: hunters built monuments first. Debated: what they used them for." Notebook style. No pseudo-archaeology.
+2. 045 – ONLY after the 18.12. verdict and only if the channel is distributed again: MYTH BUSTED reverse format (idea bank). Do not write it before.
+3. No third episode planned until the 18.12. verdict.
 
 ## Experiments
-- LEGEND PROVEN (037–044): 038 (8) and 039 (4) not distributed; verdict 18.12. – avg of DISTRIBUTED ones ≥ 100 → main format for good; if 039 AND 040 are also < 20 (not distributed) → tell the owner the channel itself is not being distributed and needs a new concept/restart.
+- LEGEND PROVEN (037–044): 038 (8), 039 (4), 040 (14 at ~16 h) not distributed; FINAL verdict 18.12. – distributed avg ≥ 100 → main format; if 040 AND 041 < 20 at 24 h → owner gets told the channel needs a restart/new concept, writing pauses.
 - AGE-CONTRAST first frame (044): verdict 72 h after publish vs the LEGEND median.
 - 1 short/day (from 13.12.): verdict 20.12.
 - 0-VIEW RULE: an upload with < 20 views 24 h after its publish time counts as "not distributed" and is excluded from verdicts.
