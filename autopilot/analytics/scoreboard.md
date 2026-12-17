@@ -2,13 +2,13 @@
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (77 Videos)
+## Shorts (78 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 66 | 3646 | 2536 | 14240 | 55.6 | 84.7 | 445.0 |
+| 3 Fragen | 67 | 3620 | 2534 | 14240 | 55.6 | 84.7 | 445.0 |
 | 6+ Fragen | 3 | 1051 | 1051 | 1071 | 53.2 | 54.9 | 1.0 |
 | Karten-VS (TrueSize) | 6 | 939 | 1035 | 1221 | 48.4 | 79.1 | 3.0 |
 | Wahr/Falsch | 1 | 135 | 135 | 135 | 51.1 | 56.0 | 0 |
@@ -18,7 +18,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 70 | 3453 | 2404 | 14240 | 54.9 | 84.4 | 439.0 |
+| – | 71 | 3431 | 2317 | 14240 | 54.9 | 84.4 | 439.0 |
 | WHO'S IN THE DARK? | 2 | 2288 | 2288 | 2493 | 58.8 | 79.8 | 9.0 |
 | WHICH CAME FIRST? | 1 | 1071 | 1071 | 1071 | 59.7 | 42.0 | 0 |
 | GEOGRAPHY TRIVIA | 1 | 1051 | 1051 | 1051 | 46.1 | 61.9 | 0 |
@@ -30,7 +30,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 72 | 3421 | 2404 | 14240 | 55.0 | 84.2 | 448.0 |
+| comic | 73 | 3400 | 2317 | 14240 | 55.0 | 84.2 | 448.0 |
 | atlas | 1 | 1051 | 1051 | 1051 | 46.1 | 61.9 | 0 |
 | tvshow | 3 | 746 | 1032 | 1071 | 54.9 | 52.9 | 1.0 |
 | exam | 1 | 0 | 0 | 0 | – | 0.0 | 0 |
@@ -41,7 +41,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | brain-pulse.wav | 3 | 9940 | 8828 | 14240 | 55.5 | 93.1 | 101.0 |
 | game-show.wav | 19 | 2715 | 2492 | 8653 | 56.3 | 77.6 | 122.0 |
-| music-tension.wav | 47 | 3395 | 2317 | 14181 | 55.3 | 83.1 | 222.0 |
+| music-tension.wav | 48 | 3363 | 2284 | 14181 | 55.3 | 83.1 | 222.0 |
 | ladder-groove.wav | 1 | 1887 | 1887 | 1887 | 44.3 | 64.1 | 1.0 |
 | – | 1 | 1117 | 1117 | 1117 | – | – | 0 |
 | world-trip.wav | 6 | 939 | 1035 | 1221 | 48.4 | 79.1 | 3.0 |
@@ -54,7 +54,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | 12:00 | 19 | 4619 | 3732 | 14240 | 56.1 | 85.3 | 175.0 |
 | 18:00 | 3 | 3999 | 2493 | 8262 | 54.7 | 77.7 | 25.0 |
 | 16:00 | 26 | 2747 | 2079 | 14181 | 53.6 | 77.8 | 102.0 |
-| 21:00 | 25 | 2245 | 1956 | 5408 | 55.2 | 81.9 | 93.0 |
+| 21:00 | 26 | 2232 | 1953 | 5408 | 55.2 | 81.9 | 93.0 |
 | 14:00 | 2 | 1602 | 1602 | 2027 | 56.4 | 84.3 | 11.0 |
 
 ### Top 8 Shorts
