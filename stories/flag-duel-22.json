@@ -1,0 +1,128 @@
+{
+ "id": "flag-duel-22",
+ "type": "flagduel",
+ "title": "Who Is the NETHERLANDS? Left or Right?",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW – #23 TOMORROW",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "FRANCE",
+   "a": {
+    "flag": "fr",
+    "name": "France"
+   },
+   "b": {
+    "flag": "it",
+    "name": "Italy"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is France? Left, or right?",
+    "a": "Left! Blue at the pole."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-22/q1.mp3",
+   "aAudio": "audio/flag-duel-22/a1.mp3",
+   "thinkStart": 1.78,
+   "reveal": 3.78,
+   "moveEnd": 4.48,
+   "aStart": 4.33,
+   "end": 6.28
+  },
+  {
+   "level": "MEDIUM",
+   "target": "NETHERLANDS",
+   "a": {
+    "flag": "nl",
+    "name": "Netherlands"
+   },
+   "b": {
+    "flag": "py",
+    "name": "Paraguay"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is the Netherlands?",
+    "a": "Left! No emblem."
+   },
+   "think": 2.0,
+   "start": 6.28,
+   "qAudio": "audio/flag-duel-22/q2.mp3",
+   "aAudio": "audio/flag-duel-22/a2.mp3",
+   "thinkStart": 7.74,
+   "reveal": 9.74,
+   "moveEnd": 10.44,
+   "aStart": 10.29,
+   "end": 12.24
+  },
+  {
+   "level": "HARD",
+   "target": "VENEZUELA",
+   "a": {
+    "flag": "ec",
+    "name": "Ecuador"
+   },
+   "b": {
+    "flag": "ve",
+    "name": "Venezuela"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Venezuela?",
+    "a": "Right! Eight stars in an arc."
+   },
+   "think": 1.9,
+   "start": 12.24,
+   "qAudio": "audio/flag-duel-22/q3.mp3",
+   "aAudio": "audio/flag-duel-22/a3.mp3",
+   "thinkStart": 13.56,
+   "reveal": 15.46,
+   "moveEnd": 16.16,
+   "aStart": 16.01,
+   "end": 17.96
+  },
+  {
+   "level": "LEGEND",
+   "target": "LITHUANIA",
+   "a": {
+    "flag": "bo",
+    "name": "Bolivia"
+   },
+   "b": {
+    "flag": "lt",
+    "name": "Lithuania"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. Who is Lithuania?",
+    "a": "Right! Yellow on top. Follow for number twenty three!"
+   },
+   "think": 2.2,
+   "start": 17.96,
+   "qAudio": "audio/flag-duel-22/q4.mp3",
+   "aAudio": "audio/flag-duel-22/a4.mp3",
+   "thinkStart": 19.67,
+   "reveal": 21.87,
+   "moveEnd": 22.57,
+   "aStart": 22.42,
+   "end": 25.63
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 25.63
+}

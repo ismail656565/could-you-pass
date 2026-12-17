@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T20:11",
+ "fetched": "2026-12-17T06:18",
  "groups": {
   "short.format": {
    "6+ Fragen": {
@@ -22,8 +22,8 @@
    },
    "3 Fragen": {
     "n": 64,
-    "avgViews": 3713,
-    "medianViews": 2532,
+    "avgViews": 3718,
+    "medianViews": 2536,
     "bestViews": 14237,
     "stayed": 55.6,
     "avgPct": 84.7,
@@ -78,8 +78,8 @@
    },
    "–": {
     "n": 68,
-    "avgViews": 3511,
-    "medianViews": 2498,
+    "avgViews": 3515,
+    "medianViews": 2512,
     "bestViews": 14237,
     "stayed": 54.9,
     "avgPct": 84.4,
@@ -123,8 +123,8 @@
    },
    "WHO'S IN THE DARK?": {
     "n": 2,
-    "avgViews": 2278,
-    "medianViews": 2278,
+    "avgViews": 2284,
+    "medianViews": 2284,
     "bestViews": 2493,
     "stayed": 58.8,
     "avgPct": 79.8,
@@ -161,7 +161,7 @@
    },
    "comic": {
     "n": 70,
-    "avgViews": 3476,
+    "avgViews": 3480,
     "medianViews": 2492,
     "bestViews": 14237,
     "stayed": 55.0,
@@ -190,9 +190,9 @@
   "short.music": {
    "game-show.wav": {
     "n": 22,
-    "avgViews": 2450,
-    "medianViews": 2149,
-    "bestViews": 8647,
+    "avgViews": 2451,
+    "medianViews": 2150,
+    "bestViews": 8650,
     "stayed": 55.5,
     "avgPct": 76.0,
     "subs": 125.0
@@ -208,7 +208,7 @@
    },
    "brain-pulse.wav": {
     "n": 3,
-    "avgViews": 9937,
+    "avgViews": 9938,
     "medianViews": 8828,
     "bestViews": 14237,
     "stayed": 55.5,
@@ -217,18 +217,18 @@
    },
    "music-tension.wav": {
     "n": 46,
-    "avgViews": 3428,
+    "avgViews": 3434,
     "medianViews": 2405,
-    "bestViews": 14164,
+    "bestViews": 14179,
     "stayed": 55.3,
     "avgPct": 83.1,
     "subs": 222.0
    },
    "ladder-groove.wav": {
     "n": 1,
-    "avgViews": 1884,
-    "medianViews": 1884,
-    "bestViews": 1884,
+    "avgViews": 1887,
+    "medianViews": 1887,
+    "bestViews": 1887,
     "stayed": 44.3,
     "avgPct": 64.1,
     "subs": 1.0
@@ -237,8 +237,8 @@
   "short.slot": {
    "21:00": {
     "n": 27,
-    "avgViews": 2121,
-    "medianViews": 1938,
+    "avgViews": 2124,
+    "medianViews": 1944,
     "bestViews": 5408,
     "stayed": 54.8,
     "avgPct": 80.5,
@@ -246,17 +246,17 @@
    },
    "16:00": {
     "n": 26,
-    "avgViews": 2741,
-    "medianViews": 2068,
-    "bestViews": 14164,
+    "avgViews": 2744,
+    "medianViews": 2074,
+    "bestViews": 14179,
     "stayed": 53.6,
     "avgPct": 77.5,
     "subs": 104.0
    },
    "12:00": {
     "n": 18,
-    "avgViews": 4784,
-    "medianViews": 3901,
+    "avgViews": 4791,
+    "medianViews": 3928,
     "bestViews": 14237,
     "stayed": 56.1,
     "avgPct": 85.3,
@@ -266,7 +266,7 @@
     "n": 2,
     "avgViews": 1602,
     "medianViews": 1602,
-    "bestViews": 2026,
+    "bestViews": 2027,
     "stayed": 56.4,
     "avgPct": 84.3,
     "subs": 11.0
@@ -302,17 +302,17 @@
    },
    "50 Fragen": {
     "n": 2,
-    "avgViews": 107,
-    "medianViews": 107,
-    "bestViews": 112,
+    "avgViews": 108,
+    "medianViews": 108,
+    "bestViews": 113,
     "stayed": 61.1,
     "avgPct": 29.9,
     "subs": 0
    },
    "0 Fragen": {
     "n": 3,
-    "avgViews": 200,
-    "medianViews": 213,
+    "avgViews": 201,
+    "medianViews": 215,
     "bestViews": 223,
     "stayed": 61.0,
     "avgPct": 23.9,
@@ -340,9 +340,9 @@
    },
    "Sonstiges": {
     "n": 3,
-    "avgViews": 75,
-    "medianViews": 102,
-    "bestViews": 112,
+    "avgViews": 76,
+    "medianViews": 104,
+    "bestViews": 113,
     "stayed": 57.4,
     "avgPct": 33.1,
     "subs": 0
@@ -358,9 +358,9 @@
    },
    "Can-You-Pass-Test": {
     "n": 1,
-    "avgViews": 213,
-    "medianViews": 213,
-    "bestViews": 213,
+    "avgViews": 215,
+    "medianViews": 215,
+    "bestViews": 215,
     "stayed": 46.8,
     "avgPct": 25.6,
     "subs": 0
@@ -378,17 +378,17 @@
    },
    "exam": {
     "n": 3,
-    "avgViews": 50,
-    "medianViews": 35,
-    "bestViews": 102,
+    "avgViews": 51,
+    "medianViews": 37,
+    "bestViews": 104,
     "stayed": 61.6,
     "avgPct": 32.5,
     "subs": 0
    },
    "comic": {
     "n": 3,
-    "avgViews": 200,
-    "medianViews": 213,
+    "avgViews": 201,
+    "medianViews": 215,
     "bestViews": 223,
     "stayed": 61.0,
     "avgPct": 23.9,
@@ -407,9 +407,9 @@
    },
    "brain-pulse.wav": {
     "n": 3,
-    "avgViews": 83,
-    "medianViews": 102,
-    "bestViews": 112,
+    "avgViews": 85,
+    "medianViews": 104,
+    "bestViews": 113,
     "stayed": 63.6,
     "avgPct": 28.4,
     "subs": 0
@@ -425,9 +425,9 @@
    },
    "music-tension.wav": {
     "n": 1,
-    "avgViews": 213,
-    "medianViews": 213,
-    "bestViews": 213,
+    "avgViews": 215,
+    "medianViews": 215,
+    "bestViews": 215,
     "stayed": 46.8,
     "avgPct": 25.6,
     "subs": 0
@@ -471,7 +471,7 @@
    "avgPct": 56.31,
    "subs": 0.0,
    "durationSec": 50,
-   "ageDays": 29.2,
+   "ageDays": 29.4,
    "search": null
   },
   {
@@ -490,7 +490,7 @@
    "avgPct": 71.19,
    "subs": 2.0,
    "durationSec": 38,
-   "ageDays": 28.4,
+   "ageDays": 28.6,
    "search": null
   },
   {
@@ -509,7 +509,7 @@
    "avgPct": 68.68,
    "subs": 1.0,
    "durationSec": 41,
-   "ageDays": 28.2,
+   "ageDays": 28.4,
    "search": null
   },
   {
@@ -528,7 +528,7 @@
    "avgPct": 11.43,
    "subs": 0.0,
    "durationSec": 400,
-   "ageDays": 27.3,
+   "ageDays": 27.5,
    "search": null
   },
   {
@@ -547,7 +547,7 @@
    "avgPct": 71.87,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 27.2,
+   "ageDays": 27.4,
    "search": null
   },
   {
@@ -566,7 +566,7 @@
    "avgPct": 61.85000000000001,
    "subs": 0.0,
    "durationSec": 43,
-   "ageDays": 27.4,
+   "ageDays": 27.6,
    "search": null
   },
   {
@@ -585,7 +585,7 @@
    "avgPct": 73.69,
    "subs": 1.0,
    "durationSec": 36,
-   "ageDays": 26.2,
+   "ageDays": 26.4,
    "search": null
   },
   {
@@ -604,7 +604,7 @@
    "avgPct": 60.760000000000005,
    "subs": 1.0,
    "durationSec": 44,
-   "ageDays": 26.4,
+   "ageDays": 26.6,
    "search": null
   },
   {
@@ -623,7 +623,7 @@
    "avgPct": 74.29,
    "subs": 1.0,
    "durationSec": 36,
-   "ageDays": 25.2,
+   "ageDays": 25.4,
    "search": null
   },
   {
@@ -642,7 +642,7 @@
    "avgPct": 42.05,
    "subs": 0.0,
    "durationSec": 42,
-   "ageDays": 25.4,
+   "ageDays": 25.6,
    "search": null
   },
   {
@@ -656,12 +656,12 @@
    "layout": "tvshow",
    "music": "brain-pulse.wav",
    "slot": "14:00",
-   "publicViews": 112.0,
+   "publicViews": 113.0,
    "engagedShare": 0.559,
    "avgPct": 27.02,
    "subs": 0.0,
    "durationSec": 664,
-   "ageDays": 25.5,
+   "ageDays": 25.7,
    "search": null
   },
   {
@@ -675,12 +675,12 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "16:00",
-   "publicViews": 3888.0,
+   "publicViews": 3889.0,
    "engagedShare": 0.557,
    "avgPct": 84.37,
    "subs": 20.0,
    "durationSec": 34,
-   "ageDays": 24.4,
+   "ageDays": 24.6,
    "search": null
   },
   {
@@ -699,7 +699,7 @@
    "avgPct": 80.27,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 24.2,
+   "ageDays": 24.4,
    "search": null
   },
   {
@@ -718,7 +718,7 @@
    "avgPct": 80.72,
    "subs": 13.0,
    "durationSec": 34,
-   "ageDays": 23.4,
+   "ageDays": 23.6,
    "search": null
   },
   {
@@ -737,7 +737,7 @@
    "avgPct": 83.83,
    "subs": 1.0,
    "durationSec": 36,
-   "ageDays": 23.2,
+   "ageDays": 23.4,
    "search": null
   },
   {
@@ -756,7 +756,7 @@
    "avgPct": 94.32,
    "subs": 2.0,
    "durationSec": 35,
-   "ageDays": 22.4,
+   "ageDays": 22.6,
    "search": null
   },
   {
@@ -770,12 +770,12 @@
    "layout": "exam",
    "music": "brain-pulse.wav",
    "slot": "14:00",
-   "publicViews": 35.0,
+   "publicViews": 37.0,
    "engagedShare": 0.686,
    "avgPct": 25.480000000000004,
    "subs": 0.0,
    "durationSec": 270,
-   "ageDays": 22.5,
+   "ageDays": 22.7,
    "search": null
   },
   {
@@ -794,7 +794,7 @@
    "avgPct": 90.81,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 22.2,
+   "ageDays": 22.4,
    "search": null
   },
   {
@@ -813,7 +813,7 @@
    "avgPct": 89.4,
    "subs": 4.0,
    "durationSec": 29,
-   "ageDays": 21.2,
+   "ageDays": 21.4,
    "search": null
   },
   {
@@ -832,7 +832,7 @@
    "avgPct": 55.99000000000001,
    "subs": 0.0,
    "durationSec": 44,
-   "ageDays": 21.4,
+   "ageDays": 21.6,
    "search": null
   },
   {
@@ -846,12 +846,12 @@
    "layout": "exam",
    "music": "brain-pulse.wav",
    "slot": "14:00",
-   "publicViews": 102.0,
+   "publicViews": 104.0,
    "engagedShare": 0.663,
    "avgPct": 32.7,
    "subs": 0.0,
    "durationSec": 662,
-   "ageDays": 20.5,
+   "ageDays": 20.7,
    "search": null
   },
   {
@@ -870,7 +870,7 @@
    "avgPct": 88.16,
    "subs": 5.0,
    "durationSec": 28,
-   "ageDays": 20.4,
+   "ageDays": 20.6,
    "search": null
   },
   {
@@ -889,7 +889,7 @@
    "avgPct": 99.25,
    "subs": 8.0,
    "durationSec": 30,
-   "ageDays": 20.2,
+   "ageDays": 20.4,
    "search": null
   },
   {
@@ -908,7 +908,7 @@
    "avgPct": 88.99,
    "subs": 6.0,
    "durationSec": 29,
-   "ageDays": 20.3,
+   "ageDays": 20.5,
    "search": null
   },
   {
@@ -922,12 +922,12 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "16:00",
-   "publicViews": 8647.0,
+   "publicViews": 8650.0,
    "engagedShare": 0.58,
    "avgPct": 91.68,
    "subs": 16.0,
    "durationSec": 28,
-   "ageDays": 19.4,
+   "ageDays": 19.6,
    "search": null
   },
   {
@@ -946,7 +946,7 @@
    "avgPct": 90.77,
    "subs": 59.0,
    "durationSec": 30,
-   "ageDays": 19.6,
+   "ageDays": 19.8,
    "search": null
   },
   {
@@ -965,7 +965,7 @@
    "avgPct": 89.52,
    "subs": 9.0,
    "durationSec": 29,
-   "ageDays": 19.2,
+   "ageDays": 19.4,
    "search": null
   },
   {
@@ -984,7 +984,7 @@
    "avgPct": 28.09,
    "subs": 0.0,
    "durationSec": 646,
-   "ageDays": 18.5,
+   "ageDays": 18.7,
    "search": null
   },
   {
@@ -1003,7 +1003,7 @@
    "avgPct": 84.96,
    "subs": 6.0,
    "durationSec": 29,
-   "ageDays": 18.4,
+   "ageDays": 18.6,
    "search": null
   },
   {
@@ -1017,12 +1017,12 @@
    "layout": "comic",
    "music": "brain-pulse.wav",
    "slot": "12:00",
-   "publicViews": 6745.0,
+   "publicViews": 6750.0,
    "engagedShare": 0.555,
    "avgPct": 92.91,
    "subs": 7.0,
    "durationSec": 29,
-   "ageDays": 18.6,
+   "ageDays": 18.8,
    "search": null
   },
   {
@@ -1041,7 +1041,7 @@
    "avgPct": 89.9,
    "subs": 15.0,
    "durationSec": 30,
-   "ageDays": 18.2,
+   "ageDays": 18.4,
    "search": null
   },
   {
@@ -1060,7 +1060,7 @@
    "avgPct": 99.5,
    "subs": 0.0,
    "durationSec": 27,
-   "ageDays": 17.4,
+   "ageDays": 17.6,
    "search": null
   },
   {
@@ -1079,7 +1079,7 @@
    "avgPct": 95.64,
    "subs": 35.0,
    "durationSec": 28,
-   "ageDays": 17.6,
+   "ageDays": 17.8,
    "search": null
   },
   {
@@ -1098,7 +1098,7 @@
    "avgPct": 88.83,
    "subs": 7.0,
    "durationSec": 28,
-   "ageDays": 17.2,
+   "ageDays": 17.4,
    "search": null
   },
   {
@@ -1112,12 +1112,12 @@
    "layout": "comic",
    "music": "game-show.wav",
    "slot": "14:00",
-   "publicViews": 2026.0,
+   "publicViews": 2027.0,
    "engagedShare": 0.558,
    "avgPct": 84.57,
    "subs": 10.0,
    "durationSec": 29,
-   "ageDays": 17.5,
+   "ageDays": 17.7,
    "search": null
   },
   {
@@ -1136,7 +1136,7 @@
    "avgPct": 86.43,
    "subs": 3.0,
    "durationSec": 27,
-   "ageDays": 16.4,
+   "ageDays": 16.6,
    "search": null
   },
   {
@@ -1155,7 +1155,7 @@
    "avgPct": 89.12,
    "subs": 7.0,
    "durationSec": 29,
-   "ageDays": 16.6,
+   "ageDays": 16.8,
    "search": null
   },
   {
@@ -1174,7 +1174,7 @@
    "avgPct": 84.67,
    "subs": 8.0,
    "durationSec": 29,
-   "ageDays": 16.2,
+   "ageDays": 16.4,
    "search": null
   },
   {
@@ -1193,7 +1193,7 @@
    "avgPct": 84.09,
    "subs": 1.0,
    "durationSec": 30,
-   "ageDays": 16.5,
+   "ageDays": 16.7,
    "search": null
   },
   {
@@ -1212,7 +1212,7 @@
    "avgPct": 77.96,
    "subs": 0.0,
    "durationSec": 28,
-   "ageDays": 15.4,
+   "ageDays": 15.6,
    "search": null
   },
   {
@@ -1231,7 +1231,7 @@
    "avgPct": 70.81,
    "subs": 3.0,
    "durationSec": 29,
-   "ageDays": 15.4,
+   "ageDays": 15.6,
    "search": null
   },
   {
@@ -1250,7 +1250,7 @@
    "avgPct": 75.85,
    "subs": 2.0,
    "durationSec": 28,
-   "ageDays": 15.6,
+   "ageDays": 15.8,
    "search": null
   },
   {
@@ -1269,7 +1269,7 @@
    "avgPct": 81.47,
    "subs": 2.0,
    "durationSec": 28,
-   "ageDays": 15.2,
+   "ageDays": 15.4,
    "search": null
   },
   {
@@ -1288,7 +1288,7 @@
    "avgPct": 39.45,
    "subs": 0.0,
    "durationSec": 366,
-   "ageDays": 15.5,
+   "ageDays": 15.7,
    "search": null
   },
   {
@@ -1307,7 +1307,7 @@
    "avgPct": 81.17,
    "subs": 4.0,
    "durationSec": 28,
-   "ageDays": 14.4,
+   "ageDays": 14.6,
    "search": null
   },
   {
@@ -1326,7 +1326,7 @@
    "avgPct": 83.48,
    "subs": 6.0,
    "durationSec": 29,
-   "ageDays": 14.6,
+   "ageDays": 14.8,
    "search": null
   },
   {
@@ -1345,7 +1345,7 @@
    "avgPct": 80.86,
    "subs": 2.0,
    "durationSec": 29,
-   "ageDays": 14.2,
+   "ageDays": 14.4,
    "search": null
   },
   {
@@ -1364,7 +1364,7 @@
    "avgPct": 89.7,
    "subs": 18.0,
    "durationSec": 30,
-   "ageDays": 13.6,
+   "ageDays": 13.8,
    "search": null
   },
   {
@@ -1383,7 +1383,7 @@
    "avgPct": 73.26,
    "subs": 2.0,
    "durationSec": 29,
-   "ageDays": 13.2,
+   "ageDays": 13.4,
    "search": null
   },
   {
@@ -1402,7 +1402,7 @@
    "avgPct": 92.26,
    "subs": 16.0,
    "durationSec": 29,
-   "ageDays": 13.4,
+   "ageDays": 13.6,
    "search": null
   },
   {
@@ -1421,7 +1421,7 @@
    "avgPct": 80.86,
    "subs": 11.0,
    "durationSec": 28,
-   "ageDays": 12.6,
+   "ageDays": 12.8,
    "search": null
   },
   {
@@ -1440,7 +1440,7 @@
    "avgPct": 70.03,
    "subs": 6.0,
    "durationSec": 49,
-   "ageDays": 12.4,
+   "ageDays": 12.6,
    "search": null
   },
   {
@@ -1459,7 +1459,7 @@
    "avgPct": 97.6,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 12.5,
+   "ageDays": 12.7,
    "search": null
   },
   {
@@ -1473,12 +1473,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 7764.0,
+   "publicViews": 7765.0,
    "engagedShare": 0.528,
    "avgPct": 85.68,
    "subs": 11.0,
    "durationSec": 29,
-   "ageDays": 11.6,
+   "ageDays": 11.8,
    "search": null
   },
   {
@@ -1497,7 +1497,7 @@
    "avgPct": 68.8,
    "subs": 3.0,
    "durationSec": 38,
-   "ageDays": 11.4,
+   "ageDays": 11.6,
    "search": null
   },
   {
@@ -1516,7 +1516,7 @@
    "avgPct": 85.57,
    "subs": 7.0,
    "durationSec": 35,
-   "ageDays": 11.2,
+   "ageDays": 11.4,
    "search": null
   },
   {
@@ -1530,12 +1530,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "14:00",
-   "publicViews": 213.0,
+   "publicViews": 215.0,
    "engagedShare": 0.468,
    "avgPct": 25.569999999999997,
    "subs": 0.0,
    "durationSec": 327,
-   "ageDays": 11.5,
+   "ageDays": 11.7,
    "search": null
   },
   {
@@ -1554,7 +1554,7 @@
    "avgPct": 78.44,
    "subs": 1.0,
    "durationSec": 29,
-   "ageDays": 10.6,
+   "ageDays": 10.8,
    "search": null
   },
   {
@@ -1573,7 +1573,7 @@
    "avgPct": 73.14,
    "subs": 3.0,
    "durationSec": 35,
-   "ageDays": 10.2,
+   "ageDays": 10.4,
    "search": null
   },
   {
@@ -1592,7 +1592,7 @@
    "avgPct": 89.58,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 10.5,
+   "ageDays": 10.7,
    "search": null
   },
   {
@@ -1606,12 +1606,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 4635.0,
+   "publicViews": 4637.0,
    "engagedShare": 0.6,
-   "avgPct": 76.67,
+   "avgPct": 76.66,
    "subs": 9.0,
    "durationSec": 36,
-   "ageDays": 9.6,
+   "ageDays": 9.8,
    "search": null
   },
   {
@@ -1630,7 +1630,7 @@
    "avgPct": 18.17,
    "subs": 1.0,
    "durationSec": 578,
-   "ageDays": 9.5,
+   "ageDays": 9.7,
    "search": null
   },
   {
@@ -1644,12 +1644,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 3730.0,
+   "publicViews": 3733.0,
    "engagedShare": 0.589,
    "avgPct": 85.54,
    "subs": 6.0,
    "durationSec": 31,
-   "ageDays": 9.2,
+   "ageDays": 9.4,
    "search": null
   },
   {
@@ -1663,12 +1663,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 4293.0,
+   "publicViews": 4294.0,
    "engagedShare": 0.578,
    "avgPct": 84.29,
    "subs": 6.0,
    "durationSec": 35,
-   "ageDays": 9.4,
+   "ageDays": 9.6,
    "search": null
   },
   {
@@ -1682,12 +1682,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 1082.0,
+   "publicViews": 1085.0,
    "engagedShare": 0.501,
    "avgPct": 81.73,
    "subs": 1.0,
    "durationSec": 30,
-   "ageDays": 8.4,
+   "ageDays": 8.6,
    "search": null
   },
   {
@@ -1701,12 +1701,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1260.0,
+   "publicViews": 1264.0,
    "engagedShare": 0.548,
    "avgPct": 80.32,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 8.6,
+   "ageDays": 8.8,
    "search": null
   },
   {
@@ -1720,12 +1720,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1129.0,
+   "publicViews": 1130.0,
    "engagedShare": 0.574,
    "avgPct": 64.98,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 8.2,
+   "ageDays": 8.4,
    "search": null
   },
   {
@@ -1739,12 +1739,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1588.0,
+   "publicViews": 1591.0,
    "engagedShare": 0.603,
    "avgPct": 60.42999999999999,
    "subs": 0.0,
    "durationSec": 41,
-   "ageDays": 7.6,
+   "ageDays": 7.8,
    "search": null
   },
   {
@@ -1758,12 +1758,12 @@
    "layout": "comic",
    "music": "ladder-groove.wav",
    "slot": "16:00",
-   "publicViews": 1884.0,
+   "publicViews": 1887.0,
    "engagedShare": 0.443,
    "avgPct": 64.12,
    "subs": 1.0,
    "durationSec": 46,
-   "ageDays": 7.4,
+   "ageDays": 7.6,
    "search": null
   },
   {
@@ -1777,12 +1777,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1300.0,
+   "publicViews": 1305.0,
    "engagedShare": 0.605,
    "avgPct": 71.43,
    "subs": 1.0,
    "durationSec": 37,
-   "ageDays": 7.2,
+   "ageDays": 7.4,
    "search": null
   },
   {
@@ -1796,12 +1796,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1239.0,
+   "publicViews": 1245.0,
    "engagedShare": 0.607,
-   "avgPct": 68.51,
+   "avgPct": 68.53,
    "subs": 2.0,
    "durationSec": 41,
-   "ageDays": 6.6,
+   "ageDays": 6.8,
    "search": null
   },
   {
@@ -1815,12 +1815,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1801.0,
+   "publicViews": 1813.0,
    "engagedShare": 0.609,
    "avgPct": 75.88,
    "subs": 2.0,
    "durationSec": 36,
-   "ageDays": 6.2,
+   "ageDays": 6.4,
    "search": null
   },
   {
@@ -1834,12 +1834,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 1408.0,
+   "publicViews": 1414.0,
    "engagedShare": 0.535,
    "avgPct": 78.98,
    "subs": 5.0,
    "durationSec": 34,
-   "ageDays": 6.4,
+   "ageDays": 6.6,
    "search": null
   },
   {
@@ -1853,12 +1853,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 4830.0,
+   "publicViews": 4841.0,
    "engagedShare": 0.562,
-   "avgPct": 87.51,
+   "avgPct": 87.59,
    "subs": 2.0,
    "durationSec": 26,
-   "ageDays": 5.6,
+   "ageDays": 5.8,
    "search": null
   },
   {
@@ -1872,12 +1872,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 4531.0,
+   "publicViews": 4536.0,
    "engagedShare": 0.518,
-   "avgPct": 93.45,
+   "avgPct": 93.47,
    "subs": 6.0,
    "durationSec": 26,
-   "ageDays": 5.2,
+   "ageDays": 5.4,
    "search": null
   },
   {
@@ -1891,12 +1891,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 14164.0,
+   "publicViews": 14179.0,
    "engagedShare": 0.485,
-   "avgPct": 93.68,
+   "avgPct": 93.69,
    "subs": 7.0,
    "durationSec": 26,
-   "ageDays": 5.4,
+   "ageDays": 5.6,
    "search": null
   },
   {
@@ -1910,12 +1910,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 2246.0,
+   "publicViews": 2252.0,
    "engagedShare": 0.534,
-   "avgPct": 104.0,
+   "avgPct": 104.02,
    "subs": 0.0,
    "durationSec": 26,
-   "ageDays": 4.6,
+   "ageDays": 4.8,
    "search": null
   },
   {
@@ -1929,12 +1929,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 2531.0,
+   "publicViews": 2539.0,
    "engagedShare": 0.468,
-   "avgPct": 82.22,
+   "avgPct": 82.26,
    "subs": 2.0,
    "durationSec": 27,
-   "ageDays": 4.2,
+   "ageDays": 4.4,
    "search": null
   },
   {
@@ -1948,12 +1948,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 3438.0,
+   "publicViews": 3448.0,
    "engagedShare": 0.5,
-   "avgPct": 92.55,
+   "avgPct": 92.52,
    "subs": 0.0,
    "durationSec": 26,
-   "ageDays": 4.4,
+   "ageDays": 4.6,
    "search": null
   },
   {
@@ -1967,12 +1967,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 4192.0,
+   "publicViews": 4210.0,
    "engagedShare": 0.529,
    "avgPct": 88.34,
    "subs": 5.0,
    "durationSec": 26,
-   "ageDays": 3.6,
+   "ageDays": 3.8,
    "search": 196
   },
   {
@@ -1986,12 +1986,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 2062.0,
+   "publicViews": 2074.0,
    "engagedShare": 0.561,
    "avgPct": 89.59,
    "subs": 3.0,
    "durationSec": 29,
-   "ageDays": 3.4,
+   "ageDays": 3.6,
    "search": 64
   },
   {
@@ -2005,12 +2005,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1938.0,
+   "publicViews": 1944.0,
    "engagedShare": 0.541,
    "avgPct": 86.4,
    "subs": 3.0,
    "durationSec": 27,
-   "ageDays": 3.2,
+   "ageDays": 3.4,
    "search": 73
   },
   {
@@ -2024,12 +2024,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1358.0,
+   "publicViews": 1393.0,
    "engagedShare": 0.592,
    "avgPct": 77.86,
    "subs": 3.0,
    "durationSec": 28,
-   "ageDays": 2.2,
+   "ageDays": 2.4,
    "search": 39
   },
   {
@@ -2043,12 +2043,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 3574.0,
+   "publicViews": 3647.0,
    "engagedShare": 0.54,
    "avgPct": 106.79,
    "subs": 0.0,
    "durationSec": 28,
-   "ageDays": 2.6,
+   "ageDays": 2.8,
    "search": 70
   },
   {
@@ -2062,12 +2062,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 2503.0,
+   "publicViews": 2534.0,
    "engagedShare": 0.516,
    "avgPct": 111.77999999999999,
    "subs": 0.0,
    "durationSec": 27,
-   "ageDays": 2.4,
+   "ageDays": 2.6,
    "search": 48
   },
   {
@@ -2086,7 +2086,7 @@
    "avgPct": 0.0,
    "subs": 0.0,
    "durationSec": 8,
-   "ageDays": 18.4,
+   "ageDays": 18.6,
    "search": null
   }
  ]

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T01:28",
+ "built": "2026-12-17T06:22",
  "notes": {
   "impressions/ctr": "unavailable – YouTube Analytics liefert im bestehenden Abruf HttpError 400; Werte nur aus Studio-Screenshots (learnings.md)",
   "shares": "unavailable – wird im bestehenden Abruf nicht abgefragt",
@@ -30,15 +30,15 @@
   },
   "other": {
    "uploads": 9,
-   "median72h": 990.5,
-   "median72hN": 8,
+   "median72h": 1016,
+   "median72hN": 9,
    "avgStayed": 0.519,
    "subsPer1k": 0.56
   },
   "missingsymbol": {
    "uploads": 13,
-   "median72h": 3014.5,
-   "median72hN": 12,
+   "median72h": 2484,
+   "median72hN": 13,
    "avgStayed": 0.557,
    "subsPer1k": 1.82
   },
@@ -110,7 +110,7 @@
    "title": "Flag Quiz #16: Which One Is Tanzania? Can You Get 5/5? 🌍 #shorts",
    "published": "2026-12-09T11:00:24Z",
    "lengthSec": 41,
-   "publicViews": "1588",
+   "publicViews": "1591",
    "views": 1584,
    "engagedViews": 955,
    "stayedToWatch": 0.603,
@@ -128,7 +128,7 @@
     "24h": 1081,
     "72h": 1567,
     "7d": 1588,
-    "14d": 1588
+    "14d": 1591
    }
   },
   {
@@ -182,11 +182,11 @@
    "title": "Real or Fake Flag? #14 Asia Edition – You Asked for It 🧐 #shorts",
    "published": "2026-12-12T20:00:29Z",
    "lengthSec": 27,
-   "publicViews": "2531",
+   "publicViews": "2539",
    "views": 2498,
    "engagedViews": 1170,
    "stayedToWatch": 0.468,
-   "avgPercentViewed": 82.22,
+   "avgPercentViewed": 82.26,
    "avgViewDurationSec": 22,
    "likes": 8,
    "comments": 1,
@@ -199,7 +199,7 @@
    "viewsAt": {
     "24h": 2382,
     "72h": 2497,
-    "7d": 2531,
+    "7d": 2539,
     "14d": "unavailable"
    }
   },
@@ -224,7 +224,7 @@
    "title": "Flag Quiz: Left or Right? Only 1 in 10 Get 4/4 🌍 #shorts",
    "published": "2026-11-22T15:00:06Z",
    "lengthSec": 34,
-   "publicViews": "3888",
+   "publicViews": "3889",
    "views": 3887,
    "engagedViews": 2166,
    "stayedToWatch": 0.557,
@@ -493,7 +493,7 @@
    "title": "Upside Down Flag Quiz #1: Spot the Real Canada 🙃 #shorts",
    "published": "2026-11-29T13:00:24Z",
    "lengthSec": 29,
-   "publicViews": "2026",
+   "publicViews": "2027",
    "views": 2025,
    "engagedViews": 1130,
    "stayedToWatch": 0.558,
@@ -535,7 +535,7 @@
    "title": "Flag Quiz #13: Which One Is Finland? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-12-05T11:00:13Z",
    "lengthSec": 29,
-   "publicViews": "7764",
+   "publicViews": "7765",
    "views": 7760,
    "engagedViews": 4100,
    "stayedToWatch": 0.528,
@@ -553,7 +553,7 @@
     "24h": 6735,
     "72h": 7649,
     "7d": 7750,
-    "14d": 7764
+    "14d": 7765
    }
   },
   {
@@ -577,7 +577,7 @@
    "title": "Black and White Flag Quiz #1: Can You Get 4/4? ⚫⚪ #shorts",
    "published": "2026-12-08T15:00:21Z",
    "lengthSec": 30,
-   "publicViews": "1082",
+   "publicViews": "1085",
    "views": 1078,
    "engagedViews": 540,
    "stayedToWatch": 0.501,
@@ -595,7 +595,7 @@
     "24h": 1013,
     "72h": 1030,
     "7d": 1078,
-    "14d": 1082
+    "14d": 1085
    }
   },
   {
@@ -619,11 +619,11 @@
    "title": "Flag Quiz #19: Which One Is Malaysia? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-12T11:00:20Z",
    "lengthSec": 26,
-   "publicViews": "2246",
+   "publicViews": "2252",
    "views": 2223,
    "engagedViews": 1188,
    "stayedToWatch": 0.534,
-   "avgPercentViewed": 104,
+   "avgPercentViewed": 104.02,
    "avgViewDurationSec": 27,
    "likes": 12,
    "comments": 2,
@@ -636,7 +636,7 @@
    "viewsAt": {
     "24h": 2017,
     "72h": 2229,
-    "7d": 2246,
+    "7d": 2252,
     "14d": "unavailable"
    }
   },
@@ -737,11 +737,11 @@
    "title": "Flag Quiz: Which Color Is Wrong? #4 Spot the Real Germany 🎨 #shorts",
    "published": "2026-12-12T15:00:39Z",
    "lengthSec": 26,
-   "publicViews": "3438",
+   "publicViews": "3448",
    "views": 3418,
    "engagedViews": 1710,
    "stayedToWatch": 0.5,
-   "avgPercentViewed": 92.55,
+   "avgPercentViewed": 92.52,
    "avgViewDurationSec": 24,
    "likes": 13,
    "comments": 2,
@@ -754,7 +754,7 @@
    "viewsAt": {
     "24h": 3251,
     "72h": 3413,
-    "7d": 3438,
+    "7d": 3448,
     "14d": "unavailable"
    }
   },
@@ -856,11 +856,11 @@
    "title": "Flag Quiz #15: Which One Is Luxembourg? Can You Get 5/5? 🌍 #shorts",
    "published": "2026-12-07T11:00:11Z",
    "lengthSec": 36,
-   "publicViews": "4635",
+   "publicViews": "4637",
    "views": 4633,
    "engagedViews": 2778,
    "stayedToWatch": 0.6,
-   "avgPercentViewed": 76.67,
+   "avgPercentViewed": 76.66,
    "avgViewDurationSec": 27,
    "likes": 31,
    "comments": 4,
@@ -874,7 +874,7 @@
     "24h": 3733,
     "72h": 4524,
     "7d": 4628,
-    "14d": 4635
+    "14d": 4637
    }
   },
   {
@@ -942,11 +942,11 @@
    "title": "Flag Quiz #17: Which One Is Kenya? Can You Get 5/5? 🌍 #shorts",
    "published": "2026-12-10T11:00:03Z",
    "lengthSec": 41,
-   "publicViews": "1239",
+   "publicViews": "1245",
    "views": 1232,
    "engagedViews": 748,
    "stayedToWatch": 0.607,
-   "avgPercentViewed": 68.51,
+   "avgPercentViewed": 68.53,
    "avgViewDurationSec": 28,
    "likes": 18,
    "comments": 2,
@@ -959,8 +959,8 @@
    "viewsAt": {
     "24h": 854,
     "72h": 1222,
-    "7d": 1239,
-    "14d": 1239
+    "7d": 1245,
+    "14d": 1245
    }
   },
   {
@@ -1018,7 +1018,7 @@
    "title": "Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts",
    "published": "2026-12-07T20:00:33Z",
    "lengthSec": 31,
-   "publicViews": "3730",
+   "publicViews": "3733",
    "views": 3729,
    "engagedViews": 2198,
    "stayedToWatch": 0.589,
@@ -1036,7 +1036,7 @@
     "24h": 2606,
     "72h": 3657,
     "7d": 3729,
-    "14d": 3730
+    "14d": 3733
    }
   },
   {
@@ -1159,7 +1159,7 @@
    "title": "Test Your IQ: 12 Hard Riddles – Can You Solve 5? 🧠",
    "published": "2026-11-24T13:00:06Z",
    "lengthSec": 270,
-   "publicViews": "35",
+   "publicViews": "37",
    "views": 35,
    "engagedViews": 24,
    "stayedToWatch": 0.686,
@@ -1508,7 +1508,7 @@
    "title": "Upside Down Flag Quiz #7: Spot the Real Brazil – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-14T11:00:34Z",
    "lengthSec": 28,
-   "publicViews": "3574",
+   "publicViews": "3647",
    "views": 2704,
    "engagedViews": 1460,
    "stayedToWatch": 0.54,
@@ -1531,7 +1531,7 @@
    },
    "viewsAt": {
     "24h": 2766,
-    "72h": 3574,
+    "72h": 3647,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -1597,7 +1597,7 @@
    "title": "Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts",
    "published": "2026-12-09T15:00:07Z",
    "lengthSec": 46,
-   "publicViews": "1884",
+   "publicViews": "1887",
    "views": 1882,
    "engagedViews": 833,
    "stayedToWatch": 0.443,
@@ -1615,7 +1615,7 @@
     "24h": 1208,
     "72h": 1832,
     "7d": 1884,
-    "14d": 1884
+    "14d": 1887
    }
   },
   {
@@ -1668,7 +1668,7 @@
    "title": "Real or Fake Flag? #15 Spot the Real Bahrain – Can You Get 4/4? 🧐 #shorts",
    "published": "2026-12-14T20:00:21Z",
    "lengthSec": 28,
-   "publicViews": "1358",
+   "publicViews": "1393",
    "views": 1160,
    "engagedViews": 687,
    "stayedToWatch": 0.592,
@@ -1691,7 +1691,7 @@
    },
    "viewsAt": {
     "24h": 1209,
-    "72h": 1358,
+    "72h": 1393,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -1856,7 +1856,7 @@
    "title": "Missing Symbol Flag Quiz #2: Spot the Real Uganda 🔍 #shorts",
    "published": "2026-11-28T11:00:27Z",
    "lengthSec": 29,
-   "publicViews": "6745",
+   "publicViews": "6750",
    "views": 6745,
    "engagedViews": 3744,
    "stayedToWatch": 0.555,
@@ -2003,7 +2003,7 @@
    "title": "Flag Detective #1: Can You Solve All 5 Cases? 🔎 #shorts",
    "published": "2026-12-15T15:00:13Z",
    "lengthSec": 28,
-   "publicViews": "1065",
+   "publicViews": "1102",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -2019,7 +2019,7 @@
    "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 1065,
-    "72h": "unavailable",
+    "72h": 1102,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -2079,7 +2079,7 @@
    "title": "Missing Symbol Flag Quiz #13: Spot the Real Liberia – Can You Get 4/4? 🔍 #shorts",
    "published": "2026-12-15T20:00:07Z",
    "lengthSec": 28,
-   "publicViews": "1678",
+   "publicViews": "1808",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -2095,7 +2095,7 @@
    "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 1678,
-    "72h": "unavailable",
+    "72h": 1808,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -2121,7 +2121,7 @@
    "title": "Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-11-27T15:00:39Z",
    "lengthSec": 28,
-   "publicViews": "8647",
+   "publicViews": "8650",
    "views": 8636,
    "engagedViews": 5011,
    "stayedToWatch": 0.58,
@@ -2154,7 +2154,7 @@
    "title": "Thanksgiving Trivia Quiz 🦃 50 Questions – Can You Get 40?",
    "published": "2026-11-21T13:00:11Z",
    "lengthSec": 664,
-   "publicViews": "112",
+   "publicViews": "113",
    "views": 111,
    "engagedViews": 62,
    "stayedToWatch": 0.559,
@@ -2275,7 +2275,7 @@
    "title": "Real or Fake Flag? #12 Spot the Real Armenia – You Asked for It 🧐 #shorts",
    "published": "2026-12-08T20:00:28Z",
    "lengthSec": 36,
-   "publicViews": "1129",
+   "publicViews": "1130",
    "views": 1125,
    "engagedViews": 646,
    "stayedToWatch": 0.574,
@@ -2293,7 +2293,7 @@
     "24h": 999,
     "72h": 1087,
     "7d": 1125,
-    "14d": 1129
+    "14d": 1130
    }
   },
   {
@@ -2385,7 +2385,7 @@
    "title": "Missing Symbol Flag Quiz #9: Spot the Real Kenya – Can You Get 5/5? 🔍 #shorts",
    "published": "2026-12-08T11:00:22Z",
    "lengthSec": 36,
-   "publicViews": "1260",
+   "publicViews": "1264",
    "views": 1258,
    "engagedViews": 690,
    "stayedToWatch": 0.548,
@@ -2403,7 +2403,7 @@
     "24h": 1181,
     "72h": 1228,
     "7d": 1258,
-    "14d": 1260
+    "14d": 1264
    }
   },
   {
@@ -2461,7 +2461,7 @@
    "title": "Upside Down Flag Quiz #8: Spot the Real Finland – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-16T11:00:25Z",
    "lengthSec": 28,
-   "publicViews": "978",
+   "publicViews": "1083",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -2476,7 +2476,7 @@
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": "unavailable",
+    "24h": 1083,
     "72h": "unavailable",
     "7d": "unavailable",
     "14d": "unavailable"
@@ -2571,7 +2571,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #shorts",
    "published": "2026-12-14T15:00:23Z",
    "lengthSec": 27,
-   "publicViews": "2503",
+   "publicViews": "2534",
    "views": 1604,
    "engagedViews": 828,
    "stayedToWatch": 0.516,
@@ -2594,7 +2594,7 @@
    },
    "viewsAt": {
     "24h": 1814,
-    "72h": 2503,
+    "72h": 2534,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -2695,11 +2695,11 @@
    "title": "Flag Quiz #18: Which One Is Burkina Faso? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-11T11:00:26Z",
    "lengthSec": 26,
-   "publicViews": "4830",
+   "publicViews": "4841",
    "views": 4771,
    "engagedViews": 2679,
    "stayedToWatch": 0.562,
-   "avgPercentViewed": 87.51,
+   "avgPercentViewed": 87.59,
    "avgViewDurationSec": 22,
    "likes": 36,
    "comments": 2,
@@ -2712,8 +2712,8 @@
    "viewsAt": {
     "24h": 4138,
     "72h": 4638,
-    "7d": 4830,
-    "14d": "unavailable"
+    "7d": 4841,
+    "14d": 4841
    }
   },
   {
@@ -2770,7 +2770,7 @@
    "title": "Flashlight Flag Quiz #2: Who's Hiding in the Dark? 🔦 #shorts",
    "published": "2026-12-13T15:00:25Z",
    "lengthSec": 29,
-   "publicViews": "2062",
+   "publicViews": "2074",
    "views": 1993,
    "engagedViews": 1119,
    "stayedToWatch": 0.561,
@@ -2794,7 +2794,7 @@
    "viewsAt": {
     "24h": 1607,
     "72h": 2062,
-    "7d": 2062,
+    "7d": 2074,
     "14d": "unavailable"
    }
   },
@@ -2816,7 +2816,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #2 Spot the Real Sweden 🎨 #shorts",
    "published": "2026-12-07T15:00:10Z",
    "lengthSec": 35,
-   "publicViews": "4293",
+   "publicViews": "4294",
    "views": 4284,
    "engagedViews": 2478,
    "stayedToWatch": 0.578,
@@ -2834,7 +2834,7 @@
     "24h": 4106,
     "72h": 4217,
     "7d": 4280,
-    "14d": 4293
+    "14d": 4294
    }
   },
   {
@@ -2896,7 +2896,7 @@
    "title": "Real or Fake Flag? #16 Spot the Real Vatican City – You Asked for It 🧐 #shorts",
    "published": "2026-12-16T20:00:28Z",
    "lengthSec": 28,
-   "publicViews": "8",
+   "publicViews": "705",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -2935,7 +2935,7 @@
    "title": "Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/5? 🧐 #shorts",
    "published": "2026-12-10T20:00:37Z",
    "lengthSec": 36,
-   "publicViews": "1801",
+   "publicViews": "1813",
    "views": 1784,
    "engagedViews": 1087,
    "stayedToWatch": 0.609,
@@ -2952,8 +2952,8 @@
    "viewsAt": {
     "24h": "unavailable",
     "72h": 1771,
-    "7d": 1801,
-    "14d": 1801
+    "7d": 1813,
+    "14d": 1813
    }
   },
   {
@@ -2973,7 +2973,7 @@
    "title": "Missing Symbol Flag Quiz #12: Spot the Real Somalia – Can You Get 4/4? 🔍 #shorts",
    "published": "2026-12-13T20:00:18Z",
    "lengthSec": 27,
-   "publicViews": "1938",
+   "publicViews": "1944",
    "views": 1913,
    "engagedViews": 1034,
    "stayedToWatch": 0.541,
@@ -2997,7 +2997,7 @@
    "viewsAt": {
     "24h": "unavailable",
     "72h": 1938,
-    "7d": 1938,
+    "7d": 1944,
     "14d": "unavailable"
    }
   },
@@ -3019,7 +3019,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #shorts",
    "published": "2026-12-10T15:00:22Z",
    "lengthSec": 34,
-   "publicViews": "1408",
+   "publicViews": "1414",
    "views": 1400,
    "engagedViews": 749,
    "stayedToWatch": 0.535,
@@ -3036,8 +3036,8 @@
    "viewsAt": {
     "24h": 1161,
     "72h": 1389,
-    "7d": 1408,
-    "14d": 1408
+    "7d": 1414,
+    "14d": 1414
    }
   },
   {
@@ -3161,11 +3161,11 @@
    "title": "Missing Symbol Flag Quiz #11: Spot the Real Philippines – Can You Get 4/4? 🔍 #shorts",
    "published": "2026-12-11T20:00:35Z",
    "lengthSec": 26,
-   "publicViews": "4531",
+   "publicViews": "4536",
    "views": 4484,
    "engagedViews": 2321,
    "stayedToWatch": 0.518,
-   "avgPercentViewed": 93.45,
+   "avgPercentViewed": 93.47,
    "avgViewDurationSec": 24,
    "likes": 25,
    "comments": 4,
@@ -3178,7 +3178,7 @@
    "viewsAt": {
     "24h": 3752,
     "72h": 4498,
-    "7d": 4531,
+    "7d": 4536,
     "14d": "unavailable"
    }
   },
@@ -3275,7 +3275,7 @@
    "title": "Christmas Quiz 2026 🎄 50 Questions – Can You Get 40?",
    "published": "2026-11-26T13:00:08Z",
    "lengthSec": 662,
-   "publicViews": "102",
+   "publicViews": "104",
    "views": 98,
    "engagedViews": 65,
    "stayedToWatch": 0.663,
@@ -3352,7 +3352,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerland 🎨 #shorts",
    "published": "2026-12-16T15:00:01Z",
    "lengthSec": 27,
-   "publicViews": "1345",
+   "publicViews": "1729",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -3367,7 +3367,7 @@
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": "unavailable",
+    "24h": 1729,
     "72h": "unavailable",
     "7d": "unavailable",
     "14d": "unavailable"
@@ -3432,11 +3432,11 @@
    "title": "Upside Down Flag Quiz #6: Spot the Real India – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-11T15:00:21Z",
    "lengthSec": 26,
-   "publicViews": "14164",
+   "publicViews": "14179",
    "views": 14083,
    "engagedViews": 6837,
    "stayedToWatch": 0.485,
-   "avgPercentViewed": 93.68,
+   "avgPercentViewed": 93.69,
    "avgViewDurationSec": 24,
    "likes": 45,
    "comments": 6,
@@ -3449,7 +3449,7 @@
    "viewsAt": {
     "24h": 9249,
     "72h": 13843,
-    "7d": 14164,
+    "7d": 14179,
     "14d": "unavailable"
    }
   },
@@ -3585,7 +3585,7 @@
    "title": "Missing Symbol Flag Quiz #10: Spot the Real Lebanon – Can You Get 5/5? 🔍 #shorts",
    "published": "2026-12-09T20:00:02Z",
    "lengthSec": 37,
-   "publicViews": "1300",
+   "publicViews": "1305",
    "views": 1289,
    "engagedViews": 780,
    "stayedToWatch": 0.605,
@@ -3603,7 +3603,7 @@
     "24h": 1151,
     "72h": 1263,
     "7d": 1300,
-    "14d": 1300
+    "14d": 1305
    }
   },
   {
@@ -3627,7 +3627,7 @@
    "title": "Flag Quiz #20: Which One Is Malta? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-13T11:00:30Z",
    "lengthSec": 26,
-   "publicViews": "4192",
+   "publicViews": "4210",
    "views": 3917,
    "engagedViews": 2071,
    "stayedToWatch": 0.529,
@@ -3651,7 +3651,7 @@
    "viewsAt": {
     "24h": 2390,
     "72h": 4192,
-    "7d": 4192,
+    "7d": 4210,
     "14d": "unavailable"
    }
   },
@@ -3676,7 +3676,7 @@
    "title": "Flag Quiz #21: Which One Is Cuba? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-15T11:00:25Z",
    "lengthSec": 26,
-   "publicViews": "1324",
+   "publicViews": "1407",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -3692,7 +3692,7 @@
    "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 1324,
-    "72h": 1324,
+    "72h": 1407,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -3750,7 +3750,7 @@
    "title": "Can You Pass the Flag Test? Spot the Real Flag – 40 Rounds 🔍",
    "published": "2026-12-05T13:00:07Z",
    "lengthSec": 327,
-   "publicViews": "213",
+   "publicViews": "215",
    "views": 205,
    "engagedViews": 96,
    "stayedToWatch": 0.468,
@@ -3768,7 +3768,7 @@
     "24h": 85,
     "72h": 197,
     "7d": 203,
-    "14d": 213
+    "14d": 215
    },
    "watchHoursEstimate": 4.73
   }

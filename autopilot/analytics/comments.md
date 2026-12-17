@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-17 01:28
+# Zuschauer-Kommentare – Stand 2026-12-17 06:18
 
-Letzte 21 Tage, ohne unsere eigenen. 177 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 177 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -181,9 +181,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „First pls pin“
 - 2026-12-16 · Upside Down Flag Quiz #8: Spot the Real Finland –  · @GrovesKids-n2s · id `UgyS5ltFWBvTaA0HBP54AaABAg`  
   „First comment 😁“
-- 2026-12-16 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations **[OFFEN]** · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeU-XL1mslJ`  
+- 2026-12-16 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeU-XL1mslJ`  
   „@CouldYouPassItI genuinely do not know, they were all pretty easy“
-- 2026-12-16 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @Thewoodtouch63 **[OFFEN]** · id `UgyexqjdTi-Qpe2xUqJ4AaABAg`  
+- 2026-12-16 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @Thewoodtouch63 · id `UgyexqjdTi-Qpe2xUqJ4AaABAg`  
   „Broly did you said tygo instead of Togo“
 - 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Tristandelossantos2017 · id `Ugy5CRgGOd-YcH8VkRN4AaABAg`  
   „Bhutan“
@@ -197,7 +197,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Bhutan“
 - 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Pluzhvr2763 · id `UgwTj6XvFEff8zK3RlN4AaABAg`  
   „It Bhutan 🇧🇹“
-- 2026-12-13 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @BaatarBatchimeg-l8m **[OFFEN]** · id `Ugxl9jlxXXK0Tekns-d4AaABAg`  
+- 2026-12-13 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @BaatarBatchimeg-l8m · id `Ugxl9jlxXXK0Tekns-d4AaABAg`  
   „🎉🐮🐷🐖🐖🦛🐷🐖😊“
 - 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @KurtRussellMCamama **[OFFEN]** · id `UgzeieSJdNru9PFhcvl4AaABAg`  
   „“

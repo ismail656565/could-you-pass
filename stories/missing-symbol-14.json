@@ -1,0 +1,129 @@
+{
+ "id": "missing-symbol-14",
+ "type": "flagduel",
+ "title": "Missing Symbol Flag Quiz #14",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW FOR #15",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "NEW ZEALAND",
+   "a": {
+    "flag": "fake/nz-stars",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "nz",
+    "name": "New Zealand"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Something is missing. Which is the real New Zealand?",
+    "a": "Right! Four red stars."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/missing-symbol-14/q1.mp3",
+   "aAudio": "audio/missing-symbol-14/a1.mp3",
+   "thinkStart": 2.87,
+   "reveal": 4.87,
+   "moveEnd": 5.57,
+   "aStart": 5.42,
+   "end": 7.37
+  },
+  {
+   "level": "MEDIUM",
+   "target": "ANGOLA",
+   "a": {
+    "flag": "fake/ao-detail",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "ao",
+    "name": "Angola"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Angola?",
+    "a": "Right! Gear, machete, and star."
+   },
+   "think": 2.0,
+   "start": 7.37,
+   "qAudio": "audio/missing-symbol-14/q2.mp3",
+   "aAudio": "audio/missing-symbol-14/a2.mp3",
+   "thinkStart": 8.59,
+   "reveal": 10.59,
+   "moveEnd": 11.29,
+   "aStart": 11.14,
+   "end": 13.09
+  },
+  {
+   "level": "HARD",
+   "target": "SOUTH SUDAN",
+   "a": {
+    "flag": "ss",
+    "name": "South Sudan"
+   },
+   "b": {
+    "flag": "fake/ss-detail",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real South Sudan?",
+    "a": "Left! The gold star."
+   },
+   "think": 1.9,
+   "start": 13.09,
+   "qAudio": "audio/missing-symbol-14/q3.mp3",
+   "aAudio": "audio/missing-symbol-14/a3.mp3",
+   "thinkStart": 14.47,
+   "reveal": 16.37,
+   "moveEnd": 17.07,
+   "aStart": 16.92,
+   "end": 18.87
+  },
+  {
+   "level": "LEGEND",
+   "target": "TUVALU",
+   "a": {
+    "flag": "tv",
+    "name": "Tuvalu"
+   },
+   "b": {
+    "flag": "fake/tv-detail",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. The real Tuvalu?",
+    "a": "Left! Nine gold stars. Follow for number fifteen!"
+   },
+   "think": 2.2,
+   "start": 18.87,
+   "qAudio": "audio/missing-symbol-14/q4.mp3",
+   "aAudio": "audio/missing-symbol-14/a4.mp3",
+   "thinkStart": 20.63,
+   "reveal": 22.83,
+   "moveEnd": 23.53,
+   "aStart": 23.38,
+   "end": 26.76
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 26.76
+}
