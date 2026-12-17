@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-17 06:18
+# Zuschauer-Kommentare – Stand 2026-12-17 14:21
 
-Letzte 21 Tage, ohne unsere eigenen. 177 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 179 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -175,8 +175,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @gaurdsolar · id `Ugzhd8I1eJMgoTqH21d4AaABAg`  
   „3/4“
 
-## SONSTIGES (86)
+## SONSTIGES (88)
 
+- 2026-12-17 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg`  
+  „Pls put Estonia in a vid“
+- 2026-12-17 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations **[OFFEN]** · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeWXrQQ3PvM`  
+  „@CouldYouPassIttry something really hard like Tuvalu 🇹🇻 or Fiji 🇫🇯“
 - 2026-12-16 · Real or Fake Flag? #16 Spot the Real Vatican City  · @SethZhuang · id `UgwCIRAFCLse6O-rXDR4AaABAg`  
   „First pls pin“
 - 2026-12-16 · Upside Down Flag Quiz #8: Spot the Real Finland –  · @GrovesKids-n2s · id `UgyS5ltFWBvTaA0HBP54AaABAg`  
@@ -293,7 +297,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4“
 - 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwUIpaNyOtB_migoGx4AaABAg`  
   „“
-- 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @Beanstalk-key · id `UgwwMhhnDeNDMiIC6ft4AaABAg.AdqkSMJovqVAdvJBAuwhv0`  
-  „Ok can you armenia“
-- 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @undraaundraa6072 **[OFFEN]** · id `UgzAvu8-N82UTBn1TL94AaABAg`  
-  „/“
