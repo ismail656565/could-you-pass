@@ -84,7 +84,7 @@ export const FlagBlitzShort: React.FC<FlagBlitzShortStory> = (story) => {
       <div style={{position: 'absolute', top: 140, left: 60, right: 60, display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
         <div style={{fontFamily: FONT_HEAD, fontSize: 64, color: B.white}}>
           FLAG {idx + 1}
-          <span style={{color: B.yellow}}>/10</span>
+          <span style={{color: B.yellow}}>/{rounds.length}</span>
         </div>
         <div
           style={{
