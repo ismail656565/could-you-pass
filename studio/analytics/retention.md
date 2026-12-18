@@ -1,36 +1,34 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-17 20:29 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-18 10:45 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Missing Symbol Flag Quiz #13: Spot the Real Liberi | 1919 | 131 | 111 | 74 | 28 | 27.2 s (−8.4) ; 7.0 s (−2.7)  |
-| Flag Detective #1: Can You Solve All 5 Cases? 🔎 #s | 1135 | 116 | 110 | 72 | 27 | 5.6 s (−4.2) ; 24.9 s (−2.8)  |
-| Flag Quiz #21: Which One Is Cuba? Can You Get 4/4? | 1439 | 134 | 113 | 80 | 38 | 25.2 s (−7.1) ; 5.5 s (−3.7)  |
+| Missing Symbol Flag Quiz #13: Spot the Real Liberi | 1964 | 131 | 111 | 74 | 28 | 27.2 s (−8.4) ; 7.0 s (−2.7)  |
+| Flag Detective #1: Can You Solve All 5 Cases? 🔎 #s | 1152 | 116 | 110 | 72 | 27 | 5.6 s (−4.2) ; 24.9 s (−2.8)  |
 
 ## WILDLY TRUE
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 648 | 273 | 254 | 191 | 179 | 5.5 s (−6.9) ; 9.0 s (−3.1)  |
-| The Statue of Liberty Is Hiding Broken Chains 🗽 #s | 318 | 108 | 105 | 25 | 11 | 7.4 s (−8.2) ; 15.5 s (−6.9)  |
-| The Konami Code Was Made for a Bad Player 🎮 #short | 1275 | 139 | 117 | 52 | 43 | 4.5 s (−4.2) ; 9.0 s (−3.8)  |
+| Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 650 | 273 | 254 | 191 | 179 | 5.5 s (−6.9) ; 9.0 s (−3.1)  |
+| The Statue of Liberty Is Hiding Broken Chains 🗽 #s | 319 | 108 | 105 | 25 | 11 | 7.4 s (−8.2) ; 15.5 s (−6.9)  |
+| The Konami Code Was Made for a Bad Player 🎮 #short | 1279 | 139 | 117 | 52 | 43 | 4.5 s (−4.2) ; 9.0 s (−3.8)  |
 | What If You Jumped Into a Tunnel Through the Earth | 862 | 121 | 109 | 45 | 29 | 7.3 s (−5.5) ; 11.1 s (−1.5)  |
-| 5 Animals That Can Regrow Their Own Body 🦎 #shorts | 1202 | 122 | 108 | 40 | 25 | 4.8 s (−7.5) ; 8.0 s (−3.9)  |
-| 5 Cute Animals You Should Never Touch 😱 #shorts | 269 | 128 | 113 | 61 | 45 | 4.7 s (−7.5) ; 9.6 s (−4.5)  |
+| 5 Animals That Can Regrow Their Own Body 🦎 #shorts | 1204 | 122 | 108 | 40 | 25 | 4.8 s (−7.5) ; 8.0 s (−3.9)  |
 
 ## PERCEPT LAB
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| What Did You See First? A Duck or a Rabbit? #2 👀 # | 657 | 119 | 111 | 72 | 26 | 6.5 s (−4.1) Satz 0: „…or a rabbit?…“; 9.9 s (−2.3) Satz 0: „…or a rabbit?…“ |
-| Stare at the Blue Moon for 20 Seconds. Then Look a | 1324 | 153 | 122 | 75 | 54 | 5.0 s (−3.5) Satz 0: „…moon. Don't blink.…“; 27.8 s (−1.8) Satz 5: „…Your eyes made that…“ |
-| Stare at This Sun for 20 Seconds. Then Look at the | 1081 | 154 | 121 | 76 | 55 | 4.7 s (−4.2) Satz 0: „…sun. Don't blink.…“; 30.5 s (−2.2) Satz 5: „…made that colour. Blink. Now look again.…“ |
-| Stare at This Red Heart. Then Look at the White ❤️ | 1072 | 167 | 131 | 87 | 69 | 4.7 s (−4.9) Satz 0: „…heart. Don't blink.…“; 30.0 s (−2.8) Satz 5: „…eyes made that colour. Blink. Now look…“ |
-| Stare for 20 Seconds and the Colours Swap. Stare T | 1079 | 152 | 124 | 79 | 52 | 4.7 s (−4.5) Satz 0: „…colours. Don't blink.…“; 31.1 s (−2.0) Satz 5: „…filled in the opposite colours. Blink. Now…“ |
-| What Did You See First? A Vase or Two Faces? #1 👀  | 483 | 128 | 115 | 77 | 30 | 4.7 s (−3.9) Satz 0: „…or two faces?…“; 8.5 s (−2.3) Satz 0: „…or two faces?…“ |
+| What Did You See First? A Duck or a Rabbit? #2 👀 # | 662 | 119 | 111 | 72 | 26 | 6.5 s (−4.1) Satz 0: „…or a rabbit?…“; 9.9 s (−2.3) Satz 0: „…or a rabbit?…“ |
+| Stare at the Blue Moon for 20 Seconds. Then Look a | 1332 | 153 | 122 | 75 | 54 | 5.0 s (−3.5) Satz 0: „…moon. Don't blink.…“; 27.8 s (−1.8) Satz 5: „…Your eyes made that…“ |
+| Stare at This Sun for 20 Seconds. Then Look at the | 1085 | 154 | 121 | 76 | 55 | 4.7 s (−4.2) Satz 0: „…sun. Don't blink.…“; 30.5 s (−2.2) Satz 5: „…made that colour. Blink. Now look again.…“ |
+| Stare at This Red Heart. Then Look at the White ❤️ | 1076 | 167 | 131 | 87 | 69 | 4.7 s (−4.9) Satz 0: „…heart. Don't blink.…“; 30.0 s (−2.8) Satz 5: „…eyes made that colour. Blink. Now look…“ |
+| Stare for 20 Seconds and the Colours Swap. Stare T | 1081 | 152 | 124 | 79 | 52 | 4.7 s (−4.5) Satz 0: „…colours. Don't blink.…“; 31.1 s (−2.0) Satz 5: „…filled in the opposite colours. Blink. Now…“ |
+| What Did You See First? A Vase or Two Faces? #1 👀  | 485 | 128 | 115 | 77 | 30 | 4.7 s (−3.9) Satz 0: „…or two faces?…“; 8.5 s (−2.3) Satz 0: „…or two faces?…“ |
 
 ## RageLoop Clips
 
@@ -69,7 +67,6 @@ Stand: 2026-12-17 20:29 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | He Refused to Carry a Gun. He Saved 75 Men. #short | 1007 | 130 | 121 | 44 | 32 | 4.7 s (−5.9) Satz 1: „…a four-hundred-foot cliff into heavy fire, with…“; 9.4 s (−4.0) Satz 2: „…unit was driven back. The wounded were…“ |
 | The Wounded Pigeon Who Stopped an Artillery Barrag | 314 | 135 | 131 | 58 | 29 | 4.5 s (−10.1) Satz 1: „…in the chest, blind in one eye,…“; 29.6 s (−10.1) Satz 5: „…it out alive.…“ |
 | The Wrong Turn That Started World War I #shorts | 354 | 106 | 102 | 19 | 6 | 8.8 s (−6.6) Satz 2: „…morning, a bomb thrown at this same…“; 4.8 s (−6.6) Satz 1: „…back, and stopped right next to a…“ |
-| He Kept Fighting World War II for 29 Years. Nobody | 471 | 163 | 156 | 77 | 62 | 5.2 s (−9.9) Satz 1: „…stopped when his old commander came back…“; 8.4 s (−4.1) Satz 2: „…Leaflets said the war was over. He…“ |
 
 ## HUMAN LIMIT
 
@@ -81,17 +78,15 @@ Stand: 2026-12-17 20:29 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Your Mom's Cells Are Still Living Inside You. 🧬 #s | 502 | 177 | 173 | 92 | 79 | 6.0 s (−5.9) Satz 2: „…Before you were born, cells crossed the…“; 9.9 s (−2.9) Satz 3: „…Some of hers settled in your…“ |
 | Your Stomach Starts the Size of a Fist. Then It St | 968 | 122 | 110 | 44 | 26 | 7.9 s (−5.3) Satz 2: „…lining is crumpled into deep folds called…“; 4.7 s (−2.2) Satz 1: „…stretch to hold up to four litres.…“ |
 | How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 201 | 119 | 109 | 62 | 23 | 4.4 s (−6.4) Satz 1: „…the spot turns red.…“; 7.9 s (−6.4) Satz 2: „…blue and purple.…“ |
-| You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 986 | 142 | 112 | 65 | 48 | 6.1 s (−4.5) Satz 2: „…It slides down your…“; 12.1 s (−1.4) Satz 3: „…food, but the gum stays whole.…“ |
 
 ## Myth Dug Up
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Mycenae's Gold Was 'Just a Poem'. Then the Graves  | 115 | 104 | 102 | 28 | 15 | 4.9 s (−17.4) Satz 1: „…three thousand years, that was just a…“; 8.3 s (−4.4) Satz 1: „…a poem. King Agamemnon's city of gold…“ |
+| Mycenae's Gold Was 'Just a Poem'. Then the Graves  | 116 | 104 | 102 | 28 | 15 | 4.9 s (−17.4) Satz 1: „…three thousand years, that was just a…“; 8.3 s (−4.4) Satz 1: „…a poem. King Agamemnon's city of gold…“ |
 | What If Earth Stopped Spinning for 1 Second? 🌍 #hi | 65 | 142 | 116 | 63 | 42 | 5.2 s (−10.5) ; 31.8 s (−5.3)  |
 | This Lock Sank in 1583. Scientists Just Cracked It | 52 | 114 | 105 | 38 | 19 | 5.1 s (−14.3) Satz 1: „…Francis sank off Wales in fifteen eighty-three.…“; 24.6 s (−4.8) Satz 3: „…silver coins and probably locked a small…“ |
 | No One Had Found a Magic Bowl in Israel. Then Two  | 65 | 129 | 121 | 61 | 32 | 6.9 s (−7.2) Satz 1: „…in Israel, researchers say. Then a dig…“; 29.0 s (−7.1) Satz 4: „…magic tradition ran unbroken for centuries.…“ |
 | Alexander's Lost Tomb? A Greek Team Says They Foun | 104 | 107 | 100 | 41 | 7 | 4.7 s (−17.2) Satz 1: „…For centuries, nobody knew where Alexander the…“; 34.0 s (−6.9) Satz 4: „…whether Alexander ever lay inside.…“ |
 | Bitcoin Lost 10% in a Day. Nobody Has Actually Bro | 35 | 145 | 127 | 45 | 45 | 7.3 s (−18.2) Satz 1: „…single day. Over a billion dollars in…“; 14.2 s (−9.1) Satz 2: „…NSA told security systems to immediately speed…“ |
 | Looters Stripped This Maya City. They Missed Two R | 201 | 123 | 113 | 52 | 27 | 4.9 s (−9.9) Satz 1: „…looters stripped the Maya city of La…“; 8.5 s (−4.2) Satz 1: „…in Guatemala. But under its palace, two…“ |
-| Your Google Searches Could Train Its AI. Now You C | 69 | 132 | 126 | 53 | 37 | 11.6 s (−10.5) Satz 2: „…Then came pushback from two…“; 6.6 s (−10.5) Satz 1: „…stop it was to switch off your…“ |
