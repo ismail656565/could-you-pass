@@ -1,0 +1,559 @@
+{
+ "hookText": "THEY SEE MORE.",
+ "music": "sfx/wt-pulse.wav",
+ "sources": [
+  "https://www.ucl.ac.uk/news/headlines/2011/may/reindeer-gained-uv-vision-after-moving-arctic",
+  "https://www.fs.usda.gov/wildflowers/pollinators/Plant_Strategies/visualcues.shtml",
+  "https://pubmed.ncbi.nlm.nih.gov/20228791/",
+  "https://phys.org/news/2012-02-cuttlefish-high-definition-polarization-vision.pdf",
+  "https://news.uq.edu.au/2014-01-24-shrimp-gives-insight-colour-vision"
+ ],
+ "beats": [
+  {
+   "text": "Five animals that see things you can't.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:OdontodactylusScyllarus.jpg",
+    "label": "THEY SEE MORE",
+    "focusY": 45,
+    "fallback": {
+     "type": "hero",
+     "emoji": "👁️",
+     "label": "They see more"
+    },
+    "src": "wt/wt-list-see-more-0.jpg"
+   },
+   "start": 0.25,
+   "end": 2.72
+  },
+  {
+   "text": "Five: reindeer see ultraviolet light in the Arctic snow.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Reindeer Ljungris October 2014 02.jpg",
+    "label": "UV",
+    "focusY": 40,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦌",
+     "label": "#5 UV"
+    },
+    "src": "wt/wt-list-see-more-1.jpg"
+   },
+   "start": 2.72,
+   "end": 6.43
+  },
+  {
+   "text": "Four: bees see secret ultraviolet patterns on flowers.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Apis mellifera 2 Luc Viatour.JPG",
+    "label": "PATTERNS",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🐝",
+     "label": "#4 Patterns"
+    },
+    "src": "wt/wt-list-see-more-2.jpg"
+   },
+   "start": 6.43,
+   "end": 10.1
+  },
+  {
+   "text": "Three: pit vipers sense your body heat in the dark.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Bamboo pit viper - head profile.jpg",
+    "label": "HEAT",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🐍",
+     "label": "#3 Heat"
+    },
+    "src": "wt/wt-list-see-more-3.jpg"
+   },
+   "start": 10.1,
+   "end": 13.13
+  },
+  {
+   "text": "Two: cuttlefish see polarized light, invisible to us.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2021-09-07, DD 04.jpg",
+    "label": "POLARIZED",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦑",
+     "label": "#2 Polarized"
+    },
+    "src": "wt/wt-list-see-more-4.jpg"
+   },
+   "start": 13.13,
+   "end": 16.71
+  },
+  {
+   "text": "One: mantis shrimp have twelve colour receptors. We have three.",
+   "impact": true,
+   "visual": {
+    "type": "number",
+    "value": 12,
+    "raw": true,
+    "emoji": "🦐",
+    "label": "Colour receptors"
+   },
+   "start": 16.71,
+   "end": 20.84
+  },
+  {
+   "text": "The twist? They're worse than you at telling colours apart.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Curious mantis shrimp from Gilli Banta reef.JPG",
+    "label": "TWIST",
+    "focusY": 45,
+    "fallback": {
+     "type": "text",
+     "text": "Worse at colours",
+     "emoji": "🦐"
+    },
+    "src": "wt/wt-list-see-more-5.jpg"
+   },
+   "start": 20.84,
+   "end": 24.86
+  }
+ ],
+ "audio": "audio/wt-list-see-more.mp3",
+ "captions": [
+  {
+   "word": "Five",
+   "start": 0.25,
+   "end": 0.531
+  },
+  {
+   "word": "animals",
+   "start": 0.556,
+   "end": 0.977
+  },
+  {
+   "word": "that",
+   "start": 1.014,
+   "end": 1.295
+  },
+  {
+   "word": "see",
+   "start": 1.32,
+   "end": 1.554
+  },
+  {
+   "word": "things",
+   "start": 1.574,
+   "end": 1.949
+  },
+  {
+   "word": "you",
+   "start": 1.982,
+   "end": 2.216
+  },
+  {
+   "word": "can't.",
+   "start": 2.237,
+   "end": 2.518
+  },
+  {
+   "word": "Five:",
+   "start": 2.722,
+   "end": 3.027
+  },
+  {
+   "word": "reindeer",
+   "start": 3.053,
+   "end": 3.561
+  },
+  {
+   "word": "see",
+   "start": 3.605,
+   "end": 3.858
+  },
+  {
+   "word": "ultraviolet",
+   "start": 3.88,
+   "end": 4.54
+  },
+  {
+   "word": "light",
+   "start": 4.598,
+   "end": 4.953
+  },
+  {
+   "word": "in",
+   "start": 4.984,
+   "end": 5.187
+  },
+  {
+   "word": "the",
+   "start": 5.204,
+   "end": 5.458
+  },
+  {
+   "word": "Arctic",
+   "start": 5.48,
+   "end": 5.886
+  },
+  {
+   "word": "snow.",
+   "start": 5.921,
+   "end": 6.226
+  },
+  {
+   "word": "Four:",
+   "start": 6.432,
+   "end": 6.747
+  },
+  {
+   "word": "bees",
+   "start": 6.775,
+   "end": 7.09
+  },
+  {
+   "word": "see",
+   "start": 7.118,
+   "end": 7.38
+  },
+  {
+   "word": "secret",
+   "start": 7.403,
+   "end": 7.823
+  },
+  {
+   "word": "ultraviolet",
+   "start": 7.86,
+   "end": 8.543
+  },
+  {
+   "word": "patterns",
+   "start": 8.602,
+   "end": 9.128
+  },
+  {
+   "word": "on",
+   "start": 9.174,
+   "end": 9.384
+  },
+  {
+   "word": "flowers.",
+   "start": 9.402,
+   "end": 9.875
+  },
+  {
+   "word": "Three:",
+   "start": 10.096,
+   "end": 10.402
+  },
+  {
+   "word": "pit",
+   "start": 10.428,
+   "end": 10.647
+  },
+  {
+   "word": "vipers",
+   "start": 10.666,
+   "end": 11.015
+  },
+  {
+   "word": "sense",
+   "start": 11.046,
+   "end": 11.352
+  },
+  {
+   "word": "your",
+   "start": 11.378,
+   "end": 11.64
+  },
+  {
+   "word": "body",
+   "start": 11.663,
+   "end": 11.925
+  },
+  {
+   "word": "heat",
+   "start": 11.948,
+   "end": 12.21
+  },
+  {
+   "word": "in",
+   "start": 12.233,
+   "end": 12.408
+  },
+  {
+   "word": "the",
+   "start": 12.423,
+   "end": 12.642
+  },
+  {
+   "word": "dark.",
+   "start": 12.661,
+   "end": 12.923
+  },
+  {
+   "word": "Two:",
+   "start": 13.125,
+   "end": 13.391
+  },
+  {
+   "word": "cuttlefish",
+   "start": 13.414,
+   "end": 14.05
+  },
+  {
+   "word": "see",
+   "start": 14.105,
+   "end": 14.37
+  },
+  {
+   "word": "polarized",
+   "start": 14.393,
+   "end": 14.977
+  },
+  {
+   "word": "light,",
+   "start": 15.027,
+   "end": 15.399
+  },
+  {
+   "word": "invisible",
+   "start": 15.431,
+   "end": 16.014
+  },
+  {
+   "word": "to",
+   "start": 16.065,
+   "end": 16.277
+  },
+  {
+   "word": "us.",
+   "start": 16.295,
+   "end": 16.507
+  },
+  {
+   "word": "One:",
+   "start": 16.706,
+   "end": 16.94
+  },
+  {
+   "word": "mantis",
+   "start": 16.961,
+   "end": 17.336
+  },
+  {
+   "word": "shrimp",
+   "start": 17.368,
+   "end": 17.743
+  },
+  {
+   "word": "have",
+   "start": 17.776,
+   "end": 18.057
+  },
+  {
+   "word": "twelve",
+   "start": 18.082,
+   "end": 18.457
+  },
+  {
+   "word": "colour",
+   "start": 18.489,
+   "end": 18.864
+  },
+  {
+   "word": "receptors.",
+   "start": 18.897,
+   "end": 19.413
+  },
+  {
+   "word": "We",
+   "start": 19.637,
+   "end": 19.86
+  },
+  {
+   "word": "have",
+   "start": 19.879,
+   "end": 20.212
+  },
+  {
+   "word": "three.",
+   "start": 20.241,
+   "end": 20.63
+  },
+  {
+   "word": "The",
+   "start": 20.844,
+   "end": 21.154
+  },
+  {
+   "word": "twist?",
+   "start": 21.181,
+   "end": 21.616
+  },
+  {
+   "word": "They're",
+   "start": 21.833,
+   "end": 22.147
+  },
+  {
+   "word": "worse",
+   "start": 22.174,
+   "end": 22.449
+  },
+  {
+   "word": "than",
+   "start": 22.473,
+   "end": 22.708
+  },
+  {
+   "word": "you",
+   "start": 22.729,
+   "end": 22.925
+  },
+  {
+   "word": "at",
+   "start": 22.942,
+   "end": 23.099
+  },
+  {
+   "word": "telling",
+   "start": 23.112,
+   "end": 23.465
+  },
+  {
+   "word": "colours",
+   "start": 23.496,
+   "end": 23.849
+  },
+  {
+   "word": "apart.",
+   "start": 23.88,
+   "end": 24.154
+  }
+ ],
+ "durationInSeconds": 24.86,
+ "look": "motion",
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.62,
+   "visual": {
+    "type": "photo",
+    "commons": "File:OdontodactylusScyllarus.jpg",
+    "label": "THEY SEE MORE",
+    "focusY": 45,
+    "fallback": {
+     "type": "hero",
+     "emoji": "👁️",
+     "label": "They see more"
+    },
+    "src": "wt/wt-list-see-more-0.jpg"
+   }
+  },
+  {
+   "start": 2.62,
+   "end": 6.33,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Reindeer Ljungris October 2014 02.jpg",
+    "label": "UV",
+    "focusY": 40,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦌",
+     "label": "#5 UV"
+    },
+    "src": "wt/wt-list-see-more-1.jpg"
+   }
+  },
+  {
+   "start": 6.33,
+   "end": 10.0,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Apis mellifera 2 Luc Viatour.JPG",
+    "label": "PATTERNS",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🐝",
+     "label": "#4 Patterns"
+    },
+    "src": "wt/wt-list-see-more-2.jpg"
+   }
+  },
+  {
+   "start": 10.0,
+   "end": 13.03,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Bamboo pit viper - head profile.jpg",
+    "label": "HEAT",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🐍",
+     "label": "#3 Heat"
+    },
+    "src": "wt/wt-list-see-more-3.jpg"
+   }
+  },
+  {
+   "start": 13.03,
+   "end": 16.61,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2021-09-07, DD 04.jpg",
+    "label": "POLARIZED",
+    "focusY": 50,
+    "fallback": {
+     "type": "hero",
+     "emoji": "🦑",
+     "label": "#2 Polarized"
+    },
+    "src": "wt/wt-list-see-more-4.jpg"
+   }
+  },
+  {
+   "start": 16.61,
+   "end": 20.74,
+   "visual": {
+    "type": "number",
+    "value": 12,
+    "raw": true,
+    "emoji": "🦐",
+    "label": "Colour receptors"
+   }
+  },
+  {
+   "start": 20.74,
+   "end": 24.86,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Curious mantis shrimp from Gilli Banta reef.JPG",
+    "label": "TWIST",
+    "focusY": 45,
+    "fallback": {
+     "type": "text",
+     "text": "Worse at colours",
+     "emoji": "🦐"
+    },
+    "src": "wt/wt-list-see-more-5.jpg"
+   }
+  }
+ ],
+ "title": "5 Animals That Can See Things You Can't 👁️ #shorts",
+ "script": "Five animals that see things you can't. Five: reindeer see ultraviolet light in the Arctic snow. Four: bees see secret ultraviolet patterns on flowers. Three: pit vipers sense your body heat in the dark. Two: cuttlefish see polarized light, invisible to us. One: mantis shrimp have twelve colour receptors. We have three. The twist? They're worse than you at telling colours apart.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.11
+}
