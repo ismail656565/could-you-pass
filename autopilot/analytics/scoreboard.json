@@ -21,9 +21,9 @@
     "subs": 1.0
    },
    "3 Fragen": {
-    "n": 68,
-    "avgViews": 3589,
-    "medianViews": 2514,
+    "n": 69,
+    "avgViews": 3573,
+    "medianViews": 2493,
     "bestViews": 14240,
     "stayed": 55.5,
     "avgPct": 84.6,
@@ -50,9 +50,9 @@
   },
   "short.topic": {
    "–": {
-    "n": 71,
-    "avgViews": 3449,
-    "medianViews": 2317,
+    "n": 72,
+    "avgViews": 3435,
+    "medianViews": 2394,
     "bestViews": 14240,
     "stayed": 54.9,
     "avgPct": 84.4,
@@ -106,9 +106,9 @@
   },
   "short.layout": {
    "comic": {
-    "n": 73,
-    "avgViews": 3417,
-    "medianViews": 2317,
+    "n": 74,
+    "avgViews": 3404,
+    "medianViews": 2394,
     "bestViews": 14240,
     "stayed": 55.0,
     "avgPct": 84.3,
@@ -162,9 +162,9 @@
     "subs": 101.0
    },
    "music-tension.wav": {
-    "n": 49,
-    "avgViews": 3324,
-    "medianViews": 2255,
+    "n": 50,
+    "avgViews": 3307,
+    "medianViews": 2286,
     "bestViews": 14196,
     "stayed": 55.3,
     "avgPct": 83.3,
@@ -200,9 +200,9 @@
     "subs": 95.0
    },
    "16:00": {
-    "n": 25,
-    "avgViews": 2820,
-    "medianViews": 2085,
+    "n": 26,
+    "avgViews": 2807,
+    "medianViews": 2201,
     "bestViews": 14196,
     "stayed": 53.8,
     "avgPct": 78.4,
@@ -1319,7 +1319,7 @@
    "avgPct": 97.6,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 14.0,
+   "ageDays": 14.1,
    "search": null
   },
   {
@@ -1452,7 +1452,7 @@
    "avgPct": 89.56,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 12.0,
+   "ageDays": 12.1,
    "search": null
   },
   {
@@ -2007,6 +2007,25 @@
    "search": null
   },
   {
+   "file": "2026-12-16-wrong-color-6.json",
+   "id": "wrong-color-6",
+   "videoId": "rYevEYa9hp0",
+   "kind": "short",
+   "title": "Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerland 🎨 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "16:00",
+   "publicViews": 2471.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 27,
+   "ageDays": 2.0,
+   "search": null
+  },
+  {
    "file": "auto-2026-11-28-short-4.json",
    "id": "auto-2026-11-28-short-4",
    "videoId": "xJjJt2rnFyc",
@@ -2022,7 +2041,7 @@
    "avgPct": 0.0,
    "subs": 0.0,
    "durationSec": 8,
-   "ageDays": 19.9,
+   "ageDays": 20.0,
    "search": null
   }
  ]
