@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-24",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #24: Spot the Real Pakistan – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Pakistan, Zambia, Guatemala and Dominica.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "pakistan flag",
+   "zambia flag",
+   "guatemala flag",
+   "dominica flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-24",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #24",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #25",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "PAKISTAN",
+    "a": {
+     "flag": "pk",
+     "name": "Pakistan"
+    },
+    "b": {
+     "flag": "fake/pk-detail",
+     "name": "Pakistan"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Something is missing. Which is the real Pakistan?",
+     "a": "Left! The crescent and star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "ZAMBIA",
+    "a": {
+     "flag": "zm",
+     "name": "Zambia"
+    },
+    "b": {
+     "flag": "fake/zm-detail",
+     "name": "Zambia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Zambia?",
+     "a": "Left! The eagle is orange."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "GUATEMALA",
+    "a": {
+     "flag": "fake/gt-detail",
+     "name": "Guatemala"
+    },
+    "b": {
+     "flag": "gt",
+     "name": "Guatemala"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Guatemala?",
+     "a": "Right! The quetzal on the scroll."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "DOMINICA",
+    "a": {
+     "flag": "fake/dm-detail",
+     "name": "Dominica"
+    },
+    "b": {
+     "flag": "dm",
+     "name": "Dominica"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Dominica?",
+     "a": "Right! Ten stars, not nine. Follow for number twenty five!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "id": "flag-duel-32",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #32: Which One Is Wales? Not on the Union Jack 🐉 #shorts",
+  "description": "UK & Ireland Edition 🐉 Two flags, one country – pick the right one before the countdown ends. England, Scotland, Ireland and Wales.\nWales is the only nation of the UK not represented on the Union Jack.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #wales #uk #flags #geography #guesstheflag #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "which flag is it",
+   "wales flag",
+   "union jack",
+   "england flag",
+   "scotland flag",
+   "ireland flag",
+   "uk flags",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nDid you know Wales isn't on the Union Jack? 🐉\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-32",
+  "type": "flagduel",
+  "title": "Who Is WALES? Left or Right?",
+  "kicker": "UK & IRELAND EDITION",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #33",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "ENGLAND",
+    "a": {
+     "flag": "ge",
+     "name": "Georgia"
+    },
+    "b": {
+     "flag": "gb-eng",
+     "name": "England"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which one is England? Left, or right?",
+     "a": "Right! One red cross, not five."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "SCOTLAND",
+    "a": {
+     "flag": "jm",
+     "name": "Jamaica"
+    },
+    "b": {
+     "flag": "gb-sct",
+     "name": "Scotland"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Scotland?",
+     "a": "Right! White saltire on blue."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "IRELAND",
+    "a": {
+     "flag": "ie",
+     "name": "Ireland"
+    },
+    "b": {
+     "flag": "ci",
+     "name": "Ivory Coast"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Ireland?",
+     "a": "Left! Green by the pole."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "WALES",
+    "a": {
+     "flag": "gb-wls",
+     "name": "Wales"
+    },
+    "b": {
+     "flag": "bt",
+     "name": "Bhutan"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. Who is Wales?",
+     "a": "Left! Not on the Union Jack! Follow for number thirty three!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}
