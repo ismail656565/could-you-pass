@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-18 06:17
+# Zuschauer-Kommentare – Stand 2026-12-18 13:52
 
-Letzte 21 Tage, ohne unsere eigenen. 175 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 176 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -175,8 +175,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @gaurdsolar · id `Ugzhd8I1eJMgoTqH21d4AaABAg`  
   „3/4“
 
-## SONSTIGES (88)
+## SONSTIGES (89)
 
+- 2026-12-18 · Upside Down Flag Quiz #9: Spot the Real Turkey – C · @ILOVETÜRKİYEE · id `UgwzFQUyTSb_6DUtgdp4AaABAg`  
+  „“
+- 2026-12-18 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeYoi3MdxQJ`  
+  „​hell yea“
 - 2026-12-17 · 0qQgXuCo-u4 · @brainyfactsplus · id `UgwUEG4KhCT3hB6C98Z4AaABAg`  
   „Nice Video, Full video watching done“
 - 2026-12-17 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg`  
@@ -293,7 +297,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „😂😂😂😢😢😢😢“
 - 2026-12-03 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @rancoles6944 · id `Ugzg8hX_3Ue9AVeBB294AaABAg`  
   „4\4“
-- 2026-12-03 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @Cantonball_easalarmchannel · id `Ugwjjj4YB3fawn7Kgfp4AaABAg`  
-  „Son“
-- 2026-12-03 · Missing Symbol Flag Quiz #6: Spot the Real Brazil  · @CasielynYoriApolonio · id `UgzfqgMqKz3uqTm3TlR4AaABAg`  
-  „4“
