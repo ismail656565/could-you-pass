@@ -2,6 +2,7 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-18 | [animals quiz challenge](cQKGupSG2ok.md) | Math Quiz  | 20,390 | 4.2 |
 | 2026-12-17 | [The UK Is One Country But 4 Times 4? #shorts](5eCxpcU-0Dc.md) | FlameTimer | 61,283 | 6.8 |
 | 2026-12-17 | [DUMBEST Answers In SCOTLAND INSANE! (Copy) #shorts](Q7yikC_Vf20.md) | FlameTimer | 49,284 | 5.5 |
 | 2026-12-17 | [Guess 20 DESCENDANTS Songs 😈👑🎶 PART 2 ~ Ultimate Descendants Songs](sNeIyZDaT5A.md) | Quiz Phoenix | 24,254 | 4.2 |

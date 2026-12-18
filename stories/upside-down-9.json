@@ -1,0 +1,129 @@
+{
+ "id": "upside-down-9",
+ "type": "flagduel",
+ "title": "Upside Down Flag Quiz #9",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW FOR #10",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "TURKEY",
+   "a": {
+    "flag": "tr",
+    "name": "Turkey"
+   },
+   "b": {
+    "flag": "fake/tr-flip",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "One is flipped. Which is the real Turkey?",
+    "a": "Left! The crescent opens away."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/upside-down-9/q1.mp3",
+   "aAudio": "audio/upside-down-9/a1.mp3",
+   "thinkStart": 2.18,
+   "reveal": 4.18,
+   "moveEnd": 4.88,
+   "aStart": 4.73,
+   "end": 6.71
+  },
+  {
+   "level": "MEDIUM",
+   "target": "GREECE",
+   "a": {
+    "flag": "fake/gr-flip",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "gr",
+    "name": "Greece"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Greece?",
+    "a": "Right! The cross sits top left."
+   },
+   "think": 2.0,
+   "start": 6.71,
+   "qAudio": "audio/upside-down-9/q2.mp3",
+   "aAudio": "audio/upside-down-9/a2.mp3",
+   "thinkStart": 7.8,
+   "reveal": 9.8,
+   "moveEnd": 10.5,
+   "aStart": 10.35,
+   "end": 12.3
+  },
+  {
+   "level": "HARD",
+   "target": "CHILE",
+   "a": {
+    "flag": "fake/cl-flip",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "cl",
+    "name": "Chile"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Chile?",
+    "a": "Right! White on top."
+   },
+   "think": 1.9,
+   "start": 12.3,
+   "qAudio": "audio/upside-down-9/q3.mp3",
+   "aAudio": "audio/upside-down-9/a3.mp3",
+   "thinkStart": 13.34,
+   "reveal": 15.24,
+   "moveEnd": 15.94,
+   "aStart": 15.79,
+   "end": 17.74
+  },
+  {
+   "level": "LEGEND",
+   "target": "ZIMBABWE",
+   "a": {
+    "flag": "zw",
+    "name": "Zimbabwe"
+   },
+   "b": {
+    "flag": "fake/zw-mirror",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. The real Zimbabwe?",
+    "a": "Left! The triangle sits at the pole. Follow for number ten!"
+   },
+   "think": 2.2,
+   "start": 17.74,
+   "qAudio": "audio/upside-down-9/q4.mp3",
+   "aAudio": "audio/upside-down-9/a4.mp3",
+   "thinkStart": 19.55,
+   "reveal": 21.75,
+   "moveEnd": 22.45,
+   "aStart": 22.3,
+   "end": 25.88
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 25.88
+}

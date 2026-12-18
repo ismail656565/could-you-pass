@@ -53,7 +53,15 @@
      "q": "One is flipped. Which is the real Turkey?",
      "a": "Left! The crescent opens away."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 0.0,
+    "qAudio": "audio/upside-down-9/q1.mp3",
+    "aAudio": "audio/upside-down-9/a1.mp3",
+    "thinkStart": 2.18,
+    "reveal": 4.18,
+    "moveEnd": 4.88,
+    "aStart": 4.73,
+    "end": 6.71
    },
    {
     "level": "MEDIUM",
@@ -71,7 +79,15 @@
      "q": "The real Greece?",
      "a": "Right! The cross sits top left."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 6.71,
+    "qAudio": "audio/upside-down-9/q2.mp3",
+    "aAudio": "audio/upside-down-9/a2.mp3",
+    "thinkStart": 7.8,
+    "reveal": 9.8,
+    "moveEnd": 10.5,
+    "aStart": 10.35,
+    "end": 12.3
    },
    {
     "level": "HARD",
@@ -89,7 +105,15 @@
      "q": "The real Chile?",
      "a": "Right! White on top."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 12.3,
+    "qAudio": "audio/upside-down-9/q3.mp3",
+    "aAudio": "audio/upside-down-9/a3.mp3",
+    "thinkStart": 13.34,
+    "reveal": 15.24,
+    "moveEnd": 15.94,
+    "aStart": 15.79,
+    "end": 17.74
    },
    {
     "level": "LEGEND",
@@ -107,8 +131,43 @@
      "q": "Last one. The real Zimbabwe?",
      "a": "Left! The triangle sits at the pole. Follow for number ten!"
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 17.74,
+    "qAudio": "audio/upside-down-9/q4.mp3",
+    "aAudio": "audio/upside-down-9/a4.mp3",
+    "thinkStart": 19.55,
+    "reveal": 21.75,
+    "moveEnd": 22.45,
+    "aStart": 22.3,
+    "end": 25.88
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 25.88
+ },
+ "qa": {
+  "lufs": -18.2,
+  "truePeak": -3.5,
+  "lra": 5.2,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 165.0,
+  "hasAudio": true,
+  "durationSec": 26.0,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-18T12:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "aqrJ93o9ovE",
+  "at": "2026-12-18T06:19"
  }
 }

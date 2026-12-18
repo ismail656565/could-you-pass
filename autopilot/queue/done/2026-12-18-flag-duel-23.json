@@ -50,7 +50,15 @@
      "q": "Who is Argentina? Left, or right?",
      "a": "Left! Flat stripes and a sun."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 0.0,
+    "qAudio": "audio/flag-duel-23/q1.mp3",
+    "aAudio": "audio/flag-duel-23/a1.mp3",
+    "thinkStart": 2.14,
+    "reveal": 4.14,
+    "moveEnd": 4.84,
+    "aStart": 4.69,
+    "end": 6.64
    },
    {
     "level": "MEDIUM",
@@ -68,7 +76,15 @@
      "q": "Who is Slovenia?",
      "a": "Left! The mountain shield."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 6.64,
+    "qAudio": "audio/flag-duel-23/q2.mp3",
+    "aAudio": "audio/flag-duel-23/a2.mp3",
+    "thinkStart": 7.85,
+    "reveal": 9.85,
+    "moveEnd": 10.55,
+    "aStart": 10.4,
+    "end": 12.35
    },
    {
     "level": "HARD",
@@ -86,7 +102,15 @@
      "q": "Who is Croatia?",
      "a": "Right! The checkerboard."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 12.35,
+    "qAudio": "audio/flag-duel-23/q3.mp3",
+    "aAudio": "audio/flag-duel-23/a3.mp3",
+    "thinkStart": 13.61,
+    "reveal": 15.51,
+    "moveEnd": 16.21,
+    "aStart": 16.06,
+    "end": 18.01
    },
    {
     "level": "LEGEND",
@@ -104,8 +128,43 @@
      "q": "Last one. Who is Tajikistan?",
      "a": "Right! The crown and seven stars. Follow for number twenty-four!"
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 18.01,
+    "qAudio": "audio/flag-duel-23/q4.mp3",
+    "aAudio": "audio/flag-duel-23/a4.mp3",
+    "thinkStart": 19.86,
+    "reveal": 22.06,
+    "moveEnd": 22.76,
+    "aStart": 22.61,
+    "end": 26.47
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 26.47
+ },
+ "qa": {
+  "lufs": -18.1,
+  "truePeak": -3.3,
+  "lra": 5.4,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 164.4,
+  "hasAudio": true,
+  "durationSec": 26.6,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-18T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "LKPWzUEToQo",
+  "at": "2026-12-18T06:18"
  }
 }

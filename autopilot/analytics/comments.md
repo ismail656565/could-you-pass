@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-17 23:41
+# Zuschauer-Kommentare – Stand 2026-12-18 06:17
 
-Letzte 21 Tage, ohne unsere eigenen. 177 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 175 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -52,7 +52,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
   „Hard????? ​@CouldYouPassIt“
 
-## SCORE (85)
+## SCORE (83)
 
 - 2026-12-16 · Flag Quiz: Which Color Is Wrong? #6 Spot the Real  · @susanachan446 · id `Ugy_qya1EEkgyLY7PZl4AaABAg`  
   „4/4“
@@ -179,9 +179,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 - 2026-12-17 · 0qQgXuCo-u4 · @brainyfactsplus · id `UgwUEG4KhCT3hB6C98Z4AaABAg`  
   „Nice Video, Full video watching done“
-- 2026-12-17 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg`  
+- 2026-12-17 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg`  
   „Pls put Estonia in a vid“
-- 2026-12-17 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations **[OFFEN]** · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeWXrQQ3PvM`  
+- 2026-12-17 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeWXrQQ3PvM`  
   „@CouldYouPassIttry something really hard like Tuvalu 🇹🇻 or Fiji 🇫🇯“
 - 2026-12-16 · Real or Fake Flag? #16 Spot the Real Vatican City  · @SethZhuang · id `UgwCIRAFCLse6O-rXDR4AaABAg`  
   „First pls pin“
@@ -241,7 +241,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @HanaHenry-b5w · id `UgwYJO1-iRu6CqrGq2d4AaABAg`  
   „👉👈👉👈“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @discusspropellers-i4x · id `Ugx5FENQSC53jw-NpU14AaABAg`  
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @MVberkaki-i4x · id `Ugx5FENQSC53jw-NpU14AaABAg`  
   „Australia is right here“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @leniceOliveira-q2w7y · id `Ugy_77jf4TI6AWCe6eJ4AaABAg`  
   „Very easy (Muito Fácil)“

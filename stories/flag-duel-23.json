@@ -1,0 +1,128 @@
+{
+ "id": "flag-duel-23",
+ "type": "flagduel",
+ "title": "Who Is ARGENTINA? Left or Right?",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW FOR #24",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "ARGENTINA",
+   "a": {
+    "flag": "ar",
+    "name": "Argentina"
+   },
+   "b": {
+    "flag": "gt",
+    "name": "Guatemala"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Argentina? Left, or right?",
+    "a": "Left! Flat stripes and a sun."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-23/q1.mp3",
+   "aAudio": "audio/flag-duel-23/a1.mp3",
+   "thinkStart": 2.14,
+   "reveal": 4.14,
+   "moveEnd": 4.84,
+   "aStart": 4.69,
+   "end": 6.64
+  },
+  {
+   "level": "MEDIUM",
+   "target": "SLOVENIA",
+   "a": {
+    "flag": "si",
+    "name": "Slovenia"
+   },
+   "b": {
+    "flag": "ru",
+    "name": "Russia"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Slovenia?",
+    "a": "Left! The mountain shield."
+   },
+   "think": 2.0,
+   "start": 6.64,
+   "qAudio": "audio/flag-duel-23/q2.mp3",
+   "aAudio": "audio/flag-duel-23/a2.mp3",
+   "thinkStart": 7.85,
+   "reveal": 9.85,
+   "moveEnd": 10.55,
+   "aStart": 10.4,
+   "end": 12.35
+  },
+  {
+   "level": "HARD",
+   "target": "CROATIA",
+   "a": {
+    "flag": "sk",
+    "name": "Slovakia"
+   },
+   "b": {
+    "flag": "hr",
+    "name": "Croatia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Croatia?",
+    "a": "Right! The checkerboard."
+   },
+   "think": 1.9,
+   "start": 12.35,
+   "qAudio": "audio/flag-duel-23/q3.mp3",
+   "aAudio": "audio/flag-duel-23/a3.mp3",
+   "thinkStart": 13.61,
+   "reveal": 15.51,
+   "moveEnd": 16.21,
+   "aStart": 16.06,
+   "end": 18.01
+  },
+  {
+   "level": "LEGEND",
+   "target": "TAJIKISTAN",
+   "a": {
+    "flag": "ir",
+    "name": "Iran"
+   },
+   "b": {
+    "flag": "tj",
+    "name": "Tajikistan"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Last one. Who is Tajikistan?",
+    "a": "Right! The crown and seven stars. Follow for number twenty-four!"
+   },
+   "think": 2.2,
+   "start": 18.01,
+   "qAudio": "audio/flag-duel-23/q4.mp3",
+   "aAudio": "audio/flag-duel-23/a4.mp3",
+   "thinkStart": 19.86,
+   "reveal": 22.06,
+   "moveEnd": 22.76,
+   "aStart": 22.61,
+   "end": 26.47
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 26.47
+}

@@ -1,0 +1,129 @@
+{
+ "id": "wrong-color-7",
+ "type": "flagduel",
+ "title": "Wrong Color Flag Quiz #7",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW FOR #8",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "UKRAINE",
+   "a": {
+    "flag": "ua",
+    "name": "Ukraine"
+   },
+   "b": {
+    "flag": "fake/ua-color",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "One color is wrong. Which is the real Ukraine?",
+    "a": "Left! Blue over yellow."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/wrong-color-7/q1.mp3",
+   "aAudio": "audio/wrong-color-7/a1.mp3",
+   "thinkStart": 2.76,
+   "reveal": 4.76,
+   "moveEnd": 5.46,
+   "aStart": 5.31,
+   "end": 7.26
+  },
+  {
+   "level": "HARD",
+   "target": "NORWAY",
+   "a": {
+    "flag": "fake/no-color",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "no",
+    "name": "Norway"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Norway?",
+    "a": "Right! A blue cross on red."
+   },
+   "think": 1.9,
+   "start": 7.26,
+   "qAudio": "audio/wrong-color-7/q2.mp3",
+   "aAudio": "audio/wrong-color-7/a2.mp3",
+   "thinkStart": 8.36,
+   "reveal": 10.26,
+   "moveEnd": 10.96,
+   "aStart": 10.81,
+   "end": 12.76
+  },
+  {
+   "level": "HARD",
+   "target": "MOROCCO",
+   "a": {
+    "flag": "fake/ma-color",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "ma",
+    "name": "Morocco"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Morocco?",
+    "a": "Right! A green star on red."
+   },
+   "think": 1.9,
+   "start": 12.76,
+   "qAudio": "audio/wrong-color-7/q3.mp3",
+   "aAudio": "audio/wrong-color-7/a3.mp3",
+   "thinkStart": 13.9,
+   "reveal": 15.8,
+   "moveEnd": 16.5,
+   "aStart": 16.35,
+   "end": 18.3
+  },
+  {
+   "level": "LEGEND",
+   "target": "ESTONIA",
+   "a": {
+    "flag": "ee",
+    "name": "Estonia"
+   },
+   "b": {
+    "flag": "fake/ee-color",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. The real Estonia?",
+    "a": "Left! Blue, black, and white. Follow for number eight!"
+   },
+   "think": 2.2,
+   "start": 18.3,
+   "qAudio": "audio/wrong-color-7/q4.mp3",
+   "aAudio": "audio/wrong-color-7/a4.mp3",
+   "thinkStart": 19.94,
+   "reveal": 22.14,
+   "moveEnd": 22.84,
+   "aStart": 22.69,
+   "end": 25.82
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 25.82
+}
