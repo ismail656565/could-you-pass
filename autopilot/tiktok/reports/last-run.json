@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T13:15:05+00:00",
+ "at": "2026-12-19T15:43:34+00:00",
  "mode": "live",
  "stopped": false,
  "ingested": 0,
@@ -18,12 +18,12 @@
    "resetSec": 900
   },
   "24h": {
-   "remaining": 570,
-   "resetSec": 61564
+   "remaining": 566,
+   "resetSec": 52656
   },
   "30d": {
-   "remaining": 825,
-   "resetSec": 2245973
+   "remaining": 821,
+   "resetSec": 2237065
   }
  },
  "requests": 4

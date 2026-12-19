@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-19 14:57
+# Zuschauer-Kommentare – Stand 2026-12-19 15:43
 
-Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 166 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -173,8 +173,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @JaysonLogan-u2t · id `UgzpOJUkZtjz5lKMgAN4AaABAg`  
   „1.left 2.right 3.left 4.right Easy 4/4“
 
-## SONSTIGES (83)
+## SONSTIGES (84)
 
+- 2026-12-19 · Flag Detective #3: Can You Spot Every Fake? 🔎 #sho · @DanieRoble **[OFFEN]** · id `UgypEL2Tt11zDS0bAWd4AaABAg`  
+  „LOL“
 - 2026-12-19 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeaJEin2pEZ`  
   „​the max ofc“
 - 2026-12-18 · Upside Down Flag Quiz #9: Spot the Real Turkey – C · @ILOVETÜRKİYEE · id `UgwzFQUyTSb_6DUtgdp4AaABAg`  
@@ -293,5 +295,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I don’t know I don’t do countries“
 - 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @BatsvhBatsvh-r1w · id `UgwadcH1X9NGq7r3EUp4AaABAg`  
   „3“
-- 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @ValentinGabriel-m3b · id `UgwSH3C7kArg5AfKiX94AaABAg`  
-  „😂😂😂😢😢😢😢“
