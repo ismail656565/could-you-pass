@@ -1,4 +1,4 @@
-# Scoreboard – Stand 2026-12-19T06:22 (416 Abos)
+# Scoreboard – Stand 2026-12-19T09:11 (416 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
@@ -37,7 +37,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | brain-pulse.wav | 3 | 9941 | 8830 | 14240 | 55.5 | 93.1 | 101.0 |
-| game-show.wav | 17 | 2913 | 2602 | 8660 | 57.0 | 79.5 | 121.0 |
+| game-show.wav | 17 | 2914 | 2602 | 8662 | 57.0 | 79.5 | 121.0 |
 | music-tension.wav | 51 | 3271 | 2258 | 14203 | 55.1 | 82.9 | 234.0 |
 | ladder-groove.wav | 1 | 1888 | 1888 | 1888 | 44.5 | 64.2 | 1.0 |
 | – | 1 | 1163 | 1163 | 1163 | 52.5 | 70.1 | 0 |
@@ -48,7 +48,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | 15:00 | 2 | 9536 | 9536 | 10478 | 52.8 | 93.6 | 43.0 |
-| 12:00 | 20 | 4459 | 3689 | 14240 | 55.9 | 84.5 | 180.0 |
+| 12:00 | 20 | 4459 | 3690 | 14240 | 55.9 | 84.5 | 180.0 |
 | 18:00 | 3 | 4001 | 2497 | 8262 | 54.7 | 77.7 | 25.0 |
 | 16:00 | 25 | 2884 | 2320 | 14203 | 53.7 | 79.1 | 105.0 |
 | 21:00 | 25 | 2318 | 1991 | 5408 | 55.8 | 82.7 | 95.0 |
@@ -60,7 +60,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 - 14203 Views · stayed 0.485 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #6: Spot the Real India – Can You Get 4/4? 🙃 #shorts
 - 10478 Views · stayed 0.537 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts
 - 8830 Views · stayed 0.553 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts
-- 8660 Views · stayed 0.58 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
+- 8662 Views · stayed 0.58 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
 - 8595 Views · stayed 0.518 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts
 - 8460 Views · stayed 0.547 · 3 Fragen · comic · music-tension.wav · Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts
 - 8262 Views · stayed 0.567 · 3 Fragen · comic · music-tension.wav · Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts
@@ -79,7 +79,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 0 Fragen | 4 | 198 | 197 | 234 | 65.5 | 23.3 | 2.0 |
+| 0 Fragen | 4 | 200 | 199 | 235 | 65.5 | 23.3 | 2.0 |
 | 50 Fragen | 1 | 110 | 110 | 110 | 66.3 | 32.3 | 0 |
 | 12 Fragen | 1 | 37 | 37 | 37 | 64.9 | 25.5 | 0 |
 | 30 Fragen | 1 | 12 | 12 | 12 | 50.0 | 39.5 | 0 |
@@ -89,7 +89,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | Can-You-Pass-Test | 1 | 217 | 217 | 217 | 46.5 | 25.5 | 0 |
-| Geografie | 3 | 192 | 177 | 234 | 71.8 | 22.6 | 2.0 |
+| Geografie | 3 | 194 | 181 | 235 | 71.8 | 22.6 | 2.0 |
 | Sonstiges | 2 | 61 | 61 | 110 | 58.1 | 35.9 | 0 |
 | IQ-Titel | 1 | 37 | 37 | 37 | 64.9 | 25.5 | 0 |
 
@@ -97,16 +97,16 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 4 | 198 | 197 | 234 | 65.5 | 23.3 | 2.0 |
+| comic | 4 | 200 | 199 | 235 | 65.5 | 23.3 | 2.0 |
 | exam | 3 | 53 | 37 | 110 | 60.4 | 32.4 | 0 |
 
 ### Lange Videos nach Musik
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 1 | 234 | 234 | 234 | 65.9 | 19.1 | 1.0 |
+| – | 1 | 235 | 235 | 235 | 65.9 | 19.1 | 1.0 |
 | music-tension.wav | 1 | 217 | 217 | 217 | 46.5 | 25.5 | 0 |
-| game-show.wav | 2 | 172 | 172 | 177 | 74.8 | 24.3 | 1.0 |
+| game-show.wav | 2 | 174 | 174 | 181 | 74.8 | 24.3 | 1.0 |
 | brain-pulse.wav | 2 | 74 | 74 | 110 | 65.6 | 28.9 | 0 |
 | world-trip.wav | 1 | 12 | 12 | 12 | 50.0 | 39.5 | 0 |
 
@@ -114,13 +114,13 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 14:00 | 7 | 136 | 166 | 234 | 63.3 | 27.2 | 2.0 |
+| 14:00 | 7 | 137 | 166 | 235 | 63.3 | 27.2 | 2.0 |
 
 ### Top 8 Lange Videos
 
-- 234 Views · stayed 0.659 · 0 Fragen · comic · – · Guess the Flag Quiz: Spot the Missing Symbol – 50 Rounds 🔍
+- 235 Views · stayed 0.659 · 0 Fragen · comic · – · Guess the Flag Quiz: Spot the Missing Symbol – 50 Rounds 🔍
 - 217 Views · stayed 0.465 · 0 Fragen · comic · music-tension.wav · Can You Pass the Flag Test? Spot the Real Flag – 40 Rounds 🔍
-- 177 Views · stayed 0.8 · 0 Fragen · comic · game-show.wav · Flag Quiz: 100 Flags in 3 Seconds – Can You Get 80? 🌍
+- 181 Views · stayed 0.8 · 0 Fragen · comic · game-show.wav · Flag Quiz: 100 Flags in 3 Seconds – Can You Get 80? 🌍
 - 166 Views · stayed 0.695 · 0 Fragen · comic · game-show.wav · Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible
 - 110 Views · stayed 0.663 · 50 Fragen · exam · brain-pulse.wav · Christmas Quiz 2026 🎄 50 Questions – Can You Get 40?
 - 37 Views · stayed 0.649 · 12 Fragen · exam · brain-pulse.wav · Test Your IQ: 12 Hard Riddles – Can You Solve 5? 🧠
@@ -128,7 +128,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 ### Flop 5 Lange Videos
 
-- 177 Views · 0 Fragen · Flag Quiz: 100 Flags in 3 Seconds – Can You Get 80? 🌍
+- 181 Views · 0 Fragen · Flag Quiz: 100 Flags in 3 Seconds – Can You Get 80? 🌍
 - 166 Views · 0 Fragen · Guess the Flag in 3 Seconds 🌍 100 Flags – Easy to Impossible
 - 110 Views · 50 Fragen · Christmas Quiz 2026 🎄 50 Questions – Can You Get 40?
 - 37 Views · 12 Fragen · Test Your IQ: 12 Hard Riddles – Can You Solve 5? 🧠

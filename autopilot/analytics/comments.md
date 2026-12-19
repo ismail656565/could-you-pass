@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-19 06:22
+# Zuschauer-Kommentare – Stand 2026-12-19 09:11
 
-Letzte 21 Tage, ohne unsere eigenen. 166 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 167 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -173,8 +173,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar · id `UgyxmnmlTgsSYsh7hrp4AaABAg`  
   „Ezzz 4/4“
 
-## SONSTIGES (85)
+## SONSTIGES (86)
 
+- 2026-12-19 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeaJEin2pEZ`  
+  „​the max ofc“
 - 2026-12-18 · Upside Down Flag Quiz #9: Spot the Real Turkey – C · @ILOVETÜRKİYEE · id `UgwzFQUyTSb_6DUtgdp4AaABAg`  
   „“
 - 2026-12-18 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeYoi3MdxQJ`  
@@ -293,5 +295,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „3“
 - 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @ValentinGabriel-m3b · id `UgwSH3C7kArg5AfKiX94AaABAg`  
   „😂😂😂😢😢😢😢“
-- 2026-12-03 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @rancoles6944 · id `Ugzg8hX_3Ue9AVeBB294AaABAg`  
-  „4\4“
