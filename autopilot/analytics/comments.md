@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-19 19:10
+# Zuschauer-Kommentare – Stand 2026-12-19 23:12
 
-Letzte 21 Tage, ohne unsere eigenen. 160 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 158 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -50,7 +50,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @arjenscottsedillo · id `UgxYL0qhgTCzMGWrtWJ4AaABAg`  
   „Why is malta cross is bigger?“
 
-## SCORE (73)
+## SCORE (72)
 
 - 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
   „1 left 2 right 3 right 4 left“
@@ -173,7 +173,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @JaysonLogan-u2t · id `UgzpOJUkZtjz5lKMgAN4AaABAg`  
   „1.left 2.right 3.left 4.right Easy 4/4“
 
-## SONSTIGES (84)
+## SONSTIGES (83)
 
 - 2026-12-19 · Flag Detective #3: Can You Spot Every Fake? 🔎 #sho · @DanieRoble **[OFFEN]** · id `UgypEL2Tt11zDS0bAWd4AaABAg`  
   „LOL“
