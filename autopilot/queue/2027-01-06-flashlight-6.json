@@ -1,0 +1,172 @@
+{
+ "id": "flashlight-6",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #6: Name the Flag Before the Light Finds It 🔦 #shorts",
+  "description": "The light moves fast – can you name the flag from tiny glimpses? 🔦 2 flags revealed, the last one is up to YOU. Yesterday's mystery flag was Portugal – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for Flashlight Flag Quiz #7! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flags of the world",
+   "portugal flag",
+   "dominican republic flag",
+   "mystery flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Yesterday's mystery flag was Portugal 🇵🇹 – did you get it?\nWhich flag was the LAST one this time? Comment your answer 👇 Answer drops in the next episode!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flashlight-6",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #6",
+  "header": "WHO'S IN THE DARK?",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.6,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "eg",
+    "name": "EGYPT",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "kr",
+    "name": "SOUTH KOREA",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "uy",
+    "name": "URUGUAY",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "pt",
+    "name": "PORTUGAL",
+    "radius": 0.09,
+    "path": [
+     [
+      0.88,
+      0.8
+     ],
+     [
+      0.7,
+      0.25
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.3,
+      0.8
+     ],
+     [
+      0.12,
+      0.2
+     ]
+    ],
+    "lines": {
+     "q": "Yesterday's mystery. Did you get it?",
+     "a": "Portugal! Green, red and a shield."
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Green and red with a shield... Portugal!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "do",
+    "name": "DOMINICAN REPUBLIC",
+    "radius": 0.085,
+    "path": [
+     [
+      0.1,
+      0.8
+     ],
+     [
+      0.35,
+      0.2
+     ],
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.7,
+      0.8
+     ],
+     [
+      0.9,
+      0.25
+     ]
+    ],
+    "lines": {
+     "q": "Flag two! Don't blink!",
+     "a": "Dominican Republic! A white cross, four blocks."
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "Blue and red blocks, a white cross... Dominican Republic!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "kg",
+    "name": "?",
+    "open": true,
+    "radius": 0.08,
+    "path": [
+     [
+      0.12,
+      0.85
+     ],
+     [
+      0.4,
+      0.2
+     ],
+     [
+      0.58,
+      0.62
+     ],
+     [
+      0.8,
+      0.3
+     ],
+     [
+      0.92,
+      0.8
+     ]
+    ],
+    "lines": {
+     "q": "Last one. Watch the light!",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "All red... is that a yellow sun?"
+     },
+     {
+      "who": 1,
+      "text": "Not telling!"
+     }
+    ]
+   }
+  ]
+ }
+}

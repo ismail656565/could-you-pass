@@ -1,0 +1,85 @@
+{
+ "id": "flag-blitz-short-3",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flag Blitz #3: Name Every Flag Before It Flips ⚡ #shorts",
+  "description": "8 flags, 3 seconds each – name them before the answer pops up ⚡ Finland, Belgium, Romania, Saudi Arabia, Kazakhstan, Lebanon, Trinidad and Tobago and Vanuatu.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "flag quiz",
+   "guess the flag",
+   "name the flag",
+   "3 second flag quiz",
+   "speed flag quiz",
+   "lebanon flag",
+   "trinidad and tobago flag",
+   "vanuatu flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nWhich one was too fast for YOU? ⚡\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-3",
+  "type": "flagblitzshort",
+  "title": "Name Them Fast! Flag Blitz #3",
+  "hook": {
+   "text": "NAME THEM FAST",
+   "spoken": "Name every flag before it flips. Go!",
+   "key": "blitz-fast-8"
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW FOR #4"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "fi",
+    "name": "Finland"
+   },
+   {
+    "level": "EASY",
+    "flag": "be",
+    "name": "Belgium"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ro",
+    "name": "Romania"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "sa",
+    "name": "Saudi Arabia"
+   },
+   {
+    "level": "HARD",
+    "flag": "kz",
+    "name": "Kazakhstan"
+   },
+   {
+    "level": "HARD",
+    "flag": "lb",
+    "name": "Lebanon"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "tt",
+    "name": "Trinidad and Tobago"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "vu",
+    "name": "Vanuatu"
+   }
+  ]
+ }
+}

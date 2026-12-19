@@ -1,8 +1,8 @@
 {
- "id": "flag-zoom-3",
+ "id": "flag-zoom-4",
  "publishAt": "16:00",
  "youtube": {
-  "title": "Zoomed In Flag Quiz #3: Can You Guess It Before It Zooms Out? 🔎 #shorts",
+  "title": "Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shorts",
   "description": "Each flag starts zoomed in – name it before it zooms out 🔎 Canada, Papua New Guinea, Eswatini and Kiribati.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "zoomed in flag quiz",
@@ -20,12 +20,12 @@
   "comment": "Comment your score /4 AND your country 👇\nHow early did YOU know each one? 🔎\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
-  "id": "flag-zoom-3",
+  "id": "flag-zoom-4",
   "type": "flagzoom",
-  "title": "Guess the Flag Before It Zooms Out! #3",
+  "title": "Guess the Flag Before It Zooms Out! #4",
   "hook": {
-   "text": "GUESS BEFORE IT ZOOMS OUT",
-   "key": "zoom-before"
+   "text": "TOO CLOSE TO TELL?",
+   "key": "zoom-close"
   },
   "timing": {
    "zoom": 3.0,
@@ -37,7 +37,7 @@
   "musicVolume": 0.08,
   "outro": {
    "text": "GOT 4/4?",
-   "sub": "FOLLOW FOR #4"
+   "sub": "FOLLOW FOR #5"
   },
   "rounds": [
    {
@@ -55,7 +55,7 @@
      0.36,
      0.42
     ],
-    "q": "Name this flag before it zooms out!",
+    "q": "It's zoomed in. Which flag is it?",
     "a": "Canada! The red maple leaf."
    },
    {
@@ -110,7 +110,7 @@
      0.18
     ],
     "q": "Last one. Legend level!",
-    "a": "Kiribati! A frigatebird over the sun. Follow for number four!"
+    "a": "Kiribati! A frigatebird over the sun. Follow for number five!"
    }
   ]
  }

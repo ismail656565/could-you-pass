@@ -1427,3 +1427,16 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - **Planabweichungen (7-T-Skript, Flag Blitz 3.1. hatte ES/DE/PL/TH/LT/LK/MN/BN):** USA (1.1. Flashlight-Cast) → Ukraine; Poland (3.1.) → Venezuela; South Africa (31.12.) → Norway; Germany (3.1.) → Sweden; Kenya (4.1.) → Saudi Arabia. Lehre: Der Manager-Plan muss Blitz-/Flashlight-Nebenländer mitprüfen.
 - Verworfen nach Kontaktbogen: lb-detail (Rot-Weiß-Rot ≈ Österreich), cu-detail (Farbtausch statt fehlend), cm-detail (= alte Kamerun-Flagge 1960), so-detail (nur Blau). Neue Fakes ua-flip (Gelb oben) und np-nomoon ergeben keine aktuelle Nationalflagge. Lösungsmuster: baab · abba · abba · baab · abaa · baab · babb (nie abab).
 - Fakten geprüft: Nepal = einzige nicht rechteckige Nationalflagge (Wikipedia/CIA Factbook); Katar 9 Zacken, Bahrain 5; Venezuela 8 Sterne. Queue jetzt lückenlos bis 7.1. vidIQ nicht genutzt (kein Guthaben).
+
+## 2026-12-19 – STRATEGIE (Besitzer: „Ist das nicht repetitiv?“ → „Ja ok, Longs mache ich, den Rest du“) – GILT AB SOFORT
+- **Longs = Besitzer per Hand** (Countryball-Story u. a.). Agenten legen KEINE Longs an und fassen Hand-Uploads nicht an.
+- **Shorts: höchstens 1 Zwei-Flaggen-Duell pro Tag** (UD / MS / WC / RoF / FD = derselbe Look). Die anderen beiden Slots bekommen einen anderen Look: Flag Zoom, Flag Blitz, Flashlight (und neue Looks, sobald gebaut). Gleiche Serie nicht 2× am selben Tag.
+- Begründung: Reichweite seit 13.12. halbiert (≈ 13k → ≈ 6k Views/Tag), 7 von 9 Shorts pro Block im selben Duell-Look = Formatmüdigkeit. Abos/1k (≈ 2,0) zeigen, dass der Inhalt ankommt – nur der Look nutzt sich ab.
+- **Nicht-Flaggen-Shorts nur als Test (max. 1×/Woche), nicht täglich:** report.json 19.12.: Nicht-Flaggen-Shorts (Map Lying, 6-Q, Which First, Language) Median **1.036** vs. Flaggen-Shorts Median **2.272** (77 Videos). Ein Test braucht vorher einen Probe-Render (tvshow ist abgeschaltet, alte Formate laufen nur noch im exam-Layout; letzter exam-Short 28.11. = 0 öffentliche Views).
+- **Texte variieren:** „Can You Get 4/4?“ nicht in jedem Titel; Hook-Texte, Beschreibung und Pin-Frage rotieren.
+- **Nächste Technik-Aufgabe:** E49 „Guess the Country by Its Shape“ (Shape-Modus; world-atlas + d3-geo sind schon Abhängigkeiten) = stärkster neuer Look laut Ausreißer-Daten (Hecate 1,1 Mio).
+- Falls E53 (Zoom, Verdict 29.12.) oder E55 (Blitz, Verdict 6.1.) ✗: Format nicht streichen, sondern durch den jeweils anderen Nicht-Duell-Look ersetzen – die 1-Duell-Regel bleibt.
+
+## 2026-12-19 – Produktion (Umbau 5.–7.1. nach neuer STRATEGIE)
+- Neu: **5.1.** UD #17 Ukraine (12) · Flashlight #5 (16, #6 kommt morgen) · **Flag Blitz #2** (21, SE/NO/HU/CZ/IS/VE/LA/MU) · **6.1.** MS #26 Nepal E56 (12) · **Flag Zoom #3** (16, ZW/EC/ME/TM, Ausschnitte geprüft) · **Flashlight #6** (21, Auflösung Portugal, Mystery Kirgisistan) · **7.1.** FD #33 Bangladesh (12, umnummeriert von #34) · **Flag Zoom #4** (16, CA/PG/SZ/KI) · **Flag Blitz #3** (21, FI/BE/RO/SA/KZ/LB/TT/VU).
+- In `autopilot/queue/backlog/` verschoben (fertig, geprüft, später als Duell-Slot nutzbar; Nummern beim Einplanen anpassen + 7-T neu prüfen): FD Venezuela (HU/TJ · GN/ML · LI/HT · VE/EC), WC Norway, RoF Sweden, MS Saudi Arabia.
