@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T06:21",
+ "built": "2026-12-19T06:23",
  "notes": {
   "impressions/ctr": "unavailable – YouTube Analytics liefert im bestehenden Abruf HttpError 400; Werte nur aus Studio-Screenshots (learnings.md)",
   "shares": "unavailable – wird im bestehenden Abruf nicht abgefragt",
@@ -22,7 +22,7 @@
    "subsPer1k": 1.41
   },
   "missingsymbol": {
-   "uploads": 14,
+   "uploads": 15,
    "median72h": 2382.5,
    "median72hN": 14,
    "avgStayed": 0.557,
@@ -36,7 +36,7 @@
    "subsPer1k": 0.53
   },
   "realfake": {
-   "uploads": 16,
+   "uploads": 17,
    "median72h": 2151.5,
    "median72hN": 16,
    "avgStayed": 0.574,
@@ -49,13 +49,6 @@
    "avgStayed": 0.54,
    "subsPer1k": 1.73
   },
-  "truesize": {
-   "uploads": 5,
-   "median72h": 1007,
-   "median72hN": 5,
-   "avgStayed": 0.491,
-   "subsPer1k": 0.58
-  },
   "guesslanguage": {
    "uploads": 1,
    "median72h": "unavailable",
@@ -65,10 +58,10 @@
   },
   "other": {
    "uploads": 6,
-   "median72h": 1002.5,
-   "median72hN": 6,
-   "avgStayed": 0.543,
-   "subsPer1k": 0.24
+   "median72h": 987,
+   "median72hN": 5,
+   "avgStayed": 0.544,
+   "subsPer1k": 0.0
   },
   "blackwhite": {
    "uploads": 1,
@@ -76,6 +69,13 @@
    "median72hN": 1,
    "avgStayed": 0.501,
    "subsPer1k": 0.92
+  },
+  "truesize": {
+   "uploads": 4,
+   "median72h": 1003.0,
+   "median72hN": 4,
+   "avgStayed": 0.491,
+   "subsPer1k": 0.49
   },
   "flashlight": {
    "uploads": 2,
@@ -85,7 +85,7 @@
    "subsPer1k": 2.17
   }
  },
- "longWatchHoursEstimate": 39.2,
+ "longWatchHoursEstimate": 33.4,
  "videos": [
   {
    "videoId": "a1fuxLHbMSo",
@@ -574,7 +574,7 @@
    "title": "Flag Quiz #23: Which One Is Argentina? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-18T20:00:18Z",
    "lengthSec": 27,
-   "publicViews": "1393",
+   "publicViews": "1395",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -1092,7 +1092,7 @@
    "title": "Upside Down Flag Quiz #7: Spot the Real Brazil – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-14T11:00:34Z",
    "lengthSec": 28,
-   "publicViews": "3764",
+   "publicViews": "3763",
    "views": 3707,
    "engagedViews": 1965,
    "stayedToWatch": 0.53,
@@ -1109,7 +1109,7 @@
    "viewsAt": {
     "24h": 2766,
     "72h": 3732,
-    "7d": 3764,
+    "7d": 3763,
     "14d": "unavailable"
    }
   },
@@ -1234,40 +1234,6 @@
    }
   },
   {
-   "videoId": "R-Oqrw1B_9o",
-   "item": "thanksgiving-quiz-50-1",
-   "family": "other",
-   "format": "long",
-   "publishAt": "14:00",
-   "hook": "unavailable",
-   "countries": "unavailable",
-   "thumbVariant": "A",
-   "title": "Thanksgiving Trivia Quiz 🦃 50 Questions – Can You Get 40?",
-   "published": "2026-11-21T13:00:11Z",
-   "lengthSec": 664,
-   "publicViews": "119",
-   "views": 113,
-   "engagedViews": 64,
-   "stayedToWatch": 0.566,
-   "avgPercentViewed": 27.889999999999997,
-   "avgViewDurationSec": 185,
-   "likes": 0,
-   "comments": 1,
-   "shares": "unavailable",
-   "subscribersGained": 0,
-   "subsPer1k": 0.0,
-   "impressions": "unavailable",
-   "ctr": "unavailable",
-   "trafficSources": "unavailable",
-   "viewsAt": {
-    "24h": 37,
-    "72h": 95,
-    "7d": 107,
-    "14d": 108
-   },
-   "watchHoursEstimate": 5.81
-  },
-  {
    "videoId": "m3Ce_ouqrBM",
    "item": "flag-duel-12",
    "family": "flagduel",
@@ -1310,36 +1276,41 @@
    }
   },
   {
-   "videoId": "J0f0JJrS5aE",
-   "item": "map-lie-4",
-   "family": "truesize",
+   "videoId": "9pePgq0W5G4",
+   "item": "real-fake-flag-17",
+   "family": "realfake",
    "format": "short",
    "publishAt": "21:00",
    "hook": null,
-   "countries": "unavailable",
+   "countries": [
+    "bb",
+    "do",
+    "mx",
+    "uy"
+   ],
    "thumbVariant": "unavailable",
-   "title": "This Map Is Lying To You #4 🌍 Which Is REALLY Bigger? #shorts",
-   "published": "2026-11-20T20:00:01Z",
-   "lengthSec": 36,
-   "publicViews": "1079",
-   "views": 1079,
-   "engagedViews": 532,
-   "stayedToWatch": 0.493,
-   "avgPercentViewed": 73.69,
-   "avgViewDurationSec": 26,
-   "likes": 9,
-   "comments": 1,
+   "title": "Real or Fake Flag? #17 Spot the Real Mexico – You Asked for It 🧐 #shorts",
+   "published": "2026-12-19T06:20:58Z",
+   "lengthSec": 27,
+   "publicViews": "0",
+   "views": "unavailable",
+   "engagedViews": "unavailable",
+   "stayedToWatch": "unavailable",
+   "avgPercentViewed": "unavailable",
+   "avgViewDurationSec": "unavailable",
+   "likes": "unavailable",
+   "comments": "unavailable",
    "shares": "unavailable",
-   "subscribersGained": 1,
-   "subsPer1k": 0.93,
+   "subscribersGained": "unavailable",
+   "subsPer1k": "unavailable",
    "impressions": "unavailable",
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": 1043,
-    "72h": 1066,
-    "7d": 1069,
-    "14d": 1076
+    "24h": "unavailable",
+    "72h": "unavailable",
+    "7d": "unavailable",
+    "14d": "unavailable"
    }
   },
   {
@@ -1378,6 +1349,44 @@
     "72h": 1772,
     "7d": 1799,
     "14d": 1805
+   }
+  },
+  {
+   "videoId": "pj1ZLDIAERk",
+   "item": "missing-symbol-15",
+   "family": "missingsymbol",
+   "format": "short",
+   "publishAt": "12:00",
+   "hook": null,
+   "countries": [
+    "dz",
+    "lk",
+    "my",
+    "vu"
+   ],
+   "thumbVariant": "unavailable",
+   "title": "Missing Symbol Flag Quiz #15: Spot the Real Sri Lanka – Can You Get 4/4? 🔍 #shorts",
+   "published": "2026-12-19T06:19:53Z",
+   "lengthSec": 27,
+   "publicViews": "0",
+   "views": "unavailable",
+   "engagedViews": "unavailable",
+   "stayedToWatch": "unavailable",
+   "avgPercentViewed": "unavailable",
+   "avgViewDurationSec": "unavailable",
+   "likes": "unavailable",
+   "comments": "unavailable",
+   "shares": "unavailable",
+   "subscribersGained": "unavailable",
+   "subsPer1k": "unavailable",
+   "impressions": "unavailable",
+   "ctr": "unavailable",
+   "trafficSources": "unavailable",
+   "viewsAt": {
+    "24h": "unavailable",
+    "72h": "unavailable",
+    "7d": "unavailable",
+    "14d": "unavailable"
    }
   },
   {
@@ -1943,7 +1952,7 @@
    "title": "Upside Down Flag Quiz #9: Spot the Real Turkey – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-18T11:00:06Z",
    "lengthSec": 27,
-   "publicViews": "1786",
+   "publicViews": "1787",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -1958,7 +1967,7 @@
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": 1786,
+    "24h": 1787,
     "72h": "unavailable",
     "7d": "unavailable",
     "14d": "unavailable"
@@ -1989,15 +1998,7 @@
    "subsPer1k": 0.0,
    "impressions": "unavailable",
    "ctr": "unavailable",
-   "trafficSources": {
-    "SHORTS": 1043,
-    "YT_SEARCH": 33,
-    "YT_CHANNEL": 23,
-    "SUBSCRIBER": 7,
-    "EXT_URL": 2,
-    "YT_OTHER_PAGE": 1,
-    "NO_LINK_OTHER": 0
-   },
+   "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 1065,
     "72h": 1159,
@@ -2658,14 +2659,7 @@
    "subsPer1k": 2.13,
    "impressions": "unavailable",
    "ctr": "unavailable",
-   "trafficSources": {
-    "SHORTS": 1307,
-    "YT_SEARCH": 57,
-    "YT_CHANNEL": 39,
-    "SUBSCRIBER": 3,
-    "YT_OTHER_PAGE": 1,
-    "NO_LINK_OTHER": 0
-   },
+   "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 1209,
     "72h": 1414,
@@ -3527,6 +3521,39 @@
    }
   },
   {
+   "videoId": "V0we1h9rGEI",
+   "item": "flag-detective-3",
+   "family": "other",
+   "format": "short",
+   "publishAt": "16:00",
+   "hook": "unavailable",
+   "countries": "unavailable",
+   "thumbVariant": "unavailable",
+   "title": "Flag Detective #3: Can You Spot Every Fake? 🔎 #shorts",
+   "published": "2026-12-19T06:18:46Z",
+   "lengthSec": 28,
+   "publicViews": "0",
+   "views": "unavailable",
+   "engagedViews": "unavailable",
+   "stayedToWatch": "unavailable",
+   "avgPercentViewed": "unavailable",
+   "avgViewDurationSec": "unavailable",
+   "likes": "unavailable",
+   "comments": "unavailable",
+   "shares": "unavailable",
+   "subscribersGained": "unavailable",
+   "subsPer1k": "unavailable",
+   "impressions": "unavailable",
+   "ctr": "unavailable",
+   "trafficSources": "unavailable",
+   "viewsAt": {
+    "24h": "unavailable",
+    "72h": "unavailable",
+    "7d": "unavailable",
+    "14d": "unavailable"
+   }
+  },
+  {
    "videoId": "Oyk4vsWtugY",
    "item": "flag-duel-8",
    "family": "flagduel",
@@ -3580,7 +3607,7 @@
    "title": "Flag Detective #2: Can You Solve All 5 Cases? 🔎 #shorts",
    "published": "2026-12-17T15:00:20Z",
    "lengthSec": 29,
-   "publicViews": "989",
+   "publicViews": "987",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -3596,7 +3623,7 @@
    "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 970,
-    "72h": 989,
+    "72h": 987,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -3673,39 +3700,6 @@
    }
   },
   {
-   "videoId": "iC_5rEZQZcM",
-   "item": "six-q-genius-iq-pop",
-   "family": "other",
-   "format": "short",
-   "publishAt": "16:00",
-   "hook": "unavailable",
-   "countries": "unavailable",
-   "thumbVariant": "unavailable",
-   "title": "Quick IQ Test: Can You Get 6/6? 🧠 #shorts",
-   "published": "2026-11-20T15:00:10Z",
-   "lengthSec": 44,
-   "publicViews": "1032",
-   "views": 1032,
-   "engagedViews": 556,
-   "stayedToWatch": 0.539,
-   "avgPercentViewed": 60.760000000000005,
-   "avgViewDurationSec": 26,
-   "likes": 7,
-   "comments": 2,
-   "shares": "unavailable",
-   "subscribersGained": 1,
-   "subsPer1k": 0.97,
-   "impressions": "unavailable",
-   "ctr": "unavailable",
-   "trafficSources": "unavailable",
-   "viewsAt": {
-    "24h": 1010,
-    "72h": 1016,
-    "7d": 1021,
-    "14d": 1029
-   }
-  },
-  {
    "videoId": "SZ25amnjLUY",
    "item": "flag-duel-21",
    "family": "flagduel",
@@ -3739,13 +3733,7 @@
    "subsPer1k": 0.0,
    "impressions": "unavailable",
    "ctr": "unavailable",
-   "trafficSources": {
-    "SHORTS": 1284,
-    "YT_SEARCH": 90,
-    "YT_CHANNEL": 31,
-    "YT_OTHER_PAGE": 6,
-    "NO_LINK_OTHER": 0
-   },
+   "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 1324,
     "72h": 1460,
@@ -3808,7 +3796,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #4 Spot the Real Germany 🎨 #shorts",
    "published": "2026-12-12T15:00:39Z",
    "lengthSec": 26,
-   "publicViews": "3460",
+   "publicViews": "3455",
    "views": 3452,
    "engagedViews": 1731,
    "stayedToWatch": 0.501,
@@ -3825,8 +3813,8 @@
    "viewsAt": {
     "24h": 3251,
     "72h": 3413,
-    "7d": 3460,
-    "14d": 3460
+    "7d": 3455,
+    "14d": 3455
    }
   },
   {
@@ -3923,7 +3911,7 @@
    "title": "Missing Symbol Flag Quiz #11: Spot the Real Philippines – Can You Get 4/4? 🔍 #shorts",
    "published": "2026-12-11T20:00:35Z",
    "lengthSec": 26,
-   "publicViews": "4546",
+   "publicViews": "4544",
    "views": 4536,
    "engagedViews": 2348,
    "stayedToWatch": 0.518,
@@ -3941,7 +3929,7 @@
     "24h": 3752,
     "72h": 4498,
     "7d": 4542,
-    "14d": 4546
+    "14d": 4544
    }
   }
  ]
