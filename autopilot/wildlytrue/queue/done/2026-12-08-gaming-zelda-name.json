@@ -1,0 +1,540 @@
+{
+ "id": "gaming-zelda-name",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Princess Zelda Was Named After a Real Woman 👑 #shorts",
+  "description": "Zelda is a real person's name:\n• The Legend of Zelda came out in Japan in 1986, made by Shigeru Miyamoto and Nintendo.\n• Miyamoto has said the princess was named after Zelda Fitzgerald, wife of the American novelist F. Scott Fitzgerald – he loved the sound of the name and saw her as an \"eternal beauty\" (Hyrule Historia).\n• Zelda Fitzgerald was a writer and painter and one of the best-known personalities of the 1920s Jazz Age.\n• So one of the most famous names in gaming comes from the Jazz Age.\n\n#zelda #legendofzelda #nintendo #retrogaming #gaminghistory #wildlytrue #shorts\n\nSources:\nhttps://lithub.com/did-you-know-the-legend-of-zelda-heroine-was-named-after-zelda-fitzgerald\nhttps://africa.espn.com/esports/story/_/id/28751611/nine-facts-legend-zelda\nhttps://www.encyclopediaofalabama.org/face/Article.jsp?id=h-1120\n\nPhotos via Wikimedia Commons: Zelda Fitzgerald portrait – unknown (Public domain); NES-Console-Set – Evan-Amos (Public domain); F. Scott & Zelda Fitzgerald (1923 portrait by Alfred Cheney Johnston) – Alfred Cheney Johnston (Public domain)",
+  "tags": [
+   "zelda",
+   "legend of zelda",
+   "princess zelda",
+   "zelda fitzgerald",
+   "nintendo",
+   "miyamoto",
+   "retro gaming",
+   "gaming history",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Which Zelda game was your first? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "SHE WAS REAL.",
+  "music": "sfx/wt-pulse.wav",
+  "look": "motion",
+  "theme": "retro",
+  "sources": [
+   "https://lithub.com/did-you-know-the-legend-of-zelda-heroine-was-named-after-zelda-fitzgerald",
+   "https://africa.espn.com/esports/story/_/id/28751611/nine-facts-legend-zelda"
+  ],
+  "beats": [
+   {
+    "text": "Princess Zelda is named after a real woman.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Zelda Fitzgerald portrait.jpg",
+     "focusY": 35,
+     "label": "SHE WAS REAL",
+     "fallback": {
+      "type": "hero",
+      "emoji": "👑",
+      "label": "She was real"
+     },
+     "src": "wt/wt-gaming-zelda-name-0.jpg"
+    },
+    "start": 0.25,
+    "end": 3.28
+   },
+   {
+    "text": "In nineteen eighty-six, Nintendo released The Legend of Zelda.",
+    "visual": {
+     "type": "number",
+     "value": 1986,
+     "raw": true,
+     "emoji": "🎮",
+     "label": "The Legend of Zelda"
+    },
+    "start": 3.28,
+    "end": 7.37
+   },
+   {
+    "text": "Creator Shigeru Miyamoto needed a name for his princess.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:NES-Console-Set.jpg",
+     "focusY": 50,
+     "label": "Name the princess",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🕹️",
+      "label": "Name the princess"
+     },
+     "src": "wt/wt-gaming-zelda-name-1.jpg"
+    },
+    "start": 7.37,
+    "end": 11.32
+   },
+   {
+    "text": "He picked Zelda Fitzgerald, wife of the writer F. Scott Fitzgerald.",
+    "impact": true,
+    "visual": {
+     "type": "photo",
+     "commons": "File:F. Scott & Zelda Fitzgerald (1923 portrait by Alfred Cheney Johnston).jpg",
+     "focusY": 35,
+     "label": "Zelda Fitzgerald",
+     "fallback": {
+      "type": "text",
+      "text": "Zelda Fitzgerald",
+      "emoji": "📚"
+     },
+     "src": "wt/wt-gaming-zelda-name-2.jpg"
+    },
+    "start": 11.32,
+    "end": 16.14
+   },
+   {
+    "text": "He loved how her name sounded, and called her an eternal beauty.",
+    "visual": {
+     "type": "text",
+     "text": "\"Eternal beauty\"",
+     "emoji": "✨"
+    },
+    "start": 16.14,
+    "end": 19.94
+   },
+   {
+    "text": "So gaming's most famous princess comes from the Jazz Age.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Zelda Fitzgerald portrait.jpg",
+     "focusY": 35,
+     "label": "SHE WAS REAL",
+     "fallback": {
+      "type": "hero",
+      "emoji": "👑",
+      "label": "She was real"
+     },
+     "src": "wt/wt-gaming-zelda-name-0.jpg"
+    },
+    "start": 19.94,
+    "end": 24.03
+   }
+  ],
+  "audio": "audio/wt-gaming-zelda-name.mp3",
+  "captions": [
+   {
+    "word": "Princess",
+    "start": 0.25,
+    "end": 0.765
+   },
+   {
+    "word": "Zelda",
+    "start": 0.81,
+    "end": 1.17
+   },
+   {
+    "word": "is",
+    "start": 1.201,
+    "end": 1.407
+   },
+   {
+    "word": "named",
+    "start": 1.425,
+    "end": 1.785
+   },
+   {
+    "word": "after",
+    "start": 1.817,
+    "end": 2.177
+   },
+   {
+    "word": "a",
+    "start": 2.209,
+    "end": 2.363
+   },
+   {
+    "word": "real",
+    "start": 2.376,
+    "end": 2.685
+   },
+   {
+    "word": "woman.",
+    "start": 2.712,
+    "end": 3.073
+   },
+   {
+    "word": "In",
+    "start": 3.284,
+    "end": 3.492
+   },
+   {
+    "word": "nineteen",
+    "start": 3.51,
+    "end": 4.031
+   },
+   {
+    "word": "eighty-six,",
+    "start": 4.077,
+    "end": 4.65
+   },
+   {
+    "word": "Nintendo",
+    "start": 4.7,
+    "end": 5.221
+   },
+   {
+    "word": "released",
+    "start": 5.266,
+    "end": 5.787
+   },
+   {
+    "word": "The",
+    "start": 5.832,
+    "end": 6.093
+   },
+   {
+    "word": "Legend",
+    "start": 6.115,
+    "end": 6.532
+   },
+   {
+    "word": "of",
+    "start": 6.568,
+    "end": 6.777
+   },
+   {
+    "word": "Zelda.",
+    "start": 6.795,
+    "end": 7.16
+   },
+   {
+    "word": "Creator",
+    "start": 7.371,
+    "end": 7.851
+   },
+   {
+    "word": "Shigeru",
+    "start": 7.893,
+    "end": 8.373
+   },
+   {
+    "word": "Miyamoto",
+    "start": 8.415,
+    "end": 8.948
+   },
+   {
+    "word": "needed",
+    "start": 8.994,
+    "end": 9.421
+   },
+   {
+    "word": "a",
+    "start": 9.458,
+    "end": 9.618
+   },
+   {
+    "word": "name",
+    "start": 9.632,
+    "end": 9.952
+   },
+   {
+    "word": "for",
+    "start": 9.98,
+    "end": 10.246
+   },
+   {
+    "word": "his",
+    "start": 10.269,
+    "end": 10.536
+   },
+   {
+    "word": "princess.",
+    "start": 10.559,
+    "end": 11.092
+   },
+   {
+    "word": "He",
+    "start": 11.319,
+    "end": 11.52
+   },
+   {
+    "word": "picked",
+    "start": 11.537,
+    "end": 11.94
+   },
+   {
+    "word": "Zelda",
+    "start": 11.975,
+    "end": 12.327
+   },
+   {
+    "word": "Fitzgerald,",
+    "start": 12.358,
+    "end": 12.962
+   },
+   {
+    "word": "wife",
+    "start": 13.014,
+    "end": 13.316
+   },
+   {
+    "word": "of",
+    "start": 13.342,
+    "end": 13.544
+   },
+   {
+    "word": "the",
+    "start": 13.561,
+    "end": 13.813
+   },
+   {
+    "word": "writer",
+    "start": 13.835,
+    "end": 14.237
+   },
+   {
+    "word": "F.",
+    "start": 14.272,
+    "end": 14.423
+   },
+   {
+    "word": "Scott",
+    "start": 14.616,
+    "end": 15.072
+   },
+   {
+    "word": "Fitzgerald.",
+    "start": 15.111,
+    "end": 15.891
+   },
+   {
+    "word": "He",
+    "start": 16.139,
+    "end": 16.317
+   },
+   {
+    "word": "loved",
+    "start": 16.333,
+    "end": 16.644
+   },
+   {
+    "word": "how",
+    "start": 16.671,
+    "end": 16.893
+   },
+   {
+    "word": "her",
+    "start": 16.912,
+    "end": 17.135
+   },
+   {
+    "word": "name",
+    "start": 17.154,
+    "end": 17.421
+   },
+   {
+    "word": "sounded,",
+    "start": 17.444,
+    "end": 17.844
+   },
+   {
+    "word": "and",
+    "start": 17.879,
+    "end": 18.101
+   },
+   {
+    "word": "called",
+    "start": 18.12,
+    "end": 18.476
+   },
+   {
+    "word": "her",
+    "start": 18.507,
+    "end": 18.729
+   },
+   {
+    "word": "an",
+    "start": 18.748,
+    "end": 18.926
+   },
+   {
+    "word": "eternal",
+    "start": 18.942,
+    "end": 19.342
+   },
+   {
+    "word": "beauty.",
+    "start": 19.377,
+    "end": 19.732
+   },
+   {
+    "word": "So",
+    "start": 19.943,
+    "end": 20.133
+   },
+   {
+    "word": "gaming's",
+    "start": 20.15,
+    "end": 20.577
+   },
+   {
+    "word": "most",
+    "start": 20.614,
+    "end": 20.899
+   },
+   {
+    "word": "famous",
+    "start": 20.924,
+    "end": 21.304
+   },
+   {
+    "word": "princess",
+    "start": 21.337,
+    "end": 21.813
+   },
+   {
+    "word": "comes",
+    "start": 21.854,
+    "end": 22.186
+   },
+   {
+    "word": "from",
+    "start": 22.215,
+    "end": 22.5
+   },
+   {
+    "word": "the",
+    "start": 22.525,
+    "end": 22.763
+   },
+   {
+    "word": "Jazz",
+    "start": 22.783,
+    "end": 23.068
+   },
+   {
+    "word": "Age.",
+    "start": 23.093,
+    "end": 23.331
+   }
+  ],
+  "durationInSeconds": 24.03,
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 3.18,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Zelda Fitzgerald portrait.jpg",
+     "focusY": 35,
+     "label": "SHE WAS REAL",
+     "fallback": {
+      "type": "hero",
+      "emoji": "👑",
+      "label": "She was real"
+     },
+     "src": "wt/wt-gaming-zelda-name-0.jpg"
+    }
+   },
+   {
+    "start": 3.18,
+    "end": 7.27,
+    "visual": {
+     "type": "number",
+     "value": 1986,
+     "raw": true,
+     "emoji": "🎮",
+     "label": "The Legend of Zelda"
+    }
+   },
+   {
+    "start": 7.27,
+    "end": 11.22,
+    "visual": {
+     "type": "photo",
+     "commons": "File:NES-Console-Set.jpg",
+     "focusY": 50,
+     "label": "Name the princess",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🕹️",
+      "label": "Name the princess"
+     },
+     "src": "wt/wt-gaming-zelda-name-1.jpg"
+    }
+   },
+   {
+    "start": 11.22,
+    "end": 16.04,
+    "visual": {
+     "type": "photo",
+     "commons": "File:F. Scott & Zelda Fitzgerald (1923 portrait by Alfred Cheney Johnston).jpg",
+     "focusY": 35,
+     "label": "Zelda Fitzgerald",
+     "fallback": {
+      "type": "text",
+      "text": "Zelda Fitzgerald",
+      "emoji": "📚"
+     },
+     "src": "wt/wt-gaming-zelda-name-2.jpg"
+    }
+   },
+   {
+    "start": 16.04,
+    "end": 19.84,
+    "visual": {
+     "type": "text",
+     "text": "\"Eternal beauty\"",
+     "emoji": "✨"
+    }
+   },
+   {
+    "start": 19.84,
+    "end": 24.03,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Zelda Fitzgerald portrait.jpg",
+     "focusY": 35,
+     "label": "SHE WAS REAL",
+     "fallback": {
+      "type": "hero",
+      "emoji": "👑",
+      "label": "She was real"
+     },
+     "src": "wt/wt-gaming-zelda-name-0.jpg"
+    }
+   }
+  ],
+  "title": "Princess Zelda Was Named After a Real Woman 👑 #shorts",
+  "script": "Princess Zelda is named after a real woman. In nineteen eighty-six, Nintendo released The Legend of Zelda. Creator Shigeru Miyamoto needed a name for his princess. He picked Zelda Fitzgerald, wife of the writer F. Scott Fitzgerald. He loved how her name sounded, and called her an eternal beauty. So gaming's most famous princess comes from the Jazz Age.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "qa": {
+  "lufs": -23.5,
+  "truePeak": -5.8,
+  "lra": 3.4,
+  "normalized": true,
+  "frozenShare": 0.008,
+  "longestFreezeSec": 0.2,
+  "frame0Luma": 61.8,
+  "hasAudio": true,
+  "durationSec": 24.1,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "scheduledFor": "2026-12-19T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "bC-4UMHQTrk",
+  "at": "2026-12-19T10:49"
+ }
+}
