@@ -1,0 +1,57 @@
+{
+ "id": "animal-frigatebird-sleep",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "This Bird Sleeps While Flying. Half Its Brain at a Time. 🐦 #shorts",
+  "description": "Great frigatebirds can sleep in mid-air – scientists recorded it for the first time in 2016:\n• Researchers fitted great frigatebirds from the Galápagos Islands with small devices that recorded their brain activity during flights.\n• The birds stay out over the ocean on non-stop flights of up to ten days and up to 3,000 km.\n• In flight they slept less than an hour a day (about 42 minutes on average) – on land they sleep more than twelve hours a day.\n• Most in-flight naps lasted only about ten seconds and happened almost only at night, mostly while circling in rising air.\n• Often only one half of the brain slept; the eye linked to the awake half usually faced the direction of flight.\n• Sometimes both halves slept at once – while the bird kept flying.\n\n#frigatebird #birds #sleep #animals #wildlytrue #shorts\n\nSources:\nhttps://www.mpg.de/10673637/frigatebirds-sleep\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4976198",
+  "tags": [
+   "frigatebird",
+   "great frigatebird",
+   "sleep while flying",
+   "unihemispheric sleep",
+   "bird facts",
+   "animal facts",
+   "galapagos",
+   "science",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Could you function on 42 minutes of sleep a day? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "ASLEEP IN THE AIR",
+  "music": "sfx/wt-pulse.wav",
+  "look": "motion",
+  "sources": [
+   "https://www.mpg.de/10673637/frigatebirds-sleep",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4976198"
+  ],
+  "beats": [
+   {"text": "This bird can fall asleep while flying.",
+    "visual": {"type": "photo", "commons": "File:Male greater frigate bird in flight.jpg", "focusY": 45, "label": "ASLEEP IN THE AIR",
+               "fallback": {"type": "hero", "emoji": "🐦", "label": "Asleep in the air"}}},
+   {"text": "Great frigatebirds fly over the ocean for up to ten days without landing.",
+    "visual": {"type": "number", "value": 10, "suffix": " days", "emoji": "🌊", "label": "Non-stop flight"}},
+   {"text": "In twenty sixteen, scientists recorded their brain waves in mid-air.",
+    "visual": {"type": "photo", "commons": "File:Great Frigatebird at Genovesa.JPG", "focusY": 50, "label": "Galápagos, 2016",
+               "fallback": {"type": "emojis", "items": ["🧠", "📈"], "label": "Brain waves in flight"}}},
+   {"text": "Often only half of the brain was asleep.",
+    "visual": {"type": "compare", "a": {"emoji": "😴", "label": "Half asleep", "value": 50}, "b": {"emoji": "👁️", "label": "Half awake", "value": 50}, "unit": "%"}},
+   {"text": "The eye of the awake half kept looking where the bird was flying.",
+    "visual": {"type": "photo", "commons": "File:Fregata minor-juvenile male soaring.jpg", "focusY": 50, "label": "One eye open",
+               "fallback": {"type": "hero", "emoji": "👁️", "label": "One eye open"}}},
+   {"text": "Most naps lasted about ten seconds, mostly at night while circling.",
+    "visual": {"type": "number", "value": 10, "suffix": " s", "emoji": "⏱️", "label": "One nap"}},
+   {"text": "Add it all up, and they slept just forty-two minutes a day.",
+    "impact": true,
+    "visual": {"type": "number", "value": 42, "suffix": " min", "emoji": "😴", "label": "Sleep per day"}},
+   {"text": "Back on land, the same birds sleep more than twelve hours a day.",
+    "visual": {"type": "photo", "commons": "File:Male greater frigate bird displaying.jpg", "focusY": 50, "label": "12+ hours on land",
+               "fallback": {"type": "compare", "a": {"emoji": "🪽", "label": "In the air", "value": 42}, "b": {"emoji": "🏝️", "label": "On land", "value": 720}, "unit": "min"}}},
+   {"text": "So up there, this bird is flying half asleep.",
+    "visual": {"type": "photo", "commons": "File:Male greater frigate bird in flight.jpg", "focusY": 45, "label": "ASLEEP IN THE AIR",
+               "fallback": {"type": "hero", "emoji": "🐦", "label": "Asleep in the air"}}}
+  ]
+ }
+}
