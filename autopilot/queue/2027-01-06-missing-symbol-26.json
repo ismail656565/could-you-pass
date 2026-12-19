@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-26",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #26: Nepal – The Only Non-Rectangle Flag 🔍 #shorts",
+  "description": "One flag is real, one has a symbol missing – pick the real one before the countdown ends 🔍 Nepal, Croatia, Bosnia and Herzegovina and Djibouti.\nNepal has the only national flag in the world that is not a rectangle.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #nepal #missingsymbol #flags #geography #guesstheflag #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "nepal flag",
+   "non rectangular flag",
+   "spot the real flag",
+   "croatia flag",
+   "bosnia flag",
+   "djibouti flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nDid you know Nepal's flag is the only one that isn't a rectangle? 🇳🇵\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-26",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #26",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #27",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "NEPAL",
+    "a": {
+     "flag": "np",
+     "name": "Nepal"
+    },
+    "b": {
+     "flag": "fake/np-nomoon",
+     "name": "Nepal"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Something is missing. Which is the real Nepal?",
+     "a": "Left! The moon sits on top."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "CROATIA",
+    "a": {
+     "flag": "fake/hr-detail",
+     "name": "Croatia"
+    },
+    "b": {
+     "flag": "hr",
+     "name": "Croatia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Croatia?",
+     "a": "Right! A crown above the checkers."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "BOSNIA",
+    "a": {
+     "flag": "fake/ba-detail",
+     "name": "Bosnia and Herzegovina"
+    },
+    "b": {
+     "flag": "ba",
+     "name": "Bosnia and Herzegovina"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Bosnia?",
+     "a": "Right! A line of white stars."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "DJIBOUTI",
+    "a": {
+     "flag": "dj",
+     "name": "Djibouti"
+    },
+    "b": {
+     "flag": "fake/dj-detail",
+     "name": "Djibouti"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Djibouti?",
+     "a": "Left! The little red star. Follow for number twenty seven!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

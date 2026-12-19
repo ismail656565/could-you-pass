@@ -1,0 +1,117 @@
+{
+ "id": "flag-zoom-3",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Zoomed In Flag Quiz #3: Can You Guess It Before It Zooms Out? 🔎 #shorts",
+  "description": "Each flag starts zoomed in – name it before it zooms out 🔎 Canada, Papua New Guinea, Eswatini and Kiribati.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "zoomed in flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "zoom quiz",
+   "guess the flag before it zooms out",
+   "canada flag",
+   "papua new guinea flag",
+   "eswatini flag",
+   "kiribati flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nHow early did YOU know each one? 🔎\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-zoom-3",
+  "type": "flagzoom",
+  "title": "Guess the Flag Before It Zooms Out! #3",
+  "hook": {
+   "text": "GUESS BEFORE IT ZOOMS OUT",
+   "key": "zoom-before"
+  },
+  "timing": {
+   "zoom": 3.0,
+   "gap": 0.2,
+   "tail": 0.25,
+   "outro": 1.0
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 4/4?",
+   "sub": "FOLLOW FOR #4"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "ca",
+    "name": "Canada",
+    "options": [
+     "Peru",
+     "Canada",
+     "Austria",
+     "Denmark"
+    ],
+    "correct": 1,
+    "focus": [
+     0.36,
+     0.42
+    ],
+    "q": "Name this flag before it zooms out!",
+    "a": "Canada! The red maple leaf."
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "pg",
+    "name": "Papua New Guinea",
+    "options": [
+     "Fiji",
+     "Samoa",
+     "Papua New Guinea",
+     "Solomon Islands"
+    ],
+    "correct": 2,
+    "focus": [
+     0.75,
+     0.22
+    ],
+    "q": "Flag two. Zooming out!",
+    "a": "Papua New Guinea! A bird of paradise."
+   },
+   {
+    "level": "HARD",
+    "flag": "sz",
+    "name": "Eswatini",
+    "options": [
+     "Eswatini",
+     "Lesotho",
+     "Botswana",
+     "Malawi"
+    ],
+    "correct": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Number three. Look closely!",
+    "a": "Eswatini! A warrior's shield."
+   },
+   {
+    "level": "LEGEND",
+    "flag": "ki",
+    "name": "Kiribati",
+    "options": [
+     "Tuvalu",
+     "Marshall Islands",
+     "Palau",
+     "Kiribati"
+    ],
+    "correct": 3,
+    "focus": [
+     0.5,
+     0.18
+    ],
+    "q": "Last one. Legend level!",
+    "a": "Kiribati! A frigatebird over the sun. Follow for number four!"
+   }
+  ]
+ }
+}

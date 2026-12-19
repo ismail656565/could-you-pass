@@ -1,0 +1,113 @@
+{
+ "id": "wrong-color-16",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Quiz: Which Color Is Wrong? #16 Spot the Real Norway 🎨 #shorts",
+  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 Norway, Kazakhstan, Mauritius and Laos.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "wrong color flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "norway flag",
+   "kazakhstan flag",
+   "mauritius flag",
+   "laos flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag color do YOU always get wrong? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "wrong-color-16",
+  "type": "flagduel",
+  "title": "Wrong Color Flag Quiz #16",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #17",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "NORWAY",
+    "a": {
+     "flag": "fake/no-color",
+     "name": "Norway"
+    },
+    "b": {
+     "flag": "no",
+     "name": "Norway"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "One color is wrong. Which is the real Norway?",
+     "a": "Right! Red, with a blue cross."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "KAZAKHSTAN",
+    "a": {
+     "flag": "kz",
+     "name": "Kazakhstan"
+    },
+    "b": {
+     "flag": "fake/kz-color",
+     "name": "Kazakhstan"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Kazakhstan?",
+     "a": "Left! Sky blue, not green."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "MAURITIUS",
+    "a": {
+     "flag": "mu",
+     "name": "Mauritius"
+    },
+    "b": {
+     "flag": "fake/mu-color",
+     "name": "Mauritius"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Mauritius?",
+     "a": "Left! The third stripe is yellow."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "LAOS",
+    "a": {
+     "flag": "fake/la-color",
+     "name": "Laos"
+    },
+    "b": {
+     "flag": "la",
+     "name": "Laos"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Laos?",
+     "a": "Right! Red stripes, not orange. Follow for number seventeen!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

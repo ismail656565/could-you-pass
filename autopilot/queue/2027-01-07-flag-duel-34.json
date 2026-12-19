@@ -1,0 +1,112 @@
+{
+ "id": "flag-duel-34",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #34: Which One Is Bangladesh? First to 4/4 Wins 🌍 #shorts",
+  "description": "Two flags, one country – pick the right one before the countdown ends 🌍 First to 4/4 wins! Bangladesh, Qatar, Cameroon and Moldova.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #bangladesh #flags #geography #guesstheflag #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "which flag is it",
+   "bangladesh flag",
+   "japan flag",
+   "qatar flag",
+   "bahrain flag",
+   "moldova flag",
+   "look alike flags",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich pair fooled you? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-34",
+  "type": "flagduel",
+  "title": "Who Is BANGLADESH? Left or Right?",
+  "kicker": "FIRST TO 4/4 WINS",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #35",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "BANGLADESH",
+    "a": {
+     "flag": "jp",
+     "name": "Japan"
+    },
+    "b": {
+     "flag": "bd",
+     "name": "Bangladesh"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Which one is Bangladesh? Left, or right?",
+     "a": "Right! A red disc on green."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "QATAR",
+    "a": {
+     "flag": "qa",
+     "name": "Qatar"
+    },
+    "b": {
+     "flag": "bh",
+     "name": "Bahrain"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Qatar?",
+     "a": "Left! Maroon, with nine points."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "CAMEROON",
+    "a": {
+     "flag": "cm",
+     "name": "Cameroon"
+    },
+    "b": {
+     "flag": "sn",
+     "name": "Senegal"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Cameroon?",
+     "a": "Left! Red in the middle."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "MOLDOVA",
+    "a": {
+     "flag": "ad",
+     "name": "Andorra"
+    },
+    "b": {
+     "flag": "md",
+     "name": "Moldova"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Moldova?",
+     "a": "Right! An eagle holds the shield. Follow for number thirty five!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

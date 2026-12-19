@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-27",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #27: Spot the Real Saudi Arabia – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one has a symbol missing – pick the real one before the countdown ends 🔍 Saudi Arabia, Algeria, Zimbabwe and South Sudan.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "saudi arabia flag",
+   "algeria flag",
+   "zimbabwe flag",
+   "south sudan flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-27",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #27",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #28",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "SAUDI ARABIA",
+    "a": {
+     "flag": "fake/sa-detail",
+     "name": "Saudi Arabia"
+    },
+    "b": {
+     "flag": "sa",
+     "name": "Saudi Arabia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Something is missing. Which is the real Saudi Arabia?",
+     "a": "Right! The sword under the text."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "ALGERIA",
+    "a": {
+     "flag": "dz",
+     "name": "Algeria"
+    },
+    "b": {
+     "flag": "fake/dz-detail",
+     "name": "Algeria"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Algeria?",
+     "a": "Left! Red crescent and star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "ZIMBABWE",
+    "a": {
+     "flag": "fake/zw-detail",
+     "name": "Zimbabwe"
+    },
+    "b": {
+     "flag": "zw",
+     "name": "Zimbabwe"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Zimbabwe?",
+     "a": "Right! The bird on the star."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "SOUTH SUDAN",
+    "a": {
+     "flag": "fake/ss-detail",
+     "name": "South Sudan"
+    },
+    "b": {
+     "flag": "ss",
+     "name": "South Sudan"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real South Sudan?",
+     "a": "Right! A gold star. Follow for number twenty eight!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "real-fake-flag-27",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #27 Spot the Real Sweden – Can You Get 4/4? 🧐 #shorts",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Sweden, Czechia, Trinidad and Tobago and Guyana.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "sweden flag",
+   "czech flag",
+   "trinidad and tobago flag",
+   "guyana flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-27",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #27",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #28",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "SWEDEN",
+    "a": {
+     "flag": "se",
+     "name": "Sweden"
+    },
+    "b": {
+     "flag": "fake/se-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Only one is real. Which is the real Sweden?",
+     "a": "Left! The cross hugs the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "CZECHIA",
+    "a": {
+     "flag": "fake/cz-mirror",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "cz",
+     "name": "Czechia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Czechia?",
+     "a": "Right! Blue wedge at the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "TRINIDAD AND TOBAGO",
+    "a": {
+     "flag": "tt",
+     "name": "Trinidad and Tobago"
+    },
+    "b": {
+     "flag": "fake/tt-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Trinidad and Tobago?",
+     "a": "Left! Stripe falls from top left."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "GUYANA",
+    "a": {
+     "flag": "gy",
+     "name": "Guyana"
+    },
+    "b": {
+     "flag": "fake/gy-mirror",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Guyana?",
+     "a": "Left! Red triangle at the pole. Follow for number twenty eight!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

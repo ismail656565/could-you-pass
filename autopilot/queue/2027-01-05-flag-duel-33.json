@@ -1,0 +1,112 @@
+{
+ "id": "flag-duel-33",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flag Quiz #33: Which One Is Venezuela? First to 4/4 Wins 🌍 #shorts",
+  "description": "Two flags, one country – pick the right one before the countdown ends 🌍 First to 4/4 wins! Hungary, Guinea, Liechtenstein and Venezuela.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #venezuela #flags #geography #guesstheflag #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "which flag is it",
+   "venezuela flag",
+   "ecuador flag",
+   "liechtenstein flag",
+   "haiti flag",
+   "hungary flag",
+   "look alike flags",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich pair fooled you? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-33",
+  "type": "flagduel",
+  "title": "Who Is VENEZUELA? Left or Right?",
+  "kicker": "FIRST TO 4/4 WINS",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #34",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "HUNGARY",
+    "a": {
+     "flag": "hu",
+     "name": "Hungary"
+    },
+    "b": {
+     "flag": "tj",
+     "name": "Tajikistan"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Hungary? Left, or right?",
+     "a": "Left! Just stripes, no crown."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "GUINEA",
+    "a": {
+     "flag": "ml",
+     "name": "Mali"
+    },
+    "b": {
+     "flag": "gn",
+     "name": "Guinea"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Guinea?",
+     "a": "Right! Red starts at the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "LIECHTENSTEIN",
+    "a": {
+     "flag": "ht",
+     "name": "Haiti"
+    },
+    "b": {
+     "flag": "li",
+     "name": "Liechtenstein"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Liechtenstein?",
+     "a": "Right! A golden crown, top left."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "VENEZUELA",
+    "a": {
+     "flag": "ve",
+     "name": "Venezuela"
+    },
+    "b": {
+     "flag": "ec",
+     "name": "Ecuador"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. Who is Venezuela?",
+     "a": "Left! An arc of eight stars. Follow for number thirty four!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}
