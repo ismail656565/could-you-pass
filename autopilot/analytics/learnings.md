@@ -1414,3 +1414,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - **ar-detail ist KEINE fehlende Sonne, sondern eine verschobene Sonne.** Eine Argentinien-Flagge ganz ohne Sonne wäre die offizielle Zier-Flagge (bandera de ornato) = echte Variante → nicht bauen. MS #25 fragt deshalb „Something is off“ statt „Something is missing“.
 - Kontaktbogen: it-color (Grün-Weiß-Blau senkrecht), nl-swap (Blau-Weiß-Rot waagerecht), pk-detail (Grün mit weißem Band) ergeben keine aktuelle Nationalflagge. Lösungsmuster: abba · baab · aabb · bbaa · bbab · baab · abba · aabb (nie abab).
 - FD #30 Pin: „You asked for Tuvalu vs Fiji – it's the LEGEND round! 🎆“ ersetzt die 🎆-Zeile. Queue jetzt lückenlos bis 4.1. vidIQ nicht genutzt (kein Guthaben).
+
+## 2026-12-19 – Research
+- Report 18.12. 16:40: **416 Abos (+12 in ≈ 23,5 h)** bei ≈ 6.000 neuen Views = **≈ 2,0 Abos/1k** → KPI-Ziel 2,0 erstmals über 24 h erreicht (1,16 → 1,25 → 2,0). 500 bis 31.12. braucht ≈ 7/Tag, aktuell ≈ 10–12/Tag.
+- Reichweite bleibt bei ≈ 6.000/Tag (13.12.: ≈ 13.000). Shorts n. 1 T: FD #22 2.179 · MS #14 1.572 · Detective #2 970. Ursache: Formatmüdigkeit (alle Formate im selben Zwei-Flaggen-Look) → Look-Wechsel alle 2 T (Zoom/Blitz/Flashlight).
+- Countryball-Hand-Long „Zombie Apocalypse“ 2.441 (+743/24 h) = einziges Video mit Wachstum; „Roller Coaster“ (20:47-Upload) 304.
+- Konkurrenz: Studio Seven „First To Connect The Words Wins“ 3 Gewinner (11–21×) → Duell-Kicker „FIRST TO 4/4 WINS“ in FD-Titeln. E56 neu: Fakten-Titel bei MS #26 Nepal (6.1.). vidIQ nicht genutzt (kein Guthaben).
