@@ -2,14 +2,14 @@
  "id": "flag-duel-33",
  "publishAt": "12:00",
  "youtube": {
-  "title": "Flag Quiz #33: Which One Is Bangladesh? First to 4/4 Wins 🌍 #shorts",
-  "description": "Two flags, one country – pick the right one before the countdown ends 🌍 First to 4/4 wins! Bangladesh, Qatar, Cameroon and Moldova.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #bangladesh #flags #geography #guesstheflag #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "title": "Flag Quiz #33: Which One Is Mali? Only Flag Experts Get 4/4 🌍 #shorts",
+  "description": "Two flags, one country – pick the right one before the countdown ends 🌍 First to 4/4 wins! Qatar, Cameroon, Moldova and Mali.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #mali #flags #geography #guesstheflag #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag quiz",
-   "guess the flag",
+   "hard flag quiz",
    "which flag is it",
-   "bangladesh flag",
-   "japan flag",
+   "mali flag",
+   "guinea flag",
    "qatar flag",
    "bahrain flag",
    "moldova flag",
@@ -21,7 +21,7 @@
  "story": {
   "id": "flag-duel-33",
   "type": "flagduel",
-  "title": "Who Is BANGLADESH? Left or Right?",
+  "title": "Who Is MALI? Left or Right?",
   "kicker": "FIRST TO 4/4 WINS",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
@@ -37,24 +37,6 @@
   "rounds": [
    {
     "level": "EASY",
-    "target": "BANGLADESH",
-    "a": {
-     "flag": "jp",
-     "name": "Japan"
-    },
-    "b": {
-     "flag": "bd",
-     "name": "Bangladesh"
-    },
-    "winner": "b",
-    "lines": {
-     "q": "Which one is Bangladesh? Left, or right?",
-     "a": "Right! A red disc on green."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "MEDIUM",
     "target": "QATAR",
     "a": {
      "flag": "qa",
@@ -66,13 +48,13 @@
     },
     "winner": "a",
     "lines": {
-     "q": "Who is Qatar?",
+     "q": "Who is Qatar? Left, or right?",
      "a": "Left! Maroon, with nine points."
     },
     "think": 2.0
    },
    {
-    "level": "HARD",
+    "level": "MEDIUM",
     "target": "CAMEROON",
     "a": {
      "flag": "cm",
@@ -87,10 +69,10 @@
      "q": "Who is Cameroon?",
      "a": "Left! Red in the middle."
     },
-    "think": 1.9
+    "think": 2.0
    },
    {
-    "level": "LEGEND",
+    "level": "HARD",
     "target": "MOLDOVA",
     "a": {
      "flag": "ad",
@@ -102,8 +84,26 @@
     },
     "winner": "b",
     "lines": {
-     "q": "Last one. Who is Moldova?",
-     "a": "Right! An eagle holds the shield. Follow for number thirty four!"
+     "q": "Who is Moldova?",
+     "a": "Right! An eagle holds the shield."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "MALI",
+    "a": {
+     "flag": "gn",
+     "name": "Guinea"
+    },
+    "b": {
+     "flag": "ml",
+     "name": "Mali"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Mali?",
+     "a": "Right! Green starts at the pole. Follow for number thirty four!"
     },
     "think": 2.2
    }

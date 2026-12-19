@@ -2,15 +2,15 @@
  "id": "upside-down-17",
  "publishAt": "12:00",
  "youtube": {
-  "title": "Upside Down Flag Quiz #17: Spot the Real Ukraine – Can You Get 4/4? 🙃 #shorts",
-  "description": "One flag is real, one is flipped – pick the real one before the countdown ends 🙃 Ukraine, Colombia, Oman and Eritrea.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #ukraine #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "title": "Upside Down Flag Quiz #17: Spot the Real Colombia – Only Experts Get 4/4 🙃 #shorts",
+  "description": "One flag is real, one is flipped – pick the real one before the countdown ends 🙃 Colombia, Armenia, Oman and Eritrea.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #colombia #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "upside down flag quiz",
    "flag quiz",
-   "guess the flag",
+   "hard flag quiz",
    "spot the real flag",
-   "ukraine flag",
    "colombia flag",
+   "armenia flag",
    "oman flag",
    "eritrea flag",
    "geography quiz",
@@ -23,7 +23,7 @@
   "type": "flagduel",
   "title": "Upside Down Flag Quiz #17",
   "ask": "WHICH IS THE REAL",
-  "kicker": "CAN YOU GET 4/4?",
+  "kicker": "ONLY EXPERTS GET 4/4",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.1,
@@ -38,24 +38,6 @@
   "rounds": [
    {
     "level": "EASY",
-    "target": "UKRAINE",
-    "a": {
-     "flag": "fake/ua-flip",
-     "name": "Ukraine"
-    },
-    "b": {
-     "flag": "ua",
-     "name": "Ukraine"
-    },
-    "winner": "b",
-    "lines": {
-     "q": "One is upside down. Which is the real Ukraine?",
-     "a": "Right! Sky blue on top."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "MEDIUM",
     "target": "COLOMBIA",
     "a": {
      "flag": "co",
@@ -67,8 +49,26 @@
     },
     "winner": "a",
     "lines": {
-     "q": "The real Colombia?",
+     "q": "One is upside down. Which is the real Colombia?",
      "a": "Left! Yellow band on top."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "ARMENIA",
+    "a": {
+     "flag": "am",
+     "name": "Armenia"
+    },
+    "b": {
+     "flag": "fake/am-flip",
+     "name": "Armenia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Armenia?",
+     "a": "Left! Red on top, orange below."
     },
     "think": 2.0
    },
@@ -76,17 +76,17 @@
     "level": "HARD",
     "target": "OMAN",
     "a": {
-     "flag": "om",
-     "name": "Oman"
-    },
-    "b": {
      "flag": "fake/om-flip",
      "name": "Oman"
     },
-    "winner": "a",
+    "b": {
+     "flag": "om",
+     "name": "Oman"
+    },
+    "winner": "b",
     "lines": {
      "q": "The real Oman?",
-     "a": "Left! The emblem sits up top."
+     "a": "Right! The emblem sits up top."
     },
     "think": 1.9
    },

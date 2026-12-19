@@ -3,17 +3,17 @@
  "publishAt": "21:00",
  "youtube": {
   "title": "Flag Blitz #2: How Many of These 8 Flags Can You Name? ⚡ #shorts",
-  "description": "8 flags, 3 seconds each – name them before the answer pops up ⚡ Sweden, Norway, Hungary, Czechia, Iceland, Venezuela, Laos and Mauritius.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "8 hard flags, 3 seconds each – name them before the answer pops up ⚡ Iceland, Czechia, Venezuela, Jordan, Latvia, Gambia, Timor-Leste and Comoros.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag blitz",
-   "flag quiz",
+   "hard flag quiz",
    "guess the flag",
    "name the flag",
    "3 second flag quiz",
    "speed flag quiz",
-   "venezuela flag",
-   "laos flag",
-   "mauritius flag",
+   "gambia flag",
+   "timor-leste flag",
+   "comoros flag",
    "geography quiz",
    "shorts"
   ],
@@ -42,43 +42,43 @@
   "rounds": [
    {
     "level": "EASY",
-    "flag": "se",
-    "name": "Sweden"
-   },
-   {
-    "level": "EASY",
-    "flag": "no",
-    "name": "Norway"
-   },
-   {
-    "level": "MEDIUM",
-    "flag": "hu",
-    "name": "Hungary"
-   },
-   {
-    "level": "MEDIUM",
-    "flag": "cz",
-    "name": "Czechia"
-   },
-   {
-    "level": "HARD",
     "flag": "is",
     "name": "Iceland"
    },
    {
-    "level": "HARD",
+    "level": "EASY",
+    "flag": "cz",
+    "name": "Czechia"
+   },
+   {
+    "level": "MEDIUM",
     "flag": "ve",
     "name": "Venezuela"
    },
    {
+    "level": "MEDIUM",
+    "flag": "jo",
+    "name": "Jordan"
+   },
+   {
+    "level": "HARD",
+    "flag": "lv",
+    "name": "Latvia"
+   },
+   {
+    "level": "HARD",
+    "flag": "gm",
+    "name": "Gambia"
+   },
+   {
     "level": "EXPERT",
-    "flag": "la",
-    "name": "Laos"
+    "flag": "tl",
+    "name": "Timor-Leste"
    },
    {
     "level": "LEGEND",
-    "flag": "mu",
-    "name": "Mauritius"
+    "flag": "km",
+    "name": "Comoros"
    }
   ]
  }

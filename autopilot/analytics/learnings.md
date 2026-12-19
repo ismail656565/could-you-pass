@@ -1440,3 +1440,15 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 ## 2026-12-19 – Produktion (Umbau 5.–7.1. nach neuer STRATEGIE)
 - Neu: **5.1.** UD #17 Ukraine (12) · Flashlight #5 (16, #6 kommt morgen) · **Flag Blitz #2** (21, SE/NO/HU/CZ/IS/VE/LA/MU) · **6.1.** MS #26 Nepal E56 (12) · **Flag Zoom #3** (16, ZW/EC/ME/TM, Ausschnitte geprüft) · **Flashlight #6** (21, Auflösung Portugal, Mystery Kirgisistan) · **7.1.** FD #33 Bangladesh (12, umnummeriert von #34) · **Flag Zoom #4** (16, CA/PG/SZ/KI) · **Flag Blitz #3** (21, FI/BE/RO/SA/KZ/LB/TT/VU).
 - In `autopilot/queue/backlog/` verschoben (fertig, geprüft, später als Duell-Slot nutzbar; Nummern beim Einplanen anpassen + 7-T neu prüfen): FD Venezuela (HU/TJ · GN/ML · LI/HT · VE/EC), WC Norway, RoF Sweden, MS Saudi Arabia.
+
+## 2026-12-19 – STRATEGIE (Besitzer: „Die Shorts sind babyleicht, es muss schwieriger sein“) – GILT AB SOFORT
+- **Keine Freebies mehr.** Runde 1 (Level-Label EASY bleibt) muss für einen normalen Erwachsenen schon mittelschwer sein. Verboten: bekannte Großflagge mit grobem Fehler (Ukraine umgedreht, Japan gegen Bangladesch, Kanada mit blauem Blatt).
+- **Fakes subtil:** Lage-/Detailfehler (Emblem wandert, Reihenfolge der Streifen, ein Symbol fehlt) statt Farbtausch, der sofort auffällt. Duell-Paare = echte Look-alikes (Mali/Guinea, Katar/Bahrain, Moldau/Andorra, Kamerun/Senegal).
+- **Flag Blitz:** keine Top-20-Flaggen (keine Schweden/Norwegen/Spanien-Starts); Mischung aus mittel bis exotisch (Lettland, Gambia, Osttimor, Komoren, São Tomé).
+- **Flag Zoom:** `"zoom": 9` (statt 7) je Runde, wenn der Ausschnitt dann noch eindeutig ist (Kontaktbogen prüfen); kein Ausschnitt mit eindeutigem Wahrzeichen in Runde 1.
+- **Flashlight:** Lichtkegel kleiner (radius −0,015), sweep 2,3 s; Rate-Hinweise der Bälle bei der Mystery-Flagge verraten nichts.
+- Titel dürfen die Schwierigkeit ehrlich ansprechen („Only Flag Experts Get 4/4“), keine erfundenen Prozentzahlen.
+- Messen (E58): stayed % und Kommentarzahl der Shorts 5.–7.1. gegen 13.–18.12. Risiko: zu schwer → stayed fällt. Wenn stayed < 50 % bei ≥ 2 Shorts, eine Stufe zurück (nur Runde 1 leichter).
+
+## 2026-12-19 – Produktion (Schwierigkeit 5.–7.1. angehoben)
+- UD #17 jetzt **Colombia** (Ukraine raus) + neuer Fake **am-flip** (Orange oben), Lösungen aabb. FD #33 jetzt **Mali** (Katar/Bahrain · Kamerun/Senegal · Moldau/Andorra · Mali/Guinea), Bangladesch/Japan raus. Blitz #2: IS/CZ/VE/JO/LV/GM/TL/KM. Blitz #3: RO/KZ/LB/MK/TT/MT/GW/ST. Zoom #3/#4 mit zoom 9 (PNG zoom 7, sonst nur Gelb), Kanada raus → Haiti. Flashlight #5/#6 kleiner + schneller, vagere Hinweise. 7-T-Skript: nur die Serien-Ausnahmen (Marokko/Portugal-Auflösung).

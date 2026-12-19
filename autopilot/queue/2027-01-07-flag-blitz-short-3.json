@@ -3,17 +3,17 @@
  "publishAt": "21:00",
  "youtube": {
   "title": "Flag Blitz #3: Name Every Flag Before It Flips ⚡ #shorts",
-  "description": "8 flags, 3 seconds each – name them before the answer pops up ⚡ Finland, Belgium, Romania, Saudi Arabia, Kazakhstan, Lebanon, Trinidad and Tobago and Vanuatu.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "8 hard flags, 3 seconds each – name them before the answer pops up ⚡ Romania, Kazakhstan, Lebanon, North Macedonia, Trinidad and Tobago, Malta, Guinea-Bissau and Sao Tome and Principe.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag blitz",
-   "flag quiz",
+   "hard flag quiz",
    "guess the flag",
    "name the flag",
    "3 second flag quiz",
    "speed flag quiz",
-   "lebanon flag",
-   "trinidad and tobago flag",
-   "vanuatu flag",
+   "malta flag",
+   "guinea-bissau flag",
+   "sao tome and principe flag",
    "geography quiz",
    "shorts"
   ],
@@ -42,43 +42,43 @@
   "rounds": [
    {
     "level": "EASY",
-    "flag": "fi",
-    "name": "Finland"
-   },
-   {
-    "level": "EASY",
-    "flag": "be",
-    "name": "Belgium"
-   },
-   {
-    "level": "MEDIUM",
     "flag": "ro",
     "name": "Romania"
    },
    {
-    "level": "MEDIUM",
-    "flag": "sa",
-    "name": "Saudi Arabia"
-   },
-   {
-    "level": "HARD",
+    "level": "EASY",
     "flag": "kz",
     "name": "Kazakhstan"
    },
    {
-    "level": "HARD",
+    "level": "MEDIUM",
     "flag": "lb",
     "name": "Lebanon"
    },
    {
-    "level": "EXPERT",
+    "level": "MEDIUM",
+    "flag": "mk",
+    "name": "North Macedonia"
+   },
+   {
+    "level": "HARD",
     "flag": "tt",
     "name": "Trinidad and Tobago"
    },
    {
+    "level": "HARD",
+    "flag": "mt",
+    "name": "Malta"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "gw",
+    "name": "Guinea-Bissau"
+   },
+   {
     "level": "LEGEND",
-    "flag": "vu",
-    "name": "Vanuatu"
+    "flag": "st",
+    "name": "Sao Tome and Principe"
    }
   ]
  }

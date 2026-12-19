@@ -26,7 +26,7 @@
   "music": "sfx/music-tension.wav",
   "musicVolume": 0.08,
   "timing": {
-   "sweep": 2.6,
+   "sweep": 2.3,
    "gap": 0.1,
    "tail": 0.45,
    "outro": 1.0
@@ -52,7 +52,7 @@
    {
     "flag": "pt",
     "name": "PORTUGAL",
-    "radius": 0.09,
+    "radius": 0.075,
     "path": [
      [
       0.88,
@@ -90,7 +90,7 @@
    {
     "flag": "do",
     "name": "DOMINICAN REPUBLIC",
-    "radius": 0.085,
+    "radius": 0.07,
     "path": [
      [
       0.1,
@@ -129,7 +129,7 @@
     "flag": "kg",
     "name": "?",
     "open": true,
-    "radius": 0.08,
+    "radius": 0.065,
     "path": [
      [
       0.12,
@@ -159,7 +159,7 @@
     "guesses": [
      {
       "who": 0,
-      "text": "All red... is that a yellow sun?"
+      "text": "Lots of red... no idea!"
      },
      {
       "who": 1,

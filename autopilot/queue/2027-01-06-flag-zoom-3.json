@@ -56,7 +56,8 @@
      0.47
     ],
     "q": "One tiny piece. Can you name it?",
-    "a": "Zimbabwe! The stone Zimbabwe bird."
+    "a": "Zimbabwe! The stone Zimbabwe bird.",
+    "zoom": 9
    },
    {
     "level": "MEDIUM",
@@ -74,7 +75,8 @@
      0.3
     ],
     "q": "Flag two. Zooming out!",
-    "a": "Ecuador! A condor tops the shield."
+    "a": "Ecuador! A condor tops the shield.",
+    "zoom": 9
    },
    {
     "level": "HARD",
@@ -92,7 +94,8 @@
      0.45
     ],
     "q": "Number three. Look closely!",
-    "a": "Montenegro! A golden two-headed eagle."
+    "a": "Montenegro! A golden two-headed eagle.",
+    "zoom": 9
    },
    {
     "level": "LEGEND",
@@ -110,7 +113,8 @@
      0.5
     ],
     "q": "Last one. Legend level!",
-    "a": "Turkmenistan! Carpet patterns. Follow, number four drops tomorrow!"
+    "a": "Turkmenistan! Carpet patterns. Follow, number four drops tomorrow!",
+    "zoom": 9
    }
   ]
  }
