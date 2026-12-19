@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-19 09:11
+# Zuschauer-Kommentare – Stand 2026-12-19 12:04
 
-Letzte 21 Tage, ohne unsere eigenen. 167 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -173,7 +173,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar · id `UgyxmnmlTgsSYsh7hrp4AaABAg`  
   „Ezzz 4/4“
 
-## SONSTIGES (86)
+## SONSTIGES (84)
 
 - 2026-12-19 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeaJEin2pEZ`  
   „​the max ofc“
