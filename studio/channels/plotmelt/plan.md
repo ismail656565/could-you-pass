@@ -1,7 +1,7 @@
-# Plan 2026-12-18
-Data (stats 18.12. 10:45 UTC; distributed shorts ≥ 48 h, median ~1,000): SCHOOL CHAOS #1 sneeze school 1,489, save point 1,043, slime 958, loading tip 874. Co-op chests (GT, 035) 405 at ~14 h – on track. 036 loot (18.12.) and 037 dummy boss (19.12.) scheduled (0 = not yet public, not a flop). 033 floor seven 5 (not distributed).
-Verdict: no change – game-trope 1 in 2, school chaos 1 in 3, rule story paused until 31.12., object mystery until 27.12. 1/day verdict 20.12.
-Competitors (18.12. scan, thumbnails looked at): Zealot 13.2× ranked teammates, 7.4× "set up intricate traps", 5.9× "cheese the boss fight but don't know how" – same white top card, player-INGENUITY / game-SYSTEM tropes keep winning; viralpoly 8.1× class-vanished (school chaos confirmed). Adopted: a game-system trope (balance patch nerf) for 041 with our own gag.
+# Plan 2026-12-19
+Data (stats 19.12. 10:16 UTC; distributed shorts ≥ 48 h, median ~1,000): SCHOOL CHAOS #1 sneeze school 1,496, save point 1,044, slime 958, loading tip 874. Game-trope loot drops 623 at ~15 h, co-op chests 466 at ~39 h. 033 floor seven 6 (rule story, not distributed). 037 dummy boss and 038 hamster are scheduled (0 = not public yet, not a flop).
+Verdict: game-trope 6/6 distributed since 12.12. → stays 1 in 2. 1 short/day: 6 of 7 uploads 13.–19.12. distributed (only the paused rule story failed; before the switch 9 of ~16 were not) → 1/day CONFIRMED (verdict brought forward from 20.12.). Co-op sub-type verdict 20.12. (466 at 39 h, ≥ 500 likely).
+Competitors (19.12. scan, thumbnails looked at): Zealot 7.0× "set up intricate traps", 5.8× "cheese the boss fight", 3.1× "convince the villain", 2.9× "side quests make the boss easy" – game-SYSTEM / player-ingenuity tropes keep winning; viralpoly 8.5× class vanished (school chaos confirmed). Adopted: an inventory/economy system gag (042, own).
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -23,18 +23,18 @@ Competitors (18.12. scan, thumbnails looked at): Zealot 13.2× ranked teammates,
 - Long thumbs: meta.json "thumb" 2–4 huge words ≠ title ("IT WAS ALIVE"), hl = 1 word, shot = face + object close-up.
 
 ## Queue
-034 sneeze school public (1,489), 035 co-op public (405 early); 036-respawn-shop (18.12.), 037-dummy-boss (19.12.) scheduled; 038-hamster-escape written (20.12.). Next writer number = 039.
+034 sneeze school (1,496), 035 co-op (466), 036 loot (623) public; 037-dummy-boss (19.12.), 038-hamster-escape (20.12.) scheduled; 039-level-scaling written. Next writer number = 040.
 
 ## Next 3 episodes
-1. 039-level-scaling – GAME-TROPE #10 (exploit, own gag, RPG-system trope): "When You Level Up and Every Enemy Levels Up Too #shorts". Beat 1: fanfare, Sir Bun "LEVEL 50!" flexes. Beat 2: the tiny slime outside also glows – its card flips "LV 50". Beat 3: the shopkeeper slime, a chicken, even a flower get "LV 50" crowns. Beat 4: Sir Bun quietly walks back to the tutorial dummy… which is now "LV 51". Loop. Permanent white top card = title text. 15–20 s. (written: 039-level-scaling)
-2. 040-snowball-blizzard – SCHOOL CHAOS #3 (exploit, seasonal, `hold_until` 2026-12-21): "ONE Snowball Hit the Teacher. Then Came the BLIZZARD. 🤣 #shorts". Beat 1: one kid, one tiny snowball, frame 0 face huge + phrase "JUST ONE" ("ONE" in cyan). Beat 2: the teacher turns, slowly makes her own snowball. Beat 3: the whole playground, then the bus driver, then the snowplough joins. Beat 4: the school is a snow fort; the principal announces "snow day" from inside a snowman (loop). Cosy, no one hurt. 18–25 s.
-3. 041-patch-nerf – GAME-TROPE #11 (exploit + competitor game-system pattern, Zealot d6AKxw_tW1k/AFkMwcQ4-A0 = pattern only, own gag): "When the Patch Notes Nerf Your Favourite Sword #shorts". Beat 1: Sir Bun's giant glowing sword, "PATCH 1.2 DOWNLOADING…". Beat 2: the sword shrinks to a butter knife, damage card "999 → 3". Beat 3: he bravely faces the tiny slime anyway – it tickles the slime. Beat 4: next patch: the slime gets a buff and a tiny crown; Sir Bun stares at camera (loop). Permanent white top card = title text. 15–20 s.
+1. 040-snowball-blizzard – SCHOOL CHAOS #3 (exploit, seasonal, `hold_until` 2026-12-21): "ONE Snowball Hit the Teacher. Then Came the BLIZZARD. 🤣 #shorts". Beat 1: one kid, one tiny snowball, frame 0 face huge + phrase "JUST ONE" ("ONE" in cyan). Beat 2: the teacher turns, slowly makes her own snowball. Beat 3: the whole playground, then the bus driver, then the snowplough joins. Beat 4: the school is a snow fort; the principal announces "snow day" from inside a snowman (loop). Cosy, no one hurt. 18–25 s.
+2. 041-patch-nerf – GAME-TROPE #11 (exploit + competitor game-system pattern, Zealot d6AKxw_tW1k/AFkMwcQ4-A0 = pattern only, own gag): "When the Patch Notes Nerf Your Favourite Sword #shorts". Beat 1: Sir Bun's giant glowing sword, "PATCH 1.2 DOWNLOADING…". Beat 2: the sword shrinks to a butter knife, damage card "999 → 3". Beat 3: he bravely faces the tiny slime anyway – it tickles the slime. Beat 4: next patch: the slime gets a buff and a tiny crown; Sir Bun stares at camera (loop). Permanent white top card = title text. 15–20 s.
+3. 042-sold-key – GAME-TROPE #12 (exploit, inventory/economy system trope, own gag): "When the Final Door Needs the Key You Sold 40 Hours Ago #shorts". Beat 1: Sir Bun before a giant final door, the keyhole glows. Beat 2: flashback card "40 HOURS AGO" – he sells a rusty key to the slime shopkeeper for 1 gold. Beat 3: back to now – the shopkeeper has the key on display: "999,999 GOLD". Beat 4: Sir Bun opens his pouch: exactly one gold coin; the shopkeeper slowly polishes the key (loop to frame 0). Permanent white top card = title text. 15–20 s.
 
 ## Experiments
-- Game-trope: last 4 distributed 874–1,043 → EXPLOIT 1 in 2. Co-op sub-type (035 405 at ~14 h): verdict 72 h (≥ 500 → co-op 1 in 4 of game-tropes). Stop the lane after 3 DISTRIBUTED videos below 430.
-- School chaos: #1 1,489 → 1 in 3 (038 hamster = #2, 040 = #3). Stop after 3 distributed below 500.
+- Game-trope: last 6 distributed 466–1,044 → EXPLOIT 1 in 2. Co-op sub-type (035 466 at ~39 h): verdict 20.12. (≥ 500 → co-op 1 in 4 of game-tropes). Stop the lane after 3 DISTRIBUTED videos below 430.
+- School chaos: #1 1,496 → 1 in 3 (038 hamster = #2 on 20.12., 040 = #3). Stop after 3 distributed below 500.
 - Rule story: PAUSED until 31.12.
-- 1 short/day (from 13.12.): verdict 20.12. – if ≥ 5 of 7 uploads get distributed, keep.
+- 1 short/day: CONFIRMED 19.12. (6 of 7 distributed). Keep.
 - 0-VIEW RULE: an upload with < 20 views after 24 h AFTER ITS PUBLISH TIME counts as "not distributed" and is excluded from all verdicts and medians.
 - STOPPED/PAUSED: object mystery (until 27.12.), rule story (until 31.12.), "He [Verb] the Cheapest…" skeleton, routine openers, message/riddle endings, own title skeleton reuse within 14 days (except "When the…/When You…" and the school-chaos "ONCE … CAPS 🤣" frame).
 ## Do not
