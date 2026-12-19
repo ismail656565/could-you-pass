@@ -51,7 +51,15 @@
      "q": "You asked for it. Which is the real Mexico?",
      "a": "Right! The eagle eats a snake."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 0.0,
+    "qAudio": "audio/real-fake-flag-17/q1.mp3",
+    "aAudio": "audio/real-fake-flag-17/a1.mp3",
+    "thinkStart": 2.42,
+    "reveal": 4.42,
+    "moveEnd": 5.12,
+    "aStart": 4.97,
+    "end": 6.92
    },
    {
     "level": "MEDIUM",
@@ -69,7 +77,15 @@
      "q": "The real Dominican Republic?",
      "a": "Right! Blue in the top corner."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 6.92,
+    "qAudio": "audio/real-fake-flag-17/q2.mp3",
+    "aAudio": "audio/real-fake-flag-17/a2.mp3",
+    "thinkStart": 8.69,
+    "reveal": 10.69,
+    "moveEnd": 11.39,
+    "aStart": 11.24,
+    "end": 13.19
    },
    {
     "level": "HARD",
@@ -87,7 +103,15 @@
      "q": "The real Uruguay?",
      "a": "Left! The sun sits by the pole."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 13.19,
+    "qAudio": "audio/real-fake-flag-17/q3.mp3",
+    "aAudio": "audio/real-fake-flag-17/a3.mp3",
+    "thinkStart": 14.45,
+    "reveal": 16.35,
+    "moveEnd": 17.05,
+    "aStart": 16.9,
+    "end": 18.91
    },
    {
     "level": "LEGEND",
@@ -105,8 +129,43 @@
      "q": "Last one. The real Barbados?",
      "a": "Left! The black trident. Follow for number eighteen!"
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 18.91,
+    "qAudio": "audio/real-fake-flag-17/q4.mp3",
+    "aAudio": "audio/real-fake-flag-17/a4.mp3",
+    "thinkStart": 20.71,
+    "reveal": 22.91,
+    "moveEnd": 23.61,
+    "aStart": 23.46,
+    "end": 26.6
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 26.6
+ },
+ "qa": {
+  "lufs": -19.0,
+  "truePeak": -3.5,
+  "lra": 4.6,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 163.9,
+  "hasAudio": true,
+  "durationSec": 26.7,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-19T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "9pePgq0W5G4",
+  "at": "2026-12-19T06:21"
  }
 }

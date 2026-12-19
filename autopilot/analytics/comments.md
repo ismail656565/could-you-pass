@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-18 23:45
+# Zuschauer-Kommentare – Stand 2026-12-19 06:17
 
-Letzte 21 Tage, ohne unsere eigenen. 173 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 166 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -43,16 +43,14 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
   „I got 4 but I wanted 5“
 
-## FRAGE (3)
+## FRAGE (2)
 
 - 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @ElsieUrmeneta-y4r · id `UgzXIIN202a2rprg5794AaABAg`  
   „are you British???“
 - 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @arjenscottsedillo · id `UgxYL0qhgTCzMGWrtWJ4AaABAg`  
   „Why is malta cross is bigger?“
-- 2026-11-28 · Missing Symbol Flag Quiz #1: Spot the Real Portuga · @PaeSutira-z7n · id `UgwfdXcDZ3aGov4DP4V4AaABAg.AdjSNI0n89YAdkXaSPZ6TM`  
-  „Hard????? ​@CouldYouPassIt“
 
-## SCORE (80)
+## SCORE (78)
 
 - 2026-12-18 · Upside Down Flag Quiz #9: Spot the Real Turkey – C · @elenamadalina6947 · id `Ugzs3ugdvCn2MtlU0Kh4AaABAg`  
   „5/5“
@@ -175,11 +173,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar · id `UgyxmnmlTgsSYsh7hrp4AaABAg`  
   „Ezzz 4/4“
 
-## SONSTIGES (89)
+## SONSTIGES (85)
 
 - 2026-12-18 · Upside Down Flag Quiz #9: Spot the Real Turkey – C · @ILOVETÜRKİYEE · id `UgwzFQUyTSb_6DUtgdp4AaABAg`  
   „“
-- 2026-12-18 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeYoi3MdxQJ`  
+- 2026-12-18 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeYoi3MdxQJ`  
   „​hell yea“
 - 2026-12-17 · 0qQgXuCo-u4 · @brainyfactsplus · id `UgwUEG4KhCT3hB6C98Z4AaABAg`  
   „Nice Video, Full video watching done“

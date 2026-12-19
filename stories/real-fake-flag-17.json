@@ -1,0 +1,129 @@
+{
+ "id": "real-fake-flag-17",
+ "type": "flagduel",
+ "title": "Real or Fake Flag? #17",
+ "ask": "WHICH IS THE REAL",
+ "kicker": "CAN YOU GET 4/4?",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW FOR #18",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "MEXICO",
+   "a": {
+    "flag": "fake/mx-flip",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "mx",
+    "name": "Mexico"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "You asked for it. Which is the real Mexico?",
+    "a": "Right! The eagle eats a snake."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/real-fake-flag-17/q1.mp3",
+   "aAudio": "audio/real-fake-flag-17/a1.mp3",
+   "thinkStart": 2.42,
+   "reveal": 4.42,
+   "moveEnd": 5.12,
+   "aStart": 4.97,
+   "end": 6.92
+  },
+  {
+   "level": "MEDIUM",
+   "target": "DOMINICAN REPUBLIC",
+   "a": {
+    "flag": "fake/do-swap",
+    "name": "Fake"
+   },
+   "b": {
+    "flag": "do",
+    "name": "Dominican Republic"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "The real Dominican Republic?",
+    "a": "Right! Blue in the top corner."
+   },
+   "think": 2.0,
+   "start": 6.92,
+   "qAudio": "audio/real-fake-flag-17/q2.mp3",
+   "aAudio": "audio/real-fake-flag-17/a2.mp3",
+   "thinkStart": 8.69,
+   "reveal": 10.69,
+   "moveEnd": 11.39,
+   "aStart": 11.24,
+   "end": 13.19
+  },
+  {
+   "level": "HARD",
+   "target": "URUGUAY",
+   "a": {
+    "flag": "uy",
+    "name": "Uruguay"
+   },
+   "b": {
+    "flag": "fake/uy-mirror",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "The real Uruguay?",
+    "a": "Left! The sun sits by the pole."
+   },
+   "think": 1.9,
+   "start": 13.19,
+   "qAudio": "audio/real-fake-flag-17/q3.mp3",
+   "aAudio": "audio/real-fake-flag-17/a3.mp3",
+   "thinkStart": 14.45,
+   "reveal": 16.35,
+   "moveEnd": 17.05,
+   "aStart": 16.9,
+   "end": 18.91
+  },
+  {
+   "level": "LEGEND",
+   "target": "BARBADOS",
+   "a": {
+    "flag": "bb",
+    "name": "Barbados"
+   },
+   "b": {
+    "flag": "fake/bb",
+    "name": "Fake"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. The real Barbados?",
+    "a": "Left! The black trident. Follow for number eighteen!"
+   },
+   "think": 2.2,
+   "start": 18.91,
+   "qAudio": "audio/real-fake-flag-17/q4.mp3",
+   "aAudio": "audio/real-fake-flag-17/a4.mp3",
+   "thinkStart": 20.71,
+   "reveal": 22.91,
+   "moveEnd": 23.61,
+   "aStart": 23.46,
+   "end": 26.6
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 26.6
+}

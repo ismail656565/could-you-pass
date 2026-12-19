@@ -21,20 +21,15 @@
   "comment": "Case closed? Comment your score /5 AND your country 👇\nWhich flag should we investigate next? 🔎\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
+  "id": "flag-detective-3",
   "type": "gameshow",
   "theme": "flag-investigators",
   "format": "short",
-  "levelCards": false,
   "timing": {
    "enter": 0.5,
    "think": 2.0,
    "reveal": 1.5,
    "out": 0.35
-  },
-  "outro": {
-   "text": "CASE CLOSED?",
-   "sub": "FOLLOW FOR #4",
-   "dur": 1.2
   },
   "rounds": [
    {
@@ -54,8 +49,16 @@
      "r": 0.25
     },
     "fact": "The big star sits top left.",
-    "q": "Case one. Which China is real?",
-    "a": "Right! The fake stars sank to the bottom."
+    "round": 1,
+    "total": 5,
+    "start": 0.0,
+    "thinkStart": 0.5,
+    "revealAt": 2.5,
+    "end": 5.31,
+    "qAudio": "audio/flag-detective-3/q1.mp3",
+    "aAudio": "audio/flag-detective-3/a1.mp3",
+    "qDur": 1.76,
+    "aDur": 2.01
    },
    {
     "mode": "duel",
@@ -74,8 +77,16 @@
      "r": 0.27
     },
     "fact": "The star points to the top right.",
-    "q": "Case two. The real Pakistan?",
-    "a": "Left! The fake moon is turned around."
+    "round": 2,
+    "total": 5,
+    "start": 5.31,
+    "thinkStart": 5.81,
+    "revealAt": 7.81,
+    "end": 10.5,
+    "qAudio": "audio/flag-detective-3/q2.mp3",
+    "aAudio": "audio/flag-detective-3/a2.mp3",
+    "qDur": 1.76,
+    "aDur": 1.89
    },
    {
     "mode": "duel",
@@ -94,8 +105,16 @@
      "r": 0.2
     },
     "fact": "The pattern runs along the pole.",
-    "q": "Case three. The real Kazakhstan?",
-    "a": "Left! The fake pattern moved away from the pole."
+    "round": 3,
+    "total": 5,
+    "start": 10.5,
+    "thinkStart": 11.0,
+    "revealAt": 13.0,
+    "end": 16.0,
+    "qAudio": "audio/flag-detective-3/q3.mp3",
+    "aAudio": "audio/flag-detective-3/a3.mp3",
+    "qDur": 1.93,
+    "aDur": 2.2
    },
    {
     "mode": "duel",
@@ -114,8 +133,16 @@
      "r": 0.25
     },
     "fact": "The rays start at the bottom by the pole.",
-    "q": "Case four. The real Seychelles?",
-    "a": "Right! The fake rays start on the wrong side."
+    "round": 4,
+    "total": 5,
+    "start": 16.0,
+    "thinkStart": 16.5,
+    "revealAt": 18.5,
+    "end": 21.52,
+    "qAudio": "audio/flag-detective-3/q4.mp3",
+    "aAudio": "audio/flag-detective-3/a4.mp3",
+    "qDur": 1.67,
+    "aDur": 2.22
    },
    {
     "mode": "choice",
@@ -133,9 +160,47 @@
     "level": "LEGEND",
     "caseNo": "0405",
     "fact": "Yellow, with white and black stripes.",
-    "q": "Last case. Who is this?",
-    "a": "Brunei! Got all five? Go again!"
+    "round": 5,
+    "total": 5,
+    "start": 21.52,
+    "thinkStart": 22.02,
+    "revealAt": 24.02,
+    "end": 26.58,
+    "qAudio": "audio/flag-detective-3/q5.mp3",
+    "aAudio": "audio/flag-detective-3/a5.mp3",
+    "qDur": 1.3,
+    "aDur": 1.76
    }
-  ]
+  ],
+  "levels": [],
+  "outro": {
+   "text": "CASE CLOSED?",
+   "sub": "FOLLOW FOR #4",
+   "dur": 1.2,
+   "start": 26.58
+  },
+  "durationInSeconds": 27.78
+ },
+ "qa": {
+  "lufs": -18.2,
+  "truePeak": -4.3,
+  "lra": 2.6,
+  "normalized": true,
+  "frozenShare": 0.449,
+  "longestFreezeSec": 2.2,
+  "frame0Luma": 123.1,
+  "hasAudio": true,
+  "durationSec": 27.9,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-19T16:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "V0we1h9rGEI",
+  "at": "2026-12-19T06:18"
  }
 }
