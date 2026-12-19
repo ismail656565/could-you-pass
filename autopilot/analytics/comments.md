@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-19 12:04
+# Zuschauer-Kommentare – Stand 2026-12-19 13:14
 
-Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -50,8 +50,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @arjenscottsedillo · id `UgxYL0qhgTCzMGWrtWJ4AaABAg`  
   „Why is malta cross is bigger?“
 
-## SCORE (78)
+## SCORE (79)
 
+- 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g **[OFFEN]** · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
+  „1 left 2 right 3 right 4 left“
 - 2026-12-18 · Upside Down Flag Quiz #9: Spot the Real Turkey – C · @elenamadalina6947 · id `Ugzs3ugdvCn2MtlU0Kh4AaABAg`  
   „5/5“
 - 2026-12-16 · Flag Quiz: Which Color Is Wrong? #6 Spot the Real  · @susanachan446 · id `Ugy_qya1EEkgyLY7PZl4AaABAg`  
@@ -170,10 +172,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4❤“
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @JaysonLogan-u2t · id `UgzpOJUkZtjz5lKMgAN4AaABAg`  
   „1.left 2.right 3.left 4.right Easy 4/4“
-- 2026-11-30 · Upside Down Flag Quiz #1: Spot the Real Canada 🙃 # · @gaurdsolar · id `UgyxmnmlTgsSYsh7hrp4AaABAg`  
-  „Ezzz 4/4“
 
-## SONSTIGES (84)
+## SONSTIGES (83)
 
 - 2026-12-19 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeaJEin2pEZ`  
   „​the max ofc“
