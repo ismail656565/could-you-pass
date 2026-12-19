@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-19 13:14
+# Zuschauer-Kommentare – Stand 2026-12-19 14:03
 
-Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 165 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -52,7 +52,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (79)
 
-- 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g **[OFFEN]** · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
+- 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
   „1 left 2 right 3 right 4 left“
 - 2026-12-18 · Upside Down Flag Quiz #9: Spot the Real Turkey – C · @elenamadalina6947 · id `Ugzs3ugdvCn2MtlU0Kh4AaABAg`  
   „5/5“
