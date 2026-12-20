@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-20 13:18
+# Zuschauer-Kommentare – Stand 2026-12-20 14:25
 
-Letzte 21 Tage, ohne unsere eigenen. 148 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 144 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -43,7 +43,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
   „I got 4 but I wanted 5“
 
-## SCORE (67)
+## SCORE (65)
 
 - 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
   „1 left 2 right 3 right 4 left“
@@ -166,7 +166,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @JaysonLogan-u2t · id `UgzpOJUkZtjz5lKMgAN4AaABAg`  
   „1.left 2.right 3.left 4.right Easy 4/4“
 
-## SONSTIGES (80)
+## SONSTIGES (78)
 
 - 2026-12-20 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @SinethRajakaruna **[OFFEN]** · id `UgzVzOFYB3Dtc_ZjduJ4AaABAg`  
   „All“
