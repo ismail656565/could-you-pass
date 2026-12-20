@@ -1467,3 +1467,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - **7-T-Konflikte nach dem Umbau (≈ 25) gelöst, jeweils im leichter änderbaren Item:** Blitz #2 LV/IS/JO → SR/EE/SD; Blitz #4 RO/LB → MU/TN; Blitz #1 BN → SB; Blitz #3 OM → IR; Zoom #2 KH/NP → GT/LS; Zoom #3 TM → AO; Zoom #4 PG/HT/KI → SA/DM/VU (Kontaktbogen ok); Flashlight #3 JM → ZA; Flashlight #4 CY → BA; UD #11 PT → Nauru (nr-flip); FD #29 SI/LU-NL → RS/EG-YE; Flashlight-Casts angepasst. Rest = gewollte Serien-Ausnahmen (Mystery → Auflösung). Duelle ab 8.1. nur grob geprüft – nächste Läufe prüfen je 3 Tage nach.
 - Ab 27.12. sind 16:00/21:00 leer → nächster Lauf: Zoom #5 + Flashlight #7 (Auflösung Kirgisistan) für 27.12.
 
+
+## 2026-12-20 10:38 – Studio-Screenshot Besitzer: Countryball-Long „Christmas Zombie Apocalypse“ (16.12., 7:15)
+- **3.208 Views** nach ≈ 4 T, Watchtime **86,9 h** (Studio: „80,9 mehr als üblich“), Abos **+8** (Karte teils abgeschnitten). Ø ≈ 1:38 pro View = ≈ 22–23 % von 7:15 (deckt sich mit API 22,8 %, stayed 73,8 %).
+- **Traffic: 97 % Empfehlungen (3,1k)**, Suche nur 33, direkt 16, Kanalseite 14, Sonstige 14. → Der Long lebt fast nur von Browse/Suggested, nicht von der Suche. Titel/Thumbnail optimieren auf Klick (Neugier, Gesicht/Emotion, „DON'T OPEN IT!“), nicht auf Suchbegriffe.
+- Vergleich Hand-Longs: Zombie 3.208 · Cruise Ship 1.967 · Roller Coaster 374 (Abend-Upload). Kurve flacht ab (+≈ 400/Tag) → für Wachstum braucht es den nächsten Countryball-Long, idealerweise 14:00-Upload mit Weihnachts-/Event-Haken.
+- Retention-Hebel: Ø-Anteil 23 % ist der Schwachpunkt (Cruise 19 %, Roller Coaster 26 %) – Story-Long mit Kapitel-Cliffhangern in den ersten 60 s testen.
