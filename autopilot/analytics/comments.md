@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-20 17:43
+# Zuschauer-Kommentare – Stand 2026-12-20 19:24
 
-Letzte 21 Tage, ohne unsere eigenen. 142 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 141 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -166,7 +166,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @JaysonLogan-u2t · id `UgzpOJUkZtjz5lKMgAN4AaABAg`  
   „1.left 2.right 3.left 4.right Easy 4/4“
 
-## SONSTIGES (76)
+## SONSTIGES (75)
 
 - 2026-12-20 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @SinethRajakaruna **[OFFEN]** · id `UgzVzOFYB3Dtc_ZjduJ4AaABAg`  
   „All“
