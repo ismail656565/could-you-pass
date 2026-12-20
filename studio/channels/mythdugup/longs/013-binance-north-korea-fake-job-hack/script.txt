@@ -1,0 +1,48 @@
+On October twenty-ninth, someone drained about six point three billion dollars from the world's largest crypto exchange. Most of the money was gone in about twenty minutes. It was the biggest crypto theft ever recorded.
+The way in was not a broken vault or a cracked password. According to Binance, it started with a job interview. An engineer was handed a coding test, and that test carried hidden malware.
+Now, seven weeks later, the FBI has exposed a fake company it says North Korean hackers used to lure crypto workers with exactly this kind of trick. So who really pulled off this heist, how did it work, and where did the money go? Some of it is proven. Some of it is still debated. Let's dig in.
+# The Biggest Heist in Crypto
+Binance is the largest cryptocurrency exchange in the world. Millions of people keep their coins there. An exchange works a bit like a bank for digital coins. Customers deposit their coins, and the exchange holds them in its own wallets. Whoever controls those wallets controls the money. That makes Binance one of the most valuable targets on the internet.
+On Thursday, October twenty-ninth, alarms went off. Money was leaving Binance's wallets, and nobody at Binance had approved it.
+The stolen funds moved across ten different blockchains. According to BleepingComputer, most of it was gone within roughly twenty minutes.
+Binance later put the damage at about six point three four billion dollars. To understand how big that is, look at the old record.
+In February twenty twenty-five, hackers stole about one point five billion dollars from the exchange Bybit. That was a shock for the whole industry. The Binance theft was more than four times larger.
+Binance froze customer withdrawals. Crypto prices fell. And millions of users asked the same question. Is my money still there?
+# One Laptop, One Test
+Co-chief executive Richard Teng described the breach as a complex attack. He said it involved a compromised laptop, and malicious software designed to delete evidence of what it was doing.
+According to BleepingComputer, the laptop belonged to a DevOps engineer. That is the kind of person who keeps a company's systems running. From that laptop, the attackers reached a service inside Binance's infrastructure and submitted withdrawals that looked like they came from the inside.
+But how did the malware get onto that laptop in the first place? Binance's own preliminary investigation pointed to a fraudulent recruitment process.
+In other words, the engineer was approached about a job. As part of the hiring process, there was a coding assignment. And that assignment, according to Binance, was loaded with malware.
+Reports say compromised developer software and internal tools also played a role, in an operation against Binance's wallet systems that lasted months. Here is the twist. The attackers did not have to smash their way in from the outside. According to Binance's account, they came in through a door that looked completely normal. A job application.
+# The FBI Names a Suspect
+On Saturday, October thirty-first, the FBI went public. It said North Korea was responsible for the theft of more than six billion dollars in virtual assets from Binance.
+The FBI named a group called TraderTraitor. Security researchers also track it as the Lazarus Group. The FBI had already blamed the same group for the Bybit theft in twenty twenty-five.
+Blockchain analysis firms TRM Labs and Chainalysis had also linked the attack to TraderTraitor. North Korea, for its part, has denied responsibility.
+The FBI said the hackers were converting the stolen coins mainly into Ether. It expected the money to be laundered further, in stages, through decentralized finance platforms and instant swap services.
+To slow them down, the FBI, the Secret Service and the tax agency's criminal investigators asked exchanges around the world to block the hackers' transactions. The FBI published six hundred twenty-eight suspect wallet addresses.
+So the hunt was on. But the bigger question for millions of users was still open. Who would pay for the missing billions?
+# Who Pays the Bill
+Binance made a promise on social media. Binance will absorb the financial impact of these stolen funds, not our users.
+To keep that promise, it used its Secure Asset Fund for Users, a reserve of about one billion dollars. It added money from its futures insurance fund and from its own corporate treasury. Then it bought back the missing coins on the open market.
+Within days, Binance said it had replaced ninety percent of the stolen amount. Shortly after, that number rose to ninety-five percent. The rest were less common tokens that were harder to buy.
+On November first, the first withdrawals reopened. On November twelfth, according to Binance, all affected customer assets were covered. And on November twenty-sixth, the withdrawal freeze was fully lifted.
+Meanwhile, the government went after the loot. The Justice Department filed a civil forfeiture action to seize more than one point one billion dollars in the stablecoin USDC tied to the hack.
+According to Bloomberg, American officials detailed a freeze of about two point seven billion dollars linked to the theft. That is a big share of the money, but it is not all of it. And it still did not answer the question of how the hackers got in. Then, this week, a new clue appeared.
+# The Fake Company
+On December seventeenth, the FBI published a public warning about a company called CITA Lab. On paper, CITA Lab was a blockchain infrastructure startup. It had a corporate website. It even published articles about cybersecurity.
+According to the FBI, CITA Lab was a front, run by the same North Korean group, TraderTraitor. It had been operating since at least late July.
+The playbook was simple. CITA Lab posted job vacancies on LinkedIn, X, Facebook and a crypto job board. Fake recruiters contacted DevOps staff at crypto and blockchain companies, on LinkedIn and on the Chinese professional network Maimai.
+Candidates were invited to a technical test. The test looked like a normal programming assignment. But according to the FBI, it carried malicious code. Once a candidate ran it, the attackers could take over the computer, grab company credentials and steal digital assets.
+The FBI said CITA Lab's infrastructure was taken offline in October, and that it notified the affected companies. But it did not say how many companies were hit, or how much money was stolen. Its advice to companies is blunt. Train staff to spot fake recruiters. Do not let employees run software from outside recruiters on company devices. And job seekers should verify any employer on their own, and report suspicious offers to their security team.
+And here is the detail that matters most. The FBI's warning does not say that CITA Lab was the recruiter in the Binance case. The method looks almost identical. The group is the same. But the official link has not been made in public.
+This trick is not new. In twenty twenty-four, an employee at a Japanese wallet company ran malicious code disguised as a pre-employment test, before a three hundred eight million dollar theft from DMM Bitcoin. In April this year, the Drift platform lost about two hundred eighty million dollars after a social engineering campaign that lasted six months. People posing as representatives of a trading firm reportedly met contributors at industry conferences. And in September, international police disclosed a separate fake recruitment campaign that had compromised more than thirty thousand computers in at least one hundred countries.
+The security firm CertiK estimated that North Korean hackers may be behind about seven billion dollars in crypto thefts this year alone. That would be about seventy-three percent of all losses in a record year.
+# What We Still Don't Know
+So let's separate what is proven from what is still open.
+Proven: on October twenty-ninth, about six point three billion dollars was stolen from Binance, the largest crypto theft on record.
+Proven: the FBI officially blames North Korea's TraderTraitor group, and Binance says it covered its customers' losses.
+Proven: the Justice Department is trying to seize more than one point one billion dollars, and on December seventeenth the FBI named CITA Lab as a North Korean front company.
+Debated: whether CITA Lab was the exact fake employer that hooked the Binance engineer. The FBI has not said so.
+Debated: how much of the money will ever come back, and how many other companies quietly fell for the same fake job tests. North Korea also denies any role.
+Here is the bigger picture. The most expensive hack in crypto history may not have needed a genius breaking code. It may have needed one convincing job offer, and one person who said yes. So the next time a dream job asks you to run a strange file, think twice.
+When new facts come out, we'll dig them up. Subscribe, so you don't miss the next chapter.

@@ -1,0 +1,1678 @@
+{
+ "title": "The $6 Billion Job Test",
+ "mood": "tense",
+ "cast": {
+  "engineer": {
+   "skin": "light",
+   "outfit": "hoodie",
+   "color": "#3E5A7A",
+   "hair": "short",
+   "hair_col": "#2A2A2A",
+   "glasses": true
+  },
+  "exec": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "tie": "#C9A227",
+   "hair": "short",
+   "hair_col": "#1C1B22",
+   "glasses": true
+  },
+  "agent": {
+   "skin": "brown",
+   "outfit": "suit",
+   "color": "#1F2A44",
+   "tie": "#B03A2E",
+   "hair": "short",
+   "hair_col": "#1C1B22"
+  },
+  "hacker": {
+   "skin": "fair",
+   "outfit": "hoodie",
+   "color": "#2A2A2A",
+   "hair": "short",
+   "hair_col": "#1C1B22",
+   "hat": "cap",
+   "hat_col": "#3A3A3A"
+  },
+  "recruiter": {
+   "skin": "light",
+   "outfit": "dress",
+   "color": "#8C2F39",
+   "hair": "long",
+   "hair_col": "#7A5A3A"
+  },
+  "analyst": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#4A5D3A",
+   "hair": "curly",
+   "hair_col": "#2A2A2A",
+   "beard": true
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "skyline",
+   "time": "night",
+   "tag": "OCTOBER 29 \u00b7 $6.3 BILLION",
+   "s": [
+    0
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "20 MINUTES",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "BIGGEST EVER",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    1,
+    2
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NO CRACKED PASSWORD",
+     "at": "password",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    3
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 700,
+     "emotion": "happy",
+     "pose": "idle"
+    },
+    {
+     "id": "recruiter",
+     "x": 1220,
+     "emotion": "smile",
+     "pose": "present"
+    }
+   ],
+   "tag": "THE JOB INTERVIEW",
+   "s": [
+    4
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "CODING TEST",
+     "text": "HIDDEN MALWARE INSIDE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "MALWARE",
+    "at": "malware",
+    "color": "red"
+   },
+   "s": [
+    5
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "agent",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "FAKE COMPANY",
+     "at": "fake company",
+     "color": "red"
+    }
+   ],
+   "s": [
+    6
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "WHO?",
+     "at": 0.04
+    },
+    {
+     "name": "brain",
+     "label": "HOW?",
+     "at": 0.25
+    },
+    {
+     "name": "shopping",
+     "label": "THE MONEY?",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    7
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "ava",
+    "title": "PROVEN",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "ava",
+    "title": "DEBATED",
+    "emotion": "thinking",
+    "at": 0.45
+   },
+   "s": [
+    8,
+    9
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "tiphat",
+   "s": [
+    10
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Biggest Heist in Crypto",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "skyline",
+   "time": "day",
+   "tag": "BINANCE",
+   "s": [
+    11
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 9,
+   "emotion": "happy",
+   "at": 0.05,
+   "s": [
+    12
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "A BANK FOR COINS",
+     "at": "bank",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    13,
+    14
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "point",
+   "stamp": {
+    "text": "TARGET",
+    "at": "targets",
+    "color": "red"
+   },
+   "s": [
+    15,
+    16
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "shocked",
+     "pose": "stressed"
+    }
+   ],
+   "tag": "THURSDAY, OCTOBER 29",
+   "s": [
+    17
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "engineer",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "labels": [
+    {
+     "text": "NOT APPROVED",
+     "at": "approved",
+     "color": "red"
+    }
+   ],
+   "s": [
+    18
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 10,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "BLOCKCHAINS",
+   "icon": "target",
+   "s": [
+    19
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 20,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": " MIN"
+   },
+   "caption": "MINUTES",
+   "icon": "clock",
+   "s": [
+    20
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "BINANCE ESTIMATE",
+     "text": "$6.34 BILLION AFFECTED",
+     "at": 0.04
+    }
+   ],
+   "s": [
+    21
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "s": [
+    22
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "BYBIT HACK",
+     "text": "FEBRUARY 2025",
+     "at": 0.04
+    }
+   ],
+   "s": [
+    23
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "analyst",
+   "set": "office",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "facepalm",
+   "labels": [
+    {
+     "text": "$1.5 BILLION",
+     "at": "shock",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    24
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "analyst",
+    "title": "BYBIT $1.5B",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "ava",
+    "title": "BINANCE $6.3B",
+    "emotion": "shocked",
+    "at": 0.45
+   },
+   "s": [
+    25
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "WITHDRAWALS",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "PRICES FELL",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    26,
+    27
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 9,
+   "emotion": "worried",
+   "at": 0.05,
+   "s": [
+    28,
+    29
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "One Laptop, One Test",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "closeup",
+   "who": "exec",
+   "set": "office",
+   "time": "day",
+   "emotion": "stressed",
+   "pose": "explain",
+   "lower_third": {
+    "name": "RICHARD TENG",
+    "sub": "BINANCE CO-CEO",
+    "at": "teng"
+   },
+   "s": [
+    30
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "COMPROMISED",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "DELETES EVIDENCE",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    31
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "DEVOPS ENGINEER",
+     "at": "devops",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    32,
+    33
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "FAKE WITHDRAWALS",
+     "at": "withdrawals",
+     "color": "red"
+    }
+   ],
+   "s": [
+    34
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "s": [
+    35
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "BINANCE PROBE",
+     "text": "FRAUDULENT RECRUITMENT PROCESS",
+     "at": 0.04
+    }
+   ],
+   "s": [
+    36
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "recruiter",
+     "x": 700,
+     "emotion": "smile",
+     "pose": "present"
+    },
+    {
+     "id": "engineer",
+     "x": 1220,
+     "emotion": "happy",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "A JOB OFFER",
+     "at": "job",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    37
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "CODING TEST",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "MALWARE",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    38,
+    39
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "DEV SOFTWARE",
+     "at": 0.04
+    },
+    {
+     "name": "hourglass",
+     "label": "MONTHS LONG",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    40
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "stamp": {
+    "text": "TWIST",
+    "at": "twist",
+    "color": "red"
+   },
+   "s": [
+    41,
+    42
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "A JOB APPLICATION",
+     "at": "application",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    43,
+    44
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The FBI Names a Suspect",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "agent",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "tag": "SATURDAY, OCTOBER 31",
+   "s": [
+    45
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "angry",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "NORTH KOREA",
+     "at": "north korea",
+     "color": "red"
+    }
+   ],
+   "s": [
+    46
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FBI ALERT",
+     "text": "TRADERTRAITOR",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "LAZARUS",
+    "at": "lazarus",
+    "color": "red"
+   },
+   "s": [
+    47,
+    48
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "analyst",
+    "title": "BYBIT 2025",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "analyst",
+    "title": "BINANCE 2026",
+    "emotion": "shocked",
+    "at": 0.45
+   },
+   "s": [
+    49
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "analyst",
+     "x": 700,
+     "emotion": "thinking",
+     "pose": "explain"
+    },
+    {
+     "id": "agent",
+     "x": 1220,
+     "emotion": "confident",
+     "pose": "arms_crossed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "TRM LABS",
+     "at": "trm",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    50
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "stamp": {
+    "text": "DENIED",
+    "at": "denied",
+    "color": "red"
+   },
+   "s": [
+    51
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "INTO ETHER",
+     "at": 0.04
+    },
+    {
+     "name": "hourglass",
+     "label": "IN STAGES",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    52,
+    53
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "BLOCK IT",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "SECRET SERVICE",
+     "at": 0.2
+    },
+    {
+     "name": "target",
+     "label": "EXCHANGES",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    54
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 628,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "SUSPECT WALLET ADDRESSES",
+   "icon": "target",
+   "s": [
+    55
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "s": [
+    56,
+    57
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "WHO PAYS?",
+     "at": "pay",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    58
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Who Pays the Bill",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "phone",
+     "title": "BINANCE ON X",
+     "text": "NOT OUR USERS",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "PROMISE",
+    "at": "promise",
+    "color": "red"
+   },
+   "s": [
+    59,
+    60
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 1,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION"
+   },
+   "caption": "SAFU RESERVE",
+   "icon": "lock",
+   "s": [
+    61
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "INSURANCE FUND",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "TREASURY",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    62
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "exec",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "BUYING BACK",
+     "at": "bought",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    63
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 90,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "%"
+   },
+   "caption": "PERCENT REPLACED",
+   "icon": "target",
+   "s": [
+    64
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 95,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "%"
+   },
+   "caption": "PERCENT REPLACED",
+   "icon": "target",
+   "s": [
+    65,
+    66
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "REOPEN",
+     "at": 0.04,
+     "text": "1",
+     "top": "NOV"
+    },
+    {
+     "name": "calendar",
+     "label": "ALL COVERED",
+     "at": 0.25,
+     "text": "12",
+     "top": "NOV"
+    },
+    {
+     "name": "calendar",
+     "label": "FREEZE LIFTED",
+     "at": 0.45,
+     "text": "26",
+     "top": "NOV"
+    }
+   ],
+   "s": [
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "agent",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "hips"
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE LOOT",
+     "at": "loot",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    70
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FORFEITURE ACTION",
+     "text": "$1.1 BILLION IN USDC",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "SEIZE",
+    "at": "seize",
+    "color": "red"
+   },
+   "s": [
+    71
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "BLOOMBERG",
+     "text": "$2.7 BILLION FROZEN",
+     "at": 0.04
+    }
+   ],
+   "s": [
+    72
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "s": [
+    73,
+    74
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "A NEW CLUE",
+     "at": "clue",
+     "color": "red"
+    }
+   ],
+   "s": [
+    75
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Fake Company",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FBI WARNING",
+     "text": "DECEMBER 17, 2026",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "CITA LAB",
+    "at": "cita",
+    "color": "red"
+   },
+   "s": [
+    76
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "recruiter",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "STARTUP",
+     "at": "startup",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "angry",
+   "pose": "point",
+   "stamp": {
+    "text": "FRONT",
+    "at": "front",
+    "color": "red"
+   },
+   "s": [
+    80,
+    81
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "LINKEDIN",
+     "at": 0.04
+    },
+    {
+     "name": "phone",
+     "label": "X, FACEBOOK",
+     "at": 0.25
+    },
+    {
+     "name": "target",
+     "label": "JOB BOARD",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    82,
+    83
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "phone",
+     "title": "LINKEDIN, MAIMAI",
+     "text": "FAKE RECRUITERS",
+     "at": 0.04
+    }
+   ],
+   "s": [
+    84
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "recruiter",
+     "x": 700,
+     "emotion": "smile",
+     "pose": "present"
+    },
+    {
+     "id": "engineer",
+     "x": 1220,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "TECHNICAL TEST",
+     "at": "technical",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    85,
+    86
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "hacker",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "celebrate",
+   "labels": [
+    {
+     "text": "MALICIOUS CODE",
+     "at": "malicious",
+     "color": "red"
+    }
+   ],
+   "s": [
+    87,
+    88
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "OFFLINE",
+     "at": 0.04
+    },
+    {
+     "name": "phone",
+     "label": "NOTIFIED",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    89
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "HOW MANY?",
+     "at": 0.04
+    },
+    {
+     "name": "shopping",
+     "label": "HOW MUCH?",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    90
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    91,
+    92
+   ],
+   "number": 1,
+   "text": "TRAIN YOUR STAFF",
+   "who": "agent",
+   "emotion": "confident"
+  },
+  {
+   "kind": "closeup",
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NO RECRUITER SOFTWARE",
+     "at": "recruiters",
+     "color": "red"
+    }
+   ],
+   "s": [
+    93
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    94
+   ],
+   "number": 2,
+   "text": "VERIFY THE EMPLOYER",
+   "who": "agent",
+   "emotion": "confident"
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "stamp": {
+    "text": "NO OFFICIAL LINK",
+    "at": "warning",
+    "color": "red"
+   },
+   "s": [
+    95,
+    96
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "recruiter",
+    "title": "SAME METHOD",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "hacker",
+    "title": "SAME GROUP",
+    "emotion": "smug",
+    "at": 0.45
+   },
+   "s": [
+    97,
+    98
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "s": [
+    99,
+    100
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 308,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": "M"
+   },
+   "caption": "MILLION, DMM BITCOIN",
+   "icon": "warning",
+   "s": [
+    101
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 280,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": "M"
+   },
+   "caption": "MILLION, DRIFT",
+   "icon": "warning",
+   "s": [
+    102
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "recruiter",
+     "x": 700,
+     "emotion": "smile",
+     "pose": "present"
+    },
+    {
+     "id": "analyst",
+     "x": 1220,
+     "emotion": "happy",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CONFERENCES",
+     "at": "conferences",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    103
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 30000,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "+"
+   },
+   "caption": "COMPUTERS COMPROMISED",
+   "icon": "laptop",
+   "s": [
+    104
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 7,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION"
+   },
+   "caption": "BILLION IN 2026",
+   "icon": "warning",
+   "s": [
+    105
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "73 PERCENT",
+     "at": "percent",
+     "color": "red"
+    }
+   ],
+   "s": [
+    106
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER SIX"
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "s": [
+    107
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "STOLEN",
+     "at": 0.04,
+     "text": "29",
+     "top": "OCT"
+    },
+    {
+     "name": "trophy",
+     "label": "LARGEST EVER",
+     "at": 0.35
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "red"
+   },
+   "s": [
+    108
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "agent",
+     "x": 700,
+     "emotion": "confident",
+     "pose": "arms_crossed"
+    },
+    {
+     "id": "exec",
+     "x": 1220,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "TRADERTRAITOR",
+     "at": "tradertraitor",
+     "color": "red"
+    },
+    {
+     "text": "CUSTOMERS COVERED",
+     "at": "covered",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    109
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "$1.1B SEIZURE",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "CITA LAB FRONT",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    110
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   },
+   "s": [
+    111,
+    112
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "MONEY BACK?",
+     "at": 0.04
+    },
+    {
+     "name": "laptop",
+     "label": "MORE VICTIMS?",
+     "at": 0.35
+    }
+   ],
+   "s": [
+    113,
+    114
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "s": [
+    115,
+    116
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "THINK TWICE",
+     "at": "twice",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    117,
+    118
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "THE $6 BILLION JOB"
+   },
+   "s": [
+    119,
+    120
+   ]
+  }
+ ]
+}
