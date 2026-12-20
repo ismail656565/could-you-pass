@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T10:52",
+ "fetched": "2026-12-20T15:28",
  "channel": "WILDLY TRUE",
  "subscribers": "62",
  "audience": {
@@ -135,13 +135,37 @@
  },
  "videos": [
   {
+   "id": "WcEE8izzxfg",
+   "title": "The Xbox Was Almost Called Something Much Weirder 🎮 #shorts",
+   "published": "2026-12-20T10:53:53Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 27,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "bC-4UMHQTrk",
    "title": "Princess Zelda Was Named After a Real Woman 👑 #shorts",
    "published": "2026-12-19T17:00:09Z",
    "retention": [],
    "trafficSources": {},
    "durationSec": 25,
-   "publicViews": "993",
+   "publicViews": "1010",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +189,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 25,
-   "publicViews": "70",
+   "publicViews": "71",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -702,7 +726,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 29,
-   "publicViews": "562",
+   "publicViews": "561",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1241,7 +1265,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 31,
-   "publicViews": "236",
+   "publicViews": "238",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2318,7 +2342,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 29,
-   "publicViews": "653",
+   "publicViews": "652",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3963,508 +3987,6 @@
    "likes": 8,
    "comments": 1,
    "subscribersGained": 3,
-   "retention": [
-    [
-     0.01,
-     1.219,
-     0.496
-    ],
-    [
-     0.02,
-     1.214,
-     0.473
-    ],
-    [
-     0.03,
-     1.2,
-     0.45
-    ],
-    [
-     0.04,
-     1.178,
-     0.427
-    ],
-    [
-     0.05,
-     1.14,
-     0.405
-    ],
-    [
-     0.06,
-     1.123,
-     0.384
-    ],
-    [
-     0.07,
-     1.104,
-     0.364
-    ],
-    [
-     0.08,
-     1.099,
-     0.347
-    ],
-    [
-     0.09,
-     1.099,
-     0.331
-    ],
-    [
-     0.1,
-     1.088,
-     0.317
-    ],
-    [
-     0.11,
-     1.085,
-     0.304
-    ],
-    [
-     0.12,
-     1.085,
-     0.292
-    ],
-    [
-     0.13,
-     1.082,
-     0.282
-    ],
-    [
-     0.14,
-     1.074,
-     0.273
-    ],
-    [
-     0.15,
-     1.074,
-     0.265
-    ],
-    [
-     0.16,
-     1.071,
-     0.258
-    ],
-    [
-     0.17,
-     1.071,
-     0.251
-    ],
-    [
-     0.18,
-     1.071,
-     0.246
-    ],
-    [
-     0.19,
-     1.047,
-     0.241
-    ],
-    [
-     0.2,
-     0.995,
-     0.237
-    ],
-    [
-     0.21,
-     0.92,
-     0.233
-    ],
-    [
-     0.22,
-     0.904,
-     0.231
-    ],
-    [
-     0.23,
-     0.868,
-     0.228
-    ],
-    [
-     0.24,
-     0.83,
-     0.227
-    ],
-    [
-     0.25,
-     0.8,
-     0.225
-    ],
-    [
-     0.26,
-     0.792,
-     0.225
-    ],
-    [
-     0.27,
-     0.759,
-     0.224
-    ],
-    [
-     0.28,
-     0.723,
-     0.224
-    ],
-    [
-     0.29,
-     0.682,
-     0.224
-    ],
-    [
-     0.3,
-     0.668,
-     0.224
-    ],
-    [
-     0.31,
-     0.663,
-     0.225
-    ],
-    [
-     0.32,
-     0.663,
-     0.225
-    ],
-    [
-     0.33,
-     0.657,
-     0.226
-    ],
-    [
-     0.34,
-     0.638,
-     0.227
-    ],
-    [
-     0.35,
-     0.6,
-     0.228
-    ],
-    [
-     0.36,
-     0.584,
-     0.229
-    ],
-    [
-     0.37,
-     0.57,
-     0.229
-    ],
-    [
-     0.38,
-     0.542,
-     0.23
-    ],
-    [
-     0.39,
-     0.526,
-     0.231
-    ],
-    [
-     0.4,
-     0.507,
-     0.232
-    ],
-    [
-     0.41,
-     0.499,
-     0.233
-    ],
-    [
-     0.42,
-     0.493,
-     0.233
-    ],
-    [
-     0.43,
-     0.48,
-     0.234
-    ],
-    [
-     0.44,
-     0.471,
-     0.235
-    ],
-    [
-     0.45,
-     0.46,
-     0.235
-    ],
-    [
-     0.46,
-     0.46,
-     0.236
-    ],
-    [
-     0.47,
-     0.452,
-     0.237
-    ],
-    [
-     0.48,
-     0.436,
-     0.238
-    ],
-    [
-     0.49,
-     0.425,
-     0.239
-    ],
-    [
-     0.5,
-     0.411,
-     0.24
-    ],
-    [
-     0.51,
-     0.405,
-     0.242
-    ],
-    [
-     0.52,
-     0.397,
-     0.244
-    ],
-    [
-     0.53,
-     0.397,
-     0.246
-    ],
-    [
-     0.54,
-     0.392,
-     0.249
-    ],
-    [
-     0.55,
-     0.392,
-     0.252
-    ],
-    [
-     0.56,
-     0.381,
-     0.256
-    ],
-    [
-     0.57,
-     0.378,
-     0.261
-    ],
-    [
-     0.58,
-     0.367,
-     0.267
-    ],
-    [
-     0.59,
-     0.367,
-     0.273
-    ],
-    [
-     0.6,
-     0.362,
-     0.281
-    ],
-    [
-     0.61,
-     0.348,
-     0.289
-    ],
-    [
-     0.62,
-     0.348,
-     0.298
-    ],
-    [
-     0.63,
-     0.345,
-     0.308
-    ],
-    [
-     0.64,
-     0.343,
-     0.318
-    ],
-    [
-     0.65,
-     0.337,
-     0.33
-    ],
-    [
-     0.66,
-     0.334,
-     0.342
-    ],
-    [
-     0.67,
-     0.326,
-     0.354
-    ],
-    [
-     0.68,
-     0.323,
-     0.366
-    ],
-    [
-     0.69,
-     0.323,
-     0.379
-    ],
-    [
-     0.7,
-     0.32,
-     0.392
-    ],
-    [
-     0.71,
-     0.315,
-     0.404
-    ],
-    [
-     0.72,
-     0.31,
-     0.416
-    ],
-    [
-     0.73,
-     0.31,
-     0.428
-    ],
-    [
-     0.74,
-     0.31,
-     0.44
-    ],
-    [
-     0.75,
-     0.304,
-     0.451
-    ],
-    [
-     0.76,
-     0.304,
-     0.461
-    ],
-    [
-     0.77,
-     0.304,
-     0.472
-    ],
-    [
-     0.78,
-     0.304,
-     0.482
-    ],
-    [
-     0.79,
-     0.304,
-     0.491
-    ],
-    [
-     0.8,
-     0.299,
-     0.501
-    ],
-    [
-     0.81,
-     0.29,
-     0.51
-    ],
-    [
-     0.82,
-     0.288,
-     0.519
-    ],
-    [
-     0.83,
-     0.285,
-     0.528
-    ],
-    [
-     0.84,
-     0.282,
-     0.537
-    ],
-    [
-     0.85,
-     0.274,
-     0.546
-    ],
-    [
-     0.86,
-     0.271,
-     0.556
-    ],
-    [
-     0.87,
-     0.269,
-     0.565
-    ],
-    [
-     0.88,
-     0.263,
-     0.575
-    ],
-    [
-     0.89,
-     0.255,
-     0.585
-    ],
-    [
-     0.9,
-     0.252,
-     0.595
-    ],
-    [
-     0.91,
-     0.252,
-     0.606
-    ],
-    [
-     0.92,
-     0.252,
-     0.617
-    ],
-    [
-     0.93,
-     0.252,
-     0.628
-    ],
-    [
-     0.94,
-     0.252,
-     0.639
-    ],
-    [
-     0.95,
-     0.252,
-     0.649
-    ],
-    [
-     0.96,
-     0.252,
-     0.659
-    ],
-    [
-     0.97,
-     0.247,
-     0.669
-    ],
-    [
-     0.98,
-     0.247,
-     0.678
-    ],
-    [
-     0.99,
-     0.247,
-     0.686
-    ],
-    [
-     1,
-     0.247,
-     0.693
-    ]
-   ],
    "trafficSources": {
     "SHORTS": 1174,
     "YT_SEARCH": 28,
@@ -4645,13 +4167,6 @@
    "likes": 18,
    "comments": 1,
    "subscribersGained": 2,
-   "trafficSources": {
-    "SHORTS": 1218,
-    "YT_SEARCH": 33,
-    "YT_OTHER_PAGE": 10,
-    "YT_CHANNEL": 3,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 29,
    "publicViews": "1264",
    "status": {
@@ -5043,7 +4558,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 27,
-   "publicViews": "134",
+   "publicViews": "135",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -7166,36 +6681,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.398
-  },
-  {
-   "id": "52xerIEBMnY",
-   "title": "Your Cat Can Move EACH Ear Separately 😳🐱 #shorts",
-   "published": "2026-09-17T22:12:12Z",
-   "views": 1617,
-   "engagedViews": 768,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 56.35,
-   "likes": 48,
-   "comments": 1,
-   "subscribersGained": 3,
-   "durationSec": 24,
-   "publicViews": "1617",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": null,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.475
   }
  ]
 }
