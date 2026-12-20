@@ -1,41 +1,41 @@
 # Studio – Status aller Kanäle
 
-Stand: 2026-12-19 11:00 UTC · verbunden: **9/9**
+Stand: 2026-12-20 11:11 UTC · verbunden: **9/9**
 
 | Kanal | Zugang | Abos | Videos | Views | Pipeline |
 |---|---|---:|---:|---:|---|
-| COULD YOU PASS? | ✅ verbunden | 417 | 198 | 311661 | live (Quiz Autopilot) |
-| WILDLY TRUE | ✅ verbunden | 60 | 151 | 91960 | fertig (wartet nur auf Token) |
-| PERCEPT LAB | ✅ verbunden | 18 | 43 | 27977 | geplant |
-| RageLoop Clips | ✅ verbunden | 1 | 5 | 856 | geplant (Clipping-Kampagnen) |
-| PlotMelt | ✅ verbunden | 17 | 38 | 18571 | geplant |
+| COULD YOU PASS? | ✅ verbunden | 424 | 201 | 319363 | live (Quiz Autopilot) |
+| WILDLY TRUE | ✅ verbunden | 62 | 152 | 92658 | fertig (wartet nur auf Token) |
+| PERCEPT LAB | ✅ verbunden | 18 | 44 | 29354 | geplant |
+| RageLoop Clips | ✅ verbunden | 1 | 5 | 860 | geplant (Clipping-Kampagnen) |
+| PlotMelt | ✅ verbunden | 17 | 39 | 19423 | geplant |
 | The Podcast Cut | ✅ verbunden | 1 | 8 | 2144 | geplant (Clipping-Kampagnen) |
-| HiddenFrontlines | ✅ verbunden | 3 | 29 | 7670 | geplant |
-| HUMAN LIMIT | ✅ verbunden | 8 | 26 | 10503 | geplant |
-| Myth Dug Up | ✅ verbunden | 2 | 54 | 2901 | geplant |
+| HiddenFrontlines | ✅ verbunden | 3 | 30 | 7934 | geplant |
+| HUMAN LIMIT | ✅ verbunden | 8 | 27 | 10593 | geplant |
+| Myth Dug Up | ✅ verbunden | 2 | 55 | 2973 | geplant |
 
 Token fehlt → einmalig lokal `autopilot/kanaele-anmelden.bat` (Windows) bzw. `kanaele-anmelden.command` (Mac).
 
 ## COULD YOU PASS? 
 Typ: original
 > Think you're smart? Prove it. 🧠  Quick quizzes with real test questions: citizenship tests, IQ puzzles, general knowledge, history, geography and trick questions. 3 seconds per question. No googling.  Count your score and drop it in the com
-- 2026-12-19 · Missing Symbol Flag Quiz #15: Spot the Real Sri Lanka – Can You Get 4/4? 🔍 #shorts
-- 2026-12-19 · Real or Fake Flag? #17 Spot the Real Mexico – You Asked for It 🧐 #shorts
-- 2026-12-19 · Flag Detective #3: Can You Spot Every Fake? 🔎 #shorts
+- 2026-12-20 · Upside Down Flag Quiz #10: Spot the Real Australia – Can You Get 4/4? 🙃 #shorts
+- 2026-12-20 · Flag Quiz: Which Color Is Wrong? #8 Spot the Real Jamaica 🎨 #shorts
+- 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4/4? 🌍 #shorts
 
 ## WILDLY TRUE @WildlyTrue65
 Typ: original
 > Reality is crazier than fiction.  WILDLY TRUE brings you unbelievable real events, extreme nature, disasters, survival stories, shocking moments and stories that seem impossible — but actually happened.  Fast stories. Insane moments. No bor
+- 2026-12-19 · Princess Zelda Was Named After a Real Woman 👑 #shorts
 - 2026-12-18 · 5 Animals That Can See Things You Can't 👁️ #shorts
 - 2026-12-17 · This Octopus Carries Its Own Hiding Place #shorts
-- 2026-12-17 · Donkey Kong's Name Was Meant to Mean 'Stubborn Ape' 🦍 #shorts
 
 ## PERCEPT LAB @PERCEPTLAB
 Typ: original
 > Your eyes don't show you reality. They show you your brain's best guess.  PERCEPT LAB explores visual illusions, perception experiments and strange ways your brain interprets the world.  Watch closely. Make your guess. Then see what's reall
+- 2026-12-19 · Can You Make the Ferris Wheel Spin Backwards? Spin Test #6 🎡 #shorts
 - 2026-12-18 · Stare at This Orange Snowflake for 20 Seconds. Then Look at the White ❄️ #shorts
 - 2026-12-17 · Stare at This Green Tree for 20 Seconds. Then Look at the White 🎄 #shorts
-- 2026-12-16 · Stare at This Blue Cat for 20 Seconds. Then Look at the White 🐈 #shorts
 
 ## RageLoop Clips @RageLoopClips1
 Typ: clips
@@ -47,9 +47,9 @@ Typ: clips
 ## PlotMelt @Plotmelt-f8b
 Typ: original
 > Welcome to PlotMelt 🎬  Funny short stories, awkward moments, unexpected twists and animated chaos — all packed into bite-sized videos.  Expect: 😂 Relatable comedy 🎭 Mini stories with plot twists 🔥 Fast-paced animated Shorts 🤯 Unexpected end
+- 2026-12-19 · When the Final Boss Is the Training Dummy #shorts
 - 2026-12-18 · When All Your Loot Drops Next to the Boss #shorts
 - 2026-12-17 · When Your Co-op Partner Opens Every Chest First #shorts
-- 2026-12-16 · The New Kid Sneezed ONCE. School Got EVACUATED. 🤣 #shorts
 
 ## The Podcast Cut @ThePodcastCutTV
 Typ: clips
@@ -61,20 +61,20 @@ Typ: clips
 ## HiddenFrontlines @HiddenFrontlinesHQ
 Typ: original
 > Hidden Frontlines tells the true stories history almost forgot. From secret WWII operations and incredible battlefield decisions to survival stories, military engineering, spies, ships, aircraft and Cold War mysteries — we uncover the momen
+- 2026-12-19 · His Government Said No. He Wrote Visas for Thousands Anyway. #shorts
 - 2026-12-18 · Russia Built a Tank With 9-Metre Wheels. It Got Stuck. #shorts
 - 2026-12-17 · Everyone Tried to Escape Auschwitz. He Got Himself Sent IN. #shorts
-- 2026-12-15 · A Wounded Cat Kept a Trapped Warship Going. He Got a Medal. #shorts
 
 ## HUMAN LIMIT @HumanLimitLabb
 Typ: original
 > How far can the human body really go? We explore what happens to your brain, body and senses under extreme conditions — from sleep deprivation and freezing temperatures to lightning, deep water and space.   New science-based videos every we
+- 2026-12-19 · About 8% of Your DNA Came From Ancient Viruses. 🧬 #shorts
 - 2026-12-18 · A Bee Stings You. Here's Where the Venom Goes. 🐝 #shorts
 - 2026-12-17 · Your Heart Started Beating Smaller Than a Rice Grain. ❤️ #shorts
-- 2026-12-16 · Tiny Mites Live in Your Face. They Come Out at Night. 🔬 #shorts
 
 ## Myth Dug Up @MythDugUp
 Typ: original
 > Stories that sounded like myths. Then someone started digging.  Myth Dug Up follows legends, lost cities and vanished civilizations that archaeologists later found to be real: a giant eagle from Māori stories, a Hittite empire once known on
+- 2026-12-19 · Beowulf's Ship Burial Was 'Just a Poem'. Then Sutton Hoo. #shorts
 - 2026-12-18 · Everyone Said Noah's Flood Was Unique. Then a Tablet Was Read. #shorts
 - 2026-12-18 · China's Tianwen-2 Grabs Rock From Earth's Quasi-Moon: Is Kamo'oalewa a Lost Piece of Our Moon?
-- 2026-12-17 · Vesuvius Burned These Scrolls to Coal. Now AI Is Reading Them. #shorts
