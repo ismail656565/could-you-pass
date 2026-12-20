@@ -2,13 +2,13 @@
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (78 Videos)
+## Shorts (79 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 73 | 3453 | 2440 | 14242 | 55.2 | 83.8 | 444.0 |
+| 3 Fragen | 74 | 3428 | 2380 | 14242 | 55.2 | 83.8 | 444.0 |
 | Karten-VS (TrueSize) | 3 | 1084 | 1039 | 1221 | 49.6 | 85.0 | 1.0 |
 | Wahr/Falsch | 1 | 135 | 135 | 135 | 51.1 | 56.0 | 0 |
 | Ersatz-Generator (1 Frage) | 1 | 0 | 0 | 0 | – | 0.0 | 0 |
@@ -17,8 +17,8 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 74 | 3388 | 2304 | 14242 | 54.8 | 84.0 | 435.0 |
 | WHO'S IN THE DARK? | 2 | 2298 | 2298 | 2499 | 58.9 | 79.5 | 10.0 |
+| – | 75 | 3365 | 2287 | 14242 | 54.8 | 84.0 | 435.0 |
 | TRUE OR FALSE? | 1 | 135 | 135 | 135 | 51.1 | 56.0 | 0 |
 | TRIVIA | 1 | 0 | 0 | 0 | – | 0.0 | 0 |
 
@@ -26,7 +26,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 76 | 3360 | 2304 | 14242 | 55.0 | 83.9 | 445.0 |
+| comic | 77 | 3337 | 2287 | 14242 | 55.0 | 83.9 | 445.0 |
 | tvshow | 1 | 135 | 135 | 135 | 51.1 | 56.0 | 0 |
 | exam | 1 | 0 | 0 | 0 | – | 0.0 | 0 |
 
@@ -36,7 +36,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | brain-pulse.wav | 3 | 9942 | 8830 | 14242 | 55.5 | 93.1 | 101.0 |
 | game-show.wav | 15 | 2974 | 2602 | 8667 | 57.0 | 81.7 | 101.0 |
-| music-tension.wav | 54 | 3216 | 2273 | 14236 | 55.1 | 82.9 | 238.0 |
+| music-tension.wav | 55 | 3188 | 2259 | 14236 | 55.1 | 82.9 | 238.0 |
 | ladder-groove.wav | 1 | 1888 | 1888 | 1888 | 44.4 | 64.2 | 1.0 |
 | – | 2 | 1098 | 1098 | 1165 | 48.3 | 64.6 | 3.0 |
 | world-trip.wav | 3 | 1084 | 1039 | 1221 | 49.6 | 85.0 | 1.0 |
@@ -48,7 +48,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | 15:00 | 2 | 9540 | 9540 | 10480 | 52.8 | 93.6 | 43.0 |
 | 12:00 | 22 | 4274 | 3084 | 14242 | 55.7 | 84.3 | 181.0 |
 | 18:00 | 3 | 4002 | 2499 | 8262 | 54.7 | 77.7 | 25.0 |
-| 16:00 | 24 | 2847 | 2208 | 14236 | 52.9 | 79.9 | 89.0 |
+| 16:00 | 25 | 2799 | 2096 | 14236 | 52.9 | 79.9 | 89.0 |
 | 21:00 | 25 | 2352 | 2023 | 5412 | 56.1 | 82.8 | 96.0 |
 | 14:00 | 2 | 1606 | 1606 | 2028 | 56.4 | 84.3 | 11.0 |
 
