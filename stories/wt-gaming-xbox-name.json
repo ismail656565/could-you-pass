@@ -1,0 +1,574 @@
+{
+ "hookText": "DIRECTX BOX?",
+ "music": "sfx/wt-pulse.wav",
+ "look": "motion",
+ "theme": "retro",
+ "sources": [
+  "https://www.bgr.com/2282480/xbox-name-explained/",
+  "https://www.gameskinny.com/news/video-exclusive-kevin-bachus-on-how-the-xbox-was-named/",
+  "https://www.neowin.net/news/the-original-xbox-was-almost-called-the-11-x/"
+ ],
+ "beats": [
+  {
+   "text": "The Xbox was named after a piece of software.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Xbox-console.jpg",
+    "focusY": 50,
+    "label": "DIRECTX BOX?",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🎮",
+     "label": "DirectX Box?"
+    },
+    "src": "wt/wt-gaming-xbox-name-0.jpg"
+   },
+   "start": 0.25,
+   "end": 3.34
+  },
+  {
+   "text": "Microsoft's team was building a box for DirectX, its gaming software.",
+   "visual": {
+    "type": "text",
+    "text": "A box for DirectX",
+    "emoji": "📦"
+   },
+   "start": 3.34,
+   "end": 8.15
+  },
+  {
+   "text": "So they called it the DirectX Box, then just Xbox.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Xbox-console.jpg",
+    "focusY": 30,
+    "label": "DirectX Box → Xbox",
+    "fallback": {
+     "type": "text",
+     "text": "DirectX Box → Xbox",
+     "emoji": "✂️"
+    },
+    "src": "wt/wt-gaming-xbox-name-0.jpg"
+   },
+   "start": 8.15,
+   "end": 11.7
+  },
+  {
+   "text": "It was only a placeholder until they found a better name.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🏷️",
+     "⏳",
+     "❓"
+    ],
+    "label": "Just a placeholder"
+   },
+   "start": 11.7,
+   "end": 15.15
+  },
+  {
+   "text": "Naming experts pitched Eleven X, Midway, and FACE.",
+   "visual": {
+    "type": "text",
+    "text": "11-X · MIDWAY · FACE",
+    "emoji": "📝"
+   },
+   "start": 15.15,
+   "end": 18.49
+  },
+  {
+   "text": "The team said no, and the placeholder became the real name.",
+   "impact": true,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Xbox-console.jpg",
+    "focusY": 65,
+    "label": "XBOX WON",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🏆",
+     "label": "Xbox won"
+    },
+    "src": "wt/wt-gaming-xbox-name-0.jpg"
+   },
+   "start": 18.49,
+   "end": 22.15
+  },
+  {
+   "text": "So every Xbox is still named after a DirectX box.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Xbox-console.jpg",
+    "focusY": 50,
+    "label": "DIRECTX BOX?",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🎮",
+     "label": "DirectX Box?"
+    },
+    "src": "wt/wt-gaming-xbox-name-0.jpg"
+   },
+   "start": 22.15,
+   "end": 26.46
+  }
+ ],
+ "audio": "audio/wt-gaming-xbox-name.mp3",
+ "captions": [
+  {
+   "word": "The",
+   "start": 0.25,
+   "end": 0.498
+  },
+  {
+   "word": "Xbox",
+   "start": 0.519,
+   "end": 0.816
+  },
+  {
+   "word": "was",
+   "start": 0.842,
+   "end": 1.089
+  },
+  {
+   "word": "named",
+   "start": 1.111,
+   "end": 1.457
+  },
+  {
+   "word": "after",
+   "start": 1.488,
+   "end": 1.834
+  },
+  {
+   "word": "a",
+   "start": 1.864,
+   "end": 2.013
+  },
+  {
+   "word": "piece",
+   "start": 2.026,
+   "end": 2.372
+  },
+  {
+   "word": "of",
+   "start": 2.402,
+   "end": 2.6
+  },
+  {
+   "word": "software.",
+   "start": 2.617,
+   "end": 3.112
+  },
+  {
+   "word": "Microsoft's",
+   "start": 3.336,
+   "end": 3.992
+  },
+  {
+   "word": "team",
+   "start": 4.049,
+   "end": 4.377
+  },
+  {
+   "word": "was",
+   "start": 4.405,
+   "end": 4.679
+  },
+  {
+   "word": "building",
+   "start": 4.702,
+   "end": 5.249
+  },
+  {
+   "word": "a",
+   "start": 5.297,
+   "end": 5.461
+  },
+  {
+   "word": "box",
+   "start": 5.475,
+   "end": 5.748
+  },
+  {
+   "word": "for",
+   "start": 5.772,
+   "end": 6.045
+  },
+  {
+   "word": "DirectX,",
+   "start": 6.069,
+   "end": 6.561
+  },
+  {
+   "word": "its",
+   "start": 6.604,
+   "end": 6.877
+  },
+  {
+   "word": "gaming",
+   "start": 6.901,
+   "end": 7.338
+  },
+  {
+   "word": "software.",
+   "start": 7.376,
+   "end": 7.923
+  },
+  {
+   "word": "So",
+   "start": 8.151,
+   "end": 8.361
+  },
+  {
+   "word": "they",
+   "start": 8.379,
+   "end": 8.694
+  },
+  {
+   "word": "called",
+   "start": 8.721,
+   "end": 9.141
+  },
+  {
+   "word": "it",
+   "start": 9.178,
+   "end": 9.388
+  },
+  {
+   "word": "the",
+   "start": 9.406,
+   "end": 9.669
+  },
+  {
+   "word": "DirectX",
+   "start": 9.692,
+   "end": 10.164
+  },
+  {
+   "word": "Box,",
+   "start": 10.205,
+   "end": 10.468
+  },
+  {
+   "word": "then",
+   "start": 10.491,
+   "end": 10.806
+  },
+  {
+   "word": "just",
+   "start": 10.833,
+   "end": 11.148
+  },
+  {
+   "word": "Xbox.",
+   "start": 11.175,
+   "end": 11.49
+  },
+  {
+   "word": "It",
+   "start": 11.698,
+   "end": 11.875
+  },
+  {
+   "word": "was",
+   "start": 11.89,
+   "end": 12.111
+  },
+  {
+   "word": "only",
+   "start": 12.13,
+   "end": 12.396
+  },
+  {
+   "word": "a",
+   "start": 12.419,
+   "end": 12.551
+  },
+  {
+   "word": "placeholder",
+   "start": 12.563,
+   "end": 13.138
+  },
+  {
+   "word": "until",
+   "start": 13.188,
+   "end": 13.497
+  },
+  {
+   "word": "they",
+   "start": 13.524,
+   "end": 13.79
+  },
+  {
+   "word": "found",
+   "start": 13.813,
+   "end": 14.122
+  },
+  {
+   "word": "a",
+   "start": 14.149,
+   "end": 14.282
+  },
+  {
+   "word": "better",
+   "start": 14.293,
+   "end": 14.647
+  },
+  {
+   "word": "name.",
+   "start": 14.678,
+   "end": 14.943
+  },
+  {
+   "word": "Naming",
+   "start": 15.146,
+   "end": 15.562
+  },
+  {
+   "word": "experts",
+   "start": 15.599,
+   "end": 16.067
+  },
+  {
+   "word": "pitched",
+   "start": 16.107,
+   "end": 16.575
+  },
+  {
+   "word": "Eleven",
+   "start": 16.616,
+   "end": 17.032
+  },
+  {
+   "word": "X,",
+   "start": 17.068,
+   "end": 17.224
+  },
+  {
+   "word": "Midway,",
+   "start": 17.238,
+   "end": 17.654
+  },
+  {
+   "word": "and",
+   "start": 17.69,
+   "end": 17.95
+  },
+  {
+   "word": "FACE.",
+   "start": 17.973,
+   "end": 18.285
+  },
+  {
+   "word": "The",
+   "start": 18.492,
+   "end": 18.724
+  },
+  {
+   "word": "team",
+   "start": 18.744,
+   "end": 19.022
+  },
+  {
+   "word": "said",
+   "start": 19.047,
+   "end": 19.325
+  },
+  {
+   "word": "no,",
+   "start": 19.349,
+   "end": 19.535
+  },
+  {
+   "word": "and",
+   "start": 19.551,
+   "end": 19.783
+  },
+  {
+   "word": "the",
+   "start": 19.803,
+   "end": 20.035
+  },
+  {
+   "word": "placeholder",
+   "start": 20.055,
+   "end": 20.658
+  },
+  {
+   "word": "became",
+   "start": 20.711,
+   "end": 21.082
+  },
+  {
+   "word": "the",
+   "start": 21.114,
+   "end": 21.346
+  },
+  {
+   "word": "real",
+   "start": 21.366,
+   "end": 21.645
+  },
+  {
+   "word": "name.",
+   "start": 21.669,
+   "end": 21.947
+  },
+  {
+   "word": "So",
+   "start": 22.152,
+   "end": 22.378
+  },
+  {
+   "word": "every",
+   "start": 22.397,
+   "end": 22.793
+  },
+  {
+   "word": "Xbox",
+   "start": 22.827,
+   "end": 23.167
+  },
+  {
+   "word": "is",
+   "start": 23.196,
+   "end": 23.422
+  },
+  {
+   "word": "still",
+   "start": 23.442,
+   "end": 23.837
+  },
+  {
+   "word": "named",
+   "start": 23.872,
+   "end": 24.268
+  },
+  {
+   "word": "after",
+   "start": 24.302,
+   "end": 24.698
+  },
+  {
+   "word": "a",
+   "start": 24.732,
+   "end": 24.902
+  },
+  {
+   "word": "DirectX",
+   "start": 24.916,
+   "end": 25.425
+  },
+  {
+   "word": "box.",
+   "start": 25.469,
+   "end": 25.752
+  }
+ ],
+ "durationInSeconds": 26.46,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.24,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Xbox-console.jpg",
+    "focusY": 50,
+    "label": "DIRECTX BOX?",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🎮",
+     "label": "DirectX Box?"
+    },
+    "src": "wt/wt-gaming-xbox-name-0.jpg"
+   }
+  },
+  {
+   "start": 3.24,
+   "end": 8.05,
+   "visual": {
+    "type": "text",
+    "text": "A box for DirectX",
+    "emoji": "📦"
+   }
+  },
+  {
+   "start": 8.05,
+   "end": 11.6,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Xbox-console.jpg",
+    "focusY": 30,
+    "label": "DirectX Box → Xbox",
+    "fallback": {
+     "type": "text",
+     "text": "DirectX Box → Xbox",
+     "emoji": "✂️"
+    },
+    "src": "wt/wt-gaming-xbox-name-0.jpg"
+   }
+  },
+  {
+   "start": 11.6,
+   "end": 15.05,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "🏷️",
+     "⏳",
+     "❓"
+    ],
+    "label": "Just a placeholder"
+   }
+  },
+  {
+   "start": 15.05,
+   "end": 18.39,
+   "visual": {
+    "type": "text",
+    "text": "11-X · MIDWAY · FACE",
+    "emoji": "📝"
+   }
+  },
+  {
+   "start": 18.39,
+   "end": 22.05,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Xbox-console.jpg",
+    "focusY": 65,
+    "label": "XBOX WON",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🏆",
+     "label": "Xbox won"
+    },
+    "src": "wt/wt-gaming-xbox-name-0.jpg"
+   }
+  },
+  {
+   "start": 22.05,
+   "end": 26.46,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Xbox-console.jpg",
+    "focusY": 50,
+    "label": "DIRECTX BOX?",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🎮",
+     "label": "DirectX Box?"
+    },
+    "src": "wt/wt-gaming-xbox-name-0.jpg"
+   }
+  }
+ ],
+ "title": "The Xbox Was Almost Called Something Much Weirder 🎮 #shorts",
+ "script": "The Xbox was named after a piece of software. Microsoft's team was building a box for DirectX, its gaming software. So they called it the DirectX Box, then just Xbox. It was only a placeholder until they found a better name. Naming experts pitched Eleven X, Midway, and FACE. The team said no, and the placeholder became the real name. So every Xbox is still named after a DirectX box.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.11
+}
