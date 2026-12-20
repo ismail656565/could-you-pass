@@ -1,104 +1,207 @@
 [
  {
-  "id": "POAR66bEtP4",
-  "title": "A Wounded Cat Kept a Trapped Warship Going. He Got a Medal. #shorts",
-  "views": 57,
-  "start": 108,
-  "at3s": 108,
-  "mid": 17,
-  "end": 8,
+  "id": "3l3LzL28ASE",
+  "title": "Everyone Tried to Escape Auschwitz. He Got Himself Sent IN. #shorts",
+  "views": 217,
+  "start": 131,
+  "at3s": 123,
+  "mid": 54,
+  "end": 31,
   "cliffs": [
    {
-    "sec": 9.6,
-    "drop": 16.7,
-    "said": "Satz 2: „…the food stores, and the shelled ship…“"
+    "sec": 6.1,
+    "drop": 11.5,
+    "said": "Satz 1: „…himself be caught in a street round-up.…“"
    },
    {
-    "sec": 6.0,
-    "drop": 16.7,
-    "said": "Satz 1: „…legs. He went back to work anyway.…“"
+    "sec": 29.9,
+    "drop": 3.9,
+    "said": "Satz 6: „…long reached London.…“"
    }
   ],
   "curve": [
    [
     0.3,
-    108
+    131
    ],
    [
-    2.0,
-    108
+    1.8,
+    123
    ],
    [
-    3.7,
-    108
+    3.4,
+    123
    ],
    [
-    5.3,
-    108
+    4.9,
+    123
    ],
    [
-    7.0,
-    83
+    6.4,
+    81
    ],
    [
-    8.6,
-    67
+    7.9,
+    77
    ],
    [
-    10.3,
-    33
+    9.4,
+    65
    ],
    [
-    12.0,
-    17
+    11.0,
+    65
    ],
    [
-    13.6,
-    17
+    12.5,
+    62
    ],
    [
-    15.3,
-    17
+    14.0,
+    58
    ],
    [
-    16.9,
-    17
+    15.5,
+    54
+   ],
+   [
+    17.1,
+    50
    ],
    [
     18.6,
-    8
+    46
+   ],
+   [
+    20.1,
+    46
+   ],
+   [
+    21.6,
+    42
+   ],
+   [
+    23.2,
+    42
+   ],
+   [
+    24.7,
+    42
+   ],
+   [
+    26.2,
+    42
+   ],
+   [
+    27.7,
+    38
+   ],
+   [
+    29.3,
+    35
+   ]
+  ]
+ },
+ {
+  "id": "POAR66bEtP4",
+  "title": "A Wounded Cat Kept a Trapped Warship Going. He Got a Medal. #shorts",
+  "views": 57,
+  "start": 106,
+  "at3s": 106,
+  "mid": 19,
+  "end": 12,
+  "cliffs": [
+   {
+    "sec": 6.0,
+    "drop": 18.8,
+    "said": "Satz 1: „…legs. He went back to work anyway.…“"
+   },
+   {
+    "sec": 9.6,
+    "drop": 12.5,
+    "said": "Satz 2: „…the food stores, and the shelled ship…“"
+   }
+  ],
+  "curve": [
+   [
+    0.3,
+    106
+   ],
+   [
+    2.0,
+    106
+   ],
+   [
+    3.7,
+    106
+   ],
+   [
+    5.3,
+    100
+   ],
+   [
+    7.0,
+    69
+   ],
+   [
+    8.6,
+    56
+   ],
+   [
+    10.3,
+    31
+   ],
+   [
+    12.0,
+    19
+   ],
+   [
+    13.6,
+    19
+   ],
+   [
+    15.3,
+    19
+   ],
+   [
+    16.9,
+    19
+   ],
+   [
+    18.6,
+    12
    ],
    [
     20.3,
-    8
+    19
    ],
    [
     21.9,
-    8
+    12
    ],
    [
     23.6,
-    8
+    12
    ],
    [
     25.3,
-    8
+    12
    ],
    [
     26.9,
-    8
+    12
    ],
    [
     28.6,
-    8
+    12
    ],
    [
     30.2,
-    8
+    12
    ],
    [
     31.9,
-    8
+    12
    ]
   ]
  },
