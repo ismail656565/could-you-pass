@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-20 06:20
+# Zuschauer-Kommentare – Stand 2026-12-20 13:18
 
-Letzte 21 Tage, ohne unsere eigenen. 154 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 148 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -43,12 +43,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
   „I got 4 but I wanted 5“
 
-## FRAGE (1)
-
-- 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @ElsieUrmeneta-y4r · id `UgzXIIN202a2rprg5794AaABAg`  
-  „are you British???“
-
-## SCORE (69)
+## SCORE (67)
 
 - 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
   „1 left 2 right 3 right 4 left“
@@ -171,8 +166,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @JaysonLogan-u2t · id `UgzpOJUkZtjz5lKMgAN4AaABAg`  
   „1.left 2.right 3.left 4.right Easy 4/4“
 
-## SONSTIGES (83)
+## SONSTIGES (80)
 
+- 2026-12-20 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @SinethRajakaruna **[OFFEN]** · id `UgzVzOFYB3Dtc_ZjduJ4AaABAg`  
+  „All“
 - 2026-12-19 · Flag Detective #3: Can You Spot Every Fake? 🔎 #sho · @DanieRoble · id `UgypEL2Tt11zDS0bAWd4AaABAg`  
   „LOL“
 - 2026-12-19 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeaJEin2pEZ`  
@@ -291,5 +288,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „“
 - 2026-12-04 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @kourtneyfowler5552 · id `UgwNIXjP8gXXwU5AcNB4AaABAg`  
   „I don’t know I don’t do countries“
-- 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @BatsvhBatsvh-r1w · id `UgwadcH1X9NGq7r3EUp4AaABAg`  
-  „3“
