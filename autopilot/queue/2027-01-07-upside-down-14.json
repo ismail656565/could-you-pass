@@ -1,0 +1,114 @@
+{
+ "id": "upside-down-14",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Upside Down Flag Quiz #14: Spot the Real UK – Most People Get It Wrong 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 the USA, Colombia, Eritrea and the United Kingdom.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "upside down flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "union jack upside down",
+   "uk flag",
+   "usa flag",
+   "colombia flag",
+   "eritrea flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nBe honest: did the UK flag get you? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "upside-down-14",
+  "type": "flagduel",
+  "title": "Upside Down Flag Quiz #14",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #15",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "USA",
+    "a": {
+     "flag": "fake/us-flip",
+     "name": "USA"
+    },
+    "b": {
+     "flag": "us",
+     "name": "USA"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "One flag is upside down. Which is the real USA?",
+     "a": "Right! The stars sit top left."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "COLOMBIA",
+    "a": {
+     "flag": "co",
+     "name": "Colombia"
+    },
+    "b": {
+     "flag": "fake/co-flip",
+     "name": "Colombia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Colombia?",
+     "a": "Left! Yellow on top."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "ERITREA",
+    "a": {
+     "flag": "er",
+     "name": "Eritrea"
+    },
+    "b": {
+     "flag": "fake/er-flip",
+     "name": "Eritrea"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Eritrea?",
+     "a": "Left! Red triangle starts at the pole."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "UK",
+    "a": {
+     "flag": "fake/gb-flip",
+     "name": "UK"
+    },
+    "b": {
+     "flag": "gb",
+     "name": "UK"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real UK?",
+     "a": "Right! Wide white on top, near pole. Follow for number fifteen!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

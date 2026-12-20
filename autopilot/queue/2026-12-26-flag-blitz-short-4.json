@@ -1,0 +1,85 @@
+{
+ "id": "flag-blitz-short-4",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flag Blitz #4: Name Every Flag Before It Flips ⚡ #shorts",
+  "description": "8 hard flags, 3 seconds each – name them before the answer pops up ⚡ Mauritius, Kazakhstan, Tunisia, North Macedonia, Trinidad and Tobago, Malta, Guinea-Bissau and Sao Tome and Principe.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "hard flag quiz",
+   "guess the flag",
+   "name the flag",
+   "3 second flag quiz",
+   "speed flag quiz",
+   "malta flag",
+   "guinea-bissau flag",
+   "sao tome and principe flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nWhich one was too fast for YOU? ⚡\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-4",
+  "type": "flagblitzshort",
+  "title": "Name Them Fast! Flag Blitz #4",
+  "hook": {
+   "text": "NAME THEM FAST",
+   "spoken": "Name every flag before it flips. Go!",
+   "key": "blitz-fast-8"
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW FOR #5"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "mu",
+    "name": "Mauritius"
+   },
+   {
+    "level": "EASY",
+    "flag": "kz",
+    "name": "Kazakhstan"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "tn",
+    "name": "Tunisia"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "mk",
+    "name": "North Macedonia"
+   },
+   {
+    "level": "HARD",
+    "flag": "tt",
+    "name": "Trinidad and Tobago"
+   },
+   {
+    "level": "HARD",
+    "flag": "mt",
+    "name": "Malta"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "gw",
+    "name": "Guinea-Bissau"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "st",
+    "name": "Sao Tome and Principe"
+   }
+  ]
+ }
+}

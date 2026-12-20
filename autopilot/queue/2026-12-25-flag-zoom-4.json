@@ -1,0 +1,121 @@
+{
+ "id": "flag-zoom-4",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shorts",
+  "description": "Each flag starts zoomed in – name it before it zooms out 🔎 Saudi Arabia, Eswatini, Dominica and Vanuatu.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "zoomed in flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "zoom quiz",
+   "guess the flag before it zooms out",
+   "saudi arabia flag",
+   "eswatini flag",
+   "vanuatu flag",
+   "dominica flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nHow early did YOU know each one? 🔎\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-zoom-4",
+  "type": "flagzoom",
+  "title": "Guess the Flag Before It Zooms Out! #4",
+  "hook": {
+   "text": "TOO CLOSE TO TELL?",
+   "key": "zoom-close"
+  },
+  "timing": {
+   "zoom": 3.0,
+   "gap": 0.2,
+   "tail": 0.25,
+   "outro": 1.0
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 4/4?",
+   "sub": "FOLLOW FOR #5"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "sa",
+    "name": "Saudi Arabia",
+    "options": [
+     "Iraq",
+     "Pakistan",
+     "Saudi Arabia",
+     "Algeria"
+    ],
+    "correct": 2,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "q": "It's zoomed in. Which flag is it?",
+    "a": "Saudi Arabia! The creed above a sword.",
+    "zoom": 9
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "sz",
+    "name": "Eswatini",
+    "options": [
+     "Eswatini",
+     "Lesotho",
+     "Botswana",
+     "Malawi"
+    ],
+    "correct": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Flag two. Zooming out!",
+    "a": "Eswatini! A warrior's shield.",
+    "zoom": 9
+   },
+   {
+    "flag": "dm",
+    "name": "Dominica",
+    "options": [
+     "Grenada",
+     "Saint Lucia",
+     "Dominica",
+     "Barbados"
+    ],
+    "correct": 2,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Number three. Look closely!",
+    "a": "Dominica! A Sisserou parrot.",
+    "level": "HARD",
+    "zoom": 9
+   },
+   {
+    "level": "LEGEND",
+    "flag": "vu",
+    "name": "Vanuatu",
+    "options": [
+     "Solomon Islands",
+     "Samoa",
+     "Tonga",
+     "Vanuatu"
+    ],
+    "correct": 3,
+    "focus": [
+     0.2,
+     0.5
+    ],
+    "q": "Last one. Legend level!",
+    "a": "Vanuatu! A curled boar's tusk. Follow for number five!",
+    "zoom": 9
+   }
+  ]
+ }
+}

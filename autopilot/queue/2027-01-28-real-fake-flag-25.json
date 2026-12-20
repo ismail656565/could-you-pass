@@ -1,0 +1,113 @@
+{
+ "id": "real-fake-flag-25",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Real or Fake Flag? #25 Spot the Real France – Can You Get 4/4? 🧐 #shorts",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 France, Gabon, Panama and Saint Kitts and Nevis.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "real or fake flag",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "france flag",
+   "gabon flag",
+   "panama flag",
+   "saint kitts and nevis flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich flag should we fake next? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "real-fake-flag-25",
+  "type": "flagduel",
+  "title": "Real or Fake Flag? #25",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #26",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "FRANCE",
+    "a": {
+     "flag": "fake/fr-mirror",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "fr",
+     "name": "France"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Only one is real. Which is the real France?",
+     "a": "Right! Blue goes by the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "GABON",
+    "a": {
+     "flag": "fake/ga-swap",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "ga",
+     "name": "Gabon"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Gabon?",
+     "a": "Right! Green, yellow, then blue."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "PANAMA",
+    "a": {
+     "flag": "pa",
+     "name": "Panama"
+    },
+    "b": {
+     "flag": "fake/pa-swap",
+     "name": "Fake"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Panama?",
+     "a": "Left! Blue star, top left."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "SAINT KITTS AND NEVIS",
+    "a": {
+     "flag": "fake/kn-mirror",
+     "name": "Fake"
+    },
+    "b": {
+     "flag": "kn",
+     "name": "Saint Kitts and Nevis"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Saint Kitts and Nevis?",
+     "a": "Right! It rises from bottom left. Follow for number twenty six!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

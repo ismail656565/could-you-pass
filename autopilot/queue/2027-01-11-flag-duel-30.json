@@ -1,0 +1,111 @@
+{
+ "id": "flag-duel-30",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #30: Which One Is Ireland? Can You Get 4/4? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Cuba, Lithuania, Pakistan and Ireland.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "cuba vs puerto rico",
+   "myanmar vs lithuania",
+   "pakistan vs algeria",
+   "ireland vs ivory coast",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 Play with a friend – first to 4/4 wins!\nIreland or Côte d'Ivoire – could YOU tell? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-30",
+  "type": "flagduel",
+  "title": "Who Is IRELAND? Left or Right?",
+  "kicker": "FIRST TO 4/4 WINS",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #31",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "CUBA",
+    "a": {
+     "flag": "cu",
+     "name": "Cuba"
+    },
+    "b": {
+     "flag": "pr",
+     "name": "Puerto Rico"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Cuba? Left, or right?",
+     "a": "Left! Blue stripes, red triangle."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "LITHUANIA",
+    "a": {
+     "flag": "mm",
+     "name": "Myanmar"
+    },
+    "b": {
+     "flag": "lt",
+     "name": "Lithuania"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Lithuania?",
+     "a": "Right! No star, just three stripes."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "PAKISTAN",
+    "a": {
+     "flag": "pk",
+     "name": "Pakistan"
+    },
+    "b": {
+     "flag": "dz",
+     "name": "Algeria"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Pakistan?",
+     "a": "Left! A white stripe at the pole."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "IRELAND",
+    "a": {
+     "flag": "ci",
+     "name": "Côte d'Ivoire"
+    },
+    "b": {
+     "flag": "ie",
+     "name": "Ireland"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Ireland?",
+     "a": "Right! Green at the pole. Follow for number thirty one!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

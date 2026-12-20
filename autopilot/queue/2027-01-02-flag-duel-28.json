@@ -1,0 +1,113 @@
+{
+ "id": "flag-duel-28",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #28: Which One Is Estonia? You Asked for It 🌍 #shorts",
+  "description": "You asked for it 👀 Two flags, one country – pick the right one before the countdown ends. Estonia, the UAE, Slovakia and Nicaragua.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #estonia #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "which flag is it",
+   "estonia flag",
+   "botswana flag",
+   "uae flag",
+   "kuwait flag",
+   "slovakia flag",
+   "slovenia flag",
+   "nicaragua flag",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 Which country should we do next?\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-28",
+  "type": "flagduel",
+  "title": "Who Is ESTONIA? Left or Right?",
+  "kicker": "YOU ASKED FOR IT",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #29",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "ESTONIA",
+    "a": {
+     "flag": "ee",
+     "name": "Estonia"
+    },
+    "b": {
+     "flag": "bw",
+     "name": "Botswana"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "You asked for Estonia. Which one is it? Left, or right?",
+     "a": "Left! Blue, black and white."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "UAE",
+    "a": {
+     "flag": "kw",
+     "name": "Kuwait"
+    },
+    "b": {
+     "flag": "ae",
+     "name": "UAE"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is the United Arab Emirates?",
+     "a": "Right! The red bar by the pole."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "SLOVAKIA",
+    "a": {
+     "flag": "si",
+     "name": "Slovenia"
+    },
+    "b": {
+     "flag": "sk",
+     "name": "Slovakia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Slovakia?",
+     "a": "Right! Double cross on the shield."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "NICARAGUA",
+    "a": {
+     "flag": "ni",
+     "name": "Nicaragua"
+    },
+    "b": {
+     "flag": "sv",
+     "name": "El Salvador"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. Who is Nicaragua?",
+     "a": "Left! A rainbow in the triangle. Follow for number twenty nine!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

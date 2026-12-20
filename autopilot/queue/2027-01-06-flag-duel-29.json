@@ -1,0 +1,111 @@
+{
+ "id": "flag-duel-29",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Flag Quiz #29: Which One Is Norway? Can You Get 4/4? 🌍 #shorts",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Russia, Bahrain, Yemen and Norway.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flags of the world",
+   "russia vs serbia",
+   "qatar vs bahrain",
+   "egypt vs yemen",
+   "norway vs iceland",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇 Play with a friend – first to 4/4 wins!\nNorway or Iceland – could YOU tell? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-duel-29",
+  "type": "flagduel",
+  "title": "Who Is NORWAY? Left or Right?",
+  "kicker": "FIRST TO 4/4 WINS",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #30",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "RUSSIA",
+    "a": {
+     "flag": "ru",
+     "name": "Russia"
+    },
+    "b": {
+     "flag": "rs",
+     "name": "Serbia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Who is Russia? Left, or right?",
+     "a": "Left! White on top, no emblem."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "BAHRAIN",
+    "a": {
+     "flag": "qa",
+     "name": "Qatar"
+    },
+    "b": {
+     "flag": "bh",
+     "name": "Bahrain"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Bahrain?",
+     "a": "Right! Red, with five white points."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "YEMEN",
+    "a": {
+     "flag": "eg",
+     "name": "Egypt"
+    },
+    "b": {
+     "flag": "ye",
+     "name": "Yemen"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Who is Yemen?",
+     "a": "Right! No eagle, just stripes."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "NORWAY",
+    "a": {
+     "flag": "is",
+     "name": "Iceland"
+    },
+    "b": {
+     "flag": "no",
+     "name": "Norway"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. Who is Norway?",
+     "a": "Right! Red, with a blue cross. Follow for number thirty!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

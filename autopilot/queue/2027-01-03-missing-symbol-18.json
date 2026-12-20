@@ -1,0 +1,113 @@
+{
+ "id": "missing-symbol-18",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "Missing Symbol Flag Quiz #18: Spot the Real Saudi Arabia – Can You Get 4/4? 🔍 #shorts",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Saudi Arabia, Tunisia, Mauritania and Ecuador.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "tags": [
+   "missing symbol flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "spot the real flag",
+   "saudi arabia flag",
+   "tunisia flag",
+   "mauritania flag",
+   "ecuador flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nDid you spot the missing condor? 🤔\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "missing-symbol-18",
+  "type": "flagduel",
+  "title": "Missing Symbol Flag Quiz #18",
+  "ask": "WHICH IS THE REAL",
+  "kicker": "CAN YOU GET 4/4?",
+  "hookLine": "",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "GOT 4/4? HIT LIKE",
+  "outroSub": "FOLLOW FOR #19",
+  "rounds": [
+   {
+    "level": "EASY",
+    "target": "SAUDI ARABIA",
+    "a": {
+     "flag": "fake/sa-detail",
+     "name": "Saudi Arabia"
+    },
+    "b": {
+     "flag": "sa",
+     "name": "Saudi Arabia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Something is missing. Which is the real Saudi Arabia?",
+     "a": "Right! The sword under the text."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "TUNISIA",
+    "a": {
+     "flag": "tn",
+     "name": "Tunisia"
+    },
+    "b": {
+     "flag": "fake/tn-detail",
+     "name": "Tunisia"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Tunisia?",
+     "a": "Left! A red crescent and star."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
+    "target": "MAURITANIA",
+    "a": {
+     "flag": "mr",
+     "name": "Mauritania"
+    },
+    "b": {
+     "flag": "fake/mr-detail",
+     "name": "Mauritania"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Mauritania?",
+     "a": "Left! A gold star above the crescent."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "ECUADOR",
+    "a": {
+     "flag": "fake/ec-detail",
+     "name": "Ecuador"
+    },
+    "b": {
+     "flag": "ec",
+     "name": "Ecuador"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Last one. The real Ecuador?",
+     "a": "Right! A condor on top. Follow for number nineteen!"
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

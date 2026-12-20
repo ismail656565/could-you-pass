@@ -1,0 +1,121 @@
+{
+ "id": "flag-zoom-1",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Zoomed In Flag Quiz #1: Can You Guess It Before It Zooms Out? 🔎 #shorts",
+  "description": "Each flag starts zoomed in – name it before it zooms out 🔎 Switzerland, Argentina, Kenya and Chile.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "zoomed in flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "zoom quiz",
+   "guess the flag before it zooms out",
+   "switzerland flag",
+   "argentina flag",
+   "kenya flag",
+   "chile flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nHow early did YOU know each one? 🔎\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-zoom-1",
+  "type": "flagzoom",
+  "title": "Guess the Flag Before It Zooms Out! #1",
+  "hook": {
+   "text": "GUESS BEFORE IT ZOOMS OUT",
+   "key": "zoom-before"
+  },
+  "timing": {
+   "zoom": 3.0,
+   "gap": 0.2,
+   "tail": 0.25,
+   "outro": 1.0
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 4/4?",
+   "sub": "FOLLOW – #2 TOMORROW"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "ch",
+    "name": "Switzerland",
+    "options": [
+     "Denmark",
+     "Switzerland",
+     "Tonga",
+     "Georgia"
+    ],
+    "correct": 1,
+    "focus": [
+     0.6,
+     0.62
+    ],
+    "q": "Name this flag before it zooms out!",
+    "a": "Switzerland! The real flag is square.",
+    "zoom": 9
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ar",
+    "name": "Argentina",
+    "options": [
+     "Kiribati",
+     "Kazakhstan",
+     "Argentina",
+     "Malawi"
+    ],
+    "correct": 2,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Flag two. Zooming out!",
+    "a": "Argentina! The Sun of May.",
+    "zoom": 9
+   },
+   {
+    "level": "HARD",
+    "flag": "ke",
+    "name": "Kenya",
+    "options": [
+     "Kenya",
+     "Eswatini",
+     "South Sudan",
+     "Uganda"
+    ],
+    "correct": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Number three. Look closely!",
+    "a": "Kenya! A Maasai shield and two spears.",
+    "zoom": 9
+   },
+   {
+    "level": "LEGEND",
+    "flag": "cl",
+    "name": "Chile",
+    "options": [
+     "Panama",
+     "Somalia",
+     "Cuba",
+     "Chile"
+    ],
+    "correct": 3,
+    "focus": [
+     0.17,
+     0.25
+    ],
+    "q": "Last one. Legend level!",
+    "a": "Chile! The lone star. Go again!",
+    "zoom": 9
+   }
+  ]
+ }
+}

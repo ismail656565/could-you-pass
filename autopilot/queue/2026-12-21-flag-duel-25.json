@@ -1,9 +1,9 @@
 {
  "id": "flag-duel-25",
- "publishAt": "21:00",
+ "publishAt": "12:00",
  "youtube": {
-  "title": "Flag Quiz #25: Which One Is Japan? Can You Get 4/4? 🌍 #shorts",
-  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Kuwait, Senegal, Liechtenstein and Japan.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow – Flag Quiz #26 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "title": "Flag Quiz #25: Which One Is the Netherlands? First to 4/4 Wins 🌍 #shorts",
+  "description": "Two flags, almost the same – no freebies this time – pick the right country before the countdown ends 🌍 Kuwait, Senegal, Liechtenstein and the Netherlands.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow – Flag Quiz #26 drops soon! 🌍\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
@@ -11,16 +11,16 @@
    "kuwait vs united arab emirates",
    "senegal vs mali",
    "haiti vs liechtenstein",
-   "bangladesh vs japan",
+   "netherlands vs luxembourg",
    "geography quiz",
    "shorts"
   ],
-  "comment": "Follow for #26 soon 🔔 Comment your score /4 AND your country 👇 Play with a friend – first to 4/4 wins!\nJapan or Bangladesh – could YOU tell? 🤔\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Follow for #26 soon 🔔 Comment your score /4 AND your country 👇 Play with a friend – first to 4/4 wins!\nNetherlands or Luxembourg – could YOU tell? 🤔\nSend this to a friend who thinks they know flags 👀"
  },
  "story": {
   "id": "flag-duel-25",
   "type": "flagduel",
-  "title": "Who Is JAPAN? Left or Right?",
+  "title": "Who Is the NETHERLANDS? Left or Right?",
   "kicker": "FIRST TO 4/4 WINS",
   "hookLine": "",
   "music": "sfx/music-tension.wav",
@@ -90,19 +90,19 @@
    },
    {
     "level": "LEGEND",
-    "target": "JAPAN",
+    "target": "NETHERLANDS",
     "a": {
-     "flag": "bd",
-     "name": "Bangladesh"
+     "flag": "nl",
+     "name": "Netherlands"
     },
     "b": {
-     "flag": "jp",
-     "name": "Japan"
+     "flag": "lu",
+     "name": "Luxembourg"
     },
-    "winner": "b",
+    "winner": "a",
     "lines": {
-     "q": "Last one. Who is Japan?",
-     "a": "Right! The red sun on white. Follow for number twenty-six!"
+     "q": "Last one. Who is the Netherlands?",
+     "a": "Left! The darker blue. Follow for number twenty six!"
     },
     "think": 2.2
    }

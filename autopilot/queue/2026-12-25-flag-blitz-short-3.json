@@ -1,0 +1,84 @@
+{
+ "id": "flag-blitz-short-3",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Blitz #3: Christmas Colors Edition – Name All 8 ⚡ #shorts",
+  "description": "Every flag is red, green and white – but which country is it? 8 flags, 3 seconds each ⚡ Hungary, Bulgaria, Algeria, Madagascar, Iran, Belarus, Maldives and Burundi.\nComment your score out of 8 👇\n\nFollow – Flag Blitz #4 drops tomorrow! 🌍\n\n#flagquiz #flagblitz #christmasquiz #flags #geography #guesstheflag #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "christmas flag quiz",
+   "red green white flags",
+   "flag quiz",
+   "guess the flag",
+   "name the flag",
+   "hungary vs bulgaria flag",
+   "speed flag quiz",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nHungary or Bulgaria – did the first two fool you? 🎄\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-3",
+  "type": "flagblitzshort",
+  "title": "Christmas Colors! Flag Blitz #3",
+  "hook": {
+   "text": "CHRISTMAS COLORS ONLY",
+   "spoken": "Only red, green and white. Eight flags. Go!",
+   "key": "blitz-xmas-8"
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW – #4 TOMORROW"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "hu",
+    "name": "Hungary"
+   },
+   {
+    "level": "EASY",
+    "flag": "bg",
+    "name": "Bulgaria"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "dz",
+    "name": "Algeria"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "mg",
+    "name": "Madagascar"
+   },
+   {
+    "level": "HARD",
+    "flag": "ir",
+    "name": "Iran"
+   },
+   {
+    "level": "HARD",
+    "flag": "by",
+    "name": "Belarus"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "mv",
+    "name": "Maldives"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "bi",
+    "name": "Burundi"
+   }
+  ]
+ }
+}

@@ -3,7 +3,7 @@
  "publishAt": "12:00",
  "youtube": {
   "title": "Upside Down Flag Quiz #11: Spot the Real South Korea – Can You Get 4/4? 🙃 #shorts",
-  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 South Korea, Portugal, Vietnam and Oman.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 South Korea, Nauru, Vietnam and Oman.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "upside down flag quiz",
    "flag quiz",
@@ -57,19 +57,19 @@
    },
    {
     "level": "MEDIUM",
-    "target": "PORTUGAL",
+    "target": "NAURU",
     "a": {
-     "flag": "fake/pt-flip",
-     "name": "Portugal"
+     "flag": "fake/nr-flip",
+     "name": "Nauru"
     },
     "b": {
-     "flag": "pt",
-     "name": "Portugal"
+     "flag": "nr",
+     "name": "Nauru"
     },
     "winner": "b",
     "lines": {
-     "q": "The real Portugal?",
-     "a": "Right! Green goes by the pole."
+     "q": "The real Nauru?",
+     "a": "Right! The star sits below the line."
     },
     "think": 2.0
    },
