@@ -3,26 +3,26 @@
   "id": "iCR4wuVg5as",
   "title": "Vesuvius Burned These Scrolls to Coal. Now AI Is Reading Them. #shorts",
   "views": 46,
-  "start": 110,
+  "start": 118,
   "at3s": 100,
-  "mid": 30,
-  "end": 10,
+  "mid": 18,
+  "end": 9,
   "cliffs": [
    {
     "sec": 4.7,
-    "drop": 40.0,
+    "drop": 36.4,
     "said": "Satz 1: „…eighteen hundred of them were dug up…“"
    },
    {
-    "sec": 15.6,
-    "drop": 10.0,
-    "said": "Satz 2: „…contest set A.I. hunting for the hidden…“"
+    "sec": 17.6,
+    "drop": 9.1,
+    "said": "Satz 2: „…the hidden ink.…“"
    }
   ],
   "curve": [
    [
     0.3,
-    110
+    118
    ],
    [
     2.0,
@@ -30,39 +30,75 @@
    ],
    [
     3.7,
-    110
+    109
    ],
    [
     5.4,
-    50
+    55
    ],
    [
     7.1,
-    30
+    36
    ],
    [
     8.8,
-    30
+    36
    ],
    [
     10.5,
-    30
+    36
    ],
    [
     12.2,
-    30
+    36
    ],
    [
     13.9,
-    20
+    27
    ],
    [
     15.6,
-    10
+    18
    ],
    [
     17.2,
-    10
+    18
+   ],
+   [
+    18.9,
+    9
+   ],
+   [
+    20.6,
+    9
+   ],
+   [
+    22.3,
+    9
+   ],
+   [
+    24.0,
+    9
+   ],
+   [
+    25.7,
+    9
+   ],
+   [
+    27.4,
+    9
+   ],
+   [
+    29.1,
+    9
+   ],
+   [
+    30.8,
+    9
+   ],
+   [
+    32.5,
+    9
    ]
   ]
  },
