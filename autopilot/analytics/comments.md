@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-19 23:12
+# Zuschauer-Kommentare – Stand 2026-12-20 06:20
 
-Letzte 21 Tage, ohne unsere eigenen. 158 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 154 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -43,14 +43,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
   „I got 4 but I wanted 5“
 
-## FRAGE (2)
+## FRAGE (1)
 
 - 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @ElsieUrmeneta-y4r · id `UgzXIIN202a2rprg5794AaABAg`  
   „are you British???“
-- 2026-11-29 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @arjenscottsedillo · id `UgxYL0qhgTCzMGWrtWJ4AaABAg`  
-  „Why is malta cross is bigger?“
 
-## SCORE (72)
+## SCORE (69)
 
 - 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
   „1 left 2 right 3 right 4 left“
@@ -175,9 +173,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (83)
 
-- 2026-12-19 · Flag Detective #3: Can You Spot Every Fake? 🔎 #sho · @DanieRoble **[OFFEN]** · id `UgypEL2Tt11zDS0bAWd4AaABAg`  
+- 2026-12-19 · Flag Detective #3: Can You Spot Every Fake? 🔎 #sho · @DanieRoble · id `UgypEL2Tt11zDS0bAWd4AaABAg`  
   „LOL“
-- 2026-12-19 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 **[OFFEN]** · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeaJEin2pEZ`  
+- 2026-12-19 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeaJEin2pEZ`  
   „​the max ofc“
 - 2026-12-18 · Upside Down Flag Quiz #9: Spot the Real Turkey – C · @ILOVETÜRKİYEE · id `UgwzFQUyTSb_6DUtgdp4AaABAg`  
   „“

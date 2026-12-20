@@ -50,7 +50,15 @@
      "q": "Who is Poland? Left, or right?",
      "a": "Left! White on top."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 0.0,
+    "qAudio": "audio/flag-duel-24/q1.mp3",
+    "aAudio": "audio/flag-duel-24/a1.mp3",
+    "thinkStart": 1.84,
+    "reveal": 3.84,
+    "moveEnd": 4.54,
+    "aStart": 4.39,
+    "end": 6.34
    },
    {
     "level": "MEDIUM",
@@ -68,7 +76,15 @@
      "q": "Who is Latvia?",
      "a": "Left! Darker red, thin white."
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 6.34,
+    "qAudio": "audio/flag-duel-24/q2.mp3",
+    "aAudio": "audio/flag-duel-24/a2.mp3",
+    "thinkStart": 7.45,
+    "reveal": 9.45,
+    "moveEnd": 10.15,
+    "aStart": 10.0,
+    "end": 11.95
    },
    {
     "level": "HARD",
@@ -86,7 +102,15 @@
      "q": "Who is Ghana?",
      "a": "Right! The black star."
     },
-    "think": 1.9
+    "think": 1.9,
+    "start": 11.95,
+    "qAudio": "audio/flag-duel-24/q3.mp3",
+    "aAudio": "audio/flag-duel-24/a3.mp3",
+    "thinkStart": 12.99,
+    "reveal": 14.89,
+    "moveEnd": 15.59,
+    "aStart": 15.44,
+    "end": 17.39
    },
    {
     "level": "LEGEND",
@@ -104,8 +128,43 @@
      "q": "Last one. Who is Romania?",
      "a": "Right! The lighter blue. Follow for number twenty-five!"
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 17.39,
+    "qAudio": "audio/flag-duel-24/q4.mp3",
+    "aAudio": "audio/flag-duel-24/a4.mp3",
+    "thinkStart": 19.05,
+    "reveal": 21.25,
+    "moveEnd": 21.95,
+    "aStart": 21.8,
+    "end": 25.06
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 25.06
+ },
+ "qa": {
+  "lufs": -18.5,
+  "truePeak": -3.1,
+  "lra": 5.3,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 162.0,
+  "hasAudio": true,
+  "durationSec": 25.1,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-20T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "42CnElsTy8g",
+  "at": "2026-12-20T06:21"
  }
 }
