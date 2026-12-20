@@ -1452,3 +1452,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 
 ## 2026-12-19 – Produktion (Schwierigkeit 5.–7.1. angehoben)
 - UD #17 jetzt **Colombia** (Ukraine raus) + neuer Fake **am-flip** (Orange oben), Lösungen aabb. FD #33 jetzt **Mali** (Katar/Bahrain · Kamerun/Senegal · Moldau/Andorra · Mali/Guinea), Bangladesch/Japan raus. Blitz #2: IS/CZ/VE/JO/LV/GM/TL/KM. Blitz #3: RO/KZ/LB/MK/TT/MT/GW/ST. Zoom #3/#4 mit zoom 9 (PNG zoom 7, sonst nur Gelb), Kanada raus → Haiti. Flashlight #5/#6 kleiner + schneller, vagere Hinweise. 7-T-Skript: nur die Serien-Ausnahmen (Marokko/Portugal-Auflösung).
+
+## 2026-12-20 – Research
+- Report 19.12. 15:43: **421 Abos (+5 in ≈ 23 h)** bei ≈ 6.235 neuen Views = **≈ 0,8 Abos/1k** (Vortag 2,0). Für 500 bis 31.12. braucht es ≈ 7/Tag → erstmals unter Kurs.
+- Shorts nach 1 Tag 900–2.200 (FD #23 1.756, UD #9 2.166, WC #7 1.211). Zombie-Long 2.789 (+348/24 h, wächst langsamer). Detective #1–#3: 1.164 / 1.014 / 515 n. 1 h → E48 ✗-Kurs.
+- **Umbau:** Die Queue 21.12.–4.1. hatte noch 2–3 Duelle pro Tag (22.12. sogar RoF #18 + #19). Damit wäre die Formatmüdigkeit noch 15 Tage weitergelaufen. Deshalb gilt die STRATEGIE vom 19.12. jetzt ab 21.12.: 11 Zoom/Blitz/Flashlight-Folgen werden auf 21.–26.12. vorgezogen, die Duelle laufen 1×/Tag um 12:00 in Rotation (feste Termine: FD New Year 31.12., Estonia 2.1.). Neu: Blitz „Christmas Colors Edition“ am 25.12.
+- Konkurrenz: Alle Top-Gewinner (FlameTimer 0:16/0:20, Chauncey „Latin title“ 2,6 Mio) haben pro Video einen neuen Mechanismus statt einen festen Look. vidIQ nicht genutzt (zuletzt kein Guthaben).
