@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-21 20:18
+# Zuschauer-Kommentare – Stand 2026-12-21 21:01
 
-Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 132 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -163,8 +163,16 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @semiramyjorgealonzo · id `UgzNnwMorKZyv2Rdxrd4AaABAg`  
   „2/4 bru“
 
-## SONSTIGES (70)
+## SONSTIGES (74)
 
+- 2026-12-21 · Flag Quiz #25: Which One Is the Netherlands? First · @Dramion_xd **[OFFEN]** · id `Ugxr-_C4oP2SdBtZAyR4AaABAg`  
+  „Team Netherlands  👇“
+- 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @Joasim-u8n **[OFFEN]** · id `Ugxo9Z4m1qTwgbQ8ZWh4AaABAg`  
+  „🇦🇱“
+- 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @LiannaMujovic · id `UgzXztUe_UOB5yfFJ394AaABAg`  
+  „Albania,🇦🇱🇦🇱🇦🇱“
+- 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @liahdolz6719 · id `UgyBwrqKzL1X0pZWA8B4AaABAg`  
+  „🇦🇱 Albania“
 - 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 · id `Ugwm2Ni_zCoWuc3FzgB4AaABAg`  
   „🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩“
 - 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 · id `UgyUTCEWyZ-E81p3AuR4AaABAg`  
@@ -277,11 +285,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I got them all right😁“
 - 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @PhindileMokoena-u4r · id `UgzH3-lbeutK9MOKKoF4AaABAg.Ae0B4BMXqDDAe1FDWNAXT6`  
   „🇱🇨“
-- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @PhindileMokoena-u4r · id `UgzH3-lbeutK9MOKKoF4AaABAg.Ae0B4BMXqDDAe1FB5_0gq6`  
-  „🇱🇨“
-- 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @NoahMasonAgulto · id `Ugw81d_J6XFPKT5_pwx4AaABAg`  
-  „Bro I'm in philipines“
-- 2026-12-05 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @MRS.ASMAULHUSNAA · id `UgyvsI9ALkuRx2M2eft4AaABAg`  
-  „100❤❤❤“
-- 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @efreaimealmendras9265 · id `UgyhXlQlB8vx9vB8Ojp4AaABAg`  
-  „The philippines up side down mean war“
