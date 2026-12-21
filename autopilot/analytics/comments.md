@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-21 20:08
+# Zuschauer-Kommentare – Stand 2026-12-21 20:18
 
-Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -163,7 +163,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @semiramyjorgealonzo · id `UgzNnwMorKZyv2Rdxrd4AaABAg`  
   „2/4 bru“
 
-## SONSTIGES (71)
+## SONSTIGES (70)
 
 - 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 · id `Ugwm2Ni_zCoWuc3FzgB4AaABAg`  
   „🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩“
