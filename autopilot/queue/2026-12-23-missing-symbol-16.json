@@ -3,15 +3,15 @@
  "publishAt": "12:00",
  "youtube": {
   "title": "Missing Symbol Flag Quiz #16: Spot the Real Brazil – Only Flag Experts Get 4/4 🔍 #shorts",
-  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Brazil, Mozambique, Malawi and Turkmenistan.\nComment your score out of 4 👇\n\nFollow – Missing Symbol #17 drops soon! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Brazil, Saudi Arabia, Mozambique and Turkmenistan.\nComment your score out of 4 👇\n\nFollow – Missing Symbol #17 drops soon! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "missing symbol flag quiz",
    "flag quiz",
    "guess the flag",
    "spot the real flag",
    "brazil flag",
+   "saudi arabia flag",
    "mozambique flag",
-   "malawi flag",
    "turkmenistan flag",
    "geography quiz",
    "shorts"
@@ -56,6 +56,24 @@
    },
    {
     "level": "MEDIUM",
+    "target": "SAUDI ARABIA",
+    "a": {
+     "flag": "fake/sa-detail",
+     "name": "Saudi Arabia"
+    },
+    "b": {
+     "flag": "sa",
+     "name": "Saudi Arabia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "The real Saudi Arabia?",
+     "a": "Right! The sword was missing."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
     "target": "MOZAMBIQUE",
     "a": {
      "flag": "mz",
@@ -69,24 +87,6 @@
     "lines": {
      "q": "The real Mozambique?",
      "a": "Left! The yellow star."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "MALAWI",
-    "a": {
-     "flag": "mw",
-     "name": "Malawi"
-    },
-    "b": {
-     "flag": "fake/mw-detail",
-     "name": "Malawi"
-    },
-    "winner": "a",
-    "lines": {
-     "q": "The real Malawi?",
-     "a": "Left! The rising sun has rays."
     },
     "think": 1.9
    },

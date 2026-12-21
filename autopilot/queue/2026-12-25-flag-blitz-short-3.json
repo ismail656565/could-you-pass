@@ -3,7 +3,7 @@
  "publishAt": "16:00",
  "youtube": {
   "title": "Flag Blitz #3: Christmas Colors Edition – Name All 8 ⚡ #shorts",
-  "description": "Every flag is red, green and white – but which country is it? 8 flags, 3 seconds each ⚡ Hungary, Bulgaria, Algeria, Madagascar, Iran, Belarus, Maldives and Burundi.\nComment your score out of 8 👇\n\nFollow – Flag Blitz #4 drops tomorrow! 🌍\n\n#flagquiz #flagblitz #christmasquiz #flags #geography #guesstheflag #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "Every flag is red, green and white – but which country is it? 8 flags, 3 seconds each ⚡ Italy, Hungary, Iran, Bulgaria, Algeria, Madagascar, Belarus and Burundi.\nComment your score out of 8 👇\n\nFollow – Flag Blitz #4 drops tomorrow! 🌍\n\n#flagquiz #flagblitz #christmasquiz #flags #geography #guesstheflag #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag blitz",
    "christmas flag quiz",
@@ -13,6 +13,10 @@
    "name the flag",
    "hungary vs bulgaria flag",
    "speed flag quiz",
+   "italy flag",
+   "hungary flag",
+   "iran flag",
+   "bulgaria flag",
    "geography quiz",
    "shorts"
   ],
@@ -41,38 +45,38 @@
   "rounds": [
    {
     "level": "EASY",
+    "flag": "it",
+    "name": "Italy"
+   },
+   {
+    "level": "EASY",
     "flag": "hu",
     "name": "Hungary"
    },
    {
-    "level": "EASY",
-    "flag": "bg",
-    "name": "Bulgaria"
-   },
-   {
     "level": "MEDIUM",
-    "flag": "dz",
-    "name": "Algeria"
-   },
-   {
-    "level": "MEDIUM",
-    "flag": "mg",
-    "name": "Madagascar"
-   },
-   {
-    "level": "HARD",
     "flag": "ir",
     "name": "Iran"
    },
    {
+    "level": "MEDIUM",
+    "flag": "bg",
+    "name": "Bulgaria"
+   },
+   {
     "level": "HARD",
-    "flag": "by",
-    "name": "Belarus"
+    "flag": "dz",
+    "name": "Algeria"
+   },
+   {
+    "level": "HARD",
+    "flag": "mg",
+    "name": "Madagascar"
    },
    {
     "level": "EXPERT",
-    "flag": "mv",
-    "name": "Maldives"
+    "flag": "by",
+    "name": "Belarus"
    },
    {
     "level": "LEGEND",

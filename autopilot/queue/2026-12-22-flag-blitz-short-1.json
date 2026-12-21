@@ -3,7 +3,7 @@
  "publishAt": "16:00",
  "youtube": {
   "title": "Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡ #shorts",
-  "description": "8 hard flags, 3 seconds each – name them before the answer pops up ⚡ Sri Lanka, Lithuania, Mongolia, Guyana, Botswana, Seychelles, Solomon Islands and Eritrea.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "8 hard flags, 3 seconds each – name them before the answer pops up ⚡ Argentina, Pakistan, Norway, Lithuania, Guyana, Seychelles, Solomon Islands and Eritrea.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag blitz",
    "flag quiz",
@@ -12,8 +12,10 @@
    "3 second flag quiz",
    "speed flag quiz",
    "hard flag quiz",
-   "guyana flag",
-   "eritrea flag",
+   "argentina flag",
+   "pakistan flag",
+   "norway flag",
+   "lithuania flag",
    "geography quiz",
    "shorts"
   ],
@@ -42,28 +44,28 @@
   "rounds": [
    {
     "level": "EASY",
-    "flag": "lk",
-    "name": "Sri Lanka"
+    "flag": "ar",
+    "name": "Argentina"
    },
    {
     "level": "EASY",
+    "flag": "pk",
+    "name": "Pakistan"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "no",
+    "name": "Norway"
+   },
+   {
+    "level": "MEDIUM",
     "flag": "lt",
     "name": "Lithuania"
    },
    {
-    "level": "MEDIUM",
-    "flag": "mn",
-    "name": "Mongolia"
-   },
-   {
-    "level": "MEDIUM",
+    "level": "HARD",
     "flag": "gy",
     "name": "Guyana"
-   },
-   {
-    "level": "HARD",
-    "flag": "bw",
-    "name": "Botswana"
    },
    {
     "level": "HARD",

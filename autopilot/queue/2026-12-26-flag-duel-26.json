@@ -54,19 +54,19 @@
    },
    {
     "level": "MEDIUM",
-    "target": "HONDURAS",
+    "target": "EGYPT",
     "a": {
-     "flag": "ni",
-     "name": "Nicaragua"
+     "flag": "eg",
+     "name": "Egypt"
     },
     "b": {
-     "flag": "hn",
-     "name": "Honduras"
+     "flag": "iq",
+     "name": "Iraq"
     },
-    "winner": "b",
+    "winner": "a",
     "lines": {
-     "q": "Who is Honduras?",
-     "a": "Right! Five blue stars."
+     "q": "Who is Egypt?",
+     "a": "Left! The golden eagle."
     },
     "think": 2.0
    },
@@ -90,19 +90,19 @@
    },
    {
     "level": "LEGEND",
-    "target": "EGYPT",
+    "target": "HONDURAS",
     "a": {
-     "flag": "eg",
-     "name": "Egypt"
+     "flag": "ni",
+     "name": "Nicaragua"
     },
     "b": {
-     "flag": "iq",
-     "name": "Iraq"
+     "flag": "hn",
+     "name": "Honduras"
     },
-    "winner": "a",
+    "winner": "b",
     "lines": {
-     "q": "Last one. Who is Egypt?",
-     "a": "Left! The golden eagle. Go again!"
+     "q": "Last one. Who is Honduras?",
+     "a": "Right! Five blue stars. Go again!"
     },
     "think": 2.2
    }

@@ -3,7 +3,7 @@
  "publishAt": "21:00",
  "youtube": {
   "title": "Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shorts",
-  "description": "Each flag starts zoomed in – name it before it zooms out 🔎 Saudi Arabia, Eswatini, Dominica and Vanuatu.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "Each flag starts zoomed in – name it before it zooms out 🔎 Saudi Arabia, Brazil, Egypt and Vanuatu.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "zoomed in flag quiz",
    "flag quiz",
@@ -11,9 +11,9 @@
    "zoom quiz",
    "guess the flag before it zooms out",
    "saudi arabia flag",
-   "eswatini flag",
+   "brazil flag",
+   "egypt flag",
    "vanuatu flag",
-   "dominica flag",
    "geography quiz",
    "shorts"
   ],
@@ -61,31 +61,31 @@
    },
    {
     "level": "MEDIUM",
-    "flag": "sz",
-    "name": "Eswatini",
+    "flag": "br",
+    "name": "Brazil",
     "options": [
-     "Eswatini",
-     "Lesotho",
-     "Botswana",
-     "Malawi"
+     "Brazil",
+     "Australia",
+     "New Zealand",
+     "Bosnia"
     ],
     "correct": 0,
     "focus": [
-     0.5,
-     0.5
+     0.47,
+     0.6
     ],
     "q": "Flag two. Zooming out!",
-    "a": "Eswatini! A warrior's shield.",
+    "a": "Brazil! Twenty-seven tiny stars.",
     "zoom": 9
    },
    {
-    "flag": "dm",
-    "name": "Dominica",
+    "flag": "eg",
+    "name": "Egypt",
     "options": [
-     "Grenada",
-     "Saint Lucia",
-     "Dominica",
-     "Barbados"
+     "Iraq",
+     "Syria",
+     "Egypt",
+     "Yemen"
     ],
     "correct": 2,
     "focus": [
@@ -93,7 +93,7 @@
      0.5
     ],
     "q": "Number three. Look closely!",
-    "a": "Dominica! A Sisserou parrot.",
+    "a": "Egypt! A golden eagle.",
     "level": "HARD",
     "zoom": 9
    },

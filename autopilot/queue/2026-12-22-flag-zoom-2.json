@@ -3,16 +3,16 @@
  "publishAt": "21:00",
  "youtube": {
   "title": "Zoomed In Flag Quiz #2: Can You Guess It Before It Zooms Out? 🔎 #shorts",
-  "description": "Each flag starts zoomed in – name it before it zooms out 🔎 Uganda, Guatemala, Lesotho and Belize.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "Each flag starts zoomed in – name it before it zooms out 🔎 Mexico, Turkey, India and Belize.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "zoomed in flag quiz",
    "flag quiz",
    "guess the flag",
    "zoom quiz",
    "guess the flag before it zooms out",
-   "uganda flag",
-   "guatemala flag",
-   "lesotho flag",
+   "mexico flag",
+   "turkey flag",
+   "india flag",
    "belize flag",
    "geography quiz",
    "shorts"
@@ -42,59 +42,59 @@
   "rounds": [
    {
     "level": "EASY",
-    "flag": "ug",
-    "name": "Uganda",
+    "flag": "mx",
+    "name": "Mexico",
     "options": [
-     "Ethiopia",
-     "Rwanda",
-     "Uganda",
-     "Ghana"
+     "Egypt",
+     "Mexico",
+     "Ecuador",
+     "Spain"
     ],
-    "correct": 2,
-    "focus": [
-     0.47,
-     0.45
-    ],
-    "q": "Name this flag before it zooms out!",
-    "a": "Uganda! The grey crowned crane.",
-    "zoom": 9
-   },
-   {
-    "level": "MEDIUM",
-    "flag": "gt",
-    "name": "Guatemala",
-    "options": [
-     "Guatemala",
-     "Honduras",
-     "Nicaragua",
-     "El Salvador"
-    ],
-    "correct": 0,
-    "focus": [
-     0.5,
-     0.45
-    ],
-    "q": "Flag two. Zooming out!",
-    "a": "Guatemala! A quetzal bird on a scroll.",
-    "zoom": 9
-   },
-   {
-    "level": "HARD",
-    "flag": "ls",
-    "name": "Lesotho",
-    "options": [
-     "Botswana",
-     "Eswatini",
-     "Malawi",
-     "Lesotho"
-    ],
-    "correct": 3,
+    "correct": 1,
     "focus": [
      0.5,
      0.5
     ],
+    "q": "Name this flag before it zooms out!",
+    "a": "Mexico! An eagle eating a snake.",
+    "zoom": 9
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "tr",
+    "name": "Turkey",
+    "options": [
+     "Tunisia",
+     "Pakistan",
+     "Algeria",
+     "Turkey"
+    ],
+    "correct": 3,
+    "focus": [
+     0.67,
+     0.5
+    ],
+    "q": "Flag two. Zooming out!",
+    "a": "Turkey! A star beside the moon.",
+    "zoom": 9
+   },
+   {
+    "level": "HARD",
+    "flag": "in",
+    "name": "India",
+    "options": [
+     "India",
+     "Niger",
+     "Ireland",
+     "Iran"
+    ],
+    "correct": 0,
+    "focus": [
+     0.5,
+     0.44
+    ],
     "q": "Number three. Look closely!",
-    "a": "Lesotho! A Basotho hat.",
+    "a": "India! A wheel with twenty-four spokes.",
     "zoom": 9
    },
    {

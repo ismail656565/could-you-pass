@@ -156,6 +156,7 @@ jobs:
         run: |
           python autopilot/research.py
           python autopilot/growth/analytics_v2.py || echo "analytics_v2 fehlgeschlagen"
+          python autopilot/growth/retention.py || echo "retention fehlgeschlagen"
 
       - name: Tagesziel prüfen (2 Shorts, Di/Do/Sa zusätzlich 1 Long)
         if: env.MODE == 'all'

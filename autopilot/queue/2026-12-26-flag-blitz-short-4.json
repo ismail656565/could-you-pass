@@ -3,7 +3,7 @@
  "publishAt": "21:00",
  "youtube": {
   "title": "Flag Blitz #4: Name Every Flag Before It Flips ⚡ #shorts",
-  "description": "8 hard flags, 3 seconds each – name them before the answer pops up ⚡ Mauritius, Kazakhstan, Tunisia, North Macedonia, Trinidad and Tobago, Malta, Guinea-Bissau and Sao Tome and Principe.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "8 hard flags, 3 seconds each – name them before the answer pops up ⚡ South Africa, Canada, Greece, Tunisia, Trinidad and Tobago, Malta, Guinea-Bissau and Sao Tome and Principe.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag blitz",
    "hard flag quiz",
@@ -11,9 +11,10 @@
    "name the flag",
    "3 second flag quiz",
    "speed flag quiz",
-   "malta flag",
-   "guinea-bissau flag",
-   "sao tome and principe flag",
+   "south africa flag",
+   "canada flag",
+   "greece flag",
+   "tunisia flag",
    "geography quiz",
    "shorts"
   ],
@@ -42,23 +43,23 @@
   "rounds": [
    {
     "level": "EASY",
-    "flag": "mu",
-    "name": "Mauritius"
+    "flag": "za",
+    "name": "South Africa"
    },
    {
     "level": "EASY",
-    "flag": "kz",
-    "name": "Kazakhstan"
+    "flag": "ca",
+    "name": "Canada"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "gr",
+    "name": "Greece"
    },
    {
     "level": "MEDIUM",
     "flag": "tn",
     "name": "Tunisia"
-   },
-   {
-    "level": "MEDIUM",
-    "flag": "mk",
-    "name": "North Macedonia"
    },
    {
     "level": "HARD",

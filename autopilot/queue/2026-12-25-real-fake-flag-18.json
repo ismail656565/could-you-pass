@@ -3,15 +3,15 @@
  "publishAt": "12:00",
  "youtube": {
   "title": "Real or Fake Flag? #18 Spot the Real Philippines – Can You Get 4/4? 🧐 #shorts",
-  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Philippines, Gabon, Sierra Leone and Nepal.\nComment your score out of 4 👇\n\nFollow – Real or Fake Flag #19 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "description": "One flag is real, one is edited by us – spot the real one before the countdown ends 🧐 Philippines, Spain, Japan and Nepal.\nComment your score out of 4 👇\n\nFollow – Real or Fake Flag #19 drops soon! 🌍\n\n#flagquiz #fakeflag #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "real or fake flag",
    "fake flag",
    "spot the fake flag",
    "flag quiz",
    "philippines flag",
-   "gabon flag",
-   "sierra leone flag",
+   "spain flag",
+   "japan flag",
    "nepal flag",
    "geography quiz",
    "shorts"
@@ -56,37 +56,37 @@
    },
    {
     "level": "MEDIUM",
-    "target": "GABON",
+    "target": "SPAIN",
     "a": {
-     "flag": "fake/ga-swap",
+     "flag": "fake/es-flip",
      "name": "Fake"
     },
     "b": {
-     "flag": "ga",
-     "name": "Gabon"
+     "flag": "es",
+     "name": "Spain"
     },
     "winner": "b",
     "lines": {
-     "q": "The real Gabon?",
-     "a": "Right! Green, yellow, then blue."
+     "q": "The real Spain?",
+     "a": "Right! The shield sits near the pole."
     },
     "think": 2.0
    },
    {
     "level": "HARD",
-    "target": "SIERRA LEONE",
+    "target": "JAPAN",
     "a": {
-     "flag": "fake/sl-swap",
+     "flag": "fake/jp-offset",
      "name": "Fake"
     },
     "b": {
-     "flag": "sl",
-     "name": "Sierra Leone"
+     "flag": "jp",
+     "name": "Japan"
     },
     "winner": "b",
     "lines": {
-     "q": "The real Sierra Leone?",
-     "a": "Right! Green on top, blue below."
+     "q": "The real Japan?",
+     "a": "Right! The sun sits dead center."
     },
     "think": 1.9
    },
