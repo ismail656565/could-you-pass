@@ -1473,3 +1473,10 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - **Traffic: 97 % Empfehlungen (3,1k)**, Suche nur 33, direkt 16, Kanalseite 14, Sonstige 14. → Der Long lebt fast nur von Browse/Suggested, nicht von der Suche. Titel/Thumbnail optimieren auf Klick (Neugier, Gesicht/Emotion, „DON'T OPEN IT!“), nicht auf Suchbegriffe.
 - Vergleich Hand-Longs: Zombie 3.208 · Cruise Ship 1.967 · Roller Coaster 374 (Abend-Upload). Kurve flacht ab (+≈ 400/Tag) → für Wachstum braucht es den nächsten Countryball-Long, idealerweise 14:00-Upload mit Weihnachts-/Event-Haken.
 - Retention-Hebel: Ø-Anteil 23 % ist der Schwachpunkt (Cruise 19 %, Roller Coaster 26 %) – Story-Long mit Kapitel-Cliffhangern in den ersten 60 s testen.
+
+## 2026-12-21 – Research
+- Report 20.12. 15:59: **426 Abos (+5 in ≈ 24 h)** bei ≈ 6.970 neuen Views = **≈ 0,7 Abos/1k** (Vortag 0,8). 500 bis 31.12. braucht ≈ 7/Tag → unter Kurs.
+- Shorts vom 14.–17.12. (≥ 3 T, n = 11): Median **1.471** gegen 3.402 am 11.–13.12. Der Look-Mix (E57b) startet heute, messbar ab 24.12.
+- Abos/1k je Format (≥ 3 T, seit 24.11.): MS 2,50 · FL 2,18 · RoF 1,87 · UD 1,57 · WC 1,38 · FD 1,29 → ab 8.1. mehr MS/Flashlight, weniger FD.
+- **Freebie-Kontrolle per Kontaktbogen:** br-nostars (leere Kugel), ca-flip und us-flip sind auf den ersten Blick erkennbar → ersetzen (br-starless, pk-flip, us-stripes). Regel: Jeder vorhandene Fake wird vor dem Einplanen auch auf Schwierigkeit geprüft, nicht nur auf „keine echte Flagge“.
+- E49 Shape-Test für 29.12. geplant (GR/HR/LA/CM, keine umstrittenen Grenzen). Konkurrenz: „Guess the Country by the Song“ 2,17 Mio + 1,56 Mio = Länder-Raten ohne Flagge zieht. vidIQ: 0 Guthaben bis 2.1.2027.
