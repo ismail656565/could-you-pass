@@ -54,6 +54,36 @@ Score-Zähler, Kommentar-Aufrufe, Like/Abo-Aufrufe (wann?), Ende/Loop, offene Fr
 """
 
 
+# Zeile "story: <link>" in watch_requests.txt → ganzes Video, Szene für Szene (Vorlage zum Nachbauen eigener Longs)
+STORY_PROMPT = """Das ist ein animiertes Countryball-Video unseres eigenen Kanals. Beschreibe es so genau, dass ein Animator eine
+NEUE Folge im gleichen Stil bauen kann. Sieh dir das GANZE Video bis zum Ende an. Antworte auf Deutsch, Zitate im englischen Original, als Markdown:
+
+## Kurzfassung
+Handlung in 5–8 Sätzen, Ende und Auflösung.
+
+## Figuren
+Jede Figur: Land, Rolle, Charakter, Kostüm, Stimme (Mensch/KI, Tonlage, Akzent), Mimik. Gibt es einen Erzähler?
+
+## Szenenliste
+Für JEDE Szene/Einstellung: mm:ss–mm:ss | Ort und Hintergrund | wer ist zu sehen | was passiert und wie bewegt es sich | Dialog wörtlich | Text im Bild | Geräusche/Musik.
+
+## Quiz-Anteil
+Gibt es Fragen an die Zuschauer, Raterunden, Auswahl, Abstimmungen, Punktestände? Mit Zeiten. Sonst "keiner".
+
+## Look und Technik
+Zeichenstil, Konturen, Schatten, Farben, Hintergründe, Schrift, Untertitel, Kamera, Schnitte pro Minute. Wirkt es wie KI-Video, Trickfilm oder Code-Animation? Woran erkennt man das?
+
+## Ton
+Stimmen, Musik je Abschnitt, Soundeffekte.
+
+## Spannung
+Hook der ersten 15 Sekunden wörtlich, Cliffhanger, Wendungen, langweilige Stellen mit Zeiten.
+
+## Schwächen
+Bild-, Ton- und Logikfehler mit Zeiten.
+"""
+
+
 def vid_id(s):
     s = s.strip()
     m = re.search(r'(?:v=|youtu\.be/|shorts/|live/)([A-Za-z0-9_-]{11})', s)
@@ -62,18 +92,18 @@ def vid_id(s):
     return s if re.fullmatch(r'[A-Za-z0-9_-]{11}', s) else None
 
 
-def ask(video_id, long_video):
+def ask(video_id, long_video, story=False):
     key = os.environ.get('GEMINI_API_KEY', '').strip()
     part = {'file_data': {'file_uri': f'https://www.youtube.com/watch?v={video_id}'}}
-    if long_video:
+    if long_video and not story:
         part['video_metadata'] = {'start_offset': '0s', 'end_offset': '180s'}
-    body = {'contents': [{'parts': [part, {'text': PROMPT}]}],
+    body = {'contents': [{'parts': [part, {'text': STORY_PROMPT if story else PROMPT}]}],
             'generationConfig': {'temperature': 0.3, 'mediaResolution': 'MEDIA_RESOLUTION_LOW'}}
     url = f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={key}'
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'})
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=300) as r:
+            with urllib.request.urlopen(req, timeout=600 if story else 300) as r:
                 data = json.loads(r.read())
             parts = data['candidates'][0]['content']['parts']
             return ''.join(p.get('text', '') for p in parts).strip()
@@ -94,6 +124,7 @@ def main():
     idx_file = OUT / 'index.json'
     idx = json.loads(idx_file.read_text(encoding='utf-8')) if idx_file.exists() else {}
 
+    stories = set()
     todo = []  # (id, title, channel, views, score, long)
     if len(sys.argv) > 1:
         for a in sys.argv[1:]:
@@ -105,6 +136,8 @@ def main():
             for ln in REQ.read_text(encoding='utf-8').splitlines():
                 ln = ln.split('#', 1)[0].strip()
                 i = vid_id(ln) if ln else None
+                if i and ln.lower().startswith('story:'):
+                    stories.add(i)
                 if i and i not in idx:
                     todo.append((i, '(Besitzer-Link)', '', 0, 0, False))
         if REPORT.exists():
@@ -122,14 +155,14 @@ def main():
     done = 0
     for vid, title, chan, views, score, is_long in queue:
         try:
-            text = ask(vid, is_long)
+            text = ask(vid, is_long, vid in stories)
         except Exception as ex:
             print(f'Gemini-Watch {vid}: {str(ex)[:200]}')
             if 'HTTP 429' in str(ex) or 'HTTP 402' in str(ex) or 'HTTP 403' in str(ex):
                 break
             continue
         head = (f"# {title or vid}\n\n- Link: https://youtube.com/watch?v={vid}\n- Kanal: {chan or '–'} · Views: {views:,} · "
-                f"Faktor: {score} · {'Long (erste 3 Min.)' if is_long else 'Short/kurz'}\n- Analysiert: {dt.date.today()} mit {MODEL}\n\n")
+                f"Faktor: {score} · {'Story-Analyse (ganzes Video)' if vid in stories else 'Long (erste 3 Min.)' if is_long else 'Short/kurz'}\n- Analysiert: {dt.date.today()} mit {MODEL}\n\n")
         (OUT / f'{vid}.md').write_text(head + text + '\n', encoding='utf-8')
         idx[vid] = {'title': title, 'channel': chan, 'views': views, 'score': score, 'date': dt.date.today().isoformat()}
         done += 1
