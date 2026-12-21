@@ -7,6 +7,8 @@
 | 2026-12-21 | [guess the car #quiz](ezPI_h8kiiQ.md) | Math Quiz  | 17,876 | 3.6 |
 | 2026-12-21 | [Healthy food quiz video, Challenge video for healthy food lovers.](LvDzhUv-NJk.md) | Think Nova | 3,891 | 3.6 |
 | 2026-12-21 | [Name the historic battle](JmrVLXVoyEg.md) | Chauncey Asks | 1,003,742 | 3.3 |
+| 2026-12-21 | [(Besitzer-Link)](0qQgXuCo-u4.md) | – | 0 | 0 |
+| 2026-12-21 | [(Besitzer-Link)](XT-ncfSAjTI.md) | – | 0 | 0 |
 | 2026-12-20 | [#436 90% FAILED HERE - Find the Difference  #quiz  #iqtest  #quiztime ](EhSuj1DglpI.md) | IQ Mazz | 6,578 | 3.9 |
 | 2026-12-20 | [Guess WHO'S SINGING? 🎙️🎶 Rumi, Salish Matter, Elsa, Moana, IShowSpeed,](Rjj8pOUlo2w.md) | Quiz Phoenix | 23,556 | 3.8 |
 | 2026-12-20 | [Are You Smarter Than A 12 Year Old? 🤔 #trivia #quiz](hA3kIyUlxJA.md) | Studio Seven | 16,963 | 3.8 |
