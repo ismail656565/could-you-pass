@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-21 18:52
+# Zuschauer-Kommentare – Stand 2026-12-21 20:08
 
-Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,9 +48,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (57)
+## SCORE (56)
 
-- 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar **[OFFEN]** · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
+- 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
   „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
 - 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
   „1 left 2 right 3 right 4 left“
@@ -162,14 +162,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-11-30 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @semiramyjorgealonzo · id `UgzNnwMorKZyv2Rdxrd4AaABAg`  
   „2/4 bru“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @praveenkumar-se3be · id `UgzT2JbGYiTGSgHzas14AaABAg`  
-  „4/4“
 
 ## SONSTIGES (71)
 
 - 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 · id `Ugwm2Ni_zCoWuc3FzgB4AaABAg`  
   „🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩“
-- 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 **[OFFEN]** · id `UgyUTCEWyZ-E81p3AuR4AaABAg`  
+- 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 · id `UgyUTCEWyZ-E81p3AuR4AaABAg`  
   „🇮🇩“
 - 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @terryflores8835 · id `UgyNEQTJMYeoVYeNS994AaABAg`  
   „Hi“
