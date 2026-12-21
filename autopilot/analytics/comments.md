@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-21 16:55
+# Zuschauer-Kommentare – Stand 2026-12-21 17:51
 
-Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 132 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -42,6 +42,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
   „I got 4 but I wanted 5“
+
+## FRAGE (1)
+
+- 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
+  „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
 ## SCORE (59)
 
