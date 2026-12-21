@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-21 21:39
+# Zuschauer-Kommentare – Stand 2026-12-21 22:40
 
-Letzte 21 Tage, ohne unsere eigenen. 132 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (56)
+## SCORE (55)
 
 - 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
   „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
@@ -160,8 +160,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-12-01 · Real or Fake Flag? #5 Can You Spot the Real South  · @hsajogio4681 · id `UgwGT06ehKNj6WGKjwV4AaABAg`  
   „4/4“
-- 2026-11-30 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @semiramyjorgealonzo · id `UgzNnwMorKZyv2Rdxrd4AaABAg`  
-  „2/4 bru“
 
 ## SONSTIGES (74)
 
