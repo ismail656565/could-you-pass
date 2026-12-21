@@ -1499,3 +1499,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Vergleichsfolgen ohne bekanntes Land NICHT ändern bis zum Verdict: Blitz #2 (23.12.), Zoom #3 (24.12.). Danach die Liste „kein bekanntes Land“ in retention.md abarbeiten (beginnend mit 27./28.12.).
 - **Neu:** autopilot/analytics/retention.md (täglich): Ø angesehen → Views, Verlust je Runde, Stand E60, Warnliste. Der Report enthält Retention-Kurven – für die Diagnose nutzen.
 - GitHub-Recherche: hookcheck, reel-runbook, youtube-agent-skill, claude-youtube-analytics-skills. Nichts installiert (Hook-Prüfer zielen auf „stayed“, teils ohne Belege/Nutzer); übernommen ist die Idee, die Retention-Kurve je Abschnitt auszuwerten.
+
+## 2026-12-22 – Countryball-Long nachbauen (Besitzer: „Wir brauchen sowas“)
+- Studio 22.12. 00:20: „Christmas Zombie Apocalypse“ **3.574 Views**, 99,2 h Watchtime, 3,4k aus Empfehlungen, Suche 35.
+- Gemini hat Zombie- und Kreuzfahrt-Folge ganz angesehen: autopilot/analytics/watched/0qQgXuCo-u4.md und XT-ncfSAjTI.md (neue Zeile „story: <link>“ in watch_requests.txt = ganzes Video).
+- Entstanden sind die Folgen mit Claude Code auf dem Mac des Besitzers; der Code liegt NICHT im Repo. Prompt + Drehbuch für die nächste Folge („Broken Midnight“, Ziel 30.12. 14:00): docs/countryballs/folge-neujahr-prompt.md. Schritt 6 darin sichert den Code auf Branch `countryballs-engine`; danach können neue Folgen hier gebaut werden.
+- Ziel: Ø angesehen ≥ 30 % (Zombie 23,7 %, Cruise 19,4 %). Cruise verlor 40 % in den ersten 21 s → keine Titelkarte/Rückblende am Anfang. Longs macht weiter der Besitzer.
