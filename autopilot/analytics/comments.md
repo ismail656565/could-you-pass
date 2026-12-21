@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-21 06:45
+# Zuschauer-Kommentare – Stand 2026-12-21 16:55
 
-Letzte 21 Tage, ohne unsere eigenen. 135 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Flag Quiz #24: Which One Is Romania? Can You Get 4/4? 🌍 #sho | 4/4 |
 | Upside Down Flag Quiz #9: Spot the Real Turkey – Can You Get | 5/5 |
 | Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerlan | 4/4 |
 | Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #sho | 4/4 |
@@ -36,15 +37,16 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz #15: Which One Is Luxembourg? Can You Get 5/5? 🌍 # | 5/5 |
 | Real or Fake Flag? #11 Spot the Real Morocco – Can You Get 5 | 4/5 |
 | Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts | 4/4 |
-| Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 # | 3/4 |
 
 ## WUNSCH (1)
 
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
   „I got 4 but I wanted 5“
 
-## SCORE (60)
+## SCORE (59)
 
+- 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar **[OFFEN]** · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
+  „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
 - 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
   „1 left 2 right 3 right 4 left“
 - 2026-12-18 · Upside Down Flag Quiz #9: Spot the Real Turkey – C · @elenamadalina6947 · id `Ugzs3ugdvCn2MtlU0Kh4AaABAg`  
@@ -161,12 +163,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „3/4“
 - 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @rosecaparas9068 · id `UgzvMk-K04y0fPGC6HB4AaABAg`  
   „I got all of them“
-- 2026-11-30 · Missing Symbol Flag Quiz #2: Spot the Real Uganda  · @TuanDungNguyen-r9s · id `UgxZIdwdz5kbRzhbTE94AaABAg`  
-  „4/4❤“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @JaysonLogan-u2t · id `UgzpOJUkZtjz5lKMgAN4AaABAg`  
-  „1.left 2.right 3.left 4.right Easy 4/4“
 
-## SONSTIGES (74)
+## SONSTIGES (71)
 
 - 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 · id `Ugwm2Ni_zCoWuc3FzgB4AaABAg`  
   „🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩“
