@@ -1,0 +1,122 @@
+{
+ "id": "country-shape-1",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Guess the Country by Its Shape #1: Can You Get 4/4? 🗺️ #shorts",
+  "description": "No flag, just the outline – name the country before time runs out 🗺️ Greece, Croatia, Laos and Cameroon.\nComment your score out of 4 👇\n\nFollow for more geography quizzes! 🌍\n\n#geographyquiz #guessthecountry #countryshapes #maps #geography #quiz #shorts\n\nMap data: Natural Earth (public domain). Flag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "guess the country by its shape",
+   "country shape quiz",
+   "guess the country",
+   "country outline quiz",
+   "map quiz",
+   "geography quiz",
+   "greece map",
+   "croatia map",
+   "laos map",
+   "cameroon map",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich country should we outline next? 🗺️\nSend this to a friend who thinks they know maps 👀"
+ },
+ "story": {
+  "id": "country-shape-1",
+  "type": "flagzoom",
+  "mode": "shape",
+  "title": "Guess the Country by Its Shape #1",
+  "hook": {
+   "text": "JUST THE SHAPE!",
+   "key": "shape-only"
+  },
+  "timing": {
+   "zoom": 3.0,
+   "gap": 0.2,
+   "tail": 0.25,
+   "outro": 1.0
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 4/4?",
+   "sub": "FOLLOW FOR MORE"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "gr",
+    "name": "Greece",
+    "options": [
+     "Turkey",
+     "Albania",
+     "Greece",
+     "Bulgaria"
+    ],
+    "correct": 2,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "No flag. Just the shape. Which country?",
+    "a": "Greece! It has thousands of islands.",
+    "corner": "bl"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "hr",
+    "name": "Croatia",
+    "options": [
+     "Croatia",
+     "Slovenia",
+     "Hungary",
+     "Austria"
+    ],
+    "correct": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Shape two. Which country?",
+    "a": "Croatia! It curls around Bosnia.",
+    "corner": "bl"
+   },
+   {
+    "level": "HARD",
+    "flag": "la",
+    "name": "Laos",
+    "options": [
+     "Cambodia",
+     "Vietnam",
+     "Thailand",
+     "Laos"
+    ],
+    "correct": 3,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Number three. Think of Asia!",
+    "a": "Laos! It has no coastline.",
+    "corner": "bl"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "cm",
+    "name": "Cameroon",
+    "options": [
+     "Nigeria",
+     "Cameroon",
+     "Gabon",
+     "Chad"
+    ],
+    "correct": 1,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Last one. Legend level!",
+    "a": "Cameroon! Its tip touches Lake Chad. Got all four? Go again!",
+    "corner": "tl"
+   }
+  ]
+ }
+}

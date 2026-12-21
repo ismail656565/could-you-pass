@@ -1,0 +1,85 @@
+{
+ "id": "flag-blitz-short-5",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Blitz #5: 8 Flags, 3 Seconds Each, No Mercy ⚡ #shorts",
+  "description": "No easy ones: 8 flags, 3 seconds each ⚡ Panama, Latvia, Barbados, Togo, San Marino, South Sudan, Saint Kitts and Nevis and Micronesia.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "hard flag quiz",
+   "guess the flag",
+   "name the flag",
+   "3 second flag quiz",
+   "speed flag quiz",
+   "latvia flag",
+   "togo flag",
+   "micronesia flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nAt which flag did YOU give up? ⚡\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-5",
+  "type": "flagblitzshort",
+  "title": "No Mercy! Flag Blitz #5",
+  "hook": {
+   "text": "8 FLAGS. NO MERCY.",
+   "spoken": "Eight flags. Three seconds each. Go!",
+   "key": "blitz-mercy-8"
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW FOR #6"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "pa",
+    "name": "Panama"
+   },
+   {
+    "level": "EASY",
+    "flag": "lv",
+    "name": "Latvia"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "bb",
+    "name": "Barbados"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "tg",
+    "name": "Togo"
+   },
+   {
+    "level": "HARD",
+    "flag": "sm",
+    "name": "San Marino"
+   },
+   {
+    "level": "HARD",
+    "flag": "ss",
+    "name": "South Sudan"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "kn",
+    "name": "Saint Kitts and Nevis"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "fm",
+    "name": "Micronesia"
+   }
+  ]
+ }
+}

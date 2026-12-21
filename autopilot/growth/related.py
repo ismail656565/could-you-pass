@@ -28,6 +28,7 @@ LONG_FOR = {
     'flashlight': 'gBT-go8jH8M',
     'blackwhite': 'gBT-go8jH8M',
     'flagblitzshort': 'gBT-go8jH8M',
+    'countryshape': 'gBT-go8jH8M',
     'flagzoom': '-3u73GL9nC4',        # V3 enthält eine Zoom-Bonusrunde
 }
 # NICHT als Ziel: -rRvYCmBA9Q („Can You Pass the Flag Test? … 40 Rounds“) – wurde im Hochformat gerendert (Bug 5.12.)

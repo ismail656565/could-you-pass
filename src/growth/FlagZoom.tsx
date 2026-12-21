@@ -5,6 +5,7 @@
 // Flaggen: public/flags/<iso2>.svg (flag-icons, MIT) – echte Vorlagen, keine gezeichneten Flaggen.
 import React from 'react';
 import {AbsoluteFill, Audio, Easing, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {CountryShape} from './CountryShape';
 import {B, BrandTag, FONT_HEAD, FONT_TEXT, LEVEL_COL, Stroke, hard, useBrandFonts} from './brand';
 
 export type ZoomRound = {
@@ -17,6 +18,8 @@ export type ZoomRound = {
   focus: [number, number];
   /** Start-Vergrößerung (Standard 7) */
   zoom?: number;
+  /** nur mode "shape": Ecke der kleinen Flagge bei der Auflösung */
+  corner?: 'bl' | 'br' | 'tl' | 'tr';
   q: string;
   a: string;
   qAudio?: string;
@@ -30,6 +33,8 @@ export type ZoomRound = {
 export type FlagZoomStory = {
   id: string;
   type: 'flagzoom';
+  /** "shape" = Länderumriss statt Flaggen-Ausschnitt (E49, CountryShape.tsx) */
+  mode?: 'zoom' | 'shape';
   title?: string;
   hook: {text: string; audio?: string; start?: number; end?: number};
   rounds: ZoomRound[];
@@ -96,7 +101,7 @@ const Option: React.FC<{label: string; text: string; state: 'idle' | 'right' | '
   );
 };
 
-const RoundView: React.FC<{r: ZoomRound; idx: number; total: number; hideQ?: number}> = ({r, idx, total, hideQ = 0}) => {
+const RoundView: React.FC<{r: ZoomRound; idx: number; total: number; hideQ?: number; shape?: boolean}> = ({r, idx, total, hideQ = 0, shape = false}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps + r.start; // absolute Zeit
@@ -145,7 +150,9 @@ const RoundView: React.FC<{r: ZoomRound; idx: number; total: number; hideQ?: num
             <span style={{color: B.yellow}}>{r.name.toUpperCase()}!</span>
           ) : (
             <>
-              WHICH <span style={{color: B.yellow}}>FLAG</span> IS THIS?
+              {shape ? 'NAME THE ' : 'WHICH '}
+              <span style={{color: B.yellow}}>{shape ? 'COUNTRY' : 'FLAG'}</span>
+              {shape ? '!' : ' IS THIS?'}
             </>
           )}
         </Stroke>
@@ -166,21 +173,25 @@ const RoundView: React.FC<{r: ZoomRound; idx: number; total: number; hideQ?: num
           transform: `scale(${0.9 + 0.1 * enter})`,
         }}
       >
-        <Img
-          src={staticFile(`flags/${r.flag}.svg`)}
-          style={{
-            position: 'absolute',
-            left: 0,
-            top: 0,
-            width: FW,
-            height: FH,
-            objectFit: 'fill',
-            transform: `translate(${tx}px, ${ty}px) scale(${z})`,
-            transformOrigin: '50% 50%',
-          }}
-        />
+        {shape ? (
+          <CountryShape code={r.flag} w={FW - 20} h={FH - 20} t={t} start={r.start} reveal={r.reveal} corner={r.corner} />
+        ) : (
+          <Img
+            src={staticFile(`flags/${r.flag}.svg`)}
+            style={{
+              position: 'absolute',
+              left: 0,
+              top: 0,
+              width: FW,
+              height: FH,
+              objectFit: 'fill',
+              transform: `translate(${tx}px, ${ty}px) scale(${z})`,
+              transformOrigin: '50% 50%',
+            }}
+          />
+        )}
         {/* Sucher-Ecken (Kamera-Optik, flach) */}
-        {!revealed
+        {!revealed && !shape
           ? ([
               [24, 24, 'borderTop', 'borderLeft'],
               [FW - 104, 24, 'borderTop', 'borderRight'],
@@ -257,7 +268,7 @@ export const FlagZoom: React.FC<FlagZoomStory> = (story) => {
       {story.music ? <Audio src={staticFile(story.music)} volume={story.musicVolume ?? 0.1} loop /> : null}
       {story.rounds.map((r, i) => (
         <Sequence key={i} from={Math.round(r.start * fps)} durationInFrames={Math.max(1, Math.round((r.end - r.start) * fps))}>
-          <RoundView r={r} idx={i} total={story.rounds.length} hideQ={i === 0 ? hookEnd : 0} />
+          <RoundView r={r} idx={i} total={story.rounds.length} hideQ={i === 0 ? hookEnd : 0} shape={story.mode === 'shape'} />
         </Sequence>
       ))}
       {/* Hook-Banner ab Frame 0 (überlagert Runde 1, Flagge bleibt sichtbar) */}

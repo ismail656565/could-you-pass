@@ -24,7 +24,7 @@ AGES = {'24h': 1.0, '72h': 3.0, '7d': 7.0, '14d': 14.0}
 FAMILIES = [
     ('missing-symbol', 'missingsymbol'), ('flag-duel', 'flagduel'), ('upside-down', 'upsidedown'),
     ('wrong-color', 'wrongcolor'), ('real-fake-flag', 'realfake'), ('flashlight', 'flashlight'),
-    ('flag-ladder', 'flagladder'), ('bw-flag', 'blackwhite'), ('flag-zoom', 'flagzoom'),
+    ('flag-ladder', 'flagladder'), ('bw-flag', 'blackwhite'), ('flag-zoom', 'flagzoom'), ('country-shape', 'countryshape'),
     ('flag-blitz-short', 'flagblitzshort'), ('guess-language', 'guesslanguage'), ('flag-blitz', 'flagblitz'),
     ('spot-real-flag', 'realfake'), ('map-lie', 'truesize'),
 ]

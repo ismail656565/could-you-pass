@@ -40,7 +40,7 @@
     "level": "EASY",
     "target": "USA",
     "a": {
-     "flag": "fake/us-flip",
+     "flag": "fake/us-stripes",
      "name": "Fake"
     },
     "b": {
@@ -50,7 +50,7 @@
     "winner": "b",
     "lines": {
      "q": "Only one is real. Which is the real United States?",
-     "a": "Right! The stars sit top left."
+     "a": "Right! The top stripe is red."
     },
     "think": 2.0
    },

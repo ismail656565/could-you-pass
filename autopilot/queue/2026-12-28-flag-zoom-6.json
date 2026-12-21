@@ -1,0 +1,121 @@
+{
+ "id": "flag-zoom-6",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Zoomed In Flag Quiz #6: Only Flag Experts Get 4/4 🔎 #shorts",
+  "description": "Way too close – can you still name the flag? 🔎 Serbia, Haiti, Antigua and Barbuda and Equatorial Guinea.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "zoomed in flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "zoom quiz",
+   "guess the flag before it zooms out",
+   "serbia flag",
+   "haiti flag",
+   "antigua and barbuda flag",
+   "equatorial guinea flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nBe honest: which one did you guess? 😅\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-zoom-6",
+  "type": "flagzoom",
+  "title": "Guess the Flag Before It Zooms Out! #6",
+  "hook": {
+   "text": "TOO CLOSE. NAME IT!",
+   "key": "zoom-name"
+  },
+  "timing": {
+   "zoom": 3.0,
+   "gap": 0.2,
+   "tail": 0.25,
+   "outro": 1.0
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 4/4?",
+   "sub": "FOLLOW FOR #7"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "rs",
+    "name": "Serbia",
+    "options": [
+     "Slovenia",
+     "Croatia",
+     "Serbia",
+     "Montenegro"
+    ],
+    "correct": 2,
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "q": "Too close to tell? Name it.",
+    "a": "Serbia! A cross on a double eagle.",
+    "zoom": 9
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ht",
+    "name": "Haiti",
+    "options": [
+     "Haiti",
+     "Dominica",
+     "Belize",
+     "Cuba"
+    ],
+    "correct": 0,
+    "focus": [
+     0.5,
+     0.47
+    ],
+    "q": "Flag two. Keep looking!",
+    "a": "Haiti! A palm tree and cannons.",
+    "zoom": 9
+   },
+   {
+    "level": "HARD",
+    "flag": "ag",
+    "name": "Antigua & Barbuda",
+    "options": [
+     "Saint Lucia",
+     "Antigua & Barbuda",
+     "Barbados",
+     "Bahamas"
+    ],
+    "correct": 1,
+    "focus": [
+     0.36,
+     0.3
+    ],
+    "q": "Three. Any guess?",
+    "a": "Antigua and Barbuda! A rising sun.",
+    "zoom": 9
+   },
+   {
+    "level": "LEGEND",
+    "flag": "gq",
+    "name": "Equatorial Guinea",
+    "options": [
+     "Gabon",
+     "Lesotho",
+     "Sierra Leone",
+     "Equatorial Guinea"
+    ],
+    "correct": 3,
+    "focus": [
+     0.5,
+     0.46
+    ],
+    "q": "Final flag. Experts only!",
+    "a": "Equatorial Guinea! A silk cotton tree. Follow for number seven!",
+    "zoom": 9
+   }
+  ]
+ }
+}

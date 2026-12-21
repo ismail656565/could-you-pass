@@ -2,15 +2,15 @@
  "id": "upside-down-12",
  "publishAt": "12:00",
  "youtube": {
-  "title": "Upside Down Flag Quiz #12: Spot the Real Canada – Can You Get 4/4? 🙃 #shorts",
-  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Canada, China, Cyprus and Brunei.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "title": "Upside Down Flag Quiz #12: Spot the Real Pakistan – Can You Get 4/4? 🙃 #shorts",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 Pakistan, China, Cyprus and Brunei.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "upside down flag quiz",
    "flag quiz",
    "guess the flag",
    "spot the real flag",
    "flags of the world",
-   "canada flag",
+   "pakistan flag",
    "china flag",
    "cyprus flag",
    "brunei flag",
@@ -39,19 +39,19 @@
   "rounds": [
    {
     "level": "EASY",
-    "target": "CANADA",
+    "target": "PAKISTAN",
     "a": {
-     "flag": "fake/ca-flip",
-     "name": "Canada"
+     "flag": "fake/pk-flip",
+     "name": "Pakistan"
     },
     "b": {
-     "flag": "ca",
-     "name": "Canada"
+     "flag": "pk",
+     "name": "Pakistan"
     },
     "winner": "b",
     "lines": {
-     "q": "One flag is upside down. Which is the real Canada?",
-     "a": "Right! The stem points down."
+     "q": "One is upside down. Which is the real Pakistan?",
+     "a": "Right! The star sits up high."
     },
     "think": 2.0
    },

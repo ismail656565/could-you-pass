@@ -1,0 +1,121 @@
+{
+ "id": "flag-zoom-5",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Zoomed In Flag Quiz #5: Name It From One Tiny Piece 🔎 #shorts",
+  "description": "One tiny piece is all you get – name the flag before it zooms out 🔎 Uzbekistan, Zambia, Moldova and Tajikistan.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "zoomed in flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "zoom quiz",
+   "guess the flag before it zooms out",
+   "uzbekistan flag",
+   "zambia flag",
+   "moldova flag",
+   "tajikistan flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND your country 👇\nWhich piece fooled YOU? 🔎\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-zoom-5",
+  "type": "flagzoom",
+  "title": "Guess the Flag Before It Zooms Out! #5",
+  "hook": {
+   "text": "JUST ONE PIECE",
+   "key": "zoom-piece"
+  },
+  "timing": {
+   "zoom": 3.0,
+   "gap": 0.2,
+   "tail": 0.25,
+   "outro": 1.0
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 4/4?",
+   "sub": "FOLLOW FOR #6"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "uz",
+    "name": "Uzbekistan",
+    "options": [
+     "Azerbaijan",
+     "Uzbekistan",
+     "Turkmenistan",
+     "Mongolia"
+    ],
+    "correct": 1,
+    "focus": [
+     0.47,
+     0.14
+    ],
+    "q": "One tiny piece. Name the flag.",
+    "a": "Uzbekistan! Twelve stars and a moon.",
+    "zoom": 9
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "zm",
+    "name": "Zambia",
+    "options": [
+     "Mozambique",
+     "Kenya",
+     "Malawi",
+     "Zambia"
+    ],
+    "correct": 3,
+    "focus": [
+     0.81,
+     0.2
+    ],
+    "q": "Piece two. Any idea?",
+    "a": "Zambia! An eagle in flight.",
+    "zoom": 9
+   },
+   {
+    "level": "HARD",
+    "flag": "md",
+    "name": "Moldova",
+    "options": [
+     "Moldova",
+     "Andorra",
+     "Romania",
+     "Albania"
+    ],
+    "correct": 0,
+    "focus": [
+     0.5,
+     0.52
+    ],
+    "q": "Number three. This one is sneaky!",
+    "a": "Moldova! A wild ox on an eagle.",
+    "zoom": 9
+   },
+   {
+    "level": "LEGEND",
+    "flag": "tj",
+    "name": "Tajikistan",
+    "options": [
+     "Iran",
+     "Kyrgyzstan",
+     "Tajikistan",
+     "Iraq"
+    ],
+    "correct": 2,
+    "focus": [
+     0.5,
+     0.52
+    ],
+    "q": "Last one. Legend level!",
+    "a": "Tajikistan! A crown and seven stars. Follow for number six!",
+    "zoom": 9
+   }
+  ]
+ }
+}
