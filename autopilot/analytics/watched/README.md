@@ -2,6 +2,7 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-21 | [Name the whale or dolphin](tFzrWl89m_A.md) | Chauncey Asks | 1,082,177 | 3.6 |
 | 2026-12-20 | [#436 90% FAILED HERE - Find the Difference  #quiz  #iqtest  #quiztime ](EhSuj1DglpI.md) | IQ Mazz | 6,578 | 3.9 |
 | 2026-12-20 | [Guess WHO'S SINGING? 🎙️🎶 Rumi, Salish Matter, Elsa, Moana, IShowSpeed,](Rjj8pOUlo2w.md) | Quiz Phoenix | 23,556 | 3.8 |
 | 2026-12-20 | [Are You Smarter Than A 12 Year Old? 🤔 #trivia #quiz](hA3kIyUlxJA.md) | Studio Seven | 16,963 | 3.8 |

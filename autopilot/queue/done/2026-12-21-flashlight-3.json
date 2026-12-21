@@ -1,0 +1,523 @@
+{
+ "id": "flashlight-3",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #3: Can You Name All 3 Flags in the Dark? 🔦 #shorts",
+  "description": "The light moves fast – can you name the flag from tiny glimpses? 🔦 2 flags revealed, the last one is up to YOU. Last episode's mystery flag was Bhutan – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for Flashlight Flag Quiz #4! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flags of the world",
+   "jamaica flag",
+   "lebanon flag",
+   "mystery flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Which flag was the LAST one? Comment your answer 👇 Answer drops in the next episode! (Last time: Bhutan 🐉)\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flashlight-3",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #3",
+  "header": "WHO'S IN THE DARK?",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "us",
+    "name": "USA",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "ie",
+    "name": "IRELAND",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "gr",
+    "name": "GREECE",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "za",
+    "name": "SOUTH AFRICA",
+    "radius": 0.075,
+    "path": [
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.3,
+      0.75
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.72,
+      0.2
+     ],
+     [
+      0.9,
+      0.82
+     ]
+    ],
+    "lines": {
+     "q": "Quick! Whose flag is hiding here?",
+     "a": "South Africa! Six colors and a green Y."
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Green, gold, red and blue... South Africa!",
+      "correct": true,
+      "audio": "audio/flashlight-3/g1-1.mp3",
+      "start": 4.18,
+      "end": 6.95
+     }
+    ],
+    "start": 0.0,
+    "qAudio": "audio/flashlight-3/q1.mp3",
+    "lightStart": 1.73,
+    "lightEnd": 4.03,
+    "reveal": 7.2,
+    "aAudio": "audio/flashlight-3/a1.mp3",
+    "aStart": 7.65,
+    "end": 10.53
+   },
+   {
+    "flag": "lb",
+    "name": "LEBANON",
+    "radius": 0.07,
+    "path": [
+     [
+      0.88,
+      0.15
+     ],
+     [
+      0.62,
+      0.82
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.25,
+      0.2
+     ],
+     [
+      0.12,
+      0.85
+     ]
+    ],
+    "lines": {
+     "q": "Flag two! Don't blink!",
+     "a": "Lebanon! A green cedar tree."
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "Is that a tree? Lebanon!",
+      "correct": true,
+      "audio": "audio/flashlight-3/g2-1.mp3",
+      "start": 14.33,
+      "end": 15.86
+     }
+    ],
+    "start": 10.53,
+    "qAudio": "audio/flashlight-3/q2.mp3",
+    "lightStart": 11.88,
+    "lightEnd": 14.18,
+    "reveal": 16.11,
+    "aAudio": "audio/flashlight-3/a2.mp3",
+    "aStart": 16.56,
+    "end": 18.67
+   },
+   {
+    "flag": "al",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.1,
+      0.85
+     ],
+     [
+      0.35,
+      0.2
+     ],
+     [
+      0.55,
+      0.65
+     ],
+     [
+      0.75,
+      0.25
+     ],
+     [
+      0.92,
+      0.8
+     ]
+    ],
+    "lines": {
+     "q": "Last one. Watch the light!",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "Too dark... no idea!",
+      "audio": "audio/flashlight-3/g3-1.mp3",
+      "start": 22.63,
+      "end": 23.96
+     },
+     {
+      "who": 1,
+      "text": "My lips are sealed!",
+      "audio": "audio/flashlight-3/g3-2.mp3",
+      "start": 24.06,
+      "end": 25.27
+     }
+    ],
+    "start": 18.67,
+    "qAudio": "audio/flashlight-3/q3.mp3",
+    "lightStart": 20.18,
+    "lightEnd": 22.48,
+    "reveal": 25.52,
+    "aAudio": "audio/flashlight-3/a3.mp3",
+    "aStart": 25.62,
+    "end": 28.21
+   }
+  ],
+  "captions": [
+   {
+    "w": "Quick!",
+    "s": 0.0,
+    "e": 0.33
+   },
+   {
+    "w": "Whose",
+    "s": 0.33,
+    "e": 0.61
+   },
+   {
+    "w": "flag",
+    "s": 0.61,
+    "e": 0.86
+   },
+   {
+    "w": "is",
+    "s": 0.86,
+    "e": 1.02
+   },
+   {
+    "w": "hiding",
+    "s": 1.02,
+    "e": 1.34
+   },
+   {
+    "w": "here?",
+    "s": 1.34,
+    "e": 1.63
+   },
+   {
+    "w": "Green,",
+    "s": 4.18,
+    "e": 4.62,
+    "who": 1
+   },
+   {
+    "w": "gold,",
+    "s": 4.62,
+    "e": 5.01,
+    "who": 1
+   },
+   {
+    "w": "red",
+    "s": 5.01,
+    "e": 5.29,
+    "who": 1
+   },
+   {
+    "w": "and",
+    "s": 5.29,
+    "e": 5.57,
+    "who": 1
+   },
+   {
+    "w": "blue...",
+    "s": 5.57,
+    "e": 6.06,
+    "who": 1
+   },
+   {
+    "w": "South",
+    "s": 6.06,
+    "e": 6.45,
+    "who": 1
+   },
+   {
+    "w": "Africa!",
+    "s": 6.45,
+    "e": 6.95,
+    "who": 1
+   },
+   {
+    "w": "South",
+    "s": 7.65,
+    "e": 8.0
+   },
+   {
+    "w": "Africa!",
+    "s": 8.0,
+    "e": 8.46
+   },
+   {
+    "w": "Six",
+    "s": 8.46,
+    "e": 8.71
+   },
+   {
+    "w": "colors",
+    "s": 8.71,
+    "e": 9.12
+   },
+   {
+    "w": "and",
+    "s": 9.12,
+    "e": 9.37
+   },
+   {
+    "w": "a",
+    "s": 9.37,
+    "e": 9.52
+   },
+   {
+    "w": "green",
+    "s": 9.52,
+    "e": 9.88
+   },
+   {
+    "w": "Y.",
+    "s": 9.88,
+    "e": 10.08
+   },
+   {
+    "w": "Flag",
+    "s": 10.53,
+    "e": 10.81
+   },
+   {
+    "w": "two!",
+    "s": 10.81,
+    "e": 11.09
+   },
+   {
+    "w": "Don't",
+    "s": 11.09,
+    "e": 11.41
+   },
+   {
+    "w": "blink!",
+    "s": 11.41,
+    "e": 11.78
+   },
+   {
+    "w": "Is",
+    "s": 14.33,
+    "e": 14.53,
+    "who": 0
+   },
+   {
+    "w": "that",
+    "s": 14.53,
+    "e": 14.84,
+    "who": 0
+   },
+   {
+    "w": "a",
+    "s": 14.84,
+    "e": 14.99,
+    "who": 0
+   },
+   {
+    "w": "tree?",
+    "s": 14.99,
+    "e": 15.35,
+    "who": 0
+   },
+   {
+    "w": "Lebanon!",
+    "s": 15.35,
+    "e": 15.86,
+    "who": 0
+   },
+   {
+    "w": "Lebanon!",
+    "s": 16.56,
+    "e": 17.05
+   },
+   {
+    "w": "A",
+    "s": 17.05,
+    "e": 17.19
+   },
+   {
+    "w": "green",
+    "s": 17.19,
+    "e": 17.54
+   },
+   {
+    "w": "cedar",
+    "s": 17.54,
+    "e": 17.88
+   },
+   {
+    "w": "tree.",
+    "s": 17.88,
+    "e": 18.22
+   },
+   {
+    "w": "Last",
+    "s": 18.67,
+    "e": 18.93
+   },
+   {
+    "w": "one.",
+    "s": 18.93,
+    "e": 19.2
+   },
+   {
+    "w": "Watch",
+    "s": 19.2,
+    "e": 19.51
+   },
+   {
+    "w": "the",
+    "s": 19.51,
+    "e": 19.73
+   },
+   {
+    "w": "light!",
+    "s": 19.73,
+    "e": 20.08
+   },
+   {
+    "w": "Too",
+    "s": 22.63,
+    "e": 22.9,
+    "who": 2
+   },
+   {
+    "w": "dark...",
+    "s": 22.9,
+    "e": 23.37,
+    "who": 2
+   },
+   {
+    "w": "no",
+    "s": 23.37,
+    "e": 23.59,
+    "who": 2
+   },
+   {
+    "w": "idea!",
+    "s": 23.59,
+    "e": 23.96,
+    "who": 2
+   },
+   {
+    "w": "My",
+    "s": 24.06,
+    "e": 24.26,
+    "who": 1
+   },
+   {
+    "w": "lips",
+    "s": 24.26,
+    "e": 24.56,
+    "who": 1
+   },
+   {
+    "w": "are",
+    "s": 24.56,
+    "e": 24.82,
+    "who": 1
+   },
+   {
+    "w": "sealed!",
+    "s": 24.82,
+    "e": 25.27,
+    "who": 1
+   },
+   {
+    "w": "Who",
+    "s": 25.62,
+    "e": 25.83
+   },
+   {
+    "w": "is",
+    "s": 25.83,
+    "e": 26.0
+   },
+   {
+    "w": "it?",
+    "s": 26.0,
+    "e": 26.21
+   },
+   {
+    "w": "Comment",
+    "s": 26.21,
+    "e": 26.58
+   },
+   {
+    "w": "your",
+    "s": 26.58,
+    "e": 26.83
+   },
+   {
+    "w": "answer!",
+    "s": 26.83,
+    "e": 27.21
+   }
+  ],
+  "durationInSeconds": 28.21
+ },
+ "qa": {
+  "lufs": -19.2,
+  "truePeak": -4.5,
+  "lra": 5.3,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 56.1,
+  "hasAudio": true,
+  "durationSec": 28.3,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-21T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "5kgLbuR4Gug",
+  "at": "2026-12-21T06:48"
+ }
+}

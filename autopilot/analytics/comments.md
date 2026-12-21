@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-20 23:42
+# Zuschauer-Kommentare – Stand 2026-12-21 06:45
 
-Letzte 21 Tage, ohne unsere eigenen. 142 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 135 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -43,7 +43,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
   „I got 4 but I wanted 5“
 
-## SCORE (63)
+## SCORE (60)
 
 - 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
   „1 left 2 right 3 right 4 left“
@@ -166,15 +166,15 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @JaysonLogan-u2t · id `UgzpOJUkZtjz5lKMgAN4AaABAg`  
   „1.left 2.right 3.left 4.right Easy 4/4“
 
-## SONSTIGES (78)
+## SONSTIGES (74)
 
-- 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 **[OFFEN]** · id `Ugwm2Ni_zCoWuc3FzgB4AaABAg`  
+- 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 · id `Ugwm2Ni_zCoWuc3FzgB4AaABAg`  
   „🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩“
 - 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 **[OFFEN]** · id `UgyUTCEWyZ-E81p3AuR4AaABAg`  
   „🇮🇩“
-- 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @terryflores8835 **[OFFEN]** · id `UgyNEQTJMYeoVYeNS994AaABAg`  
+- 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @terryflores8835 · id `UgyNEQTJMYeoVYeNS994AaABAg`  
   „Hi“
-- 2026-12-20 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @SinethRajakaruna **[OFFEN]** · id `UgzVzOFYB3Dtc_ZjduJ4AaABAg`  
+- 2026-12-20 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @SinethRajakaruna · id `UgzVzOFYB3Dtc_ZjduJ4AaABAg`  
   „All“
 - 2026-12-19 · Flag Detective #3: Can You Spot Every Fake? 🔎 #sho · @DanieRoble · id `UgypEL2Tt11zDS0bAWd4AaABAg`  
   „LOL“

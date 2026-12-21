@@ -1,0 +1,128 @@
+{
+ "id": "flag-duel-25",
+ "type": "flagduel",
+ "title": "Who Is the NETHERLANDS? Left or Right?",
+ "kicker": "FIRST TO 4/4 WINS",
+ "hookLine": "",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "GOT 4/4? HIT LIKE",
+ "outroSub": "FOLLOW FOR #26",
+ "rounds": [
+  {
+   "level": "EASY",
+   "target": "KUWAIT",
+   "a": {
+    "flag": "kw",
+    "name": "Kuwait"
+   },
+   "b": {
+    "flag": "ae",
+    "name": "United Arab Emirates"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Kuwait? Left, or right?",
+    "a": "Left! The black trapezoid."
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-25/q1.mp3",
+   "aAudio": "audio/flag-duel-25/a1.mp3",
+   "thinkStart": 1.79,
+   "reveal": 3.79,
+   "moveEnd": 4.49,
+   "aStart": 4.34,
+   "end": 6.29
+  },
+  {
+   "level": "MEDIUM",
+   "target": "SENEGAL",
+   "a": {
+    "flag": "sn",
+    "name": "Senegal"
+   },
+   "b": {
+    "flag": "ml",
+    "name": "Mali"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Who is Senegal?",
+    "a": "Left! The green star."
+   },
+   "think": 2.0,
+   "start": 6.29,
+   "qAudio": "audio/flag-duel-25/q2.mp3",
+   "aAudio": "audio/flag-duel-25/a2.mp3",
+   "thinkStart": 7.46,
+   "reveal": 9.46,
+   "moveEnd": 10.16,
+   "aStart": 10.01,
+   "end": 11.96
+  },
+  {
+   "level": "HARD",
+   "target": "LIECHTENSTEIN",
+   "a": {
+    "flag": "ht",
+    "name": "Haiti"
+   },
+   "b": {
+    "flag": "li",
+    "name": "Liechtenstein"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Who is Liechtenstein?",
+    "a": "Right! The golden crown."
+   },
+   "think": 1.9,
+   "start": 11.96,
+   "qAudio": "audio/flag-duel-25/q3.mp3",
+   "aAudio": "audio/flag-duel-25/a3.mp3",
+   "thinkStart": 13.29,
+   "reveal": 15.19,
+   "moveEnd": 15.89,
+   "aStart": 15.74,
+   "end": 17.69
+  },
+  {
+   "level": "LEGEND",
+   "target": "NETHERLANDS",
+   "a": {
+    "flag": "nl",
+    "name": "Netherlands"
+   },
+   "b": {
+    "flag": "lu",
+    "name": "Luxembourg"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Last one. Who is the Netherlands?",
+    "a": "Left! The darker blue. Follow for number twenty six!"
+   },
+   "think": 2.2,
+   "start": 17.69,
+   "qAudio": "audio/flag-duel-25/q4.mp3",
+   "aAudio": "audio/flag-duel-25/a4.mp3",
+   "thinkStart": 19.46,
+   "reveal": 21.66,
+   "moveEnd": 22.36,
+   "aStart": 22.21,
+   "end": 25.54
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 25.54
+}
