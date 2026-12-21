@@ -3,26 +3,26 @@
   "id": "McMOSVKe1Ro",
   "title": "Your Heart Started Beating Smaller Than a Rice Grain. ❤️ #shorts",
   "views": 65,
-  "start": 119,
+  "start": 115,
   "at3s": 109,
-  "mid": 31,
-  "end": 19,
+  "mid": 30,
+  "end": 18,
   "cliffs": [
    {
     "sec": 8.9,
-    "drop": 9.4,
+    "drop": 9.1,
     "said": "Satz 2: „…Your whole body was less than five…“"
    },
    {
     "sec": 5.2,
-    "drop": 9.4,
+    "drop": 9.1,
     "said": "Satz 1: „…About twenty-two days in, a tiny tube…“"
    }
   ],
   "curve": [
    [
     0.2,
-    119
+    115
    ],
    [
     1.4,
@@ -38,67 +38,67 @@
    ],
    [
     4.8,
-    100
+    97
    ],
    [
     5.9,
-    81
+    79
    ],
    [
     7.0,
-    75
+    73
    ],
    [
     8.2,
-    59
+    58
    ],
    [
     9.3,
-    47
+    45
    ],
    [
     10.4,
-    44
+    42
    ],
    [
     11.6,
-    31
+    30
    ],
    [
     12.7,
-    31
+    30
    ],
    [
     13.9,
-    31
+    30
    ],
    [
     15.0,
-    28
+    27
    ],
    [
     16.1,
-    22
+    21
    ],
    [
     17.3,
-    19
+    18
    ],
    [
     18.4,
-    19
+    18
    ],
    [
     19.5,
-    19
+    18
    ],
    [
     20.7,
-    19
+    18
    ],
    [
     21.8,
-    19
+    18
    ]
   ]
  },
@@ -517,7 +517,7 @@
  {
   "id": "a2Tf5YOHjmM",
   "title": "Your Mom's Cells Are Still Living Inside You. 🧬 #shorts",
-  "views": 505,
+  "views": 509,
   "start": 177,
   "at3s": 173,
   "mid": 92,
@@ -614,109 +614,6 @@
    [
     25.1,
     80
-   ]
-  ]
- },
- {
-  "id": "kaqeGkDs2xU",
-  "title": "Your Stomach Starts the Size of a Fist. Then It Stretches. 🎈 #shorts",
-  "views": 968,
-  "start": 122,
-  "at3s": 110,
-  "mid": 44,
-  "end": 26,
-  "cliffs": [
-   {
-    "sec": 7.9,
-    "drop": 5.3,
-    "said": "Satz 2: „…lining is crumpled into deep folds called…“"
-   },
-   {
-    "sec": 4.7,
-    "drop": 2.2,
-    "said": "Satz 1: „…stretch to hold up to four litres.…“"
-   }
-  ],
-  "curve": [
-   [
-    0.2,
-    122
-   ],
-   [
-    1.4,
-    115
-   ],
-   [
-    2.5,
-    111
-   ],
-   [
-    3.6,
-    110
-   ],
-   [
-    4.7,
-    104
-   ],
-   [
-    5.9,
-    92
-   ],
-   [
-    7.0,
-    81
-   ],
-   [
-    8.1,
-    67
-   ],
-   [
-    9.3,
-    53
-   ],
-   [
-    10.4,
-    46
-   ],
-   [
-    11.5,
-    44
-   ],
-   [
-    12.7,
-    41
-   ],
-   [
-    13.8,
-    39
-   ],
-   [
-    14.9,
-    35
-   ],
-   [
-    16.0,
-    32
-   ],
-   [
-    17.2,
-    30
-   ],
-   [
-    18.3,
-    30
-   ],
-   [
-    19.4,
-    29
-   ],
-   [
-    20.6,
-    28
-   ],
-   [
-    21.7,
-    27
    ]
   ]
  }
