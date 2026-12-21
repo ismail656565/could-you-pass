@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-21 17:51
+# Zuschauer-Kommentare – Stand 2026-12-21 18:52
 
-Letzte 21 Tage, ohne unsere eigenen. 132 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (59)
+## SCORE (57)
 
 - 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar **[OFFEN]** · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
   „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
@@ -164,10 +164,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „2/4 bru“
 - 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @praveenkumar-se3be · id `UgzT2JbGYiTGSgHzas14AaABAg`  
   „4/4“
-- 2026-11-30 · Real or Fake Flag? #5 Can You Spot the Real South  · @kaziabraz. · id `UgyQMngwSc7A6oVY-HN4AaABAg`  
-  „3/4“
-- 2026-11-30 · Missing Symbol Flag Quiz #3: Spot the Real Bhutan  · @rosecaparas9068 · id `UgzvMk-K04y0fPGC6HB4AaABAg`  
-  „I got all of them“
 
 ## SONSTIGES (71)
 
