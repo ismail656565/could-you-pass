@@ -1,0 +1,616 @@
+{
+ "id": "gaming-tetris-name",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Tetris Is Named After a Number and a Sport 🧱 #shorts",
+  "description": "Where the name Tetris comes from:\n• Alexey Pajitnov created Tetris in 1984 while working at the Soviet Academy of Sciences in Moscow, on an Electronika 60 computer.\n• Every Tetris piece is made of exactly four squares (a tetromino).\n• \"Tetra\" is the Greek prefix for four.\n• Pajitnov's favourite sport was tennis.\n• Tetra + tennis = Tetris.\n\n#tetris #retrogaming #gaminghistory #wildlytrue #shorts\n\nSources:\nhttps://amp.cnn.com/cnn/style/article/tetris-video-game-history\nhttps://www.dictionary.com/e/tetris/\n\nPhotos via Wikimedia Commons: E60M – Sergei Frolov,Soviet calculators Collection,http://www.rk86. (CC BY-SA 3.0); Tennis_ball_01 – Fcb981 at English Wikipedia (CC BY 2.5)",
+  "tags": [
+   "tetris",
+   "tetris name",
+   "alexey pajitnov",
+   "tetromino",
+   "retro gaming",
+   "gaming history",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Did you know Tetris was half tennis? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "4 + TENNIS?",
+  "music": "sfx/wt-pulse.wav",
+  "look": "motion",
+  "theme": "retro",
+  "sources": [
+   "https://amp.cnn.com/cnn/style/article/tetris-video-game-history",
+   "https://www.dictionary.com/e/tetris/"
+  ],
+  "beats": [
+   {
+    "text": "Tetris is named after a number and a sport.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:E60M.JPG",
+     "focusY": 50,
+     "label": "4 + TENNIS?",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🧱",
+      "label": "4 + tennis?"
+     },
+     "src": "wt/wt-gaming-tetris-name-0.jpg"
+    },
+    "start": 0.25,
+    "end": 2.99
+   },
+   {
+    "text": "In nineteen eighty-four, Alexey Pajitnov made it in Moscow.",
+    "visual": {
+     "type": "number",
+     "value": 1984,
+     "raw": true,
+     "emoji": "💾",
+     "label": "Moscow"
+    },
+    "start": 2.99,
+    "end": 6.94
+   },
+   {
+    "text": "He built it on a Soviet computer, the Electronika Sixty.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:E60M.JPG",
+     "focusY": 40,
+     "label": "Electronika 60",
+     "fallback": {
+      "type": "text",
+      "text": "Electronika 60",
+      "emoji": "🖥️"
+     },
+     "src": "wt/wt-gaming-tetris-name-0.jpg"
+    },
+    "start": 6.94,
+    "end": 10.6
+   },
+   {
+    "text": "Every falling piece is made of exactly four squares.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🟦",
+      "🟦",
+      "🟦",
+      "🟦"
+     ],
+     "label": "Four squares"
+    },
+    "start": 10.6,
+    "end": 14.07
+   },
+   {
+    "text": "And tetra is the Greek word for four.",
+    "visual": {
+     "type": "text",
+     "text": "TETRA = 4",
+     "emoji": "🔢"
+    },
+    "start": 14.07,
+    "end": 16.49
+   },
+   {
+    "text": "His favourite sport was tennis.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Tennis_ball_01.jpg",
+     "focusY": 50,
+     "label": "TENNIS",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🎾",
+      "label": "Tennis"
+     },
+     "src": "wt/wt-gaming-tetris-name-1.jpg"
+    },
+    "start": 16.49,
+    "end": 18.55
+   },
+   {
+    "text": "Tetra plus tennis became Tetris.",
+    "impact": true,
+    "visual": {
+     "type": "text",
+     "text": "TETRA + TENNIS = TETRIS",
+     "emoji": "🧱"
+    },
+    "start": 18.55,
+    "end": 20.89
+   },
+   {
+    "text": "So every game of Tetris is really four plus tennis.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Tennis_ball_01.jpg",
+     "focusY": 50,
+     "label": "4 + TENNIS?",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🎾",
+      "label": "4 + tennis?"
+     },
+     "src": "wt/wt-gaming-tetris-name-1.jpg"
+    },
+    "start": 20.89,
+    "end": 24.76
+   }
+  ],
+  "audio": "audio/wt-gaming-tetris-name.mp3",
+  "captions": [
+   {
+    "word": "Tetris",
+    "start": 0.25,
+    "end": 0.613
+   },
+   {
+    "word": "is",
+    "start": 0.645,
+    "end": 0.826
+   },
+   {
+    "word": "named",
+    "start": 0.842,
+    "end": 1.159
+   },
+   {
+    "word": "after",
+    "start": 1.187,
+    "end": 1.505
+   },
+   {
+    "word": "a",
+    "start": 1.532,
+    "end": 1.668
+   },
+   {
+    "word": "number",
+    "start": 1.68,
+    "end": 2.043
+   },
+   {
+    "word": "and",
+    "start": 2.075,
+    "end": 2.302
+   },
+   {
+    "word": "a",
+    "start": 2.321,
+    "end": 2.458
+   },
+   {
+    "word": "sport.",
+    "start": 2.469,
+    "end": 2.787
+   },
+   {
+    "word": "In",
+    "start": 2.995,
+    "end": 3.205
+   },
+   {
+    "word": "nineteen",
+    "start": 3.223,
+    "end": 3.748
+   },
+   {
+    "word": "eighty-four,",
+    "start": 3.793,
+    "end": 4.423
+   },
+   {
+    "word": "Alexey",
+    "start": 4.478,
+    "end": 4.898
+   },
+   {
+    "word": "Pajitnov",
+    "start": 4.935,
+    "end": 5.459
+   },
+   {
+    "word": "made",
+    "start": 5.505,
+    "end": 5.82
+   },
+   {
+    "word": "it",
+    "start": 5.847,
+    "end": 6.057
+   },
+   {
+    "word": "in",
+    "start": 6.076,
+    "end": 6.286
+   },
+   {
+    "word": "Moscow.",
+    "start": 6.304,
+    "end": 6.724
+   },
+   {
+    "word": "He",
+    "start": 6.94,
+    "end": 7.137
+   },
+   {
+    "word": "built",
+    "start": 7.154,
+    "end": 7.498
+   },
+   {
+    "word": "it",
+    "start": 7.528,
+    "end": 7.725
+   },
+   {
+    "word": "on",
+    "start": 7.742,
+    "end": 7.939
+   },
+   {
+    "word": "a",
+    "start": 7.956,
+    "end": 8.104
+   },
+   {
+    "word": "Soviet",
+    "start": 8.117,
+    "end": 8.51
+   },
+   {
+    "word": "computer,",
+    "start": 8.544,
+    "end": 9.036
+   },
+   {
+    "word": "the",
+    "start": 9.079,
+    "end": 9.325
+   },
+   {
+    "word": "Electronika",
+    "start": 9.346,
+    "end": 9.986
+   },
+   {
+    "word": "Sixty.",
+    "start": 10.042,
+    "end": 10.386
+   },
+   {
+    "word": "Every",
+    "start": 10.596,
+    "end": 10.944
+   },
+   {
+    "word": "falling",
+    "start": 10.974,
+    "end": 11.421
+   },
+   {
+    "word": "piece",
+    "start": 11.46,
+    "end": 11.807
+   },
+   {
+    "word": "is",
+    "start": 11.838,
+    "end": 12.036
+   },
+   {
+    "word": "made",
+    "start": 12.053,
+    "end": 12.351
+   },
+   {
+    "word": "of",
+    "start": 12.377,
+    "end": 12.576
+   },
+   {
+    "word": "exactly",
+    "start": 12.593,
+    "end": 13.04
+   },
+   {
+    "word": "four",
+    "start": 13.079,
+    "end": 13.377
+   },
+   {
+    "word": "squares.",
+    "start": 13.403,
+    "end": 13.85
+   },
+   {
+    "word": "And",
+    "start": 14.069,
+    "end": 14.298
+   },
+   {
+    "word": "tetra",
+    "start": 14.318,
+    "end": 14.638
+   },
+   {
+    "word": "is",
+    "start": 14.666,
+    "end": 14.849
+   },
+   {
+    "word": "the",
+    "start": 14.865,
+    "end": 15.093
+   },
+   {
+    "word": "Greek",
+    "start": 15.113,
+    "end": 15.433
+   },
+   {
+    "word": "word",
+    "start": 15.461,
+    "end": 15.736
+   },
+   {
+    "word": "for",
+    "start": 15.76,
+    "end": 15.988
+   },
+   {
+    "word": "four.",
+    "start": 16.008,
+    "end": 16.283
+   },
+   {
+    "word": "His",
+    "start": 16.487,
+    "end": 16.727
+   },
+   {
+    "word": "favourite",
+    "start": 16.748,
+    "end": 17.276
+   },
+   {
+    "word": "sport",
+    "start": 17.322,
+    "end": 17.658
+   },
+   {
+    "word": "was",
+    "start": 17.688,
+    "end": 17.928
+   },
+   {
+    "word": "tennis.",
+    "start": 17.949,
+    "end": 18.333
+   },
+   {
+    "word": "Tetra",
+    "start": 18.546,
+    "end": 18.923
+   },
+   {
+    "word": "plus",
+    "start": 18.956,
+    "end": 19.278
+   },
+   {
+    "word": "tennis",
+    "start": 19.306,
+    "end": 19.737
+   },
+   {
+    "word": "became",
+    "start": 19.774,
+    "end": 20.205
+   },
+   {
+    "word": "Tetris.",
+    "start": 20.242,
+    "end": 20.672
+   },
+   {
+    "word": "So",
+    "start": 20.89,
+    "end": 21.082
+   },
+   {
+    "word": "every",
+    "start": 21.099,
+    "end": 21.436
+   },
+   {
+    "word": "game",
+    "start": 21.465,
+    "end": 21.754
+   },
+   {
+    "word": "of",
+    "start": 21.779,
+    "end": 21.972
+   },
+   {
+    "word": "Tetris",
+    "start": 21.989,
+    "end": 22.374
+   },
+   {
+    "word": "is",
+    "start": 22.407,
+    "end": 22.6
+   },
+   {
+    "word": "really",
+    "start": 22.617,
+    "end": 23.002
+   },
+   {
+    "word": "four",
+    "start": 23.035,
+    "end": 23.324
+   },
+   {
+    "word": "plus",
+    "start": 23.349,
+    "end": 23.638
+   },
+   {
+    "word": "tennis.",
+    "start": 23.663,
+    "end": 24.048
+   }
+  ],
+  "durationInSeconds": 24.76,
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 2.89,
+    "visual": {
+     "type": "photo",
+     "commons": "File:E60M.JPG",
+     "focusY": 50,
+     "label": "4 + TENNIS?",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🧱",
+      "label": "4 + tennis?"
+     },
+     "src": "wt/wt-gaming-tetris-name-0.jpg"
+    }
+   },
+   {
+    "start": 2.89,
+    "end": 6.84,
+    "visual": {
+     "type": "number",
+     "value": 1984,
+     "raw": true,
+     "emoji": "💾",
+     "label": "Moscow"
+    }
+   },
+   {
+    "start": 6.84,
+    "end": 10.5,
+    "visual": {
+     "type": "photo",
+     "commons": "File:E60M.JPG",
+     "focusY": 40,
+     "label": "Electronika 60",
+     "fallback": {
+      "type": "text",
+      "text": "Electronika 60",
+      "emoji": "🖥️"
+     },
+     "src": "wt/wt-gaming-tetris-name-0.jpg"
+    }
+   },
+   {
+    "start": 10.5,
+    "end": 13.97,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🟦",
+      "🟦",
+      "🟦",
+      "🟦"
+     ],
+     "label": "Four squares"
+    }
+   },
+   {
+    "start": 13.97,
+    "end": 16.39,
+    "visual": {
+     "type": "text",
+     "text": "TETRA = 4",
+     "emoji": "🔢"
+    }
+   },
+   {
+    "start": 16.39,
+    "end": 18.45,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Tennis_ball_01.jpg",
+     "focusY": 50,
+     "label": "TENNIS",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🎾",
+      "label": "Tennis"
+     },
+     "src": "wt/wt-gaming-tetris-name-1.jpg"
+    }
+   },
+   {
+    "start": 18.45,
+    "end": 20.79,
+    "visual": {
+     "type": "text",
+     "text": "TETRA + TENNIS = TETRIS",
+     "emoji": "🧱"
+    }
+   },
+   {
+    "start": 20.79,
+    "end": 24.76,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Tennis_ball_01.jpg",
+     "focusY": 50,
+     "label": "4 + TENNIS?",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🎾",
+      "label": "4 + tennis?"
+     },
+     "src": "wt/wt-gaming-tetris-name-1.jpg"
+    }
+   }
+  ],
+  "title": "Tetris Is Named After a Number and a Sport 🧱 #shorts",
+  "script": "Tetris is named after a number and a sport. In nineteen eighty-four, Alexey Pajitnov made it in Moscow. He built it on a Soviet computer, the Electronika Sixty. Every falling piece is made of exactly four squares. And tetra is the Greek word for four. His favourite sport was tennis. Tetra plus tennis became Tetris. So every game of Tetris is really four plus tennis.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "qa": {
+  "lufs": -23.7,
+  "truePeak": -3.9,
+  "lra": 2.9,
+  "normalized": true,
+  "frozenShare": 0.008,
+  "longestFreezeSec": 0.2,
+  "frame0Luma": 72.7,
+  "hasAudio": true,
+  "durationSec": 24.8,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "scheduledFor": "2026-12-21T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "UP9-kkVjgiw",
+  "at": "2026-12-21T13:01"
+ }
+}
