@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-21 21:01
+# Zuschauer-Kommentare – Stand 2026-12-21 21:39
 
-Letzte 21 Tage, ohne unsere eigenen. 132 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 132 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -167,7 +167,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 - 2026-12-21 · Flag Quiz #25: Which One Is the Netherlands? First · @Dramion_xd **[OFFEN]** · id `Ugxr-_C4oP2SdBtZAyR4AaABAg`  
   „Team Netherlands  👇“
-- 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @Joasim-u8n **[OFFEN]** · id `Ugxo9Z4m1qTwgbQ8ZWh4AaABAg`  
+- 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @Joasim-u8n · id `Ugxo9Z4m1qTwgbQ8ZWh4AaABAg`  
   „🇦🇱“
 - 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @LiannaMujovic · id `UgzXztUe_UOB5yfFJ394AaABAg`  
   „Albania,🇦🇱🇦🇱🇦🇱“
