@@ -1505,3 +1505,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Gemini hat Zombie- und Kreuzfahrt-Folge ganz angesehen: autopilot/analytics/watched/0qQgXuCo-u4.md und XT-ncfSAjTI.md (neue Zeile „story: <link>“ in watch_requests.txt = ganzes Video).
 - Entstanden sind die Folgen mit Claude Code auf dem Mac des Besitzers; der Code liegt NICHT im Repo. Prompt + Drehbuch für die nächste Folge („Broken Midnight“, Ziel 30.12. 14:00): docs/countryballs/folge-neujahr-prompt.md. Schritt 6 darin sichert den Code auf Branch `countryballs-engine`; danach können neue Folgen hier gebaut werden.
 - Ziel: Ø angesehen ≥ 30 % (Zombie 23,7 %, Cruise 19,4 %). Cruise verlor 40 % in den ersten 21 s → keine Titelkarte/Rückblende am Anfang. Longs macht weiter der Besitzer.
+
+## 2026-12-22 – Research
+- Report 21.12. 20:08: **429 Abos (+3 in ≈ 28 h)** bei ≈ 5.500 neuen Views = **≈ 0,55 Abos/1k**. Das Ziel von 500 bis 31.12. ist nicht mehr erreichbar, neues Zwischenziel 450. Seit 21.12. gibt es eine bestätigte YouTube-Shorts-Störung, deshalb wird nichts gestrichen.
+- Shorts 14.–18.12. (≥ 3 T, n = 12): Median ≈ 1.825. Nach 1 T: FD #24 Romania 3.368 · WC #8 2.631 · UD #10 2.216. Zoom #1 1.176 nach 5 h.
+- **E48 Flag Detective ✗** (1.174 / 1.042 / 1.314, Ø angesehen 60–70 %): Format beendet. MS verliert in Runde 1 38–43 Prozentpunkte (höchster Wert) → Runde 1 mit bekanntem Land.
+- E60 wird auf 27./28.12. und Shape #1 angewendet (VN/GR/MX/CM). Block 30.12.–1.1.: Zoom #7, Flashlight #9/#10, Blitz #6 „Last Flag Quiz of 2026“, Shape #2, Blitz #7 „Start 2027“. vidIQ nicht genutzt (0 Guthaben bis 2.1.).
