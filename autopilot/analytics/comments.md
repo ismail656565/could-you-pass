@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-22 02:14
+# Zuschauer-Kommentare – Stand 2026-12-22 06:18
 
-Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (55)
+## SCORE (54)
 
 - 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
   „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
@@ -158,12 +158,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4 yes!“
 - 2026-12-01 · Missing Symbol Flag Quiz #5: Spot the Real Lesotho · @TuanDungNguyen-r9s · id `Ugw3nm1uDXyHiQ95YgB4AaABAg`  
   „4/4“
-- 2026-12-01 · Real or Fake Flag? #5 Can You Spot the Real South  · @hsajogio4681 · id `UgwGT06ehKNj6WGKjwV4AaABAg`  
-  „4/4“
 
-## SONSTIGES (74)
+## SONSTIGES (75)
 
-- 2026-12-21 · Flag Quiz #25: Which One Is the Netherlands? First · @Dramion_xd **[OFFEN]** · id `Ugxr-_C4oP2SdBtZAyR4AaABAg`  
+- 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ronadelrule4983 · id `UgzB2MRle6vF8aNIpmt4AaABAg`  
+  „Albinia“
+- 2026-12-21 · Flag Quiz #25: Which One Is the Netherlands? First · @Dramion_xd · id `Ugxr-_C4oP2SdBtZAyR4AaABAg`  
   „Team Netherlands  👇“
 - 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @Joasim-u8n · id `Ugxo9Z4m1qTwgbQ8ZWh4AaABAg`  
   „🇦🇱“
@@ -281,5 +281,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Saint Lucia🇱🇨🇱🇨“
 - 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @TimothySudeall · id `Ugyg7-3XYDb3xojehTt4AaABAg`  
   „I got them all right😁“
-- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @PhindileMokoena-u4r · id `UgzH3-lbeutK9MOKKoF4AaABAg.Ae0B4BMXqDDAe1FDWNAXT6`  
-  „🇱🇨“

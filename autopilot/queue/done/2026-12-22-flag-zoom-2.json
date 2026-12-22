@@ -25,7 +25,9 @@
   "title": "Guess the Flag Before It Zooms Out! #2",
   "hook": {
    "text": "GUESS BEFORE IT ZOOMS OUT",
-   "key": "zoom-before"
+   "key": "zoom-before",
+   "start": 0,
+   "end": 1.8
   },
   "timing": {
    "zoom": 3.0,
@@ -37,7 +39,8 @@
   "musicVolume": 0.08,
   "outro": {
    "text": "GOT 4/4?",
-   "sub": "FOLLOW FOR #3"
+   "sub": "FOLLOW FOR #3",
+   "start": 22.83
   },
   "rounds": [
    {
@@ -57,7 +60,14 @@
     ],
     "q": "Name this flag before it zooms out!",
     "a": "Mexico! An eagle eating a snake.",
-    "zoom": 9
+    "zoom": 9,
+    "start": 0.0,
+    "qAudio": "audio/flag-zoom-2/q1.mp3",
+    "zoomEnd": 3.0,
+    "reveal": 3.2,
+    "aAudio": "audio/flag-zoom-2/a1.mp3",
+    "aStart": 3.35,
+    "end": 5.55
    },
    {
     "level": "MEDIUM",
@@ -76,7 +86,14 @@
     ],
     "q": "Flag two. Zooming out!",
     "a": "Turkey! A star beside the moon.",
-    "zoom": 9
+    "zoom": 9,
+    "start": 5.55,
+    "qAudio": "audio/flag-zoom-2/q2.mp3",
+    "zoomEnd": 8.55,
+    "reveal": 8.75,
+    "aAudio": "audio/flag-zoom-2/a2.mp3",
+    "aStart": 8.9,
+    "end": 10.81
    },
    {
     "level": "HARD",
@@ -95,7 +112,14 @@
     ],
     "q": "Number three. Look closely!",
     "a": "India! A wheel with twenty-four spokes.",
-    "zoom": 9
+    "zoom": 9,
+    "start": 10.81,
+    "qAudio": "audio/flag-zoom-2/q3.mp3",
+    "zoomEnd": 13.81,
+    "reveal": 14.01,
+    "aAudio": "audio/flag-zoom-2/a3.mp3",
+    "aStart": 14.16,
+    "end": 16.59
    },
    {
     "level": "LEGEND",
@@ -114,8 +138,38 @@
     ],
     "q": "Last one. Legend level!",
     "a": "Belize! Woodcutters' tools. Follow for number three!",
-    "zoom": 9
+    "zoom": 9,
+    "start": 16.59,
+    "qAudio": "audio/flag-zoom-2/q4.mp3",
+    "zoomEnd": 19.59,
+    "reveal": 19.79,
+    "aAudio": "audio/flag-zoom-2/a4.mp3",
+    "aStart": 19.94,
+    "end": 22.83
    }
-  ]
+  ],
+  "durationInSeconds": 23.83
+ },
+ "qa": {
+  "lufs": -19.0,
+  "truePeak": -3.4,
+  "lra": 2.9,
+  "normalized": true,
+  "frozenShare": 0.331,
+  "longestFreezeSec": 2.4,
+  "frame0Luma": 92.9,
+  "hasAudio": true,
+  "durationSec": 23.9,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-22T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "vyUZVMhTimo",
+  "at": "2026-12-22T06:20"
  }
 }

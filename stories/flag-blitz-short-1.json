@@ -1,0 +1,100 @@
+{
+ "id": "flag-blitz-short-1",
+ "type": "flagblitzshort",
+ "title": "Name All 8 Flags, 3 Seconds Each!",
+ "hook": {
+  "text": "8 FLAGS. 3 SECONDS EACH.",
+  "spoken": "Eight flags, three seconds each. Go!",
+  "key": "blitz-eight",
+  "audio": "audio/flag-blitz-short-1/hook.mp3",
+  "start": 0,
+  "end": 2.21
+ },
+ "timing": {
+  "per": 3.0,
+  "think": 2.0,
+  "outro": 1.2
+ },
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.08,
+ "outro": {
+  "text": "GOT 8/8?",
+  "sub": "FOLLOW – #2 TOMORROW",
+  "start": 24.78
+ },
+ "rounds": [
+  {
+   "level": "EASY",
+   "flag": "ar",
+   "name": "Argentina",
+   "aAudio": "audio/flag-blitz-short-1/a1.mp3",
+   "start": 0.0,
+   "reveal": 2.36,
+   "end": 3.43
+  },
+  {
+   "level": "EASY",
+   "flag": "pk",
+   "name": "Pakistan",
+   "aAudio": "audio/flag-blitz-short-1/a2.mp3",
+   "start": 3.43,
+   "reveal": 5.43,
+   "end": 6.44
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "no",
+   "name": "Norway",
+   "aAudio": "audio/flag-blitz-short-1/a3.mp3",
+   "start": 6.44,
+   "reveal": 8.44,
+   "end": 9.44
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "lt",
+   "name": "Lithuania",
+   "aAudio": "audio/flag-blitz-short-1/a4.mp3",
+   "start": 9.44,
+   "reveal": 11.44,
+   "end": 12.53
+  },
+  {
+   "level": "HARD",
+   "flag": "gy",
+   "name": "Guyana",
+   "aAudio": "audio/flag-blitz-short-1/a5.mp3",
+   "start": 12.53,
+   "reveal": 14.53,
+   "end": 15.53
+  },
+  {
+   "level": "HARD",
+   "flag": "sc",
+   "name": "Seychelles",
+   "aAudio": "audio/flag-blitz-short-1/a6.mp3",
+   "start": 15.53,
+   "reveal": 17.53,
+   "end": 18.53
+  },
+  {
+   "level": "EXPERT",
+   "flag": "sb",
+   "name": "Solomon Islands",
+   "aAudio": "audio/flag-blitz-short-1/a7.mp3",
+   "start": 18.53,
+   "reveal": 20.53,
+   "end": 21.78
+  },
+  {
+   "level": "LEGEND",
+   "flag": "er",
+   "name": "Eritrea",
+   "aAudio": "audio/flag-blitz-short-1/a8.mp3",
+   "start": 21.78,
+   "reveal": 23.78,
+   "end": 24.78
+  }
+ ],
+ "durationInSeconds": 25.98
+}
