@@ -1,27 +1,11 @@
 {
- "at": "2026-12-22T06:21:10+00:00",
+ "at": "2026-12-22T15:10:50+00:00",
  "mode": "live",
  "stopped": false,
- "ingested": 3,
- "created": [
-  {
-   "item": "upside-down-11",
-   "dueAt": "2026-12-22T11:00:00.000Z",
-   "status": "scheduled"
-  },
-  {
-   "item": "flag-blitz-short-1",
-   "dueAt": "2026-12-22T16:00:00.000Z",
-   "status": "scheduled"
-  },
-  {
-   "item": "flag-zoom-2",
-   "dueAt": "2026-12-22T20:00:00.000Z",
-   "status": "scheduled"
-  }
- ],
+ "ingested": 0,
+ "created": [],
  "planned": [],
- "queued": 0,
+ "queued": 2,
  "errors": [],
  "channel": {
   "isDisconnected": false,
@@ -30,21 +14,17 @@
  },
  "rate": {
   "15m": {
-   "remaining": 138,
-   "resetSec": 897
+   "remaining": 144,
+   "resetSec": 899
   },
   "24h": {
-   "remaining": 566,
-   "resetSec": 1662
+   "remaining": 594,
+   "resetSec": 86399
   },
   "30d": {
-   "remaining": 765,
-   "resetSec": 2011605
-  },
-  "1m": {
-   "remaining": 27,
-   "resetSec": 58
+   "remaining": 759,
+   "resetSec": 1979828
   }
  },
- "requests": 15
+ "requests": 6
 }

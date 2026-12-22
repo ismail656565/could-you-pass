@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-22 06:18
+# Zuschauer-Kommentare – Stand 2026-12-22 15:10
 
-Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (54)
+## SCORE (53)
 
 - 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
   „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
@@ -156,14 +156,14 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „3/4“
 - 2026-12-01 · Flag Quiz #9: Which One Is Jordan? The Last One Is · @Imba4kaOo · id `UgxEW4_EQCZIt5Na7tB4AaABAg`  
   „4/4 yes!“
-- 2026-12-01 · Missing Symbol Flag Quiz #5: Spot the Real Lesotho · @TuanDungNguyen-r9s · id `Ugw3nm1uDXyHiQ95YgB4AaABAg`  
-  „4/4“
 
-## SONSTIGES (75)
+## SONSTIGES (76)
 
+- 2026-12-22 · XT-ncfSAjTI · @manuelrosa7502 **[OFFEN]** · id `UgzFj_fv3Tc_OuW8v1B4AaABAg`  
+  „I think its meme version“
 - 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ronadelrule4983 · id `UgzB2MRle6vF8aNIpmt4AaABAg`  
   „Albinia“
-- 2026-12-21 · Flag Quiz #25: Which One Is the Netherlands? First · @Dramion_xd · id `Ugxr-_C4oP2SdBtZAyR4AaABAg`  
+- 2026-12-21 · Flag Quiz #25: Which One Is the Netherlands? First · @Drashion_xd · id `Ugxr-_C4oP2SdBtZAyR4AaABAg`  
   „Team Netherlands  👇“
 - 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @Joasim-u8n · id `Ugxo9Z4m1qTwgbQ8ZWh4AaABAg`  
   „🇦🇱“
@@ -279,5 +279,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I got them all“
 - 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @MeenakshiBalaji-u2x · id `UgxVU-yuddS5VRUfS1N4AaABAg`  
   „Saint Lucia🇱🇨🇱🇨“
-- 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @TimothySudeall · id `Ugyg7-3XYDb3xojehTt4AaABAg`  
-  „I got them all right😁“
