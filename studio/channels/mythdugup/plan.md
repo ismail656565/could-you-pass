@@ -1,7 +1,7 @@
-# Plan 2026-12-21
-Data (stats 21.12. 17:43 UTC): all-time best "Everyone Said Troy Was a Myth" 912. LEGEND PROVEN tail: Sutton Hoo 99 (~2 days), Göbekli Tepe 77 (~1 day), Herculaneum 48, House of David 15, Noah 12. News-long task: 13 longs, all 0–7 views (new one 21.12.: Binance, scheduled).
-Verdict: the last two shorts reached the feed (77–99) but still stay far below 100 avg at 72 h → LEGEND PROVEN stays FAILED. AGE-CONTRAST first frame (044): 77 at 1 day, no visible lift. MYTH BUSTED starts TODAY (045 Viking horns 21.12. 19:30, one day earlier than planned) and decides the restart (~26.12.).
-Competitors (21.12. scan, thumbnails looked at): Stefan Milo 10.6× (skull vs. building, two age numbers), World of Antiquity 5.1× "10 Ancient History Myths Busted" (thumb = two words "GAME OVER"), toldinstone 2.5×. All are longs, same IDs as yesterday – no new adoption.
+# Plan 2026-12-22
+Data (stats 22.12. 12:01 UTC): all-time best "Everyone Said Troy Was a Myth" 912. LEGEND PROVEN tail: Mycenae 116, Sutton Hoo 100, Göbekli Tepe 78, Herculaneum 49. MYTH BUSTED #1 Viking horns 28 at ~17 h (gate needs ≥ 30 at ≥ 24 h – not decidable yet); 046 gladiators and 047 Napoleon uploaded and scheduled (0 = not public yet). News-long task: 13 longs, all 0–7 views.
+Verdict: nothing decidable today. MYTH BUSTED (045–047) decides the restart (~26.12.). Viking horns 28 at 17 h is in line with the LEGEND PROVEN tail (shorts here need ~2 days to reach the feed), so no early stop.
+Competitors (22.12. scan, thumbnails looked at): Stefan Milo 10.7× (skull vs. building, two age numbers), Logically Answered 9.0× "The Temu Situation Gets Worse…", World of Antiquity 5.1× "10 Ancient History Myths Busted" (two words "GAME OVER"), toldinstone 2.5×. All longs, same IDs – no new adoption; the World of Antiquity myths pattern remains the base of MYTH BUSTED (own myths only).
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -24,7 +24,7 @@ Competitors (21.12. scan, thumbnails looked at): Stefan Milo 10.6× (skull vs. b
 - Real people: generic figures/text only.
 
 ## Queue
-045-viking-horns (21.12.), 046-gladiator-death (22.12.) uploaded; 047-napoleon-height written (23.12.). Next writer number = 048 (24.12.).
+045-viking-horns public (21.12.), 046-gladiator-death + 047-napoleon-height uploaded and scheduled. Next writer number = 048 (GATED, see below).
 
 ## Next 3 episodes
 1. 048-flat-earth-middle-ages – MYTH BUSTED #4 (GATED: write ONLY if stats.md shows 045 Viking horns ≥ 30 views and the stats are from ≥ 24 h after its publish time, i.e. stats from 22.12. evening or later. No such stats yet = write nothing in this run and check again in the next one): "Medieval People Knew the Earth Was Round. Blame an 1828 Novelist. #shorts". Verify with 2 sources (Britannica / a university history page / Jeffrey Burton Russell "Inventing the Flat Earth"): educated medieval Europeans held the Earth to be a sphere (Bede, Sacrobosco "De sphaera"); Washington Irving's 1828 Columbus biography popularised the "Columbus vs flat-earthers" story. Frame 0: a flat-earth map with ships falling off + red X "MYTH"; reveal: a medieval orb drawing + green "REAL". Last line "Busted: flat-earth Middle Ages. Still true: Columbus got the size wrong." Letterpress style. 25–35 s.
