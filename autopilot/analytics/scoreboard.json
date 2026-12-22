@@ -3,9 +3,9 @@
  "groups": {
   "short.format": {
    "3 Fragen": {
-    "n": 78,
-    "avgViews": 3380,
-    "medianViews": 2410,
+    "n": 79,
+    "avgViews": 3381,
+    "medianViews": 2496,
     "bestViews": 14255,
     "stayed": 55.0,
     "avgPct": 83.5,
@@ -32,9 +32,9 @@
   },
   "short.topic": {
    "–": {
-    "n": 76,
-    "avgViews": 3408,
-    "medianViews": 2410,
+    "n": 77,
+    "avgViews": 3409,
+    "medianViews": 2496,
     "bestViews": 14255,
     "stayed": 54.9,
     "avgPct": 83.6,
@@ -70,9 +70,9 @@
   },
   "short.layout": {
    "comic": {
-    "n": 78,
-    "avgViews": 3380,
-    "medianViews": 2410,
+    "n": 79,
+    "avgViews": 3381,
+    "medianViews": 2496,
     "bestViews": 14255,
     "stayed": 55.0,
     "avgPct": 83.5,
@@ -117,9 +117,9 @@
     "subs": 101.0
    },
    "music-tension.wav": {
-    "n": 60,
-    "avgViews": 3132,
-    "medianViews": 2310,
+    "n": 61,
+    "avgViews": 3138,
+    "medianViews": 2322,
     "bestViews": 14255,
     "stayed": 54.9,
     "avgPct": 82.9,
@@ -146,9 +146,9 @@
   },
   "short.slot": {
    "21:00": {
-    "n": 24,
-    "avgViews": 2530,
-    "medianViews": 2264,
+    "n": 25,
+    "avgViews": 2567,
+    "medianViews": 2273,
     "bestViews": 5412,
     "stayed": 57.0,
     "avgPct": 82.5,
@@ -354,7 +354,7 @@
    "avgPct": 89.41,
    "subs": 4.0,
    "durationSec": 29,
-   "ageDays": 27.0,
+   "ageDays": 27.1,
    "search": null
   },
   {
@@ -772,7 +772,7 @@
    "avgPct": 70.9,
    "subs": 3.0,
    "durationSec": 29,
-   "ageDays": 21.1,
+   "ageDays": 21.2,
    "search": null
   },
   {
@@ -962,7 +962,7 @@
    "avgPct": 92.26,
    "subs": 16.0,
    "durationSec": 29,
-   "ageDays": 19.1,
+   "ageDays": 19.2,
    "search": null
   },
   {
@@ -1000,7 +1000,7 @@
    "avgPct": 69.88,
    "subs": 6.0,
    "durationSec": 49,
-   "ageDays": 18.1,
+   "ageDays": 18.2,
    "search": null
   },
   {
@@ -1019,7 +1019,7 @@
    "avgPct": 97.54,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 18.2,
+   "ageDays": 18.3,
    "search": null
   },
   {
@@ -1152,7 +1152,7 @@
    "avgPct": 89.55,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 16.2,
+   "ageDays": 16.3,
    "search": null
   },
   {
@@ -1914,6 +1914,25 @@
    "durationSec": 27,
    "ageDays": 3.0,
    "search": 76
+  },
+  {
+   "file": "2026-12-20-flag-duel-24.json",
+   "id": "flag-duel-24",
+   "videoId": "42CnElsTy8g",
+   "kind": "short",
+   "title": "Flag Quiz #24: Which One Is Romania? Can You Get 4/4? 🌍 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "21:00",
+   "publicViews": 3474.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 26,
+   "ageDays": 2.0,
+   "search": null
   },
   {
    "file": "2026-12-20-upside-down-10.json",
