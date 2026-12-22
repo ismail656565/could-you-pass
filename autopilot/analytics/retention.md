@@ -44,10 +44,6 @@ Nur Shorts mit Analytics-Daten (2–3 Tage Verzug). Zusammenhang ist kein Beweis
 
 - 2026-12-23-flag-blitz-short-2
 - 2026-12-24-flag-zoom-3
-- 2026-12-27-flag-zoom-5
-- 2026-12-28-flag-blitz-short-5
-- 2026-12-28-flag-zoom-6
-- 2026-12-28-missing-symbol-17
 - 2026-12-31-flag-duel-27
 - 2027-01-02-flag-duel-28
 - 2027-01-05-real-fake-flag-20

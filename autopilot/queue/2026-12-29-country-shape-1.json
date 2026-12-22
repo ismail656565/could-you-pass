@@ -3,7 +3,7 @@
  "publishAt": "16:00",
  "youtube": {
   "title": "Guess the Country by Its Shape #1: Can You Get 4/4? 🗺️ #shorts",
-  "description": "No flag, just the outline – name the country before time runs out 🗺️ Greece, Croatia, Laos and Cameroon.\nComment your score out of 4 👇\n\nFollow for more geography quizzes! 🌍\n\n#geographyquiz #guessthecountry #countryshapes #maps #geography #quiz #shorts\n\nMap data: Natural Earth (public domain). Flag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "No flag, just the outline – name the country before time runs out 🗺️ Vietnam, Greece, Mexico and Cameroon.\nComment your score out of 4 👇\n\nFollow for more geography quizzes! 🌍\n\n#geographyquiz #guessthecountry #countryshapes #maps #geography #quiz #shorts\n\nMap data: Natural Earth (public domain). Flag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "guess the country by its shape",
    "country shape quiz",
@@ -11,9 +11,9 @@
    "country outline quiz",
    "map quiz",
    "geography quiz",
+   "vietnam map",
    "greece map",
-   "croatia map",
-   "laos map",
+   "mexico map",
    "cameroon map",
    "shorts"
   ],
@@ -43,6 +43,25 @@
   "rounds": [
    {
     "level": "EASY",
+    "flag": "vn",
+    "name": "Vietnam",
+    "options": [
+     "Laos",
+     "Vietnam",
+     "Thailand",
+     "Myanmar"
+    ],
+    "correct": 1,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "No flag. Just the shape. Which country?",
+    "a": "Vietnam! Shaped like a long letter S.",
+    "corner": "bl"
+   },
+   {
+    "level": "MEDIUM",
     "flag": "gr",
     "name": "Greece",
     "options": [
@@ -56,46 +75,27 @@
      0.5,
      0.5
     ],
-    "q": "No flag. Just the shape. Which country?",
+    "q": "Shape two. Which country?",
     "a": "Greece! It has thousands of islands.",
     "corner": "bl"
    },
    {
-    "level": "MEDIUM",
-    "flag": "hr",
-    "name": "Croatia",
-    "options": [
-     "Croatia",
-     "Slovenia",
-     "Hungary",
-     "Austria"
-    ],
-    "correct": 0,
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "q": "Shape two. Which country?",
-    "a": "Croatia! It curls around Bosnia.",
-    "corner": "bl"
-   },
-   {
     "level": "HARD",
-    "flag": "la",
-    "name": "Laos",
+    "flag": "mx",
+    "name": "Mexico",
     "options": [
-     "Cambodia",
-     "Vietnam",
-     "Thailand",
-     "Laos"
+     "Chile",
+     "Colombia",
+     "Peru",
+     "Mexico"
     ],
     "correct": 3,
     "focus": [
      0.5,
      0.5
     ],
-    "q": "Number three. Think of Asia!",
-    "a": "Laos! It has no coastline.",
+    "q": "Number three. Look at the coasts!",
+    "a": "Mexico! That long arm is Baja California.",
     "corner": "bl"
    },
    {

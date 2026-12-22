@@ -3,17 +3,17 @@
  "publishAt": "12:00",
  "youtube": {
   "title": "Missing Symbol Flag Quiz #17: Spot the Real Cambodia – Can You Get 4/4? 🔍 #shorts",
-  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Cambodia, Burkina Faso, Azerbaijan and Grenada.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Turkey, Bangladesh, Cambodia and Grenada.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "missing symbol flag quiz",
    "flag quiz",
    "guess the flag",
    "spot the real flag",
    "cambodia flag",
-   "burkina faso flag",
-   "azerbaijan flag",
    "grenada flag",
    "geography quiz",
+   "turkey flag",
+   "bangladesh flag",
    "shorts"
   ],
   "comment": "Comment your score /4 AND your country 👇\nWhich flag symbol do YOU always forget? 🤔\nSend this to a friend who thinks they know flags 👀"
@@ -38,6 +38,42 @@
   "rounds": [
    {
     "level": "EASY",
+    "target": "TURKEY",
+    "a": {
+     "flag": "tr",
+     "name": "Turkey"
+    },
+    "b": {
+     "flag": "fake/tr-detail",
+     "name": "Turkey"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Something is missing. Which is the real Turkey?",
+     "a": "Left! The white star next to the crescent."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "MEDIUM",
+    "target": "BANGLADESH",
+    "a": {
+     "flag": "fake/bd-detail",
+     "name": "Bangladesh"
+    },
+    "b": {
+     "flag": "bd",
+     "name": "Bangladesh"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Now look closely. The real Bangladesh?",
+     "a": "Right! The red disc sits a bit closer to the pole."
+    },
+    "think": 2.1
+   },
+   {
+    "level": "HARD",
     "target": "CAMBODIA",
     "a": {
      "flag": "fake/kh-detail",
@@ -49,44 +85,8 @@
     },
     "winner": "b",
     "lines": {
-     "q": "Something is missing. Which is the real Cambodia?",
+     "q": "The real Cambodia?",
      "a": "Right! The temple, Angkor Wat."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "MEDIUM",
-    "target": "BURKINA FASO",
-    "a": {
-     "flag": "bf",
-     "name": "Burkina Faso"
-    },
-    "b": {
-     "flag": "fake/bf-detail",
-     "name": "Burkina Faso"
-    },
-    "winner": "a",
-    "lines": {
-     "q": "The real Burkina Faso?",
-     "a": "Left! The yellow star."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "AZERBAIJAN",
-    "a": {
-     "flag": "az",
-     "name": "Azerbaijan"
-    },
-    "b": {
-     "flag": "fake/az-detail",
-     "name": "Azerbaijan"
-    },
-    "winner": "a",
-    "lines": {
-     "q": "The real Azerbaijan?",
-     "a": "Left! The eight-pointed star."
     },
     "think": 1.9
    },

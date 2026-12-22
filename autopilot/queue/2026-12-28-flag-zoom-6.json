@@ -3,15 +3,15 @@
  "publishAt": "21:00",
  "youtube": {
   "title": "Zoomed In Flag Quiz #6: Only Flag Experts Get 4/4 🔎 #shorts",
-  "description": "Way too close – can you still name the flag? 🔎 Serbia, Haiti, Antigua and Barbuda and Equatorial Guinea.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "Way too close – can you still name the flag? 🔎 Philippines, Pakistan, Antigua and Barbuda and Equatorial Guinea.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "zoomed in flag quiz",
    "flag quiz",
    "guess the flag",
    "zoom quiz",
-   "guess the flag before it zooms out",
-   "serbia flag",
-   "haiti flag",
+   "hard flag quiz",
+   "philippines flag",
+   "pakistan flag",
    "antigua and barbuda flag",
    "equatorial guinea flag",
    "geography quiz",
@@ -42,40 +42,40 @@
   "rounds": [
    {
     "level": "EASY",
-    "flag": "rs",
-    "name": "Serbia",
+    "flag": "ph",
+    "name": "Philippines",
     "options": [
-     "Slovenia",
-     "Croatia",
-     "Serbia",
-     "Montenegro"
+     "Uruguay",
+     "Argentina",
+     "Philippines",
+     "Kazakhstan"
     ],
     "correct": 2,
     "focus": [
-     0.35,
+     0.13,
      0.5
     ],
     "q": "Too close to tell? Name it.",
-    "a": "Serbia! A cross on a double eagle.",
+    "a": "The Philippines! A sun with eight rays.",
     "zoom": 9
    },
    {
     "level": "MEDIUM",
-    "flag": "ht",
-    "name": "Haiti",
+    "flag": "pk",
+    "name": "Pakistan",
     "options": [
-     "Haiti",
-     "Dominica",
-     "Belize",
-     "Cuba"
+     "Pakistan",
+     "Algeria",
+     "Turkmenistan",
+     "Maldives"
     ],
     "correct": 0,
     "focus": [
-     0.5,
-     0.47
+     0.66,
+     0.42
     ],
     "q": "Flag two. Keep looking!",
-    "a": "Haiti! A palm tree and cannons.",
+    "a": "Pakistan! A white crescent and a star.",
     "zoom": 9
    },
    {

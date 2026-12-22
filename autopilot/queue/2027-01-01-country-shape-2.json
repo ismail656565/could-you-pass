@@ -1,0 +1,122 @@
+{
+ "id": "country-shape-2",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Guess the Country by Its Shape #2: First Quiz of 2027 🗺️ #shorts",
+  "description": "First quiz of 2027: no flag, just the outline 🗺️ Turkey, Philippines, Croatia and Laos.\nComment your score out of 4 👇\n\nFollow for more geography quizzes! 🌍\n\n#geographyquiz #guessthecountry #countryshapes #maps #geography #quiz #shorts\n\nMap data: Natural Earth (public domain). Flag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "guess the country by its shape",
+   "country shape quiz",
+   "guess the country",
+   "country outline quiz",
+   "map quiz",
+   "geography quiz",
+   "turkey map",
+   "philippines map",
+   "croatia map",
+   "laos map",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND where you're watching from 👇\nWhich shape should we do next? 🗺️\nHappy 2027 – tag a friend who's good with maps 👀"
+ },
+ "story": {
+  "id": "country-shape-2",
+  "type": "flagzoom",
+  "mode": "shape",
+  "title": "Guess the Country by Its Shape #2",
+  "hook": {
+   "text": "NO FLAG. JUST THE SHAPE",
+   "key": "shape-only-2"
+  },
+  "timing": {
+   "zoom": 3.0,
+   "gap": 0.2,
+   "tail": 0.25,
+   "outro": 1.0
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 4/4?",
+   "sub": "FOLLOW FOR MORE"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "tr",
+    "name": "Turkey",
+    "options": [
+     "Iran",
+     "Turkey",
+     "Syria",
+     "Georgia"
+    ],
+    "correct": 1,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "First quiz of the year. Just the shape. Which country?",
+    "a": "Turkey! It sits on two continents.",
+    "corner": "bl"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ph",
+    "name": "Philippines",
+    "options": [
+     "Indonesia",
+     "Japan",
+     "Philippines",
+     "Malaysia"
+    ],
+    "correct": 2,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Shape two. Take a guess!",
+    "a": "The Philippines! Over seven thousand islands.",
+    "corner": "tl"
+   },
+   {
+    "level": "HARD",
+    "flag": "hr",
+    "name": "Croatia",
+    "options": [
+     "Slovenia",
+     "Hungary",
+     "Serbia",
+     "Croatia"
+    ],
+    "correct": 3,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Number three. Tricky one!",
+    "a": "Croatia! It curls around Bosnia.",
+    "corner": "br"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "la",
+    "name": "Laos",
+    "options": [
+     "Laos",
+     "Cambodia",
+     "Thailand",
+     "Vietnam"
+    ],
+    "correct": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Last one. Legend level!",
+    "a": "Laos! The only landlocked country in Southeast Asia. Got all four? Go again!",
+    "corner": "bl"
+   }
+  ]
+ }
+}

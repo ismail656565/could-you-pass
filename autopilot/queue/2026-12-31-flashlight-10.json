@@ -1,0 +1,172 @@
+{
+ "id": "flashlight-10",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #10: New Year's Eve in the Dark 🔦 #shorts",
+  "description": "New Year's Eve, lights off – three hidden flags 🔦 2 flags revealed, the last one is up to YOU. Last time's mystery flag was Saudi Arabia – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for Flashlight Flag Quiz #11! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flags of the world",
+   "saudi arabia flag",
+   "canada flag",
+   "mystery flag",
+   "new year flag quiz",
+   "shorts"
+  ],
+  "comment": "Last time's mystery flag was Saudi Arabia 🇸🇦 – did you get it?\nLast mystery flag of 2026: who is it? Comment your guess 👇 Answer drops in #11!\nHappy New Year from all the countryballs 🎆"
+ },
+ "story": {
+  "id": "flashlight-10",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #10",
+  "header": "WHO'S IN THE DARK?",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "in",
+    "name": "INDIA",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "fr",
+    "name": "FRANCE",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "jp",
+    "name": "JAPAN",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "sa",
+    "name": "SAUDI ARABIA",
+    "radius": 0.075,
+    "path": [
+     [
+      0.9,
+      0.2
+     ],
+     [
+      0.65,
+      0.8
+     ],
+     [
+      0.45,
+      0.3
+     ],
+     [
+      0.22,
+      0.5
+     ],
+     [
+      0.1,
+      0.85
+     ]
+    ],
+    "lines": {
+     "q": "Last time's mystery. Did you get it?",
+     "a": "Saudi Arabia! A sword under the writing."
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "Green, white writing, a sword... Saudi Arabia!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "ca",
+    "name": "CANADA",
+    "radius": 0.07,
+    "path": [
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.3,
+      0.8
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.7,
+      0.2
+     ],
+     [
+      0.9,
+      0.85
+     ]
+    ],
+    "lines": {
+     "q": "Flag two. Any guesses?",
+     "a": "Canada! Eleven points on the leaf."
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Red, white, a leaf... Canada!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "ke",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.12,
+      0.1
+     ],
+     [
+      0.35,
+      0.6
+     ],
+     [
+      0.55,
+      0.25
+     ],
+     [
+      0.75,
+      0.9
+     ],
+     [
+      0.9,
+      0.45
+     ]
+    ],
+    "lines": {
+     "q": "Last one of the year. Watch closely!",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "Was that a shield?"
+     },
+     {
+      "who": 1,
+      "text": "My lips are sealed!"
+     }
+    ]
+   }
+  ]
+ }
+}

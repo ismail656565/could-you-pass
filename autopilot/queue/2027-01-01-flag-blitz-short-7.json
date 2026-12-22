@@ -1,0 +1,86 @@
+{
+ "id": "flag-blitz-short-7",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flag Blitz #7: 8 Flags to Start 2027 – How Many Can You Name? ⚡ #shorts",
+  "description": "First flag blitz of 2027: 8 flags, 3 seconds each ⚡ Egypt, South Korea, Bangladesh, Guyana, Namibia, Lesotho, Suriname and Eswatini.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "flag quiz",
+   "guess the flag",
+   "name the flag",
+   "3 second flag quiz",
+   "speed flag quiz",
+   "egypt flag",
+   "guyana flag",
+   "lesotho flag",
+   "eswatini flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nFirst score of 2027 – how did you start? ⚡\nChallenge a friend to beat you 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-7",
+  "type": "flagblitzshort",
+  "title": "New Year, New Flags! Flag Blitz #7",
+  "hook": {
+   "text": "NEW YEAR, NEW FLAGS",
+   "spoken": "New year, new flags. Three seconds each!",
+   "key": "blitz-start-2027"
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW FOR #8"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "eg",
+    "name": "Egypt"
+   },
+   {
+    "level": "EASY",
+    "flag": "kr",
+    "name": "South Korea"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "bd",
+    "name": "Bangladesh"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "gy",
+    "name": "Guyana"
+   },
+   {
+    "level": "HARD",
+    "flag": "na",
+    "name": "Namibia"
+   },
+   {
+    "level": "HARD",
+    "flag": "ls",
+    "name": "Lesotho"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "sr",
+    "name": "Suriname"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "sz",
+    "name": "Eswatini"
+   }
+  ]
+ }
+}

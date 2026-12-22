@@ -1,0 +1,86 @@
+{
+ "id": "flag-blitz-short-6",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Blitz #6: The Last Flag Quiz of 2026 – Name All 8 ⚡ #shorts",
+  "description": "The last flag quiz of 2026: 8 flags, 3 seconds each ⚡ Argentina, Indonesia, Poland, Panama, Latvia, Cape Verde, Barbados and Comoros.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "flag quiz",
+   "guess the flag",
+   "name the flag",
+   "3 second flag quiz",
+   "new year flag quiz",
+   "indonesia flag",
+   "poland flag",
+   "cape verde flag",
+   "comoros flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nLast score of 2026 – make it count! ⚡\nSend this to a friend before midnight 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-6",
+  "type": "flagblitzshort",
+  "title": "Last Flag Quiz of 2026! Flag Blitz #6",
+  "hook": {
+   "text": "LAST QUIZ OF 2026",
+   "spoken": "Last flag quiz of the year. Eight flags. Go!",
+   "key": "blitz-last-2026"
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW – #7 TOMORROW"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "ar",
+    "name": "Argentina"
+   },
+   {
+    "level": "EASY",
+    "flag": "id",
+    "name": "Indonesia"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "pl",
+    "name": "Poland"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "pa",
+    "name": "Panama"
+   },
+   {
+    "level": "HARD",
+    "flag": "lv",
+    "name": "Latvia"
+   },
+   {
+    "level": "HARD",
+    "flag": "cv",
+    "name": "Cape Verde"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "bb",
+    "name": "Barbados"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "km",
+    "name": "Comoros"
+   }
+  ]
+ }
+}

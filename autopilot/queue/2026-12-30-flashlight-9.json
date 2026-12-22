@@ -1,0 +1,172 @@
+{
+ "id": "flashlight-9",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #9: Name Them Before the Light Moves 🔦 #shorts",
+  "description": "A tiny light, three hidden flags – name them before the light moves on 🔦 2 flags revealed, the last one is up to YOU. Last time's mystery flag was Costa Rica – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow – Flashlight Flag Quiz #10 drops tomorrow! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flags of the world",
+   "costa rica flag",
+   "south korea flag",
+   "mystery flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Last time's mystery flag was Costa Rica 🇨🇷 – did you get it?\nWho was hiding in the dark at the end? Comment your guess 👇 Answer drops tomorrow in #10!\nSend this to someone who's great with flags 👀"
+ },
+ "story": {
+  "id": "flashlight-9",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #9",
+  "header": "WHO'S IN THE DARK?",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "de",
+    "name": "GERMANY",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "gb",
+    "name": "UK",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "nl",
+    "name": "NETHERLANDS",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "cr",
+    "name": "COSTA RICA",
+    "radius": 0.075,
+    "path": [
+     [
+      0.9,
+      0.2
+     ],
+     [
+      0.65,
+      0.8
+     ],
+     [
+      0.45,
+      0.3
+     ],
+     [
+      0.22,
+      0.5
+     ],
+     [
+      0.1,
+      0.85
+     ]
+    ],
+    "lines": {
+     "q": "Last time's mystery. Did you get it?",
+     "a": "Costa Rica! A wide red stripe in the middle."
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "Blue, white, a wide red stripe... Costa Rica!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "kr",
+    "name": "SOUTH KOREA",
+    "radius": 0.07,
+    "path": [
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.3,
+      0.8
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.7,
+      0.2
+     ],
+     [
+      0.9,
+      0.85
+     ]
+    ],
+    "lines": {
+     "q": "Flag two. Follow the light!",
+     "a": "South Korea! Four black trigrams."
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Black bars and a red-blue circle... South Korea!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "sa",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.12,
+      0.1
+     ],
+     [
+      0.35,
+      0.6
+     ],
+     [
+      0.55,
+      0.25
+     ],
+     [
+      0.75,
+      0.9
+     ],
+     [
+      0.9,
+      0.45
+     ]
+    ],
+    "lines": {
+     "q": "Final flag. Don't blink!",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "Too dark for me!"
+     },
+     {
+      "who": 0,
+      "text": "I'm saying nothing!"
+     }
+    ]
+   }
+  ]
+ }
+}
