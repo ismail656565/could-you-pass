@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-21T21:20",
+ "fetched": "2026-12-22T12:44",
  "channel": "WILDLY TRUE",
  "subscribers": "62",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 7466,
-    "engagedViews": 2958
+    "views": 7395,
+    "engagedViews": 2925
    },
    {
     "country": "PH",
@@ -83,23 +83,23 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 13040,
-    "engagedViews": 4588
+    "views": 12847,
+    "engagedViews": 4506
    },
    {
     "deviceType": "TABLET",
-    "views": 2321,
-    "engagedViews": 906
+    "views": 2300,
+    "engagedViews": 895
    },
    {
     "deviceType": "TV",
-    "views": 1115,
-    "engagedViews": 593
+    "views": 1107,
+    "engagedViews": 587
    },
    {
     "deviceType": "DESKTOP",
-    "views": 671,
-    "engagedViews": 324
+    "views": 664,
+    "engagedViews": 322
    }
   ],
   "ageGroups": [
@@ -141,7 +141,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 25,
-   "publicViews": "12",
+   "publicViews": "13",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +165,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 27,
-   "publicViews": "1418",
+   "publicViews": "1431",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -703,7 +703,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 25,
-   "publicViews": "1088",
+   "publicViews": "1091",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1235,9 +1235,10 @@
     ]
    ],
    "trafficSources": {
-    "SHORTS": 68,
+    "SHORTS": 67,
     "YT_SEARCH": 3,
-    "SUBSCRIBER": 1
+    "SUBSCRIBER": 1,
+    "NO_LINK_OTHER": 0
    },
    "durationSec": 25,
    "publicViews": "81",
@@ -2310,14 +2311,14 @@
     ]
    ],
    "trafficSources": {
-    "SHORTS": 202,
+    "SHORTS": 203,
     "YT_SEARCH": 30,
     "SUBSCRIBER": 1,
     "YT_OTHER_PAGE": 1,
     "NO_LINK_OTHER": 0
    },
    "durationSec": 31,
-   "publicViews": "237",
+   "publicViews": "238",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2848,12 +2849,7 @@
      0.336
     ]
    ],
-   "trafficSources": {
-    "SHORTS": 611,
-    "YT_SEARCH": 12,
-    "NO_LINK_OTHER": 0,
-    "YT_OTHER_PAGE": 0
-   },
+   "trafficError": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2020-01-01&endDate=2026-12-22&metric",
    "durationSec": 32,
    "publicViews": "624",
    "status": {
@@ -3394,7 +3390,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 29,
-   "publicViews": "660",
+   "publicViews": "662",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -4471,7 +4467,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 30,
-   "publicViews": "1280",
+   "publicViews": "1281",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -4544,7 +4540,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 23,
-   "publicViews": "1205",
+   "publicViews": "1206",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -5102,7 +5098,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 27,
-   "publicViews": "141",
+   "publicViews": "149",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
