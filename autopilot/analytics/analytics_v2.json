@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T16:40",
+ "built": "2026-12-22T17:54",
  "notes": {
   "impressions/ctr": "unavailable – YouTube Analytics liefert im bestehenden Abruf HttpError 400; Werte nur aus Studio-Screenshots (learnings.md)",
   "shares": "unavailable – wird im bestehenden Abruf nicht abgefragt",
@@ -9,8 +9,8 @@
  "formatSummary": {
   "flagduel": {
    "uploads": 22,
-   "median72h": 2546,
-   "median72hN": 21,
+   "median72h": 2500.0,
+   "median72hN": 22,
    "avgStayed": 0.554,
    "subsPer1k": 1.0
   },
@@ -576,7 +576,7 @@
    "title": "Flashlight Flag Quiz #3: Can You Name All 3 Flags in the Dark? 🔦 #shorts",
    "published": "2026-12-21T20:00:37Z",
    "lengthSec": 29,
-   "publicViews": "1385",
+   "publicViews": "1412",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -591,7 +591,7 @@
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": 1385,
+    "24h": 1412,
     "72h": "unavailable",
     "7d": "unavailable",
     "14d": "unavailable"
@@ -663,7 +663,7 @@
    "title": "Upside Down Flag Quiz #11: Spot the Real South Korea – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-22T11:00:29Z",
    "lengthSec": 26,
-   "publicViews": "1258",
+   "publicViews": "1861",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -701,7 +701,7 @@
    "title": "Upside Down Flag Quiz #10: Spot the Real Australia – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-20T11:00:29Z",
    "lengthSec": 29,
-   "publicViews": "2281",
+   "publicViews": "2299",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -717,7 +717,7 @@
    "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 2216,
-    "72h": 2281,
+    "72h": 2299,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -1372,7 +1372,7 @@
    "title": "Real or Fake Flag? #17 Spot the Real Mexico – You Asked for It 🧐 #shorts",
    "published": "2026-12-19T20:00:21Z",
    "lengthSec": 27,
-   "publicViews": "2526",
+   "publicViews": "2527",
    "views": 1810,
    "engagedViews": 1044,
    "stayedToWatch": 0.577,
@@ -1395,8 +1395,8 @@
    },
    "viewsAt": {
     "24h": 1841,
-    "72h": 2526,
-    "7d": "unavailable",
+    "72h": 2527,
+    "7d": 2527,
     "14d": "unavailable"
    }
   },
@@ -1417,7 +1417,7 @@
    "title": "Zoomed In Flag Quiz #1: Can You Guess It Before It Zooms Out? 🔎 #shorts",
    "published": "2026-12-21T15:00:18Z",
    "lengthSec": 23,
-   "publicViews": "1683",
+   "publicViews": "1898",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -1432,7 +1432,7 @@
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": 1683,
+    "24h": 1898,
     "72h": "unavailable",
     "7d": "unavailable",
     "14d": "unavailable"
@@ -1584,7 +1584,7 @@
    "title": "Flag Quiz #25: Which One Is the Netherlands? First to 4/4 Wins 🌍 #shorts",
    "published": "2026-12-21T11:00:40Z",
    "lengthSec": 26,
-   "publicViews": "1276",
+   "publicViews": "1293",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -1599,8 +1599,8 @@
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": 1276,
-    "72h": "unavailable",
+    "24h": 1293,
+    "72h": 1293,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -1934,7 +1934,7 @@
    "title": "Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡ #shorts",
    "published": "2026-12-22T15:00:05Z",
    "lengthSec": 27,
-   "publicViews": "11",
+   "publicViews": "481",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -2127,7 +2127,7 @@
    "title": "Flag Detective #1: Can You Solve All 5 Cases? 🔎 #shorts",
    "published": "2026-12-15T15:00:13Z",
    "lengthSec": 28,
-   "publicViews": "1176",
+   "publicViews": "1177",
    "views": 1166,
    "engagedViews": 616,
    "stayedToWatch": 0.528,
@@ -2144,8 +2144,8 @@
    "viewsAt": {
     "24h": 1065,
     "72h": 1159,
-    "7d": 1176,
-    "14d": 1176
+    "7d": 1177,
+    "14d": 1177
    }
   },
   {
@@ -2672,7 +2672,7 @@
    "title": "Flag Quiz #5: Which One Is Liberia? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-11-26T17:47:38Z",
    "lengthSec": 29,
-   "publicViews": "4135",
+   "publicViews": "4137",
    "views": 4135,
    "engagedViews": 2411,
    "stayedToWatch": 0.583,
@@ -3019,7 +3019,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #shorts",
    "published": "2026-12-14T15:00:23Z",
    "lengthSec": 27,
-   "publicViews": "2615",
+   "publicViews": "2616",
    "views": 2608,
    "engagedViews": 1330,
    "stayedToWatch": 0.51,
@@ -3037,7 +3037,7 @@
     "24h": 1814,
     "72h": 2555,
     "7d": 2612,
-    "14d": 2615
+    "14d": 2616
    }
   },
   {
@@ -3095,7 +3095,7 @@
    "title": "Real or Fake Flag? #14 Asia Edition – You Asked for It 🧐 #shorts",
    "published": "2026-12-12T20:00:29Z",
    "lengthSec": 27,
-   "publicViews": "2547",
+   "publicViews": "2550",
    "views": 2544,
    "engagedViews": 1195,
    "stayedToWatch": 0.47,
@@ -3113,7 +3113,7 @@
     "24h": 2382,
     "72h": 2497,
     "7d": 2542,
-    "14d": 2547
+    "14d": 2550
    }
   },
   {
@@ -3531,7 +3531,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #7 Spot the Real Ukraine 🎨 #shorts",
    "published": "2026-12-18T15:00:16Z",
    "lengthSec": 26,
-   "publicViews": "1870",
+   "publicViews": "1873",
    "views": 1645,
    "engagedViews": 806,
    "stayedToWatch": 0.49,
@@ -3555,7 +3555,7 @@
    "viewsAt": {
     "24h": 1211,
     "72h": 1843,
-    "7d": 1870,
+    "7d": 1873,
     "14d": "unavailable"
    }
   },
@@ -3978,7 +3978,7 @@
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": "unavailable",
+    "24h": 0,
     "72h": "unavailable",
     "7d": "unavailable",
     "14d": "unavailable"

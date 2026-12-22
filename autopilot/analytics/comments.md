@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-22 16:40
+# Zuschauer-Kommentare – Stand 2026-12-22 17:53
 
-Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (53)
+## SCORE (52)
 
 - 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
   „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
@@ -154,8 +154,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-12-01 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @kaziabraz. · id `UgyPX2Kb_-_yGPTVJ2R4AaABAg`  
   „3/4“
-- 2026-12-01 · Flag Quiz #9: Which One Is Jordan? The Last One Is · @Imba4kaOo · id `UgxEW4_EQCZIt5Na7tB4AaABAg`  
-  „4/4 yes!“
 
 ## SONSTIGES (76)
 

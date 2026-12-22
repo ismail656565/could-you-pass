@@ -1,4 +1,4 @@
-# Scoreboard – Stand 2026-12-22T15:10 (434 Abos)
+# Scoreboard – Stand 2026-12-22T17:53 (434 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
@@ -8,7 +8,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 78 | 3379 | 2410 | 14255 | 55.0 | 83.5 | 446.0 |
+| 3 Fragen | 78 | 3380 | 2410 | 14255 | 55.0 | 83.5 | 446.0 |
 | Wahr/Falsch | 1 | 135 | 135 | 135 | 51.1 | 56.0 | 0 |
 | Ersatz-Generator (1 Frage) | 1 | 0 | 0 | 0 | – | 0.0 | 0 |
 
@@ -16,7 +16,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 76 | 3407 | 2410 | 14255 | 54.9 | 83.6 | 436.0 |
+| – | 76 | 3408 | 2410 | 14255 | 54.9 | 83.6 | 436.0 |
 | WHO'S IN THE DARK? | 2 | 2302 | 2302 | 2500 | 58.9 | 79.3 | 10.0 |
 | TRUE OR FALSE? | 1 | 135 | 135 | 135 | 51.1 | 56.0 | 0 |
 | TRIVIA | 1 | 0 | 0 | 0 | – | 0.0 | 0 |
@@ -25,7 +25,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 78 | 3379 | 2410 | 14255 | 55.0 | 83.5 | 446.0 |
+| comic | 78 | 3380 | 2410 | 14255 | 55.0 | 83.5 | 446.0 |
 | tvshow | 1 | 135 | 135 | 135 | 51.1 | 56.0 | 0 |
 | exam | 1 | 0 | 0 | 0 | – | 0.0 | 0 |
 
@@ -35,18 +35,18 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | brain-pulse.wav | 3 | 9948 | 8836 | 14248 | 55.5 | 93.1 | 101.0 |
 | game-show.wav | 13 | 3113 | 2602 | 8674 | 56.9 | 80.8 | 86.0 |
-| music-tension.wav | 60 | 3132 | 2302 | 14255 | 54.9 | 82.9 | 254.0 |
+| music-tension.wav | 60 | 3132 | 2310 | 14255 | 54.9 | 82.9 | 254.0 |
 | ladder-groove.wav | 1 | 1889 | 1889 | 1889 | 44.4 | 64.2 | 1.0 |
-| – | 3 | 1198 | 1176 | 1373 | 50.0 | 64.9 | 4.0 |
+| – | 3 | 1198 | 1177 | 1373 | 50.0 | 64.9 | 4.0 |
 
 ### Shorts nach Sendezeit
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | 15:00 | 2 | 9546 | 9546 | 10488 | 52.8 | 93.5 | 43.0 |
-| 12:00 | 24 | 4093 | 2572 | 14248 | 55.4 | 84.0 | 188.0 |
+| 12:00 | 24 | 4094 | 2572 | 14248 | 55.4 | 84.0 | 188.0 |
 | 18:00 | 3 | 4004 | 2500 | 8265 | 54.7 | 77.7 | 25.0 |
-| 21:00 | 24 | 2529 | 2264 | 5412 | 57.0 | 82.5 | 101.0 |
+| 21:00 | 24 | 2530 | 2264 | 5412 | 57.0 | 82.5 | 101.0 |
 | 16:00 | 25 | 2818 | 2103 | 14255 | 52.4 | 79.1 | 78.0 |
 | 14:00 | 2 | 1607 | 1607 | 2030 | 56.4 | 84.3 | 11.0 |
 
