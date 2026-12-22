@@ -190,7 +190,7 @@ EPISODE = dict(
             ('L2', 720, 1500, 2300), ('L2.end', 720, 1700, 1900),
             ('L3', 720, 1250, 1800), ('L3.end', 720, 1150, 1600),
             ('L4', 720, 1300, 2450), ('L4.end', 720, 1250, 2200),
-            ('L5', 720, 1180, 2300), ('L5:another', 720, 1200, 2450), ('END', 720, 1200, 2250)],
+            ('L5', 720, 1180, 2300), ('L5:another', 720, 1240, 2450), ('END', 720, 1200, 2250)],
     cards=[dict(at=0, until='L1', text="NOT THE WATER", size=88, x=540, y=300, rot=-3, **YEL),
            dict(at='L1', until='L2', text="NERVES", size=120, x=540, y=300, rot=2, **YEL),
            dict(at='L4', until='L5', text="STAYS SMOOTH", size=88, x=540, y=300, rot=-2, **YEL)],
