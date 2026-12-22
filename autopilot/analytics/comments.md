@@ -1,4 +1,4 @@
-# Zuschauer-Kommentare – Stand 2026-12-22 15:49
+# Zuschauer-Kommentare – Stand 2026-12-22 16:40
 
 Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
@@ -273,7 +273,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I got the china I asked for“
 - 2026-12-05 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MichelleFitzgerald-po6fv · id `UgyzcRMRtaz5ynnljiF4AaABAg`  
   „I got em all correct thank you for this quick quiz😊“
-- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @ILoveTrainsAndBins · id `Ugy-kDdsqOr5_SeLr3N4AaABAg`  
+- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @BinsAndTrains · id `Ugy-kDdsqOr5_SeLr3N4AaABAg`  
   „St Lucia is the correct answer“
 - 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @Goose4758Leo · id `UgzSh5FqLlg4DyiMBpl4AaABAg`  
   „I got them all“
