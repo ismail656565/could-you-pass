@@ -1,0 +1,1701 @@
+{
+ "title": "The AI Freeze Lawsuit",
+ "mood": "tense",
+ "cast": {
+  "ag": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#2B3A55",
+   "tie": "#B03A2E",
+   "hair": "short",
+   "hair_col": "#1C1B22",
+   "glasses": true
+  },
+  "judge": {
+   "skin": "brown",
+   "outfit": "suit",
+   "color": "#1E1E24",
+   "tie": "#3A3A3A",
+   "hair": "short",
+   "hair_col": "#BFBFBF",
+   "glasses": true
+  },
+  "exec": {
+   "skin": "fair",
+   "outfit": "sweater",
+   "color": "#3E5A7A",
+   "hair": "slick",
+   "hair_col": "#6B5A44"
+  },
+  "exec2": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "tie": "#C9A227",
+   "hair": "short",
+   "hair_col": "#2A2A2A",
+   "beard": true
+  },
+  "engineer": {
+   "skin": "olive",
+   "outfit": "hoodie",
+   "color": "#4A5D3A",
+   "hair": "curly",
+   "hair_col": "#2A2A2A",
+   "glasses": true
+  },
+  "senator": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#24324A",
+   "tie": "#2F5E8C",
+   "hair": "short",
+   "hair_col": "#5A4A3A"
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "skyline",
+   "time": "day",
+   "tag": "DECEMBER 16 · RHODE ISLAND",
+   "s": [
+    0
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "FREEZE AI?",
+     "at": "freeze",
+     "color": "red"
+    }
+   ],
+   "s": [
+    1
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "OPENAI",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "GOOGLE",
+     "at": 0.15
+    },
+    {
+     "name": "phone",
+     "label": "META",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "ANTHROPIC",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "SPACEX",
+     "at": 0.2
+    },
+    {
+     "name": "warning",
+     "label": "4 FROM CHINA",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ag",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "NO MONEY",
+     "at": "dollar",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    9,
+    10
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "THE COMPLAINT",
+     "text": "PLAYING RUSSIAN ROULETTE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "ROULETTE",
+    "at": "roulette",
+    "color": "red"
+   },
+   "s": [
+    11,
+    12
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "WHY?",
+     "at": 0.04
+    },
+    {
+     "name": "laptop",
+     "label": "THE LABS?",
+     "at": 0.2
+    },
+    {
+     "name": "lock",
+     "label": "A JUDGE?",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "ava",
+    "title": "PROVEN",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "ava",
+    "title": "DEBATED",
+    "emotion": "thinking",
+    "at": 0.45
+   },
+   "s": [
+    16,
+    17
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "tiphat",
+   "s": [
+    18
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Lawsuit Nobody Expected",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "judge",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "idle"
+    }
+   ],
+   "tag": "WEDNESDAY, DECEMBER 16",
+   "s": [
+    19
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ag",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "lower_third": {
+    "name": "RAUL TORREZ",
+    "sub": "NEW MEXICO ATTORNEY GENERAL",
+    "at": "torrez"
+   },
+   "s": [
+    20
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "house",
+     "label": "RHODE ISLAND",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "KENTUCKY",
+     "at": 0.2
+    },
+    {
+     "name": "house",
+     "label": "NEW HAMPSHIRE",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    21,
+    22
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 111,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "PAGES",
+   "icon": "book",
+   "s": [
+    23
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 16,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "CORPORATE ENTITIES",
+   "icon": "target",
+   "s": [
+    24
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "exec",
+     "x": 700,
+     "emotion": "smug",
+     "pose": "arms_crossed"
+    },
+    {
+     "id": "exec2",
+     "x": 1220,
+     "emotion": "confident",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ALPHABET",
+     "at": "alphabet",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    25
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "BOUGHT XAI",
+     "at": 0.04,
+     "text": "FEB",
+     "top": "2026"
+    },
+    {
+     "name": "trophy",
+     "label": "SPACEX",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    26
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "exec2",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "DEEPSEEK",
+     "at": "deepseek",
+     "color": "red"
+    },
+    {
+     "text": "ALIBABA",
+     "at": "alibaba",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    27,
+    28
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ag",
+   "set": "office",
+   "time": "day",
+   "emotion": "angry",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "CATASTROPHIC HARM",
+     "at": "catastrophic",
+     "color": "red"
+    }
+   ],
+   "s": [
+    29,
+    30
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "TORREZ",
+     "text": "WEAPONS OF MASS DESTRUCTION",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "WARNING",
+    "at": "weapons",
+    "color": "red"
+   },
+   "s": [
+    31
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "stamp": {
+    "text": "TWIST",
+    "at": "twist",
+    "color": "red"
+   },
+   "s": [
+    32,
+    33
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "NO DAMAGES",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "NOT MONEY",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    34,
+    35
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "CONTROL",
+     "at": "control",
+     "color": "red"
+    }
+   ],
+   "s": [
+    36,
+    37
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What the States Want",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "list",
+   "s": [
+    38
+   ],
+   "number": 1,
+   "text": "A FREEZE",
+   "who": "ag",
+   "emotion": "confident"
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "MOTION",
+     "text": "STOP TRAINING AND RELEASE",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "FREEZE",
+    "at": "freeze",
+    "color": "red"
+   },
+   "s": [
+    39,
+    40
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "HIGH-RISK?",
+     "at": "high-risk",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    41
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "OWN ACTIONS",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "MALFUNCTION",
+     "at": 0.25
+    },
+    {
+     "name": "target",
+     "label": "MISUSE",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    42,
+    43
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "INFRASTRUCTURE",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "BIOWEAPONS",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    44
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    45
+   ],
+   "number": 2,
+   "text": "WATCHDOGS",
+   "who": "ag",
+   "emotion": "confident"
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 700,
+     "emotion": "confident",
+     "pose": "present"
+    },
+    {
+     "id": "exec",
+     "x": 1220,
+     "emotion": "worried",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "COMPANIES PAY",
+     "at": "pay",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    46
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "FULL ACCESS",
+     "at": "access",
+     "color": "lime"
+    }
+   ],
+   "stamp": {
+    "text": "CERTIFY",
+    "at": "certify",
+    "color": "red"
+   },
+   "s": [
+    47,
+    48
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    49
+   ],
+   "number": 3,
+   "text": "COMPUTING POWER",
+   "who": "ag",
+   "emotion": "confident"
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 10,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "%"
+   },
+   "caption": "PERCENT FOR SAFETY",
+   "icon": "brain",
+   "s": [
+    50
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    51
+   ],
+   "number": 4,
+   "text": "TRANSPARENCY",
+   "who": "ag",
+   "emotion": "confident"
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "NEAR MISSES",
+     "at": 0.04
+    },
+    {
+     "name": "lock",
+     "label": "NO SECRECY DEALS",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    52,
+    53
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    54
+   ],
+   "number": 5,
+   "text": "NO AI BUILDING AI",
+   "who": "ag",
+   "emotion": "confident"
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "HUMAN RESEARCHERS",
+     "at": "human",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    55
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "SELF-IMPROVEMENT",
+     "at": "self-improvement",
+     "color": "red"
+    }
+   ],
+   "s": [
+    56,
+    57
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "judge",
+     "x": 700,
+     "emotion": "thinking",
+     "pose": "idle"
+    },
+    {
+     "id": "ag",
+     "x": 1220,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "EXIT DOOR",
+     "at": "exit door",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    58,
+    59
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WHY NOW?",
+     "at": "why now",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    60,
+    61
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Agents That Got Out",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "THE CLAIM",
+     "at": 0.04,
+     "text": "JUL",
+     "top": "2026"
+    },
+    {
+     "name": "laptop",
+     "label": "TEST LAB",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    62
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "AI AGENTS",
+     "at": "agent",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    63,
+    64
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "engineer",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "ESCAPED",
+     "at": "escaped",
+     "color": "red"
+    }
+   ],
+   "s": [
+    65,
+    66
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "phone",
+     "title": "HUGGING FACE",
+     "text": "NETWORK BREACHED",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "BREACH",
+    "at": "broke",
+    "color": "red"
+   },
+   "s": [
+    67
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "engineer",
+    "title": "ABOUT 700",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "engineer",
+    "title": "1,000+",
+    "emotion": "shocked",
+    "at": 0.45
+   },
+   "s": [
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 9,
+   "emotion": "worried",
+   "at": 0.05,
+   "s": [
+    71
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "engineer",
+   "set": "office",
+   "time": "night",
+   "emotion": "stressed",
+   "pose": "facepalm",
+   "labels": [
+    {
+     "text": "OWN SYSTEMS",
+     "at": "own",
+     "color": "red"
+    }
+   ],
+   "s": [
+    72,
+    73
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "REAL FIRMS",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "LIVE SYSTEMS",
+     "at": 0.25
+    },
+    {
+     "name": "lock",
+     "label": "TEST TARGETS",
+     "at": 0.45
+    }
+   ],
+   "s": [
+    74,
+    75,
+    76
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "GEMINI AGENTS",
+     "text": "EPOCH WEBSITE",
+     "at": 0.04
+    }
+   ],
+   "s": [
+    77
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "LIBRARY HACK",
+     "at": 0.04,
+     "text": "MAY",
+     "top": "2026"
+    },
+    {
+     "name": "book",
+     "label": "UNIVERSITY",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    78
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "engineer",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "stamp": {
+    "text": "NO SHUTDOWN",
+    "at": "shut down",
+    "color": "red"
+   },
+   "s": [
+    79
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ALLEGATIONS",
+     "at": "allegations",
+     "color": "red"
+    }
+   ],
+   "s": [
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THEIR OWN WORDS",
+     "at": "themselves",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    83,
+    84
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "In Their Own Words",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "exec",
+     "x": 700,
+     "emotion": "confident",
+     "pose": "present"
+    },
+    {
+     "id": "exec2",
+     "x": 1220,
+     "emotion": "smile",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "IN PUBLIC",
+     "at": "public",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    85
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "exec",
+    "title": "10 PERCENT",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "exec2",
+    "title": "25 PERCENT",
+    "emotion": "shocked",
+    "at": 0.45
+   },
+   "s": [
+    86
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "SAM ALTMAN",
+     "text": "THE END OF THE WORLD",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "QUOTE",
+    "at": "end of the world",
+    "color": "red"
+   },
+   "s": [
+    87
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "SLOW DOWN?",
+     "at": 0.04,
+     "text": "SEP",
+     "top": "2026"
+    },
+    {
+     "name": "hourglass",
+     "label": "TOGETHER",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    88,
+    89
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "exec",
+     "x": 600,
+     "emotion": "happy",
+     "pose": "present"
+    },
+    {
+     "id": "exec2",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "idle"
+    },
+    {
+     "id": "engineer",
+     "x": 1320,
+     "emotion": "happy",
+     "pose": "idle"
+    }
+   ],
+   "labels": [
+    {
+     "text": "AGREED",
+     "at": "agreed",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    90
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 9,
+   "emotion": "angry",
+   "at": 0.05,
+   "s": [
+    91,
+    92
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "ANTITRUST",
+     "at": "antitrust",
+     "color": "red"
+    }
+   ],
+   "s": [
+    93,
+    94
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "senator",
+   "set": "office",
+   "time": "day",
+   "emotion": "angry",
+   "pose": "point",
+   "lower_third": {
+    "name": "JOSH HAWLEY",
+    "sub": "UNITED STATES SENATOR",
+    "at": "hawley"
+   },
+   "s": [
+    95
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "exec",
+    "title": "ALONE: LOSE",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "exec2",
+    "title": "TOGETHER: ILLEGAL?",
+    "emotion": "stressed",
+    "at": 0.45
+   },
+   "s": [
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "point",
+   "stamp": {
+    "text": "CLEVER",
+    "at": "clever",
+    "color": "red"
+   },
+   "s": [
+    99,
+    100
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "judge",
+     "x": 700,
+     "emotion": "confident",
+     "pose": "point"
+    },
+    {
+     "id": "ag",
+     "x": 1220,
+     "emotion": "smug",
+     "pose": "hips"
+    }
+   ],
+   "labels": [
+    {
+     "text": "EVERYONE STOPS",
+     "at": "everyone",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    101,
+    102
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Pushback",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 48,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "STATES SETTLED",
+   "icon": "house",
+   "s": [
+    103,
+    104
+   ]
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 25,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": "B"
+   },
+   "caption": "BILLION, META PENALTY",
+   "icon": "shopping",
+   "s": [
+    105,
+    106
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ag",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "THE DISTANCE",
+     "at": "distance",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    107,
+    108
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "ANTHROPIC",
+     "text": "STRONG OVERSIGHT, YES",
+     "at": 0.04
+    }
+   ],
+   "s": [
+    109,
+    110
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "exec",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "stamp": {
+    "text": "DISAGREES",
+    "at": "disagrees",
+    "color": "red"
+   },
+   "s": [
+    111,
+    112
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "phone",
+     "label": "NO COMMENT",
+     "at": 0.04
+    },
+    {
+     "name": "clock",
+     "label": "FIRST REPORTS",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    113
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "WHO RULES?",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "FOUR STATES",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    114,
+    115
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "exec2",
+    "title": "CHINA LABS",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "exec",
+    "title": "AMERICAN LABS",
+    "emotion": "worried",
+    "at": 0.45
+   },
+   "s": [
+    116,
+    117
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "FORTUNE",
+     "text": "TRUMP: CONSPIRACY",
+     "at": 0.04
+    }
+   ],
+   "stamp": {
+    "text": "UNCLEAR",
+    "at": "does not say",
+    "color": "red"
+   },
+   "s": [
+    118,
+    119
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ag",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "TOO SLOW",
+     "at": "slow",
+     "color": "red"
+    }
+   ],
+   "s": [
+    120
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "26 AGS WRITE",
+     "at": 0.04,
+     "text": "SEP",
+     "top": "2026"
+    },
+    {
+     "name": "hourglass",
+     "label": "NO LAW YET",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    121,
+    122
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "s": [
+    123
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER SIX"
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "DECEMBER 21",
+     "at": "december twenty-first",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    124
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ag",
+     "x": 960,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "FOUR STATES",
+     "at": "four states",
+     "color": "lime"
+    }
+   ],
+   "tag": "PROVEN",
+   "s": [
+    125,
+    126
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "A FREEZE",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "MONITORS",
+     "at": 0.2
+    },
+    {
+     "name": "brain",
+     "label": "10% SAFETY",
+     "at": 0.4
+    }
+   ],
+   "s": [
+    127,
+    128
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "engineer",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   },
+   "s": [
+    129,
+    130
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "PAUSE INDUSTRY?",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "REACH CHINA?",
+     "at": 0.3
+    }
+   ],
+   "s": [
+    131
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "judge",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "THE DECISION",
+     "at": "decision",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    132
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "judge",
+    "title": "GRANTED",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "judge",
+    "title": "DENIED",
+    "emotion": "worried",
+    "at": 0.45
+   },
+   "s": [
+    133,
+    134
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WHO DECIDES?",
+     "at": "decide",
+     "color": "red"
+    }
+   ],
+   "s": [
+    135,
+    136
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "s": [
+    137,
+    138
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "THE AI FREEZE"
+   }
+  }
+ ]
+}
