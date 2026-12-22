@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-22 18:00
+# Zuschauer-Kommentare – Stand 2026-12-22 19:14
 
-Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -155,8 +155,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-01 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @kaziabraz. · id `UgyPX2Kb_-_yGPTVJ2R4AaABAg`  
   „3/4“
 
-## SONSTIGES (76)
+## SONSTIGES (77)
 
+- 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ДамирФёдоров-в3н **[OFFEN]** · id `Ugy_RGsCPp5zOq8TALJ4AaABAg`  
+  „Albania“
 - 2026-12-22 · XT-ncfSAjTI · @manuelrosa7502 **[OFFEN]** · id `UgzFj_fv3Tc_OuW8v1B4AaABAg`  
   „I think its meme version“
 - 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ronadelrule4983 · id `UgzB2MRle6vF8aNIpmt4AaABAg`  
@@ -275,5 +277,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „St Lucia is the correct answer“
 - 2026-12-05 · Flag Quiz #13: Which One Is Finland? The Last One  · @Goose4758Leo · id `UgzSh5FqLlg4DyiMBpl4AaABAg`  
   „I got them all“
-- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @MeenakshiBalaji-u2x · id `UgxVU-yuddS5VRUfS1N4AaABAg`  
-  „Saint Lucia🇱🇨🇱🇨“
