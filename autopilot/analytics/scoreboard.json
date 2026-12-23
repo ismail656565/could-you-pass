@@ -3,9 +3,9 @@
  "groups": {
   "short.format": {
    "3 Fragen": {
-    "n": 80,
-    "avgViews": 3345,
-    "medianViews": 2447,
+    "n": 81,
+    "avgViews": 3322,
+    "medianViews": 2398,
     "bestViews": 14256,
     "stayed": 54.8,
     "avgPct": 83.6,
@@ -32,9 +32,9 @@
     "subs": 441.0
    },
    "WHO'S IN THE DARK?": {
-    "n": 2,
-    "avgViews": 2304,
-    "medianViews": 2304,
+    "n": 3,
+    "avgViews": 2018,
+    "medianViews": 2109,
     "bestViews": 2500,
     "stayed": 58.8,
     "avgPct": 79.4,
@@ -52,9 +52,9 @@
   },
   "short.layout": {
    "comic": {
-    "n": 80,
-    "avgViews": 3345,
-    "medianViews": 2447,
+    "n": 81,
+    "avgViews": 3322,
+    "medianViews": 2398,
     "bestViews": 14256,
     "stayed": 54.8,
     "avgPct": 83.6,
@@ -90,9 +90,9 @@
     "subs": 101.0
    },
    "music-tension.wav": {
-    "n": 63,
-    "avgViews": 3110,
-    "medianViews": 2325,
+    "n": 64,
+    "avgViews": 3084,
+    "medianViews": 2324,
     "bestViews": 14256,
     "stayed": 54.9,
     "avgPct": 83.2,
@@ -128,9 +128,9 @@
     "subs": 79.0
    },
    "21:00": {
-    "n": 24,
-    "avgViews": 2514,
-    "medianViews": 2264,
+    "n": 25,
+    "avgViews": 2471,
+    "medianViews": 2255,
     "bestViews": 5414,
     "stayed": 56.9,
     "avgPct": 82.3,
@@ -670,7 +670,7 @@
    "avgPct": 70.94,
    "subs": 3.0,
    "durationSec": 29,
-   "ageDays": 22.1,
+   "ageDays": 22.2,
    "search": null
   },
   {
@@ -860,7 +860,7 @@
    "avgPct": 92.26,
    "subs": 16.0,
    "durationSec": 29,
-   "ageDays": 20.1,
+   "ageDays": 20.2,
    "search": null
   },
   {
@@ -898,7 +898,7 @@
    "avgPct": 69.88,
    "subs": 6.0,
    "durationSec": 49,
-   "ageDays": 19.1,
+   "ageDays": 19.2,
    "search": null
   },
   {
@@ -917,7 +917,7 @@
    "avgPct": 97.54,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 19.2,
+   "ageDays": 19.3,
    "search": null
   },
   {
@@ -1050,7 +1050,7 @@
    "avgPct": 89.56,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 17.2,
+   "ageDays": 17.3,
    "search": null
   },
   {
@@ -1909,6 +1909,25 @@
    "search": null
   },
   {
+   "file": "2026-12-21-flashlight-3.json",
+   "id": "flashlight-3",
+   "videoId": "5kgLbuR4Gug",
+   "kind": "short",
+   "title": "Flashlight Flag Quiz #3: Can You Name All 3 Flags in the Dark? 🔦 #shorts",
+   "format": "3 Fragen",
+   "topic": "WHO'S IN THE DARK?",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "21:00",
+   "publicViews": 1445.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 29,
+   "ageDays": 2.0,
+   "search": null
+  },
+  {
    "file": "auto-2026-11-28-short-4.json",
    "id": "auto-2026-11-28-short-4",
    "videoId": "xJjJt2rnFyc",
@@ -1924,7 +1943,7 @@
    "avgPct": null,
    "subs": null,
    "durationSec": 8,
-   "ageDays": 25.1,
+   "ageDays": 25.2,
    "search": null
   }
  ]

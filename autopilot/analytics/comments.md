@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-23 19:34
+# Zuschauer-Kommentare – Stand 2026-12-23 20:46
 
-Letzte 21 Tage, ohne unsere eigenen. 126 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -50,9 +50,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (44)
 
-- 2026-12-23 · Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  · @joelramirez4773 **[OFFEN]** · id `Ugw7jSrOBGDQA0LmgA14AaABAg`  
+- 2026-12-23 · Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  · @joelramirez4773 · id `Ugw7jSrOBGDQA0LmgA14AaABAg`  
   „8/8 i like your videos“
-- 2026-12-23 · Flag Quiz: Which Color Is Wrong? #8 Spot the Real  · @susanachan446 **[OFFEN]** · id `UgyNxpzjnWvkRDIa85R4AaABAg`  
+- 2026-12-23 · Flag Quiz: Which Color Is Wrong? #8 Spot the Real  · @susanachan446 · id `UgyNxpzjnWvkRDIa85R4AaABAg`  
   „4/4“
 - 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
   „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
@@ -139,8 +139,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-03 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @Parham-p8r3z · id `UgysEGxzszjQjQi_kKh4AaABAg`  
   „4/4 noice“
 
-## SONSTIGES (80)
+## SONSTIGES (81)
 
+- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @ZhangsuiXia **[OFFEN]** · id `UgwXag9U68EHvLTqXYV4AaABAg`  
+  „Morocco“
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @joelramirez4773 **[OFFEN]** · id `Ugz-nUCbTHNQsTc1Mmp4AaABAg`  
   „Morocco“
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @RAIDENRai-v3i **[OFFEN]** · id `UgxrdcQV-RQpTw5T97h4AaABAg`  
@@ -259,5 +261,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „it’s a pattern“
 - 2026-12-06 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @big8008ies · id `UgwxR3E9j_U5LzFILTl4AaABAg`  
   „Saint Lucia“
-- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @Kawaiibanana438 · id `UgyupTDa2p4PMFeb5cp4AaABAg`  
-  „"Niger" 😭✌️“
