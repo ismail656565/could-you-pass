@@ -1,0 +1,503 @@
+{
+ "id": "flashlight-4",
+ "type": "flashlight",
+ "title": "Flashlight Flag Quiz #4",
+ "header": "WHO'S IN THE DARK?",
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.08,
+ "timing": {
+  "sweep": 2.3,
+  "gap": 0.1,
+  "tail": 0.45,
+  "outro": 1.0
+ },
+ "cast": [
+  {
+   "flag": "jp",
+   "name": "JAPAN",
+   "voice": "am_michael"
+  },
+  {
+   "flag": "fr",
+   "name": "FRANCE",
+   "voice": "bm_george"
+  },
+  {
+   "flag": "it",
+   "name": "ITALY",
+   "voice": "af_bella"
+  }
+ ],
+ "rounds": [
+  {
+   "flag": "al",
+   "name": "ALBANIA",
+   "radius": 0.075,
+   "path": [
+    [
+     0.12,
+     0.8
+    ],
+    [
+     0.3,
+     0.25
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.7,
+     0.8
+    ],
+    [
+     0.88,
+     0.2
+    ]
+   ],
+   "lines": {
+    "q": "Last time's mystery. Did you get it?",
+    "a": "Albania! The black double-headed eagle."
+   },
+   "guesses": [
+    {
+     "who": 0,
+     "text": "Red and black... I know this one! Albania!",
+     "correct": true,
+     "audio": "audio/flashlight-4/g1-1.mp3",
+     "start": 4.49,
+     "end": 6.69
+    }
+   ],
+   "start": 0.0,
+   "qAudio": "audio/flashlight-4/q1.mp3",
+   "lightStart": 2.04,
+   "lightEnd": 4.34,
+   "reveal": 6.94,
+   "aAudio": "audio/flashlight-4/a1.mp3",
+   "aStart": 7.39,
+   "end": 9.86
+  },
+  {
+   "flag": "ba",
+   "name": "BOSNIA",
+   "radius": 0.07,
+   "path": [
+    [
+     0.9,
+     0.8
+    ],
+    [
+     0.65,
+     0.2
+    ],
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.3,
+     0.8
+    ],
+    [
+     0.1,
+     0.25
+    ]
+   ],
+   "lines": {
+    "q": "Flag two! Don't blink!",
+    "a": "Bosnia and Herzegovina! A yellow triangle and stars."
+   },
+   "guesses": [
+    {
+     "who": 2,
+     "text": "A triangle and a row of stars... Bosnia!",
+     "correct": true,
+     "audio": "audio/flashlight-4/g2-1.mp3",
+     "start": 13.66,
+     "end": 16.14
+    }
+   ],
+   "start": 9.86,
+   "qAudio": "audio/flashlight-4/q2.mp3",
+   "lightStart": 11.21,
+   "lightEnd": 13.51,
+   "reveal": 16.39,
+   "aAudio": "audio/flashlight-4/a2.mp3",
+   "aStart": 16.84,
+   "end": 20.5
+  },
+  {
+   "flag": "ma",
+   "name": "?",
+   "open": true,
+   "radius": 0.065,
+   "path": [
+    [
+     0.88,
+     0.85
+    ],
+    [
+     0.6,
+     0.2
+    ],
+    [
+     0.42,
+     0.62
+    ],
+    [
+     0.2,
+     0.3
+    ],
+    [
+     0.08,
+     0.8
+    ]
+   ],
+   "lines": {
+    "q": "Last one. Watch the light!",
+    "a": "Who is it? Comment your answer!"
+   },
+   "guesses": [
+    {
+     "who": 1,
+     "text": "Way too fast for me!",
+     "audio": "audio/flashlight-4/g3-1.mp3",
+     "start": 24.46,
+     "end": 25.86
+    },
+    {
+     "who": 0,
+     "text": "Not telling!",
+     "audio": "audio/flashlight-4/g3-2.mp3",
+     "start": 25.96,
+     "end": 26.72
+    }
+   ],
+   "start": 20.5,
+   "qAudio": "audio/flashlight-4/q3.mp3",
+   "lightStart": 22.01,
+   "lightEnd": 24.31,
+   "reveal": 26.97,
+   "aAudio": "audio/flashlight-4/a3.mp3",
+   "aStart": 27.07,
+   "end": 29.66
+  }
+ ],
+ "captions": [
+  {
+   "w": "Last",
+   "s": 0.0,
+   "e": 0.26
+  },
+  {
+   "w": "time's",
+   "s": 0.26,
+   "e": 0.62
+  },
+  {
+   "w": "mystery.",
+   "s": 0.62,
+   "e": 1.06
+  },
+  {
+   "w": "Did",
+   "s": 1.06,
+   "e": 1.28
+  },
+  {
+   "w": "you",
+   "s": 1.28,
+   "e": 1.5
+  },
+  {
+   "w": "get",
+   "s": 1.5,
+   "e": 1.72
+  },
+  {
+   "w": "it?",
+   "s": 1.72,
+   "e": 1.94
+  },
+  {
+   "w": "Red",
+   "s": 4.49,
+   "e": 4.71,
+   "who": 0
+  },
+  {
+   "w": "and",
+   "s": 4.71,
+   "e": 4.92,
+   "who": 0
+  },
+  {
+   "w": "black...",
+   "s": 4.92,
+   "e": 5.35,
+   "who": 0
+  },
+  {
+   "w": "I",
+   "s": 5.35,
+   "e": 5.48,
+   "who": 0
+  },
+  {
+   "w": "know",
+   "s": 5.48,
+   "e": 5.74,
+   "who": 0
+  },
+  {
+   "w": "this",
+   "s": 5.74,
+   "e": 6.0,
+   "who": 0
+  },
+  {
+   "w": "one!",
+   "s": 6.0,
+   "e": 6.26,
+   "who": 0
+  },
+  {
+   "w": "Albania!",
+   "s": 6.26,
+   "e": 6.69,
+   "who": 0
+  },
+  {
+   "w": "Albania!",
+   "s": 7.39,
+   "e": 7.84
+  },
+  {
+   "w": "The",
+   "s": 7.84,
+   "e": 8.06
+  },
+  {
+   "w": "black",
+   "s": 8.06,
+   "e": 8.38
+  },
+  {
+   "w": "double-headed",
+   "s": 8.38,
+   "e": 9.05
+  },
+  {
+   "w": "eagle.",
+   "s": 9.05,
+   "e": 9.41
+  },
+  {
+   "w": "Flag",
+   "s": 9.86,
+   "e": 10.14
+  },
+  {
+   "w": "two!",
+   "s": 10.14,
+   "e": 10.42
+  },
+  {
+   "w": "Don't",
+   "s": 10.42,
+   "e": 10.74
+  },
+  {
+   "w": "blink!",
+   "s": 10.74,
+   "e": 11.11
+  },
+  {
+   "w": "A",
+   "s": 13.66,
+   "e": 13.81,
+   "who": 2
+  },
+  {
+   "w": "triangle",
+   "s": 13.81,
+   "e": 14.32,
+   "who": 2
+  },
+  {
+   "w": "and",
+   "s": 14.32,
+   "e": 14.57,
+   "who": 2
+  },
+  {
+   "w": "a",
+   "s": 14.57,
+   "e": 14.72,
+   "who": 2
+  },
+  {
+   "w": "row",
+   "s": 14.72,
+   "e": 14.98,
+   "who": 2
+  },
+  {
+   "w": "of",
+   "s": 14.98,
+   "e": 15.18,
+   "who": 2
+  },
+  {
+   "w": "stars...",
+   "s": 15.18,
+   "e": 15.68,
+   "who": 2
+  },
+  {
+   "w": "Bosnia!",
+   "s": 15.68,
+   "e": 16.14,
+   "who": 2
+  },
+  {
+   "w": "Bosnia",
+   "s": 16.84,
+   "e": 17.26
+  },
+  {
+   "w": "and",
+   "s": 17.26,
+   "e": 17.52
+  },
+  {
+   "w": "Herzegovina!",
+   "s": 17.52,
+   "e": 18.26
+  },
+  {
+   "w": "A",
+   "s": 18.26,
+   "e": 18.42
+  },
+  {
+   "w": "yellow",
+   "s": 18.42,
+   "e": 18.84
+  },
+  {
+   "w": "triangle",
+   "s": 18.84,
+   "e": 19.37
+  },
+  {
+   "w": "and",
+   "s": 19.37,
+   "e": 19.63
+  },
+  {
+   "w": "stars.",
+   "s": 19.63,
+   "e": 20.05
+  },
+  {
+   "w": "Last",
+   "s": 20.5,
+   "e": 20.76
+  },
+  {
+   "w": "one.",
+   "s": 20.76,
+   "e": 21.03
+  },
+  {
+   "w": "Watch",
+   "s": 21.03,
+   "e": 21.34
+  },
+  {
+   "w": "the",
+   "s": 21.34,
+   "e": 21.56
+  },
+  {
+   "w": "light!",
+   "s": 21.56,
+   "e": 21.91
+  },
+  {
+   "w": "Way",
+   "s": 24.46,
+   "e": 24.73,
+   "who": 1
+  },
+  {
+   "w": "too",
+   "s": 24.73,
+   "e": 25.0,
+   "who": 1
+  },
+  {
+   "w": "fast",
+   "s": 25.0,
+   "e": 25.32,
+   "who": 1
+  },
+  {
+   "w": "for",
+   "s": 25.32,
+   "e": 25.59,
+   "who": 1
+  },
+  {
+   "w": "me!",
+   "s": 25.59,
+   "e": 25.86,
+   "who": 1
+  },
+  {
+   "w": "Not",
+   "s": 25.96,
+   "e": 26.21,
+   "who": 0
+  },
+  {
+   "w": "telling!",
+   "s": 26.21,
+   "e": 26.72,
+   "who": 0
+  },
+  {
+   "w": "Who",
+   "s": 27.07,
+   "e": 27.28
+  },
+  {
+   "w": "is",
+   "s": 27.28,
+   "e": 27.45
+  },
+  {
+   "w": "it?",
+   "s": 27.45,
+   "e": 27.66
+  },
+  {
+   "w": "Comment",
+   "s": 27.66,
+   "e": 28.03
+  },
+  {
+   "w": "your",
+   "s": 28.03,
+   "e": 28.28
+  },
+  {
+   "w": "answer!",
+   "s": 28.28,
+   "e": 28.66
+  }
+ ],
+ "durationInSeconds": 29.66
+}

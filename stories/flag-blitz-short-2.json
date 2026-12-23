@@ -1,0 +1,100 @@
+{
+ "id": "flag-blitz-short-2",
+ "type": "flagblitzshort",
+ "title": "How Many Out of 8? Flag Blitz #2",
+ "hook": {
+  "text": "HOW MANY OUT OF 8?",
+  "spoken": "Eight flags. Keep count. Go!",
+  "key": "blitz-score-8",
+  "audio": "audio/flag-blitz-short-2/hook.mp3",
+  "start": 0,
+  "end": 1.65
+ },
+ "timing": {
+  "per": 3.0,
+  "think": 2.0,
+  "outro": 1.2
+ },
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.08,
+ "outro": {
+  "text": "GOT 8/8?",
+  "sub": "FOLLOW FOR #3",
+  "start": 24.06
+ },
+ "rounds": [
+  {
+   "level": "EASY",
+   "flag": "ee",
+   "name": "Estonia",
+   "aAudio": "audio/flag-blitz-short-2/a1.mp3",
+   "start": 0.0,
+   "reveal": 2.0,
+   "end": 3.0
+  },
+  {
+   "level": "EASY",
+   "flag": "cz",
+   "name": "Czechia",
+   "aAudio": "audio/flag-blitz-short-2/a2.mp3",
+   "start": 3.0,
+   "reveal": 5.0,
+   "end": 6.0
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "ve",
+   "name": "Venezuela",
+   "aAudio": "audio/flag-blitz-short-2/a3.mp3",
+   "start": 6.0,
+   "reveal": 8.0,
+   "end": 9.06
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "sd",
+   "name": "Sudan",
+   "aAudio": "audio/flag-blitz-short-2/a4.mp3",
+   "start": 9.06,
+   "reveal": 11.06,
+   "end": 12.06
+  },
+  {
+   "level": "HARD",
+   "flag": "sr",
+   "name": "Suriname",
+   "aAudio": "audio/flag-blitz-short-2/a5.mp3",
+   "start": 12.06,
+   "reveal": 14.06,
+   "end": 15.06
+  },
+  {
+   "level": "HARD",
+   "flag": "gm",
+   "name": "Gambia",
+   "aAudio": "audio/flag-blitz-short-2/a6.mp3",
+   "start": 15.06,
+   "reveal": 17.06,
+   "end": 18.06
+  },
+  {
+   "level": "EXPERT",
+   "flag": "tl",
+   "name": "Timor-Leste",
+   "aAudio": "audio/flag-blitz-short-2/a7.mp3",
+   "start": 18.06,
+   "reveal": 20.06,
+   "end": 21.06
+  },
+  {
+   "level": "LEGEND",
+   "flag": "km",
+   "name": "Comoros",
+   "aAudio": "audio/flag-blitz-short-2/a8.mp3",
+   "start": 21.06,
+   "reveal": 23.06,
+   "end": 24.06
+  }
+ ],
+ "durationInSeconds": 25.26
+}

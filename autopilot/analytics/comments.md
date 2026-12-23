@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-23 00:35
+# Zuschauer-Kommentare – Stand 2026-12-23 06:16
 
-Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (51)
+## SCORE (50)
 
 - 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
   „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
@@ -150,16 +150,14 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-12-02 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @AadamMuhammed-u1j · id `UgwX5WV1xW9uTWaqjo14AaABAg`  
   „4/4 nice“
-- 2026-12-02 · Guess the Language #1: Which One Is Lao? 🔤 #shorts · @gxldexen6514 · id `UgxM2alX4oKdmafl-kJ4AaABAg`  
-  „4/4“
 
 ## SONSTIGES (78)
 
 - 2026-12-22 · Zoomed In Flag Quiz #2: Can You Guess It Before It · @OfficialLemonsdancingguys · id `Ugxf43CRKRLSNIk-I114AaABAg`  
   „Mexico 1    Switzerland 2  India 3  Erling haaland 4.“
-- 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ДамирФёдоров-в3н **[OFFEN]** · id `Ugy_RGsCPp5zOq8TALJ4AaABAg`  
+- 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ДамирФёдоров-в3н · id `Ugy_RGsCPp5zOq8TALJ4AaABAg`  
   „Albania“
-- 2026-12-22 · XT-ncfSAjTI · @manuelrosa7502 **[OFFEN]** · id `UgzFj_fv3Tc_OuW8v1B4AaABAg`  
+- 2026-12-22 · XT-ncfSAjTI · @manuelrosa7502 · id `UgzFj_fv3Tc_OuW8v1B4AaABAg`  
   „I think its meme version“
 - 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ronadelrule4983 · id `UgzB2MRle6vF8aNIpmt4AaABAg`  
   „Albinia“
