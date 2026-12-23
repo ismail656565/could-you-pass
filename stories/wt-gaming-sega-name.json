@@ -1,0 +1,537 @@
+{
+ "hookText": "SERVICE GAMES?",
+ "music": "sfx/wt-pulse.wav",
+ "look": "motion",
+ "theme": "retro",
+ "sources": [
+  "https://kotaku.com/meet-the-four-americans-who-built-sega-5788468",
+  "https://thehustle.co/news/from-slot-machines-to-sonic"
+ ],
+ "beats": [
+  {
+   "text": "SEGA's name started on military bases.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Mills Novelty Co. Horse Head Bonus Antique Slot Machine.jpg",
+    "focusY": 45,
+    "label": "SERVICE GAMES?",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🎰",
+     "label": "Service games?"
+    },
+    "src": "wt/wt-gaming-sega-name-0.jpg"
+   },
+   "start": 0.25,
+   "end": 2.87
+  },
+  {
+   "text": "Its first name was Standard Games, in Hawaii.",
+   "visual": {
+    "type": "flag",
+    "iso": "us",
+    "label": "Honolulu, 1940"
+   },
+   "start": 2.87,
+   "end": 5.6
+  },
+  {
+   "text": "In nineteen forty, three Americans founded it in Honolulu.",
+   "visual": {
+    "type": "number",
+    "value": 1940,
+    "raw": true,
+    "emoji": "🌴",
+    "label": "Honolulu"
+   },
+   "start": 5.6,
+   "end": 9.33
+  },
+  {
+   "text": "They put coin-operated machines on US military bases.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Old slot machine.jpg",
+    "focusY": 50,
+    "label": "Coin machines",
+    "fallback": {
+     "type": "emojis",
+     "items": [
+      "🪙",
+      "🎰",
+      "🪖"
+     ],
+     "label": "Coin machines"
+    },
+    "src": "wt/wt-gaming-sega-name-1.jpg"
+   },
+   "start": 9.33,
+   "end": 13.07
+  },
+  {
+   "text": "So the company was renamed Service Games.",
+   "visual": {
+    "type": "text",
+    "text": "SERVICE GAMES",
+    "emoji": "🪖"
+   },
+   "start": 13.07,
+   "end": 15.56
+  },
+  {
+   "text": "In the nineteen fifties, the business moved to Japan.",
+   "visual": {
+    "type": "flag",
+    "iso": "jp",
+    "label": "Japan, 1950s"
+   },
+   "start": 15.56,
+   "end": 18.75
+  },
+  {
+   "text": "SErvice GAmes, shortened, became SEGA.",
+   "impact": true,
+   "visual": {
+    "type": "text",
+    "text": "SE + GA = SEGA",
+    "emoji": "🎮"
+   },
+   "start": 18.75,
+   "end": 21.74
+  },
+  {
+   "text": "So every SEGA game is really a service game.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Mills Novelty Co. Horse Head Bonus Antique Slot Machine.jpg",
+    "focusY": 45,
+    "label": "SERVICE GAMES?",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🎰",
+     "label": "Service games?"
+    },
+    "src": "wt/wt-gaming-sega-name-0.jpg"
+   },
+   "start": 21.74,
+   "end": 25.0
+  }
+ ],
+ "audio": "audio/wt-gaming-sega-name.mp3",
+ "captions": [
+  {
+   "word": "SEGA's",
+   "start": 0.25,
+   "end": 0.615
+  },
+  {
+   "word": "name",
+   "start": 0.647,
+   "end": 0.96
+  },
+  {
+   "word": "started",
+   "start": 0.987,
+   "end": 1.457
+  },
+  {
+   "word": "on",
+   "start": 1.498,
+   "end": 1.706
+  },
+  {
+   "word": "military",
+   "start": 1.725,
+   "end": 2.246
+  },
+  {
+   "word": "bases.",
+   "start": 2.292,
+   "end": 2.657
+  },
+  {
+   "word": "Its",
+   "start": 2.869,
+   "end": 3.095
+  },
+  {
+   "word": "first",
+   "start": 3.114,
+   "end": 3.43
+  },
+  {
+   "word": "name",
+   "start": 3.458,
+   "end": 3.729
+  },
+  {
+   "word": "was",
+   "start": 3.753,
+   "end": 3.978
+  },
+  {
+   "word": "Standard",
+   "start": 3.998,
+   "end": 4.45
+  },
+  {
+   "word": "Games,",
+   "start": 4.489,
+   "end": 4.805
+  },
+  {
+   "word": "in",
+   "start": 4.833,
+   "end": 5.013
+  },
+  {
+   "word": "Hawaii.",
+   "start": 5.029,
+   "end": 5.391
+  },
+  {
+   "word": "In",
+   "start": 5.602,
+   "end": 5.8
+  },
+  {
+   "word": "nineteen",
+   "start": 5.817,
+   "end": 6.312
+  },
+  {
+   "word": "forty,",
+   "start": 6.355,
+   "end": 6.701
+  },
+  {
+   "word": "three",
+   "start": 6.731,
+   "end": 7.077
+  },
+  {
+   "word": "Americans",
+   "start": 7.107,
+   "end": 7.652
+  },
+  {
+   "word": "founded",
+   "start": 7.699,
+   "end": 8.144
+  },
+  {
+   "word": "it",
+   "start": 8.183,
+   "end": 8.381
+  },
+  {
+   "word": "in",
+   "start": 8.398,
+   "end": 8.596
+  },
+  {
+   "word": "Honolulu.",
+   "start": 8.613,
+   "end": 9.108
+  },
+  {
+   "word": "They",
+   "start": 9.331,
+   "end": 9.658
+  },
+  {
+   "word": "put",
+   "start": 9.687,
+   "end": 9.959
+  },
+  {
+   "word": "coin-operated",
+   "start": 9.983,
+   "end": 10.747
+  },
+  {
+   "word": "machines",
+   "start": 10.814,
+   "end": 11.359
+  },
+  {
+   "word": "on",
+   "start": 11.407,
+   "end": 11.625
+  },
+  {
+   "word": "US",
+   "start": 11.644,
+   "end": 11.863
+  },
+  {
+   "word": "military",
+   "start": 11.882,
+   "end": 12.427
+  },
+  {
+   "word": "bases.",
+   "start": 12.475,
+   "end": 12.857
+  },
+  {
+   "word": "So",
+   "start": 13.07,
+   "end": 13.247
+  },
+  {
+   "word": "the",
+   "start": 13.262,
+   "end": 13.484
+  },
+  {
+   "word": "company",
+   "start": 13.503,
+   "end": 13.901
+  },
+  {
+   "word": "was",
+   "start": 13.935,
+   "end": 14.157
+  },
+  {
+   "word": "renamed",
+   "start": 14.176,
+   "end": 14.574
+  },
+  {
+   "word": "Service",
+   "start": 14.609,
+   "end": 15.007
+  },
+  {
+   "word": "Games.",
+   "start": 15.041,
+   "end": 15.351
+  },
+  {
+   "word": "In",
+   "start": 15.558,
+   "end": 15.74
+  },
+  {
+   "word": "the",
+   "start": 15.756,
+   "end": 15.983
+  },
+  {
+   "word": "nineteen",
+   "start": 16.003,
+   "end": 16.457
+  },
+  {
+   "word": "fifties,",
+   "start": 16.497,
+   "end": 16.906
+  },
+  {
+   "word": "the",
+   "start": 16.941,
+   "end": 17.168
+  },
+  {
+   "word": "business",
+   "start": 17.188,
+   "end": 17.643
+  },
+  {
+   "word": "moved",
+   "start": 17.682,
+   "end": 18.0
+  },
+  {
+   "word": "to",
+   "start": 18.028,
+   "end": 18.21
+  },
+  {
+   "word": "Japan.",
+   "start": 18.226,
+   "end": 18.544
+  },
+  {
+   "word": "SErvice",
+   "start": 18.752,
+   "end": 19.319
+  },
+  {
+   "word": "GAmes,",
+   "start": 19.368,
+   "end": 19.81
+  },
+  {
+   "word": "shortened,",
+   "start": 19.848,
+   "end": 20.542
+  },
+  {
+   "word": "became",
+   "start": 20.602,
+   "end": 21.107
+  },
+  {
+   "word": "SEGA.",
+   "start": 21.15,
+   "end": 21.529
+  },
+  {
+   "word": "So",
+   "start": 21.742,
+   "end": 21.921
+  },
+  {
+   "word": "every",
+   "start": 21.936,
+   "end": 22.25
+  },
+  {
+   "word": "SEGA",
+   "start": 22.277,
+   "end": 22.546
+  },
+  {
+   "word": "game",
+   "start": 22.57,
+   "end": 22.838
+  },
+  {
+   "word": "is",
+   "start": 22.862,
+   "end": 23.041
+  },
+  {
+   "word": "really",
+   "start": 23.057,
+   "end": 23.415
+  },
+  {
+   "word": "a",
+   "start": 23.446,
+   "end": 23.581
+  },
+  {
+   "word": "service",
+   "start": 23.592,
+   "end": 23.996
+  },
+  {
+   "word": "game.",
+   "start": 24.031,
+   "end": 24.3
+  }
+ ],
+ "durationInSeconds": 25.0,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.77,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Mills Novelty Co. Horse Head Bonus Antique Slot Machine.jpg",
+    "focusY": 45,
+    "label": "SERVICE GAMES?",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🎰",
+     "label": "Service games?"
+    },
+    "src": "wt/wt-gaming-sega-name-0.jpg"
+   }
+  },
+  {
+   "start": 2.77,
+   "end": 5.5,
+   "visual": {
+    "type": "flag",
+    "iso": "us",
+    "label": "Honolulu, 1940"
+   }
+  },
+  {
+   "start": 5.5,
+   "end": 9.23,
+   "visual": {
+    "type": "number",
+    "value": 1940,
+    "raw": true,
+    "emoji": "🌴",
+    "label": "Honolulu"
+   }
+  },
+  {
+   "start": 9.23,
+   "end": 12.97,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Old slot machine.jpg",
+    "focusY": 50,
+    "label": "Coin machines",
+    "fallback": {
+     "type": "emojis",
+     "items": [
+      "🪙",
+      "🎰",
+      "🪖"
+     ],
+     "label": "Coin machines"
+    },
+    "src": "wt/wt-gaming-sega-name-1.jpg"
+   }
+  },
+  {
+   "start": 12.97,
+   "end": 15.46,
+   "visual": {
+    "type": "text",
+    "text": "SERVICE GAMES",
+    "emoji": "🪖"
+   }
+  },
+  {
+   "start": 15.46,
+   "end": 18.65,
+   "visual": {
+    "type": "flag",
+    "iso": "jp",
+    "label": "Japan, 1950s"
+   }
+  },
+  {
+   "start": 18.65,
+   "end": 21.64,
+   "visual": {
+    "type": "text",
+    "text": "SE + GA = SEGA",
+    "emoji": "🎮"
+   }
+  },
+  {
+   "start": 21.64,
+   "end": 25.0,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Mills Novelty Co. Horse Head Bonus Antique Slot Machine.jpg",
+    "focusY": 45,
+    "label": "SERVICE GAMES?",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🎰",
+     "label": "Service games?"
+    },
+    "src": "wt/wt-gaming-sega-name-0.jpg"
+   }
+  }
+ ],
+ "title": "SEGA's Name Started on Military Bases 🎮 #shorts",
+ "script": "SEGA's name started on military bases. Its first name was Standard Games, in Hawaii. In nineteen forty, three Americans founded it in Honolulu. They put coin-operated machines on US military bases. So the company was renamed Service Games. In the nineteen fifties, the business moved to Japan. SErvice GAmes, shortened, became SEGA. So every SEGA game is really a service game.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.11
+}
