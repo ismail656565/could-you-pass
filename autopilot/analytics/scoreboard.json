@@ -3,9 +3,9 @@
  "groups": {
   "short.format": {
    "3 Fragen": {
-    "n": 79,
-    "avgViews": 3353,
-    "medianViews": 2379,
+    "n": 80,
+    "avgViews": 3344,
+    "medianViews": 2438,
     "bestViews": 14255,
     "stayed": 54.8,
     "avgPct": 83.6,
@@ -23,9 +23,9 @@
   },
   "short.topic": {
    "–": {
-    "n": 77,
-    "avgViews": 3380,
-    "medianViews": 2379,
+    "n": 78,
+    "avgViews": 3371,
+    "medianViews": 2438,
     "bestViews": 14255,
     "stayed": 54.7,
     "avgPct": 83.7,
@@ -52,9 +52,9 @@
   },
   "short.layout": {
    "comic": {
-    "n": 79,
-    "avgViews": 3353,
-    "medianViews": 2379,
+    "n": 80,
+    "avgViews": 3344,
+    "medianViews": 2438,
     "bestViews": 14255,
     "stayed": 54.8,
     "avgPct": 83.6,
@@ -90,9 +90,9 @@
     "subs": 101.0
    },
    "music-tension.wav": {
-    "n": 62,
-    "avgViews": 3115,
-    "medianViews": 2324,
+    "n": 63,
+    "avgViews": 3108,
+    "medianViews": 2325,
     "bestViews": 14255,
     "stayed": 54.9,
     "avgPct": 83.2,
@@ -119,9 +119,9 @@
   },
   "short.slot": {
    "16:00": {
-    "n": 24,
-    "avgViews": 2938,
-    "medianViews": 2216,
+    "n": 25,
+    "avgViews": 2928,
+    "medianViews": 2323,
     "bestViews": 14255,
     "stayed": 52.4,
     "avgPct": 84.3,
@@ -917,7 +917,7 @@
    "avgPct": 97.54,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 19.0,
+   "ageDays": 19.1,
    "search": null
   },
   {
@@ -1050,7 +1050,7 @@
    "avgPct": 89.56,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 17.0,
+   "ageDays": 17.1,
    "search": null
   },
   {
@@ -1890,6 +1890,25 @@
    "search": null
   },
   {
+   "file": "2026-12-21-flag-zoom-1.json",
+   "id": "flag-zoom-1",
+   "videoId": "UKNcvvbmyJ8",
+   "kind": "short",
+   "title": "Zoomed In Flag Quiz #1: Can You Guess It Before It Zooms Out? 🔎 #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "16:00",
+   "publicViews": 2678.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 23,
+   "ageDays": 2.0,
+   "search": null
+  },
+  {
    "file": "auto-2026-11-28-short-4.json",
    "id": "auto-2026-11-28-short-4",
    "videoId": "xJjJt2rnFyc",
@@ -1905,7 +1924,7 @@
    "avgPct": null,
    "subs": null,
    "durationSec": 8,
-   "ageDays": 24.9,
+   "ageDays": 25.0,
    "search": null
   }
  ]

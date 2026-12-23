@@ -2,20 +2,20 @@
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (80 Videos)
+## Shorts (81 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 79 | 3353 | 2379 | 14255 | 54.8 | 83.6 | 451.0 |
+| 3 Fragen | 80 | 3344 | 2438 | 14255 | 54.8 | 83.6 | 451.0 |
 | Ersatz-Generator (1 Frage) | 1 | 0 | 0 | 0 | – | – | 0 |
 
 ### Shorts nach Thema/Titeltyp
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 77 | 3380 | 2379 | 14255 | 54.7 | 83.7 | 441.0 |
+| – | 78 | 3371 | 2438 | 14255 | 54.7 | 83.7 | 441.0 |
 | WHO'S IN THE DARK? | 2 | 2304 | 2304 | 2500 | 58.8 | 79.4 | 10.0 |
 | TRIVIA | 1 | 0 | 0 | 0 | – | – | 0 |
 
@@ -23,7 +23,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 79 | 3353 | 2379 | 14255 | 54.8 | 83.6 | 451.0 |
+| comic | 80 | 3344 | 2438 | 14255 | 54.8 | 83.6 | 451.0 |
 | exam | 1 | 0 | 0 | 0 | – | – | 0 |
 
 ### Shorts nach Musik
@@ -32,7 +32,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | brain-pulse.wav | 3 | 9948 | 8836 | 14248 | 55.5 | 93.1 | 101.0 |
 | game-show.wav | 11 | 3305 | 2602 | 8678 | 57.0 | 90.5 | 82.0 |
-| music-tension.wav | 62 | 3115 | 2324 | 14255 | 54.9 | 83.2 | 263.0 |
+| music-tension.wav | 63 | 3108 | 2325 | 14255 | 54.9 | 83.2 | 263.0 |
 | ladder-groove.wav | 1 | 1889 | 1889 | 1889 | 44.4 | 64.2 | 1.0 |
 | – | 3 | 1212 | 1177 | 1414 | 50.0 | 64.9 | 4.0 |
 
@@ -43,8 +43,8 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | 15:00 | 2 | 9546 | 9546 | 10489 | 52.8 | 93.6 | 43.0 |
 | 12:00 | 25 | 3989 | 2562 | 14248 | 55.2 | 84.1 | 192.0 |
 | 18:00 | 3 | 4004 | 2500 | 8265 | 54.7 | 77.7 | 25.0 |
+| 16:00 | 25 | 2928 | 2323 | 14255 | 52.4 | 84.3 | 79.0 |
 | 21:00 | 24 | 2513 | 2264 | 5412 | 56.9 | 82.3 | 101.0 |
-| 16:00 | 24 | 2938 | 2216 | 14255 | 52.4 | 84.3 | 79.0 |
 | 14:00 | 2 | 1607 | 1607 | 2030 | 56.4 | 84.2 | 11.0 |
 
 ### Top 8 Shorts
