@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-23 18:57
+# Zuschauer-Kommentare – Stand 2026-12-23 19:34
 
-Letzte 21 Tage, ohne unsere eigenen. 124 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 126 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡ #shorts | 8/8 |
 | Flag Quiz: Which Color Is Wrong? #8 Spot the Real Jamaica 🎨  | 4/4 |
 | Flag Quiz #24: Which One Is Romania? Can You Get 4/4? 🌍 #sho | 4/4 |
 | Upside Down Flag Quiz #9: Spot the Real Turkey – Can You Get | 5/5 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Flag Quiz #15: Which One Is Luxembourg? Can You Get 5/5? 🌍 # | 5/5 |
-| Real or Fake Flag? #11 Spot the Real Morocco – Can You Get 5 | 4/5 |
 
 ## WUNSCH (1)
 
@@ -48,8 +48,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (43)
+## SCORE (44)
 
+- 2026-12-23 · Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  · @joelramirez4773 **[OFFEN]** · id `Ugw7jSrOBGDQA0LmgA14AaABAg`  
+  „8/8 i like your videos“
 - 2026-12-23 · Flag Quiz: Which Color Is Wrong? #8 Spot the Real  · @susanachan446 **[OFFEN]** · id `UgyNxpzjnWvkRDIa85R4AaABAg`  
   „4/4“
 - 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
@@ -137,8 +139,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-03 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @Parham-p8r3z · id `UgysEGxzszjQjQi_kKh4AaABAg`  
   „4/4 noice“
 
-## SONSTIGES (79)
+## SONSTIGES (80)
 
+- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @joelramirez4773 **[OFFEN]** · id `Ugz-nUCbTHNQsTc1Mmp4AaABAg`  
+  „Morocco“
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @RAIDENRai-v3i **[OFFEN]** · id `UgxrdcQV-RQpTw5T97h4AaABAg`  
   „Albania shqiperia“
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @somdattasinha-j4n **[OFFEN]** · id `UgxCloT79x0G9nwbsAx4AaABAg`  
@@ -257,5 +261,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Saint Lucia“
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @Kawaiibanana438 · id `UgyupTDa2p4PMFeb5cp4AaABAg`  
   „"Niger" 😭✌️“
-- 2026-12-06 · Flag Quiz #13: Which One Is Finland? The Last One  · @rozhafilarozali5844 · id `UgyxNPmTeO2mDUq2vNd4AaABAg`  
-  „Wait i in malaysia😢“
