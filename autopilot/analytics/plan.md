@@ -1,93 +1,89 @@
-# Plan – 2026-12-22 (Di)
+# Plan – 2026-12-23 (Mi)
 
-Report 20.12. 15:59 → 21.12. 20:08 (≈ 28 h): **429 Abos (+3)** bei ≈ 5.500 neuen Views = **≈ 0,55 Abos/1.000** (Vortag 0,7). Das Ziel von 500 Abos bis 31.12. ist nicht mehr realistisch, dafür bräuchte es 8 pro Tag. Neues Zwischenziel: 450 bis 31.12.
-Shorts vom 14.–18.12. (≥ 3 T, n = 12): **Median ≈ 1.825**. Lichtblick: **FD #24 Romania 3.368 nach 1 T**, WC #8 Jamaica 2.631 und UD #10 Australia 2.216. Der Look-Mix läuft seit gestern, Zoom #1 hatte nach 5 h 1.176 Views.
-Seit 21.12. gibt es eine bestätigte YouTube-Störung bei Shorts-Views (STRATEGIE 22.12.). Deshalb wird heute nichts gestrichen. Neu ist **E60** (bekannte Länder in Runde 1–3). Heute wird es auf 27./28.12. angewendet und der Block 30.12.–1.1. damit gefüllt.
-Kommentare: 1 beantwortet, 5 übersprungen (leer oder Wortsalat).
+Report 21.12. 20:08 → 22.12. 17:53 (≈ 22 h): **434 Abos (+5)** bei ≈ 3.600 neuen öffentlichen Views = **≈ 1,4 Abos/1.000** (Vortag 0,55). Die Views sind niedrig, die Abo-Quote steigt wieder. Zwischenziel 450 bis 31.12. braucht ≈ 2/Tag und ist auf Kurs.
+Lichtblicke nach < 1 T: **UD #11 South Korea 1.861 nach ≈ 7 h** (E60: 2 bekannte Länder in R1–3), Flashlight #3 1.412 nach 22 h, Zoom #1 1.898 nach 27 h. Die YouTube-Shorts-Störung (seit 21.12.) gilt weiter als Vorbehalt.
+Neu heute: **E60 auf 2.–6.1. ausrollen** (FD #28, MS #18, RoF #20, FD #29) und **Block 2.–4.1. anlegen** (6 Shorts um 16:00/21:00, dort war nichts). Neues Experiment **E61** (Titel als Wettkampf gegen die Countryballs).
+Kommentare: 2 beantwortet, 6 übersprungen (leer, Wortsalat oder „/“).
 
 ## TECHNIK-PROBLEM
-- Keins. Alle Läufe am 21.12. sind durchgelaufen (letzter 22.12. 02:14 UTC). FD #25, Zoom #1 und Flashlight #3 sind online, alle Pin-Kommentare gepostet, 0 Fehler beim Kommentar-Abruf.
-- Die Shorts-Störung liegt bei YouTube (support.google.com/youtube/thread/482113939), nicht bei uns. Nichts löschen und nichts neu hochladen.
-- vidIQ hat 0 Guthaben bis 2.1.2027 und wird bis dahin nicht aufgerufen.
-- `country-shape-1` (29.12.) fehlt in der E60-Liste von retention.md, hat aber 0 bekannte Länder in Runde 1–3 (GR/HR/LA). Fix unten (Punkt 3).
+- Keins. Alle Läufe am 22.12. sind durchgelaufen (letzter 23.12. 00:35 UTC). UD #11, Blitz #1 und Zoom #2 sind online, alle 3 Pin-Kommentare gepostet (Zoom #2 um 20:54 nach Veröffentlichung), 0 Fehler beim Kommentar-Abruf.
+- Zoom #2 stand im Report 17:53 UTC mit 0 Views, weil es erst um 21:00 Berlin öffentlich wurde. Das ist kein Fehler.
+- vidIQ hat 0 Guthaben bis 2.1.2027 und wird nicht aufgerufen.
 
 ## Zuschauer
-- Beantwortet (1): @Dramion_xd „Team Netherlands 👇“ (FD #25)
-- Übersprungen (5): 3 leere Kommentare, 2× Wortsalat
-- Fehler-Hinweise: keine
-- Wünsche: keine neuen. Bereits zugesagt und fest eingeplant: Tuvalu/Fiji 31.12. (FD #27 New Year), Estonia 2.1. (FD #28)
+- Beantwortet (2): @ДамирФёдоров „Albania“ (Flashlight #3, richtig getippt) · @manuelrosa7502 „I think its meme version“ (Countryball-Long Cruise)
+- Übersprungen (6): 3 leere Kommentare, 2× Wortsalat, 1× „/“
+- Fehler-Hinweise: keine. Selbst geprüft: Der Fakt in FD #27 („Kiribati hits 2027 first“) stimmt, die Line Islands liegen in UTC+14 (timeanddate.com).
+- Wünsche: keine neuen. Zugesagt und fest eingeplant: Tuvalu/Fiji 31.12. (FD #27 New Year), Estonia 2.1. (FD #28, Kicker „YOU ASKED FOR IT“ bleibt).
 
-## Diagnose (Videos ≥ 3 T)
-- **E48 Flag Detective – Verdict ✗:** #1 1.174, #2 1.042, #3 1.314 Views, Ø angesehen 70 / 60 / 65 %, Ziel war 2.300. Ursache: Die Aufgabe ist im ersten Bild nicht klar, und Ø angesehen liegt deutlich unter der 75-%-Schwelle, ab der unsere Shorts überhaupt wachsen. Fix: Das Format ist beendet, es gibt keine Folge #4.
-- **RoF #16 Vatican 1.170 (Ø 75 %)** und **UD #8 Finland 1.339 (76 %)**: Das Titelland ist zu klein bzw. der Fehler kaum sichtbar. Beide hatten 0–1 bekannte Länder in Runde 1–3. Fix: E60, also mindestens 2 Länder aus `KNOWN` in Runde 1–3.
-- **MS #15 Sri Lanka 1.624 (78 %)** und **MS #14 New Zealand 1.806**: Runde 1 verliert 38–43 Prozentpunkte, das ist der höchste Verlust von allen. Fix: Runde 1 in MS mit einem bekannten Land und einem klar erkennbaren, aber nicht offensichtlichen fehlenden Symbol.
-- **FD #25 Netherlands 1.071 nach 9 h:** zu früh für eine Bewertung, Störungsvorbehalt.
-- **Hand-Longs:** Zombie 3.197 öffentlich bzw. 3.574 laut Studio, wächst noch. Nächster Countryball-Long „Broken Midnight“ vom Besitzer am 30.12. um 14:00.
-- **Abos/1.000 je Format (≥ 3 T, unverändert zu gestern):** MS 2,50 · FL 2,18 · RoF 1,87 · UD 1,57 · WC 1,38 · FD 1,29. Keins liegt unter 0,5. Detective endet ohnehin.
+## Diagnose (Videos ≥ 3 T, Shorts-Median 14.–18.12. ≈ 1.825)
+- Unter dem Median liegen nur **MS #15 Sri Lanka 1.644** (Ø angesehen 78 %, Runde 1 verliert 38 Prozentpunkte) und **Detective #3 1.373** (Format beendet). Die Ursache bei MS: In Runde 1 war kein bekanntes Land. Fix ist schon beschlossen (E60), heute wird er auf MS #18 (3.1.) angewendet.
+- Über dem Median liegen alle Shorts vom 20.12.: FD #24 Romania 3.474, WC #8 Jamaica 2.905, UD #10 Australia 2.299.
+- **Früh (unter 3 T):** FD #25 Netherlands 1.293 nach 2 T ist schwach. Runde 1–3 hatten 1 bekanntes Land, und der Titel nennt Netherlands, das schon in FD #22 (17.12.) lief. Fix: Kein Titelland wiederholen, solange es im selben Format weniger als 14 Tage her ist.
+- **Abos/1.000 je Format (≥ 3 T, unverändert):** MS 2,50 · FL 2,18 · RoF 1,87 · UD 1,57 · WC 1,38 · FD 1,29. Keins liegt unter 0,5.
 
-## Konkurrenz-Gewinner heute (competitors.md 21.12. + outliers.md 19.12.; Aufbau aus Titel und Länge abgeleitet)
+## Konkurrenz-Gewinner heute (competitors.md 22.12., letzte 30 Tage; Aufbau aus Titel und Länge abgeleitet)
 | # | Video (Kanal) | Views / × | Länge | Muster | → unser Slot |
 |---|---|---|---|---|---|
-| 1 | „Name a COUNTRY from A to Z“ (Shelly Quiz) | 745k / 507× | 15:24 | Länder ohne Flagge, alle kennen den Einstieg | Shape #2 (1.1.) mit bekannten Umrissen vorn |
-| 2 | „guess the correct missing latter“ (Math Quiz) | 460k / 93× | 0:55 | Ein Element fehlt, sofort verständlich | MS-Runde 1 mit bekanntem Land (Diagnose) |
-| 3 | „Quick Weight Conversions, No Hesitation“ (FlameTimer) | 128k / 8× | 0:16 | Tempo | Blitz #6/#7 |
-| 4 | „Find the ODD One Out – Christmas Edition“ (Alien Quiz) | 1,13 Mio / 571× | 20:54 | Event-Edition | Blitz #6 „Last Flag Quiz of 2026“, Blitz #7 „First of 2027“ |
-| 5 | „Can You Name The TV Show By a Car?“ (Quibby) | 106k / 306× | 8:00 | Ein Ausschnitt → das Ganze | Zoom #7 |
+| 1 | „Language reading challenge“ (Chauncey Asks, 2.12.) | 4,0 Mio / 13× | 3:00 | ein Zeichen, eine Aufgabe, eine Person tritt gegen den Zuschauer an | E61: Flashlight #12 „Can You Beat the Countryballs?“ |
+| 2 | „Name the movie from the Latin title“ (Chauncey Asks, 12.12.) | 2,8 Mio / 9× | 2:58 | Bekanntes in fremder Form | Zoom #8/#9: bekannte Flagge in winzigem Ausschnitt (E60) |
+| 3 | „Quick Weight Conversions, No Hesitation“ (FlameTimer, 12.12.) | 128k / 11× | 0:16 | Tempo, keine Pause | Blitz #8/#9 (3 s pro Flagge) |
+| 4 | „First To Connect The Words Wins 🚨“ (Studio Seven, 9.12.) | 52k / 12× | 1:38 | Wettkampf im Titel | E61 (Titelrahmen „beat the …“) |
+| 5 | „The UK Is One Country But 4 Times 4?“ (FlameTimer, 14.12.) | 68k / 6× | 0:20 | überraschender Fakt als Titel | FD #32 UK & Ireland (3.1., bereits angelegt) |
 
 ## 3-Tage-Plan
-Feste Regeln: ≤ 30 s, ≤ 80 gesprochene Wörter, sfx/music-tension.wav, Pin „Comment your score AND your country 👇“ (Wortlaut rotieren), feste Designs pro Format (keine cardColors oder Thumbnail-Texte nötig). Keine Agenten-Longs. **E60:** In Runde 1–3 mindestens 2 Länder aus `KNOWN`, Exoten ans Ende. Die 7-T-Regel gilt nur innerhalb desselben Formats.
+Feste Regeln: ≤ 30 s, ≤ 80 gesprochene Wörter, sfx/music-tension.wav, feste Designs pro Format (keine cardColors oder Thumbnail-Texte nötig), Pin rotieren („Comment your score AND your country 👇“ o. ä.). Keine Agenten-Longs (Longs = Besitzer). **E60:** In Runde 1–3 mindestens 2 Länder aus `KNOWN`, Exoten ans Ende. 7-T-Regel nur innerhalb desselben Formats, am selben Tag kein Land doppelt.
 
-### A) 22.–24.12.: fertig in der Queue, nicht anfassen
+### A) 23.–25.12.: fertig in der Queue, nicht anfassen
 | Datum / Slot | Item | Warum | Erfolg |
 |---|---|---|---|
-| 22.12. 12:00 | UD #11 South Korea | höchster Format-Median, E60-Test | ≥ 3.000 n. 3 T |
-| 22.12. 16:00 | E55 Blitz #1 | Experiment Tempo | ≥ 2.300 n. 3 T UND stayed ≥ 60 % |
-| 22.12. 21:00 | Zoom #2 | 2. Datenpunkt E53 | ≥ 2.000 n. 3 T |
 | 23.12. 12:00 | MS #16 Brazil (br-starless) | E60 + E58 | ≥ 3.000 n. 3 T |
-| 23.12. 16:00 | Flashlight #4 | Serie | ≥ 2.300 n. 3 T |
+| 23.12. 16:00 | Flashlight #4 | Serie (FL 2,18 Abos/1k) | ≥ 2.300 n. 3 T |
 | 23.12. 21:00 | Blitz #2 | **E60-Vergleich (0 bekannte), nicht ändern** | – |
 | 24.12. 12:00 | WC #9 | Exploit | ≥ 2.600 n. 3 T |
 | 24.12. 16:00 | Zoom #3 | **E60-Vergleich, nicht ändern** | – |
 | 24.12. 21:00 | Flashlight #5 | Serie | ≥ 2.300 n. 3 T |
+| 25.12. 12:00 | RoF #18 | Exploit, E60 | ≥ 2.300 n. 3 T |
+| 25.12. 16:00 | Blitz #3 Christmas Colors (E59) | Event (Alien Quiz „Christmas Edition“ 571×) | ≥ 2.500 n. 3 T |
+| 25.12. 21:00 | Zoom #4 | E53-Serie, E60 | ≥ 2.000 n. 3 T |
 
-### B) 27.–29.12.: heute E60 anwenden (nur Länderwahl ändern, Titel bleiben)
-| Item | Neu Runde 1–3 (Vorschlag, per Kontaktbogen prüfen) | letzte Runde |
+### B) 2.–6.1.: heute E60 anwenden (nur Länderwahl ändern, Titel und Wunsch-Runden bleiben)
+| Item | Bleibt | Neu (Vorschlag, per 7-T im Format prüfen) |
 |---|---|---|
-| Zoom #5 (27.12. 16:00) | KR · TR · PK | UZ |
-| Blitz #5 (28.12. 16:00) | erste 3 aus KNOWN, z. B. NG · VN · CO | Rest exotisch wie geplant (LV/BB/TG/SS/KN/FM) |
-| Zoom #6 (28.12. 21:00) | BR · PH · EG | GQ |
-| MS #17 Cambodia (28.12. 12:00) | 2 der ersten 3 Runden mit einem KNOWN-Land, das einen vorhandenen subtilen Fake hat; Cambodia nach hinten | Cambodia |
-| Shape #1 (29.12. 16:00) | VN · GR · MX | CM (LA fällt weg) |
+| FD #27 New Year (31.12.) | **nicht ändern**: Pazifik-Thema (KI/WS/SB/FJ) ist der Inhalt. Event-Ausnahme, wird als E60-Vergleich mitgezählt | – |
+| FD #28 Estonia (2.1.) | R1 Estonia (Wunsch) und R4 Nicaragua | R2 → **Poland/Indonesia** (Ziel PL), R3 → **Colombia/Ecuador** (Ziel CO); Slovakia und UAE fallen weg |
+| MS #18 Saudi Arabia (3.1.) | R1 SA, R4 Ecuador | R2 oder R3 → ein KNOWN-Land mit vorhandenem subtilem Detail-Fake (z. B. `fake/` für MX, TR, AR, VN, falls vorhanden); Tunisia/Mauritania ans Ende oder raus |
+| RoF #20 (5.1.) | R4 Gambia | R1/R2 → 2 KNOWN mit vorhandenem subtilem Fake (Mirror/Swap), z. B. IT, CO, NG, TH; Libya/Bulgaria/Czechia dafür raus. Freebies verboten (Regel 19.12.) |
+| FD #29 Norway (6.1.) | R2 Qatar/Bahrain, R4 Norway | R1 → **Egypt/Yemen mit Ziel EG** (statt Russia/Serbia), R3 → **Mexico/Italy** (Ziel MX) oder **Turkey/Tunisia** (Ziel TR) |
 
-### C) 30.12.–1.1.: neu produzieren (12:00 ist schon belegt mit RoF #19, FD #27 New Year, UD #13)
+### C) 2.–4.1.: neu produzieren (12:00 ist belegt: FD #28, MS #18, WC #11)
 | Datum / Slot | Format | Titel (EN) | Runden | Hook | Warum | Erfolg |
 |---|---|---|---|---|---|---|
-| 30.12. 16:00 | Zoom #7 | Zoomed In Flag Quiz #7: Can You Name It Before It Zooms Out? 🔎 #shorts | ZA · MX · VN · BT, zoom 9 | „One tiny piece. Which flag?“ | Konkurrent 5 + E60 | ≥ 2.300 n. 3 T |
-| 30.12. 21:00 | Flashlight #9 | Flashlight Flag Quiz #9: Name Them Before the Light Moves 🔦 #shorts | CR (Auflösung #8) · TH · Mystery mittelschwer (z. B. JO) | „Last time's mystery. Did you get it?“ | FL = 2,18 Abos/1k | ≥ 2.300 n. 3 T |
-| 31.12. 16:00 | Blitz #6 | Flag Blitz #6: The Last Flag Quiz of 2026 – Name All 8 ⚡ #shorts | erste 3 KNOWN (z. B. AR · ID · PL), dann 5 mittel bis exotisch | „Last quiz of the year. 8 flags. Go!“ | Event-Edition (Konkurrent 4) | ≥ 2.500 n. 3 T |
-| 31.12. 21:00 | Flashlight #10 | Flashlight Flag Quiz #10: New Year's Eve in the Dark 🔦 #shorts | Auflösung #9 · KNOWN-Land · Mystery | „Last time's mystery. Did you get it?“ | Serie, Silvester-Abend | ≥ 2.300 n. 3 T |
-| 1.1. 16:00 | **E49 Shape #2** | Guess the Country by Its Shape #2: First Quiz of 2027 🗺️ #shorts | TR · PH · HR · LA | „No flag. Just the shape. Which country?“ | 2. Datenpunkt E49 (Konkurrent 1) | ≥ 2.300 n. 3 T UND stayed ≥ 60 % |
-| 1.1. 21:00 | Blitz #7 | Flag Blitz #7: 8 Flags to Start 2027 – How Many Can You Name? ⚡ #shorts | erste 3 KNOWN (andere als #6, z. B. EG · SA · DE), Rest exotisch | „New year, new flags. 3 seconds each!“ | Event + Tempo | ≥ 2.300 n. 3 T |
+| 2.1. 16:00 | Zoom #8 | Zoomed In Flag Quiz #8: One Tiny Piece – Which Flag? 🔎 #shorts | AR (Sonnengesicht) · CA (Blattspitze) · US (Stern + Streifenecke) → LEGEND LK (Löwenschwert), zoom 9, Kontaktbogen | „One tiny piece. Name the flag!“ | Konkurrent 2 + E60 | ≥ 2.300 n. 3 T |
+| 2.1. 21:00 | Flashlight #11 | Flashlight Flag Quiz #11: Who's Hiding in the Dark? 🔦 #shorts | KE (Auflösung #10) · BR · Mystery **EG** (bekannt, damit 2 KNOWN in R1–3) | „Last year's mystery. Did you get it?“ | FL = 2,18 Abos/1k | ≥ 2.300 n. 3 T |
+| 3.1. 16:00 | Blitz #8 | Flag Blitz #8: 8 Flags, 3 Seconds Each – No Second Chances ⚡ #shorts | erste 3 KNOWN: TH · PH · UA, dann 5 mittel bis exotisch (nicht in Blitz #5–#7) | „Eight flags. Three seconds each. Go!“ | Konkurrent 3 (Tempo) | ≥ 2.300 n. 3 T |
+| 3.1. 21:00 | **E61** Flashlight #12 | Flashlight Flag Quiz #12: Can You Beat the Countryballs? 🔦 #shorts | EG (Auflösung #11) · DE · Mystery mittelschwer (z. B. GH oder JO, nicht in FL #7–#11) | „The countryballs think they're faster. Prove them wrong!“ | Konkurrent 1 + 4 (Wettkampf), eine Variable: Titel/Hook | ≥ 2.300 n. 3 T UND Kommentare ≥ FL-Schnitt |
+| 4.1. 16:00 | Zoom #9 | Zoomed In Flag Quiz #9: Name It Before It Zooms Out 🔎 #shorts | **SA** (Schwertgriff) · **KR** (Trigramm-Ecke, nicht das Taegeuk) · **PK** (Halbmond) → LEGEND KI (Fregattvogel) | „Zoomed all the way in. Which flag?“ | E53-Serie + E60 | ≥ 2.300 n. 3 T |
+| 4.1. 21:00 | Blitz #9 | Flag Blitz #9: Can You Name All 8 in 24 Seconds? ⚡ #shorts | erste 3 KNOWN, andere als #8 (z. B. CN · IT · NG), Rest exotisch | „Twenty-four seconds. Eight flags. Ready?“ | Serie, Tempo | ≥ 2.300 n. 3 T |
 
-Shape-Länder: keine umstrittenen Grenzen (kein Marokko, Indien, Ukraine, Serbien, Zypern, Somalia). Inseln dürfen den Umriss nicht verkleinern (PH als ganzer Archipel ok).
+outroSub: Flashlight #11 → „FOLLOW – #12 TOMORROW“, Blitz #8 → „FOLLOW – #9 TOMORROW“ (beide laufen wirklich am Folgetag). Zoom #8 → „FOLLOW FOR #9“, Flashlight #12 und Blitz #9 → „FOLLOW FOR MORE“.
 
 ## Ideen-Backlog (gerankt)
-1. **E60 auf alle Duelle ab 31.12. ausrollen**: die Liste „kein bekanntes Land“ in retention.md abarbeiten, je Lauf 3 Tage.
-2. **Guess the Country by Its Shape als Serie**, wenn E49 ✓ (Konkurrent Shelly Quiz 507×).
-3. **Mehr MS und Flashlight ab 8.1.**: 2,50 bzw. 2,18 Abos/1k gegenüber 1,29 bei FD.
-4. **Countryball-Long vom Besitzer am 30.12. um 14:00**: der einzige Long mit Wachstum.
-5. **Flag Blitz als feste Serie**, wenn E55 ✓.
-6. **Odd One Out mit 4 Flaggen** (Alien Quiz 571×): Renderer fehlt.
-7. **Fakten-Titel**, wenn E56 Nepal ≥ 3.500.
-8. **Find the Difference auf einer Flagge** (IQ Mazz 8×, 0:12): Renderer fehlt.
-9. **Guess the Country by Its Anthem** (SoundOfEverything 2,17 Mio): vorher die Rechte klären.
+1. **E60 weiter ausrollen**: Rest der Liste „kein bekanntes Land“ in retention.md (8.1., 9.1., 16.1., 18.1., 26.1., 30.1., 1.2.), je Lauf 3 Tage.
+2. **Shape als Serie**, wenn E49 ✓ (Shape #1 29.12., #2 1.1.; Verdict 1.1./4.1.). Erst dann Shape #3 einplanen.
+3. **Mehr MS und Flashlight**: 2,50 bzw. 2,18 Abos/1k gegenüber 1,29 bei FD.
+4. **Countryball-Long vom Besitzer am 30.12.**: Zombie-Long holte +8 Abos (bester Long).
+5. **Flag Blitz als feste Serie mit Tagesfolge**, wenn E55 ✓ (Verdict 6.1.).
+6. **Wettkampf-Rahmen** (E61) auf Blitz übertragen, wenn ✓.
+7. **Odd One Out mit 4 Flaggen** (Alien Quiz 571×): Renderer fehlt.
+8. **Fakten-Titel** (E56 Nepal 6.1.; FlameTimer „UK is one country but 4“).
+9. **Find the Difference auf einer Flagge** (IQ Mazz 8×, 0:12): Renderer fehlt.
 10. **Guess the Badly Drawn Flag** (Clue Senpai 13×).
 
-## Für den Produktions-Agenten (heute, 22.12.)
-Die Items vom 22.–26.12. nicht anfassen, Blitz #2 und Zoom #3 schon gar nicht (E60-Vergleich). Reihenfolge = Priorität:
-1. **E60 auf 27./28.12. anwenden** (Tabelle B): Zoom #5, Blitz #5, Zoom #6, MS #17. Nur die Länder tauschen, Titel und Hooks bleiben. Zoom-Ausschnitte per Kontaktbogen prüfen: bekanntes Land, aber kein Freebie (kein Wahrzeichen-Ausschnitt in Runde 1). MS-Fakes müssen subtil sein (Regel vom 19.12.).
-2. Danach `python3 autopilot/growth/retention.py` laufen lassen: 27.–29.12. dürfen nicht mehr in der Liste „kein bekanntes Land“ stehen.
-3. **Shape #1 (29.12.):** Runden auf VN · GR · MX · CM umstellen und neu rendern bzw. QA. `known()` in retention.py muss Shape-Runden (`flag` = ISO) mitzählen, falls das noch nicht so ist (kleiner Fix erlaubt).
-4. **Block C anlegen** (6 Shorts 30.12.–1.1.). Flashlight #9 löst die Mystery CR aus #8 auf, #10 die aus #9. Pin und Beschreibung nennen die Auflösung. Die 7-T-Prüfung gilt nur innerhalb desselben Formats, am selben Tag aber kein Land doppelt (30.12.: US läuft in RoF #19).
-5. outroSub: „FOLLOW – #N+1 TOMORROW“ nur, wenn die nächste Folge derselben Serie wirklich am Folgetag läuft (Flashlight #9 → #10 ja, Blitz #6 → #7 ja, Zoom #7 nein).
-6. Keine Longs anlegen, Hand-Uploads nicht anfassen, vidIQ nicht aufrufen, SPEECH_FIXES nicht zurückdrehen.
+## Für den Produktions-Agenten (heute, 23.12.)
+Die Items vom 23.–1.1. nicht anfassen (Blitz #2 und Zoom #3 = E60-Vergleich, FD #27 = Event-Ausnahme). Reihenfolge = Priorität:
+1. **E60 auf 2.–6.1. anwenden** (Tabelle B): FD #28, MS #18, RoF #20, FD #29. Wunsch-Runde Estonia und alle Titel bleiben. Linien (q/a) der getauschten Runden neu schreiben und die Fakten prüfen. MS- und RoF-Fakes nur aus vorhandenen subtilen `fake/`-Dateien, keine groben Fehler.
+2. **Block C anlegen** (6 Shorts 2.–4.1.). Flashlight #11 löst KE aus #10 auf, #12 löst EG aus #11 auf; Pin und Beschreibung nennen die Auflösung. Zoom-Ausschnitte per Kontaktbogen (zoom 9): bekanntes Land, aber kein Freebie. Am selben Tag kein Land doppelt (2.1.: EE/PL/CO/NI in FD #28 → nicht in Zoom #8/Flashlight #11; 3.1.: SA in MS #18; 4.1.: FR/UA/TR/MU in WC #11 → nicht in Zoom #9/Blitz #9).
+3. Danach `python3 autopilot/growth/retention.py` laufen lassen: 2.–6.1. dürfen nicht mehr in der Liste „kein bekanntes Land“ stehen (außer FD #27 als bewusste Ausnahme).
+4. E61 in experiments.md ist schon angelegt, nur die Queue-Datei braucht Titel und Hook wie oben.
+5. Keine Longs anlegen, Hand-Uploads nicht anfassen, vidIQ nicht aufrufen, SPEECH_FIXES nicht zurückdrehen.
