@@ -1,25 +1,24 @@
 # Zuschauerbindung der Shorts
 
-Stand: 2026-12-22 21:24 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
+Stand: 2026-12-23 11:46 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle noch zuschaut (YouTube audienceWatchRatio; über 100 % = Wiederholungen/Loop). „nach 3 s“ niedrig = Hook-Problem; „Größter Abbruch“ = Sekunde mit dem steilsten Verlust und der Satz, der dort gesprochen wurde (nur Studio-Episoden mit gespeicherten Satz-Zeiten).
 
 ## COULD YOU PASS?
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| Flag Quiz #24: Which One Is Romania? Can You Get 4 | 3494 | 136 | 119 | 82 | 34 | 25.2 s (−8.0) ; 6.5 s (−2.6)  |
-| Flag Quiz: Which Color Is Wrong? #8 Spot the Real  | 2966 | 155 | 125 | 93 | 70 | 24.4 s (−2.8) ; 6.5 s (−2.2)  |
+| Flag Quiz #24: Which One Is Romania? Can You Get 4 | 3520 | 136 | 119 | 82 | 34 | 25.2 s (−8.0) ; 6.5 s (−2.6)  |
 
 ## WILDLY TRUE
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| The Xbox Was Almost Called Something Much Weirder  | 1443 | 130 | 119 | 55 | 34 | 4.6 s (−9.2) ; 8.4 s (−1.7)  |
-| Princess Zelda Was Named After a Real Woman 👑 #sho | 1091 | 126 | 109 | 49 | 26 | 4.5 s (−7.3) ; 24.2 s (−3.4)  |
+| The Xbox Was Almost Called Something Much Weirder  | 1444 | 130 | 119 | 55 | 34 | 4.6 s (−9.2) ; 8.4 s (−1.7)  |
+| Princess Zelda Was Named After a Real Woman 👑 #sho | 1091 | 126 | 109 | 49 | 26 | 4.5 s (−7.1) ; 24.2 s (−3.4)  |
 | 5 Animals That Can See Things You Can't 👁️ #shorts | 80 | 123 | 107 | 37 | 20 | 6.8 s (−10.0) ; 9.8 s (−6.7)  |
 | This Octopus Carries Its Own Hiding Place #shorts | 560 | 120 | 116 | 37 | 15 | 4.9 s (−11.6) ; 28.1 s (−4.2)  |
-| Donkey Kong's Name Was Meant to Mean 'Stubborn Ape | 240 | 122 | 108 | 47 | 22 | 5.6 s (−5.8) ; 23.6 s (−2.9)  |
+| Donkey Kong's Name Was Meant to Mean 'Stubborn Ape | 241 | 122 | 108 | 47 | 22 | 5.6 s (−5.8) ; 23.6 s (−2.9)  |
 | Why You Should Never Mistake This for a Rock 🪨 #sh | 624 | 110 | 104 | 31 | 12 | 4.5 s (−7.2) ; 10.6 s (−4.4)  |
-| Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 663 | 237 | 217 | 156 | 144 | 5.5 s (−6.2) ; 9.6 s (−2.3)  |
+| Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 664 | 237 | 217 | 156 | 144 | 5.5 s (−6.2) ; 9.6 s (−2.3)  |
 | The Statue of Liberty Is Hiding Broken Chains 🗽 #s | 326 | 108 | 104 | 28 | 10 | 7.4 s (−7.2) ; 15.8 s (−5.2)  |
 
 ## PERCEPT LAB
@@ -27,23 +26,23 @@ Stand: 2026-12-22 21:24 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
 | Stairs Going Up or Down? What Did You See First? # | 1040 | 140 | 124 | 88 | 42 | 6.8 s (−3.2) Satz 0: „…or hanging down?…“; 9.9 s (−1.7) Satz 0: „…or hanging down?…“ |
-| Can You Make the Ferris Wheel Spin Backwards? Spin | 1009 | 171 | 149 | 109 | 72 | 4.4 s (−2.7) Satz 0: „…Just with your mind.…“; 12.4 s (−1.9) Satz 1: „…blink. Just decide.…“ |
-| Stare at This Orange Snowflake for 20 Seconds. The | 446 | 152 | 118 | 80 | 33 | 34.7 s (−11.8) Satz 5: „…Now look again.…“; 27.7 s (−3.7) Satz 4: „…is the snowflake now?…“ |
-| Stare at This Green Tree for 20 Seconds. Then Look | 1474 | 150 | 120 | 74 | 50 | 4.7 s (−4.1) Satz 0: „…tree. Don't blink.…“; 7.8 s (−2.2) Satz 1: „…Keep your eyes locked on the dot.…“ |
-| Stare at This Blue Cat for 20 Seconds. Then Look a | 1446 | 150 | 118 | 78 | 51 | 4.7 s (−3.2) Satz 0: „…cat. Don't blink.…“; 27.7 s (−2.2) Satz 5: „…Your eyes painted that…“ |
-| What Did You See First? A Duck or a Rabbit? #2 👀 # | 671 | 124 | 113 | 79 | 30 | 7.4 s (−3.6) Satz 0: „…or a rabbit?…“; 11.0 s (−2.9) Satz 0: „…or a rabbit?…“ |
+| Can You Make the Ferris Wheel Spin Backwards? Spin | 1007 | 171 | 149 | 110 | 72 | 4.4 s (−2.7) Satz 0: „…Just with your mind.…“; 9.8 s (−1.9) Satz 1: „…blink. Just decide.…“ |
+| Stare at This Orange Snowflake for 20 Seconds. The | 446 | 152 | 118 | 79 | 33 | 34.7 s (−11.9) Satz 5: „…Now look again.…“; 27.7 s (−3.8) Satz 4: „…is the snowflake now?…“ |
+| Stare at This Green Tree for 20 Seconds. Then Look | 1477 | 150 | 120 | 74 | 50 | 4.7 s (−4.1) Satz 0: „…tree. Don't blink.…“; 7.8 s (−2.2) Satz 1: „…Keep your eyes locked on the dot.…“ |
+| Stare at This Blue Cat for 20 Seconds. Then Look a | 1448 | 150 | 118 | 78 | 51 | 4.7 s (−3.2) Satz 0: „…cat. Don't blink.…“; 27.7 s (−2.2) Satz 5: „…Your eyes painted that…“ |
+| What Did You See First? A Duck or a Rabbit? #2 👀 # | 676 | 124 | 113 | 79 | 30 | 7.4 s (−3.6) Satz 0: „…or a rabbit?…“; 11.0 s (−2.9) Satz 0: „…or a rabbit?…“ |
 
 ## RageLoop Clips
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| IShowSpeed Took Over Singapore 😳 | 841 | 136 | 149 | 127 | 85 | 5.4 s (−2.5) ; 8.4 s (−1.5)  |
+| IShowSpeed Took Over Singapore 😳 | 851 | 136 | 149 | 127 | 85 | 5.4 s (−2.5) ; 8.4 s (−1.5)  |
 
 ## PlotMelt
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| The Hamster Got Out ONCE. The Whole School Is LOOK | 1004 | 275 | 255 | 195 | 171 | 17.5 s (−6.2) Satz 4: „…was empty again.…“; 5.5 s (−4.9) Satz 1: „…class searched under every desk.…“ |
+| The Hamster Got Out ONCE. The Whole School Is LOOK | 1007 | 275 | 255 | 195 | 171 | 17.5 s (−6.2) Satz 4: „…was empty again.…“; 5.5 s (−4.9) Satz 1: „…class searched under every desk.…“ |
 | When the Final Boss Is the Training Dummy #shorts | 380 | 159 | 130 | 76 | 36 | 16.3 s (−10.6) Satz 5: „…hundred and one.…“; 4.4 s (−4.9) Satz 1: „…Then the final boss door…“ |
 | When All Your Loot Drops Next to the Boss #shorts | 710 | 161 | 137 | 90 | 55 | 17.4 s (−9.2) Satz 5: „…kept the sword.…“; 4.4 s (−4.6) Satz 1: „…respawned in shorts. With a spoon.…“ |
 | When Your Co-op Partner Opens Every Chest First #s | 496 | 130 | 117 | 48 | 27 | 5.1 s (−7.7) Satz 1: „…Oh, shiny! Gone.…“; 17.4 s (−3.6) Satz 5: „…Oh, found something!…“ |
@@ -64,18 +63,18 @@ Stand: 2026-12-22 21:24 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| The Germans Demanded Surrender. He Answered With O | 211 | 126 | 117 | 49 | 26 | 6.9 s (−11.4) Satz 2: „…Four Germans had walked up under white…“; 26.3 s (−5.7) Satz 5: „…on December twenty-sixth.…“ |
-| Russia Built a Tank With 9-Metre Wheels. It Got St | 277 | 104 | 100 | 22 | 7 | 4.7 s (−19.6) Satz 1: „…Each front wheel was about nine metres…“; 9.4 s (−4.4) Satz 3: „…In August nineteen fifteen,…“ |
+| The Germans Demanded Surrender. He Answered With O | 213 | 126 | 117 | 49 | 26 | 6.9 s (−11.4) Satz 2: „…Four Germans had walked up under white…“; 26.3 s (−5.7) Satz 5: „…on December twenty-sixth.…“ |
+| Russia Built a Tank With 9-Metre Wheels. It Got St | 278 | 104 | 100 | 22 | 7 | 4.7 s (−17.8) Satz 1: „…Each front wheel was about nine metres…“; 9.4 s (−4.5) Satz 3: „…In August nineteen fifteen,…“ |
 | Everyone Tried to Escape Auschwitz. He Got Himself | 218 | 120 | 110 | 37 | 20 | 5.2 s (−9.8) Satz 1: „…He let himself be caught in a…“; 8.2 s (−3.9) Satz 2: „…Inside, he quietly built…“ |
 | A Wounded Cat Kept a Trapped Warship Going. He Got | 57 | 106 | 106 | 19 | 12 | 6.0 s (−18.8) Satz 1: „…legs. He went back to work anyway.…“; 9.6 s (−12.5) Satz 2: „…the food stores, and the shelled ship…“ |
 | He Fell 18,000 Feet With No Parachute. He Walked A | 82 | 108 | 100 | 31 | 8 | 8.0 s (−15.4) Satz 2: „…The bomber was burning. He later said…“; 4.6 s (−7.7) Satz 1: „…Eighteen thousand feet. Nothing on his…“ |
-| The Soviets Built a Flying Tank. It Flew Once. #sh | 280 | 106 | 100 | 31 | 10 | 5.8 s (−8.1) Satz 1: „…the sky behind a bomber.…“; 14.8 s (−3.2) Satz 3: „…the headlights and most of the fuel.…“ |
+| The Soviets Built a Flying Tank. It Flew Once. #sh | 281 | 106 | 100 | 31 | 10 | 5.8 s (−8.1) Satz 1: „…the sky behind a bomber.…“; 14.8 s (−3.2) Satz 3: „…the headlights and most of the fuel.…“ |
 
 ## HUMAN LIMIT
 
 | Short | Views | Start % | nach 3 s % | Mitte % | Ende % | Größter Abbruch (Sekunde, gesprochen) |
 |---|---:|---:|---:|---:|---:|---|
-| You Eat a Hot Chili. Here's Where the Burn Goes. 🌶 | 110 | 110 | 100 | 38 | 14 | 4.3 s (−14.3) Satz 1: „…heat sensors on your tongue. The ones…“; 7.6 s (−9.5) Satz 2: „…But nothing is really…“ |
+| You Eat a Hot Chili. Here's Where the Burn Goes. 🌶 | 112 | 110 | 100 | 38 | 14 | 4.3 s (−14.3) Satz 1: „…heat sensors on your tongue. The ones…“; 7.6 s (−9.5) Satz 2: „…But nothing is really…“ |
 | About 8% of Your DNA Came From Ancient Viruses. 🧬  | 139 | 132 | 115 | 59 | 38 | 6.9 s (−5.9) Satz 2: „…of years ago, viruses infected the eggs…“; 12.0 s (−3.0) Satz 3: „…genes got copied into every generation after,…“ |
 | Your Heart Started Beating Smaller Than a Rice Gra | 66 | 115 | 109 | 30 | 18 | 8.9 s (−9.1) Satz 2: „…Your whole body was less than five…“; 5.2 s (−9.1) Satz 1: „…About twenty-two days in, a tiny tube…“ |
 | Tiny Mites Live in Your Face. They Come Out at Nig | 106 | 107 | 104 | 29 | 11 | 5.0 s (−10.7) Satz 1: „…of your pores to mate.…“; 16.2 s (−7.1) Satz 4: „…they stay hidden, eating the oil in…“ |
@@ -91,5 +90,5 @@ Stand: 2026-12-22 21:24 UTC. Werte = Anteil der Zuschauer, der an dieser Stelle 
 | Vesuvius Burned These Scrolls to Coal. Now AI Is R | 49 | 123 | 108 | 23 | 15 | 4.7 s (−38.5) Satz 1: „…eighteen hundred of them were dug up…“; 17.6 s (−7.7) Satz 2: „…the hidden ink.…“ |
 | Mycenae's Gold Was 'Just a Poem'. Then the Graves  | 116 | 104 | 102 | 28 | 15 | 4.9 s (−17.4) Satz 1: „…three thousand years, that was just a…“; 8.3 s (−4.4) Satz 1: „…a poem. King Agamemnon's city of gold…“ |
 | What If Earth Stopped Spinning for 1 Second? 🌍 #hi | 65 | 142 | 116 | 63 | 42 | 5.2 s (−10.5) ; 31.8 s (−5.3)  |
-| This Lock Sank in 1583. Scientists Just Cracked It | 52 | 114 | 105 | 38 | 19 | 5.1 s (−14.3) Satz 1: „…Francis sank off Wales in fifteen eighty-three.…“; 24.6 s (−4.8) Satz 3: „…silver coins and probably locked a small…“ |
+| This Lock Sank in 1583. Scientists Just Cracked It | 53 | 114 | 105 | 38 | 19 | 5.1 s (−14.3) Satz 1: „…Francis sank off Wales in fifteen eighty-three.…“; 24.6 s (−4.8) Satz 3: „…silver coins and probably locked a small…“ |
 | No One Had Found a Magic Bowl in Israel. Then Two  | 65 | 129 | 121 | 61 | 32 | 6.9 s (−7.2) Satz 1: „…in Israel, researchers say. Then a dig…“; 29.0 s (−7.1) Satz 4: „…magic tradition ran unbroken for centuries.…“ |
