@@ -410,8 +410,25 @@ def fetch_photos(item, name):
             item['youtube']['description'] = desc.rstrip() + '\n\nPhotos via Wikimedia Commons: ' + '; '.join(credits)
 
 
+def make_3d(item, name):
+    """Queue-Feld "scene3d": Ordner mit scene.js + meta.json (3D-Engine, Anleitung: studio/engine3d/README.md)"""
+    ep = A.ROOT / item['scene3d']
+    if not (ep / 'scene.js').exists():
+        raise RuntimeError(f'3D-Szene fehlt: {ep}')
+    sys.path.insert(0, str(A.ROOT / 'studio' / 'engine3d'))
+    import film3d
+    out = A.ROOT / 'out'
+    out.mkdir(exist_ok=True)
+    film = film3d.build(ep, out / f'{name}-3d', out / f'{name}.mp4', voice=item.get('voice') or 'am_michael', log=lambda *a, **k: print(*a, flush=True))
+    log(f'3D gerendert: {film.T:.1f} s, Bewegung {film.motion}')
+    item['_motion'] = (film.motion or {}).get('first3s')
+    return out / f'{name}.mp4'
+
+
 def make_video(item):
     name = 'wt-' + item['id']
+    if item.get('scene3d'):
+        return make_3d(item, name)
     if item.get('video'):  # fertig gerendertes Video (z. B. 3D-Komposition WhatIf3D, lokal gerendert)
         mp4 = A.ROOT / item['video']
         if not mp4.exists():
@@ -446,11 +463,14 @@ def produce_one(p, upload=True):
         item.setdefault('publishAt', PUBLISH_AT)
         item.setdefault('playlist', PLAYLIST)
         item['youtube'].setdefault('categoryId', '27')  # Education
-        src = item['story'].get('sources') or []
+        src = (item.get('story') or {}).get('sources') or []
         if src and 'Sources:' not in item['youtube'].get('description', ''):
             item['youtube']['description'] = item['youtube'].get('description', '').rstrip() + '\n\nSources:\n' + '\n'.join(src)
+        motion = item.pop('_motion', None)
         vid = A.upload(item, mp4)
         item['uploaded'] = {'videoId': vid, 'at': dt.datetime.now().isoformat(timespec='minutes')}
+        if motion is not None:
+            item['uploaded']['motion'] = motion
         DONE.mkdir(parents=True, exist_ok=True)
         (DONE / p.name).write_text(json.dumps(item, indent=1, ensure_ascii=False), encoding='utf-8')
         p.unlink()

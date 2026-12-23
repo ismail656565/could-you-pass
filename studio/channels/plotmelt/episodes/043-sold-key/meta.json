@@ -1,0 +1,17 @@
+{
+ "title": "When the Final Door Needs the Key You Sold 40 Hours Ago #shorts",
+ "description": "Sir Bun finally reached the last door. It needs one key: the rusty one. The one he sold to the slime shopkeeper forty hours ago. For one gold.\n\nAn original animated meme with our own characters (no real games). Animated in 3D with our own code, narration is synthetic.",
+ "tags": ["gaming meme", "rpg humor", "game logic", "final boss door", "sold the key", "funny animation", "3d animation", "relatable gaming", "shorts"],
+ "lines": [
+  "The final door. Forty hours of playing.",
+  "It needs one key. The rusty one.",
+  "Forty hours ago, I sold it. For one gold.",
+  "The shop still has it. Almost a million gold.",
+  "I have one gold.",
+  "He's polishing it. Slowly."
+ ],
+ "display": [[0, "Forty", "40"], [2, "Forty", "40"]],
+ "gaps": [0.1, 0.35, 0.4, 0.4, 0.45, 0.55],
+ "tail": 1.7,
+ "music": {"style": "comic", "stop": [["L1:rusty", "L2"]]}
+}

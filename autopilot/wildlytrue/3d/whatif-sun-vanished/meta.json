@@ -1,0 +1,17 @@
+{
+ "title": "What If the Sun Vanished? You'd Have 8 Minutes. ☀️ #shorts",
+ "lines": [
+  "The sun just vanished. And you have no idea.",
+  "For eight minutes and twenty seconds, its last light is still on the way.",
+  "Then: night. Everywhere. Even the moon goes dark.",
+  "And Earth stops circling. It shoots off in a straight line.",
+  "Within days, almost the whole planet is freezing.",
+  "After a year: about minus one hundred degrees Fahrenheit.",
+  "But deep in the ocean, next to volcanoes, the water stays liquid. Maybe for billions of years."
+ ],
+ "display": [[1, "eight", "8"], [1, "twenty", "20"], [5, "minus", "−100°F."], [5, "one", ""], [5, "hundred", ""], [5, "degrees", ""], [5, "Fahrenheit.", ""]],
+ "gaps": [0.1, 0.3, 0.35, 0.35, 0.35, 0.35, 0.4],
+ "tail": 1.2,
+ "voice": "am_michael",
+ "music": {"style": "mystery", "level": 1.1, "stop": [["L1.end", "L2:night+0.4"]]}
+}

@@ -1,0 +1,18 @@
+{
+ "title": "Medieval People Knew the Earth Was Round. Their Books Prove It. #shorts",
+ "description": "Almost everyone learned that medieval people believed in a flat Earth. Educated medieval Europeans did not. Around 1230, Johannes de Sacrobosco wrote 'On the Sphere', which became the most popular university text on astronomy. One of its well-known proofs is a ship and a tower: from the deck the curve of the sea hides the tower, from the masthead you can see it. The book was copied by hand and then printed into the 17th century.\n\nWhere did the myth come from? In 1828 Washington Irving published a romantic life of Christopher Columbus and made up a scene in which Columbus argues with scholars who deny the round Earth. Many readers took it as history.\n\nBusted: the flat-Earth Middle Ages.\nStill true: Columbus was wrong about the size of the Earth – he thought it was much smaller than it is.\n\nSources: Linda Hall Library, 'Johannes de Sacrobosco'; University of Missouri Libraries, Special Collections; Darin Hayton (Haverford College), 'Washington Irving's Columbus and the Flat Earth'; Medievalists.net.\nAnimated in 3D with our own code (generic figures), narration is synthetic. Facts as of 23 Dec 2026.\n(Myth busted)",
+ "tags": ["flat earth", "middle ages", "medieval", "myth busted", "history myths", "columbus", "sacrobosco", "washington irving", "round earth", "medieval history", "3d animation", "history shorts"],
+ "lines": [
+  "Medieval people thought the Earth was flat. Right?",
+  "Wrong. Their students learned it was round.",
+  "One textbook, from around twelve thirty, proved it with a ship. From the deck, the tower is hidden. From the mast, you see it.",
+  "Universities taught from that book for centuries.",
+  "So who made them flat? In eighteen twenty-eight, writer Washington Irving made up a scene: Columbus against the flat-Earthers.",
+  "Busted: flat-Earth Middle Ages. Still true: Columbus got the size wrong."
+ ],
+ "display": [[2, "twelve", "1230,"], [2, "thirty,", ""], [4, "eighteen", "1828,"], [4, "twenty-eight,", ""]],
+ "say": {"Irving": "Erving"},
+ "gaps": [0.1, 0.3, 0.3, 0.35, 0.35, 0.4],
+ "tail": 1.2,
+ "music": {"style": "comic", "level": 0.95, "stop": [["L0.end", "L1"]]}
+}

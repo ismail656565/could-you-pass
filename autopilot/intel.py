@@ -89,6 +89,37 @@ def _lines(cid):
     return {u['video_id']: u for u in up.values() if u.get('video_id') and u.get('lines')}
 
 
+def _engine(cid):
+    """video id -> (engine, movement in the first 3 s) as stored by produce.py; WILDLY TRUE: from the finished queue items"""
+    out = {}
+    p = ROOT / 'studio' / 'channels' / cid / 'state.json'
+    if p.exists():
+        for u in json.loads(p.read_text(encoding='utf-8')).get('uploads', {}).values():
+            if u.get('video_id'):
+                out[u['video_id']] = (u.get('engine') or '2D', u.get('motion'))
+    if cid == 'wildlytrue':
+        for f in (HERE / 'wildlytrue' / 'queue' / 'done').glob('*.json'):
+            try:
+                it = json.loads(f.read_text(encoding='utf-8'))
+                out[it['uploaded']['videoId']] = ('3d' if it.get('scene3d') or it.get('engine') == '3d' else '2D', it['uploaded'].get('motion'))
+            except Exception:
+                pass
+    return out
+
+
+def _engine_md(cid, vids):
+    """3D against 2D: medians of all Shorts older than 48 h with at least 20 views (0-VIEW rule)"""
+    eng, lim, g = _engine(cid), (dt.datetime.utcnow() - dt.timedelta(hours=48)).isoformat(), {}
+    for v in vids.values():
+        if v['seconds'] <= 180 and v['published'] < lim and v['views'] >= 20:
+            g.setdefault('3D' if eng.get(v['id'], ('2D',))[0] == '3d' else '2D', []).append(v)
+    if '3D' not in g:
+        return []
+    med = lambda l, k: (lambda x: round(statistics.median(x), 1) if x else '–')([v[k] for v in l if v.get(k) is not None])
+    return ['**3D gegen 2D** (Median, Shorts > 48 h, ≥ 20 Views): ' + ' · '.join(
+        f"{n}: {len(l)} Shorts, {med(l, 'views')} Views, Stayed {med(l, 'stayed')} %, Ø gesehen {med(l, 'avgPct')} %" for n, l in sorted(g.items(), reverse=True)), '']
+
+
 def _said(u, sec):
     if not u:
         return ''
@@ -193,9 +224,13 @@ def stats():
                     'views': int(st.get('viewCount', 0)), 'videos': sorted(vids.values(), key=lambda v: v['published'], reverse=True)}
             (OUT / f'{cid}.json').write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
             md += [f"## {ch['name']} – {data['subs']} Abos, {data['views']} Views", '',
+                   *_engine_md(cid, vids),
                    '| Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |', '|---|---|---|---:|---:|---:|---:|---:|']
+            eng = _engine(cid)
             for v in data['videos'][:15]:
                 typ = 'Short' if v['seconds'] <= 180 else f"Long {v['seconds'] // 60}m"
+                if eng.get(v['id'], ('',))[0] == '3d':
+                    typ += ' 3D'
                 md.append(f"| {v['published'][:10]} | {typ} | {v['title'][:60]} | {v['views']} | {v.get('stayed', '–')} | "
                           f"{v.get('avgPct', '–')} | {v.get('subs', '–')} | {v['likes']} |")
             md.append('')

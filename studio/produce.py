@@ -36,8 +36,9 @@ def save_state(cid, st):
 
 def episodes(cid):
     d = STUDIO / 'channels' / cid / 'episodes'
-    # episode.py = painted Short (engine/film.py); cinematic/script.json + meta.json = evidence-wall Short (cinematic.py)
-    return sorted(p for p in d.iterdir() if (p / 'episode.py').exists() or (p / 'cinematic' / 'script.json').exists() or (p / 'final.mp4').exists())
+    # scene.js + meta.json = 3D Short (engine3d/film3d.py, the standard since 23.12.2026); episode.py = painted Short (engine/film.py);
+    # cinematic/script.json + meta.json = evidence-wall Short (cinematic.py)
+    return sorted(p for p in d.iterdir() if (p / 'scene.js').exists() or (p / 'episode.py').exists() or (p / 'cinematic' / 'script.json').exists() or (p / 'final.mp4').exists())
 
 
 def next_slots(c, st, n, now=None):
@@ -94,6 +95,34 @@ def upload(cid, mp4, E, c, when):
             time.sleep(20 * (attempt + 1))
 
 
+def build_3d(ep, work, mp4, voice):
+    """3D Short -> (film, E). If the 3D render fails and the folder still has a painted episode.py, that one is used instead."""
+    sys.path.insert(0, str(STUDIO / 'engine3d'))
+    try:
+        import film3d
+        film = film3d.build(ep, work / '3d', mp4, voice=voice)
+        return film, json.loads((ep / 'meta.json').read_text()), '3d'
+    except Exception:
+        if not (ep / 'episode.py').exists(): raise
+        traceback.print_exc()
+        print(f'::warning::{ep.name}: 3D fehlgeschlagen – gemalte Fassung wird benutzt')
+        from film import build
+        return build(ep / 'episode.py', work, mp4, voice=voice), None, 'paint'
+
+
+def motion_check(mp4, name):
+    """how much moves in the first 3 seconds? (still picture = people swipe away) -> stored in state.json, shown in stats.md"""
+    try:
+        sys.path.insert(0, str(STUDIO / 'engine3d'))
+        import film3d
+        m = film3d.motion_of_video(mp4)
+        print(f"  Bewegung: erste 3 s {m['first3s']}, ganzer Film {m['all']}, längstes Standbild {m['longest_still']} s")
+        if m['first3s'] < 6: print(f'::warning::{name}: zu wenig Bewegung in den ersten 3 Sekunden ({m["first3s"]} < 6)')
+        return m
+    except Exception as e:
+        print('  Bewegungs-Prüfung nicht möglich:', str(e)[:160]); return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('channel'); ap.add_argument('--shorts', type=int, default=None)
@@ -132,22 +161,27 @@ def main():
         print(f'== {cid}/{ep.name}  ->  {when:%a %d.%m. %H:%M} Berlin', flush=True)
         try:
             work = Path(os.environ.get('STUDIO_WORK', '/tmp/studio')) / cid / ep.name
-            mp4 = work / 'final.mp4'
-            if (ep / 'final.mp4').exists() and (ep / 'meta.json').exists():
+            mp4, engine = work / 'final.mp4', 'paint'
+            if (ep / 'scene.js').exists():
+                work.mkdir(parents=True, exist_ok=True)
+                film, E, engine = build_3d(ep, work, mp4, c.get('voice'))
+            elif (ep / 'final.mp4').exists() and (ep / 'meta.json').exists():
                 # fertig gerendertes Video (z. B. 3D-Komposition ShadowRule3D) – nur hochladen
                 from types import SimpleNamespace
                 meta = json.loads((ep / 'meta.json').read_text())
-                mp4 = ep / 'final.mp4'
+                mp4, engine = ep / 'final.mp4', meta.get('engine', 'prerendered')
                 film = SimpleNamespace(T=meta['duration'], L=[dict(t0=b['start'], t1=b['end']) for b in meta['beats']])
                 E = dict(title=meta['title'], description=meta.get('description', ''), tags=meta.get('tags', []), lines=[b['text'] for b in meta['beats']])
             elif (ep / 'cinematic' / 'script.json').exists():
                 import cinematic
+                engine = 'cinematic'
                 meta = json.loads((ep / 'meta.json').read_text())
                 film = cinematic.build(ep / 'cinematic', work, mp4, voice=meta.get('voice') or c.get('voice'), size='1080x1920', meta=meta)
                 E = dict(title=meta['title'], description=meta.get('description', ''), tags=meta.get('tags', []), lines=film.lines)
             else:
                 film = build(ep / 'episode.py', work, mp4, voice=c.get('voice'))
                 E = None
+            motion = motion_check(mp4, f'{cid}/{ep.name}')
             if a.dry:
                 print('  (dry) fertig:', mp4); continue
             E = E or load_episode(ep / 'episode.py').EPISODE
@@ -155,7 +189,7 @@ def main():
             st['uploads'][ep.name] = dict(video_id=vid, publish_at=when.isoformat(), kind='short', title=E['title'],
                                           uploaded=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),
                                           # line timings: intel.py maps retention drops to the sentence being spoken
-                                          duration=round(film.T, 2),
+                                          duration=round(film.T, 2), engine=engine, motion=(motion or {}).get('first3s'),
                                           lines=[[round(l['t0'], 2), round(l['t1'], 2), E['lines'][i]] for i, l in enumerate(film.L)])
             save_state(cid, st)
             print(f'  OK https://youtu.be/{vid}  (öffentlich ab {when:%d.%m. %H:%M})', flush=True)

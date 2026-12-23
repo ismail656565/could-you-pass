@@ -87,6 +87,13 @@ jobs:
             ~/models
           key: studio-models-v2
 
+      - name: Browser für die 3D-Engine (three.js, rechnet ohne Grafikkarte)
+        run: |
+          if ls studio/channels/${{ matrix.channel }}/episodes/*/scene.js >/dev/null 2>&1; then
+            python -m playwright install chromium || echo "::warning::Playwright-Chromium nicht installiert – Google Chrome des Runners wird benutzt"
+            google-chrome --version || true
+          fi
+
       - name: Produzieren + hochladen
         env:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
