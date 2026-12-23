@@ -262,7 +262,7 @@ class Actor extends Obj {
     for (const ln of this.k.tl.L) for (const w of ln.words) if (t >= w.t0 - 0.03 && t <= w.t1 + 0.04) { const n = Math.max(1, Math.round(w.w.replace(/[^aeiouy]/gi, '').length || 1)), u = (t - w.t0) / Math.max(0.08, w.t1 - w.t0); return 0.18 + 0.62 * Math.abs(Math.sin(clamp(u) * Math.PI * n)) * (0.75 + 0.25 * wob(t * 7, this.seed)); }
     return 0.04;
   }
-  blinkAt(t) { const T = 2.7, k = Math.floor((t + this.seed) / T), off = 0.4 + 1.8 * (0.5 + 0.5 * wob(k * 1.7, this.seed)), s = (t + this.seed) - k * T - off; return s >= 0 && s < 0.17 ? Math.sin(s / 0.17 * Math.PI) * 1.15 : 0; }
+  blinkAt(t) { if (t < 0.9) return 0; const T = 2.7, k = Math.floor((t + this.seed) / T), off = 0.4 + 1.8 * (0.5 + 0.5 * wob(k * 1.7, this.seed)), s = (t + this.seed) - k * T - off; return s >= 0 && s < 0.17 ? Math.sin(s / 0.17 * Math.PI) * 1.15 : 0; }
   /** [yaw, pitch] towards the look target in the character's own frame, degrees */
   lookAt(t, eye) {
     const one = (L) => { if (!L || L.target == null) return null; let p; if (L.target === 'camera') p = this.k.camPos || new THREE.Vector3(0, 1.4, 6); else if (Array.isArray(L.target)) p = new THREE.Vector3(...L.target); else p = L.target.bones?.head ? L.target.bones.head.getWorldPosition(new THREE.Vector3()) : L.target.world([0, (L.target.h || 0.4) * 0.5, 0]);

@@ -24,7 +24,7 @@ export default ({set, person, animal, prop, cam, fx, card, stamp, counter, sfx, 
   const ray = set.space({mood: {sky: ['#03040f', '#0a1030', '#141c48'], key: ['#fff1d0', 3.0, -70, 14], hemi: ['#6f86d8', '#1a2040', 0.85], fog: ['#03040f', 300, 900], stars: 2}});
   const e1 = prop.earth({r: 0.8, spin: 25, lat: 18}).at(0.55, -1.0, 0);
   const beams = [...Array(13)].map((_, i) => obj([mesh(g.cap(0.05, 0.7, 10), flat('#ffe27a'), {ink: false}), mesh(g.cap(0.12, 0.8, 12), glass('#ffb02e', {power: 0.9, base: 0.12, edge: 0.6}), {})]).rot(0, 0, 33).mod((t, o) => { const u = (t * 0.62 + i / 13) % 1, x = (i % 5 - 2) * 0.42; o.p[0] = -3.0 + u * 3.5 + x * 0.55; o.p[1] = 4.6 - u * 5.4 + x * 0.45; o.p[2] = (i % 3 - 1) * 0.35; }));
-  counter('L1:eight', {from: 500, to: 0, dur: 1.9, y: 0.14, size: 210, style: 'yellow', until: 'L2-0.05', fmt: (n) => `${Math.floor(n / 60)}:${String(Math.floor(n % 60)).padStart(2, '0')}`});
+  counter('L1:eight', {from: 500, to: 0, dur: cue('L1.end') - cue('L1:eight') + 0.1, lin: true, y: 0.14, size: 210, style: 'yellow', until: 'L2-0.05', fmt: (n) => `${Math.floor(n / 60)}:${String(Math.floor(n % 60)).padStart(2, '0')}`});
   sfx('L1', 'whoosh', {dur: 0.8}); sfx('L1:on', 'riser', {dur: 0.9});
   cam('L1', {set: ray, on: [0.1, 0.75, 0], h: 5.4, from: [-16, 6], to: {h: 4.3, from: [6, 4], on: [0.3, 0.1, 0]}, cut: 'whip'});
 

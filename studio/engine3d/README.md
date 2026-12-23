@@ -13,6 +13,7 @@ So: **every new Short is a 3D episode.** Painted plates (`episode.py`) are only 
 |---|---|
 | `channels/plotmelt/episodes/043-sold-key` | comedy, game world, slime, flashback, counter, permanent top card |
 | `channels/hiddenfrontlines/episodes/031-burning-bomb` | war story, plane interior, bomber dive, sea, medal, respectful tone |
+| `channels/hiddenfrontlines/episodes/032-wingman-crash` | snow, crash landing, running, putting out a fire, helicopter, quiet sad moment, memory shot |
 | `channels/humanlimit/episodes/030-finger-wrinkles` | body: X-ray man, nerve, blood vessel ride, hand, label |
 | `channels/mythdugup/episodes/048-flat-earth-middle-ages` | own models (`obj` + `mesh`), sight lines, stamps, years counter |
 | `autopilot/wildlytrue/3d/whatif-sun-vanished` | What-If: space, globe, street going dark, freezing, deep sea |
