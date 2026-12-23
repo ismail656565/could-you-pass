@@ -61,8 +61,8 @@ export default ({set, person, prop, cam, fx, card, stamp, sfx, shake, T, wob}) =
   prop.bomber({color: '#c4ced6'}).at(1.2, 0, -7.5).rot(0, -34, 0).size(1.05);
   const hero = person({...MAN, hat: null, scarf: null, medal: true, outfit: 'uniform'}).at(0, 0, 0).face(4).expr('smile').do('L6:received', 'salute', {expr: false});
   const crew = [-1.15, 1.15].map((x, i) => person({...PILOT, skin: ['tan', 'fair'][i]}).at(x, 0, -0.9).expr('smile').do('L6:crew', 'cheer', {dur: 1.4}));
-  const med = prop.medal().at(0, 1.75, 0.9).size(0.01).pop('L6:medal', 1.35).spin(150, 'L6:medal'); fx.glow(med, {from: 'L6:medal', color: '#ffe08a', size: 2.4}); sfx('L6:medal', 'sparkle');
+  const med = prop.medal().at(0.5, 1.14, 0.7).size(0.62).pop('L6:medal').turn('L6:medal', [0, 360, 0], 0.9, 'out').bob(0.03, 0.6); fx.glow(med, {from: 'L6:medal', color: '#ffe08a', size: 1.5}); sfx('L6:medal', 'sparkle');
   stamp('L6:crew', 'CREW SAVED', {y: 0.15, until: 'L6:he-0.1', color: '#1f8a4c'});
   cam('L6', {set: dawn, on: [0, 0.95, 0], h: 3.0, from: [-12, 4], to: {h: 2.6, from: [4, 3]}, cut: 'flash', dur: 2.6});
-  cam('L6:within', {set: dawn, on: hero, at: 'head', h: 2.2, from: [10, 2], to: {h: 1.75, from: [-4, 0]}, off: [0, -0.04]});
+  cam('L6:within', {set: dawn, on: [0.2, 1.3, 0], h: 2.6, from: [8, 2], to: {h: 2.35, from: [-3, 1]}, off: [0, -0.04], cut: 'smooth'});
 };

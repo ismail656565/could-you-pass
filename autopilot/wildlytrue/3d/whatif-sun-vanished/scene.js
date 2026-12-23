@@ -41,8 +41,8 @@ export default ({set, person, animal, prop, cam, fx, card, stamp, counter, sfx, 
   const e2 = prop.earth({r: 0.42, spin: 160}).at(0, 0, 0);
   e2.mod((t, o) => { const c = cue('L3:shoots'), w = 1.25, a = -0.9 + Math.min(t, c) * w; let x = Math.sin(a) * 2.6, z = Math.cos(a) * 2.6; if (t > c) { const d = (t - c) * 3.6; x += Math.cos(a) * d; z += -Math.sin(a) * d; } o.p[0] = x; o.p[1] = -0.42; o.p[2] = z; });
   fx.trail(e2, {from: 'L3:shoots', color: '#7fd0ff', size: 0.3, len: 0.7, dy: 0.42}); sfx('L3:shoots', 'whoosh', {dur: 0.8, level: 1.3}); fx.speed('L3:shoots', 0.6); shake('L3:shoots', 0.4, 0.4);
-  cam('L3', {set: orb, on: e2, h: 4.4, from: [-6, 34], to: {from: [14, 24], h: 3.8}, dur: 1.4, cut: 'whip', follow: true});
-  cam('L3:shoots', {set: orb, on: e2, h: 3.4, from: [28, 14], to: {h: 5.6, from: [46, 20]}, cut: 'smooth', glide: 0.35, follow: true});
+  cam('L3', {set: orb, on: e2, h: 3.6, from: [-6, 34], to: {from: [14, 24], h: 2.9}, dur: 1.4, cut: 'whip', follow: true});
+  cam('L3:shoots', {set: orb, on: e2, h: 2.7, from: [28, 14], to: {h: 3.9, from: [46, 20]}, cut: 'smooth', glide: 0.35, follow: true});
 
   // --- freezing within days
   const ice = set.snow({mood: 'night', trees: 10}); ice.nightSky(); ice.dim(0, 0.62);

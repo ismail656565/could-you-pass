@@ -2,8 +2,8 @@
 export default ({set, prop, body, person, cam, fx, card, stamp, label, sfx, obj, mesh, g, mat, glass, flat, THREE, wob}) => {
   const SKIN = '#f6b48f';
   // --- hook: a huge fingertip folds in front of you
-  const bath = set.void({mood: {sky: ['#0a4f86', '#1b8fc9', '#7fdcf2'], key: ['#fff4e2', 2.5, 34, 40], hemi: ['#d2f4ff', '#3f7fa8', 1.35], fog: ['#3fb3df', 14, 60]}, dust: false});
-  const tip = body.fingertip({skin: SKIN}).at(0, 0, 0).wrinkle(0.02, 1, 1.0);
+  const bath = set.void({mood: {sky: ['#0a4f86', '#1b8fc9', '#7fdcf2'], key: ['#fff4e6', 2.5, 26, 34], hemi: ['#fff2ea', '#f0a78c', 1.75], fog: ['#3fb3df', 14, 60]}, dust: false});
+  const tip = body.fingertip({skin: SKIN}).at(0, 0, 0).wrinkle(0.02, 0.8, 1.0);
   tip.mod((t, o) => { o.r[1] += Math.sin(t * 1.4) * 11; o.r[2] += Math.sin(t * 0.9) * 3; });
   fx.air('bubbles', {n: 60, area: [6, 7, 5], centre: [0, -2, -1], size: 1.7});
   for (let i = 0; i < 7; i++) { const a = i * 0.9; prop.ball(0.05 + (i % 3) * 0.022, {color: '#9fe6ff', glow: 0.3, rim: 1}).at(Math.sin(a) * 0.5, 0.75 + i * 0.17, 0.56 - Math.abs(Math.sin(a)) * 0.2).mod((t, o) => { o.p[1] -= (t * 0.16 + i * 0.2) % 1.2; }); }
@@ -32,8 +32,8 @@ export default ({set, prop, body, person, cam, fx, card, stamp, label, sfx, obj,
   cam('L2', {set: vs, on: [0, 0, 2], h: 1.5, from: [0, 0], fov: 62, off: [0, -0.06], to: {on: [0, 0, -2], h: 1.35, from: [5, 2]}, dur: 3.8, ease: 'lin', cut: 'zoom', roll: 0});
 
   // --- folds
-  const f2 = set.void({mood: {sky: ['#0a4f86', '#1b8fc9', '#7fdcf2'], key: ['#fff4e2', 2.6, 62, 30], hemi: ['#d2f4ff', '#3f7fa8', 1.2], fog: ['#3fb3df', 14, 60]}, dust: false});
-  const t2 = body.fingertip({skin: SKIN}).at(0, 0, 0).wrinkle('L3:pulled', 1.25, 0.9);
+  const f2 = set.void({mood: {sky: ['#0a4f86', '#1b8fc9', '#7fdcf2'], key: ['#fff4e6', 2.5, 40, 34], hemi: ['#fff2ea', '#f0a78c', 1.75], fog: ['#3fb3df', 14, 60]}, dust: false});
+  const t2 = body.fingertip({skin: SKIN}).at(0, 0, 0).wrinkle('L3:pulled', 0.95, 0.9);
   const ar = [[-0.95, 1.5], [0.95, 1.2]].map(([x, y], i) => prop.arrow3d({color: '#ffd23f'}).rot(0, 0, i ? -90 : 90).size(0.6).at(x * 1.25, y, 0.5).move('L3:pulled', [x * 0.92, y, 0.5], 0.5, 'back').bob(0));
   sfx('L3:pulled', 'creak', {dur: 0.9});
   label('L3:folds', 'FOLDS', [0.14, 1.45, 0.62], {dx: 230, dy: -300, size: 70, until: 'L4-0.05'});
@@ -44,10 +44,10 @@ export default ({set, prop, body, person, cam, fx, card, stamp, label, sfx, obj,
   const hand = body.hand({skin: SKIN, smooth: [1]}).at(0, -0.1, 0).wrinkle('L4+0.2', 1, 0.9);
   hand.mod((t, o) => { o.r[1] += Math.sin(t * 0.8) * 9; });
   const nv = body.nerve([[0.02, 0.0, 0.24], [0.0, 0.55, 0.26], [-0.08, 0.95, 0.2], [-0.1, 1.3, 0.17]], {r: 0.016, n: 4, speed: 1.2, color: '#ffd23f', on: false}).on(hand).fire('L4', 'L4:damaged');
-  const cross = obj([mesh(g.box(0.34, 0.07, 0.05, 0.02), mat('#ff2d3d', {glow: 0.7}), {rot: [0, 0, 45]}), mesh(g.box(0.34, 0.07, 0.05, 0.02), mat('#ff2d3d', {glow: 0.7}), {rot: [0, 0, -45]})]).at(-0.04, 0.72, 0.36).on(hand).pop('L4:damaged');
+  const cross = obj([mesh(g.box(0.34, 0.07, 0.05, 0.02), mat('#ff2d3d', {glow: 0.7}), {shadow: false, rot: [0, 0, 45]}), mesh(g.box(0.34, 0.07, 0.05, 0.02), mat('#ff2d3d', {glow: 0.7}), {shadow: false, rot: [0, 0, -45]})]).at(-0.04, 0.78, 0.36).on(hand).pop('L4:damaged');
   sfx('L4:damaged', 'zap'); fx.glow([-0.12, 1.62, 0.2], {color: '#9fe6ff', size: 0.95, from: 'L4:stays', pulse: 0.2});
   label('L4:smooth', 'STILL SMOOTH', [-0.12, 1.58, 0.1], {dx: 60, dy: -230, size: 62, until: 'L5-0.05', style: 'yellow'});
-  cam('L4', {set: h1, on: [0, 0.95, 0], h: 2.7, from: [-16, 6], to: {h: 2.3, from: [10, 2], on: [-0.05, 1.12, 0]}, dur: 3.2, cut: 'zoom'});
+  cam('L4', {set: h1, on: [0, 1.0, 0], h: 2.5, from: [-16, 6], to: {h: 2.2, from: [10, 2], on: [-0.05, 1.14, 0]}, dur: 3.2, cut: 'zoom'});
 
   // --- marbles
   const tab = set.lab({});
@@ -59,7 +59,7 @@ export default ({set, prop, body, person, cam, fx, card, stamp, label, sfx, obj,
   const gal = person({skin: 'light', hair: 'bun', hairColor: '#8a3a1a', outfit: 'lab', shirt: '#ffffff', pants: '#5b3f8c'}).at(0.72, 0, -0.75).expr('neutral').do('L5:another', 'no').do('L5:scientists', 'shrug').look('L5', pal);
   pal.do('L5:scientists', 'point', {expr: false}).expr('L5:scientists', 'shout').talk('L5:scientists'); gal.expr('L5:scientists+0.5', 'angry').talk('L5:scientists');
   card('L5:one', '2013: FASTER', {y: 0.14, size: 118, style: 'green', until: 'L5:another-0.05'}); card('L5:another', '2014: NO DIFFERENCE', {y: 0.14, size: 104, style: 'red', until: 'L5:scientists-0.05'}); card('L5:scientists', 'STILL DEBATED', {y: 0.14, size: 130});
-  cam('L5', {set: tab, on: [0, 0.75, 0.1], h: 2.6, from: [-14, 16], to: {h: 3.3, from: [4, 8], on: [0, 0.98, -0.2]}, dur: 1.4, cut: 'whip'});
+  cam('L5', {set: tab, on: [0, 0.75, 0.1], h: 2.9, from: [-14, 16], to: {h: 3.4, from: [4, 8], on: [0, 0.98, -0.2]}, dur: 1.4, cut: 'zoom'});
   cam('L5:another', {set: tab, on: gal, at: 'head', h: 1.7, from: [-16, 4]});
   cam('L5:scientists', {set: tab, on: [0, 1.0, -0.6], h: 3.2, from: [6, 5], to: {h: 2.8, from: [-6, 4]}, cut: 'zoom'});
 };

@@ -152,7 +152,7 @@ function hatOn(h, kind, col, W, H, Z) {
 
 // ------------------------------------------------------------------ poses: degrees; R/L = the character's own right / left
 // ax arm forward, az arm out, ay twist, e elbow; l leg forward, lo leg out, k knee; lean, side, tw spine; hP hY hR head; rx rz ry whole body; px py pz offset
-const P0 = {axR: 0, azR: 9, ayR: 0, eR: 14, axL: 0, azL: 9, ayL: 0, eL: 14, lR: 0, loR: 2, kR: 0, lL: 0, loL: 2, kL: 0, lean: 0, side: 0, tw: 0, hP: 0, hY: 0, hR: 0, rx: 0, ry: 0, rz: 0, px: 0, py: 0, pz: 0, sq: 0, air: 0};
+const P0 = {axR: 0, azR: 9, ayR: 0, eR: 14, axL: 0, azL: 9, ayL: 0, eL: 14, lR: 0, loR: 2, kR: 0, lL: 0, loL: 2, kL: 0, lean: 0, side: 0, tw: 0, hP: 0, hY: 0, hR: 0, rx: 0, ry: 0, rz: 0, px: 0, py: 0, pz: 0, sq: 0, air: 0, sR: 0, sL: 0};
 const PK = Object.keys(P0);
 const both = (o) => { const r = {}; for (const [k, v] of Object.entries(o)) { if (/^(ax|az|ay|e|l|lo|k)$/.test(k)) { r[k + 'R'] = v; r[k + 'L'] = v; } else r[k] = v; } return r; };
 const S = Math.sin, TAU = 6.2832;
@@ -174,7 +174,7 @@ export const ACT = {
   shrug: {dur: 1.3, f: (s, u) => { const k = S(clamp(u * 1.2) * 3.14); return both({ax: 14 * k, az: 42 * k + 6, ay: -64 * k, e: 84 * k, hR: 11 * k, py: 0.02 * k}); }, x: 'blank'},
   hips: {dur: 2, hold: 1, f: () => both({ax: -14, az: 46, ay: 62, e: 92}), x: 'smug'},
   cross: {dur: 2, hold: 1, f: () => ({axR: 44, azR: -6, ayR: 66, eR: 104, axL: 36, azL: -6, ayL: 66, eL: 104, lean: -4}), x: 'suspicious'},
-  salute: {dur: 1.6, hold: 1, f: () => ({axR: 60, azR: 62, ayR: 34, eR: 128, lean: -3, hP: -3}), x: 'determined'},
+  salute: {dur: 1.6, hold: 1, f: (t, n, o, A) => ({...({adult: {axR: 16, ayR: 77, azR: 121, eR: 87, sR: 0.35}, big: {axR: 23, ayR: 80, azR: 136, eR: 62, sR: 0.35}, kid: {axR: 18, ayR: 72, azR: 115, eR: 68, sR: 0.65}}[A?.spec?.build] || {axR: 19, ayR: 74, azR: 119, eR: 69, sR: 0.5}), lean: -3, hP: -3}), x: 'determined'},
   sit: {dur: 2, hold: 1, base: 1, f: () => both({l: 86, k: 88, lo: 6, ax: 34, e: 34, az: 7})},
   crouch: {dur: 1.4, hold: 1, base: 1, f: () => both({l: 82, k: 132, lo: 10, lean: 26, ax: 42, e: 46})},
   kneel: {dur: 1.4, hold: 1, base: 1, f: () => ({lR: 86, kR: 92, lL: -8, kL: 96, lean: 10, axR: 40, axL: 40, eR: 40, eL: 40})},
@@ -295,7 +295,7 @@ export class Person extends Actor {
     b.neck.add(b.head); b.head.position.y = 0.045 + H * 0.9;
     const jaw = {round: 0.06, egg: -0.12, square: 0.14, long: -0.05}[o.headShape || 'round'] ?? 0.06;
     const hg = geo(`head${jaw}|${W}`, () => { const x = new THREE.SphereGeometry(1, 44, 32), p = x.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i), j = 1 - jaw * y * (1 - y * y * 0.6); p.setXYZ(i, p.getX(i) * W * j, y * H * (o.headShape === 'long' ? 1.1 : 1), p.getZ(i) * Z * (y < 0 ? 1 + 0.02 : 1)); } x.computeVertexNormals(); return x; });
-    b.head.add(mesh(hg, skin));
+    const hm = mesh(hg, skin); hm.receiveShadow = false; b.head.add(hm);   // faces stay clean: no hair/hat shadows on the skin
     for (const s of [-1, 1]) b.head.add(mesh(g.ball(18), skin, {size: [0.055 * B.hd, 0.085 * B.hd, 0.06 * B.hd], at: [s * W * 1.0, -0.01, -0.01]}));
     const ns = o.nose ?? 1; if (ns) b.head.add(mesh(g.ball(16), mat(o.noseColor || shade(skinC, 0.9)), {size: [0.042 * ns * B.hd, 0.036 * ns * B.hd, 0.05 * ns * B.hd], at: [0, -0.09 * B.hd, Z * 0.99], ink: ns > 1.3}));
     this.F_ = new Face(b.head, W, H, Z * 0.995, {skin: skinC, brow: o.browColor || (o.hair === 'bald' && !o.hairColor ? '#4a3020' : shade(o.hairColor || '#4b2d1b', 0.8)), iris: o.iris, eye: o.eye ?? (o.build === 'adult' ? 0.21 : 0.26)});
@@ -343,7 +343,7 @@ export class Person extends Actor {
     const s = t + this.seed; p.azR += Math.sin(s * 1.9) * 1.5; p.azL += Math.sin(s * 1.9 + 0.5) * 1.5; p.hR += wob(s * 0.55, 1) * 2.6; p.hP += wob(s * 0.62, 2) * 2.2; p.hY += wob(s * 0.4, 3) * 5; p.tw += wob(s * 0.35, 4) * 2.4; p.side += Math.sin(s * 1.1) * 0.9;
     const gt = this.gait(t); if (gt) blend(GAIT[gt.kind](gt.ph), Math.max(0, gt.w));
     for (const x of this.acts) { const dt = t - x.t; if (dt < 0 || dt > x.dur + 0.2) continue; const later = this.acts.find((y) => y !== x && y.t > x.t && y.t <= t && (y.a.hold || y.a.base) && x.a.hold && !(x.a.base && !y.a.base)); const lw = later ? 1 - smooth((t - later.t) / 0.18) : 1; const w = smooth(dt / (x.o.fade ?? 0.13)) * (dt > x.dur ? 1 - smooth((dt - x.dur) / 0.2) : 1) * (x.o.w ?? 1) * lw; if (w <= 0) continue;
-      const n = x.a.hold ? clamp(dt / x.own) : clamp(dt / x.dur); blend(x.a.f(dt, n, x.o), w); }
+      const n = x.a.hold ? clamp(dt / x.own) : clamp(dt / x.dur); blend(x.a.f(dt, n, x.o, this), w); }
     if (this.poseFn) for (const f of this.poseFn) f(t, p);
     return p;
   }
@@ -353,7 +353,7 @@ export class Person extends Actor {
     super.update(t); if (!this.g.visible) return; const p = this.pose(t), b = this.bones;
     this.g.rotation.y += this.yaw.at(t) * D; this.g.updateMatrixWorld(true);
     const set = (n, x, y, z) => b[n].rotation.set(x * D, y * D, z * D);
-    set('shR', -p.axR, -p.ayR, -p.azR); set('shL', -p.axL, p.ayL, p.azL); set('elR', -p.eR, 0, 0); set('elL', -p.eL, 0, 0);
+    set('shR', -p.axR, -p.ayR, -p.azR); set('shL', -p.axL, p.ayL, p.azL); set('elR', -p.eR, 0, 0); set('elL', -p.eL, 0, 0); b.shR.scale.setScalar(1 + p.sR); b.shL.scale.setScalar(1 + p.sL);
     set('legR', -p.lR, 0, -p.loR); set('legL', -p.lL, 0, p.loL); set('kneeR', p.kR, 0, 0); set('kneeL', p.kL, 0, 0); set('footR', -(p.kR - p.lR) * 0.75, 0, 0); set('footL', -(p.kL - p.lL) * 0.75, 0, 0);
     const reach = (l, k) => this.U * Math.cos(l * D) + this.Lw * Math.cos((k - l) * D), hip = Math.max(reach(p.lR, p.kR), reach(p.lL, p.kL)) + this.F + 0.02;
     const br = Math.sin((t + this.seed) * 2.1) * 0.012; this.torso.scale.y = this.B.tor * (1 + br);
@@ -393,7 +393,7 @@ export class Animal extends Actor {
     b.neck = N(); b.neck.position.set(0, d.r * 0.35, d.len / 2 + d.r * 0.1); b.trunk.add(b.neck); const nk = d.neck || d.r * 0.75;
     b.neck.add(mesh(g.cap(Math.min(d.r * 0.62, d.hd * 0.66), nk, 20), m, {at: [0, nk * 0.45, nk * 0.22], rot: [26, 0, 0]}));
     b.head = N(); b.head.position.set(0, nk * 0.95 + d.hd * 0.35, nk * 0.42 + d.hd * 0.2); b.neck.add(b.head); const R = d.hd; this.R = R;
-    b.head.add(mesh(g.ball(36), m, {size: [R, R * 0.94, R * 0.92]}));
+    const hm = mesh(g.ball(36), m, {size: [R, R * 0.94, R * 0.92]}); hm.receiveShadow = false; b.head.add(hm);
     if (d.sn > 0.1) { b.head.add(mesh(g.ball(28), m2, {size: [R * 0.5, R * 0.42, d.sn], at: [0, -R * 0.26, R * 0.74]})); }
     else for (const s of [-1, 1]) b.head.add(mesh(g.ball(22), m2, {ink: false, size: [R * 0.3, R * 0.25, R * 0.26], at: [s * R * 0.2, -R * 0.3, R * 0.8]}));
     const nz = R * 0.74 + d.sn * 0.92; if (!d.trunk) b.head.add(mesh(g.ball(18), mat(d.nose), {size: kind === 'pig' ? [R * 0.36, R * 0.27, 0.05] : [R * 0.17, R * 0.12, R * 0.12], at: [0, kind === 'pig' ? -R * 0.24 : -R * 0.12, d.sn > 0.1 ? nz : R * 1.0]}));
