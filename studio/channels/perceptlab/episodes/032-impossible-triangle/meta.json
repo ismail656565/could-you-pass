@@ -1,0 +1,16 @@
+{
+ "title": "One Corner of This Triangle Is Fake. A, B or C? 🔺 #shorts",
+ "description": "Which corner is fake – A, B or C? Comment before the camera moves. 👇\n\nThe figure is an 'impossible triangle'. It looks closed from exactly one spot. In reality it is an open shape of three beams, and two ends that never touch line up in your view. Your brain prefers the simple, closed shape.\n\nThe impossible triangle was drawn by the Swedish artist Oscar Reutersvärd in 1934 and became famous through a 1958 paper by Lionel and Roger Penrose in the British Journal of Psychology.\n\nSources: Penrose, L. S. & Penrose, R. (1958), 'Impossible objects: a special type of visual illusion', British Journal of Psychology 49(1); Encyclopaedia-level overview: 'Penrose triangle' (Wolfram MathWorld).\nOwn 3D geometry, animated with our own code. Narration is synthetic.",
+ "tags": ["impossible triangle", "penrose triangle", "optical illusion", "impossible object", "brain test", "3d illusion", "camera illusion", "perspective illusion", "what do you see", "percept lab"],
+ "lines": [
+  "One corner of this triangle is fake.",
+  "Is it A, B, or C?",
+  "Now watch the camera.",
+  "B was never closed. Your brain closed it.",
+  "Now try to see the gap again."
+ ],
+ "gaps": [0.1, 0.25, 1.7, 0.7, 0.5],
+ "tail": 1.5,
+ "voice": "af_nicole",
+ "music": {"style": "mystery", "level": 1.0}
+}

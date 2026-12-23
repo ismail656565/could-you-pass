@@ -107,6 +107,9 @@ export class Kit {
     let h0 = o.h ?? 2, h1 = d.h ?? (o.to ? h0 : h0 * (o.creep === undefined ? 0.92 : 1 - o.creep)), fov = lerp(o.fov ?? 30, pick('fov', 30), e);
     const az = lerp(A[0], B[0], e) + (o.orbit ? o.orbit * (t - s.t) : 0) + (o.to || o.orbit ? 0 : (t - s.t) * (o.drift ?? 1.6)), el = lerp(A[1], B[1], e), h = Math.exp(lerp(Math.log(h0), Math.log(h1), e));
     const P0 = this.target(o.on, o, o.follow === false ? s.t : t), P1 = d.on !== undefined ? this.target(d.on, d, t) : P0, p = P0.clone().lerp(P1, e);
+    // eye: fixed camera position (only turns, zooms, rolls -> the perspective of the picture never changes; needed for impossible figures)
+    if (o.eye) { const q = new THREE.Vector3(...o.eye).lerp(new THREE.Vector3(...(d.eye || o.eye)), e), dd = q.distanceTo(p), n = q.clone().sub(p).normalize(), r2 = new THREE.Vector3(0, 1, 0).cross(n).normalize(), u2 = n.clone().cross(r2), a0 = o.off || [0, 0], a1 = d.off || a0;
+      p.addScaledVector(u2, -(lerp(a0[1], a1[1], e) + 0.06) * h).addScaledVector(r2, -lerp(a0[0], a1[0], e) * h * W / H); return {pos: q, look: p, fov: 2 * Math.atan(h / 2 / dd) / D, roll: lerp(o.roll ?? 0, pick('roll', 0), e), h, dist: dd, f: P0.lerp(P1, e)}; }
     const dist = h / 2 / Math.tan(fov * D / 2), of0 = o.off || [0, 0], of1 = d.off || of0, ox = lerp(of0[0], of1[0], e), oy = lerp(of0[1], of1[1], e);
     const dir = new THREE.Vector3(Math.sin(az * D) * Math.cos(el * D), Math.sin(el * D), Math.cos(az * D) * Math.cos(el * D)), pos = p.clone().addScaledVector(dir, dist);
     const right = new THREE.Vector3(Math.cos(az * D), 0, -Math.sin(az * D)), up = new THREE.Vector3().crossVectors(dir, right);

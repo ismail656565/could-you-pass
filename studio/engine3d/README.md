@@ -16,6 +16,7 @@ So: **every new Short is a 3D episode.** Painted plates (`episode.py`) are only 
 | `channels/humanlimit/episodes/030-finger-wrinkles` | body: X-ray man, nerve, blood vessel ride, hand, label |
 | `channels/mythdugup/episodes/048-flat-earth-middle-ages` | own models (`obj` + `mesh`), sight lines, stamps, years counter |
 | `autopilot/wildlytrue/3d/whatif-sun-vanished` | What-If: space, globe, street going dark, freezing, deep sea |
+| `channels/perceptlab/episodes/032-impossible-triangle` | illusion: own exact geometry, fixed camera `eye`, camera reveal, seamless loop |
 
 Test: `python studio/engine3d/film3d.py <folder> --work /tmp/ep --sheet --novoice` (≈ 1 min) → **Read `/tmp/ep/sheet.jpg`**, fix, repeat. `--stills 0,2.5,7` = single full-size pictures.
 Before the commit run `--sheet` once without `--novoice` (real voice timing). No full render needed – the GitHub Action does that (≈ 1.2 s per picture: a 15–30 s film takes 9–18 min).
@@ -59,7 +60,7 @@ Own model: `obj([mesh(g.box(w,h,d), mat('#ff5a5f'), {at, rot, size}), mesh(g.bal
 heart(bpm) brain lungs stomach eye(.pupil) spine(.squeeze) xray (standing glass person, 1.8 high) headcut nose(.flow(cue, 'L'|'R')) hand(.wrinkle .curl) fingertip(.wrinkle) skin(.raise = goosebumps) vessel(.narrow, camera inside) nerve(points).fire(cue) dna cell germ bone tooth; `glass: true` = X-ray version of heart, brain, lungs, stomach, spine, hand.
 
 ## Camera – `cam(cue, {…})` = new shot
-`on` object|[x,y,z] (persons: `at: 'head'|'chest'|'body'|'handR'`), `h` = metres of height you see (portrait picture: width = h × 0.56; face 1.2–1.8, person 2.6–3.4), `from: [azimuth, elevation]` degrees (0 = front, 90 = from the right), `to: {h, from, on, off}` + `dur`, `ease` = move, `cut: 'whip'|'zoom'|'flash'|'smooth'`, `off: [x, y]` place of the target in the picture (−0.07 = lower), `shake` 0.1, `roll`, `fov`, `orbit` deg/s, `follow: false`. Without `to` the camera creeps in by itself.
+`on` object|[x,y,z] (persons: `at: 'head'|'chest'|'body'|'handR'`), `h` = metres of height you see (portrait picture: width = h × 0.56; face 1.2–1.8, person 2.6–3.4), `from: [azimuth, elevation]` degrees (0 = front, 90 = from the right), `to: {h, from, on, off}` + `dur`, `ease` = move, `cut: 'whip'|'zoom'|'flash'|'smooth'`, `off: [x, y]` place of the target in the picture (−0.07 = lower), `shake` 0.1, `roll`, `fov`, `orbit` deg/s, `follow: false`, `eye: [x, y, z]` = camera stands still and only turns/zooms/rolls (impossible figures; add `hand: 0`). Without `to` the camera creeps in by itself.
 `shake(cue, amp, dur)`.
 
 ## Effects + graphics
