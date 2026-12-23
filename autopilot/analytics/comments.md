@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-23 17:57
+# Zuschauer-Kommentare – Stand 2026-12-23 18:57
 
-Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 124 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (47)
+## SCORE (43)
 
 - 2026-12-23 · Flag Quiz: Which Color Is Wrong? #8 Spot the Real  · @susanachan446 **[OFFEN]** · id `UgyNxpzjnWvkRDIa85R4AaABAg`  
   „4/4“
@@ -136,16 +136,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-12-03 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @Parham-p8r3z · id `UgysEGxzszjQjQi_kKh4AaABAg`  
   „4/4 noice“
-- 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwDr0_Yq_taNEDbLgR4AaABAg`  
-  „3/4 bro“
-- 2026-12-02 · Guess the Language #1: Which One Is Lao? 🔤 #shorts · @AlishaMacarimbang · id `UgxIJ9guKdxxFh4VF0Z4AaABAg`  
-  „2/4😅“
-- 2026-12-02 · Missing Symbol Flag Quiz #6: Spot the Real Brazil  · @AlishaMacarimbang · id `UgyRFc4IoKl8TXrFcCh4AaABAg`  
-  „3/4“
-- 2026-12-02 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @AlishaMacarimbang · id `UgyGhofE6iZsH337uiF4AaABAg`  
-  „I got all!“
 
-## SONSTIGES (80)
+## SONSTIGES (79)
 
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @RAIDENRai-v3i **[OFFEN]** · id `UgxrdcQV-RQpTw5T97h4AaABAg`  
   „Albania shqiperia“
