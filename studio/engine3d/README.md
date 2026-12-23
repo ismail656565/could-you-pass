@@ -19,6 +19,7 @@ So: **every new Short is a 3D episode.** Painted plates (`episode.py`) are only 
 | `autopilot/wildlytrue/3d/whatif-sun-vanished` | What-If: space, globe, street going dark, freezing, deep sea |
 | `channels/perceptlab/episodes/032-impossible-triangle` | illusion: own exact geometry, fixed camera `eye`, camera reveal, seamless loop |
 
+Setup once per session: `pip install -q --break-system-packages -r studio/requirements.txt` (Chromium is already there; the voice models download themselves on the first run with voice).
 Test: `python studio/engine3d/film3d.py <folder> --work /tmp/ep --sheet --novoice` (≈ 1 min) → **Read `/tmp/ep/sheet.jpg`**, fix, repeat. `--stills 0,2.5,7` = single full-size pictures.
 Before the commit run `--sheet` once without `--novoice` (real voice timing). No full render needed – the GitHub Action does that (≈ 1.2 s per picture: a 15–30 s film takes 9–18 min).
 
@@ -52,7 +53,7 @@ All methods can be chained:
 - `.look(cue, object|[x,y,z]|'camera')`, `.talk('L2')` lips move with line 2, `.poseMod((t, p) => { p.axR = 90; })` own pose (keys: P0 in web/actors.js)
 
 ## Things – `prop.NAME({…})`, everything in web/props.js
-box ball cyl cone sign(text) text(text) paper(text) · desk table chair bed sofa lamp shelf door(.open) gate(.open) window picture tv(text) computer(text) phone(text) book clock(.time) bath · tree(kind: round|pine|bare|palm) rock bush flower mushroom cloud mountain snowman campfire · chest(.open) sword shield potion key coin torch crate barrel banner bomb snowball bubble · car truck fighter bomber heli ship longship cog tank(.aim) rocket ufo · grenade canister parachute sandbags tent medal radio pyramid column temple · earth(.face(cue, lon, lat)) moon trophy bulb magnifier hourglass heart money gift balloon pizza apple bread carrot chili marble quill crownProp arrow3d beam(a, b).draw(cue)
+box ball cyl cone sign(text) text(text) paper(text) · desk table chair bed sofa lamp shelf door(.open) gate(.open) window picture tv(text) computer(text) phone(text) book clock(.time) bath · tree(kind: round|pine|bare|palm) rock bush flower mushroom cloud mountain snowman campfire · chest(.open) sword shield potion key coin torch crate barrel banner bomb snowball bubble · car truck fighter({open: true} = cockpit with a visible pilot) bomber heli ship longship cog tank(.aim) rocket ufo · grenade canister parachute sandbags tent medal radio pyramid column temple · earth(.face(cue, lon, lat)) moon trophy bulb magnifier hourglass heart money gift balloon pizza apple bread carrot chili marble quill crownProp arrow3d beam(a, b).draw(cue)
 Methods: `.at .rot(deg) .size` · `.move(cue, [x,y,z], dur, ease) .turn(cue, [deg], dur) .grow(cue, s, dur)` · `.show(cue) .hide(cue) .pop(cue)` · `.drop(cue, height, dur)` · `.arc(cue, to, {h, dur, spin})` · `.spin(degPerSec) .bob .sway .shake(cue, dur, amp) .pulse(amp, bpm) .squash(cue)` · `.held(cue, person, 'R'|'L', {until, at, rot})` · `.on(parent, {at, bone})` · `.mod((t, o) => { o.p[1] += …; o.r[2] …; o.s[0] … })`
 Eases: lin in out inOut smooth back elastic bounce snap.
 Own model: `obj([mesh(g.box(w,h,d), mat('#ff5a5f'), {at, rot, size}), mesh(g.ball(), …)], {h})`. Geometries `g`: ball half cap(r,l) cyl(rTop,rBottom,h) cone torus(r,t,arc) box(w,h,d,round) lathe([[r,y],…]) slab([[x,y],…], depth) tube(points, r) plane disc. Materials: `mat(colour, {glow, rim, flat, alpha, map})`, `flat(colour)` unlit, `glass(colour)` X-ray glow.
@@ -66,7 +67,7 @@ heart(bpm) brain lungs stomach eye(.pupil) spine(.squeeze) xray (standing glass 
 
 ## Effects + graphics
 `fx.burst(cue, at, {n, color, shape: ball|box|star|flake|chip, speed, size, grav})` `fx.smoke(cue, at, {until, color, size, rise, spread, wind, puff: true})` `fx.fire(at|object, {size, from, until})` `fx.explode(cue, at, {size})` `fx.splash` `fx.dust` `fx.ring` `fx.air('snow'|'rain'|'embers'|'dust'|'bubbles'|'leaves'|'confetti'|'petals'|'stars', {area, centre})` `fx.glow(at, {color, size, from})` `fx.trail(object, {from, until})` `fx.speed(cue, dur)` `fx.flash(cue)`
-`card(cue, 'TEXT', {until, y, size, style: yellow|white|black|red|green|blue|plain|plainYellow, hl: 'WORD'})` `stamp(cue, 'BUSTED', {color, until})` `counter(cue, {from, to, dur, fmt, until})` `label(cue, 'TEXT', object, {dx, dy, until})` `circle` `arrow` `bar(cue, {text, from, to, change})` `timer(cue, {n})`
+`card(cue, 'TEXT', {until, y, size, style: yellow|white|black|red|green|blue|plain|plainYellow, hl: 'WORD'})` `stamp(cue, 'BUSTED', {color, until})` `counter(cue, {from, to, dur, fmt, until, lin: true = clock})` `label(cue, 'TEXT', object, {dx, dy, until})` `circle` `arrow` `bar(cue, {text, from, to, change})` `timer(cue, {n})`
 Sounds come automatically with actions, cards, stamps, cuts, explosions. Extra: `sfx(cue, pop|boing|thud|boom|swish|splash|creak|zap|ding|heartbeat|engine|wind|alarm|bell|sparkle|fail|tada|clock|drum|riser|whoosh|impact, {level, dur})`.
 
 ## Typical mistakes (check on the sheet)
