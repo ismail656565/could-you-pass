@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-23 06:16
+# Zuschauer-Kommentare – Stand 2026-12-23 14:54
 
-Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Flag Quiz: Which Color Is Wrong? #8 Spot the Real Jamaica 🎨  | 4/4 |
 | Flag Quiz #24: Which One Is Romania? Can You Get 4/4? 🌍 #sho | 4/4 |
 | Upside Down Flag Quiz #9: Spot the Real Turkey – Can You Get | 5/5 |
 | Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerlan | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Flag Quiz #15: Which One Is Luxembourg? Can You Get 5/5? 🌍 # | 5/5 |
 | Real or Fake Flag? #11 Spot the Real Morocco – Can You Get 5 | 4/5 |
-| Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts | 4/4 |
 
 ## WUNSCH (1)
 
@@ -48,8 +48,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (50)
+## SCORE (48)
 
+- 2026-12-23 · Flag Quiz: Which Color Is Wrong? #8 Spot the Real  · @susanachan446 **[OFFEN]** · id `UgyNxpzjnWvkRDIa85R4AaABAg`  
+  „4/4“
 - 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
   „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
 - 2026-12-19 · Flag Quiz: Which Color Is Wrong? #7 Spot the Real  · @TILLMIZI-t5g · id `UgzUZVx6VIK6Dfu05J54AaABAg`  
@@ -144,14 +146,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „3/4“
 - 2026-12-02 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @AlishaMacarimbang · id `UgyGhofE6iZsH337uiF4AaABAg`  
   „I got all!“
-- 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @Beanstalk-key · id `UgyUmbv-dWEhVFEZ8gJ4AaABAg`  
-  „4/4“
-- 2026-12-02 · Real or Fake Flag? #6 Can You Spot the Real Kazakh · @undraaundraa6072 · id `Ugzx_s6HP-V_8hVjmJB4AaABAg`  
-  „4/4“
-- 2026-12-02 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @AadamMuhammed-u1j · id `UgwX5WV1xW9uTWaqjo14AaABAg`  
-  „4/4 nice“
 
-## SONSTIGES (78)
+## SONSTIGES (77)
 
 - 2026-12-22 · Zoomed In Flag Quiz #2: Can You Guess It Before It · @OfficialLemonsdancingguys · id `Ugxf43CRKRLSNIk-I114AaABAg`  
   „Mexico 1    Switzerland 2  India 3  Erling haaland 4.“

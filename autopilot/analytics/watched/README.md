@@ -2,6 +2,8 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-23 | [The Past Tense That Sounds Wrong #shorts](vyYooMPZSog.md) | FlameTimer | 42,512 | 3.7 |
+| 2026-12-23 | [Identify the pictured melody](99795mRLeR4.md) | Chauncey Asks | 988,471 | 3.6 |
 | 2026-12-22 | [Guess the Movie by the Song! 🎶 The Grinch, Frozen, Descendants, KPOP D](wavN13-n4_U.md) | Quiz Phoenix | 22,975 | 3.8 |
 | 2026-12-22 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](EWIT7vJsKog.md) | Quiz Daily | 8,677 | 3.9 |
 | 2026-12-21 | [Name the whale or dolphin](tFzrWl89m_A.md) | Chauncey Asks | 1,082,177 | 3.6 |

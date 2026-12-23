@@ -32,13 +32,13 @@ Nur Shorts mit Analytics-Daten (2–3 Tage Verzug). Zusammenhang ist kein Beweis
 | 2026-12-17 | Missing Symbol Flag Quiz #14: Spot the Real New Ze | 1811 | 80 % | 43 / 13 / 8 / 19 |
 | 2026-12-18 | Upside Down Flag Quiz #9: Spot the Real Turkey – C | 2587 | 86 % | – |
 | 2026-12-18 | Flag Quiz: Which Color Is Wrong? #7 Spot the Real  | 1874 | 90 % | – |
-| 2026-12-18 | Flag Quiz #23: Which One Is Argentina? Can You Get | 2503 | 83 % | 29 / 15 / 12 / 34 |
-| 2026-12-19 | Missing Symbol Flag Quiz #15: Spot the Real Sri La | 1656 | 80 % | 38 / 17 / 8 / 17 |
-| 2026-12-19 | Flag Detective #3: Can You Spot Every Fake? 🔎 #sho | 1400 | 65 % | 22 / 22 / 9 / 10 / 19 |
-| 2026-12-19 | Real or Fake Flag? #17 Spot the Real Mexico – You  | 2540 | 80 % | 39 / 20 / 9 / 17 |
-| 2026-12-20 | Upside Down Flag Quiz #10: Spot the Real Australia | 2318 | 83 % | 52 / 12 / 6 / 32 |
-| 2026-12-20 | Flag Quiz: Which Color Is Wrong? #8 Spot the Real  | 3012 | 96 % | 50 / 12 / 8 / 15 |
-| 2026-12-20 | Flag Quiz #24: Which One Is Romania? Can You Get 4 | 3516 | 84 % | 33 / 20 / 12 / 36 |
+| 2026-12-18 | Flag Quiz #23: Which One Is Argentina? Can You Get | 2504 | 83 % | 29 / 15 / 12 / 34 |
+| 2026-12-19 | Missing Symbol Flag Quiz #15: Spot the Real Sri La | 1666 | 80 % | 38 / 17 / 8 / 17 |
+| 2026-12-19 | Flag Detective #3: Can You Spot Every Fake? 🔎 #sho | 1414 | 65 % | 22 / 22 / 9 / 10 / 19 |
+| 2026-12-19 | Real or Fake Flag? #17 Spot the Real Mexico – You  | 2550 | 80 % | 37 / 22 / 10 / 18 |
+| 2026-12-20 | Upside Down Flag Quiz #10: Spot the Real Australia | 2379 | 83 % | – |
+| 2026-12-20 | Flag Quiz: Which Color Is Wrong? #8 Spot the Real  | 3038 | 96 % | – |
+| 2026-12-20 | Flag Quiz #24: Which One Is Romania? Can You Get 4 | 3529 | 84 % | 33 / 20 / 12 / 36 |
 
 ## Warteschlange: kein bekanntes Land in Runde 1–3
 
