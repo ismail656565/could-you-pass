@@ -1,0 +1,55 @@
+{
+ "id": "name-teddy-bear",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "The Teddy Bear Is Named After a Real Hunting Trip 🧸 #shorts",
+  "description": "Where the name teddy bear comes from:\n• On 14 November 1902, on a bear hunt near Onward, Mississippi, members of the hunting party cornered a black bear and tied it to a willow tree.\n• The hunter they wanted to shoot it was US President Theodore \"Teddy\" Roosevelt. He refused, calling it unsportsmanlike.\n• On 16 November 1902 the Washington Post ran a cartoon of the scene by Clifford Berryman.\n• Brooklyn candy shop owner Morris Michtom and his wife Rose made a stuffed bear and called it \"Teddy's bear\". By 1906 the name had become \"teddy bear\".\n\n#teddybear #history #namesecrets #wildlytrue #shorts\n\nSources:\nhttps://www.nps.gov/thrb/learn/historyculture/storyofteddybear.htm\nhttps://www.smithsonianmag.com/history/history-teddy-bear-once-seen-dangerous-influence-young-children-180983234/",
+  "tags": ["teddy bear", "teddy bear history", "name origin", "theodore roosevelt", "1902", "toy history", "history facts", "wildly true", "shorts"],
+  "comment": "Do you still have your first teddy bear? 🧸👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "A REAL HUNT.",
+  "music": "sfx/wt-pulse.wav",
+  "look": "motion",
+  "sources": [
+   "https://www.nps.gov/thrb/learn/historyculture/storyofteddybear.htm",
+   "https://www.smithsonianmag.com/history/history-teddy-bear-once-seen-dangerous-influence-young-children-180983234/"
+  ],
+  "beats": [
+   {
+    "text": "Your teddy bear is named after a real hunting trip.",
+    "visual": {"type": "photo", "commons": "File:Teddy bear produced in 1903 face detail, from- Teddy bear early 1900s - Smithsonian Museum of Natural History (cropped).jpg", "focusY": 45, "label": "A REAL HUNT.", "fallback": {"type": "hero", "emoji": "🧸", "label": "A REAL HUNT."}}
+   },
+   {
+    "text": "A president's bear hunt.",
+    "visual": {"type": "text", "text": "A PRESIDENT'S HUNT", "emoji": "🇺🇸"}
+   },
+   {
+    "text": "Mississippi, November nineteen oh two. The hunters tied a black bear to a willow tree.",
+    "visual": {"type": "photo", "commons": "File:01 Schwarzbär.jpg", "focusY": 40, "label": "Mississippi, 1902", "fallback": {"type": "emojis", "items": ["🐻", "🌳", "🪢"], "label": "Mississippi, 1902"}}
+   },
+   {
+    "text": "Then they invited President Theodore Roosevelt to shoot it.",
+    "visual": {"type": "number", "value": 1902, "raw": true, "emoji": "🎯", "label": "The hunt"}
+   },
+   {
+    "text": "He refused. Shooting a tied-up bear was unsporting.",
+    "impact": true,
+    "visual": {"type": "text", "text": "HE REFUSED", "emoji": "✋"}
+   },
+   {
+    "text": "Two days later, a newspaper cartoon made the story famous.",
+    "visual": {"type": "emojis", "items": ["📰", "✏️", "🐻"], "label": "Washington Post"}
+   },
+   {
+    "text": "A Brooklyn shop owner sewed a toy bear and called it Teddy's bear.",
+    "visual": {"type": "photo", "commons": "File:Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg", "focusY": 50, "label": "Teddy's bear", "fallback": {"type": "hero", "emoji": "🧸", "label": "Teddy's bear"}}
+   },
+   {
+    "text": "Teddy was the president's nickname. So every teddy bear is a tiny piece of history.",
+    "visual": {"type": "photo", "commons": "File:Teddy bear produced in 1903 detail, from- Teddy bear early 1900s - Smithsonian Museum of Natural History (cropped).jpg", "focusY": 45, "label": "TEDDY!", "fallback": {"type": "text", "text": "TEDDY!", "emoji": "🧸"}}
+   }
+  ]
+ }
+}
