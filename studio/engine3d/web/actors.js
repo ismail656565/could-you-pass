@@ -245,7 +245,7 @@ class Actor extends Obj {
     const a = this.actions()[name]; if (!a) throw new Error(`action "${name}" unknown: ${Object.keys(this.actions()).join(' ')}`);
     const t = this.c(cue), dur = o.until != null ? this.c(o.until) - t : o.dur ?? (a.hold ? 1e4 : a.dur);
     this.acts.push({t, dur, a, o, own: a.dur, n: this.acts.length, name}); this.acts.sort((x, y) => x.t - y.t || x.n - y.n);
-    if (a.x && o.expr !== false) { this.expr(t, o.expr || a.x); if (!a.hold && !o.keep) this.expr(t + dur, o.after || 'neutral', 0.25); }
+    if (a.x && o.expr !== false) { this.expr(t, o.expr || a.x); this.faces.at(-1).act = 1; if (!a.hold && !o.keep) { this.expr(t + dur, o.after || 'neutral', 0.25); if (!o.after) this.faces.at(-1).back = t; } }
     if (a.snd && o.sound !== false) { const s = Array.isArray(a.snd) ? a.snd : [a.snd, 0]; for (let i = 0; i < s.length; i += 2) this.k.snd(t + s[i + 1] * Math.min(dur, a.dur), s[i], {level: 0.8}); }
     return this;
   }
@@ -253,7 +253,11 @@ class Actor extends Obj {
   talk(cue, until) { const t = this.c(cue), m = /^L(\d+)/.exec(String(cue)); this.talks.push([t, until != null ? this.c(until) : m ? this.k.tl.L[+m[1]].t1 : t + 1.5]); return this; }
   actions() { return ACT; }
   faceAt(t) {
-    if (!this._fb) { this.faces.sort((a, b) => a.t - b.t || a.n - b.n); this._fb = 1; let prev = this.face0, pt = null; for (const f of this.faces) { f.from = pt ? pt.v.map((x, i) => lerp(pt.from[i], x, smooth((f.t - pt.t) / pt.dur))) : prev; pt = f; } }
+    if (!this._fb) { this.faces.sort((a, b) => a.t - b.t || a.n - b.n); this._fb = 1;
+      // after an action the face returns to the last .expr(); a newer action keeps its own face
+      this.faces = this.faces.filter((f) => f.back === undefined || !this.faces.some((q) => q.act && q.t > f.back + 1e-6 && q.t <= f.t));
+      for (const f of this.faces) if (f.back !== undefined) { const b = this.faces.filter((q) => !q.act && q.back === undefined && q.t <= f.t).at(-1); f.v = b ? b.v : this.face0; }
+      let prev = this.face0, pt = null; for (const f of this.faces) { f.from = pt ? pt.v.map((x, i) => lerp(pt.from[i], x, smooth((f.t - pt.t) / pt.dur))) : prev; pt = f; } }
     let c = null; for (const f of this.faces) { if (f.t <= t) c = f; else break; }
     return c ? c.v.map((x, i) => lerp(c.from[i], x, smooth((t - c.t) / c.dur))) : this.face0;
   }
@@ -262,7 +266,8 @@ class Actor extends Obj {
     for (const ln of this.k.tl.L) for (const w of ln.words) if (t >= w.t0 - 0.03 && t <= w.t1 + 0.04) { const n = Math.max(1, Math.round(w.w.replace(/[^aeiouy]/gi, '').length || 1)), u = (t - w.t0) / Math.max(0.08, w.t1 - w.t0); return 0.18 + 0.62 * Math.abs(Math.sin(clamp(u) * Math.PI * n)) * (0.75 + 0.25 * wob(t * 7, this.seed)); }
     return 0.04;
   }
-  blinkAt(t) { if (t < 0.9) return 0; const T = 2.7, k = Math.floor((t + this.seed) / T), off = 0.4 + 1.8 * (0.5 + 0.5 * wob(k * 1.7, this.seed)), s = (t + this.seed) - k * T - off; return s >= 0 && s < 0.17 ? Math.sin(s / 0.17 * Math.PI) * 1.15 : 0; }
+  blink(on) { this.noBlink = !on; return this; }
+  blinkAt(t) { if (t < 0.9 || this.noBlink) return 0; const T = 2.7, k = Math.floor((t + this.seed) / T), off = 0.4 + 1.8 * (0.5 + 0.5 * wob(k * 1.7, this.seed)), s = (t + this.seed) - k * T - off; return s >= 0 && s < 0.17 ? Math.sin(s / 0.17 * Math.PI) * 1.15 : 0; }
   /** [yaw, pitch] towards the look target in the character's own frame, degrees */
   lookAt(t, eye) {
     const one = (L) => { if (!L || L.target == null) return null; let p; if (L.target === 'camera') p = this.k.camPos || new THREE.Vector3(0, 1.4, 6); else if (Array.isArray(L.target)) p = new THREE.Vector3(...L.target); else p = L.target.bones?.head ? L.target.bones.head.getWorldPosition(new THREE.Vector3()) : L.target.world([0, (L.target.h || 0.4) * 0.5, 0]);

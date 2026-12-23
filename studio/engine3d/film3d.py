@@ -30,12 +30,12 @@ def timeline(man, meta):
 
 
 def fake_voice(lines):
-    """estimated timing (about 2.9 words per second) for quick picture tests"""
+    """estimated timing (about 2.9 words per second, like the real voices) for quick picture tests"""
     man = []
     for s in lines:
         ws = s.split(); t, out = 0.0, []
         for w in ws:
-            d = 0.13 + 0.047 * len(w) + (0.22 if w[-1] in '.!?' else 0.1 if w[-1] in ',:;' else 0)
+            d = 0.79 * (0.13 + 0.047 * len(w) + (0.22 if w[-1] in '.!?' else 0.1 if w[-1] in ',:;' else 0))
             out.append(dict(w=w, t0=t, t1=t + d * 0.92)); t += d
         man.append(dict(text=s, dur=t, words=out))
     return man
@@ -149,6 +149,11 @@ def check(tl, info, mo, man):
     if len(sh) < 2 or sh[1] > 2.6: out.append('!! first new shot later than 2.6 s')
     long = [f'{a} s ({d} s)' for d, a in L if d > 4.2]
     if long: out.append('!! shots longer than 4 s, add a cut or a big move: from ' + ', '.join(long))
+    short = [f'{a} s ({d} s)' for d, a in L if d < 0.6]
+    if short: out.append('!! shots shorter than 0.6 s (nobody can read them): at ' + ', '.join(short))
+    from sfx3d import SFX
+    bad = sorted({s['kind'] for s in info['sounds']} - set(SFX))
+    if bad: out.append(f'!! unknown sfx {bad}: use {" ".join(sorted(SFX))}')
     if T > 36: out.append(f'!! {T:.0f} s is long: cut words (best 15-30 s)')
     for m in man:
         if m.get('match', 1) < 0.75 and m.get('asr'): out.append(f"!! voice line {m['i']} heard as \"{m['asr']}\" - if a name is wrong use \"say\" in meta.json")
@@ -179,7 +184,7 @@ def build(ep, work, out_mp4, voice=None, stills=None, sheet=False, novoice=False
                     for s in stills:
                         (work / f'still_{s}.jpg').write_bytes(grab(pg, float(s)))
                 if sheet:
-                    T = tl['T']; ts = sorted(set([0, 0.3, 0.7, 1.2, 1.8, 2.5] + [round(3.2 + i * max(0.8, (T - 3.6) / 17), 2) for i in range(18)])); ts = [t for t in ts if t < T - 0.05]
+                    T = tl['T']; ts = sorted(set([0, 0.3, 0.7, 1.2, 1.8, 2.5] + [round(3.2 + i * max(0.8, (T - 3.6) / 17), 2) for i in range(18)])); ts = [t for t in ts if t < T - 0.25] + [round(T - 0.05, 2)]
                     ims = [(t, Image.open(io.BytesIO(grab(pg, t))).convert('RGB')) for t in ts]
                     fine = [(i / 5, Image.open(io.BytesIO(grab(pg, i / 5)))) for i in range(int(3.2 * 5))]
                     film.motion = motion(fine)
@@ -188,6 +193,7 @@ def build(ep, work, out_mp4, voice=None, stills=None, sheet=False, novoice=False
                         x, y = (i % c) * w, (i // c) * (h + 22); S.paste(im.resize((w, h), Image.LANCZOS), (x, y + 22)); li = next((k for k, l in enumerate(tl['lines']) if l['t0'] <= t <= l['t1'] + 0.3), None); d.text((x + 6, y + 5), f'{t:.1f} s' + (f'  L{li}' if li is not None else ''), fill=(255, 220, 90))
                     S.save(work / 'sheet.jpg', quality=88); log(f"  sheet: {work / 'sheet.jpg'}  length {T:.1f} s  motion first 3 s: {film.motion['first3s']} (good >= 6)")
                     for x in check(tl, info, film.motion, man if not novoice else []): log('  ' + x)
+                    for k, l in enumerate(tl['lines']): log(f"  L{k} {l['t0']:.2f}-{l['t1']:.2f}  " + ' '.join(f"{q['w']}@{q['t0']:.2f}" for q in l['words']))
                 b.close()
             return film
         frames = work / 'frames'; frames.mkdir(exist_ok=True)

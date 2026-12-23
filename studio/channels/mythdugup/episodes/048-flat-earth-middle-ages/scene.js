@@ -1,6 +1,6 @@
 // Myth Dug Up 048 (MYTH BUSTED) – the flat-Earth Middle Ages. Generic figures, no portraits.
 const MONK = {hair: 'ring', hairColor: '#7a4a24', beard: true, outfit: 'robe', shirt: '#8a5a34', belt: '#e8d3a0', skin: 'light'};
-const COL = {hat: 'beret', hatColor: '#3d2a4f', hair: 'long', hairColor: '#8a5a34', outfit: 'coat', shirt: '#7a2438', pants: '#3b2a3a', skin: 'fair', belt: true};
+const COL = {hat: 'beret', hatColor: '#3d2a4f', hair: 'long', hairColor: '#8a5a34', outfit: 'coat', tie: false, shirt: '#7a2438', pants: '#3b2a3a', skin: 'fair', belt: true};
 
 export default ({set, person, prop, cam, fx, card, stamp, counter, sfx, shake, obj, mesh, g, mat, flat, glass, THREE, label, rng}) => {
   // a flat Earth: disc with land, water falls over the edge
