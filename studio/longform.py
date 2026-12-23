@@ -98,7 +98,7 @@ def main():
         when += dt.timedelta(days=1)
     E = dict(title=meta.get('title') or json.loads((work / 'story.json').read_text()).get('title', src.name),
              description=meta.get('description', ''), tags=meta.get('tags', []))
-    vid = P.upload(cid, mp4, E, c, when)
+    vid = P.upload(cid, mp4, E, {**c, **c.get('long_meta', {})}, when)   # channel.json "long_meta": own tags/footer/category for long videos
     ok = bool(thumb) and T.set_thumbnail(cid, vid, thumb)
     st['longs_done'][src.name] = dict(video_id=vid, publish_at=when.isoformat(), title=E['title'], thumb=ok,
                                       uploaded=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'))
@@ -133,7 +133,7 @@ def cinematic_long(cid, c, st, src, meta, dry):
         print('fertig (dry):', mp4); return
     when = schedule(c)
     E = dict(title=meta['title'], description=meta.get('description', ''), tags=meta.get('tags', []))
-    vid = P.upload(cid, mp4, E, c, when)
+    vid = P.upload(cid, mp4, E, {**c, **c.get('long_meta', {})}, when)   # channel.json "long_meta": own tags/footer/category for long videos
     ok = bool(thumb) and T.set_thumbnail(cid, vid, thumb)
     st['longs_done'][src.name] = dict(video_id=vid, publish_at=when.isoformat(), title=E['title'], thumb=ok, kind='cinematic',
                                       uploaded=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'))

@@ -18,6 +18,9 @@ export default ({set, person, prop, cam, fx, card, stamp, counter, sfx, shake, o
   const ship = prop.cog({}).size(0.62).at(0.55, -0.12, 1.6).rot(0, 8, 0).move(0, [0.95, -0.2, 3.25], 1.25, 'in').turn(0.55, [62, 8, 6], 0.95, 'in').move(1.45, [1.1, -6, 4.3], 1.3, 'in');
   ship.mod((t, o) => { if (t < 1.1) { o.p[1] += Math.sin(t * 7) * 0.03; o.r[2] += Math.sin(t * 5) * 4; } });
   const sailor = person({hair: 'messy', hairColor: '#5a3825', shirt: '#fff3dc', stripes: '#3f6fd8', pants: '#34477d'}).size(0.62).do(0, 'panic').on(ship, {at: [0, 1.0, 0.45], size: 0.8});
+  // the next ship is already on its way to the edge
+  const ship2 = prop.cog({}).size(0.5).at(-1.35, -0.12, 0.9).rot(0, 12, 0).move(0.2, [-0.55, -0.14, 3.0], 2.2, 'inOut').turn(2.05, [58, 12, -6], 0.9, 'in').move(2.4, [-0.4, -5.5, 4.2], 1.2, 'in');
+  ship2.mod((t, o) => { if (t < 2.1) { o.p[1] += Math.sin(t * 6 + 1) * 0.03; o.r[2] += Math.sin(t * 5 + 2) * 4; } }); fx.splash(2.3, [-0.5, 0, 3.0], {size: 0.6}); sfx(2.3, 'fail', {level: 0.5});
   sfx(0.1, 'wind', {dur: 2.2, level: 1.2}); sfx(1.2, 'fail', {level: 0.7}); fx.splash(1.25, [0.95, 0, 3.2], {size: 0.7});
   card(0, 'MYTH', {style: 'red', y: 0.13, size: 200, until: 'L1:wrong'});
   cam(0, {on: [0.55, 0.35, 1.6], h: 4.4, from: [24, 20], to: {on: [0.4, -0.35, 1.2], h: 7.2, from: [12, 16]}, dur: 2.3, ease: 'inOut'});
@@ -43,9 +46,9 @@ export default ({set, person, prop, cam, fx, card, stamp, counter, sfx, shake, o
   sfx('L2:hidden', 'zap'); sfx('L2:see', 'ding', {f: 1175}); fx.glow(up(B1, 1.2), {color: '#a8ffc4', size: 1.7, from: 'L2:see', pulse: 0.2});
   counter('L2:twelve', {from: 1828, to: 1230, dur: 0.6, y: 0.14, size: 190, style: 'yellow', until: 'L2:from#2-0.1', fmt: (n) => String(Math.round(n))});
   card('L2:deck', 'DECK: HIDDEN', {y: 0.14, size: 120, style: 'red', until: 'L2:from#3-0.05'}); card('L2:mast', 'MAST: VISIBLE', {y: 0.14, size: 120, style: 'green', until: 'L3-0.05'});
-  cam('L2', {set: sea, on: [0, 0.5, 0], h: 9.5, from: [-24, 14], to: {h: 8.3, from: [0, 5]}, dur: 2.8, cut: 'whip'});
+  cam('L2', {set: sea, on: [0, 0.5, 0], h: 10.2, from: [-24, 14], to: {h: 9.0, from: [0, 5]}, dur: 2.8, cut: 'whip'});
   cam('L2:from#2', {set: sea, on: up(-10, 0.6), h: 6.0, from: [0, 4], to: {h: 5.4}, cut: 'smooth'});
-  cam('L2:from#3', {set: sea, on: [0, 0.75, 0], h: 8.6, from: [0, 4], to: {h: 7.9, from: [6, 5]}, cut: 'smooth'});
+  cam('L2:from#3', {set: sea, on: [0, 0.75, 0], h: 9.2, from: [0, 4], to: {h: 8.6, from: [6, 5]}, cut: 'smooth'});
 
   // --- for centuries
   const lib = set.livingroom({wall: '#8a5a44', sofa: false, mood: 'indoor'}); for (const x of [-2.6, 2.2]) prop.shelf({seed: x > 0 ? 3 : 8}).at(x * 0.8, 0, -2.2).size(1.25);

@@ -7,17 +7,29 @@
     "19:30"
   ],
   "warn_below": 6,
-  "category": 25,
+  "category": 27,
   "tags": [
     "myth dug up",
-    "news",
-    "news explained",
-    "breaking news",
-    "tech news",
-    "world news",
+    "history",
+    "history facts",
+    "history myths",
+    "myth busted",
+    "did you know",
     "shorts"
   ],
-  "footer": "Myth Dug Up — today's biggest stories, dug up. Every video says what is proven and what is still debated.\nIllustrations painted with code (no photos), narration is synthetic.\n#news #shorts",
-  "style": "Current news stories (last 24-72 h). Plates in news styles: newscollage, blueprint, letterpress, notebook, bauhaus, ballpoint; maps/charts via kit; paper cut-outs and stamps PROVEN / DEBATED / ALLEGED.",
-  "long_time": "17:00"
+  "footer": "Myth Dug Up — history myths, dug up: what is busted and what is still true.\nAnimated with our own code (generic figures, no photos), narration is synthetic.\n#history #mythbusted #shorts",
+  "style": "3D MYTH BUSTED shorts (engine3d): the myth happens big in 3D, then the evidence. \"long_meta\" = settings for the news longs only.",
+  "long_time": "17:00",
+  "long_meta": {
+    "category": 25,
+    "tags": [
+      "myth dug up",
+      "news",
+      "news explained",
+      "breaking news",
+      "tech news",
+      "world news"
+    ],
+    "footer": "Myth Dug Up — today's biggest stories, dug up. Every video says what is proven and what is still debated.\nIllustrations made with code (no photos), narration is synthetic.\n#news"
+  }
 }
