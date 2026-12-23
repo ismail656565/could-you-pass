@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-23 16:30
+# Zuschauer-Kommentare – Stand 2026-12-23 17:46
 
-Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -145,8 +145,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-02 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @AlishaMacarimbang · id `UgyGhofE6iZsH337uiF4AaABAg`  
   „I got all!“
 
-## SONSTIGES (78)
+## SONSTIGES (80)
 
+- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @RAIDENRai-v3i **[OFFEN]** · id `UgxrdcQV-RQpTw5T97h4AaABAg`  
+  „Albania shqiperia“
+- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @somdattasinha-j4n **[OFFEN]** · id `UgxCloT79x0G9nwbsAx4AaABAg`  
+  „Morocco“
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @Master09148 **[OFFEN]** · id `UgwmX_wYs3mpJaMffQx4AaABAg`  
   „Morroco“
 - 2026-12-22 · Zoomed In Flag Quiz #2: Can You Guess It Before It · @OfficialLemonsdancingguys · id `Ugxf43CRKRLSNIk-I114AaABAg`  
@@ -263,7 +267,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „"Niger" 😭✌️“
 - 2026-12-06 · Flag Quiz #13: Which One Is Finland? The Last One  · @rozhafilarozali5844 · id `UgyxNPmTeO2mDUq2vNd4AaABAg`  
   „Wait i in malaysia😢“
-- 2026-12-05 · Upside Down Flag Quiz #3: Spot the Real China 🙃 #s · @gaurdsolar · id `Ugwi2KpSE7AGatKx79R4AaABAg.Ae-_z6XCEPPAe2yXgbKVWj`  
-  „I got the china I asked for“
-- 2026-12-05 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MichelleFitzgerald-po6fv · id `UgyzcRMRtaz5ynnljiF4AaABAg`  
-  „I got em all correct thank you for this quick quiz😊“
