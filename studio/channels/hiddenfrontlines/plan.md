@@ -10,6 +10,16 @@ Competitors (23.12. scan, thumbnails looked at): AVC 28.0× "Two German Pilots E
 - Render stills at 0.4 and 5 s before committing and Read them.
 - Monetisation rule (owner 01.12.): every episode visibly own work (own story/selection/explanation), no invented numbers, sources in the description, no reused content from other channels.
 
+## 3D-ENGINE (owner order 23.12.2026 "finde eine Lösung … entscheide selber" – the manager carries this section over UNCHANGED every day)
+- Every NEW short is a 3D episode = folder with `scene.js` + `meta.json`. Read `studio/engine3d/README.md` first, copy the closest example, test with `python studio/engine3d/film3d.py <folder> --work /tmp/ep --sheet --novoice`, Read `/tmp/ep/sheet.jpg`, fix, then once with the real voice.
+- It replaces everything in this file about plates, `punch`, `EPISODE`, painted styles, highlighter boxes and stills at 0.4/5 s: build the same picture in 3D. Title, hook, line, length and fact rules stay.
+- Why: in the first 2 s of our painted shorts nothing moved. Frame 0 = the strongest moment is ALREADY happening (falls, burns, breaks, chases, transforms), frame 1 s looks different, a new shot every 1.5–3 s, every sentence is shown literally. "motion first 3 s" must be ≥ 6.
+- HiddenFrontlines look: 3D figures in real situations. Example `episodes/031-burning-bomb` (plane interior, dive, sea, medal). Sets: fuselage, sky, sea, snow, field, battlefield, forest, office. Vehicles: bomber, fighter, ship, tank, truck. Generic faces only – never a portrait of the real person, no injuries, no gore, no hate symbols; respectful music (`tense`, `epic`, `wonder`).
+- Frame 0 = the danger is already moving (burning, falling, sinking) together with the person who decides. Line 2 = his next act, shown as a new shot.
+- If a scene still looks wrong after 3 rounds: make a painted `episode.py` as before – a 2D short is better than no short.
+- Verdict: stats.md → "3D gegen 2D". After 5 distributed 3D shorts (≥ 72 h, about 02.01.2027): stayed ≥ 50 % or ≥ 8 points above the 2D median → permanent. Below the 2D median → name the second where people leave (retention.md) and change hook/pictures; do not drop the engine after single weak videos.
+- YOUTUBE BUG: YouTube confirmed on 21.12.2026 that many Shorts got 0 views or a sudden drop (reports since 02.12.). Uploads from 02.–22.12. with < 20 views are NOT flops and never a reason to stop a lane.
+
 ## Rules
 - Inside B, the choice-paradox/quote title (Doss 1,007: "He Refused to Carry a Gun. He Saved 75 Men.") gets at least 1 in 3.
 - ENEMY MERCY (23.12., inside B, max 1 in 4): a soldier/sailor spares or rescues the ENEMY against orders or danger, with one physical act (stops the ship, escorts the plane, opens the door). Same B title/hook rules.
@@ -22,7 +32,7 @@ Competitors (23.12. scan, thumbnails looked at): AVC 28.0× "Two German Pilots E
 - Seasonal shorts use `episodes/<ep>/hold_until` (YYYY-MM-DD, produce.py waits until then).
 
 ## Queue
-030-beach-piper public (23.12.), 031-burning-bomb (24.12.), 032-wingman-crash written (25.12.). Next writer number = 033 (26.12.). LONG 002-stigler: CANCELLED (do not build).
+030-beach-piper public (23.12.), 031-burning-bomb in 3D (24.12.), 032-wingman-crash written (25.12.). Next writer number = 033 (26.12.). LONG 002-stigler: CANCELLED (do not build).
 
 ## Next 3 episodes
 1. 033-doubter-quote – B DOUBTER title (experiment, AVC pattern, own story; for 26.12.): "Too Small for the Marines. He Became America's Most Decorated Soldier. #shorts" – Audie Murphy: turned down as too small/underweight before the Army took him; later one of the most decorated US soldiers of WWII – use exactly the wording both sources support ("one of the most decorated" if they differ, also in the title). Sources: US Army Center of Military History / National WWII Museum / Arlington Cemetery. Line 2 MUST be a physical act (QUOTE rule 22.12.): "Then he climbed onto a burning tank destroyer." (Holtzwihr, January 1945 – verify) Painted burning vehicle huge + small figure from behind, yellow box "TOO SMALL", stamp "MOST DECORATED". No kill counts, no gore. 25–35 s.

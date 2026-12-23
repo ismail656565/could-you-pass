@@ -10,6 +10,17 @@ Competitors (23.12. scan, thumbnails looked at): viralpoly 11.7× "The Entire Cl
 - Render stills at 0.4 and 5 s before committing and Read them.
 - Monetisation rule (owner 01.12.): every episode visibly own work (own story/selection/explanation), no invented numbers, sources in the description, no reused content from other channels.
 
+## 3D-ENGINE (owner order 23.12.2026 "finde eine Lösung … entscheide selber" – the manager carries this section over UNCHANGED every day)
+- Every NEW short is a 3D episode = folder with `scene.js` + `meta.json`. Read `studio/engine3d/README.md` first, copy the closest example, test with `python studio/engine3d/film3d.py <folder> --work /tmp/ep --sheet --novoice`, Read `/tmp/ep/sheet.jpg`, fix, then once with the real voice.
+- It replaces everything in this file about plates, `punch`, `EPISODE`, painted styles, highlighter boxes and stills at 0.4/5 s: build the same picture in 3D. Title, hook, line, length and fact rules stay.
+- Why: in the first 2 s of our painted shorts nothing moved. Frame 0 = the strongest moment is ALREADY happening (falls, burns, breaks, chases, transforms), frame 1 s looks different, a new shot every 1.5–3 s, every sentence is shown literally. "motion first 3 s" must be ≥ 6.
+- PlotMelt look: 3D cartoon comedy. Re-use the cast from `episodes/043-sold-key/scene.js` (Sir Bun = `BUN`, slime shopkeeper) so viewers recognise them; lantern guide = `person` with robe + `prop.lamp` held. School chaos: `set.classroom`, `build: 'kid'`, faces huge (h 1.3–1.8), the chaos itself is a real 3D event (crowd flying, snow filling the room, bubble lifting the desk).
+- Permanent top card: `card(0, 'WHEN …', {style: 'white', font: 'Alfa', y: 0.105, size: 60, maxW: 0.94})` without `until`.
+- RULE STORY may come back as 3D from 29.12. (1 test): our only 3D rule story (shadow rule) has the best "stayed" of the channel (50.9 % vs. median 39).
+- If a scene still looks wrong after 3 rounds: make a painted `episode.py` as before – a 2D short is better than no short.
+- Verdict: stats.md → "3D gegen 2D". After 5 distributed 3D shorts (≥ 72 h, about 02.01.2027): stayed ≥ 50 % or ≥ 8 points above the 2D median → permanent. Below the 2D median → name the second where people leave (retention.md) and change hook/pictures; do not drop the engine after single weak videos.
+- YOUTUBE BUG: YouTube confirmed on 21.12.2026 that many Shorts got 0 views or a sudden drop (reports since 02.12.). Uploads from 02.–22.12. with < 20 views are NOT flops and never a reason to stop a lane.
+
 ## Rules
 - 1 short per day (20:30). Every title must use a skeleton not used in the last 14 days, EXCEPT the game-trope frame "When the [game thing] …" / "When You …" and the school-chaos "ONCE … CAPS 🤣" frame.
 - No two consecutive episodes share the same first 3 words or title frame. Line 1 never "Every night, my …". A NUMBER/TIME in the title is allowed.
@@ -22,7 +33,7 @@ Competitors (23.12. scan, thumbnails looked at): viralpoly 11.7× "The Entire Cl
 - Long thumbs: meta.json "thumb" 2–4 huge words ≠ title ("IT WAS ALIVE"), hl = 1 word, shot = face + object close-up.
 
 ## Queue
-040-snowball-blizzard public (1,114), 041-patch-nerf (23.12.), 042-paper-plane (24.12.), 043-sold-key written (25.12.). Next writer number = 044.
+040-snowball-blizzard public (1,114), 041-patch-nerf (23.12.), 042-paper-plane (24.12.), 043-sold-key written in 3D (25.12.). Next writer number = 044.
 
 ## Next 3 episodes
 1. 044-hoarded-potions – GAME-TROPE #13 (competitor pattern "player's own preparation", Zealot RItwJT-PH5k = pattern only, own gag; for 26.12.): "When You Saved Every Potion for the Final Boss #shorts". Beat 1: Sir Bun's bulging backpack, card "POTIONS: 0 USED", flashes of 1 HP. Beat 2: boss arena – he opens the backpack: 999 glowing potions bury the arena. Beat 3: the boss is stuck under the pile, only its eyes visible. Beat 4: Sir Bun, still at 1 HP, sips ONE potion: "Worth it." Loop. Permanent white top card = title text. 15–20 s.

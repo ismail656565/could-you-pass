@@ -1,5 +1,8 @@
 """STUDIO film engine — one continuous painted world, a moving camera, paper cut-outs, stamps and captions.
 
+>>> SINCE 23 DEC 2026 NEW SHORTS ARE 3D EPISODES: read studio/engine3d/README.md (scene.js + meta.json).
+>>> This painted engine is the fallback – and still the standard for Percept Lab stare/spin/see-first tests.
+
 An episode (studio/channels/<cid>/episodes/<slug>/episode.py) defines EPISODE = dict(...) and paint(out_dir):
   paint() draws the plates with the vendored claude-drawing-skill library (each plate 1440x2560, plus draw-on stages).
   EPISODE describes narration, which stage of which plate shows when, camera keyframes, cards, stamps, counter, music.

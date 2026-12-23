@@ -18,7 +18,7 @@ So: **every new Short is a 3D episode.** Painted plates (`episode.py`) are only 
 | `autopilot/wildlytrue/3d/whatif-sun-vanished` | What-If: space, globe, street going dark, freezing, deep sea |
 
 Test: `python studio/engine3d/film3d.py <folder> --work /tmp/ep --sheet --novoice` (≈ 1 min) → **Read `/tmp/ep/sheet.jpg`**, fix, repeat. `--stills 0,2.5,7` = single full-size pictures.
-Before the commit run `--sheet` once without `--novoice` (real voice timing). No full render needed – the GitHub Action does that (≈ 5 min).
+Before the commit run `--sheet` once without `--novoice` (real voice timing). No full render needed – the GitHub Action does that (≈ 1.2 s per picture: a 15–30 s film takes 9–18 min).
 
 ## Rules that make people stay
 1. **Second 0:** the strongest moment is already happening (something falls, burns, breaks, transforms, a face reacts). Frame 0 and frame 1 s must look different. `--sheet` prints "motion first 3 s": must be ≥ 6.

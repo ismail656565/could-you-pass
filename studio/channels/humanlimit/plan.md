@@ -10,6 +10,16 @@ Competitors (23.12. scan, thumbnails looked at): Morbidly Curious 75.8× octopus
 - Render stills at 0.4 and 5 s before committing and Read them.
 - Monetisation rule (owner 01.12.): every episode visibly own work (own story/selection/explanation), no invented numbers, sources in the description, no reused content from other channels.
 
+## 3D-ENGINE (owner order 23.12.2026 "finde eine Lösung … entscheide selber" – the manager carries this section over UNCHANGED every day)
+- Every NEW short is a 3D episode = folder with `scene.js` + `meta.json`. Read `studio/engine3d/README.md` first, copy the closest example, test with `python studio/engine3d/film3d.py <folder> --work /tmp/ep --sheet --novoice`, Read `/tmp/ep/sheet.jpg`, fix, then once with the real voice.
+- It replaces everything in this file about plates, `punch`, `EPISODE`, painted styles, highlighter boxes and stills at 0.4/5 s: build the same picture in 3D. Title, hook, line, length and fact rules stay.
+- Why: in the first 2 s of our painted shorts nothing moved. Frame 0 = the strongest moment is ALREADY happening (falls, burns, breaks, chases, transforms), frame 1 s looks different, a new shot every 1.5–3 s, every sentence is shown literally. "motion first 3 s" must be ≥ 6.
+- HUMAN LIMIT look: the body in 3D. Example `episodes/030-finger-wrinkles`. Use `body.*` on `set.void()` (xray man, brain, heart, lungs, spine(.squeeze), headcut, nose(.flow), hand, fingertip, skin(.raise = goosebumps), vessel ride, nerve(.fire), eye …) plus one everyday scene with a person so it feels like "you".
+- Frame 0 = one body part HUGE and doing the thing (goosebumps rise, discs get squeezed, one nostril closes). One yellow card ≤ 4 words.
+- If a scene still looks wrong after 3 rounds: make a painted `episode.py` as before – a 2D short is better than no short.
+- Verdict: stats.md → "3D gegen 2D". After 5 distributed 3D shorts (≥ 72 h, about 02.01.2027): stayed ≥ 50 % or ≥ 8 points above the 2D median → permanent. Below the 2D median → name the second where people leave (retention.md) and change hook/pictures; do not drop the engine after single weak videos.
+- YOUTUBE BUG: YouTube confirmed on 21.12.2026 that many Shorts got 0 views or a sudden drop (reports since 02.12.). Uploads from 02.–22.12. with < 20 views are NOT flops and never a reason to stop a lane.
+
 ## Rules
 - Mix (23.12.): SOUNDS FAKE BUT TRUE 1 in 3 (one sentence about YOUR body that sounds impossible but is true; title = that sentence + a 2nd short sentence, no PATH skeleton), CHECK YOURSELF until its verdict (031 last test), PATH PAUSED until 05.01., space max 1 in 6.
 - CHECK YOURSELF FORMAT: a harmless thing EVERYONE has seen or felt on their own body, answer to "why does it do that?". Line 1 = what the viewer sees/feels now (≤ 10 words, "you/your"), line 2 = the twist that contradicts the obvious explanation (≤ 8 words). Then 3–4 lines of mechanism, each a new close-up. Only observing – never ask the viewer to do anything risky, press, hold breath or look at the sun. 22–30 s, max ~70 words.
@@ -20,7 +30,7 @@ Competitors (23.12. scan, thumbnails looked at): Morbidly Curious 75.8× octopus
 - End with the real study/number; safety line in the description. All facts 2 sources (NIH/NHS/NASA/Cleveland Clinic/Mayo level). Myths get "Myth:" / "Fact:" only with sources.
 
 ## Queue
-029-eye-floaters public (23.12.), 030-finger-wrinkles written (24.12.). Next writer number = 031 (25.12.).
+029-eye-floaters public (23.12.), 030-finger-wrinkles written in 3D (24.12.). Next writer number = 031 (25.12.).
 
 ## Next 3 episodes
 1. 031-goosebumps – CHECK YOURSELF #3 (experiment, for 25.12.): "Goosebumps Are Your Body Trying to Puff Up Fur You Don't Have. 🥶 #shorts" – tiny muscles (arrector pili) pull each hair upright; in furry animals this traps warm air and makes them look bigger; we kept the reflex. Sources: 2 of NIH/NCBI StatPearls, Britannica, Harvard (2020 Cell study on the same muscle and hair stem cells, optional). Line 1 "Get goosebumps? You're trying to puff up." line 2 "But the fur is gone." Frame 0: a macro skin surface with one huge hair rising, thermal colours, yellow card "WHERE'S THE FUR?". 22–30 s.

@@ -10,6 +10,14 @@ Competitors (23.12. scan, thumbnails only – same IDs): Dramatic_science 4.7× 
 - Render stills at 0.4 and 5 s before committing and Read them.
 - Monetisation rule (owner 01.12.): every episode visibly own work (own story/selection/explanation), no invented numbers, sources in the description, no reused content from other channels.
 
+## 3D-ENGINE (owner order 23.12.2026 "finde eine Lösung … entscheide selber" – the manager carries this section over UNCHANGED every day)
+- STARE, SPIN and WHAT DID YOU SEE FIRST stay as they are (painted, moving): they already move from frame 0 and carry the channel (median ~1,080). Do not rebuild them in 3D; a shaded 3D object would even break the spin illusion.
+- NEW 3D LANE "CAMERA REVEAL" (experiment, 1 in 4 until the verdict): an impossible figure that looks real from exactly one camera position; the camera moves and shows the trick, then returns (seamless loop). Folder with `scene.js` + `meta.json`; read `studio/engine3d/README.md`, copy `episodes/032-impossible-triangle`. 12–18 s, line 1 = "you", max 3 lines, own geometry and colours, no known artworks (no copy of Escher pictures).
+  Next ideas: a staircase that always goes up, a square pillar whose mirror image is round, a hollow face mask that follows you (own neutral mask), dots that only form a heart from one spot.
+- Test: `python studio/engine3d/film3d.py <folder> --work /tmp/ep --sheet --novoice` → Read `/tmp/ep/sheet.jpg`; the figure must be perfect in frame 0.
+- Verdict: stats.md → "3D gegen 2D". After 5 distributed 3D shorts (≥ 72 h, about 02.01.2027): stayed ≥ 50 % or ≥ 8 points above the 2D median → permanent. Below the 2D median → name the second where people leave (retention.md) and change hook/pictures; do not drop the engine after single weak videos.
+- YOUTUBE BUG: YouTube confirmed on 21.12.2026 that many Shorts got 0 views or a sudden drop (reports since 02.12.). Uploads from 02.–22.12. with < 20 views are NOT flops and never a reason to stop a lane.
+
 ## Rules
 - Every short is a TEST the viewer does: line 1 = instruction or question to "you". Never open with a fact or a name.
 - Something MOVES from frame 0. Static comparisons BANNED.
