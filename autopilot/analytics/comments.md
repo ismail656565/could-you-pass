@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-22 20:54
+# Zuschauer-Kommentare – Stand 2026-12-23 00:35
 
-Letzte 21 Tage, ohne unsere eigenen. 132 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (52)
+## SCORE (51)
 
 - 2026-12-21 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @LucaPechar · id `UgyUTCEWyZ-E81p3AuR4AaABAg.AeeJI-3ZV6xAefkZzXlPuu`  
   „🇵🇱🇱🇻🇬🇭🇹🇩4/4“
@@ -152,12 +152,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4 nice“
 - 2026-12-02 · Guess the Language #1: Which One Is Lao? 🔤 #shorts · @gxldexen6514 · id `UgxM2alX4oKdmafl-kJ4AaABAg`  
   „4/4“
-- 2026-12-01 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @kaziabraz. · id `UgyPX2Kb_-_yGPTVJ2R4AaABAg`  
-  „3/4“
 
 ## SONSTIGES (78)
 
-- 2026-12-22 · Zoomed In Flag Quiz #2: Can You Guess It Before It · @OfficialLemonsdancingguys **[OFFEN]** · id `Ugxf43CRKRLSNIk-I114AaABAg`  
+- 2026-12-22 · Zoomed In Flag Quiz #2: Can You Guess It Before It · @OfficialLemonsdancingguys · id `Ugxf43CRKRLSNIk-I114AaABAg`  
   „Mexico 1    Switzerland 2  India 3  Erling haaland 4.“
 - 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ДамирФёдоров-в3н **[OFFEN]** · id `Ugy_RGsCPp5zOq8TALJ4AaABAg`  
   „Albania“
