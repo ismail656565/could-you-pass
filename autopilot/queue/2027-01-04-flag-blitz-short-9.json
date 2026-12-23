@@ -1,0 +1,86 @@
+{
+ "id": "flag-blitz-short-9",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flag Blitz #9: Can You Name All 8 in 24 Seconds? ⚡ #shorts",
+  "description": "24 seconds, 8 flags ⚡ China, Italy, Brazil, Chile, Malaysia, Azerbaijan, Liberia and Tonga.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "flag quiz",
+   "guess the flag",
+   "name the flag",
+   "3 second flag quiz",
+   "speed flag quiz",
+   "chile flag",
+   "malaysia flag",
+   "azerbaijan flag",
+   "tonga flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nLiberia or Tonga – which one got you? ⚡\nChallenge a friend to beat you 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-9",
+  "type": "flagblitzshort",
+  "title": "24 Seconds! Flag Blitz #9",
+  "hook": {
+   "text": "24 SECONDS",
+   "spoken": "Twenty four seconds. Eight flags. Ready?",
+   "key": "blitz-24sec-9"
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW FOR MORE"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "cn",
+    "name": "China"
+   },
+   {
+    "level": "EASY",
+    "flag": "it",
+    "name": "Italy"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "br",
+    "name": "Brazil"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "cl",
+    "name": "Chile"
+   },
+   {
+    "level": "HARD",
+    "flag": "my",
+    "name": "Malaysia"
+   },
+   {
+    "level": "HARD",
+    "flag": "az",
+    "name": "Azerbaijan"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "lr",
+    "name": "Liberia"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "to",
+    "name": "Tonga"
+   }
+  ]
+ }
+}

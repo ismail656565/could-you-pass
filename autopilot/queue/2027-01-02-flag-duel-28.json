@@ -3,17 +3,17 @@
  "publishAt": "12:00",
  "youtube": {
   "title": "Flag Quiz #28: Which One Is Estonia? You Asked for It 🌍 #shorts",
-  "description": "You asked for it 👀 Two flags, one country – pick the right one before the countdown ends. Estonia, the UAE, Slovakia and Nicaragua.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #estonia #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "You asked for it 👀 Two flags, one country – pick the right one before the countdown ends. Estonia, Poland, Colombia and Nicaragua.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #estonia #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
    "which flag is it",
    "estonia flag",
    "botswana flag",
-   "uae flag",
-   "kuwait flag",
-   "slovakia flag",
-   "slovenia flag",
+   "poland flag",
+   "indonesia flag",
+   "colombia flag",
+   "ecuador flag",
    "nicaragua flag",
    "shorts"
   ],
@@ -56,37 +56,37 @@
    },
    {
     "level": "MEDIUM",
-    "target": "UAE",
+    "target": "POLAND",
     "a": {
-     "flag": "kw",
-     "name": "Kuwait"
+     "flag": "id",
+     "name": "Indonesia"
     },
     "b": {
-     "flag": "ae",
-     "name": "UAE"
+     "flag": "pl",
+     "name": "Poland"
     },
     "winner": "b",
     "lines": {
-     "q": "Who is the United Arab Emirates?",
-     "a": "Right! The red bar by the pole."
+     "q": "Who is Poland?",
+     "a": "Right! White on top, red below."
     },
     "think": 2.0
    },
    {
     "level": "HARD",
-    "target": "SLOVAKIA",
+    "target": "COLOMBIA",
     "a": {
-     "flag": "si",
-     "name": "Slovenia"
+     "flag": "co",
+     "name": "Colombia"
     },
     "b": {
-     "flag": "sk",
-     "name": "Slovakia"
+     "flag": "ec",
+     "name": "Ecuador"
     },
-    "winner": "b",
+    "winner": "a",
     "lines": {
-     "q": "Who is Slovakia?",
-     "a": "Right! Double cross on the shield."
+     "q": "Who is Colombia?",
+     "a": "Left! No emblem, just three stripes."
     },
     "think": 1.9
    },

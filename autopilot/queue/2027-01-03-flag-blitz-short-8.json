@@ -1,0 +1,86 @@
+{
+ "id": "flag-blitz-short-8",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Blitz #8: 8 Flags, 3 Seconds Each – No Second Chances ⚡ #shorts",
+  "description": "8 flags, 3 seconds each, no second chances ⚡ Thailand, the Philippines, Ukraine, Kazakhstan, Peru, Mongolia, Dominica and the Marshall Islands.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "flag quiz",
+   "guess the flag",
+   "name the flag",
+   "3 second flag quiz",
+   "speed flag quiz",
+   "thailand flag",
+   "kazakhstan flag",
+   "mongolia flag",
+   "marshall islands flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nWhich flag got you – Dominica or the Marshall Islands? ⚡\nChallenge a friend to beat you 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-8",
+  "type": "flagblitzshort",
+  "title": "No Second Chances! Flag Blitz #8",
+  "hook": {
+   "text": "NO SECOND CHANCES",
+   "spoken": "Eight flags. Three seconds each. Go!",
+   "key": "blitz-nosecond-8"
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW – #9 TOMORROW"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "th",
+    "name": "Thailand"
+   },
+   {
+    "level": "EASY",
+    "flag": "ph",
+    "name": "Philippines"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ua",
+    "name": "Ukraine"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "kz",
+    "name": "Kazakhstan"
+   },
+   {
+    "level": "HARD",
+    "flag": "pe",
+    "name": "Peru"
+   },
+   {
+    "level": "HARD",
+    "flag": "mn",
+    "name": "Mongolia"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "dm",
+    "name": "Dominica"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "mh",
+    "name": "Marshall Islands"
+   }
+  ]
+ }
+}

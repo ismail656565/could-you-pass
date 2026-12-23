@@ -1,0 +1,171 @@
+{
+ "id": "flashlight-11",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #11: Who's Hiding in the Dark? 🔦 #shorts",
+  "description": "Lights off, three hidden flags 🔦 2 flags revealed, the last one is up to YOU. Last time's mystery flag was Kenya – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flags of the world",
+   "kenya flag",
+   "brazil flag",
+   "mystery flag",
+   "shorts"
+  ],
+  "comment": "Last time's mystery flag was Kenya 🇰🇪 – did you get it?\nNew mystery flag: who is it? Comment your guess 👇 Answer drops in #12 tomorrow!\nTag a friend with sharp eyes 👀"
+ },
+ "story": {
+  "id": "flashlight-11",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #11",
+  "header": "WHO'S IN THE DARK?",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "gb",
+    "name": "UK",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "jp",
+    "name": "JAPAN",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "nl",
+    "name": "NETHERLANDS",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "ke",
+    "name": "KENYA",
+    "radius": 0.075,
+    "path": [
+     [
+      0.1,
+      0.8
+     ],
+     [
+      0.3,
+      0.2
+     ],
+     [
+      0.55,
+      0.7
+     ],
+     [
+      0.75,
+      0.3
+     ],
+     [
+      0.9,
+      0.6
+     ]
+    ],
+    "lines": {
+     "q": "Last year's mystery. Did you get it?",
+     "a": "Kenya! A Maasai shield and two spears."
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "Black, red, green, a shield... Kenya!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "br",
+    "name": "BRAZIL",
+    "radius": 0.07,
+    "path": [
+     [
+      0.9,
+      0.85
+     ],
+     [
+      0.7,
+      0.3
+     ],
+     [
+      0.5,
+      0.6
+     ],
+     [
+      0.28,
+      0.15
+     ],
+     [
+      0.1,
+      0.5
+     ]
+    ],
+    "lines": {
+     "q": "Flag two. Follow the light!",
+     "a": "Brazil! Twenty seven stars in the blue globe."
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Green, yellow, a blue circle... Brazil!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "eg",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.88,
+      0.12
+     ],
+     [
+      0.6,
+      0.55
+     ],
+     [
+      0.42,
+      0.2
+     ],
+     [
+      0.25,
+      0.85
+     ],
+     [
+      0.1,
+      0.4
+     ]
+    ],
+    "lines": {
+     "q": "Last one. Watch the light!",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "Something gold in the middle?"
+     },
+     {
+      "who": 0,
+      "text": "Not saying a word!"
+     }
+    ]
+   }
+  ]
+ }
+}

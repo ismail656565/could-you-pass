@@ -3,7 +3,7 @@
  "publishAt": "12:00",
  "youtube": {
   "title": "Missing Symbol Flag Quiz #18: Spot the Real Saudi Arabia – Can You Get 4/4? 🔍 #shorts",
-  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Saudi Arabia, Tunisia, Mauritania and Ecuador.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "description": "One flag is real, one is missing a symbol – pick the real one before the countdown ends 🔍 Saudi Arabia, Mexico, Tunisia and Ecuador.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #missingsymbol #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "missing symbol flag quiz",
    "flag quiz",
@@ -11,7 +11,7 @@
    "spot the real flag",
    "saudi arabia flag",
    "tunisia flag",
-   "mauritania flag",
+   "mexico flag",
    "ecuador flag",
    "geography quiz",
    "shorts"
@@ -56,6 +56,24 @@
    },
    {
     "level": "MEDIUM",
+    "target": "MEXICO",
+    "a": {
+     "flag": "mx",
+     "name": "Mexico"
+    },
+    "b": {
+     "flag": "fake/mx-detail",
+     "name": "Mexico"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "The real Mexico?",
+     "a": "Left! An eagle on a cactus, eating a snake."
+    },
+    "think": 2.0
+   },
+   {
+    "level": "HARD",
     "target": "TUNISIA",
     "a": {
      "flag": "tn",
@@ -69,24 +87,6 @@
     "lines": {
      "q": "The real Tunisia?",
      "a": "Left! A red crescent and star."
-    },
-    "think": 2.0
-   },
-   {
-    "level": "HARD",
-    "target": "MAURITANIA",
-    "a": {
-     "flag": "mr",
-     "name": "Mauritania"
-    },
-    "b": {
-     "flag": "fake/mr-detail",
-     "name": "Mauritania"
-    },
-    "winner": "a",
-    "lines": {
-     "q": "The real Mauritania?",
-     "a": "Left! A gold star above the crescent."
     },
     "think": 1.9
    },

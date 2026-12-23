@@ -3,14 +3,14 @@
  "publishAt": "12:00",
  "youtube": {
   "title": "Flag Quiz #29: Which One Is Norway? Can You Get 4/4? 🌍 #shorts",
-  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Russia, Bahrain, Yemen and Norway.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "description": "Two flags, almost the same – pick the right country before the countdown ends 🌍 Egypt, Bahrain, Mexico and Norway.\nComment your score out of 4 👇 Play with a friend – first to 4/4 wins!\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
    "flags of the world",
-   "russia vs serbia",
-   "qatar vs bahrain",
    "egypt vs yemen",
+   "qatar vs bahrain",
+   "mexico vs italy",
    "norway vs iceland",
    "geography quiz",
    "shorts"
@@ -36,19 +36,19 @@
   "rounds": [
    {
     "level": "EASY",
-    "target": "RUSSIA",
+    "target": "EGYPT",
     "a": {
-     "flag": "ru",
-     "name": "Russia"
+     "flag": "eg",
+     "name": "Egypt"
     },
     "b": {
-     "flag": "rs",
-     "name": "Serbia"
+     "flag": "ye",
+     "name": "Yemen"
     },
     "winner": "a",
     "lines": {
-     "q": "Who is Russia? Left, or right?",
-     "a": "Left! White on top, no emblem."
+     "q": "Who is Egypt? Left, or right?",
+     "a": "Left! A golden eagle in the middle."
     },
     "think": 2.0
    },
@@ -72,19 +72,19 @@
    },
    {
     "level": "HARD",
-    "target": "YEMEN",
+    "target": "MEXICO",
     "a": {
-     "flag": "eg",
-     "name": "Egypt"
+     "flag": "it",
+     "name": "Italy"
     },
     "b": {
-     "flag": "ye",
-     "name": "Yemen"
+     "flag": "mx",
+     "name": "Mexico"
     },
     "winner": "b",
     "lines": {
-     "q": "Who is Yemen?",
-     "a": "Right! No eagle, just stripes."
+     "q": "Who is Mexico?",
+     "a": "Right! The eagle in the middle."
     },
     "think": 1.9
    },
