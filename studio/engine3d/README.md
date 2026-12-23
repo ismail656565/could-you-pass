@@ -20,7 +20,7 @@ So: **every new Short is a 3D episode.** Painted plates (`episode.py`) are only 
 | `channels/perceptlab/episodes/032-impossible-triangle` | illusion: own exact geometry, fixed camera `eye`, camera reveal, seamless loop |
 
 Setup once per session: `pip install -q --break-system-packages -r studio/requirements.txt` (Chromium is already there; the voice models download themselves on the first run with voice).
-Test: `python studio/engine3d/film3d.py <folder> --work /tmp/ep --sheet --novoice` (≈ 1 min) → **Read `/tmp/ep/sheet.jpg`**, fix, repeat. `--stills 0,2.5,7` = single full-size pictures.
+Test: `python studio/engine3d/film3d.py <folder> --work /tmp/ep --sheet --novoice` (≈ 1 min) → **Read `/tmp/ep/sheet.jpg`**, fix, repeat. The program also prints a check: fix every line that starts with `!!`. `--stills 0,2.5,7` = single full-size pictures.
 Before the commit run `--sheet` once without `--novoice` (real voice timing). No full render needed – the GitHub Action does that (≈ 1.2 s per picture: a 15–30 s film takes 9–18 min).
 
 ## Rules that make people stay

@@ -11,6 +11,6 @@ try {
   window.kit = kit; document.body.appendChild(kit.cv);
   /** jpeg (base64) of the frame at second t */
   window.shot = (t, q = 0.93) => { kit.frame(t); return kit.cv.toDataURL('image/jpeg', q).slice(23); };
-  window.info = () => ({T: kit.T, sounds: kit.sounds, shots: kit.shots.map((s) => s.t), warn: kit.warn, tris: kit.gl.info.render.triangles, calls: kit.gl.info.render.calls});
+  window.info = () => ({T: kit.T, sounds: kit.sounds, shots: kit.shots.map((s) => s.t), warn: [...kit.warn, ...kit.tl.warn], tris: kit.gl.info.render.triangles, calls: kit.gl.info.render.calls});
   kit.frame(0); window.ready = true;
 } catch (e) { fail(e); }

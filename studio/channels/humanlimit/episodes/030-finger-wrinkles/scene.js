@@ -45,9 +45,11 @@ export default ({set, prop, body, person, cam, fx, card, stamp, label, sfx, obj,
   hand.mod((t, o) => { o.r[1] += Math.sin(t * 0.8) * 9; });
   const nv = body.nerve([[0.02, 0.0, 0.24], [0.0, 0.55, 0.26], [-0.08, 0.95, 0.2], [-0.1, 1.3, 0.17]], {r: 0.016, n: 4, speed: 1.2, color: '#ffd23f', on: false}).on(hand).fire('L4', 'L4:damaged');
   const cross = obj([mesh(g.box(0.34, 0.07, 0.05, 0.02), mat('#ff2d3d', {glow: 0.7}), {shadow: false, rot: [0, 0, 45]}), mesh(g.box(0.34, 0.07, 0.05, 0.02), mat('#ff2d3d', {glow: 0.7}), {shadow: false, rot: [0, 0, -45]})]).at(-0.04, 0.78, 0.36).on(hand).pop('L4:damaged');
-  sfx('L4:damaged', 'zap'); fx.glow([-0.12, 1.62, 0.2], {color: '#9fe6ff', size: 0.95, from: 'L4:stays', pulse: 0.2});
+  sfx('L4:damaged', 'zap'); fx.glow([-0.12, 1.6, -0.3], {color: '#9fe6ff', size: 1.1, from: 'L4:stays', pulse: 0.2});
   label('L4:smooth', 'STILL SMOOTH', [-0.12, 1.58, 0.1], {dx: 60, dy: -230, size: 62, until: 'L5-0.05', style: 'yellow'});
-  cam('L4', {set: h1, on: [0, 1.0, 0], h: 2.5, from: [-16, 6], to: {h: 2.2, from: [10, 2], on: [-0.05, 1.14, 0]}, dur: 3.2, cut: 'zoom'});
+  cam('L4', {set: h1, on: [0, 1.0, 0], h: 2.5, from: [-16, 6], to: {h: 2.2, from: [2, 3]}, dur: 1.8, cut: 'zoom'});
+  cam('L4:nerve', {set: h1, on: [-0.03, 0.72, 0.2], h: 1.5, from: [26, 8], to: {h: 1.3, from: [16, 5]}, dur: 1.2, cut: 'zoom'});
+  cam('L4:it', {set: h1, on: [-0.02, 1.28, 0.1], h: 1.5, from: [-18, 6], off: [0, -0.03], to: {h: 1.25, from: [6, 3], on: [-0.1, 1.42, 0.1]}, dur: 1.6});
 
   // --- marbles
   const tab = set.lab({});

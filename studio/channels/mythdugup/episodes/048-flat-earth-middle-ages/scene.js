@@ -23,7 +23,9 @@ export default ({set, person, prop, cam, fx, card, stamp, counter, sfx, shake, o
   ship2.mod((t, o) => { if (t < 2.1) { o.p[1] += Math.sin(t * 6 + 1) * 0.03; o.r[2] += Math.sin(t * 5 + 2) * 4; } }); fx.splash(2.3, [-0.5, 0, 3.0], {size: 0.6}); sfx(2.3, 'fail', {level: 0.5});
   sfx(0.1, 'wind', {dur: 2.2, level: 1.2}); sfx(1.2, 'fail', {level: 0.7}); fx.splash(1.25, [0.95, 0, 3.2], {size: 0.7});
   card(0, 'MYTH', {style: 'red', y: 0.13, size: 200, until: 'L1:wrong'});
-  cam(0, {on: [0.55, 0.35, 1.6], h: 4.4, from: [24, 20], to: {on: [0.4, -0.35, 1.2], h: 7.2, from: [12, 16]}, dur: 2.3, ease: 'inOut'});
+  cam(0, {on: [0.55, 0.35, 1.6], h: 4.4, from: [24, 20], to: {on: [0.5, -0.1, 1.6], h: 5.6, from: [14, 16]}, dur: 1.4, ease: 'inOut'});
+  cam(1.42, {on: ship, h: 5.2, from: [-28, -16], off: [0, 0.02], to: {h: 4.2, from: [-16, 4]}, dur: 0.75, follow: true, cut: 'zoom'});
+  cam(2.15, {on: [-0.5, 0.1, 2.0], h: 5.2, from: [-20, 14], to: {on: [-0.3, -0.7, 2.2], h: 6.6, from: [-6, 12]}, dur: 1.2, ease: 'inOut'});
 
   // --- wrong: a lesson around 1230
   const hall = set.dungeon({mood: 'indoor', stone: '#d9c29a', pillars: false});
@@ -61,10 +63,12 @@ export default ({set, person, prop, cam, fx, card, stamp, counter, sfx, shake, o
   // --- 1828: a writer makes up a scene
   const room = set.bedroom({mood: 'night', bed: false, wall: '#5b4a7a'}); room.lamp({at: [0.75, 1.3, 0.5], color: '#ffc27a', power: 1.5, reach: 6, flicker: 0.12});
   prop.table({w: 1.7, d: 0.8, h: 0.62}).at(0.1, 0, 0.15); prop.lamp({}).at(0.78, 0.62, 0.1).size(0.42);
-  const wr = person({hair: 'side', hairColor: '#6b3f22', outfit: 'suit', shirt: '#2f4a6b', tie: '#ffffff', skin: 'fair', build: 'toy'}).at(-0.12, 0, -0.42).expr('smug').do('L4', 'write', {expr: false}).expr('L4:made', 'evil');
+  const wr = person({hair: 'side', hairColor: '#6b3f22', outfit: 'suit', shirt: '#2f4a6b', tie: '#ffffff', skin: 'fair', build: 'toy'}).at(-0.12, 0, -0.42).expr('smug').do('L4', 'write', {expr: false}).expr('L4:made#2', 'evil');
   prop.quill().size(0.42).held(0, wr, 'R', {at: [0, -0.05, 0.05], rot: [-30, 0, -20]}); prop.paper('', {}).at(-0.05, 0.64, 0.25).rot(-86, 0, 0).size(0.9);
-  counter('L4:eighteen', {from: 1600, to: 1828, dur: 0.6, y: 0.14, size: 190, style: 'yellow', until: 'L4:made-0.05'});
+  counter('L4:eighteen', {from: 1600, to: 1828, dur: 0.6, y: 0.14, size: 190, style: 'yellow', until: 'L4:washington-0.05'});
   cam('L4', {set: room, on: wr, at: 'head', h: 2.9, off: [0, -0.02], from: [-26, 8], to: {h: 2.1, from: [-8, 4]}, cut: 'whip', dur: 3.4});
+  cam('L4:washington', {set: room, on: [-0.02, 0.86, 0.1], h: 1.5, from: [22, 26], to: {h: 1.25}, dur: 1.1, cut: 'zoom'});
+  cam('L4:made#2', {set: room, on: wr, at: 'head', h: 1.75, from: [-10, 3], off: [0, -0.05], to: {h: 1.5, from: [-2, 2]}, dur: 0.9});
   const st = set.stage();
   const co = person(COL).at(-0.62, 0, 0.2).face(58).expr('angry').do('L4:columbus-0.1', 'point').talk('L4:columbus', 'L5'); const fe = [0.35, 0.98].map((x, i) => person({...MONK, hair: i ? 'bald' : 'ring', shirt: ['#4a4a5c', '#6b4a7a'][i], skin: ['fair', 'tan'][i], beard: i ? 'long' : false, hairColor: '#b9b2a8'}).at(x, 0, -0.35 + i * 0.3).face(-50).do('L4:columbus', i ? 'no' : 'cross').expr('L4:flat', 'shout'));
   stamp('L4:scene', 'MADE UP', {y: 0.15, size: 160, until: 'L5-0.05'});

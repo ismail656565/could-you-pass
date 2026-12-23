@@ -141,6 +141,20 @@ def cue(tl, c):
     return ln['t0'] + off
 
 
+def check(tl, info, mo, man):
+    """retention rules as text; every line with !! should be fixed"""
+    T, sh = tl['T'], sorted(set(info['shots'])); L = [(round(b - a, 1), round(a, 1)) for a, b in zip(sh, sh[1:] + [T])]; out = []
+    out.append(f"check: {len(sh)} shots, first cut {sh[1] if len(sh) > 1 else T:.1f} s, longest shot {max(L)[0]} s (from {max(L)[1]} s)")
+    if mo['first3s'] < 6: out.append('!! too little moves in the first 3 s: start in the middle of the action')
+    if len(sh) < 2 or sh[1] > 2.6: out.append('!! first new shot later than 2.6 s')
+    long = [f'{a} s ({d} s)' for d, a in L if d > 4.2]
+    if long: out.append('!! shots longer than 4 s, add a cut or a big move: from ' + ', '.join(long))
+    if T > 36: out.append(f'!! {T:.0f} s is long: cut words (best 15-30 s)')
+    for m in man:
+        if m.get('match', 1) < 0.75 and m.get('asr'): out.append(f"!! voice line {m['i']} heard as \"{m['asr']}\" - if a name is wrong use \"say\" in meta.json")
+    return out + [('' if str(w).startswith('note') else '!! ') + str(w) for w in info.get('warn', [])]
+
+
 def build(ep, work, out_mp4, voice=None, stills=None, sheet=False, novoice=False, log=print):
     """narrate (cached) -> render frames in Chrome -> sound -> mp4. Returns an object with T, L (like film.Film) and motion"""
     from types import SimpleNamespace
@@ -173,6 +187,7 @@ def build(ep, work, out_mp4, voice=None, stills=None, sheet=False, novoice=False
                     for i, (t, im) in enumerate(ims):
                         x, y = (i % c) * w, (i // c) * (h + 22); S.paste(im.resize((w, h), Image.LANCZOS), (x, y + 22)); li = next((k for k, l in enumerate(tl['lines']) if l['t0'] <= t <= l['t1'] + 0.3), None); d.text((x + 6, y + 5), f'{t:.1f} s' + (f'  L{li}' if li is not None else ''), fill=(255, 220, 90))
                     S.save(work / 'sheet.jpg', quality=88); log(f"  sheet: {work / 'sheet.jpg'}  length {T:.1f} s  motion first 3 s: {film.motion['first3s']} (good >= 6)")
+                    for x in check(tl, info, film.motion, man if not novoice else []): log('  ' + x)
                 b.close()
             return film
         frames = work / 'frames'; frames.mkdir(exist_ok=True)

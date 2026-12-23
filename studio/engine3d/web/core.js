@@ -36,7 +36,7 @@ export function wob(t, seed = 0) { const i = Math.floor(t), f = smooth(t - i); r
 
 // ------------------------------------------------------------------ time cues (same syntax as engine/film.py)
 export class Timeline {
-  constructor(tl) { this.L = tl.lines; this.T = tl.T; }
+  constructor(tl) { this.L = tl.lines; this.T = tl.T; this.warn = new Set(); }
   /** 2.5 | 'L2' | 'L2.end' | 'L2:word' | 'L2:word#2' | 'L2@0.5' | 'END' – each with an optional +0.3 / -0.2 */
   cue(c) {
     if (typeof c === 'number') return c;
@@ -55,6 +55,7 @@ export class Timeline {
       const hits = ln.words.filter((w) => n(w.w).startsWith(n(f[4])));
       const k = +(f[5] || 1);
       if (hits.length < k) throw new Error(`cue "${c}": word not in line ${f[1]}: ${ln.words.map((w) => w.w).join(' ')}`);
+      if (!f[5] && hits.length > 1) this.warn.add(`note: cue '${base}' fits ${hits.length} words of line ${f[1]}, the first one is used (write #1 or #2)`);
       return hits[k - 1].t0 + off;
     }
     return ln.t0 + off;

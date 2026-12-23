@@ -26,7 +26,8 @@ export default ({set, person, animal, prop, cam, fx, card, stamp, counter, sfx, 
   const beams = [...Array(13)].map((_, i) => obj([mesh(g.cap(0.05, 0.7, 10), flat('#ffe27a'), {ink: false}), mesh(g.cap(0.12, 0.8, 12), glass('#ffb02e', {power: 0.9, base: 0.12, edge: 0.6}), {})]).rot(0, 0, 33).mod((t, o) => { const u = (t * 0.62 + i / 13) % 1, x = (i % 5 - 2) * 0.42; o.p[0] = -3.0 + u * 3.5 + x * 0.55; o.p[1] = 4.6 - u * 5.4 + x * 0.45; o.p[2] = (i % 3 - 1) * 0.35; }));
   counter('L1:eight', {from: 500, to: 0, dur: cue('L1.end') - cue('L1:eight') + 0.1, lin: true, y: 0.14, size: 210, style: 'yellow', until: 'L2-0.05', fmt: (n) => `${Math.floor(n / 60)}:${String(Math.floor(n % 60)).padStart(2, '0')}`});
   sfx('L1', 'whoosh', {dur: 0.8}); sfx('L1:on', 'riser', {dur: 0.9});
-  cam('L1', {set: ray, on: [0.1, 0.75, 0], h: 5.4, from: [-16, 6], to: {h: 4.3, from: [6, 4], on: [0.3, 0.1, 0]}, cut: 'whip'});
+  cam('L1', {set: ray, on: [0.1, 0.75, 0], h: 5.4, from: [-16, 6], to: {h: 4.6, from: [2, 4], on: [0.25, 0.2, 0]}, cut: 'whip', dur: 2.4});
+  cam('L1:its', {set: ray, on: [0.35, -0.55, 0], h: 3.0, from: [-52, 16], to: {h: 2.6, from: [-30, 10]}, cut: 'zoom', dur: 1.9});
 
   // --- night. everywhere.
   cam('L2', {set: st, on: [-0.05, 0.95, 0.4], h: 3.2, from: [6, 3], to: {h: 2.8, from: [-4, -2]}, cut: 'cut', dur: 1.3});
@@ -64,5 +65,10 @@ export default ({set, person, animal, prop, cam, fx, card, stamp, counter, sfx, 
   for (const [x, z, h] of [[-0.7, -0.9, 1.7], [0.75, -1.3, 2.2], [0.1, -2.0, 1.4]]) { const v = prop.cone(0.62, h, {color: '#4a3b46', top: 0.2}).at(x, 0, z); const top = [x, h * 0.96, z]; prop.ball(0.21, {color: '#ff5a1f', glow: 1.4}).at(x, h - 0.2, z).size([1, 0.5, 1]).pulse(0.05, 60); fx.burst('L6:next', top, {n: 14, color: ['#ffb347', '#ff6a2b'], glow: 1, size: 0.05, speed: 1.6, up: 2.4, grav: 1.2, life: 1.6}); fx.smoke(0, top, {until: 'END', rate: 9, size: 0.4, rise: 1.4, spread: 0.2, life: 2.0, color: '#d9e8ee', alpha: 0.5}); fx.glow(top, {color: '#ff8a3a', size: 2.6, pulse: 0.2}); }
   const fish = [...Array(6)].map((_, i) => obj([mesh(g.ball(20), mat(['#ffd23f', '#ff6f91', '#7ff4d0'][i % 3], {glow: 0.5}), {size: [0.2, 0.13, 0.08]}), mesh(g.cone(0.11, 0.17, 4), mat(['#ffd23f', '#ff6f91', '#7ff4d0'][i % 3], {glow: 0.5}), {rot: [0, 0, 90], at: [-0.25, 0, 0]}), mesh(g.ball(10), flat('#0c0914'), {ink: false, size: 0.028, at: [0.11, 0.03, 0.07]})], {h: 0.2}).mod((t, o) => { const a = t * 0.8 + i * 1.05; o.p[0] = Math.sin(a) * (0.9 + i * 0.09); o.p[1] = 1.25 + Math.sin(t * 1.3 + i) * 0.35 + (i % 3) * 0.2; o.p[2] = 0.35 + Math.cos(a) * 0.5; o.r[1] = Math.cos(a) > 0 ? 0 : 180; o.r[2] = Math.sin(t * 9 + i) * 6; }));
   card('L6:liquid', 'STILL LIQUID', {y: 0.14, size: 150, style: 'plainYellow'}); sfx('L6', 'splash', {level: 0.6}); sfx('L6:liquid', 'ding', {f: 880});
-  cam('L6', {set: sea, on: [0, 1.3, -0.4], h: 4.6, from: [-16, 14], to: {h: 3.2, from: [8, 5]}, cut: 'whip'});
+  const ice2 = obj(mesh(g.box(16, 0.7, 12, 0.1), mat('#d6efff', {rim: 1, glow: 0.12}))).at(0, 5.2, -1.5);
+  for (let i = 0; i < 26; i++) { const x = (i * 1.37) % 9 - 4.5, z = -((i * 2.11) % 6) + 1.2, h = 0.5 + (i * 0.37) % 0.9; prop.cone(0.16 + (i % 3) * 0.05, h, {color: '#bfe6ff', rim: 1, glow: 0.12, seg: 6}).at(x, 4.9, z).rot(180, 0, 0); }
+  cam('L6', {set: sea, on: [0, 2.6, -0.6], h: 7.4, from: [-14, -4], to: {h: 5.0, on: [0, 1.5, -0.5], from: [-4, 8]}, cut: 'whip', dur: 1.6, ease: 'inOut'});
+  cam('L6:next', {set: sea, on: [0.75, 1.9, -1.3], h: 2.6, from: [24, 16], to: {h: 2.2, from: [10, 10]}, cut: 'zoom', dur: 1.4});
+  cam('L6:the#2', {set: sea, on: [0, 1.35, 0.3], h: 3.4, from: [-12, 5], to: {h: 2.8, from: [6, 3]}, dur: 1.9});
+  cam('L6:maybe', {set: sea, on: [0, 2.7, -0.6], h: 5.6, from: [10, -9], to: {h: 6.6, from: [-8, -5]}, dur: 2.8});
 };

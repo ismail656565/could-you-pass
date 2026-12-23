@@ -27,7 +27,9 @@ export default ({set, person, prop, cam, fx, card, stamp, sfx, shake, T, wob}) =
   ship.shake('L2', 30, 0.06);
   fx.smoke('L2', [0.1, 1.6, 0.6], {until: 'L3', rate: 34, size: 0.95, rise: 2.4, spread: 0.7, wind: [-1.6, 2.0, -5], life: 1.6, color: '#3a3640', alpha: 0.85});
   sfx('L2', 'engine', {dur: 4.2, level: 1.2}); sfx('L2:diving', 'riser', {dur: 1.0}); sfx('L2', 'wind', {dur: 4});
-  cam('L2', {set: air, on: [0, 0.8, 0], h: 12.5, from: [12, 16], to: {h: 9.5, from: [-10, 24]}, roll: 6, shake: 0.12, cut: 'whip', hand: 1});
+  cam('L2', {set: air, on: [0, 0.8, 0], h: 12.5, from: [12, 16], to: {h: 9.8, from: [-6, 20]}, roll: 6, shake: 0.12, cut: 'whip', hand: 1, dur: 2.4});
+  cam('L2:pilot', {set: air, on: [0.4, 0.9, 1.6], h: 6.2, from: [52, 12], to: {h: 5.2, from: [38, 18]}, roll: -5, shake: 0.14, cut: 'zoom', hand: 1});
+  cam('L2:bomber', {set: air, on: [0, 0.4, 0], h: 11, from: [-22, 34], to: {h: 8.6, from: [-34, 46]}, roll: 10, shake: 0.16, hand: 1});
 
   // --- blinded, forward through the smoke to the light of the cockpit (camera = cockpit, looking back)
   const dark = set.fuselage({mood: 'indoor', color: '#7c8a82', end: '#3a3440', fog: ['#b9b2a8', 2.2, 12]});
@@ -54,7 +56,8 @@ export default ({set, person, prop, cam, fx, card, stamp, sfx, shake, T, wob}) =
   fx.splash('L5:pulled+0.25', [0.1, 0.1, -3], {size: 1.5, color: '#dff4ff'}); fx.speed('L5:pulled', 0.7); shake('L5:pulled+0.1', 0.7, 0.6);
   sfx('L5', 'engine', {dur: 4, level: 1.3});
   card('L5:three', '300 FEET', {until: 'L6-0.1', y: 0.14, size: 170});
-  cam('L5', {set: low, on: b3, h: 12.5, from: [16, 3], follow: true, to: {h: 10, from: [-18, 1]}, cut: 'flash', dur: 3.6});
+  cam('L5', {set: low, on: b3, h: 12.5, from: [16, 3], follow: true, to: {h: 10.5, from: [2, 1]}, cut: 'flash', dur: 1.9});
+  cam('L5:just', {set: low, on: b3, h: 9.5, from: [-46, -3], follow: true, to: {h: 8.6, from: [-26, 2]}, cut: 'zoom', dur: 1.8, shake: 0.08});
 
   // --- the medal
   const dawn = set.field({mood: 'golden', trees: 0});

@@ -13,7 +13,7 @@ export class Overlay {
     G.forEach((q, i) => { q.end = Math.min(q[q.length - 1].t1 + 0.45, G[i + 1] ? G[i + 1][0].t0 : this.k.T); }); this.G = G;
   }
   api() {
-    const c = (x) => this.k.tl.cue(x), add = (kind, cue, o) => { const it = {kind, t: c(cue), ...o, until: o.until != null ? c(o.until) : 1e9}; this.items.push(it); return it; };
+    const c = (x) => this.k.tl.cue(x), add = (kind, cue, o) => { const it = {kind, t: c(cue), ...o, until: o.until != null ? c(o.until) : 1e9}; if (it.until <= it.t) this.k.warn.push(`${kind} "${o.text ?? ''}" at ${it.t.toFixed(1)} s is never visible: 'until' (${it.until.toFixed(1)} s) lies before its start`); this.items.push(it); return it; };
     return {
       /** text card. o: until y (0-1) x rot size style (yellow white black red green blue plain plainYellow plainRed) font ('Anton'|'Alfa'|'Poppins'|'Bangers') hl (word) */
       card: (cue, text, o = {}) => { const it = add('card', cue, {text, y: 0.16, x: 0.5, rot: -2, size: 120, style: 'yellow', font: 'Anton', ...o}); if (it.t > 0.05 && o.sound !== false) this.k.snd(it.t, 'pop', {level: 0.7}); },
