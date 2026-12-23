@@ -13,6 +13,7 @@ Warum: Unsere Shorts bleiben fast immer im ersten Test-Pool (≈1.000 Views). 95
 - Abos pro 1.000 Views ≥ 2 (Kanal-Ziel).
 
 ## Sekunde 0–1
+- **Seit 23.12.2026: Studio-Shorts (PlotMelt, HiddenFrontlines, HUMAN LIMIT, Myth Dug Up, What-If/Tiere bei WILDLY TRUE) werden in 3D gebaut** – Anleitung `studio/engine3d/README.md`. Grund: In den ersten 2 s der gemalten Shorts bewegte sich nichts; Shorts mit 45–55 % stayed haben im Median 1.343 Views, mit 25–35 % nur 278. Prüfung „motion first 3 s“ ≥ 6, erster Schnitt vor 2,6 s.
 - Erster Frame = Kerninhalt (Frage, Fakt, Bild des Ereignisses). Kein Logo, kein Intro, kein „Hey guys“.
 - Erste gesprochene Worte = die Frage oder die Behauptung selbst. Keine Vorrede wie „Only one in ten get this“. Der Ego-Hook gehört als Text ins Bild, nicht in den Ton.
 - Bewegung oder Pop-in im ersten Frame. Erster Frame nicht schwarz (QA misst Frame0-Luma).

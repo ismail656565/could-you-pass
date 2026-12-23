@@ -25,7 +25,7 @@ export default ({set, person, prop, cam, fx, card, stamp, sfx, shake, obj, mesh,
   // he runs
   const hud = person(HUD).at(3.3, 0, 0.9).show('L1-0.02').face('L1', -75).expr('determined').run('L1', [0.15, 0.15], {dur: 1.55}).face('L1:smoking+0.35', -125).look('L1:smoking', bro);
   for (let i = 0; i < 8; i++) fx.burst(cue('L1') + i * 0.18, [3.3 - i * 0.4, 0.05, 0.9 - i * 0.09], {n: 8, color: ['#ffffff', '#e4eff8'], size: 0.07, speed: 2, up: 1.8, grav: 8, life: 0.5});
-  cam('L1', {set: hill, on: hud, at: 'body', h: 3.2, from: [-16, 6], off: [0.05, -0.04], to: {h: 3.7, from: [-8, 9], on: [-0.6, 0.95, -0.2]}, dur: 1.9, ease: 'inOut', shake: 0.08, cut: 'whip', follow: true});
+  cam('L1', {set: hill, on: hud, at: 'body', h: 3.2, from: [-16, 6], off: [0.05, -0.04], to: {h: 3.7, from: [-8, 9], on: [-0.6, 0.95, -0.2]}, dur: 1.9, ease: 'inOut', shake: 0.08, cut: 'zoom', follow: true});
 
   // ---------------------------------------------------------------- Korea 1950: the hit
   const air = set.sky({mood: 'winter', speed: 20, sky: ['#4f84c4', '#9cc4e6', '#e6f1f8'], below: '#e9f0f6'});
@@ -61,7 +61,7 @@ export default ({set, person, prop, cam, fx, card, stamp, sfx, shake, obj, mesh,
   const heli = prop.heli({color: '#4f6a86'}).at(6.5, 7, -9).rot(8, -40, 6).move('L4', [2.3, 0.45, -4.6], 1.5, 'out').turn('L4', [0, -26, 0], 1.6, 'inOut'); sfx('L4', 'engine', {dur: 2.4, level: 1.1});
   fx.smoke('L4+0.5', [2.3, 0.1, -4.2], {until: 'L4:but', rate: 40, size: 0.9, rise: 0.7, spread: 2.6, life: 1.2, color: '#f6fbff', alpha: 0.5});
   const axe = obj([mesh(g.cyl(0.022, 0.026, 0.78, 12), mat('#a5673a'), {at: [0, 0.39, 0]}), mesh(g.slab([[-0.02, -0.07], [0.2, -0.12], [0.22, 0.1], [-0.02, 0.05]], 0.035, 0.008), mat('#ff4b3e'), {at: [0, 0.7, 0]}), mesh(g.slab([[0.19, -0.12], [0.235, -0.13], [0.255, 0.11], [0.21, 0.1]], 0.02, 0.004), mat('#e6edf4'), {at: [0, 0.7, 0]})], {h: 0.8});
-  const med = person({build: 'adult', hat: 'soldier', hatColor: '#4f6a86', shirt: '#4f6a86', pants: '#3b4a63', outfit: 'uniform', skin: 'tan'}).at(1.9, 0, -2.9).show('L4+0.7').expr('determined').run('L4+0.7', [0.75, -0.55], {dur: 1.3}); axe.held('L4+0.7', med, 'R', {at: [0, -0.1, 0.05], rot: [70, 0, 0]});
+  const med = person({build: 'adult', hat: 'soldier', hatColor: '#4f6a86', shirt: '#4f6a86', pants: '#3b4a63', outfit: 'uniform', skin: 'tan'}).at(1.9, 0, -2.9).show('L4+0.7').expr('determined').run('L4+0.7', [0.75, -0.55], {dur: 1.3}); axe.held('L4+0.7', med, 'R', {at: [-0.03, -0.06, 0.05], rot: [128, 0, 38]});
   cam('L4', {set: hill, on: heli, h: 7.6, from: [-10, 4], to: {h: 5.6, on: [1.3, 1.1, -3.2], from: [6, 7]}, dur: 1.7, ease: 'inOut', cut: 'whip', follow: true, shake: 0.06});
   cam('L4:axe-0.15', {set: hill, on: axe, h: 1.8, from: [-6, 8], to: {h: 2.7}, dur: 0.9, cut: 'zoom', follow: true});
 
