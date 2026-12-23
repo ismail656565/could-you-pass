@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-23 15:44
+# Zuschauer-Kommentare – Stand 2026-12-23 16:30
 
-Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (48)
+## SCORE (47)
 
 - 2026-12-23 · Flag Quiz: Which Color Is Wrong? #8 Spot the Real  · @susanachan446 **[OFFEN]** · id `UgyNxpzjnWvkRDIa85R4AaABAg`  
   „4/4“
@@ -134,8 +134,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4🎉“
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
   „4/4“
-- 2026-12-04 · Flag Quiz #11: Which One Is Cameroon? The Last One · @madhupatel4505 · id `UgyYKzTeRctVj041Sw14AaABAg.AdvTUjzaS1RAdz542sfGkZ`  
-  „4/4 here!❤“
 - 2026-12-03 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @Parham-p8r3z · id `UgysEGxzszjQjQi_kKh4AaABAg`  
   „4/4 noice“
 - 2026-12-02 · Flag Quiz #10: Which One Is El Salvador? The Last  · @AlishaMacarimbang · id `UgwDr0_Yq_taNEDbLgR4AaABAg`  
@@ -147,8 +145,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-02 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @AlishaMacarimbang · id `UgyGhofE6iZsH337uiF4AaABAg`  
   „I got all!“
 
-## SONSTIGES (77)
+## SONSTIGES (78)
 
+- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @Master09148 **[OFFEN]** · id `UgwmX_wYs3mpJaMffQx4AaABAg`  
+  „Morroco“
 - 2026-12-22 · Zoomed In Flag Quiz #2: Can You Guess It Before It · @OfficialLemonsdancingguys · id `Ugxf43CRKRLSNIk-I114AaABAg`  
   „Mexico 1    Switzerland 2  India 3  Erling haaland 4.“
 - 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ДамирФёдоров-в3н · id `Ugy_RGsCPp5zOq8TALJ4AaABAg`  
@@ -267,5 +267,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „I got the china I asked for“
 - 2026-12-05 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MichelleFitzgerald-po6fv · id `UgyzcRMRtaz5ynnljiF4AaABAg`  
   „I got em all correct thank you for this quick quiz😊“
-- 2026-12-05 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @BinsAndTrains · id `Ugy-kDdsqOr5_SeLr3N4AaABAg`  
-  „St Lucia is the correct answer“
