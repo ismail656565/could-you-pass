@@ -1,0 +1,1667 @@
+{
+ "title": "The Starship Double Catch",
+ "mood": "upbeat",
+ "cast": {
+  "founder": {
+   "skin": "fair",
+   "outfit": "tshirt",
+   "color": "#1E1E24",
+   "hair": "short",
+   "hair_col": "#4A3A2A"
+  },
+  "chief": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#24324A",
+   "tie": "#2F5E8C",
+   "hair": "short",
+   "hair_col": "#3A2E24"
+  },
+  "engineer": {
+   "skin": "brown",
+   "outfit": "hoodie",
+   "color": "#4A5D3A",
+   "hair": "curly",
+   "hair_col": "#1C1B22",
+   "glasses": true
+  },
+  "veteran": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#2B2D3C",
+   "tie": "#B03A2E",
+   "hair": "short",
+   "hair_col": "#D8D8D8",
+   "glasses": true
+  },
+  "host": {
+   "skin": "tan",
+   "outfit": "sweater",
+   "color": "#3E5A7A",
+   "hair": "slick",
+   "hair_col": "#2A2A2A",
+   "beard": true
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "skyline",
+   "s": [
+    0
+   ],
+   "time": "day",
+   "tag": "DECEMBER 21 · SOUTH TEXAS"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "CAUGHT IN MIDAIR",
+     "at": "caught",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    2,
+    3
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "THE REAL TEST",
+     "at": "test",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    4
+   ],
+   "value": {
+    "from": 0,
+    "to": 14,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "TIMES AROUND EARTH",
+   "icon": "target"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    5
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "FIRST TIME IN HISTORY",
+     "at": "first",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "who": "founder",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "HOLY GRAIL",
+     "at": "grail",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "ELON MUSK",
+    "sub": "SPACEX FOUNDER",
+    "at": "musk"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    7
+   ],
+   "who": "chief",
+   "set": "office",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "EXTRAORDINARY",
+     "at": "extraordinary",
+     "color": "lime"
+    }
+   ],
+   "lower_third": {
+    "name": "JARED ISAACMAN",
+    "sub": "NASA ADMINISTRATOR",
+    "at": "nasa"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    8,
+    9,
+    10
+   ],
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "SO LONG?",
+     "at": 0.04
+    },
+    {
+     "name": "bulb",
+     "label": "WHAT CHANGES?",
+     "at": 0.25
+    },
+    {
+     "name": "warning",
+     "label": "WHAT IF?",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    11,
+    12,
+    13
+   ],
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "smile",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PROVEN OR DEBATED?",
+     "at": "debated",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Why Rockets Get Thrown Away",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    14
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "A STRANGE FACT",
+     "at": "strange",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    15
+   ],
+   "value": {
+    "from": 0,
+    "to": 60,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": "+"
+   },
+   "caption": "YEARS OF ONE-USE ROCKETS",
+   "icon": "hourglass"
+  },
+  {
+   "kind": "map",
+   "s": [
+    16
+   ],
+   "places": [
+    {
+     "name": "NEW YORK"
+    },
+    {
+     "name": "LONDON"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    17
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "SCRAP THE PLANE?",
+     "at": "space",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    18
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "sad",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "BOTTOM OF THE OCEAN",
+     "at": "ocean",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    19,
+    20
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "SHUTTLE: BACK",
+     "at": 0.04
+    },
+    {
+     "name": "warning",
+     "label": "TANK: DISCARDED",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    21,
+    22
+   ],
+   "left": {
+    "who": "engineer",
+    "title": "FIRST STAGE: REUSED",
+    "emotion": "happy",
+    "at": 0.05
+   },
+   "right": {
+    "who": "host",
+    "title": "SECOND STAGE: LOST",
+    "emotion": "worried",
+    "at": 0.4
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    23
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "THROWN AWAY",
+     "at": "thrown",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    24,
+    25
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "text": "MANY TIMES FASTER THAN A BULLET",
+     "at": 0.04,
+     "title": "ORBITAL SPEED"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    26
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "FIERY REENTRY",
+     "at": 0.04
+    },
+    {
+     "name": "clock",
+     "label": "SLOW DOWN",
+     "at": 0.3
+    },
+    {
+     "name": "target",
+     "label": "LAND GENTLY",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    27,
+    28
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "UNTIL THIS WEEK",
+     "at": "week",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Meet Starship",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    29,
+    30
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "excited",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "STARSHIP",
+     "at": "starship",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    31
+   ],
+   "value": {
+    "from": 0,
+    "to": 21,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "STORIES · SUPER HEAVY",
+   "icon": "house"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    32
+   ],
+   "value": {
+    "from": 0,
+    "to": 17,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "STORIES · THE SHIP",
+   "icon": "house"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    33
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "celebrate",
+   "labels": [
+    {
+     "text": "BIGGEST EVER FLOWN",
+     "at": "biggest",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    34,
+    35
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "NO LEGS",
+     "at": "legs",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    36
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "THE CHOPSTICKS",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "TWO GIANT ARMS",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    37
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 700,
+     "emotion": "nervous",
+     "pose": "explain"
+    },
+    {
+     "id": "host",
+     "x": 1220,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ARMS CLOSE",
+     "at": "close",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    38,
+    39
+   ],
+   "who": "host",
+   "set": "office",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "TINY MISTAKE",
+     "at": "mistake",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    40,
+    41,
+    42
+   ],
+   "icons": [
+    {
+     "name": "bulb",
+     "label": "NO LEGS",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "LIGHTER",
+     "at": 0.2
+    },
+    {
+     "name": "clock",
+     "label": "READY AGAIN",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    43
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "YEARS OF WORK",
+     "at": "years",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    44
+   ],
+   "value": {
+    "from": 0,
+    "to": 15,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION+"
+   },
+   "caption": "OF SPACEX'S OWN MONEY",
+   "icon": "shopping"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    45
+   ],
+   "value": {
+    "from": 0,
+    "to": 3.2,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " BILLION"
+   },
+   "caption": "FROM NASA SINCE 2021",
+   "icon": "book"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    46,
+    47,
+    48
+   ],
+   "set": "street",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "sad",
+     "pose": "stressed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "EXPLOSIONS",
+     "at": "explosions",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    49,
+    50
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "SOMETHING NEW",
+     "at": "new",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    51,
+    52,
+    53
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "BOOSTER: OK",
+     "at": 0.04
+    },
+    {
+     "name": "trophy",
+     "label": "SHIP: CAUGHT",
+     "at": 0.25
+    },
+    {
+     "name": "warning",
+     "label": "BOOSTER LOST",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    54,
+    55
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "FLIGHT 16",
+     "at": "sixteen",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Twenty-Two Hours",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    56
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "GETS TENSE",
+     "at": "tense",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    57
+   ],
+   "time": "day",
+   "tag": "STARBASE · MONDAY"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    58
+   ],
+   "value": {
+    "from": 0,
+    "to": 16,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "STARSHIP TEST FLIGHTS",
+   "icon": "calendar"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    59
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "host",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "point"
+    },
+    {
+     "id": "engineer",
+     "x": 1180,
+     "emotion": "excited",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "LIFTOFF",
+     "at": "engines",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    60,
+    61
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "nervous",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "TURNED AROUND",
+     "at": "turned",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    62
+   ],
+   "value": {
+    "from": 0,
+    "to": 6,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "MINUTES TO THE CATCH",
+   "icon": "clock"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    63,
+    64
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "celebrate",
+   "labels": [
+    {
+     "text": "BOOSTER CAUGHT",
+     "at": "caught",
+     "color": "lime"
+    }
+   ],
+   "stamp": {
+    "text": "HALF DONE",
+    "at": "half",
+    "color": "gold"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    65
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "text": "TOWER READY",
+     "at": "ready",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    66,
+    67,
+    68
+   ],
+   "icons": [
+    {
+     "name": "phone",
+     "label": "STARLINK",
+     "at": 0.04
+    },
+    {
+     "name": "target",
+     "label": "IN ORBIT",
+     "at": 0.2
+    },
+    {
+     "name": "trophy",
+     "label": "THIRD FLIGHT",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    69
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "THE LONG WAIT",
+     "at": "wait",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    70
+   ],
+   "value": {
+    "from": 0,
+    "to": 14,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "ORBITS OF EARTH",
+   "icon": "target"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    71,
+    72
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 700,
+     "emotion": "worried",
+     "pose": "think"
+    },
+    {
+     "id": "host",
+     "x": 1220,
+     "emotion": "nervous",
+     "pose": "stressed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ALMOST A FULL DAY",
+     "at": "day",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    73
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "COMING HOME",
+     "at": 0.04,
+     "top": "DEC",
+     "text": "22"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    74,
+    75
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "stressed",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "BELLY FIRST",
+     "at": "belly",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    76,
+    77
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "FLIPPED UPRIGHT",
+     "at": "flipped",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    78,
+    79
+   ],
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 700,
+     "emotion": "nervous",
+     "pose": "hold"
+    },
+    {
+     "id": "host",
+     "x": 1220,
+     "emotion": "nervous",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHOPSTICKS CLOSE",
+     "at": "chopsticks",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    80
+   ],
+   "value": {
+    "from": 0,
+    "to": 22,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "HOURS AFTER LIFTOFF",
+   "icon": "clock"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    81
+   ],
+   "who": "host",
+   "set": "office",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "celebrate",
+   "labels": [
+    {
+     "text": "A CHRISTMAS GIFT",
+     "at": "christmas",
+     "color": "lime"
+    }
+   ],
+   "lower_third": {
+    "name": "SPACEX WEBCAST",
+    "sub": "COMMENTATOR",
+    "at": "commentator"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    82,
+    83
+   ],
+   "items": [
+    {
+     "type": "phone",
+     "text": "BOTH SHIP AND BOOSTER WILL BE REFLOWN",
+     "at": 0.04,
+     "title": "ELON MUSK"
+    }
+   ],
+   "stamp": {
+    "text": "REFLOWN",
+    "at": "reflown",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "Why It Matters",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    84,
+    85
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "MOST PEOPLE MISS THIS",
+     "at": "miss",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    86,
+    87,
+    88
+   ],
+   "left": {
+    "who": "host",
+    "title": "THROW AWAY",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "engineer",
+    "title": "FLY AGAIN",
+    "emotion": "happy",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "CHEAPER",
+    "at": "drop",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    89
+   ],
+   "who": "founder",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "MULTIPLANETARY",
+     "at": "multiplanetary",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "ELON MUSK",
+    "sub": "SPACEX FOUNDER",
+    "at": "musk"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    90,
+    91,
+    92
+   ],
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "founder",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CITIES ON MARS",
+     "at": "mars",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    93,
+    94
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "WEEKLY LAUNCHES",
+     "at": 0.04,
+     "top": "BY",
+     "text": "2027"
+    },
+    {
+     "name": "warning",
+     "label": "MUSK'S GOAL",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    95,
+    96
+   ],
+   "places": [
+    {
+     "name": "TEXAS"
+    },
+    {
+     "name": "LOUISIANA"
+    },
+    {
+     "name": "FLORIDA"
+    }
+   ],
+   "vehicle": "car",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    97,
+    98
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "STARMIND",
+     "at": "starmind",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    99
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE MOON",
+     "at": "moon",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    100,
+    101
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "ARTEMIS II",
+     "at": 0.04
+    },
+    {
+     "name": "calendar",
+     "label": "LAST WALK 1972",
+     "at": 0.35,
+     "top": "APOLLO",
+     "text": "17"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    102,
+    103
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "chief",
+     "x": 700,
+     "emotion": "confident",
+     "pose": "present"
+    },
+    {
+     "id": "host",
+     "x": 1220,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "DOCKING PRACTICE",
+     "at": "docking",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    104
+   ],
+   "value": {
+    "from": 2020,
+    "to": 2028,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "MOON LANDING GOAL",
+   "icon": "target"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    105,
+    106
+   ],
+   "who": "chief",
+   "set": "office",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "celebrate",
+   "labels": [
+    {
+     "text": "THRESHOLD CROSSED",
+     "at": "threshold",
+     "color": "lime"
+    }
+   ],
+   "lower_third": {
+    "name": "JARED ISAACMAN",
+    "sub": "NASA ADMINISTRATOR",
+    "at": "isaacman"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    107,
+    108
+   ],
+   "who": "veteran",
+   "set": "office",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "80 YEARS YOUNGER",
+     "at": "eighty",
+     "color": "gold"
+    }
+   ],
+   "lower_third": {
+    "name": "GENE KRANZ",
+    "sub": "APOLLO FLIGHT DIRECTOR",
+    "at": "kranz"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    109,
+    110
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "PROVEN VS DEBATED",
+     "at": "separate",
+     "color": "cream"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    111
+   ],
+   "number": 1,
+   "text": "BOTH STAGES CAUGHT",
+   "who": "ava",
+   "emotion": "confident"
+  },
+  {
+   "kind": "table",
+   "s": [
+    112
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "text": "FIRST FULL RECOVERY OF AN ORBITAL ROCKET",
+     "at": 0.04,
+     "title": "AP & REUTERS"
+    }
+   ],
+   "stamp": {
+    "text": "PROVEN",
+    "at": "proven",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    113
+   ],
+   "number": 2,
+   "text": "LAST TIME: BOOSTER LOST",
+   "who": "engineer",
+   "emotion": "sad"
+  },
+  {
+   "kind": "versus",
+   "s": [
+    114,
+    115,
+    116
+   ],
+   "left": {
+    "who": "founder",
+    "title": "REFLOWN SOON",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "engineer",
+    "title": "REPAIRS NEEDED?",
+    "emotion": "thinking",
+    "at": 0.4
+   },
+   "stamp": {
+    "text": "DEBATED",
+    "at": "debated",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    117,
+    118,
+    119
+   ],
+   "who": "host",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "WEEKLY?",
+     "at": "weekly",
+     "color": "red"
+    }
+   ],
+   "stamp": {
+    "text": "NOT A SCHEDULE",
+    "at": "promise",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    120,
+    121,
+    122
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "2028?",
+     "at": 0.04,
+     "top": "MOON",
+     "text": "28"
+    },
+    {
+     "name": "warning",
+     "label": "COULD SLIP",
+     "at": 0.2
+    },
+    {
+     "name": "target",
+     "label": "FUEL TRANSFER",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    123,
+    124
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "THE REAL COST?",
+     "at": "costs",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    125,
+    126
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 960,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "AGAIN AND AGAIN",
+     "at": "again",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    127,
+    128,
+    129
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "WHAT'S POSSIBLE",
+     "at": "possible",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    130,
+    131
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "BOTH STAGES CAUGHT"
+   }
+  }
+ ]
+}
