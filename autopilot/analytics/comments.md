@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-23 20:46
+# Zuschauer-Kommentare – Stand 2026-12-24 00:31
 
-Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 11 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Flag Blitz #2: How Many of These 8 Flags Can You Name? ⚡ #sh | 8/8 |
 | Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡ #shorts | 8/8 |
 | Flag Quiz: Which Color Is Wrong? #8 Spot the Real Jamaica 🎨  | 4/4 |
 | Flag Quiz #24: Which One Is Romania? Can You Get 4/4? 🌍 #sho | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
-| Flag Quiz #15: Which One Is Luxembourg? Can You Get 5/5? 🌍 # | 5/5 |
 
 ## WUNSCH (1)
 
@@ -48,8 +48,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (44)
+## SCORE (45)
 
+- 2026-12-23 · Flag Blitz #2: How Many of These 8 Flags Can You N · @TheShahwaizCrew **[OFFEN]** · id `Ugxi5XBLG3geB8hdiHd4AaABAg`  
+  „8/8“
 - 2026-12-23 · Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  · @joelramirez4773 · id `Ugw7jSrOBGDQA0LmgA14AaABAg`  
   „8/8 i like your videos“
 - 2026-12-23 · Flag Quiz: Which Color Is Wrong? #8 Spot the Real  · @susanachan446 · id `UgyNxpzjnWvkRDIa85R4AaABAg`  
