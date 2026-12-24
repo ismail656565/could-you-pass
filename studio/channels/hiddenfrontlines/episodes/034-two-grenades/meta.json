@@ -1,0 +1,18 @@
+{
+ "title": "The 17-Year-Old Who Covered Two Grenades to Save His Squad #shorts",
+ "description": "On 20 February 1945, the day after the landing on Iwo Jima, two Japanese grenades landed among Private First Class Jacklyn \"Jack\" Lucas and three fellow Marines. Lucas threw himself onto one grenade and pulled the second one under his body. He was badly wounded and his companions left him for dead, but he survived. He had joined the Marine Corps in August 1942 at only 14, giving his age as 17. President Harry S. Truman presented him the Medal of Honor at the White House on 5 October 1945 – the youngest Marine ever to receive it.\nSources: Marine Corps History Division, 'PFC Jacklyn Harrell Lucas'; The National WWII Museum, 'Private First Class Jacklyn H. Lucas, Medal of Honor'.\n\nAnimated in 3D with our own code (generic figures, no photos), narration is synthetic.",
+ "tags": ["jack lucas", "jacklyn lucas", "iwo jima", "medal of honor", "us marines", "world war 2", "ww2", "true story", "history", "3d animation", "shorts"],
+ "voice": "am_michael",
+ "lines": [
+  "Two grenades landed in the trench.",
+  "He threw himself on both.",
+  "Iwo Jima, February nineteen forty-five. Private Jack Lucas covered one grenade with his body, and pulled the second under him.",
+  "The blasts hit him. His friends thought he was dead. But he was alive.",
+  "He was just seventeen. He had joined the Marines at fourteen, by lying about his age.",
+  "He became the youngest Marine ever to receive the Medal of Honor."
+ ],
+ "display": [[2, "nineteen", "1945."], [2, "forty-five.", ""], [4, "seventeen.", "17."], [4, "fourteen,", "14,"]],
+ "gaps": [0.1, 0.3, 0.4, 0.35, 0.45, 0.45],
+ "tail": 1.3,
+ "music": {"style": "epic", "level": 0.95, "stop": [["L3:but", "L4"]]}
+}
