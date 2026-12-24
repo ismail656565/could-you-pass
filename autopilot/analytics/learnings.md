@@ -1532,3 +1532,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Planabweichungen (7-T im Format, genau 7 Tage zählt als Konflikt): Zoom #9 PK → **GB** (PK in Zoom #6 am 28.12.), Blitz #9 NG → **BR** (NG in Blitz #5 am 28.12.). Zoom #9 LEGEND-Option „Antigua and Barbuda“ zu lang für Safe Zone → Papua New Guinea.
 - Zoom-Ausschnitte (zoom 9) per Kontaktbogen geprüft: AR Sonnengesicht, CA Blattspitze, US Sterne + Streifenkante, LK Pranke mit Schwertgriff, SA Schwertgriff, KR Trigramm, GB Diagonale mit Blau (≈ AU/NZ/FJ – gewollte Falle), KI Fregattvogel-Kopf.
 - Flashlight hat kein Outro-Feld → „#12 tomorrow“ steht im Pin von #11. Queue 16:00/21:00 jetzt lückenlos bis 4.1. vidIQ nicht genutzt.
+
+## 2026-12-24 – Research
+- Report 23.12. 17:46: **445 Abos (+11 in ≈ 24 h)** bei ≈ 9.460 neuen öffentlichen Views = **≈ 1,16 Abos/1k**. Zwischenziel 450 praktisch erreicht → neues Ziel 475 bis 31.12.
+- **E60 stärkstes Signal bisher:** UD #11 South Korea **5.825 nach ≈ 31 h** (+3.964/24 h) – bekanntes Titelland + 2 KNOWN in R1–3. Gegenprobe Blitz #1 (0 KNOWN vorne) 1.115 nach ≈ 2 T.
+- Shorts ≥ 3 T unter Median (≈ 2.325): RoF #16 Vatican, UD #8 Finland, MS #14/#15, WC #7 – alle ohne bekanntes Land in R1. Regel: Titelland bevorzugt aus `KNOWN` (Ausnahme: Zuschauerwunsch).
+- Flashlight #4: 4 von 5 Rate-Kommentaren richtig (Morocco) → Mystery mittel-leicht ist ok, bringt Kommentare. Neues Experiment E62 (Fangfrage-Titel „Is This Japan?“, FlameTimer-Muster). Shorts-Störung (TeamYouTube) laut Web weiter gemeldet, Vorbehalt bleibt. vidIQ nicht genutzt (0 Guthaben).
