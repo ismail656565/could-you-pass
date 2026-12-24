@@ -3,9 +3,9 @@
  "groups": {
   "short.format": {
    "3 Fragen": {
-    "n": 79,
-    "avgViews": 3354,
-    "medianViews": 2414,
+    "n": 80,
+    "avgViews": 3327,
+    "medianViews": 2372,
     "bestViews": 14258,
     "stayed": 54.7,
     "avgPct": 83.2,
@@ -23,9 +23,9 @@
   },
   "short.topic": {
    "–": {
-    "n": 76,
-    "avgViews": 3406,
-    "medianViews": 2455,
+    "n": 77,
+    "avgViews": 3378,
+    "medianViews": 2414,
     "bestViews": 14258,
     "stayed": 54.6,
     "avgPct": 83.3,
@@ -52,9 +52,9 @@
   },
   "short.layout": {
    "comic": {
-    "n": 79,
-    "avgViews": 3354,
-    "medianViews": 2414,
+    "n": 80,
+    "avgViews": 3327,
+    "medianViews": 2372,
     "bestViews": 14258,
     "stayed": 54.7,
     "avgPct": 83.2,
@@ -90,9 +90,9 @@
     "subs": 101.0
    },
    "music-tension.wav": {
-    "n": 65,
-    "avgViews": 3149,
-    "medianViews": 2330,
+    "n": 66,
+    "avgViews": 3120,
+    "medianViews": 2327,
     "bestViews": 14258,
     "stayed": 54.8,
     "avgPct": 83.2,
@@ -119,9 +119,9 @@
   },
   "short.slot": {
    "16:00": {
-    "n": 23,
-    "avgViews": 2790,
-    "medianViews": 2110,
+    "n": 24,
+    "avgViews": 2724,
+    "medianViews": 2094,
     "bestViews": 14258,
     "stayed": 52.1,
     "avgPct": 83.8,
@@ -860,7 +860,7 @@
    "avgPct": 97.53,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 20.0,
+   "ageDays": 20.1,
    "search": null
   },
   {
@@ -993,7 +993,7 @@
    "avgPct": 89.56,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 18.0,
+   "ageDays": 18.1,
    "search": null
   },
   {
@@ -1871,6 +1871,25 @@
    "search": 43
   },
   {
+   "file": "2026-12-22-flag-blitz-short-1.json",
+   "id": "flag-blitz-short-1",
+   "videoId": "jJ2zCTDHjvk",
+   "kind": "short",
+   "title": "Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡ #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "16:00",
+   "publicViews": 1216.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 27,
+   "ageDays": 2.0,
+   "search": null
+  },
+  {
    "file": "2026-12-22-upside-down-11.json",
    "id": "upside-down-11",
    "videoId": "8jc0qoj5INY",
@@ -1905,7 +1924,7 @@
    "avgPct": null,
    "subs": null,
    "durationSec": 8,
-   "ageDays": 25.9,
+   "ageDays": 26.0,
    "search": null
   }
  ]
