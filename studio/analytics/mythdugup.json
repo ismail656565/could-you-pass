@@ -1,17 +1,26 @@
 {
  "id": "mythdugup",
  "name": "Myth Dug Up",
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "subs": 2,
- "views": 3444,
+ "views": 3520,
  "videos": [
+  {
+   "id": "DIBByw_YSJU",
+   "title": "Medieval People Knew the Earth Was Round. Their Books Prove It. #shorts",
+   "published": "2026-12-24T11:04:21Z",
+   "seconds": 32,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "GtpUeRPk-zY",
    "title": "Napoleon Wasn't Short. Blame French Inches. #shorts",
    "published": "2026-12-23T18:30:14Z",
    "seconds": 32,
-   "views": 1,
-   "likes": 0,
+   "views": 102,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -19,7 +28,7 @@
    "title": "4 States Sue OpenAI, Google and Meta to Freeze AI: The Escaped Agents Behind the Lawsuit",
    "published": "2026-12-23T16:00:16Z",
    "seconds": 628,
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
@@ -28,7 +37,7 @@
    "title": "Gladiators Rarely Fought to the Death. They Cost Too Much. #shorts",
    "published": "2026-12-22T18:30:17Z",
    "seconds": 34,
-   "views": 303,
+   "views": 314,
    "likes": 9,
    "comments": 0
   },
@@ -37,7 +46,7 @@
    "title": "Vikings Never Wore Horned Helmets. Blame an Opera. #shorts",
    "published": "2026-12-21T18:30:19Z",
    "seconds": 37,
-   "views": 30,
+   "views": 31,
    "likes": 0,
    "comments": 0,
    "a_views": 28,
@@ -148,12 +157,12 @@
    "views": 6,
    "likes": 0,
    "comments": 0,
-   "a_views": 8,
+   "a_views": 6,
    "engaged": 3,
    "avgPct": 18.7,
    "avgSec": 112,
    "subs": 0,
-   "stayed": 37.5
+   "stayed": 50.0
   },
   {
    "id": "MQbskvYc3EY",
@@ -853,21 +862,6 @@
    "avgSec": 30,
    "subs": 0,
    "stayed": 48.7
-  },
-  {
-   "id": "azS-3-N5UGU",
-   "title": "This Eagle Hunted Birds 15x Heavier Than Itself. It Was Real.",
-   "published": "2026-10-04T21:08:12Z",
-   "seconds": 38,
-   "views": 331,
-   "likes": 0,
-   "comments": 0,
-   "a_views": 331,
-   "engaged": 143,
-   "avgPct": 64.9,
-   "avgSec": 24,
-   "subs": 0,
-   "stayed": 43.2
   }
  ]
 }
