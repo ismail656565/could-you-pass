@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-24 19:30
+# Zuschauer-Kommentare – Stand 2026-12-24 20:42
 
-Letzte 21 Tage, ohne unsere eigenen. 125 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -139,8 +139,14 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
   „4/4“
 
-## SONSTIGES (79)
+## SONSTIGES (82)
 
+- 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AlekIsom **[OFFEN]** · id `UgwqW1gTIPRvvUSoeLF4AaABAg`  
+  „Portugal“
+- 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AlexCastillo-e4f **[OFFEN]** · id `Ugz-VxUWeD-TCk2hwzp4AaABAg`  
+  „Portugal“
+- 2026-12-24 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @DouaaSalhi-d2q **[OFFEN]** · id `UgyEyAlm_TPlCV5HUnN4AaABAg`  
+  „Corps D’accord Ismo Loc“
 - 2026-12-24 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @Sprunki.plushies **[OFFEN]** · id `UgytpIj5-7OGTw5grLh4AaABAg`  
   „Saint lucia“
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @ZhangsuiXia · id `UgwXag9U68EHvLTqXYV4AaABAg`  
@@ -255,9 +261,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Very easy (Muito Fácil)“
 - 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @WestonVazquez-q4n · id `UgzVz3Yg9ZHE6qBQYyh4AaABAg`  
   „🇻🇦🇳🇪🇲🇨“
-- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @MdAhmed-f8x5y · id `UgyefWaR7uWML-CbV094AaABAg`  
-  „5“
-- 2026-12-06 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @srilb · id `Ugwb346UEA5-nyOs-_d4AaABAg`  
-  „Goat 🐐 and telugu are you“
-- 2026-12-06 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @aly2511 · id `Ugzbi8vi4ZLxbylH0_h4AaABAg`  
-  „it’s a pattern“
