@@ -1,0 +1,52 @@
+{
+ "id": "gaming-pokemon-name",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Pokémon Had a Different Name First. It Was Already Taken. 🎒 #shorts",
+  "description": "Where the name Pokémon comes from:\n• Creator Satoshi Tajiri first wanted to call his creatures \"Capsule Monsters\", because in early drafts of the game they were stored in capsules.\n• According to the German Patent and Trade Mark Office, the rights to that name were already taken.\n• The game became \"Pocket Monsters\" – and the short form of that is Pokémon.\n• Tajiri's idea came from his childhood hobby of collecting insects (friends called him \"Dr Bug\") and from picturing little creatures travelling through the Game Boy link cable.\n• In a 1999 TIME interview he named Ultraman's capsule monsters as one of his childhood influences.\n• Pocket Monsters Red and Green came out in Japan in 1996.\n\n#pokemon #retrogaming #gaminghistory #wildlytrue #shorts\n\nSources:\nhttps://dpma.de/english/our_office/publications/background/world-trade-marks/pokemon/index.html\nhttps://time.com/archive/6951818/the-ultimate-game-freak",
+  "tags": ["pokemon", "pokemon name", "capsule monsters", "pocket monsters", "satoshi tajiri", "game boy", "retro gaming", "gaming history", "wildly true", "shorts"],
+  "comment": "Would you have played Capsule Monsters? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "NOT POKÉMON?",
+  "music": "sfx/wt-pulse.wav",
+  "look": "motion",
+  "theme": "retro",
+  "sources": [
+   "https://dpma.de/english/our_office/publications/background/world-trade-marks/pokemon/index.html",
+   "https://time.com/archive/6951818/the-ultimate-game-freak"
+  ],
+  "beats": [
+   {
+    "text": "Pokémon almost had a completely different name.",
+    "visual": {"type": "photo", "commons": "File:Game-Boy-FL.jpg", "focusY": 45, "label": "NOT POKÉMON?", "fallback": {"type": "hero", "emoji": "🎮", "label": "NOT POKÉMON?"}}
+   },
+   {
+    "text": "Capsule Monsters.",
+    "impact": true,
+    "visual": {"type": "text", "text": "CAPSULE MONSTERS", "emoji": "💊"}
+   },
+   {
+    "text": "In early drafts, every creature lived inside a little capsule.",
+    "visual": {"type": "emojis", "items": ["💊", "🐛", "🎒"], "label": "Early drafts"}
+   },
+   {
+    "text": "But the rights to that name were already taken.",
+    "visual": {"type": "text", "text": "ALREADY TAKEN", "emoji": "🚫"}
+   },
+   {
+    "text": "So creator Satoshi Tajiri went with Pocket Monsters instead.",
+    "visual": {"type": "flag", "iso": "jp", "label": "Pocket Monsters"}
+   },
+   {
+    "text": "It launched in Japan in nineteen ninety-six.",
+    "visual": {"type": "number", "value": 1996, "raw": true, "emoji": "🎮", "label": "Red and Green"}
+   },
+   {
+    "text": "Shorten Pocket Monsters, and you get the name you know. Pokémon.",
+    "visual": {"type": "photo", "commons": "File:Game-Boy-FL.jpg", "focusY": 50, "label": "POKÉMON", "fallback": {"type": "text", "text": "POKÉMON", "emoji": "🎒"}}
+   }
+  ]
+ }
+}
