@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-24 17:48
+# Zuschauer-Kommentare – Stand 2026-12-24 18:41
 
-Letzte 21 Tage, ohne unsere eigenen. 126 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 125 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -139,7 +139,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
   „4/4“
 
-## SONSTIGES (80)
+## SONSTIGES (79)
 
 - 2026-12-24 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @Sprunki.plushies **[OFFEN]** · id `UgytpIj5-7OGTw5grLh4AaABAg`  
   „Saint lucia“
