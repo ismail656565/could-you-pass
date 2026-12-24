@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-24 06:16
+# Zuschauer-Kommentare – Stand 2026-12-24 14:51
 
-Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 5 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 125 Kommentare, 5 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -139,7 +139,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
   „4/4“
 
-## SONSTIGES (81)
+## SONSTIGES (79)
 
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @ZhangsuiXia · id `UgwXag9U68EHvLTqXYV4AaABAg`  
   „Morocco“
@@ -247,7 +247,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @HanaHenry-b5w · id `UgwYJO1-iRu6CqrGq2d4AaABAg`  
   „👉👈👉👈“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @MVberkaki-i4x · id `Ugx5FENQSC53jw-NpU14AaABAg`  
+- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @aanisa_8245-i4x · id `Ugx5FENQSC53jw-NpU14AaABAg`  
   „Australia is right here“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @leniceOliveira-q2w7y · id `Ugy_77jf4TI6AWCe6eJ4AaABAg`  
   „Very easy (Muito Fácil)“

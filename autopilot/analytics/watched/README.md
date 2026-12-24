@@ -2,6 +2,7 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-24 | [A Simple Division Question Becomes a Struggle #shorts](bpvF5nezo1Y.md) | FlameTimer | 50,385 | 4.3 |
 | 2026-12-23 | [The Past Tense That Sounds Wrong #shorts](vyYooMPZSog.md) | FlameTimer | 42,512 | 3.7 |
 | 2026-12-23 | [Identify the pictured melody](99795mRLeR4.md) | Chauncey Asks | 988,471 | 3.6 |
 | 2026-12-22 | [Guess the Movie by the Song! 🎶 The Grinch, Frozen, Descendants, KPOP D](wavN13-n4_U.md) | Quiz Phoenix | 22,975 | 3.8 |

@@ -1,27 +1,11 @@
 {
- "at": "2026-12-24T06:20:37+00:00",
+ "at": "2026-12-24T14:52:09+00:00",
  "mode": "live",
  "stopped": false,
- "ingested": 3,
- "created": [
-  {
-   "item": "wrong-color-9",
-   "dueAt": "2026-12-24T11:00:00.000Z",
-   "status": "scheduled"
-  },
-  {
-   "item": "flag-zoom-3",
-   "dueAt": "2026-12-24T16:00:00.000Z",
-   "status": "scheduled"
-  },
-  {
-   "item": "flashlight-5",
-   "dueAt": "2026-12-24T20:00:00.000Z",
-   "status": "scheduled"
-  }
- ],
+ "ingested": 0,
+ "created": [],
  "planned": [],
- "queued": 0,
+ "queued": 2,
  "errors": [],
  "channel": {
   "isDisconnected": false,
@@ -30,21 +14,17 @@
  },
  "rate": {
   "15m": {
-   "remaining": 138,
-   "resetSec": 897
+   "remaining": 144,
+   "resetSec": 899
   },
   "24h": {
-   "remaining": 582,
-   "resetSec": 41187
+   "remaining": 576,
+   "resetSec": 10498
   },
   "30d": {
-   "remaining": 717,
-   "resetSec": 1838838
-  },
-  "1m": {
-   "remaining": 27,
-   "resetSec": 58
+   "remaining": 711,
+   "resetSec": 1808149
   }
  },
- "requests": 15
+ "requests": 6
 }
