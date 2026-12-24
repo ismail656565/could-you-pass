@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-24 15:39
+# Zuschauer-Kommentare – Stand 2026-12-24 16:25
 
-Letzte 21 Tage, ohne unsere eigenen. 125 Kommentare, 5 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 126 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -139,8 +139,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
   „4/4“
 
-## SONSTIGES (79)
+## SONSTIGES (80)
 
+- 2026-12-24 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @Sprunki.plushies **[OFFEN]** · id `UgytpIj5-7OGTw5grLh4AaABAg`  
+  „Saint lucia“
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @ZhangsuiXia · id `UgwXag9U68EHvLTqXYV4AaABAg`  
   „Morocco“
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @joelramirez4773 · id `Ugz-nUCbTHNQsTc1Mmp4AaABAg`  
@@ -259,5 +261,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Goat 🐐 and telugu are you“
 - 2026-12-06 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @aly2511 · id `Ugzbi8vi4ZLxbylH0_h4AaABAg`  
   „it’s a pattern“
-- 2026-12-06 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @big8008ies · id `UgwxR3E9j_U5LzFILTl4AaABAg`  
-  „Saint Lucia“
