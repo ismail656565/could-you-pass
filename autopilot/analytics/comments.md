@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-24 00:31
+# Zuschauer-Kommentare – Stand 2026-12-24 06:16
 
-Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 11 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 5 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,9 +48,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (45)
+## SCORE (44)
 
-- 2026-12-23 · Flag Blitz #2: How Many of These 8 Flags Can You N · @TheShahwaizCrew **[OFFEN]** · id `Ugxi5XBLG3geB8hdiHd4AaABAg`  
+- 2026-12-23 · Flag Blitz #2: How Many of These 8 Flags Can You N · @TheShahwaizCrew · id `Ugxi5XBLG3geB8hdiHd4AaABAg`  
   „8/8“
 - 2026-12-23 · Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  · @joelramirez4773 · id `Ugw7jSrOBGDQA0LmgA14AaABAg`  
   „8/8 i like your videos“
@@ -138,20 +138,18 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4🎉“
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
   „4/4“
-- 2026-12-03 · Real or Fake Flag? #7 Can You Spot the Real UAE? 🧐 · @Parham-p8r3z · id `UgysEGxzszjQjQi_kKh4AaABAg`  
-  „4/4 noice“
 
 ## SONSTIGES (81)
 
-- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @ZhangsuiXia **[OFFEN]** · id `UgwXag9U68EHvLTqXYV4AaABAg`  
+- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @ZhangsuiXia · id `UgwXag9U68EHvLTqXYV4AaABAg`  
   „Morocco“
-- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @joelramirez4773 **[OFFEN]** · id `Ugz-nUCbTHNQsTc1Mmp4AaABAg`  
+- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @joelramirez4773 · id `Ugz-nUCbTHNQsTc1Mmp4AaABAg`  
   „Morocco“
-- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @RAIDENRai-v3i **[OFFEN]** · id `UgxrdcQV-RQpTw5T97h4AaABAg`  
+- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @RAIDENRai-v3i · id `UgxrdcQV-RQpTw5T97h4AaABAg`  
   „Albania shqiperia“
-- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @somdattasinha-j4n **[OFFEN]** · id `UgxCloT79x0G9nwbsAx4AaABAg`  
+- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @somdattasinha-j4n · id `UgxCloT79x0G9nwbsAx4AaABAg`  
   „Morocco“
-- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @Master09148 **[OFFEN]** · id `UgwmX_wYs3mpJaMffQx4AaABAg`  
+- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @Master09148 · id `UgwmX_wYs3mpJaMffQx4AaABAg`  
   „Morroco“
 - 2026-12-22 · Zoomed In Flag Quiz #2: Can You Guess It Before It · @OfficialLemonsdancingguys · id `Ugxf43CRKRLSNIk-I114AaABAg`  
   „Mexico 1    Switzerland 2  India 3  Erling haaland 4.“

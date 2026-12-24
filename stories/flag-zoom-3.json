@@ -1,0 +1,131 @@
+{
+ "id": "flag-zoom-3",
+ "type": "flagzoom",
+ "title": "Guess the Flag Before It Zooms Out! #3",
+ "hook": {
+  "text": "ONE TINY PIECE",
+  "key": "zoom-tiny",
+  "start": 0,
+  "end": 1.8
+ },
+ "timing": {
+  "zoom": 3.0,
+  "gap": 0.2,
+  "tail": 0.25,
+  "outro": 1.0
+ },
+ "music": "sfx/music-tension.wav",
+ "musicVolume": 0.08,
+ "outro": {
+  "text": "GOT 4/4?",
+  "sub": "FOLLOW – #4 TOMORROW",
+  "start": 24.24
+ },
+ "rounds": [
+  {
+   "level": "EASY",
+   "flag": "zw",
+   "name": "Zimbabwe",
+   "options": [
+    "Ghana",
+    "Zimbabwe",
+    "Malawi",
+    "Namibia"
+   ],
+   "correct": 1,
+   "focus": [
+    0.17,
+    0.47
+   ],
+   "q": "One tiny piece. Can you name it?",
+   "a": "Zimbabwe! The stone Zimbabwe bird.",
+   "zoom": 9,
+   "start": 0.0,
+   "qAudio": "audio/flag-zoom-3/q1.mp3",
+   "zoomEnd": 3.0,
+   "reveal": 3.2,
+   "aAudio": "audio/flag-zoom-3/a1.mp3",
+   "aStart": 3.35,
+   "end": 5.7
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "ec",
+   "name": "Ecuador",
+   "options": [
+    "Colombia",
+    "Venezuela",
+    "Ecuador",
+    "Chile"
+   ],
+   "correct": 2,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "q": "Flag two. Zooming out!",
+   "a": "Ecuador! A condor tops the shield.",
+   "zoom": 9,
+   "start": 5.7,
+   "qAudio": "audio/flag-zoom-3/q2.mp3",
+   "zoomEnd": 8.7,
+   "reveal": 8.9,
+   "aAudio": "audio/flag-zoom-3/a2.mp3",
+   "aStart": 9.05,
+   "end": 11.15
+  },
+  {
+   "level": "HARD",
+   "flag": "me",
+   "name": "Montenegro",
+   "options": [
+    "Montenegro",
+    "North Macedonia",
+    "Croatia",
+    "Slovakia"
+   ],
+   "correct": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "q": "Number three. Look closely!",
+   "a": "Montenegro! A golden two-headed eagle.",
+   "zoom": 9,
+   "start": 11.15,
+   "qAudio": "audio/flag-zoom-3/q3.mp3",
+   "zoomEnd": 14.15,
+   "reveal": 14.35,
+   "aAudio": "audio/flag-zoom-3/a3.mp3",
+   "aStart": 14.5,
+   "end": 16.94
+  },
+  {
+   "level": "LEGEND",
+   "flag": "ao",
+   "name": "Angola",
+   "options": [
+    "Mozambique",
+    "Zambia",
+    "Namibia",
+    "Angola"
+   ],
+   "correct": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "q": "Last one. Legend level!",
+   "a": "Angola! Half a cog and a machete. Follow, number four drops tomorrow!",
+   "zoom": 9,
+   "start": 16.94,
+   "qAudio": "audio/flag-zoom-3/q4.mp3",
+   "zoomEnd": 19.94,
+   "reveal": 20.14,
+   "aAudio": "audio/flag-zoom-3/a4.mp3",
+   "aStart": 20.29,
+   "end": 24.24
+  }
+ ],
+ "durationInSeconds": 25.24
+}

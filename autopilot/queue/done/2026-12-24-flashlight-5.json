@@ -1,0 +1,535 @@
+{
+ "id": "flashlight-5",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #5: Can You Name All 3 Flags in the Dark? 🔦 #shorts",
+  "description": "The light moves fast – can you name the flag from tiny glimpses? 🔦 2 flags revealed, the last one is up to YOU. Last time's mystery flag was Morocco – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow – Flashlight Flag Quiz #6 drops soon! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flags of the world",
+   "morocco flag",
+   "malaysia flag",
+   "mystery flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Last time's mystery flag was Morocco 🇲🇦 – did you get it?\nWhich flag was the LAST one this time? Comment your answer 👇 Answer drops in #6!\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flashlight-5",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #5",
+  "header": "WHO'S IN THE DARK?",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "ng",
+    "name": "NIGERIA",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "nz",
+    "name": "NEW ZEALAND",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "no",
+    "name": "NORWAY",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "ma",
+    "name": "MOROCCO",
+    "radius": 0.075,
+    "path": [
+     [
+      0.12,
+      0.8
+     ],
+     [
+      0.3,
+      0.25
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.7,
+      0.8
+     ],
+     [
+      0.88,
+      0.2
+     ]
+    ],
+    "lines": {
+     "q": "Last time's mystery. Did you get it?",
+     "a": "Morocco! A green star on red."
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "All red with a green star... Morocco!",
+      "correct": true,
+      "audio": "audio/flashlight-5/g1-1.mp3",
+      "start": 4.49,
+      "end": 6.62
+     }
+    ],
+    "start": 0.0,
+    "qAudio": "audio/flashlight-5/q1.mp3",
+    "lightStart": 2.04,
+    "lightEnd": 4.34,
+    "reveal": 6.87,
+    "aAudio": "audio/flashlight-5/a1.mp3",
+    "aStart": 7.32,
+    "end": 9.49
+   },
+   {
+    "flag": "my",
+    "name": "MALAYSIA",
+    "radius": 0.07,
+    "path": [
+     [
+      0.9,
+      0.8
+     ],
+     [
+      0.65,
+      0.2
+     ],
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.3,
+      0.8
+     ],
+     [
+      0.1,
+      0.25
+     ]
+    ],
+    "lines": {
+     "q": "Flag two! Don't blink!",
+     "a": "Malaysia! Stripes and a yellow crescent."
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "Red and white stripes, a yellow moon... Malaysia!",
+      "correct": true,
+      "audio": "audio/flashlight-5/g2-1.mp3",
+      "start": 13.29,
+      "end": 15.98
+     }
+    ],
+    "start": 9.49,
+    "qAudio": "audio/flashlight-5/q2.mp3",
+    "lightStart": 10.84,
+    "lightEnd": 13.14,
+    "reveal": 16.23,
+    "aAudio": "audio/flashlight-5/a2.mp3",
+    "aStart": 16.68,
+    "end": 19.3
+   },
+   {
+    "flag": "pt",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.88,
+      0.85
+     ],
+     [
+      0.6,
+      0.2
+     ],
+     [
+      0.42,
+      0.62
+     ],
+     [
+      0.2,
+      0.3
+     ],
+     [
+      0.08,
+      0.8
+     ]
+    ],
+    "lines": {
+     "q": "Last one. Watch the light!",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Two colors... I'm not sure!",
+      "audio": "audio/flashlight-5/g3-1.mp3",
+      "start": 23.26,
+      "end": 24.96
+     },
+     {
+      "who": 0,
+      "text": "Not telling!",
+      "audio": "audio/flashlight-5/g3-2.mp3",
+      "start": 25.06,
+      "end": 25.82
+     }
+    ],
+    "start": 19.3,
+    "qAudio": "audio/flashlight-5/q3.mp3",
+    "lightStart": 20.81,
+    "lightEnd": 23.11,
+    "reveal": 26.07,
+    "aAudio": "audio/flashlight-5/a3.mp3",
+    "aStart": 26.17,
+    "end": 28.75
+   }
+  ],
+  "captions": [
+   {
+    "w": "Last",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": "time's",
+    "s": 0.26,
+    "e": 0.62
+   },
+   {
+    "w": "mystery.",
+    "s": 0.62,
+    "e": 1.06
+   },
+   {
+    "w": "Did",
+    "s": 1.06,
+    "e": 1.28
+   },
+   {
+    "w": "you",
+    "s": 1.28,
+    "e": 1.5
+   },
+   {
+    "w": "get",
+    "s": 1.5,
+    "e": 1.72
+   },
+   {
+    "w": "it?",
+    "s": 1.72,
+    "e": 1.94
+   },
+   {
+    "w": "All",
+    "s": 4.49,
+    "e": 4.73,
+    "who": 2
+   },
+   {
+    "w": "red",
+    "s": 4.73,
+    "e": 4.96,
+    "who": 2
+   },
+   {
+    "w": "with",
+    "s": 4.96,
+    "e": 5.25,
+    "who": 2
+   },
+   {
+    "w": "a",
+    "s": 5.25,
+    "e": 5.39,
+    "who": 2
+   },
+   {
+    "w": "green",
+    "s": 5.39,
+    "e": 5.72,
+    "who": 2
+   },
+   {
+    "w": "star...",
+    "s": 5.72,
+    "e": 6.15,
+    "who": 2
+   },
+   {
+    "w": "Morocco!",
+    "s": 6.15,
+    "e": 6.62,
+    "who": 2
+   },
+   {
+    "w": "Morocco!",
+    "s": 7.32,
+    "e": 7.8
+   },
+   {
+    "w": "A",
+    "s": 7.8,
+    "e": 7.94
+   },
+   {
+    "w": "green",
+    "s": 7.94,
+    "e": 8.28
+   },
+   {
+    "w": "star",
+    "s": 8.28,
+    "e": 8.56
+   },
+   {
+    "w": "on",
+    "s": 8.56,
+    "e": 8.75
+   },
+   {
+    "w": "red.",
+    "s": 8.75,
+    "e": 9.04
+   },
+   {
+    "w": "Flag",
+    "s": 9.49,
+    "e": 9.77
+   },
+   {
+    "w": "two!",
+    "s": 9.77,
+    "e": 10.05
+   },
+   {
+    "w": "Don't",
+    "s": 10.05,
+    "e": 10.37
+   },
+   {
+    "w": "blink!",
+    "s": 10.37,
+    "e": 10.74
+   },
+   {
+    "w": "Red",
+    "s": 13.29,
+    "e": 13.52,
+    "who": 0
+   },
+   {
+    "w": "and",
+    "s": 13.52,
+    "e": 13.75,
+    "who": 0
+   },
+   {
+    "w": "white",
+    "s": 13.75,
+    "e": 14.08,
+    "who": 0
+   },
+   {
+    "w": "stripes,",
+    "s": 14.08,
+    "e": 14.54,
+    "who": 0
+   },
+   {
+    "w": "a",
+    "s": 14.54,
+    "e": 14.68,
+    "who": 0
+   },
+   {
+    "w": "yellow",
+    "s": 14.68,
+    "e": 15.05,
+    "who": 0
+   },
+   {
+    "w": "moon...",
+    "s": 15.05,
+    "e": 15.47,
+    "who": 0
+   },
+   {
+    "w": "Malaysia!",
+    "s": 15.47,
+    "e": 15.98,
+    "who": 0
+   },
+   {
+    "w": "Malaysia!",
+    "s": 16.68,
+    "e": 17.19
+   },
+   {
+    "w": "Stripes",
+    "s": 17.19,
+    "e": 17.6
+   },
+   {
+    "w": "and",
+    "s": 17.6,
+    "e": 17.83
+   },
+   {
+    "w": "a",
+    "s": 17.83,
+    "e": 17.97
+   },
+   {
+    "w": "yellow",
+    "s": 17.97,
+    "e": 18.34
+   },
+   {
+    "w": "crescent.",
+    "s": 18.34,
+    "e": 18.85
+   },
+   {
+    "w": "Last",
+    "s": 19.3,
+    "e": 19.56
+   },
+   {
+    "w": "one.",
+    "s": 19.56,
+    "e": 19.83
+   },
+   {
+    "w": "Watch",
+    "s": 19.83,
+    "e": 20.14
+   },
+   {
+    "w": "the",
+    "s": 20.14,
+    "e": 20.36
+   },
+   {
+    "w": "light!",
+    "s": 20.36,
+    "e": 20.71
+   },
+   {
+    "w": "Two",
+    "s": 23.26,
+    "e": 23.52,
+    "who": 1
+   },
+   {
+    "w": "colors...",
+    "s": 23.52,
+    "e": 24.08,
+    "who": 1
+   },
+   {
+    "w": "I'm",
+    "s": 24.08,
+    "e": 24.34,
+    "who": 1
+   },
+   {
+    "w": "not",
+    "s": 24.34,
+    "e": 24.6,
+    "who": 1
+   },
+   {
+    "w": "sure!",
+    "s": 24.6,
+    "e": 24.96,
+    "who": 1
+   },
+   {
+    "w": "Not",
+    "s": 25.06,
+    "e": 25.31,
+    "who": 0
+   },
+   {
+    "w": "telling!",
+    "s": 25.31,
+    "e": 25.82,
+    "who": 0
+   },
+   {
+    "w": "Who",
+    "s": 26.17,
+    "e": 26.38
+   },
+   {
+    "w": "is",
+    "s": 26.38,
+    "e": 26.54
+   },
+   {
+    "w": "it?",
+    "s": 26.54,
+    "e": 26.75
+   },
+   {
+    "w": "Comment",
+    "s": 26.75,
+    "e": 27.13
+   },
+   {
+    "w": "your",
+    "s": 27.13,
+    "e": 27.38
+   },
+   {
+    "w": "answer!",
+    "s": 27.38,
+    "e": 27.75
+   }
+  ],
+  "durationInSeconds": 28.75
+ },
+ "qa": {
+  "lufs": -19.4,
+  "truePeak": -4.4,
+  "lra": 4.9,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 52.8,
+  "hasAudio": true,
+  "durationSec": 28.8,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-24T21:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "EnVw6pqWeGs",
+  "at": "2026-12-24T06:19"
+ }
+}
