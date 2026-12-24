@@ -3,7 +3,7 @@
  "publishAt": "12:00",
  "youtube": {
   "title": "Upside Down Flag Quiz #14: Spot the Real UK – Most People Get It Wrong 🙃 #shorts",
-  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 the USA, Colombia, Eritrea and the United Kingdom.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "description": "One flag is real, one is flipped or mirrored – pick the real one before the countdown ends 🙃 India, Colombia, Eritrea and the United Kingdom.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flags #geography #guesstheflag #upsidedown #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "upside down flag quiz",
    "flag quiz",
@@ -11,7 +11,7 @@
    "spot the real flag",
    "union jack upside down",
    "uk flag",
-   "usa flag",
+   "india flag",
    "colombia flag",
    "eritrea flag",
    "geography quiz",
@@ -39,19 +39,19 @@
   "rounds": [
    {
     "level": "EASY",
-    "target": "USA",
+    "target": "INDIA",
     "a": {
-     "flag": "fake/us-flip",
-     "name": "USA"
+     "flag": "fake/in-flip",
+     "name": "India"
     },
     "b": {
-     "flag": "us",
-     "name": "USA"
+     "flag": "in",
+     "name": "India"
     },
     "winner": "b",
     "lines": {
-     "q": "One flag is upside down. Which is the real USA?",
-     "a": "Right! The stars sit top left."
+     "q": "One flag is upside down. Which is the real India?",
+     "a": "Right! Saffron on top, green at the bottom."
     },
     "think": 2.0
    },

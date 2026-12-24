@@ -3,7 +3,7 @@
  "publishAt": "12:00",
  "youtube": {
   "title": "Flag Quiz: Which Color Is Wrong? #12 Spot the Real Sweden 🎨 #shorts",
-  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 Sweden, Ghana, Laos and Brazil.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
+  "description": "One flag is real, the other has ONE wrong color – pick the real one before the countdown ends 🎨 Sweden, South Korea, Brazil and Laos.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagcolors #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence), edited versions by us. Music: original.",
   "tags": [
    "flag quiz",
    "which color is wrong",
@@ -11,7 +11,7 @@
    "guess the flag",
    "spot the real flag",
    "sweden flag",
-   "ghana flag",
+   "south korea flag",
    "laos flag",
    "brazil flag",
    "geography quiz",
@@ -57,42 +57,24 @@
    },
    {
     "level": "MEDIUM",
-    "target": "GHANA",
+    "target": "SOUTH KOREA",
     "a": {
-     "flag": "gh",
-     "name": "Ghana"
+     "flag": "kr",
+     "name": "South Korea"
     },
     "b": {
-     "flag": "fake/gh-color",
-     "name": "Ghana"
+     "flag": "fake/kr-color",
+     "name": "South Korea"
     },
     "winner": "a",
     "lines": {
-     "q": "The real Ghana?",
-     "a": "Left! The star is black."
+     "q": "The real South Korea?",
+     "a": "Left! Red over blue in the middle."
     },
     "think": 2.0
    },
    {
     "level": "HARD",
-    "target": "LAOS",
-    "a": {
-     "flag": "la",
-     "name": "Laos"
-    },
-    "b": {
-     "flag": "fake/la-color",
-     "name": "Laos"
-    },
-    "winner": "a",
-    "lines": {
-     "q": "The real Laos?",
-     "a": "Left! Red, blue, then red."
-    },
-    "think": 1.9
-   },
-   {
-    "level": "LEGEND",
     "target": "BRAZIL",
     "a": {
      "flag": "fake/br-color",
@@ -104,8 +86,26 @@
     },
     "winner": "b",
     "lines": {
-     "q": "Last one. The real Brazil?",
-     "a": "Right! The motto band is white. Follow for number thirteen!"
+     "q": "The real Brazil?",
+     "a": "Right! The motto band is white."
+    },
+    "think": 1.9
+   },
+   {
+    "level": "LEGEND",
+    "target": "LAOS",
+    "a": {
+     "flag": "la",
+     "name": "Laos"
+    },
+    "b": {
+     "flag": "fake/la-color",
+     "name": "Laos"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Last one. The real Laos?",
+     "a": "Left! Red, blue, then red. Follow for number thirteen!"
     },
     "think": 2.2
    }

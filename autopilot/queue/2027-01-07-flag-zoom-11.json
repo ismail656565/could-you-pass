@@ -1,0 +1,120 @@
+{
+ "id": "flag-zoom-11",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Zoomed In Flag Quiz #11: One Tiny Piece – 4 Flags 🔎 #shorts",
+  "description": "One tiny piece of each flag – how many can you name before it zooms out? 🔎 Turkey, South Africa, Greece and Bolivia.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "zoomed in flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "zoom quiz",
+   "turkey flag",
+   "south africa flag",
+   "greece flag",
+   "bolivia flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND where you're from 👇\nTurkey or Tunisia – did #1 trick you? 🔎\nTag a friend who never misses a flag 👀"
+ },
+ "story": {
+  "id": "flag-zoom-11",
+  "type": "flagzoom",
+  "title": "Guess the Flag Before It Zooms Out! #11",
+  "hook": {
+   "text": "ONE TINY PIECE",
+   "key": "zoom-tiny-11"
+  },
+  "timing": {
+   "zoom": 3.0,
+   "gap": 0.2,
+   "tail": 0.25,
+   "outro": 1.0
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 4/4?",
+   "sub": "FOLLOW FOR MORE"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "tr",
+    "name": "Turkey",
+    "options": [
+     "Tunisia",
+     "Turkey",
+     "Algeria",
+     "Azerbaijan"
+    ],
+    "correct": 1,
+    "focus": [
+     0.53,
+     0.38
+    ],
+    "q": "Zoomed all the way in. Which flag?",
+    "a": "Turkey! The tip of the crescent.",
+    "zoom": 9
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "za",
+    "name": "South Africa",
+    "options": [
+     "Guyana",
+     "Jamaica",
+     "Vanuatu",
+     "South Africa"
+    ],
+    "correct": 3,
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "q": "Piece two. Follow the lines!",
+    "a": "South Africa! Six colours, one Y shape.",
+    "zoom": 9
+   },
+   {
+    "level": "HARD",
+    "flag": "gr",
+    "name": "Greece",
+    "options": [
+     "Greece",
+     "Uruguay",
+     "Finland",
+     "Israel"
+    ],
+    "correct": 0,
+    "focus": [
+     0.37,
+     0.3
+    ],
+    "q": "Number three. Blue and white!",
+    "a": "Greece! Nine stripes and a cross.",
+    "zoom": 9
+   },
+   {
+    "level": "LEGEND",
+    "flag": "bo",
+    "name": "Bolivia",
+    "options": [
+     "Ecuador",
+     "Ghana",
+     "Bolivia",
+     "Lithuania"
+    ],
+    "correct": 2,
+    "focus": [
+     0.52,
+     0.56
+    ],
+    "q": "Last one. Legend level!",
+    "a": "Bolivia! An alpaca stands on its coat of arms. Got all four? Go again!",
+    "zoom": 9
+   }
+  ]
+ }
+}

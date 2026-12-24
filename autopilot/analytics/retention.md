@@ -44,8 +44,6 @@ Nur Shorts mit Analytics-Daten (2–3 Tage Verzug). Zusammenhang ist kein Beweis
 
 - 2026-12-24-flag-zoom-3
 - 2026-12-31-flag-duel-27
-- 2027-01-08-missing-symbol-19
-- 2027-01-09-wrong-color-12
 - 2027-01-16-flag-duel-31
 - 2027-01-18-missing-symbol-21
 - 2027-01-26-flag-duel-33

@@ -1,0 +1,172 @@
+{
+ "id": "flashlight-14",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #14: Name It Before the Light Moves 🔦 #shorts",
+  "description": "Name each hidden flag before the light moves on 🔦 Last time's mystery flag was Turkey – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flags of the world",
+   "turkey flag",
+   "uk flag",
+   "mystery flag",
+   "flag challenge",
+   "shorts"
+  ],
+  "comment": "Last time's mystery flag was Turkey 🇹🇷 – did you get it?\nNew mystery flag: who is it? Comment your guess 👇\nTag a friend who's faster than a countryball 👀"
+ },
+ "story": {
+  "id": "flashlight-14",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #14",
+  "header": "WHO'S IN THE DARK?",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "ca",
+    "name": "CANADA",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "au",
+    "name": "AUSTRALIA",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "kr",
+    "name": "SOUTH KOREA",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "tr",
+    "name": "TURKEY",
+    "radius": 0.075,
+    "path": [
+     [
+      0.1,
+      0.8
+     ],
+     [
+      0.3,
+      0.25
+     ],
+     [
+      0.55,
+      0.7
+     ],
+     [
+      0.75,
+      0.3
+     ],
+     [
+      0.9,
+      0.6
+     ]
+    ],
+    "lines": {
+     "q": "Last time's mystery. Got it?",
+     "a": "Turkey! A white crescent and star on red."
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "Red with a crescent... Turkey!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "gb",
+    "name": "UK",
+    "radius": 0.07,
+    "path": [
+     [
+      0.85,
+      0.85
+     ],
+     [
+      0.6,
+      0.2
+     ],
+     [
+      0.42,
+      0.65
+     ],
+     [
+      0.22,
+      0.3
+     ],
+     [
+      0.1,
+      0.7
+     ]
+    ],
+    "lines": {
+     "q": "Flag two. Name it!",
+     "a": "The UK! England, Scotland and Ireland in one flag."
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Crosses everywhere... the UK!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "pe",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.15,
+      0.15
+     ],
+     [
+      0.4,
+      0.7
+     ],
+     [
+      0.6,
+      0.25
+     ],
+     [
+      0.8,
+      0.75
+     ],
+     [
+      0.9,
+      0.35
+     ]
+    ],
+    "lines": {
+     "q": "Last one. Don't fall for it!",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "Red and white... is that me?"
+     },
+     {
+      "who": 2,
+      "text": "I'm not so sure!"
+     }
+    ]
+   }
+  ]
+ }
+}

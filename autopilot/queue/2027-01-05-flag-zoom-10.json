@@ -1,0 +1,120 @@
+{
+ "id": "flag-zoom-10",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Zoomed In Flag Quiz #10: Is This Japan? Most Say Yes 🔎 #shorts",
+  "description": "Is it really Japan? 🔎 One tiny piece of each flag – name it before it zooms out: Japan, Brazil, Portugal and Kazakhstan.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "zoomed in flag quiz",
+   "flag quiz",
+   "guess the flag",
+   "zoom quiz",
+   "japan flag",
+   "brazil flag",
+   "portugal flag",
+   "kazakhstan flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /4 AND where you're from 👇\nDid the title make you doubt Japan? 🔎\nTag a friend who never misses a flag 👀"
+ },
+ "story": {
+  "id": "flag-zoom-10",
+  "type": "flagzoom",
+  "title": "Guess the Flag Before It Zooms Out! #10",
+  "hook": {
+   "text": "IS THIS JAPAN?",
+   "key": "zoom-japan-10"
+  },
+  "timing": {
+   "zoom": 3.0,
+   "gap": 0.2,
+   "tail": 0.25,
+   "outro": 1.0
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 4/4?",
+   "sub": "FOLLOW FOR #11"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "jp",
+    "name": "Japan",
+    "options": [
+     "Bangladesh",
+     "Tunisia",
+     "Japan",
+     "Palau"
+    ],
+    "correct": 2,
+    "focus": [
+     0.665,
+     0.281
+    ],
+    "q": "Is this Japan? Think twice.",
+    "a": "Japan! Its flag is called the circle of the sun.",
+    "zoom": 9
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "br",
+    "name": "Brazil",
+    "options": [
+     "Cape Verde",
+     "Brazil",
+     "Venezuela",
+     "Australia"
+    ],
+    "correct": 1,
+    "focus": [
+     0.55,
+     0.58
+    ],
+    "q": "Piece two. Look closely!",
+    "a": "Brazil! Twenty seven stars, one for each state and the capital.",
+    "zoom": 9
+   },
+   {
+    "level": "HARD",
+    "flag": "pt",
+    "name": "Portugal",
+    "options": [
+     "Spain",
+     "Mozambique",
+     "Sri Lanka",
+     "Portugal"
+    ],
+    "correct": 3,
+    "focus": [
+     0.4,
+     0.42
+    ],
+    "q": "Number three. Gold and red!",
+    "a": "Portugal! The sphere is a symbol of its sea explorers.",
+    "zoom": 9
+   },
+   {
+    "level": "LEGEND",
+    "flag": "kz",
+    "name": "Kazakhstan",
+    "options": [
+     "Kazakhstan",
+     "Uzbekistan",
+     "Kyrgyzstan",
+     "Moldova"
+    ],
+    "correct": 0,
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "q": "Last one. Legend level!",
+    "a": "Kazakhstan! A golden sun above an eagle. Got all four? Go again!",
+    "zoom": 9
+   }
+  ]
+ }
+}

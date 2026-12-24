@@ -1,0 +1,86 @@
+{
+ "id": "flag-blitz-short-11",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flag Blitz #11: Can You Name All 8 Flags in 24 Seconds? ⚡ #shorts",
+  "description": "24 seconds, 8 flags ⚡ Germany, Mexico, Pakistan, Kyrgyzstan, Burkina Faso, Sierra Leone, Samoa and Andorra.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "flag quiz",
+   "guess the flag",
+   "name the flag",
+   "3 second flag quiz",
+   "speed flag quiz",
+   "kyrgyzstan flag",
+   "burkina faso flag",
+   "sierra leone flag",
+   "samoa flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nSamoa or Andorra – which one got you? ⚡\nChallenge a friend to beat you 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-11",
+  "type": "flagblitzshort",
+  "title": "24 Seconds! Flag Blitz #11",
+  "hook": {
+   "text": "24 SECONDS",
+   "spoken": "Twenty four seconds. Eight flags. Go!",
+   "key": "blitz-24sec-11"
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW FOR MORE"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "de",
+    "name": "Germany"
+   },
+   {
+    "level": "EASY",
+    "flag": "mx",
+    "name": "Mexico"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "pk",
+    "name": "Pakistan"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "kg",
+    "name": "Kyrgyzstan"
+   },
+   {
+    "level": "HARD",
+    "flag": "bf",
+    "name": "Burkina Faso"
+   },
+   {
+    "level": "HARD",
+    "flag": "sl",
+    "name": "Sierra Leone"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "ws",
+    "name": "Samoa"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "ad",
+    "name": "Andorra"
+   }
+  ]
+ }
+}

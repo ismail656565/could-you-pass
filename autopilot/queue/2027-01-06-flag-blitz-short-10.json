@@ -1,0 +1,86 @@
+{
+ "id": "flag-blitz-short-10",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Blitz #10: 8 Flags, 3 Seconds – Beat Your Last Score ⚡ #shorts",
+  "description": "24 seconds, 8 flags ⚡ Japan, France, Spain, Georgia, Belize, Eritrea, Central African Republic and Nauru.\nComment your score out of 8 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #flagblitz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "flag quiz",
+   "guess the flag",
+   "name the flag",
+   "3 second flag quiz",
+   "speed flag quiz",
+   "georgia flag",
+   "belize flag",
+   "eritrea flag",
+   "central african republic flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nCentral African Republic or Nauru – which one got you? ⚡\nBlitz #11 tomorrow – challenge a friend to beat you 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-10",
+  "type": "flagblitzshort",
+  "title": "Beat Your Score! Flag Blitz #10",
+  "hook": {
+   "text": "BEAT YOUR SCORE",
+   "spoken": "Eight flags. Three seconds. Beat your last score!",
+   "key": "blitz-beat-10"
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW – #11 TOMORROW"
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "jp",
+    "name": "Japan"
+   },
+   {
+    "level": "EASY",
+    "flag": "fr",
+    "name": "France"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "es",
+    "name": "Spain"
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ge",
+    "name": "Georgia"
+   },
+   {
+    "level": "HARD",
+    "flag": "bz",
+    "name": "Belize"
+   },
+   {
+    "level": "HARD",
+    "flag": "er",
+    "name": "Eritrea"
+   },
+   {
+    "level": "EXPERT",
+    "flag": "cf",
+    "name": "Central African Republic"
+   },
+   {
+    "level": "LEGEND",
+    "flag": "nr",
+    "name": "Nauru"
+   }
+  ]
+ }
+}

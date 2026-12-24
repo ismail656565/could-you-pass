@@ -1,0 +1,172 @@
+{
+ "id": "flashlight-13",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #13: 3 Flags, 1 Tiny Light 🔦 #shorts",
+  "description": "One tiny light, three hidden flags 🔦 Can you name them before the countryballs do? Last time's mystery flag was Jordan – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flags of the world",
+   "jordan flag",
+   "india flag",
+   "mystery flag",
+   "flag challenge",
+   "shorts"
+  ],
+  "comment": "Last time's mystery flag was Jordan 🇯🇴 – did you beat the countryballs?\nNew mystery flag: who is it? Comment your guess 👇\nThe answer comes in #14 tomorrow 👀"
+ },
+ "story": {
+  "id": "flashlight-13",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #13",
+  "header": "WHO'S IN THE DARK?",
+  "music": "sfx/music-tension.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "us",
+    "name": "USA",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "gb",
+    "name": "UK",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "ph",
+    "name": "PHILIPPINES",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "jo",
+    "name": "JORDAN",
+    "radius": 0.075,
+    "path": [
+     [
+      0.88,
+      0.25
+     ],
+     [
+      0.62,
+      0.75
+     ],
+     [
+      0.4,
+      0.35
+     ],
+     [
+      0.2,
+      0.6
+     ],
+     [
+      0.12,
+      0.45
+     ]
+    ],
+    "lines": {
+     "q": "Last time's mystery. Did you beat the countryballs?",
+     "a": "Jordan! The star in the red triangle has seven points."
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "A red triangle with a star... Jordan!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "in",
+    "name": "INDIA",
+    "radius": 0.07,
+    "path": [
+     [
+      0.12,
+      0.2
+     ],
+     [
+      0.35,
+      0.75
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.72,
+      0.7
+     ],
+     [
+      0.88,
+      0.4
+     ]
+    ],
+    "lines": {
+     "q": "Flag two. Quick!",
+     "a": "India! The wheel has twenty four spokes."
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "Orange, white, green, a wheel... India!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "tr",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.9,
+      0.15
+     ],
+     [
+      0.7,
+      0.65
+     ],
+     [
+      0.48,
+      0.3
+     ],
+     [
+      0.28,
+      0.8
+     ],
+     [
+      0.1,
+      0.5
+     ]
+    ],
+    "lines": {
+     "q": "Last one. Who's hiding?",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Something white... was it curved?"
+     },
+     {
+      "who": 0,
+      "text": "Not telling!"
+     }
+    ]
+   }
+  ]
+ }
+}
