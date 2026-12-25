@@ -2,7 +2,7 @@
 
 > **Interne Einschätzung von COULD YOU PASS?. Keine Freigabe, Prüfung oder Zusage von YouTube. Über die Monetarisierung entscheidet allein YouTube.**
 
-Stand 25.12.2026 02:24 (Berlin) · Modus: Beobachtung · Automatisch erstellt von `autopilot/monetization/guard.py`
+Stand 25.12.2026 02:26 (Berlin) · Modus: Beobachtung · Automatisch erstellt von `autopilot/monetization/guard.py`
 
 Gesperrt wird nur bei ungeklärten Rechten, unbelegten Statistiken und eindeutigen Duplikaten. Alle anderen Werte sind Hinweise.
 
