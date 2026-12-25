@@ -40,6 +40,17 @@ jobs:
           WT_GOOGLE_REFRESH_TOKEN: ${{ secrets.WT_GOOGLE_REFRESH_TOKEN }}
           YT_TOKENS_JSON: ${{ secrets.YT_TOKENS_JSON }}
         run: python autopilot/intel.py ${{ github.event.inputs.what || 'all' }}
+      - name: Messpunkte 24 h / 48 h / 7 / 28 Tage (nur lesend; ein Fehler hier stoppt nichts)
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 12
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          WT_GOOGLE_REFRESH_TOKEN: ${{ secrets.WT_GOOGLE_REFRESH_TOKEN }}
+          YT_TOKENS_JSON: ${{ secrets.YT_TOKENS_JSON }}
+        run: python autopilot/watch.py
       - name: Medien als Artefakt (nicht im Repo)
         if: always()
         uses: actions/upload-artifact@v4
