@@ -1567,3 +1567,9 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Alle Renderer dieses Kanals nutzen für Tick, Treffer und Whoosh jetzt `sfx/cc0/`. Karten-Folgen sind damit wieder möglich.
 - Neue Klänge nur mit Eintrag in autopilot/monetization/audio-licenses.json (`audio_db.py add`). Zuerst vorhandene Freesound-Aufnahmen, dann vorhandene CC0-Aufnahmen. **Keine Effekte selbst synthetisieren.**
 - Ton beobachten: Ø angesehen der Folgen ab 25.12. gegen die Folgen davor (Musikwechsel ist eine zweite Veränderung neben der neuen Strategie).
+
+## 2026-12-25 – Research
+- Report 24.12. 17:36: **453 Abos (+8 in ≈ 24 h)**. UD #11 South Korea **7.062 Views nach ≈ 2,3 T** (+1.237/24 h) – bester Short seit UD #6. Zoom #3 (0 bekannte Länder) 743 nach ≈ 1 T, Blitz #2 900, Flashlight #4 1.203 → Wiederholungen ohne eigenen Kern fallen ab.
+- Muster: Erstausgaben eines Prinzips (MS #1 14.250, Zoom #1 2.821) liegen über Median, Folgeausgaben mit nur anderen Ländern darunter → Regel „eigener Kern“ datengestützt. Neue Zoom/Flashlight-Regel: Ausschnitt + eine geprüfte Erklärung („warum ist das Detail da?“).
+- Fakten geprüft: Haiti und Liechtenstein hatten 1936 dieselbe Flagge, Liechtenstein fügte 1937 die Krone hinzu (Wikipedia, Flag Institute, WorldAtlas) → Duell 28.12. freigegeben. Bangladesch: Scheibe leicht zur Stange versetzt (Wikipedia, FOTW).
+- Web: TeamYouTube bestätigt weiter einen 0-Views-Fehler bei Shorts (Fix angekündigt); Berichte über Druck auf austauschbare Massen-Inhalte stützen „weniger, dafür eigener Kern“. Titel mit Mengen-Behauptung („Most Say Yes“, „Only Flag Experts“) entfernt. vidIQ nicht genutzt.
