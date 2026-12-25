@@ -1,0 +1,29 @@
+[
+ {
+  "episode": "quartz",
+  "channel": "wildlytrue",
+  "channelTitle": "WILDLY TRUE",
+  "title": "Something in Your Watch Shakes 32,768 Times a Second",
+  "description": "A crystal in your watch shakes 32,768 times every second, and something counts every single shake. There is no brain in there. So who is counting?\n\nWe cut a quartz watch open, one pixel at a time: from a tiny quartz tuning fork to 15 switches, one coil and one tick.\n\n0:00 32,768 shakes a second\n0:17 Cutting a watch open\n0:31 Quartz: tidy sand with a superpower\n0:50 How the crystal keeps itself going\n1:13 Why exactly 32,768?\n1:38 15 switches that count for you\n2:02 From pulse to tick\n2:25 1927: the first quartz clock\n2:40 1969: a watch for the price of a car\n2:55 The Swiss watch crash\n3:07 Quartz is everywhere\n3:26 Its one weakness\n3:39 Even atomic clocks need it\n3:50 Back to one second\n\nSOURCES\n- NIST SP 960-12, Stopwatch and Timer Calibrations\n- Lombardi (NIST), The Accuracy and Stability of Quartz Watches\n- Friedt & Carry, Introduction to the quartz tuning fork, Am. J. Phys. 75 (2007)\n- Katzir, Variations and combinations (history of the quartz clock)\n- Guinness World Records: first quartz clock\n- Seiko: the 1969 Quartz Astron\n- Smithsonian, National Museum of American History: Seiko Astron\n- NBS Technical Note 235 (atomic clocks)\n- Patents US 3356463 and US 4030966 (growing quartz)\n- Wikipedia: Quartz crisis, Crystal oscillator, Lavet-type stepping motor\n\nGood to know: gears, crystal and circuits are drawn much larger and simpler than in a real watch. The price comparison with a Toyota Corolla and the Swiss job numbers are rounded.\n\n8-BIT INSIDE: everyday things, opened up in pixels. Popcorn was first. What should we open next?\n\nPixel art made with our own code. The narrator is a computer-generated voice. All sound effects and instruments are real CC0 recordings.",
+  "tags": [
+   "quartz watch",
+   "how a quartz watch works",
+   "quartz crystal",
+   "32768 hz",
+   "how watches work",
+   "crystal oscillator",
+   "seiko astron",
+   "quartz crisis",
+   "piezoelectric",
+   "atomic clock",
+   "pixel art",
+   "8-bit inside",
+   "science explained",
+   "engineering",
+   "wildly true"
+  ],
+  "categoryId": "27",
+  "publishAt": "2026-12-27T21:00:00+01:00",
+  "sha256": "260aebad57bd1de08cad88a9f4e5e36a8f1f240a815bdf84a080630cde840a10"
+ }
+]
