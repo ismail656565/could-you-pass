@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-25 16:30
+# Zuschauer-Kommentare – Stand 2026-12-25 17:31
 
-Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (42)
+## SCORE (41)
 
 - 2026-12-25 · Flag Quiz: Which Color Is Wrong? #9 Spot the Real  · @bassiecassiey · id `Ugw2F1YWeGjQ0eO7-pN4AaABAg`  
   „4/4“
@@ -132,11 +132,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Yes 4/4“
 - 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @SophioGlonti · id `UgxsH5FGm3mxKInLemR4AaABAg`  
   „4/4“
-- 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @calmeelelaon · id `Ugw9lWazA5kqoIIAqv54AaABAg`  
-  „4/4“
 
-## SONSTIGES (83)
+## SONSTIGES (84)
 
+- 2026-12-25 · Flag Quiz: Which Color Is Wrong? #9 Spot the Real  · @BridgetteFlores-f9x **[OFFEN]** · id `UgwuG550o0-yVqWkYVB4AaABAg`  
+  „“
 - 2026-12-25 · Flag Blitz #3: Christmas Colors Edition – Name All · @MalyuunMohamed-g6m **[OFFEN]** · id `UgxLNf3snx9XutEahJJ4AaABAg`  
   „Hocvyuu6“
 - 2026-12-25 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @FayzAlimov-p7j · id `UgyqUoDfcphsy-9KQd94AaABAg`  
@@ -254,6 +254,4 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-08 · Flag Quiz: Which Color Is Wrong? #2 Spot the Real  · @juji5649 · id `UgwvWPN265MsOiTkT7R4AaABAg`  
   „“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @Musytayh67 **[OFFEN]** · id `UgyxB-uRVIVyfHJCQIl4AaABAg`  
-  „“
-- 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @patricenelson9164 · id `Ugy0CnW-Zr-DrxHOKox4AaABAg`  
   „“
