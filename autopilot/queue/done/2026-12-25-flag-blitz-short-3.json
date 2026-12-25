@@ -1,0 +1,166 @@
+{
+ "id": "flag-blitz-short-3",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flag Blitz #3: Christmas Colors Edition – Name All 8 ⚡ #shorts",
+  "description": "Every flag is red, green and white – but which country is it? 8 flags, 3 seconds each ⚡ Italy, Hungary, Iran, Bulgaria, Algeria, Madagascar, Belarus and Burundi.\nComment your score out of 8 👇\n\nFollow – Flag Blitz #4 drops tomorrow! 🌍\n\n#flagquiz #flagblitz #christmasquiz #flags #geography #guesstheflag #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "tags": [
+   "flag blitz",
+   "christmas flag quiz",
+   "red green white flags",
+   "flag quiz",
+   "guess the flag",
+   "name the flag",
+   "hungary vs bulgaria flag",
+   "speed flag quiz",
+   "italy flag",
+   "hungary flag",
+   "iran flag",
+   "bulgaria flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Comment your score /8 AND your country 👇\nHungary or Bulgaria – did the first two fool you? 🎄\nSend this to a friend who thinks they know flags 👀"
+ },
+ "story": {
+  "id": "flag-blitz-short-3",
+  "type": "flagblitzshort",
+  "title": "Christmas Colors! Flag Blitz #3",
+  "hook": {
+   "text": "CHRISTMAS COLORS ONLY",
+   "spoken": "Only red, green and white. Eight flags. Go!",
+   "key": "blitz-xmas-8",
+   "audio": "audio/flag-blitz-short-3/hook.mp3",
+   "start": 0,
+   "end": 2.59
+  },
+  "timing": {
+   "per": 3.0,
+   "think": 2.0,
+   "outro": 1.2
+  },
+  "music": "longv3/bed.wav",
+  "musicVolume": 0.08,
+  "outro": {
+   "text": "GOT 8/8?",
+   "sub": "FOLLOW – #4 TOMORROW",
+   "start": 24.48
+  },
+  "rounds": [
+   {
+    "level": "EASY",
+    "flag": "it",
+    "name": "Italy",
+    "aAudio": "audio/flag-blitz-short-3/a1.mp3",
+    "start": 0.0,
+    "reveal": 2.74,
+    "end": 3.39
+   },
+   {
+    "level": "EASY",
+    "flag": "hu",
+    "name": "Hungary",
+    "aAudio": "audio/flag-blitz-short-3/a2.mp3",
+    "start": 3.39,
+    "reveal": 5.39,
+    "end": 6.39
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "ir",
+    "name": "Iran",
+    "aAudio": "audio/flag-blitz-short-3/a3.mp3",
+    "start": 6.39,
+    "reveal": 8.39,
+    "end": 9.39
+   },
+   {
+    "level": "MEDIUM",
+    "flag": "bg",
+    "name": "Bulgaria",
+    "aAudio": "audio/flag-blitz-short-3/a4.mp3",
+    "start": 9.39,
+    "reveal": 11.39,
+    "end": 12.39
+   },
+   {
+    "level": "HARD",
+    "flag": "dz",
+    "name": "Algeria",
+    "aAudio": "audio/flag-blitz-short-3/a5.mp3",
+    "start": 12.39,
+    "reveal": 14.39,
+    "end": 15.43
+   },
+   {
+    "level": "HARD",
+    "flag": "mg",
+    "name": "Madagascar",
+    "aAudio": "audio/flag-blitz-short-3/a6.mp3",
+    "start": 15.43,
+    "reveal": 17.43,
+    "end": 18.48
+   },
+   {
+    "level": "EXPERT",
+    "flag": "by",
+    "name": "Belarus",
+    "aAudio": "audio/flag-blitz-short-3/a7.mp3",
+    "start": 18.48,
+    "reveal": 20.48,
+    "end": 21.48
+   },
+   {
+    "level": "LEGEND",
+    "flag": "bi",
+    "name": "Burundi",
+    "aAudio": "audio/flag-blitz-short-3/a8.mp3",
+    "start": 21.48,
+    "reveal": 23.48,
+    "end": 24.48
+   }
+  ],
+  "durationInSeconds": 25.68
+ },
+ "guard": {
+  "stage": "vor dem Hochladen",
+  "at": "2026-12-25T06:30",
+  "status": "interner Hinweis",
+  "blocks": [],
+  "warnings": [
+   "kurze Auflösungen (0.0 Inhaltswörter je Runde)",
+   "eigener Kern der Folge ist nicht beschrieben (differentiator.coreIdea)"
+  ],
+  "metrics": {
+   "textaehnlichkeit": 0.08,
+   "aehnlichsteFolge": "2026-12-24-wrong-color-9",
+   "neuheit": 0.6,
+   "bereitsBenutzteAufgaben": 0.0,
+   "lookAnteil14Tage": 0.05,
+   "erklaerwoerterJeRunde": 0.0
+  },
+  "note": "interne Einschätzung, keine Freigabe durch YouTube"
+ },
+ "qa": {
+  "lufs": -18.4,
+  "truePeak": -2.5,
+  "lra": 3.4,
+  "normalized": true,
+  "frozenShare": 0.523,
+  "longestFreezeSec": 2.4,
+  "frame0Luma": 85.8,
+  "hasAudio": true,
+  "durationSec": 25.8,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-25T16:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "A-NmW2gbiNQ",
+  "at": "2026-12-25T06:30"
+ }
+}

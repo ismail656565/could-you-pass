@@ -1,11 +1,22 @@
 {
- "at": "2026-12-24T17:36:19+00:00",
+ "at": "2026-12-25T06:31:16+00:00",
  "mode": "live",
  "stopped": false,
- "ingested": 0,
- "created": [],
+ "ingested": 2,
+ "created": [
+  {
+   "item": "flag-blitz-short-3",
+   "dueAt": "2026-12-25T11:00:00.000Z",
+   "status": "scheduled"
+  },
+  {
+   "item": "flag-zoom-4",
+   "dueAt": "2026-12-25T16:00:00.000Z",
+   "status": "scheduled"
+  }
+ ],
  "planned": [],
- "queued": 1,
+ "queued": 0,
  "errors": [],
  "channel": {
   "isDisconnected": false,
@@ -14,17 +25,21 @@
  },
  "rate": {
   "15m": {
-   "remaining": 144,
-   "resetSec": 900
+   "remaining": 140,
+   "resetSec": 897
   },
   "24h": {
-   "remaining": 570,
-   "resetSec": 648
+   "remaining": 590,
+   "resetSec": 86397
   },
   "30d": {
-   "remaining": 705,
-   "resetSec": 1798300
+   "remaining": 695,
+   "resetSec": 1751800
+  },
+  "1m": {
+   "remaining": 28,
+   "resetSec": 59
   }
  },
- "requests": 6
+ "requests": 12
 }

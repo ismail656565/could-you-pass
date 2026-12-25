@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-25 00:23
+# Zuschauer-Kommentare – Stand 2026-12-25 06:28
 
-Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (44)
+## SCORE (43)
 
 - 2026-12-23 · Flag Blitz #2: How Many of These 8 Flags Can You N · @TheShahwaizCrew · id `Ugxi5XBLG3geB8hdiHd4AaABAg`  
   „8/8“
@@ -136,8 +136,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4 Ez“
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @HiHi-jq1bs · id `Ugy6rW_i-8Cv_utGzPp4AaABAg`  
   „4/4🎉“
-- 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
-  „4/4“
 
 ## SONSTIGES (84)
 
@@ -151,7 +149,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Portugal“
 - 2026-12-24 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @DouaaSalhi-d2q **[OFFEN]** · id `UgyEyAlm_TPlCV5HUnN4AaABAg`  
   „Corps D’accord Ismo Loc“
-- 2026-12-24 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @Sprunki.plushies **[OFFEN]** · id `UgytpIj5-7OGTw5grLh4AaABAg`  
+- 2026-12-24 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @Sprunki.plushies · id `UgytpIj5-7OGTw5grLh4AaABAg`  
   „Saint lucia“
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @ZhangsuiXia · id `UgwXag9U68EHvLTqXYV4AaABAg`  
   „Morocco“

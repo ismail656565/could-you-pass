@@ -1,0 +1,100 @@
+{
+ "id": "flag-blitz-short-3",
+ "type": "flagblitzshort",
+ "title": "Christmas Colors! Flag Blitz #3",
+ "hook": {
+  "text": "CHRISTMAS COLORS ONLY",
+  "spoken": "Only red, green and white. Eight flags. Go!",
+  "key": "blitz-xmas-8",
+  "audio": "audio/flag-blitz-short-3/hook.mp3",
+  "start": 0,
+  "end": 2.59
+ },
+ "timing": {
+  "per": 3.0,
+  "think": 2.0,
+  "outro": 1.2
+ },
+ "music": "longv3/bed.wav",
+ "musicVolume": 0.08,
+ "outro": {
+  "text": "GOT 8/8?",
+  "sub": "FOLLOW – #4 TOMORROW",
+  "start": 24.48
+ },
+ "rounds": [
+  {
+   "level": "EASY",
+   "flag": "it",
+   "name": "Italy",
+   "aAudio": "audio/flag-blitz-short-3/a1.mp3",
+   "start": 0.0,
+   "reveal": 2.74,
+   "end": 3.39
+  },
+  {
+   "level": "EASY",
+   "flag": "hu",
+   "name": "Hungary",
+   "aAudio": "audio/flag-blitz-short-3/a2.mp3",
+   "start": 3.39,
+   "reveal": 5.39,
+   "end": 6.39
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "ir",
+   "name": "Iran",
+   "aAudio": "audio/flag-blitz-short-3/a3.mp3",
+   "start": 6.39,
+   "reveal": 8.39,
+   "end": 9.39
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "bg",
+   "name": "Bulgaria",
+   "aAudio": "audio/flag-blitz-short-3/a4.mp3",
+   "start": 9.39,
+   "reveal": 11.39,
+   "end": 12.39
+  },
+  {
+   "level": "HARD",
+   "flag": "dz",
+   "name": "Algeria",
+   "aAudio": "audio/flag-blitz-short-3/a5.mp3",
+   "start": 12.39,
+   "reveal": 14.39,
+   "end": 15.43
+  },
+  {
+   "level": "HARD",
+   "flag": "mg",
+   "name": "Madagascar",
+   "aAudio": "audio/flag-blitz-short-3/a6.mp3",
+   "start": 15.43,
+   "reveal": 17.43,
+   "end": 18.48
+  },
+  {
+   "level": "EXPERT",
+   "flag": "by",
+   "name": "Belarus",
+   "aAudio": "audio/flag-blitz-short-3/a7.mp3",
+   "start": 18.48,
+   "reveal": 20.48,
+   "end": 21.48
+  },
+  {
+   "level": "LEGEND",
+   "flag": "bi",
+   "name": "Burundi",
+   "aAudio": "audio/flag-blitz-short-3/a8.mp3",
+   "start": 21.48,
+   "reveal": 23.48,
+   "end": 24.48
+  }
+ ],
+ "durationInSeconds": 25.68
+}

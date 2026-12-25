@@ -1,0 +1,131 @@
+{
+ "id": "flag-zoom-4",
+ "type": "flagzoom",
+ "title": "Guess the Flag Before It Zooms Out! #4",
+ "hook": {
+  "text": "TOO CLOSE TO TELL?",
+  "key": "zoom-close",
+  "start": 0,
+  "end": 1.8
+ },
+ "timing": {
+  "zoom": 3.0,
+  "gap": 0.2,
+  "tail": 0.25,
+  "outro": 1.0
+ },
+ "music": "longv3/bed2.wav",
+ "musicVolume": 0.08,
+ "outro": {
+  "text": "GOT 4/4?",
+  "sub": "FOLLOW FOR #5",
+  "start": 22.99
+ },
+ "rounds": [
+  {
+   "level": "EASY",
+   "flag": "sa",
+   "name": "Saudi Arabia",
+   "options": [
+    "Iraq",
+    "Pakistan",
+    "Saudi Arabia",
+    "Algeria"
+   ],
+   "correct": 2,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "q": "It's zoomed in. Which flag is it?",
+   "a": "Saudi Arabia! The creed above a sword.",
+   "zoom": 9,
+   "start": 0.0,
+   "qAudio": "audio/flag-zoom-4/q1.mp3",
+   "zoomEnd": 3.0,
+   "reveal": 3.2,
+   "aAudio": "audio/flag-zoom-4/a1.mp3",
+   "aStart": 3.35,
+   "end": 5.68
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "br",
+   "name": "Brazil",
+   "options": [
+    "Brazil",
+    "Australia",
+    "New Zealand",
+    "Bosnia"
+   ],
+   "correct": 0,
+   "focus": [
+    0.47,
+    0.6
+   ],
+   "q": "Flag two. Zooming out!",
+   "a": "Brazil! Twenty-seven tiny stars.",
+   "zoom": 9,
+   "start": 5.68,
+   "qAudio": "audio/flag-zoom-4/q2.mp3",
+   "zoomEnd": 8.68,
+   "reveal": 8.88,
+   "aAudio": "audio/flag-zoom-4/a2.mp3",
+   "aStart": 9.03,
+   "end": 11.31
+  },
+  {
+   "flag": "eg",
+   "name": "Egypt",
+   "options": [
+    "Iraq",
+    "Syria",
+    "Egypt",
+    "Yemen"
+   ],
+   "correct": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "q": "Number three. Look closely!",
+   "a": "Egypt! A golden eagle.",
+   "level": "HARD",
+   "zoom": 9,
+   "start": 11.31,
+   "qAudio": "audio/flag-zoom-4/q3.mp3",
+   "zoomEnd": 14.31,
+   "reveal": 14.51,
+   "aAudio": "audio/flag-zoom-4/a3.mp3",
+   "aStart": 14.66,
+   "end": 16.29
+  },
+  {
+   "level": "LEGEND",
+   "flag": "vu",
+   "name": "Vanuatu",
+   "options": [
+    "Solomon Islands",
+    "Samoa",
+    "Tonga",
+    "Vanuatu"
+   ],
+   "correct": 3,
+   "focus": [
+    0.2,
+    0.5
+   ],
+   "q": "Last one. Legend level!",
+   "a": "Vanuatu! A curled boar's tusk. Follow for number five!",
+   "zoom": 9,
+   "start": 16.29,
+   "qAudio": "audio/flag-zoom-4/q4.mp3",
+   "zoomEnd": 19.29,
+   "reveal": 19.49,
+   "aAudio": "audio/flag-zoom-4/a4.mp3",
+   "aStart": 19.64,
+   "end": 22.99
+  }
+ ],
+ "durationInSeconds": 23.99
+}
