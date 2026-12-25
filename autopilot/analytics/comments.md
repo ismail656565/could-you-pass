@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-24 20:42
+# Zuschauer-Kommentare – Stand 2026-12-25 00:23
 
-Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -139,11 +139,15 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @anielle0629 · id `Ugx5JUsZj8UBNQGTpG94AaABAg`  
   „4/4“
 
-## SONSTIGES (82)
+## SONSTIGES (84)
 
-- 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AlekIsom **[OFFEN]** · id `UgwqW1gTIPRvvUSoeLF4AaABAg`  
+- 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @Sabbycooks · id `UgwEy-3FkitD_Am46T54AaABAg`  
+  „Portugal and sui for ronaldo😊“
+- 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AmeeranBibi-r8x · id `UgzU0KSnmhqtpudzuEp4AaABAg`  
+  „Portogol“
+- 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AlekIsom · id `UgwqW1gTIPRvvUSoeLF4AaABAg`  
   „Portugal“
-- 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AlexCastillo-e4f **[OFFEN]** · id `Ugz-VxUWeD-TCk2hwzp4AaABAg`  
+- 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AlexCastillo-e4f · id `Ugz-VxUWeD-TCk2hwzp4AaABAg`  
   „Portugal“
 - 2026-12-24 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @DouaaSalhi-d2q **[OFFEN]** · id `UgyEyAlm_TPlCV5HUnN4AaABAg`  
   „Corps D’accord Ismo Loc“
@@ -257,7 +261,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „👉👈👉👈“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @aanisa_8245-i4x · id `Ugx5FENQSC53jw-NpU14AaABAg`  
   „Australia is right here“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @leniceOliveira-q2w7y · id `Ugy_77jf4TI6AWCe6eJ4AaABAg`  
-  „Very easy (Muito Fácil)“
-- 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @WestonVazquez-q4n · id `UgzVz3Yg9ZHE6qBQYyh4AaABAg`  
-  „🇻🇦🇳🇪🇲🇨“
