@@ -2,7 +2,7 @@
  "id": "flag-zoom-10",
  "publishAt": "21:00",
  "youtube": {
-  "title": "Zoomed In Flag Quiz #10: Is This Japan? Most Say Yes 🔎 #shorts",
+  "title": "Zoomed In Flag Quiz #10: Is This Japan? Look Again 🔎 #shorts",
   "description": "Is it really Japan? 🔎 One tiny piece of each flag – name it before it zooms out: Japan, Brazil, Portugal and Kazakhstan.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "zoomed in flag quiz",
@@ -116,5 +116,9 @@
     "zoom": 9
    }
   ]
+ },
+ "differentiator": {
+  "kind": "quiz_mechanic",
+  "coreIdea": "Der Titel fragt nach einem bekannten Land, der winzige Ausschnitt lässt es unsicher wirken"
  }
 }

@@ -1549,3 +1549,14 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 ## 2026-12-25 – Konkurrenz-Signal vom Besitzer: Countryball-Map-Short 14 Mio.
 - „THEY CALLED GERMANY WEAK 😤 #countryballs #shorts“ (IMPERIAL), 30,7 s, 1:1: **14 Mio. Views**. Muster: ab 0 s Dialog, durchgehend echte Karte (Bälle auf ihrem Land, Eroberung färbt Fläche), Wort-für-Wort-Untertitel mittig, alle ≈ 2 s neue Aktion, Steigerung Spott → Versprechen → Angriff → Duell, **kein Ende: Freeze + „WHO WINS?“** → Kommentare + nahtloser Loop.
 - Besitzer-Entscheidung: auf dem Mac bauen (Countryball-Engine liegt dort). Auftrag: docs/countryballs/short-who-wins-prompt.md – Folge 1 „THEY CALLED JAPAN TINY“ (Russisch-Japanischer Krieg), Upload 28.12. 18:00 als Zusatz-Slot. Experiment E63.
+
+## 2026-12-25 – STRATEGIE (Besitzer: Audit, 30-Tage-Plan und Guard freigegeben) – GILT AB SOFORT, ERSETZT ALLE ÄLTEREN VORGABEN ZU MENGE, SLOTS UND FORMATEN
+1. **Höchstens 1–2 Shorts pro Tag** (16:00 / 21:00). Es gibt kein Tages-Soll mehr. Ohne gute Idee bleibt der Platz leer. Der Ersatz-Generator ist aus.
+2. **Jede Folge hat einen eigenen Kern**, der auch ohne Ländernamen, Farbe und Titel stimmt. Ein eigenständiges Quiz braucht keine Handlung. Ein neues Land, ein anderer Titel oder andere Farben allein reichen nicht.
+3. **Nie veröffentlichen:** ungeklärte Nutzungsrechte, unbelegte Statistiken („90%“, „1 in 10“, „most people“, „only geniuses“, IQ), eindeutige Duplikate. Der Guard sperrt das (autopilot/monetization/README.md).
+4. **Alle anderen Werte des Guards sind interne Hinweise.** Sie sperren nichts und sind keine Aussage von YouTube. Nie als „von YouTube freigegeben“ oder „monetarisierbar“ darstellen.
+5. **Duelle:** höchstens 1 pro Tag und nur mit eigener Geschichte oder Erklärung. 38 Duelle und 8 Blitz-Folgen sind geparkt (`queue/parked/`), nicht gelöscht. Nicht zurückholen, nur weil ein Platz leer ist.
+6. **Veröffentlichte Videos nicht verändern** (Titel, Beschreibung, Vorschaubild, Sichtbarkeit). Kommentare beantworten bleibt erlaubt.
+7. **Longs:** Ziel 1 hochwertiger Countryball-Film pro Woche, gebaut vom Besitzer. Automatik erst nach bestandenem Engine-Test und seiner Freigabe.
+8. **Keine kostenpflichtigen Dienste, keine Änderungen an Nebenkanälen.**
+9. Plan: autopilot/analytics/content-plan.md. Regel E60 (bekannte Länder zuerst) und die 7-Tage-Regel im selben Format bleiben gültig. Verdicts E55, E57b und E60 nur noch mit den Folgen auswerten, die wirklich gelaufen sind.

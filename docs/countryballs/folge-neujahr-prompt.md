@@ -1,3 +1,5 @@
+> **Korrektur 25.12.2026:** `ismail656565/could-you-pass` ist ein öffentliches Repo. Schritt 6 (Code pushen) nur mit einem privaten Repo ausführen.
+
 # Prompt für Claude Code auf dem Mac: Countryballs-Folge „Midnight Is Broken“
 
 Öffne auf dem Mac den Ordner, in dem „Countryballs vs. a Christmas Zombie Apocalypse!“ entstanden ist, starte dort Claude Code und füge alles unter der Linie ein.

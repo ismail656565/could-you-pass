@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'all | dryrun | comments | playlists | analytics | private | outliers | keywords | competitors'
+        description: 'all | selftest (ohne Upload) | dryrun | comments | playlists | analytics | private | outliers | keywords | competitors'
         required: false
         default: 'all'
       args:
@@ -80,11 +80,11 @@ jobs:
         run: |
           if [ "$MODE" = "keywords" ] || [ "$(date +%u)" = "1" ]; then python autopilot/keywords.py; else echo "nur montags"; fi
 
-      - name: Warteschlange automatisch auffüllen
-        if: env.MODE == 'all'
-        # Ein Fehler beim Auffüllen darf den Upload bereits vorhandener Queue-Einträge nie blockieren.
-        continue-on-error: true
-        run: python autopilot/generate_queue.py
+      # Ersatz-Generator (generate_queue.py) seit 25.12.2026 deaktiviert: lieber kein Video als ein schwaches.
+      - name: Interne Prüfung – Selbsttest
+        if: env.MODE == 'all' || env.MODE == 'selftest'
+        # Schlägt der Selbsttest fehl, wird nichts produziert (Rechte, Statistiken und Duplikate wären ungeprüft)
+        run: python -m unittest tests/test_monetization_guard.py
 
       - name: Kokoro-Stimmenmodell (Cache)
         if: env.MODE != 'comments' && env.MODE != 'outliers' && env.MODE != 'keywords' && env.MODE != 'competitors'
@@ -158,38 +158,30 @@ jobs:
           python autopilot/growth/analytics_v2.py || echo "analytics_v2 fehlgeschlagen"
           python autopilot/growth/retention.py || echo "retention fehlgeschlagen"
 
-      - name: Tagesziel prüfen (2 Shorts, Di/Do/Sa zusätzlich 1 Long)
+      - name: Interner Qualitätsbericht
+        if: env.MODE == 'all'
+        continue-on-error: true
+        run: python autopilot/monetization/guard.py --report
+
+      - name: Obergrenze prüfen (höchstens 2 Shorts, leere Tage sind erlaubt)
         if: env.MODE == 'all'
         run: |
           python - <<'PY'
           import datetime, json
           from pathlib import Path
           today = datetime.date.today().isoformat()
-          counts = {"short": 0, "long": 0}
+          limit = json.loads(Path("autopilot/monetization/config.json").read_text(encoding="utf-8"))["shortsPerDayMax"]
+          n = 0
           for path in Path("autopilot/queue/done").glob("*.json"):
               try:
                   item = json.loads(path.read_text(encoding="utf-8"))
-                  if not item.get("uploaded", {}).get("at", "").startswith(today):
-                      continue
-                  kind = "long" if item.get("story", {}).get("format") == "long" else "short"
-                  counts[kind] += 1
-              except Exception:
+              except ValueError:
                   continue
-          print(f"Today's completed uploads: Shorts={counts['short']}, long={counts['long']}")
-          # Long nur Pflicht, wenn für heute wirklich eins geplant war (Longs pausiert / nach Plan, nicht fest Di/Do/Sa)
-          need_long = 0
-          for path in list(Path("autopilot/queue").glob(f"{today}-*.json")) + list(Path("autopilot/queue/done").glob(f"{today}-*.json")):
-              try:
-                  if json.loads(path.read_text(encoding="utf-8")).get("story", {}).get("format") == "long":
-                      need_long = 1
-              except Exception:
-                  pass
-          if datetime.datetime.utcnow().hour < 7:
-              # Läufe nach Mitternacht (UTC) vor dem Hauptlauf 07:15 UTC: Tagesproduktion hat noch nicht begonnen
-              print("Vor dem Hauptlauf (07:00 UTC) – Tagesziel wird noch nicht geprüft.")
-              raise SystemExit(0)
-          if counts["short"] < 2 or counts["long"] < need_long:
-              raise SystemExit(f"DAILY TARGET NOT MET: expected 2 Shorts and {need_long} long video(s). Workflow must stay red.")
+              if item.get("uploaded", {}).get("at", "").startswith(today) and item.get("story", {}).get("format") != "long":
+                  n += 1
+          print(f"Heute hochgeladen: {n} Shorts (Obergrenze {limit})")
+          if n > limit:
+              raise SystemExit("OBERGRENZE ÜBERSCHRITTEN")
           PY
 
       - name: Ergebnisse zurück ins Repository

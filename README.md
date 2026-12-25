@@ -2,6 +2,8 @@
 
 Remotion-Vorlagen (Layouts `comic`, `neon`, `tvshow`, `stick` = 2D-Strichmännchen und `atlas` = Druck-/Atlas-Look, Standard für Shorts; dazu das Karten-Short `TrueSize`) + Autopilot.
 
+> **Stand 25.12.2026:** höchstens 1–2 Shorts pro Tag, kein Ersatz-Generator, interner Guard im Beobachtungsmodus. Maßgeblich ist [autopilot/monetization/README.md](autopilot/monetization/README.md). Die Zeiten unten sind älter.
+
 ## Ablauf (vollautomatisch)
 1. **09:45 (Claude):** wertet `autopilot/analytics/report.json` aus, schreibt Erkenntnisse in `autopilot/analytics/learnings.md` und legt ein neues Quiz als JSON in `autopilot/queue/`.
 2. **16:00 (GitHub Action `Quiz Autopilot`):** Stimme über ElevenLabs → Rendern mit Remotion → Upload auf YouTube → neue Zahlen holen → alles zurück ins Repository.

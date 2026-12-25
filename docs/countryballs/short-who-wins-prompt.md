@@ -1,3 +1,5 @@
+> **Verschoben (Besitzer, 25.12.2026): bitte noch nicht umsetzen.** Der Aufbau ist zu nah am Vorbild und braucht ein eigenes Ende. Außerdem ist dieses Repo öffentlich: den Engine-Code nicht hierher pushen, sondern in ein privates Repo.
+
 # Prompt für Claude Code auf dem Mac: Countryball-Short „WHO WINS?“ (Serie, Folge 1)
 
 Vorbild: „THEY CALLED GERMANY WEAK 😤 #countryballs #shorts“ (Kanal IMPERIAL) mit **14 Mio. Views** (Besitzer, 25.12.2026).

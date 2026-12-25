@@ -1,0 +1,27 @@
+{
+ "_doc": "Interne Werte. Sie stammen von uns, nicht von YouTube. Änderungen nur nach Freigabe des Besitzers.",
+ "channel": "couldyoupass",
+ "mode": "observe",
+ "shortsPerDayMax": 2,
+ "shortSlots": ["16:00", "21:00"],
+ "fallbackGenerator": false,
+ "modifyPublishedVideos": false,
+ "longform": {
+  "targetPerWeek": 1,
+  "automaticProduction": false,
+  "engineTestPassed": false,
+  "engineTestEvidence": "",
+  "ownerApprovedAt": ""
+ },
+ "warnings": {
+  "_doc": "NUR Warnwerte (Besitzer 25.12.2026). Sie sperren nichts und ändern keine Reihenfolge.",
+  "textSimilarity": 0.40,
+  "reusedTaskShare": 0.50,
+  "novelty": 0.35,
+  "lookShare14Days": 0.34,
+  "explainWordsPerRound": 3
+ },
+ "duelTypes": ["flagduel"],
+ "allowedRecurring": ["Intro", "Outro", "Figuren", "Kanalstimme", "Schrift", "Rundenzahl"],
+ "sensitiveTerms": ["war", "killed", "murder", "genocide", "holocaust", "terror", "bomb", "suicide", "cancer", "vaccine", "invest", "election"]
+}

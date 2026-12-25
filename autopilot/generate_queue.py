@@ -1,4 +1,6 @@
-"""Fill an empty production queue with a fresh, curated quiz Short.
+"""DEAKTIVIERT seit 25.12.2026 (Besitzer): füllt keine Lücken mehr. Schalter: monetization/config.json "fallbackGenerator".
+
+Fill an empty production queue with a fresh, curated quiz Short.
 
 No paid AI API is required. Questions are curated locally; used questions are
 held back for 14 days. If the bank is exhausted, fail loudly rather than
@@ -358,7 +360,17 @@ def ensure_queue():
 
     print("Queue prepared for remaining daily target. Shorts use one-question templates; long video uses the 50-question template. No paid AI/API used.", flush=True)
 
+def enabled():
+    try:
+        return json.loads((AP / "monetization" / "config.json").read_text(encoding="utf-8")).get("fallbackGenerator") is True
+    except (OSError, ValueError):
+        return False
+
+
 if __name__ == "__main__":
+    if not enabled():
+        print("Ersatz-Generator ist deaktiviert. Keine Folge erzeugt.", flush=True)
+        sys.exit(0)
     try:
         ensure_queue()
     except Exception as exc:

@@ -26,6 +26,7 @@ AP = ROOT / 'autopilot'
 QUEUE = AP / 'queue'
 DONE = QUEUE / 'done'
 FAILED = QUEUE / 'failed'
+REVIEW = QUEUE / 'review'
 ANALYTICS = AP / 'analytics'
 LOG = AP / 'log.txt'
 SR = 44100
@@ -388,13 +389,65 @@ def build_audio(item, out_mp3):
 
 # ---------------------------------------------------------------- Upload
 PUBLISH_AT = {'short': '16:00', 'long': '14:00'}  # deutsche Uhrzeit
-SHORT_SLOTS = ['12:00', '16:00', '21:00']  # ab 2.12.: zurück auf 3 Shorts/Tag (30.11.-Shorts n. 1 T nur 0,9–1,4k = > 30 % unter Vorwoche, Abos +8 in 13 h)
+# Besitzer 25.12.2026: höchstens 1–2 hochwertige Shorts pro Tag, leere Tage sind erlaubt (autopilot/monetization/README.md)
+SHORT_SLOTS = ['16:00', '21:00']
+# alt: SHORT_SLOTS = ['12:00', '16:00', '21:00']  # ab 2.12.: zurück auf 3 Shorts/Tag (30.11.-Shorts n. 1 T nur 0,9–1,4k = > 30 % unter Vorwoche, Abos +8 in 13 h)
 # alt: SHORT_SLOTS = ['12:00', '15:00', '18:00', '21:00']  # ab 3.12.: ≥ 3 h Abstand (FD #8 16:00 nur 37 Views n. 14 h, 2 h nach Upside Down 14:00)
 # alt:  # 4 Shorts pro Tag – Besitzer 28.11.: Fokus 3 Mio. Shorts-Views; Longs Di/Do/Sa 14:00 parallel
 PER_DAY = {'short': len(SHORT_SLOTS), 'long': 1}
 # Lange Videos nur noch an festen Tagen (0 = Montag): Di, Do, Sa. Grund (09.11.): 20 tägliche Longs seit 22.10.
 # mit 0–14 Views – lieber 3 starke pro Woche als 7 gleichförmige; spart außerdem Action-Minuten.
+# Seit 25.12.2026 nicht mehr benutzt: Longs = 1 Countryball-Film pro Woche, automatisch erst nach Engine-Test + Freigabe (long_allowed)
 LONG_DAYS = {1, 3, 5}  # 28.11. kurz pausiert, Besitzer: Longs laufen parallel weiter (Chance auf Ausreißer)
+
+
+def modify_published():
+    """Dürfen Titel, Beschreibung, Vorschaubild oder Sichtbarkeit bereits hochgeladener Videos geändert werden? (Besitzer 25.12.: nein)"""
+    try:
+        from monetization import guard
+        return guard.config().get('modifyPublishedVideos') is True
+    except Exception as ex:
+        log('Monetization-Konfiguration nicht lesbar – veröffentlichte Videos bleiben unverändert:', str(ex)[:120])
+        return False
+
+
+def long_allowed(today):
+    """(True, '') nur wenn die Countryball-Engine getestet und die Automatik freigegeben ist und diese Woche noch kein Long lief"""
+    try:
+        from monetization import longform
+        return longform.allowed(today, DONE)
+    except Exception as ex:
+        return False, f'Prüfung nicht möglich ({type(ex).__name__})'
+
+
+def guard_check(item, name, stage):
+    """Interne Prüfung (autopilot/monetization): True = darf weiter. Sperrt nur ungeklärte Rechte, unbelegte Statistiken und
+    eindeutige Duplikate; alles andere sind Hinweise im Log. Keine Aussage über eine Entscheidung von YouTube."""
+    try:
+        from monetization import guard
+        res = guard.check(item, guard.history(DONE))
+    except Exception as ex:
+        res = {'status': 'gesperrt', 'blocks': [f'Prüfung nicht möglich: {type(ex).__name__}: {ex}'], 'warnings': [], 'metrics': {}}
+        guard = None
+    item['guard'] = {'stage': stage, 'at': dt.datetime.now().isoformat(timespec='minutes'), 'status': res['status'],
+                     'blocks': res['blocks'], 'warnings': res['warnings'], 'metrics': res['metrics'],
+                     'note': 'interne Einschätzung, keine Freigabe durch YouTube'}
+    log(f"Interne Prüfung ({stage}) {name}: {res['status']}" + (' – ' + '; '.join(res['blocks'] or res['warnings']) if res['blocks'] or res['warnings'] else ''))
+    try:
+        guard and guard.record(name, stage, res)
+    except Exception as ex:
+        log('Prüfprotokoll nicht geschrieben:', str(ex)[:120])
+    return not res['blocks']
+
+
+def to_review(p, item):
+    """gesperrte Folge zurücklegen (nicht löschen): autopilot/queue/review/, Gründe stehen in item['guard']"""
+    original = json.loads(p.read_text(encoding='utf-8'))
+    original['guard'] = item['guard']
+    REVIEW.mkdir(parents=True, exist_ok=True)
+    (REVIEW / p.name).write_text(json.dumps(original, indent=1, ensure_ascii=False), encoding='utf-8')
+    p.unlink()
+    log(f'{p.name} liegt zur Klärung in queue/review/')
 
 
 def long_day(day=None):
@@ -603,13 +656,6 @@ def upload(item, mp4):
 
 
 # ---------------------------------------------------------------- Ablauf
-def item_force(p):
-    try:
-        return bool(json.loads(p.read_text(encoding='utf-8')).get('force'))
-    except Exception:
-        return False
-
-
 def fmt_of(item):
     return 'long' if item.get('story', {}).get('format') == 'long' else 'short'
 
@@ -662,6 +708,8 @@ def thumb_score(a, vid, start, end):
 
 def thumb_rotate():
     """Automatischer Thumbnail-Test für lange Videos: jede Variante ~3 Tage, danach die beste behalten"""
+    if not modify_published():
+        return
     from googleapiclient.http import MediaFileUpload
     TEST_DAYS, MIN_IMPR, MAX_DAYS = 4, 200, 8  # Analytics hängt 2–3 Tage hinterher
     today = dt.date.today()
@@ -950,6 +998,9 @@ def qa_check(mp4, item):
 def produce_one(p):
     item = json.loads(p.read_text(encoding='utf-8'))
     name = item['id']
+    if not guard_check(item, name, 'vor dem Rendern'):
+        to_review(p, item)
+        return False
     log(f'Produziere {name} ({fmt_of(item)})')
     try:
         story = item['story']
@@ -1027,6 +1078,9 @@ def produce_one(p):
             raise RuntimeError('Rendern fehlgeschlagen: ' + (r.stdout[-1500:] + r.stderr[-1500:]).replace('\n', ' | '))
         log('Gerendert')
         qa_check(mp4, item)
+        if not guard_check(item, name, 'vor dem Hochladen'):
+            to_review(p, item)
+            return False
         try:  # Modus: Repo-Variable TIKTOK_MODE, sonst autopilot/tiktok/mode.txt, sonst aus
             tiktok_mode = (os.environ.get('TIKTOK_MODE') or (AP / 'tiktok' / 'mode.txt').read_text(encoding='utf-8')).strip().lower()
         except OSError:
@@ -1088,6 +1142,7 @@ def produce_one(p):
         DONE.mkdir(exist_ok=True)
         (DONE / p.name).write_text(json.dumps(item, indent=1, ensure_ascii=False), encoding='utf-8')
         p.unlink()
+        return True
     except Exception:
         error = traceback.format_exc()
         log('FEHLER:', error)
@@ -1105,32 +1160,14 @@ def queue_due(p, today):
 
 
 def produce():
-    """pro Tag höchstens 1 Short und 1 langes Video (außer "force": true)"""
+    """pro Tag höchstens PER_DAY Shorts; Longs nur nach Engine-Freigabe. Gesperrte Folgen werden zurückgelegt, die nächste rückt nach."""
     QUEUE.mkdir(parents=True, exist_ok=True)
     items = sorted(p for p in QUEUE.glob('*.json'))
     today = dt.date.today().isoformat()
     if not items:
-        # A scheduled backup run can happen after the main run already met
-        # the daily target. Treat that as success, not as a broken workflow.
-        done_counts = {'short': 0, 'long': 0}
-        for d in DONE.glob('*.json'):
-            try:
-                di = json.loads(d.read_text(encoding='utf-8'))
-                if di.get('uploaded', {}).get('at', '').startswith(today):
-                    kind = fmt_of(di)
-                    done_counts[kind] = done_counts.get(kind, 0) + 1
-            except Exception:
-                pass
-        if done_counts.get('short', 0) >= PER_DAY['short'] and done_counts.get('long', 0) >= (PER_DAY['long'] if long_day() else 0):
-            log(f"Daily target already completed (Shorts={done_counts['short']}, long={done_counts['long']}); nothing left to produce.")
-            return
-        message = (
-            'FATAL: Warteschlange leer, obwohl das Tagesziel nicht erreicht ist. '
-            'Der automatische Queue-Generator hat keine Quiz-Datei bereitgestellt. '
-            'Prüfe den vorherigen Generierungsschritt und autopilot/queue/.'
-        )
-        log(message)
-        raise RuntimeError(message)
+        # Besitzer 25.12.2026: lieber kein Video als ein schwaches – eine leere Warteschlange ist kein Fehler
+        log('Warteschlange leer – heute kein weiteres Video.')
+        return
     done_today = {}
     for d in DONE.glob('*.json'):
         try:
@@ -1146,10 +1183,12 @@ def produce():
                 log(f'Kein {f}-Video in der Warteschlange.')
                 break
             n = done_today.get(f, 0)
-            if f == 'long' and not long_day() and not item_force(cand[0]):
-                log('Heute kein Long-Tag (Di/Do/Sa) – langes Video bleibt in der Warteschlange.')
-                break
-            if n >= PER_DAY[f] and not item_force(cand[0]):
+            if f == 'long':
+                ok, why = long_allowed(today)
+                if not ok:
+                    log(f'Langes Video bleibt in der Warteschlange: {why}')
+                    break
+            if n >= PER_DAY[f]:  # gilt auch für "force": die Obergrenze ist fest
                 log(f'Heute schon {n} {f}-Video(s) hochgeladen – nächstes morgen.')
                 break
             if f == 'short' and n < len(SHORT_SLOTS):
@@ -1157,10 +1196,15 @@ def produce():
                 if not it.get('publishAt'):
                     it['publishAt'] = SHORT_SLOTS[n]
                     cand[0].write_text(json.dumps(it, ensure_ascii=False, indent=1), encoding='utf-8')
-            produce_one(cand[0])
+            if not produce_one(cand[0]):
+                if cand[0].exists():
+                    break
+                continue  # intern gesperrt und zurückgelegt → nächste fällige Folge prüfen
             done_today[f] = n + 1
             if cand[0].exists():  # nicht verschoben (Fehler) → nicht endlos wiederholen
                 break
+    if not modify_published():
+        return
     try:
         link_short_to_long(today)
     except Exception as ex:
@@ -1382,6 +1426,8 @@ def competitors(max_channels=25, days=60):
 def retitle_pending():
     # Titel/Vorschaubild bereits hochgeladener Videos ändern: autopilot/retitle.json
     # [{"videoId": "...", "title": "...", "thumb": "autopilot/thumbs_custom/x.jpg"}] – erledigte bekommen "done"
+    if not modify_published():
+        return
     rp = AP / 'retitle.json'
     jobs = json.loads(rp.read_text(encoding='utf-8')) if rp.exists() else []
     from googleapiclient.http import MediaFileUpload
@@ -1439,6 +1485,11 @@ def main():
         analytics()
     elif cmd == 'produce':
         produce()
+    elif cmd == 'selftest':
+        # prüft nur die Warteschlange und schreibt den internen Bericht: kein Render, kein Upload
+        from monetization import guard
+        q = guard.write_report()
+        log(f"Selbsttest: {len(q)} Folgen geprüft, {sum(bool(r['blocks']) for *_, r in q)} gesperrt, höchstens {PER_DAY['short']} Shorts pro Tag")
     elif cmd == 'comments':
         try:
             retitle_pending()
@@ -1448,6 +1499,9 @@ def main():
         viewer_interaction()
     elif cmd == 'private':
         # Videos auf privat stellen (z. B. versehentliche Doppel-Uploads): python autopilot.py private ID1 ID2
+        if not modify_published():
+            log('Abgebrochen: Veröffentlichte Videos werden nicht verändert (monetization/config.json, modifyPublishedVideos).')
+            return
         y = yt()
         for vid in sys.argv[2:]:
             v = y.videos().list(part='status', id=vid).execute()['items'][0]
