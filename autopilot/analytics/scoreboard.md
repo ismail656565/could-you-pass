@@ -1,38 +1,38 @@
-# Scoreboard – Stand 2026-12-25T06:28 (458 Abos)
+# Scoreboard – Stand 2026-12-25T14:48 (465 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (81 Videos)
+## Shorts (79 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 80 | 3172 | 2330 | 14261 | 54.6 | 83.3 | 391.0 |
+| 3 Fragen | 78 | 3050 | 2264 | 14263 | 54.5 | 83.0 | 359.0 |
 | Ersatz-Generator (1 Frage) | 1 | 0 | 0 | 0 | – | – | 0 |
 
 ### Shorts nach Thema/Titeltyp
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 77 | 3217 | 2334 | 14261 | 54.5 | 83.4 | 376.0 |
-| WHO'S IN THE DARK? | 3 | 2032 | 2114 | 2506 | 57.7 | 80.1 | 15.0 |
+| – | 75 | 3091 | 2271 | 14263 | 54.3 | 83.1 | 344.0 |
+| WHO'S IN THE DARK? | 3 | 2031 | 2113 | 2506 | 57.7 | 80.1 | 15.0 |
 | TRIVIA | 1 | 0 | 0 | 0 | – | – | 0 |
 
 ### Shorts nach Layout
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 80 | 3172 | 2330 | 14261 | 54.6 | 83.3 | 391.0 |
+| comic | 78 | 3050 | 2264 | 14263 | 54.5 | 83.0 | 359.0 |
 | exam | 1 | 0 | 0 | 0 | – | – | 0 |
 
 ### Shorts nach Musik
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| brain-pulse.wav | 2 | 7806 | 7806 | 8844 | 55.4 | 94.2 | 42.0 |
-| game-show.wav | 8 | 3107 | 2551 | 8685 | 56.9 | 89.8 | 63.0 |
-| music-tension.wav | 67 | 3101 | 2327 | 14261 | 54.7 | 83.4 | 281.0 |
+| brain-pulse.wav | 1 | 8844 | 8844 | 8844 | 55.3 | 95.6 | 35.0 |
+| game-show.wav | 6 | 2279 | 2318 | 5416 | 56.2 | 89.5 | 38.0 |
+| music-tension.wav | 68 | 3086 | 2299 | 14263 | 54.7 | 83.4 | 281.0 |
 | ladder-groove.wav | 1 | 1894 | 1894 | 1894 | 44.4 | 64.2 | 1.0 |
 | – | 3 | 1220 | 1183 | 1421 | 50.2 | 65.0 | 4.0 |
 
@@ -40,28 +40,28 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 15:00 | 2 | 9553 | 9553 | 10496 | 52.7 | 93.5 | 43.0 |
-| 12:00 | 25 | 3715 | 2564 | 8844 | 54.9 | 84.1 | 145.0 |
-| 18:00 | 3 | 4008 | 2506 | 8270 | 54.7 | 77.7 | 25.0 |
-| 21:00 | 25 | 2441 | 2174 | 5416 | 56.9 | 81.7 | 98.0 |
-| 16:00 | 24 | 2731 | 2098 | 14261 | 51.7 | 83.9 | 69.0 |
+| 15:00 | 2 | 9554 | 9554 | 10496 | 52.7 | 93.5 | 43.0 |
+| 18:00 | 3 | 4009 | 2506 | 8269 | 54.7 | 77.7 | 25.0 |
+| 12:00 | 25 | 3526 | 2424 | 8844 | 54.9 | 83.7 | 138.0 |
+| 21:00 | 24 | 2439 | 2110 | 5416 | 56.8 | 81.4 | 89.0 |
+| 16:00 | 23 | 2473 | 2081 | 14263 | 51.5 | 83.5 | 53.0 |
 | 14:00 | 2 | 1609 | 1609 | 2032 | 56.4 | 84.2 | 11.0 |
 
 ### Top 8 Shorts
 
-- 14261 Views · stayed 0.486 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #6: Spot the Real India – Can You Get 4/4? 🙃 #shorts
+- 14263 Views · stayed 0.486 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #6: Spot the Real India – Can You Get 4/4? 🙃 #shorts
 - 10496 Views · stayed 0.536 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts
 - 8844 Views · stayed 0.553 · 3 Fragen · comic · brain-pulse.wav · Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts
-- 8685 Views · stayed 0.58 · 3 Fragen · comic · game-show.wav · Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts
-- 8610 Views · stayed 0.518 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts
+- 8611 Views · stayed 0.518 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts
 - 8469 Views · stayed 0.547 · 3 Fragen · comic · music-tension.wav · Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts
-- 8270 Views · stayed 0.567 · 3 Fragen · comic · music-tension.wav · Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts
+- 8269 Views · stayed 0.567 · 3 Fragen · comic · music-tension.wav · Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts
 - 7790 Views · stayed 0.528 · 3 Fragen · comic · music-tension.wav · Flag Quiz #13: Which One Is Finland? The Last One Is Brutal 🌍 #shorts
+- 7320 Views · stayed 0.504 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #11: Spot the Real South Korea – Can You Get 4/4? 🙃 #shorts
 
 ### Flop 5 Shorts
 
 - 1094 Views · 3 Fragen · Black and White Flag Quiz #1: Can You Get 4/4? ⚫⚪ #shorts
-- 1057 Views · 3 Fragen · Flag Detective #2: Can You Solve All 5 Cases? 🔎 #shorts
+- 1055 Views · 3 Fragen · Flag Detective #2: Can You Solve All 5 Cases? 🔎 #shorts
 - 147 Views · 3 Fragen · Flag Quiz #10: Which One Is El Salvador? The Last One Is Brutal 🌍 #shorts
 - 102 Views · 3 Fragen · Flag Quiz #8: Which One Is Moldova? The Last One Is Brutal 🌍 #shorts
 - 0 Views · Ersatz-Generator (1 Frage) · Which 1965 film features the von Trapp family? 🤯 #shorts

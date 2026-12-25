@@ -1,12 +1,13 @@
-# Zuschauer-Kommentare – Stand 2026-12-25 06:28
+# Zuschauer-Kommentare – Stand 2026-12-25 14:48
 
-Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 6 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
 
 | Video | Score |
 |---|---|
+| Flag Quiz: Which Color Is Wrong? #9 Spot the Real India 🎨 #s | 4/4 |
 | Flag Blitz #2: How Many of These 8 Flags Can You Name? ⚡ #sh | 8/8 |
 | Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡ #shorts | 8/8 |
 | Flag Quiz: Which Color Is Wrong? #8 Spot the Real Jamaica 🎨  | 4/4 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Zd0TLx5-ehA | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
-| Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 
 ## WUNSCH (1)
 
@@ -50,6 +50,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (43)
 
+- 2026-12-25 · Flag Quiz: Which Color Is Wrong? #9 Spot the Real  · @bassiecassiey · id `Ugw2F1YWeGjQ0eO7-pN4AaABAg`  
+  „4/4“
 - 2026-12-23 · Flag Blitz #2: How Many of These 8 Flags Can You N · @TheShahwaizCrew · id `Ugxi5XBLG3geB8hdiHd4AaABAg`  
   „8/8“
 - 2026-12-23 · Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  · @joelramirez4773 · id `Ugw7jSrOBGDQA0LmgA14AaABAg`  
@@ -134,11 +136,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @AxialDash · id `Ugz2jkWpaFIzZ_YBVHl4AaABAg`  
   „4/4 Ez“
-- 2026-12-04 · Missing Symbol Flag Quiz #7: Spot the Real Argenti · @HiHi-jq1bs · id `Ugy6rW_i-8Cv_utGzPp4AaABAg`  
-  „4/4🎉“
 
-## SONSTIGES (84)
+## SONSTIGES (83)
 
+- 2026-12-25 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @FayzAlimov-p7j · id `UgyqUoDfcphsy-9KQd94AaABAg`  
+  „Morocco!!“
 - 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @Sabbycooks · id `UgwEy-3FkitD_Am46T54AaABAg`  
   „Portugal and sui for ronaldo😊“
 - 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AmeeranBibi-r8x · id `UgzU0KSnmhqtpudzuEp4AaABAg`  
@@ -257,5 +259,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @HanaHenry-b5w · id `UgwYJO1-iRu6CqrGq2d4AaABAg`  
   „👉👈👉👈“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @aanisa_8245-i4x · id `Ugx5FENQSC53jw-NpU14AaABAg`  
-  „Australia is right here“

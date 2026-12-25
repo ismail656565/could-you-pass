@@ -2,6 +2,9 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-25 | [Test Your IQ In 8 Minutes , Are You Genius?](wOxK-VLbxoc.md) | Clear Think  | 97,842 | 67.1 |
+| 2026-12-25 | [Wales and Ireland: A Geography Mix-Up #shorts](nCEloh93RHk.md) | FlameTimer | 49,937 | 4.4 |
+| 2026-12-25 | [Really? #smart #school #learn #testandlearn #generalknowledge #student](C2SKvwGwPm4.md) | Your.bummy.quizzes | 164,578 | 3.6 |
 | 2026-12-24 | [A Simple Division Question Becomes a Struggle #shorts](bpvF5nezo1Y.md) | FlameTimer | 50,385 | 4.3 |
 | 2026-12-23 | [The Past Tense That Sounds Wrong #shorts](vyYooMPZSog.md) | FlameTimer | 42,512 | 3.7 |
 | 2026-12-23 | [Identify the pictured melody](99795mRLeR4.md) | Chauncey Asks | 988,471 | 3.6 |
