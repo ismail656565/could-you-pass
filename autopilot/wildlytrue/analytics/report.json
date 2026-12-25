@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T12:15",
+ "fetched": "2026-12-25T16:52",
  "channel": "WILDLY TRUE",
  "subscribers": "62",
  "audience": {
@@ -135,13 +135,37 @@
  },
  "videos": [
   {
+   "id": "cOclG32a5m4",
+   "title": "Atari's Name Is a Warning From a Much Older Game ⚫ #shorts",
+   "published": "2026-12-25T12:17:08Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 26,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "TJXvpfVlOO0",
    "title": "What If the Sun Vanished? You'd Have 8 Minutes. ☀️ #shorts",
    "published": "2026-12-24T17:00:12Z",
    "retention": [],
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "1387",
+   "publicViews": "1395",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +189,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "74",
+   "publicViews": "79",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -199,7 +223,7 @@
     "YT_SEARCH": 1
    },
    "durationSec": 32,
-   "publicViews": "42",
+   "publicViews": "43",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1314,7 +1338,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 25,
-   "publicViews": "1091",
+   "publicViews": "1093",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2959,508 +2983,6 @@
    "likes": 3,
    "comments": 1,
    "subscribersGained": 0,
-   "retention": [
-    [
-     0.01,
-     1.105,
-     0.372
-    ],
-    [
-     0.02,
-     1.099,
-     0.339
-    ],
-    [
-     0.03,
-     1.077,
-     0.306
-    ],
-    [
-     0.04,
-     1.066,
-     0.274
-    ],
-    [
-     0.05,
-     1.055,
-     0.247
-    ],
-    [
-     0.06,
-     1.055,
-     0.224
-    ],
-    [
-     0.07,
-     1.044,
-     0.205
-    ],
-    [
-     0.08,
-     1.044,
-     0.19
-    ],
-    [
-     0.09,
-     1.044,
-     0.178
-    ],
-    [
-     0.1,
-     1.039,
-     0.169
-    ],
-    [
-     0.11,
-     1.033,
-     0.161
-    ],
-    [
-     0.12,
-     1.039,
-     0.154
-    ],
-    [
-     0.13,
-     1.039,
-     0.149
-    ],
-    [
-     0.14,
-     0.967,
-     0.144
-    ],
-    [
-     0.15,
-     0.928,
-     0.14
-    ],
-    [
-     0.16,
-     0.884,
-     0.137
-    ],
-    [
-     0.17,
-     0.856,
-     0.134
-    ],
-    [
-     0.18,
-     0.829,
-     0.132
-    ],
-    [
-     0.19,
-     0.762,
-     0.13
-    ],
-    [
-     0.2,
-     0.702,
-     0.129
-    ],
-    [
-     0.21,
-     0.663,
-     0.128
-    ],
-    [
-     0.22,
-     0.657,
-     0.127
-    ],
-    [
-     0.23,
-     0.646,
-     0.127
-    ],
-    [
-     0.24,
-     0.63,
-     0.127
-    ],
-    [
-     0.25,
-     0.608,
-     0.127
-    ],
-    [
-     0.26,
-     0.58,
-     0.127
-    ],
-    [
-     0.27,
-     0.547,
-     0.128
-    ],
-    [
-     0.28,
-     0.547,
-     0.128
-    ],
-    [
-     0.29,
-     0.525,
-     0.129
-    ],
-    [
-     0.3,
-     0.514,
-     0.13
-    ],
-    [
-     0.31,
-     0.497,
-     0.131
-    ],
-    [
-     0.32,
-     0.475,
-     0.131
-    ],
-    [
-     0.33,
-     0.431,
-     0.132
-    ],
-    [
-     0.34,
-     0.42,
-     0.133
-    ],
-    [
-     0.35,
-     0.409,
-     0.134
-    ],
-    [
-     0.36,
-     0.398,
-     0.135
-    ],
-    [
-     0.37,
-     0.387,
-     0.136
-    ],
-    [
-     0.38,
-     0.376,
-     0.137
-    ],
-    [
-     0.39,
-     0.37,
-     0.137
-    ],
-    [
-     0.4,
-     0.365,
-     0.138
-    ],
-    [
-     0.41,
-     0.365,
-     0.138
-    ],
-    [
-     0.42,
-     0.354,
-     0.139
-    ],
-    [
-     0.43,
-     0.354,
-     0.139
-    ],
-    [
-     0.44,
-     0.354,
-     0.139
-    ],
-    [
-     0.45,
-     0.343,
-     0.139
-    ],
-    [
-     0.46,
-     0.331,
-     0.139
-    ],
-    [
-     0.47,
-     0.331,
-     0.138
-    ],
-    [
-     0.48,
-     0.331,
-     0.138
-    ],
-    [
-     0.49,
-     0.326,
-     0.138
-    ],
-    [
-     0.5,
-     0.315,
-     0.137
-    ],
-    [
-     0.51,
-     0.309,
-     0.137
-    ],
-    [
-     0.52,
-     0.282,
-     0.136
-    ],
-    [
-     0.53,
-     0.282,
-     0.135
-    ],
-    [
-     0.54,
-     0.282,
-     0.135
-    ],
-    [
-     0.55,
-     0.282,
-     0.134
-    ],
-    [
-     0.56,
-     0.276,
-     0.134
-    ],
-    [
-     0.57,
-     0.276,
-     0.133
-    ],
-    [
-     0.58,
-     0.276,
-     0.133
-    ],
-    [
-     0.59,
-     0.271,
-     0.133
-    ],
-    [
-     0.6,
-     0.26,
-     0.133
-    ],
-    [
-     0.61,
-     0.254,
-     0.132
-    ],
-    [
-     0.62,
-     0.254,
-     0.132
-    ],
-    [
-     0.63,
-     0.254,
-     0.133
-    ],
-    [
-     0.64,
-     0.254,
-     0.133
-    ],
-    [
-     0.65,
-     0.254,
-     0.135
-    ],
-    [
-     0.66,
-     0.249,
-     0.137
-    ],
-    [
-     0.67,
-     0.243,
-     0.139
-    ],
-    [
-     0.68,
-     0.243,
-     0.143
-    ],
-    [
-     0.69,
-     0.243,
-     0.148
-    ],
-    [
-     0.7,
-     0.238,
-     0.154
-    ],
-    [
-     0.71,
-     0.232,
-     0.161
-    ],
-    [
-     0.72,
-     0.232,
-     0.17
-    ],
-    [
-     0.73,
-     0.232,
-     0.18
-    ],
-    [
-     0.74,
-     0.226,
-     0.191
-    ],
-    [
-     0.75,
-     0.221,
-     0.204
-    ],
-    [
-     0.76,
-     0.221,
-     0.216
-    ],
-    [
-     0.77,
-     0.204,
-     0.23
-    ],
-    [
-     0.78,
-     0.193,
-     0.243
-    ],
-    [
-     0.79,
-     0.193,
-     0.255
-    ],
-    [
-     0.8,
-     0.188,
-     0.267
-    ],
-    [
-     0.81,
-     0.182,
-     0.278
-    ],
-    [
-     0.82,
-     0.177,
-     0.288
-    ],
-    [
-     0.83,
-     0.166,
-     0.298
-    ],
-    [
-     0.84,
-     0.166,
-     0.306
-    ],
-    [
-     0.85,
-     0.166,
-     0.314
-    ],
-    [
-     0.86,
-     0.166,
-     0.321
-    ],
-    [
-     0.87,
-     0.166,
-     0.327
-    ],
-    [
-     0.88,
-     0.166,
-     0.333
-    ],
-    [
-     0.89,
-     0.155,
-     0.338
-    ],
-    [
-     0.9,
-     0.155,
-     0.342
-    ],
-    [
-     0.91,
-     0.138,
-     0.346
-    ],
-    [
-     0.92,
-     0.138,
-     0.348
-    ],
-    [
-     0.93,
-     0.133,
-     0.349
-    ],
-    [
-     0.94,
-     0.127,
-     0.35
-    ],
-    [
-     0.95,
-     0.127,
-     0.349
-    ],
-    [
-     0.96,
-     0.127,
-     0.347
-    ],
-    [
-     0.97,
-     0.127,
-     0.345
-    ],
-    [
-     0.98,
-     0.116,
-     0.342
-    ],
-    [
-     0.99,
-     0.116,
-     0.339
-    ],
-    [
-     1,
-     0.116,
-     0.336
-    ]
-   ],
    "trafficSources": {
     "SHORTS": 611,
     "YT_SEARCH": 13,
@@ -3645,12 +3167,6 @@
    "likes": 8,
    "comments": 1,
    "subscribersGained": 3,
-   "trafficSources": {
-    "SHORTS": 1174,
-    "YT_SEARCH": 30,
-    "YT_OTHER_PAGE": 2,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 23,
    "publicViews": "1206",
    "status": {
@@ -6165,36 +5681,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.345
-  },
-  {
-   "id": "mqnoJHHuR48",
-   "title": "This Airbus Ran Out of Fuel Over the ATLANTIC #shorts",
-   "published": "2026-09-19T09:07:28Z",
-   "views": 1262,
-   "engagedViews": 562,
-   "averageViewDuration": 20,
-   "averageViewPercentage": 79.79,
-   "likes": 12,
-   "comments": 0,
-   "subscribersGained": 0,
-   "durationSec": 26,
-   "publicViews": "1262",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.445
   }
  ]
 }
