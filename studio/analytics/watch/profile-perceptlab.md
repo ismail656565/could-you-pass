@@ -1,0 +1,64 @@
+# Messprofil perceptlab
+
+Automatisch von `autopilot/watch.py`. Gemessen = YouTube-Zahl, Rechnung = daraus abgeleitet, Hypothese = ungeprüft.
+
+## Gemessen (Median je Messpunkt)
+
+Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, deshalb die Zeilen nicht als Verlauf lesen.
+
+| Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| Short | 24h | 31 | 431 | 81.97 | 23 | 0 | – | – | ja |
+| Short | 48h | 30 | 461 | 81.6 | 22 | 0 | – | – | ja |
+| Short | 7d | 25 | 440 | 80.52 | 22 | 0 | – | – | ja |
+
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 93 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 1 %, SUBSCRIBER 0 %, EXT_URL 0 %
+
+## Rechnung: steilste Abbrüche
+
+| Video | Punkt | Aufrufe | Abbruch | gesprochen |
+|---|---|---:|---|---|
+| Stare at This Red Candy Cane for 20 Seconds. Then  | 24h | 1001 | 1.4 s (−11.0) | Stare at the dot on the candy cane. Don't blink. |
+| Stare at This Red Candy Cane for 20 Seconds. Then  | 24h | 1001 | 5.4 s (−4.6) | Stare at the dot on the candy cane. Don't blink. |
+| Stairs Going Up or Down? What Did You See First? # | 48h | 1039 | 6.9 s (−3.1) | What did you see first? Stairs going up, or hanging down? |
+| Stairs Going Up or Down? What Did You See First? # | 48h | 1039 | 9.9 s (−1.9) | What did you see first? Stairs going up, or hanging down? |
+| Can You Make the Ferris Wheel Spin Backwards? Spin | 48h | 1004 | 4.6 s (−2.7) | Make the wheel spin the other way. Just with your mind. |
+| Can You Make the Ferris Wheel Spin Backwards? Spin | 48h | 1004 | 1.2 s (−2.7) | Make the wheel spin the other way. Just with your mind. |
+| Stare at This Orange Snowflake for 20 Seconds. The | 48h | 443 | 1.4 s (−8.7) | Stare at the dot in the snowflake. Don't blink. |
+| Stare at This Orange Snowflake for 20 Seconds. The | 48h | 443 | 28.4 s (−3.7) | Now look at the white. What colour is the snowflake now? |
+| Stare at This Green Tree for 20 Seconds. Then Look | 48h | 1441 | 1.4 s (−8.3) | Stare at the dot on the tree. Don't blink. |
+| Stare at This Green Tree for 20 Seconds. Then Look | 48h | 1441 | 4.8 s (−4.1) | Stare at the dot on the tree. Don't blink. |
+| Stare at This Blue Cat for 20 Seconds. Then Look a | 48h | 1417 | 1.4 s (−9.9) | Stare at the dot on the cat. Don't blink. |
+| Stare at This Blue Cat for 20 Seconds. Then Look a | 48h | 1417 | 4.8 s (−3.3) | Stare at the dot on the cat. Don't blink. |
+| What Did You See First? A Duck or a Rabbit? #2 👀 # | 7d | 676 | 8.3 s (−3.6) | What did you see first? A duck, or a rabbit? |
+| What Did You See First? A Duck or a Rabbit? #2 👀 # | 7d | 676 | 4.5 s (−2.8) | What did you see first? A duck, or a rabbit? |
+| Stare at the Blue Moon for 20 Seconds. Then Look a | 7d | 1344 | 1.4 s (−8.2) | Stare at the dot on the moon. Don't blink. |
+| Stare at the Blue Moon for 20 Seconds. Then Look a | 7d | 1344 | 5.1 s (−3.5) | Twenty seconds. Keep your eyes right on the dot. |
+| Stare at This Sun for 20 Seconds. Then Look at the | 7d | 1087 | 1.4 s (−8.9) | Stare at the dot in the sun. Don't blink. |
+| Stare at This Sun for 20 Seconds. Then Look at the | 7d | 1087 | 4.8 s (−4.1) | Stare at the dot in the sun. Don't blink. |
+| Stare at This Red Heart. Then Look at the White ❤️ | 7d | 1086 | 1.4 s (−9.5) | Stare at the dot in the heart. Don't blink. |
+| Stare at This Red Heart. Then Look at the White ❤️ | 7d | 1086 | 4.8 s (−4.8) | Stare at the dot in the heart. Don't blink. |
+| Stare for 20 Seconds and the Colours Swap. Stare T | 7d | 1081 | 1.8 s (−5.9) | Stare at the dot between the colours. Don't blink. |
+| Stare for 20 Seconds and the Colours Swap. Stare T | 7d | 1081 | 5.4 s (−3.5) | Stare at the dot between the colours. Don't blink. |
+| What Did You See First? A Vase or Two Faces? #1 👀  | 7d | 485 | 4.9 s (−3.9) | What did you see first? A vase, or two faces? |
+| What Did You See First? A Vase or Two Faces? #1 👀  | 7d | 485 | 8.0 s (−2.7) | What did you see first? A vase, or two faces? |
+| Can You Make the Fan Spin Backwards? Spin Test #5  | 7d | 320 | 16.1 s (−11.8) | Don't blink. Just decide. |
+| Can You Make the Fan Spin Backwards? Spin Test #5  | 7d | 320 | 5.4 s (−4.2) | Don't blink. Just decide. |
+| Stare at the Spiral for 20 Seconds. Then Look at Y | 7d | 274 | 5.1 s (−7.9) | Twenty seconds. Keep your eyes right on the dot. |
+| Stare at the Spiral for 20 Seconds. Then Look at Y | 7d | 274 | 27.2 s (−6.6) | Your brain is still fighting the spin. Blink. Now look again. |
+| This Sound Rises Forever. Percept Lab #007 🎧 #shor | 7d | 64 | 5.6 s (−12.5) | – |
+| This Sound Rises Forever. Percept Lab #007 🎧 #shor | 7d | 64 | 1.4 s (−12.5) | – |
+| Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 7d | 343 | 18.2 s (−12.0) | – |
+| Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 7d | 343 | 9.5 s (−5.3) | – |
+| Stare at This Lightbulb for 20 Seconds, Then Look  | 7d | 440 | 1.5 s (−6.9) | Stare at the dot on the bulb. Don't blink. |
+| Stare at This Lightbulb for 20 Seconds, Then Look  | 7d | 440 | 31.5 s (−5.8) | Your eyes got tired of the bright light. Blink. It's gone. Now look again. |
+| Which Yellow Dot Disappears? Percept Lab #005 👁️ # | 7d | 231 | 9.2 s (−7.4) | – |
+| Which Yellow Dot Disappears? Percept Lab #005 👁️ # | 7d | 231 | 1.5 s (−4.2) | – |
+| Can You Make the Windmill Turn Backwards? Spin Tes | 7d | 1185 | 14.1 s (−9.2) | Don't blink. Just decide. |
+| Can You Make the Windmill Turn Backwards? Spin Tes | 7d | 1185 | 6.5 s (−2.5) | Don't blink. Just decide. |
+| One Thing in This Room Can't Exist. Find It in 10  | 7d | 129 | 22.1 s (−12.5) | But the whole shape is an impossible triangle. Comment your time. |
+| One Thing in This Room Can't Exist. Find It in 10  | 7d | 129 | 6.0 s (−5.4) | Find it before the timer hits zero. |
+
+## Hypothesen
+
+Die Zahlen zeigen, wo Zuschauer gehen, nicht warum. Eine Ursache gilt erst, wenn ein weiteres Video sie bestätigt.

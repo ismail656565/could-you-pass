@@ -1,38 +1,39 @@
 # Eigene Kanäle – Zahlen
 
-Stand: 2026-12-25 21:15 UTC. Stayed = engagedViews/views (≈ „Stayed to watch“). Analytics-Zahlen hängen 1–2 Tage hinterher, Views (live) kommen direkt aus der Data-API.
+Stand: 2026-12-25 22:00 UTC. Stayed = engagedViews/views (≈ „Stayed to watch“). Analytics-Zahlen hängen 1–2 Tage hinterher, Views (live) kommen direkt aus der Data-API.
 
 ## COULD YOU PASS? – 469 Abos, 361264 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
 | 2026-12-25 | Short | Which Country Stands the Highest? Depends Where You Measure  | 0 | – | – | – | 0 |
-| 2026-12-25 | Short | Which Country Has the Most Time Zones? 🌍 #shorts | 239 | – | – | – | 3 |
-| 2026-12-25 | Short | Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shorts | 277 | – | – | – | 3 |
+| 2026-12-25 | Short | Which Country Has the Most Time Zones? 🌍 #shorts | 283 | – | – | – | 3 |
+| 2026-12-25 | Short | Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shorts | 353 | – | – | – | 5 |
 | 2026-12-25 | Short | Flag Blitz #3: Christmas Colors Edition – Name All 8 ⚡ #shor | 857 | – | – | – | 3 |
 | 2026-12-25 | Long 5m | Zombie Outbreak: Nobody Leaves Exit 13 | Countryballs | 187 | – | – | – | 1 |
-| 2026-12-25 | Short | Russia Underestimated Japan 😤 #countryballs #shorts | 2366 | – | – | – | 31 |
+| 2026-12-25 | Short | Russia Underestimated Japan 😤 #countryballs #shorts | 2399 | – | – | – | 31 |
 | 2026-12-24 | Short | Flashlight Flag Quiz #5: Can You Name All 3 Flags in the Dar | 1120 | – | – | – | 5 |
 | 2026-12-24 | Short | Zoomed In Flag Quiz #3: One Tiny Piece – Can You Name It? 🔎  | 1257 | – | – | – | 4 |
-| 2026-12-24 | Short | Flag Quiz: Which Color Is Wrong? #9 Spot the Real India 🎨 #s | 2146 | – | – | – | 25 |
+| 2026-12-24 | Short | Flag Quiz: Which Color Is Wrong? #9 Spot the Real India 🎨 #s | 2193 | – | – | – | 25 |
 | 2026-12-23 | Short | Flag Blitz #2: How Many of These 8 Flags Can You Name? ⚡ #sh | 1053 | 45.8 | 87.7 | 0 | 4 |
-| 2026-12-23 | Short | Flashlight Flag Quiz #4: Who's Hiding in the Dark? 🔦 #shorts | 1257 | 50.0 | 74.2 | 3 | 12 |
-| 2026-12-23 | Short | Missing Symbol Flag Quiz #16: Spot the Real Brazil – Only Fl | 1903 | 54.2 | 81.5 | 1 | 18 |
+| 2026-12-23 | Short | Flashlight Flag Quiz #4: Who's Hiding in the Dark? 🔦 #shorts | 1260 | 50.0 | 74.2 | 3 | 12 |
+| 2026-12-23 | Short | Missing Symbol Flag Quiz #16: Spot the Real Brazil – Only Fl | 1902 | 54.2 | 81.5 | 1 | 18 |
 | 2026-12-22 | Short | Zoomed In Flag Quiz #2: Can You Guess It Before It Zooms Out | 1358 | 56.6 | 85.8 | 1 | 13 |
 | 2026-12-22 | Short | Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡ #shorts | 1298 | 42.1 | 80.6 | 0 | 11 |
-| 2026-12-22 | Short | Upside Down Flag Quiz #11: Spot the Real South Korea – Can Y | 7359 | 49.9 | 95.4 | 13 | 47 |
+| 2026-12-22 | Short | Upside Down Flag Quiz #11: Spot the Real South Korea – Can Y | 7353 | 49.9 | 95.4 | 13 | 47 |
 
 ## WILDLY TRUE – 62 Abos, 96233 Views
 
-**3D gegen 2D** (Median, Shorts > 48 h, ≥ 20 Views): 3D: 1 Shorts, 1346 Views, Stayed 58.1 %, Ø gesehen 67.2 % · 2D: 52 Shorts, 845.0 Views, Stayed 37.6 %, Ø gesehen 62.0 %
+**3D gegen 2D** (Median, Shorts > 48 h, ≥ 20 Views): 3D: 1 Shorts, 1346 Views, Stayed 58.1 %, Ø gesehen 67.2 % · 2D: 52 Shorts, 862.0 Views, Stayed 37.8 %, Ø gesehen 62.2 %
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
+| 2026-12-25 | Long 4m | Something in Your Watch Shakes 32,768 Times a Second | 0 | – | – | – | 0 |
 | 2026-12-25 | Short | The Penny Cost Almost 4 Cents to Make. The Nickel Is Worse.  | 0 | – | – | – | 0 |
 | 2026-12-25 | Short | They Painted ONE Wind Turbine Blade Black. Then They Counted | 0 | – | – | – | 0 |
 | 2026-12-25 | Short | Popcorn Grows a Leg, Then Does a 490° Flip 🍿 #shorts | 0 | – | – | – | 0 |
-| 2026-12-25 | Short | Atari's Name Is a Warning From a Much Older Game ⚫ #shorts | 124 | – | – | – | 3 |
-| 2026-12-24 | Short 3D | What If the Sun Vanished? You'd Have 8 Minutes. ☀️ #shorts | 1396 | – | – | – | 3 |
+| 2026-12-25 | Short | Atari's Name Is a Warning From a Much Older Game ⚫ #shorts | 136 | – | – | – | 4 |
+| 2026-12-24 | Short 3D | What If the Sun Vanished? You'd Have 8 Minutes. ☀️ #shorts | 1398 | – | – | – | 3 |
 | 2026-12-23 | Short | SEGA's Name Started on Military Bases 🎮 #shorts | 88 | 20.8 | 49.1 | 0 | 0 |
 | 2026-12-22 | Short | This Bird Sleeps While Flying. Half Its Brain at a Time. 🐦 # | 43 | 30.0 | 57.5 | 0 | 0 |
 | 2026-12-21 | Short | Tetris Is Named After a Number and a Sport 🧱 #shorts | 13 | 30.8 | 62.5 | 0 | 0 |
@@ -42,17 +43,16 @@ Stand: 2026-12-25 21:15 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-12-17 | Short | This Octopus Carries Its Own Hiding Place #shorts | 560 | 17.0 | 52.0 | 0 | 3 |
 | 2026-12-17 | Short | Donkey Kong's Name Was Meant to Mean 'Stubborn Ape' 🦍 #short | 244 | 43.0 | 55.9 | 0 | 2 |
 | 2026-12-16 | Short | Why You Should Never Mistake This for a Rock 🪨 #shorts | 625 | 29.0 | 42.6 | 0 | 3 |
-| 2026-12-15 | Short | Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 672 | 26.8 | 164.9 | 2 | 16 |
 
 ## PERCEPT LAB – 23 Abos, 33963 Views
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-25 | Short | Stare at This Green Gift Box for 20 Seconds. Then Look at th | 604 | – | – | – | 12 |
-| 2026-12-24 | Short | Can You Make the Revolving Door Spin Backwards? Spin Test #7 | 275 | – | – | – | 2 |
+| 2026-12-25 | Short | Stare at This Green Gift Box for 20 Seconds. Then Look at th | 696 | – | – | – | 12 |
+| 2026-12-24 | Short | Can You Make the Revolving Door Spin Backwards? Spin Test #7 | 273 | – | – | – | 2 |
 | 2026-12-23 | Short | Stare at This Purple Star for 20 Seconds. Then Look at the W | 1385 | 45.4 | 107.4 | 1 | 23 |
 | 2026-12-22 | Short | Stare at This Orange Penguin for 20 Seconds. Then Look at th | 451 | 44.5 | 73.3 | 1 | 3 |
-| 2026-12-21 | Short | Stare at This Red Candy Cane for 20 Seconds. Then Look at th | 1012 | 50.0 | 81.5 | 2 | 9 |
+| 2026-12-21 | Short | Stare at This Red Candy Cane for 20 Seconds. Then Look at th | 1012 | 50.2 | 81.5 | 2 | 9 |
 | 2026-12-20 | Short | Stairs Going Up or Down? What Did You See First? #3 👀 #short | 1058 | 49.0 | 87.6 | 0 | 3 |
 | 2026-12-19 | Short | Can You Make the Ferris Wheel Spin Backwards? Spin Test #6 🎡 | 1018 | 36.7 | 109.2 | 1 | 3 |
 | 2026-12-18 | Short | Stare at This Orange Snowflake for 20 Seconds. Then Look at  | 454 | 36.3 | 79.7 | 2 | 3 |
@@ -84,15 +84,15 @@ Stand: 2026-12-25 21:15 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-12-25 | Short | The Rain Stopped. Nobody Noticed Except One. ☂️ #shorts | 0 | – | – | – | 0 |
 | 2026-12-25 | Short | My Dad Is a Cactus. My Mom Is a Balloon. Guess Me. 🌵🎈 #short | 0 | – | – | – | 0 |
 | 2026-12-25 | Short | My Boss Had ONE Rule: Never Feed Kevin. 🦖 #shorts | 0 | – | – | – | 0 |
-| 2026-12-25 | Short 3D | When the Final Door Needs the Key You Sold 40 Hours Ago #sho | 656 | – | – | – | 9 |
+| 2026-12-25 | Short 3D | When the Final Door Needs the Key You Sold 40 Hours Ago #sho | 766 | – | – | – | 10 |
 | 2026-12-25 | Short 3D | When You Saved Every Potion for the Final Boss #shorts | 0 | – | – | – | 0 |
 | 2026-12-24 | Short | My Paper Plane Flew ONCE. Now It Needs a RUNWAY. 🤣 #shorts | 3 | – | – | – | 0 |
 | 2026-12-23 | Short | When the Patch Notes Nerf Your Favourite Sword #shorts | 756 | 41.0 | 109.0 | 0 | 3 |
 | 2026-12-22 | Short | ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 #shorts | 1191 | 49.3 | 92.1 | 0 | 9 |
-| 2026-12-21 | Short | When You Level Up and Every Enemy Levels Up Too #shorts | 1013 | 46.6 | 113.5 | 1 | 12 |
+| 2026-12-21 | Short | When You Level Up and Every Enemy Levels Up Too #shorts | 1013 | 46.5 | 113.5 | 1 | 12 |
 | 2026-12-20 | Short | The Hamster Got Out ONCE. The Whole School Is LOOKING. 🤣 #sh | 1007 | 49.0 | 198.8 | 1 | 5 |
 | 2026-12-19 | Short | When the Final Boss Is the Training Dummy #shorts | 380 | 37.9 | 85.7 | 0 | 2 |
-| 2026-12-18 | Short | When All Your Loot Drops Next to the Boss #shorts | 710 | 46.1 | 94.2 | 0 | 6 |
+| 2026-12-18 | Short | When All Your Loot Drops Next to the Boss #shorts | 710 | 46.2 | 94.2 | 0 | 6 |
 | 2026-12-17 | Short | When Your Co-op Partner Opens Every Chest First #shorts | 496 | 39.1 | 62.1 | 0 | 4 |
 | 2026-12-16 | Short | The New Kid Sneezed ONCE. School Got EVACUATED. 🤣 #shorts | 1501 | 47.8 | 71.7 | 3 | 12 |
 | 2026-12-15 | Short | Nobody in Our Building Presses 7. My Brother Did. #shorts | 6 | 16.7 | 445 | 0 | 0 |
@@ -120,7 +120,7 @@ Stand: 2026-12-25 21:15 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-25 | Short 3D | His Wingman Was Trapped. He Crash-Landed On Purpose. #shorts | 8 | – | – | – | 0 |
+| 2026-12-25 | Short 3D | His Wingman Was Trapped. He Crash-Landed On Purpose. #shorts | 28 | – | – | – | 0 |
 | 2026-12-24 | Short 3D | He Picked Up a Burning Bomb With His Bare Hands. #shorts | 696 | – | – | – | 6 |
 | 2026-12-23 | Short | The 21-Year-Old Piper Who Walked Onto D-Day Beach With No Gu | 945 | 41.3 | 52.5 | 0 | 21 |
 | 2026-12-22 | Short | Enemy Soldiers Knocked on Her Door. She Let Them ALL In. #sh | 917 | 44.7 | 160.9 | 1 | 22 |
@@ -132,7 +132,7 @@ Stand: 2026-12-25 21:15 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | 2026-12-15 | Short | A Wounded Cat Kept a Trapped Warship Going. He Got a Medal.  | 57 | 28.1 | 35.3 | 0 | 1 |
 | 2026-12-14 | Short | He Fell 18,000 Feet With No Parachute. He Walked Away. #shor | 82 | 15.9 | 33.1 | 0 | 0 |
 | 2026-12-13 | Short | The Soviets Built a Flying Tank. It Flew Once. #shorts | 283 | 23.0 | 40.1 | 0 | 1 |
-| 2026-12-13 | Long 4m | The Strait That Holds the World Economy Hostage | 0 | – | – | – | 0 |
+| 2026-12-13 | Long 4m | The Strait That Holds the World Economy Hostage | 1 | – | – | – | 0 |
 | 2026-12-12 | Short | He Survived Both Atomic Bombs. Three Days Apart. #shorts | 0 | – | – | – | 0 |
 | 2026-12-11 | Short | He Went to War at 12. Then the Navy Took His Medals. #shorts | 382 | 32.5 | 62.2 | 1 | 7 |
 
@@ -141,12 +141,12 @@ Stand: 2026-12-25 21:15 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
 | 2026-12-25 | Short | What Keeps a Human Alive 4,000 Meters Under the Sea 🌊 #short | 0 | – | – | – | 0 |
-| 2026-12-25 | Short 3D | Goosebumps Are Your Body Trying to Puff Up Fur You Don't Hav | 1137 | – | – | – | 8 |
+| 2026-12-25 | Short 3D | Goosebumps Are Your Body Trying to Puff Up Fur You Don't Hav | 1136 | – | – | – | 8 |
 | 2026-12-24 | Short 3D | Your Fingers Don't Wrinkle Because They're Soaked. 🛁 #shorts | 998 | – | – | – | 2 |
 | 2026-12-23 | Short | Those Squiggles in Your Eye Are Real. You're Seeing Shadows. | 128 | 31.0 | 41.4 | 0 | 2 |
 | 2026-12-22 | Short | You Eat a Carrot. Here's Where the Orange Goes. 🥕 #shorts | 448 | 35.3 | 46.2 | 0 | 4 |
-| 2026-12-21 | Short | Your Body Glows in the Dark. Your Eyes Just Can't See It. ✨  | 776 | 50.2 | 51.6 | 1 | 8 |
-| 2026-12-20 | Short | You Eat a Hot Chili. Here's Where the Burn Goes. 🌶️ #shorts | 111 | 20.5 | 44.9 | 0 | 0 |
+| 2026-12-21 | Short | Your Body Glows in the Dark. Your Eyes Just Can't See It. ✨  | 776 | 50.5 | 51.6 | 1 | 8 |
+| 2026-12-20 | Short | You Eat a Hot Chili. Here's Where the Burn Goes. 🌶️ #shorts | 111 | 20.7 | 44.9 | 0 | 0 |
 | 2026-12-19 | Short | About 8% of Your DNA Came From Ancient Viruses. 🧬 #shorts | 144 | 26.4 | 71.0 | 0 | 1 |
 | 2026-12-18 | Short | A Bee Stings You. Here's Where the Venom Goes. 🐝 #shorts | 27 | 40.7 | 52.5 | 0 | 0 |
 | 2026-12-17 | Short | Your Heart Started Beating Smaller Than a Rice Grain. ❤️ #sh | 67 | 50.7 | 48.8 | 0 | 0 |
@@ -160,9 +160,9 @@ Stand: 2026-12-25 21:15 UTC. Stayed = engagedViews/views (≈ „Stayed to watch
 
 | Datum | Typ | Titel | Views | Stayed % | Ø gesehen % | Abos | Likes |
 |---|---|---|---:|---:|---:|---:|---:|
-| 2026-12-25 | Short 3D | The Pyramids Weren't Built by Slaves. Their Tombs Prove It.  | 120 | – | – | – | 2 |
+| 2026-12-25 | Short 3D | The Pyramids Weren't Built by Slaves. Their Tombs Prove It.  | 239 | – | – | – | 4 |
 | 2026-12-25 | Long 9m | SpaceX Catches Both Halves of Starship: The First Fully Reco | 0 | – | – | – | 0 |
-| 2026-12-24 | Short 3D | Medieval People Knew the Earth Was Round. Their Books Prove  | 177 | – | – | – | 2 |
+| 2026-12-24 | Short 3D | Medieval People Knew the Earth Was Round. Their Books Prove  | 176 | – | – | – | 2 |
 | 2026-12-23 | Short | Napoleon Wasn't Short. Blame French Inches. #shorts | 163 | 43.0 | 71.4 | 0 | 1 |
 | 2026-12-23 | Long 10m | 4 States Sue OpenAI, Google and Meta to Freeze AI: The Escap | 2 | 0.0 | 0 | 0 | 0 |
 | 2026-12-22 | Short | Gladiators Rarely Fought to the Death. They Cost Too Much. # | 320 | 45.7 | 64.3 | 1 | 9 |
