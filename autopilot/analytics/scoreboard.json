@@ -3,9 +3,9 @@
  "groups": {
   "short.format": {
    "3 Fragen": {
-    "n": 78,
-    "avgViews": 3050,
-    "medianViews": 2264,
+    "n": 79,
+    "avgViews": 3028,
+    "medianViews": 2257,
     "bestViews": 14263,
     "stayed": 54.5,
     "avgPct": 83.0,
@@ -32,9 +32,9 @@
     "subs": 344.0
    },
    "WHO'S IN THE DARK?": {
-    "n": 3,
-    "avgViews": 2031,
-    "medianViews": 2113,
+    "n": 4,
+    "avgViews": 1838,
+    "medianViews": 1794,
     "bestViews": 2506,
     "stayed": 57.7,
     "avgPct": 80.1,
@@ -52,9 +52,9 @@
   },
   "short.layout": {
    "comic": {
-    "n": 78,
-    "avgViews": 3050,
-    "medianViews": 2264,
+    "n": 79,
+    "avgViews": 3028,
+    "medianViews": 2257,
     "bestViews": 14263,
     "stayed": 54.5,
     "avgPct": 83.0,
@@ -90,9 +90,9 @@
     "subs": 35.0
    },
    "music-tension.wav": {
-    "n": 68,
-    "avgViews": 3086,
-    "medianViews": 2299,
+    "n": 69,
+    "avgViews": 3060,
+    "medianViews": 2271,
     "bestViews": 14263,
     "stayed": 54.7,
     "avgPct": 83.4,
@@ -119,9 +119,9 @@
   },
   "short.slot": {
    "16:00": {
-    "n": 23,
-    "avgViews": 2473,
-    "medianViews": 2081,
+    "n": 24,
+    "avgViews": 2422,
+    "medianViews": 1988,
     "bestViews": 14263,
     "stayed": 51.5,
     "avgPct": 83.5,
@@ -784,7 +784,7 @@
    "avgPct": 97.53,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 21.0,
+   "ageDays": 21.1,
    "search": null
   },
   {
@@ -917,7 +917,7 @@
    "avgPct": 89.56,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 19.0,
+   "ageDays": 19.1,
    "search": null
   },
   {
@@ -1852,6 +1852,25 @@
    "search": 197
   },
   {
+   "file": "2026-12-23-flashlight-4.json",
+   "id": "flashlight-4",
+   "videoId": "K1DlzdlBElQ",
+   "kind": "short",
+   "title": "Flashlight Flag Quiz #4: Who's Hiding in the Dark? 🔦 #shorts",
+   "format": "3 Fragen",
+   "topic": "WHO'S IN THE DARK?",
+   "layout": "comic",
+   "music": "music-tension.wav",
+   "slot": "16:00",
+   "publicViews": 1256.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 30,
+   "ageDays": 2.0,
+   "search": null
+  },
+  {
    "file": "2026-12-23-missing-symbol-16.json",
    "id": "missing-symbol-16",
    "videoId": "dQJJZAab2E4",
@@ -1886,7 +1905,7 @@
    "avgPct": null,
    "subs": null,
    "durationSec": 8,
-   "ageDays": 26.9,
+   "ageDays": 27.0,
    "search": null
   }
  ]
