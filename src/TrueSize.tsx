@@ -629,17 +629,17 @@ export const TrueSize: React.FC<TrueSizeStory> = (story) => {
           {r.qAudio ? <Audio src={staticFile(r.qAudio)} /> : null}
           {Array.from({length: Math.max(1, Math.round((r.reveal - r.thinkStart) / 0.8))}, (_, k) => k).map((k) => (
             <Sequence key={k} from={f(r.thinkStart - r.start + k * 0.8)} layout="none">
-              <Audio src={staticFile('sfx/tick.wav')} volume={0.4} />
+              <Audio src={staticFile('sfx/cc0/tick-2.wav')} volume={0.4} />
             </Sequence>
           ))}
           <Sequence from={f(r.reveal - r.start)} layout="none">
-            <Audio src={staticFile('sfx/whoosh.wav')} volume={0.32} />
+            <Audio src={staticFile('sfx/cc0/whoosh-2.wav')} volume={0.32} />
           </Sequence>
           <Sequence from={f(r.aStart - r.start)} layout="none">
             {r.aAudio ? <Audio src={staticFile(r.aAudio)} /> : null}
           </Sequence>
           <Sequence from={f(r.moveEnd - r.start)} layout="none">
-            <Audio src={staticFile('sfx/ding.wav')} volume={0.28} />
+            <Audio src={staticFile('sfx/cc0/correct-1.wav')} volume={0.28} />
           </Sequence>
         </Sequence>
       ))}

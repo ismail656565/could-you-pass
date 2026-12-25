@@ -180,7 +180,7 @@ export const FlashlightFlag: React.FC<FlashlightStory> = (story) => {
         <React.Fragment key={i}>
           {i > 0 ? (
             <Sequence from={Math.round(Math.max(0, x.start - 0.15) * fps)} durationInFrames={fps}>
-              <Audio src={staticFile('sfx/duel-whoosh.wav')} volume={0.3} />
+              <Audio src={staticFile('sfx/cc0/whoosh-2.wav')} volume={0.3} />
             </Sequence>
           ) : null}
           {x.qAudio ? (
@@ -189,7 +189,7 @@ export const FlashlightFlag: React.FC<FlashlightStory> = (story) => {
             </Sequence>
           ) : null}
           <Sequence from={Math.round(x.lightStart * fps)} durationInFrames={Math.round((x.lightEnd - x.lightStart) * fps)}>
-            <Audio src={staticFile('sfx/duel-tick.wav')} volume={0.5} loop />
+            <Audio src={staticFile('sfx/cc0/tick-2.wav')} volume={0.45} loop />
           </Sequence>
           {x.guesses.map((g, k) =>
             g.audio ? (
@@ -200,7 +200,7 @@ export const FlashlightFlag: React.FC<FlashlightStory> = (story) => {
           )}
           {!x.open ? (
             <Sequence from={Math.round(x.reveal * fps)} durationInFrames={2 * fps}>
-              <Audio src={staticFile('sfx/duel-ding.wav')} volume={0.9} />
+              <Audio src={staticFile('sfx/cc0/correct-1.wav')} volume={0.6} />
             </Sequence>
           ) : null}
           {x.aAudio ? (

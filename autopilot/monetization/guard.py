@@ -20,6 +20,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import audio_db  # noqa: E402
+
 AP = HERE.parent
 ROOT = AP.parent
 QUEUE = AP / 'queue'
@@ -113,7 +116,7 @@ def norm(t):
 
 
 # ------------------------------------------------------------------ SPERRE 1: Rechte
-ASSET = re.compile(r'^(?:public/)?((?:sfx|bilder|broll|balls|audio|longv3|wt|video|voice|flags)/[^\s"]+\.(?:svg|png|jpe?g|webp|gif|mp4|webm|mov|wav|mp3|m4a|ogg))$', re.I)
+ASSET = re.compile(r'^(?:public/)?((?:sfx|music|bilder|broll|balls|audio|longv3|wt|video|voice|flags)/[^\s"]+\.(?:svg|png|jpe?g|webp|gif|mp4|webm|mov|wav|mp3|m4a|ogg))$', re.I)
 MEDIA = re.compile(r'\.(?:svg|png|jpe?g|webp|gif|mp4|webm|mov|wav|mp3|m4a|ogg)$', re.I)
 
 
@@ -165,6 +168,13 @@ def rights_problems(item, assets=None, credits=None):
                 bad.append(f'Bild ohne Nachweis: {f}')
             elif credits[f] not in desc:
                 bad.append(f'Bildnachweis fehlt in der Beschreibung: {credits[f]}')
+            continue
+        if f.startswith(('sfx/', 'longv3/', 'music/')):  # Ton: zentrale Audio-Lizenzdatenbank mit Prüfsumme
+            why = audio_db.problem(f, PUB)
+            if why:
+                bad.append(why)
+            elif audio_db.credit_needed(f) and audio_db.credit_needed(f) not in desc:
+                bad.append(f'Ton-Nachweis fehlt in der Beschreibung: {audio_db.credit_needed(f)}')
             continue
         hit = next((a for a in assets['assets'] if fnmatch.fnmatch(f, a['match'])), None)
         if not hit:

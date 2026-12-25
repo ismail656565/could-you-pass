@@ -10,7 +10,7 @@ Nur diese drei Fälle. Die Folge wandert mit Begründung nach `autopilot/queue/r
 
 | Regel | Beispiele | So löst man es |
 |---|---|---|
-| **Ungeklärte Nutzungsrechte** | Datei ohne Eintrag in `assets.json`, Bild ohne Nachweis in der Beschreibung, Fremdclip, andere Stimme als Kokoro | Quelle und Lizenz belegen und eintragen, oder Datei ersetzen |
+| **Ungeklärte Nutzungsrechte** | Ton ohne Beleg in der Audio-Lizenzdatenbank, andere Datei ohne Eintrag in `assets.json`, Bild ohne Nachweis in der Beschreibung, Fremdclip, andere Stimme als Kokoro | Quelle und Lizenz belegen und eintragen, oder Datei ersetzen |
 | **Unbelegte Statistiken** | „90% get this wrong“, „Only 1 in 10“, „Most people“, „Only geniuses“, IQ-Versprechen | Umformulieren, oder Beleg eintragen: `"evidence": {"claims": [{"text": "…", "source": "https://…"}]}` |
 | **Eindeutige Duplikate** | gleiche ID, gleicher Titel, gleicher Sprechtext, alle Aufgaben schon in *einer* früheren Folge | neue Folge schreiben |
 
@@ -30,8 +30,24 @@ python autopilot/monetization/guard.py --report           autopilot/analytics/mo
 python autopilot/monetization/park.py list                geparkte Folgen
 python autopilot/monetization/park.py restore DATEI --date JJJJ-MM-TT
 python autopilot/monetization/longform.py                 was für automatische Longfilme noch fehlt
-python -m unittest tests/test_monetization_guard.py
+python -m unittest tests/test_monetization_guard.py tests/test_audio_preflight.py
 ```
+
+## Musik und Effekte
+`audio-licenses.json` ist die zentrale Audio-Lizenzdatenbank, lesbar als [AUDIO-LIZENZEN.md](AUDIO-LIZENZEN.md). Erlaubt ist nur, was dort „belegt“ ist und noch dieselbe Prüfsumme hat.
+Reihenfolge für neue Klänge: vorhandene Freesound-Aufnahmen, dann vorhandene CC0-Aufnahmen (`sfx/cc0/`). **Keine neuen Effekte synthetisieren.** CC BY-NC ist nicht erlaubt.
+Musik für Shorts: `longv3/bed.wav` (Duell, Blitz), `bed2` (Zoom), `bed3` (Umrisse), `bed4` (Flashlight). `music-tension.wav` ist für neue Folgen gesperrt.
+```
+python autopilot/monetization/audio_db.py check | list | doc
+python autopilot/monetization/audio_db.py add public/sfx/freesound/DATEI.wav --kind Effekt --license CC0-1.0 --author NAME --source https://freesound.org/people/NAME/sounds/NUMMER/
+```
+
+## Preflight für Hand-Uploads
+```
+python3 autopilot/monetization/preflight.py film.mp4     1. Aufruf: legt den Fragebogen film.preflight.json an
+python3 autopilot/monetization/preflight.py film.mp4     2. Aufruf: prüft und schreibt film.preflight.md
+```
+Geprüft werden Technik (Bild, Ton, Lautheit, Schwarzbild, Stille, Standbild), Rechte, unbelegte Aussagen, Duplikate und der eigene Kern. Ergebnis: STOPP, ANSEHEN oder BEREIT. „BEREIT“ ist keine Freigabe durch YouTube. Es wird nichts hochgeladen.
 
 ## Optionales Feld je Folge
 ```json

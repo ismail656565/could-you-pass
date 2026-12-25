@@ -677,23 +677,23 @@ const Sfx: React.FC<{questions: QuizQuestion[]; outroStart: number}> = ({questio
           <React.Fragment key={i}>
             {i > 0 ? (
               <Sequence from={Math.max(0, f(q.start) - 3)} durationInFrames={f(0.8)} name="SFX Wechsel">
-                <Audio src={staticFile('sfx/whoosh.wav')} volume={0.3} />
+                <Audio src={staticFile('sfx/cc0/whoosh-2.wav')} volume={0.3} />
               </Sequence>
             ) : null}
             {ticks.map((t, k) => (
               <Sequence key={k} from={f(t)} durationInFrames={f(0.3)} name="SFX Tick">
-                <Audio src={staticFile('sfx/tick.wav')} volume={0.55} />
+                <Audio src={staticFile('sfx/cc0/tick-2.wav')} volume={0.55} />
               </Sequence>
             ))}
             <Sequence from={f(q.reveal)} durationInFrames={f(1.2)} name="SFX Richtig">
-              <Audio src={staticFile('sfx/ding.wav')} volume={0.5} />
+              <Audio src={staticFile('sfx/cc0/correct-1.wav')} volume={0.5} />
             </Sequence>
           </React.Fragment>
         );
       })}
       {outroStart >= 0 ? (
         <Sequence from={Math.max(0, f(outroStart) - 3)} durationInFrames={f(0.8)} name="SFX Outro">
-          <Audio src={staticFile('sfx/whoosh.wav')} volume={0.3} />
+          <Audio src={staticFile('sfx/cc0/whoosh-2.wav')} volume={0.3} />
         </Sequence>
       ) : null}
     </>

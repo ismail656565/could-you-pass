@@ -22,7 +22,7 @@ TODAY = dt.date.today().isoformat()
 
 def duel(pairs, title='Flag Quiz #1: Which One Is Poland? 🌍 #shorts', fid='duel-1', say='Left! {n} it is.'):
     return {'id': fid, 'publishAt': '16:00', 'youtube': {'title': title, 'description': 'Comment your score 👇', 'comment': 'How many?'},
-            'story': {'type': 'flagduel', 'music': 'sfx/music-tension.wav', 'rounds': [
+            'story': {'type': 'flagduel', 'music': 'longv3/bed.wav', 'rounds': [
                 {'target': n.upper(), 'a': {'flag': a, 'name': n}, 'b': {'flag': b, 'name': 'X'}, 'winner': 'a',
                  'lines': {'q': f'Who is {n}?', 'a': say.format(n=n)}} for a, b, n in pairs]}}
 
@@ -71,7 +71,7 @@ class Sperren(unittest.TestCase):
         self.assertEqual(check(duel(A, say='{n}! Forests cover 73 percent of it.'))['blocks'], [])
 
     def test_ungeklaerte_rechte(self):
-        for ch in ({'music': 'sfx/unbekannt.wav'}, {'music': 'sfx/brain-pulse.wav'}, {'clip': 'broll/x-1.mp4'}, {'pic': 'bilder/fremd.jpg'},
+        for ch in ({'music': 'sfx/unbekannt.wav'}, {'music': 'sfx/brain-pulse.wav'}, {'music': 'sfx/music-tension.wav'}, {'clip': 'broll/x-1.mp4'}, {'pic': 'bilder/fremd.jpg'},
                    {'pic': 'irgendwo.png'}, {'pic': 'https://example.org/foto.jpg'}, {'layout': 'stick'}):
             it = duel(A)
             it['story'].update(ch)

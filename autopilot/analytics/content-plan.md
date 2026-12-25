@@ -14,7 +14,7 @@ In der Warteschlange: Flashlight #6–#14, Zoom #5–#11, Shape #1/#2, Neujahrs-
 | 6.1. 16:00 | Tschad und Rumänien | Warum haben zwei Länder fast dieselbe Flagge? |
 
 ## Phase 2: 8.1. bis 24.1.
-**Vorher zu bauen und zu testen:** „Flag Story“ (Flagge verändert sich mit der Erzählung) und „Build the Flag“ (Flagge entsteht Schicht für Schicht). Für Karten-Folgen (`truesize`) zuerst die Klänge tick/ding/whoosh durch `sfx/cc0/` ersetzen, ihre Herkunft ist ungeklärt. Fehlt der Renderer, wird die Folge verschoben, nicht durch ein Duell ersetzt.
+**Vorher zu bauen und zu testen:** „Flag Story“ (Flagge verändert sich mit der Erzählung) und „Build the Flag“ (Flagge entsteht Schicht für Schicht). Fehlt der Renderer, wird die Folge verschoben, nicht durch ein Duell ersetzt.
 
 | Tag | Folge | Format | Eigener Kern |
 |---|---|---|---|

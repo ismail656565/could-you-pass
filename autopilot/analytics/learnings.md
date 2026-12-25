@@ -1560,3 +1560,10 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 7. **Longs:** Ziel 1 hochwertiger Countryball-Film pro Woche, gebaut vom Besitzer. Automatik erst nach bestandenem Engine-Test und seiner Freigabe.
 8. **Keine kostenpflichtigen Dienste, keine Änderungen an Nebenkanälen.**
 9. Plan: autopilot/analytics/content-plan.md. Regel E60 (bekannte Länder zuerst) und die 7-Tage-Regel im selben Format bleiben gültig. Verdicts E55, E57b und E60 nur noch mit den Folgen auswerten, die wirklich gelaufen sind.
+
+## 2026-12-25 02:30 – STRATEGIE Ton (Besitzer) – GILT AB SOFORT, ergänzt die Strategie vom 25.12.
+- Für `sfx/music-tension.wav` gibt es keinen Herkunftsnachweis → **nicht in neuen Folgen verwenden**. Ersetzt die Vorgabe vom 29.11. Veröffentlichte Videos bleiben unverändert.
+- Neue Musik: `longv3/bed.wav` (Duell, Blitz), `bed2.wav` (Zoom), `bed3.wav` (Umrisse), `bed4.wav` (Flashlight), gleiche Lautstärke wie bisher. Alle 21 geplanten Folgen sind umgestellt. Geparkte Folgen beim Überarbeiten umstellen.
+- Alle Renderer dieses Kanals nutzen für Tick, Treffer und Whoosh jetzt `sfx/cc0/`. Karten-Folgen sind damit wieder möglich.
+- Neue Klänge nur mit Eintrag in autopilot/monetization/audio-licenses.json (`audio_db.py add`). Zuerst vorhandene Freesound-Aufnahmen, dann vorhandene CC0-Aufnahmen. **Keine Effekte selbst synthetisieren.**
+- Ton beobachten: Ø angesehen der Folgen ab 25.12. gegen die Folgen davor (Musikwechsel ist eine zweite Veränderung neben der neuen Strategie).

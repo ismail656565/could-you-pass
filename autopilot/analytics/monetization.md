@@ -2,7 +2,7 @@
 
 > **Interne Einschätzung von COULD YOU PASS?. Keine Freigabe, Prüfung oder Zusage von YouTube. Über die Monetarisierung entscheidet allein YouTube.**
 
-Stand 25.12.2026 01:42 (Berlin) · Modus: Beobachtung · Automatisch erstellt von `autopilot/monetization/guard.py`
+Stand 25.12.2026 02:24 (Berlin) · Modus: Beobachtung · Automatisch erstellt von `autopilot/monetization/guard.py`
 
 Gesperrt wird nur bei ungeklärten Rechten, unbelegten Statistiken und eindeutigen Duplikaten. Alle anderen Werte sind Hinweise.
 
@@ -36,7 +36,7 @@ Gesperrt wird nur bei ungeklärten Rechten, unbelegten Statistiken und eindeutig
 | 2027-01-03-flashlight-12 | interner Hinweis | kurze Auflösungen (1.0 Inhaltswörter je Runde); eigener Kern der Folge ist nicht beschrieben (differentiator.coreIdea) |
 | 2027-01-04-flag-zoom-9 | interner Hinweis | 50 % der Aufgaben liefen in den letzten 90 Tagen; kurze Auflösungen (1.2 Inhaltswörter je Runde); eigener Kern der Folge ist nicht beschrieben (differentiator.coreIdea) |
 | 2027-01-05-flag-zoom-10 | interner Hinweis | kurze Auflösungen (2.8 Inhaltswörter je Runde) |
-| 2027-01-05-flashlight-13 | interner Hinweis | kurze Auflösungen (2.7 Inhaltswörter je Runde); eigener Kern der Folge ist nicht beschrieben (differentiator.coreIdea) |
+| 2027-01-05-flashlight-13 | interner Hinweis | kurze Auflösungen (2.3 Inhaltswörter je Runde); eigener Kern der Folge ist nicht beschrieben (differentiator.coreIdea) |
 | 2027-01-06-flashlight-14 | interner Hinweis | Look „flashlight“ hat 40 % der letzten 14 Tage; kurze Auflösungen (1.0 Inhaltswörter je Runde); eigener Kern der Folge ist nicht beschrieben (differentiator.coreIdea) |
 | 2027-01-07-flag-zoom-11 | interner Hinweis | Look „flagzoom“ hat 35 % der letzten 14 Tage; kurze Auflösungen (2.5 Inhaltswörter je Runde); eigener Kern der Folge ist nicht beschrieben (differentiator.coreIdea) |
 

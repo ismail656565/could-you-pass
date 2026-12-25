@@ -266,11 +266,11 @@ export const FlagBlitz: React.FC<FlagBlitzStory> = (story) => {
           ) : null}
           {Array.from({length: Math.max(0, Math.floor(r.reveal - r.thinkStart))}).map((_, k) => (
             <Sequence key={k} from={f(r.thinkStart - r.start + k)} durationInFrames={f(0.3)} layout="none">
-              <Audio src={staticFile('sfx/tick.wav')} volume={0.45} />
+              <Audio src={staticFile('sfx/cc0/tick-2.wav')} volume={0.45} />
             </Sequence>
           ))}
           <Sequence from={f(r.reveal - r.start)} durationInFrames={f(1.2)} layout="none">
-            <Audio src={staticFile('sfx/ding.wav')} volume={0.45} />
+            <Audio src={staticFile('sfx/cc0/correct-1.wav')} volume={0.45} />
           </Sequence>
         </Sequence>
       ))}

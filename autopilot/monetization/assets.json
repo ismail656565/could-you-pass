@@ -1,32 +1,89 @@
 {
- "_doc": "Rechte-Nachweise. Erster passender Eintrag gilt. status: belegt = darf verwendet werden, ungeklärt = sperrt die Veröffentlichung. Pfade relativ zu public/.",
+ "_doc": "Rechte-Nachweise für Bilder, Flaggen und Clips. TON steht in audio-licenses.json. Erster passender Eintrag gilt. status: belegt = darf verwendet werden, ungeklärt = sperrt die Veröffentlichung. Pfade relativ zu public/.",
  "checked": "2026-12-25",
  "assets": [
-  {"match": "flags/fake/*.svg", "status": "belegt", "license": "MIT (flag-icons), von uns bearbeitet", "source": "https://github.com/lipis/flag-icons"},
-  {"match": "flags/*.svg", "status": "belegt", "license": "MIT", "source": "https://github.com/lipis/flag-icons"},
-  {"match": "audio/*", "status": "belegt", "license": "eigene Vertonung mit Kokoro-82M (Apache-2.0)", "source": "https://huggingface.co/hexgrad/Kokoro-82M"},
-  {"match": "sfx/cc0/*", "status": "belegt", "license": "CC0-1.0", "source": "public/sfx/cc0/SOURCES.md"},
-  {"match": "sfx/growth/*", "status": "belegt", "license": "eigener Code", "source": "scripts/make_growth_sfx.py"},
-  {"match": "sfx/gameshow/*", "status": "belegt", "license": "eigener Code", "source": "scripts/make_gameshow_sfx.py"},
-  {"match": "sfx/pack-v2/*", "status": "belegt", "license": "eigener Code", "source": "public/sfx/pack-v2/LICENSE.md"},
-  {"match": "sfx/duel-*.wav", "status": "belegt", "license": "MIT (earshot)", "source": "autopilot/analytics/learnings.md, 29.11.2026"},
-  {"match": "sfx/music-tension.wav", "status": "belegt", "license": "eigene Komposition", "source": "autopilot/analytics/learnings.md, 29.11.2026"},
-  {"match": "sfx/exam-intro.wav", "status": "belegt", "license": "eigener Code", "source": "scripts/make_exam_intro_sfx.py"},
-  {"match": "longv3/*.wav", "status": "belegt", "license": "eigener Code", "source": "scripts/longv3_music.py"},
-  {"match": "sfx/*", "status": "ungeklärt", "license": "", "source": "", "note": "Herkunft nicht dokumentiert (z. B. tick, ding, whoosh, brain-pulse, world-trip, game-show, ladder-*). Ersatz: sfx/cc0/ oder sfx/pack-v2/"},
-  {"match": "balls/*", "status": "ungeklärt", "license": "", "source": "", "note": "Herkunft nicht dokumentiert"},
-  {"match": "broll/*", "status": "ungeklärt", "license": "", "source": "", "note": "Fremdclips: Uploader-Recht muss je Clip geprüft und hier eingetragen werden"}
+  {
+   "match": "flags/fake/*.svg",
+   "status": "belegt",
+   "license": "MIT (flag-icons), von uns bearbeitet",
+   "source": "https://github.com/lipis/flag-icons"
+  },
+  {
+   "match": "flags/*.svg",
+   "status": "belegt",
+   "license": "MIT",
+   "source": "https://github.com/lipis/flag-icons"
+  },
+  {
+   "match": "audio/*",
+   "status": "belegt",
+   "license": "eigene Vertonung mit Kokoro-82M (Apache-2.0)",
+   "source": "https://huggingface.co/hexgrad/Kokoro-82M"
+  },
+  {
+   "match": "balls/*",
+   "status": "ungeklärt",
+   "license": "",
+   "source": "",
+   "note": "Herkunft nicht dokumentiert"
+  },
+  {
+   "match": "broll/*",
+   "status": "ungeklärt",
+   "license": "",
+   "source": "",
+   "note": "Fremdclips: Uploader-Recht muss je Clip geprüft und hier eingetragen werden"
+  }
  ],
  "engineAssets": {
   "_doc": "Klänge, die der Renderer selbst lädt, auch wenn sie nicht in der Story stehen",
-  "flagduel": ["sfx/cc0/whoosh-2.wav", "sfx/cc0/tick-2.wav", "sfx/cc0/correct-1.wav"],
-  "flashlight": ["sfx/duel-whoosh.wav", "sfx/duel-tick.wav", "sfx/duel-ding.wav"],
-  "flagzoom": ["sfx/growth/zoom-reveal.wav", "sfx/growth/zoom-out.wav"],
-  "flagblitzshort": ["sfx/growth/blitz-flip.wav", "sfx/growth/blitz-pop.wav"],
-  "truesize": ["sfx/tick.wav", "sfx/whoosh.wav", "sfx/ding.wav"],
-  "flagblitz": ["sfx/tick.wav", "sfx/ding.wav"],
-  "flagladder": ["sfx/cc0/drumroll-3.wav", "sfx/cc0/cheer-3.wav", "sfx/cc0/whoosh-2.wav", "sfx/cc0/tick-2.wav", "sfx/cc0/correct-1.wav", "sfx/cc0/pop-1.wav"],
-  "gameshow": ["sfx/pack-v2/tick.wav", "sfx/gameshow/investigators/paper.wav"],
-  "gameshowv3": ["sfx/cc0/whoosh-2.wav", "longv3/bed.wav"]
+  "flagduel": [
+   "sfx/cc0/tick-2.wav",
+   "sfx/cc0/whoosh-2.wav",
+   "sfx/cc0/correct-1.wav"
+  ],
+  "flashlight": [
+   "sfx/cc0/tick-2.wav",
+   "sfx/cc0/whoosh-2.wav",
+   "sfx/cc0/correct-1.wav"
+  ],
+  "flagzoom": [
+   "sfx/growth/zoom-reveal.wav",
+   "sfx/growth/zoom-out.wav"
+  ],
+  "flagblitzshort": [
+   "sfx/growth/blitz-flip.wav",
+   "sfx/growth/blitz-pop.wav"
+  ],
+  "truesize": [
+   "sfx/cc0/tick-2.wav",
+   "sfx/cc0/whoosh-2.wav",
+   "sfx/cc0/correct-1.wav"
+  ],
+  "flagblitz": [
+   "sfx/cc0/tick-2.wav",
+   "sfx/cc0/correct-1.wav"
+  ],
+  "flagladder": [
+   "sfx/cc0/drumroll-3.wav",
+   "sfx/cc0/cheer-3.wav",
+   "sfx/cc0/whoosh-2.wav",
+   "sfx/cc0/tick-2.wav",
+   "sfx/cc0/correct-1.wav",
+   "sfx/cc0/pop-1.wav"
+  ],
+  "gameshow": [
+   "sfx/pack-v2/tick.wav",
+   "sfx/gameshow/investigators/paper.wav"
+  ],
+  "gameshowv3": [
+   "sfx/cc0/whoosh-2.wav",
+   "longv3/bed.wav"
+  ],
+  "quiz": [
+   "sfx/cc0/tick-2.wav",
+   "sfx/cc0/whoosh-2.wav",
+   "sfx/cc0/correct-1.wav"
+  ]
  }
 }

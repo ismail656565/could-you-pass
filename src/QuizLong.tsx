@@ -477,16 +477,16 @@ const QuizLongBody: React.FC<QuizStory> = (story) => {
         <React.Fragment key={`s${i}`}>
           {i > 0 ? (
             <Sequence from={Math.max(0, f(q.start) - 3)} durationInFrames={f(0.8)}>
-              <Audio src={staticFile('sfx/whoosh.wav')} volume={0.3} />
+              <Audio src={staticFile('sfx/cc0/whoosh-2.wav')} volume={0.3} />
             </Sequence>
           ) : null}
           {Array.from({length: Math.max(0, Math.ceil(q.reveal - q.countdownStart - 0.3))}, (_, k) => (
             <Sequence key={k} from={f(q.countdownStart + k)} durationInFrames={f(0.3)}>
-              <Audio src={staticFile('sfx/tick.wav')} volume={0.55} />
+              <Audio src={staticFile('sfx/cc0/tick-2.wav')} volume={0.55} />
             </Sequence>
           ))}
           <Sequence from={f(q.reveal)} durationInFrames={f(1.2)}>
-            <Audio src={staticFile('sfx/ding.wav')} volume={0.5} />
+            <Audio src={staticFile('sfx/cc0/correct-1.wav')} volume={0.5} />
           </Sequence>
         </React.Fragment>
       ))}

@@ -84,7 +84,7 @@ jobs:
       - name: Interne Prüfung – Selbsttest
         if: env.MODE == 'all' || env.MODE == 'selftest'
         # Schlägt der Selbsttest fehl, wird nichts produziert (Rechte, Statistiken und Duplikate wären ungeprüft)
-        run: python -m unittest tests/test_monetization_guard.py
+        run: python -m unittest tests/test_monetization_guard.py tests/test_audio_preflight.py
 
       - name: Kokoro-Stimmenmodell (Cache)
         if: env.MODE != 'comments' && env.MODE != 'outliers' && env.MODE != 'keywords' && env.MODE != 'competitors'
