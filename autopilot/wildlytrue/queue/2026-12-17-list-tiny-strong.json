@@ -1,0 +1,139 @@
+{
+ "id": "list-tiny-strong",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "5 Tiny Animals That Are Stronger Than You 💪 #shorts",
+  "description": "Five tiny animals with superhuman strength:\n5. Trap-jaw ants close their jaws at 35–64 metres per second (78–145 mph) – one of the fastest self-powered strikes known (UC Berkeley, 2006).\n4. Mantis shrimp strike with their club at up to 23 m/s; in captivity they have been known to break the glass walls of their tank (UC Berkeley, 2004).\n3. An Asian weaver ant hanging upside down from a smooth surface held a weight 100 times its own body weight (University of Cambridge, 2010).\n2. Rhinoceros beetles carried up to 100 times their own weight on their backs in Rodger Kram's 1996 study (Journal of Experimental Biology).\n1. The horned dung beetle Onthophagus taurus pulled 1,141 times its own body weight – like a 70 kg person pulling 80 tonnes, about six full double-decker buses (Queen Mary University of London, 2010).\n\n#animals #insects #strongestanimal #dungbeetle #mantisshrimp #wildlytrue #shorts\n\nSources:\nhttps://www.qmul.ac.uk/news/latest-news/2010/se/pulling-power-points-the-way-to-the-worlds-strongest-insect.html\nhttps://www.sciencedaily.com/releases/2010/03/100323212158.htm\nhttps://www.discovermagazine.com/beetle-of-burden-2157\nhttps://cob.silverchair.com/jeb/article-pdf/199/3/609/3389605/jexbio_199_3_609.pdf\nhttps://www.cam.ac.uk/node/24594\nhttps://www.cbc.ca/technology/story/2010/02/22/tech-biology-photo-ant.html\nhttps://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml\nhttps://doi.org/10.1038/428819a\nhttps://newsarchive.berkeley.edu/news/media/releases/2006/08/21_ant.shtml\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC1568925",
+  "tags": [
+   "strongest animals",
+   "tiny animals stronger than you",
+   "dung beetle",
+   "strongest insect",
+   "mantis shrimp punch",
+   "trap jaw ant",
+   "weaver ant",
+   "rhinoceros beetle",
+   "animal facts",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Which one would you want as a superpower? 💪👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "STRONGER THAN YOU.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://www.qmul.ac.uk/news/latest-news/2010/se/pulling-power-points-the-way-to-the-worlds-strongest-insect.html",
+   "https://www.sciencedaily.com/releases/2010/03/100323212158.htm",
+   "https://www.discovermagazine.com/beetle-of-burden-2157",
+   "https://cob.silverchair.com/jeb/article-pdf/199/3/609/3389605/jexbio_199_3_609.pdf",
+   "https://www.cam.ac.uk/node/24594",
+   "https://www.cbc.ca/technology/story/2010/02/22/tech-biology-photo-ant.html",
+   "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
+   "https://doi.org/10.1038/428819a",
+   "https://newsarchive.berkeley.edu/news/media/releases/2006/08/21_ant.shtml",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1568925"
+  ],
+  "beats": [
+   {
+    "text": "These five tiny animals are stronger than you.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Rhinoceros Beetle Top.JPG",
+     "label": "STRONGER",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "💪",
+      "label": "Stronger than you"
+     }
+    }
+   },
+   {
+    "text": "Five: the trap-jaw ant snaps its jaws shut at up to one hundred forty-five miles per hour.",
+    "visual": {
+     "type": "number",
+     "value": 145,
+     "suffix": " mph",
+     "emoji": "🐜",
+     "label": "#5 Trap-jaw ant"
+    }
+   },
+   {
+    "text": "Four: the mantis shrimp punches so hard it can break the glass of its tank.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:OdontodactylusScyllarus.jpg",
+     "label": "PUNCH",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦐",
+      "label": "#4 Mantis shrimp"
+     }
+    }
+   },
+   {
+    "text": "Three: a weaver ant can hang upside down holding one hundred times its weight.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Red Weaver Ant, Oecophylla smaragdina.jpg",
+     "label": "100×",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🐜",
+      "label": "#3 Weaver ant"
+     }
+    }
+   },
+   {
+    "text": "Two: a rhinoceros beetle can carry up to one hundred times its weight on its back.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Xylotrupes socrates (Siamese rhinoceros beetle).jpg",
+     "label": "CARRY",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🪲",
+      "label": "#2 Rhino beetle"
+     }
+    }
+   },
+   {
+    "text": "And number one: a tiny horned dung beetle.",
+    "impact": true,
+    "visual": {
+     "type": "hero",
+     "emoji": "🪲",
+     "label": "#1 Dung beetle"
+    }
+   },
+   {
+    "text": "It can pull one thousand one hundred forty-one times its own weight.",
+    "visual": {
+     "type": "number",
+     "value": 1141,
+     "suffix": "×",
+     "emoji": "🪲",
+     "label": "Its own weight"
+    }
+   },
+   {
+    "text": "For you, that's like pulling six full double-decker buses.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🧍",
+      "🚌",
+      "🚌",
+      "🚌"
+     ],
+     "label": "Six full buses"
+    }
+   }
+  ]
+ }
+}
