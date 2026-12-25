@@ -1,7 +1,7 @@
-# Plan 2026-12-24
-Data (stats 24.12. 11:53 UTC; shorts ≥ 48 h, median ~1,050): STARE purple star 1,315 at ~1 day (21 likes) = best start since tree; candy cane 1,012, stairs (SEE-FIRST #3) 1,051, ferris 1,016. Penguin 437 (black/white subject). Revolving door spin (030) out today.
-Verdict: STARE COLOUR rule CONFIRMED (one saturated colour: star 1,315 vs penguin 437) → permanent. Stare stays 1 in 2, plan unchanged otherwise; 032 = first 3D CAMERA REVEAL (26.12.).
-Competitors (24.12. scan, thumbnails looked at): Dramatic_science 5.0× / 4.9× / 4.1× "reverse the spin … using your brain" (everyday objects), MindWarp 5.0× "STARE AT THE CENTER!" (black/white op-art rings around a red centre dot – our spiral stare from 08.12. used the same idea, 1,276). No new pattern.
+# Plan 2026-12-25
+Data (stats 25.12. 11:45 UTC; shorts ≥ 48 h, median ~1,050): STARE purple star 1,381 (2 days, 23 likes), candy cane 1,012, stairs (SEE-FIRST #3) 1,058, ferris spin 1,019. Revolving door spin (030) only 257 at ~1 day. Gift box (031) out today, 032 = first 3D CAMERA REVEAL (26.12.).
+Verdict: STARE COLOUR rule stays permanent. Revolving door weak so far → 036 decision rule below (likely stare-apple). No other changes.
+Competitors (25.12. scan, thumbnails looked at): Dramatic_science 5.0× / 4.9× / 4.1× "reverse the spin … using your brain" (wine glass of dots, glitch cube – black background, thin white serif text "LEVEL – HARD"), MindWarp 6.4× / 5.1× "STARE AT THE CENTER" op-art rings. Adopt the LEVEL tag pattern for spins (see 036).
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – EXCEPT spin/stare/op-art plates (camera must stay still there)
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -34,11 +34,11 @@ Competitors (24.12. scan, thumbnails looked at): Dramatic_science 5.0× / 4.9× 
 
 ## Next 3 episodes
 1. 033-see-first-bird and 034-spin-top – DONE (written; do not write again).
-2. 035-stare-lemon – STARE #17 (exploit, STARE COLOUR rule; for 29.12.): "Stare at This Yellow Lemon for 20 Seconds. Then Look at the White 🍋 #shorts" – one huge solid saturated yellow lemon (filled, ≥ 60 % of the frame, one small solid green leaf), fixation dot in RED (appears nowhere else) on its centre, slow pulse from frame 0, countdown 20→0 → white → a blue/violet lemon afterimage. Last line "Blink. Now look again." 20–25 s. Painted episode.py like 029-stare-star (stare plates keep the 2D path – camera must stay still).
-3. 036-spin-carousel – SPIN TEST #9 (exploit, everyday object from the idea bank; for 30.12.; write only if the revolving door (030) has ≥ 400 views at 72 h, otherwise write 036-stare-apple = STARE #18 red apple with the lemon rules): "Can You Make the Merry-Go-Round Spin Backwards? Spin Test #9 🎠 #shorts" – bold black/white silhouette of a merry-go-round seen from slightly above (tilted ellipse, 6 thick solid horse/pole shapes, no shading), ambiguous rotation like 030/034, silent loop, no camera punch, top card "SPIN TEST #9", voice line 1 "Make it spin the other way. Just with your mind." 12–18 s.
+2. 035-stare-lemon – STARE #17 (exploit, STARE COLOUR rule; for 29.12.): "Stare at This Yellow Lemon for 20 Seconds. Then Look at the White 🍋 #shorts" – one huge solid saturated yellow lemon (filled, ≥ 60 % of the frame, one small solid green leaf), fixation dot in RED on its centre, slow pulse from frame 0, countdown 20→0 → white → blue/violet lemon afterimage. Last line "Blink. Now look again." 20–25 s. Painted episode.py like 029-stare-star (stare plates keep the 2D path – camera must stay still).
+3. 036 (for 30.12.): if the revolving door (030) has ≥ 400 views at 72 h → 036-spin-carousel "Can You Make the Merry-Go-Round Spin Backwards? Spin Test #9 🎠 #shorts" (bold black/white silhouette from slightly above, ambiguous rotation like 030/034, silent loop, top card "SPIN TEST #9" plus a small second line "LEVEL: HARD" – competitor Dramatic_science pattern), voice line 1 "Make it spin the other way. Just with your mind." 12–18 s. Otherwise → 036-stare-apple = STARE #18 "Stare at This Red Apple for 20 Seconds. Then Look at the White 🍎 #shorts" with the lemon rules (red apple, small green leaf, fixation dot WHITE-ringed black, afterimage cyan/green).
 Idea bank: washing-machine drum (spin), purple umbrella / green frog (stare), CAMERA REVEAL #2 only after the 032 verdict.
-
 ## Experiments
+- (25.12.) Spin: revolving door 257 at ~1 day = possible strike 1 (verdict 27.12., gate 400).
 - STARE COLOUR rule: CONFIRMED 24.12. (star 1,315 vs penguin 437) → permanent.
 - CAMERA REVEAL (NEW, 3D, 032 impossible triangle): verdict 72 h after publish; ≥ 1,000 views or stayed ≥ 50 % → 1 in 4, next one 036.
 - Stare: PROVEN (solid subjects 1,001–1,477) → 1 in 2. SOLID rule PERMANENT (snowflake 446). STARE COLOUR rule NEW (penguin 355 at ~1 day; verdict 25.12.).
