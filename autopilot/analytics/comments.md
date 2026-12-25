@@ -1,4 +1,4 @@
-# Zuschauer-Kommentare – Stand 2026-12-25 19:18
+# Zuschauer-Kommentare – Stand 2026-12-25 20:38
 
 Letzte 21 Tage, ohne unsere eigenen. 126 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
@@ -7,6 +7,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 | Video | Score |
 |---|---|
+| Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shorts | 4/4 |
 | Flag Quiz: Which Color Is Wrong? #9 Spot the Real India 🎨 #s | 4/4 |
 | Flag Blitz #2: How Many of These 8 Flags Can You Name? ⚡ #sh | 8/8 |
 | Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡ #shorts | 8/8 |
@@ -36,7 +37,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Zd0TLx5-ehA | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
-| Real or Fake Flag? #10 Spot the Real Japan – Can You Get 5/5 | 5/5 |
 
 ## WUNSCH (1)
 
@@ -50,6 +50,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SCORE (41)
 
+- 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
+  „4/4“
 - 2026-12-25 · Flag Quiz: Which Color Is Wrong? #9 Spot the Real  · @bassiecassiey · id `Ugw2F1YWeGjQ0eO7-pN4AaABAg`  
   „4/4“
 - 2026-12-23 · Flag Blitz #2: How Many of These 8 Flags Can You N · @TheShahwaizCrew · id `Ugxi5XBLG3geB8hdiHd4AaABAg`  
@@ -130,11 +132,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5“
 - 2026-12-05 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @Twinklepurple-h3s · id `UgxBVXe-zSBhZlxOt3d4AaABAg`  
   „Yes 4/4“
-- 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @SophioGlonti · id `UgxsH5FGm3mxKInLemR4AaABAg`  
-  „4/4“
 
 ## SONSTIGES (83)
 
+- 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @adanhernandez8386 · id `UgxDQSypjsPwsbA9MTV4AaABAg`  
+  „“
 - 2026-12-25 · Flag Quiz: Which Color Is Wrong? #9 Spot the Real  · @BridgetteFlores-f9x · id `UgwuG550o0-yVqWkYVB4AaABAg`  
   „“
 - 2026-12-25 · Flag Blitz #3: Christmas Colors Edition – Name All · @MalyuunMohamed-g6m **[OFFEN]** · id `UgxLNf3snx9XutEahJJ4AaABAg`  
@@ -252,6 +254,4 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-08 · Flag Quiz: Which Color Is Wrong? #2 Spot the Real  · @ionlyhaveswag **[OFFEN]** · id `Ugy6fQpmO2maGxcfHx94AaABAg`  
   „yes  we can do you want you find the time for the word of your dreams in a day to make you must have lost or plant you with your heart to the country's greatest and most of your time goes on you can be the only is is a good time ah and no worries at nag if I get the chance or if they are going out o“
 - 2026-12-08 · Flag Quiz: Which Color Is Wrong? #2 Spot the Real  · @juji5649 · id `UgwvWPN265MsOiTkT7R4AaABAg`  
-  „“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @Musytayh67 **[OFFEN]** · id `UgyxB-uRVIVyfHJCQIl4AaABAg`  
   „“

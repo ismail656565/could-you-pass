@@ -2,20 +2,20 @@
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (80 Videos)
+## Shorts (81 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 79 | 3027 | 2257 | 14262 | 54.5 | 83.0 | 359.0 |
+| 3 Fragen | 80 | 3003 | 2215 | 14262 | 54.5 | 83.0 | 359.0 |
 | Ersatz-Generator (1 Frage) | 1 | 0 | 0 | 0 | – | – | 0 |
 
 ### Shorts nach Thema/Titeltyp
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 75 | 3091 | 2270 | 14262 | 54.3 | 83.1 | 344.0 |
+| – | 76 | 3064 | 2264 | 14262 | 54.3 | 83.1 | 344.0 |
 | WHO'S IN THE DARK? | 4 | 1838 | 1796 | 2505 | 57.7 | 80.1 | 15.0 |
 | TRIVIA | 1 | 0 | 0 | 0 | – | – | 0 |
 
@@ -23,7 +23,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 79 | 3027 | 2257 | 14262 | 54.5 | 83.0 | 359.0 |
+| comic | 80 | 3003 | 2215 | 14262 | 54.5 | 83.0 | 359.0 |
 | exam | 1 | 0 | 0 | 0 | – | – | 0 |
 
 ### Shorts nach Musik
@@ -32,7 +32,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | brain-pulse.wav | 1 | 8844 | 8844 | 8844 | 55.3 | 95.6 | 35.0 |
 | game-show.wav | 6 | 2279 | 2318 | 5416 | 56.2 | 89.5 | 38.0 |
-| music-tension.wav | 69 | 3059 | 2270 | 14262 | 54.7 | 83.4 | 281.0 |
+| music-tension.wav | 70 | 3031 | 2264 | 14262 | 54.7 | 83.4 | 281.0 |
 | ladder-groove.wav | 1 | 1892 | 1892 | 1892 | 44.4 | 64.2 | 1.0 |
 | – | 3 | 1219 | 1182 | 1420 | 50.2 | 65.0 | 4.0 |
 
@@ -43,7 +43,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | 15:00 | 2 | 9553 | 9553 | 10496 | 52.7 | 93.5 | 43.0 |
 | 18:00 | 3 | 4009 | 2505 | 8269 | 54.7 | 77.7 | 25.0 |
 | 12:00 | 25 | 3526 | 2424 | 8844 | 54.9 | 83.7 | 138.0 |
-| 21:00 | 24 | 2439 | 2109 | 5416 | 56.8 | 81.4 | 89.0 |
+| 21:00 | 25 | 2383 | 2045 | 5416 | 56.8 | 81.4 | 89.0 |
 | 16:00 | 24 | 2422 | 1986 | 14262 | 51.5 | 83.5 | 53.0 |
 | 14:00 | 2 | 1609 | 1609 | 2032 | 56.4 | 84.2 | 11.0 |
 
@@ -60,8 +60,8 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 ### Flop 5 Shorts
 
-- 1094 Views · 3 Fragen · Black and White Flag Quiz #1: Can You Get 4/4? ⚫⚪ #shorts
 - 1055 Views · 3 Fragen · Flag Detective #2: Can You Solve All 5 Cases? 🔎 #shorts
+- 1044 Views · 3 Fragen · Flag Blitz #2: How Many of These 8 Flags Can You Name? ⚡ #shorts
 - 147 Views · 3 Fragen · Flag Quiz #10: Which One Is El Salvador? The Last One Is Brutal 🌍 #shorts
 - 102 Views · 3 Fragen · Flag Quiz #8: Which One Is Moldova? The Last One Is Brutal 🌍 #shorts
 - 0 Views · Ersatz-Generator (1 Frage) · Which 1965 film features the von Trapp family? 🤯 #shorts
