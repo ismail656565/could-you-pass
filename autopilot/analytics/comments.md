@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-25 15:39
+# Zuschauer-Kommentare – Stand 2026-12-25 16:30
 
-Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 6 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (43)
+## SCORE (42)
 
 - 2026-12-25 · Flag Quiz: Which Color Is Wrong? #9 Spot the Real  · @bassiecassiey · id `Ugw2F1YWeGjQ0eO7-pN4AaABAg`  
   „4/4“
@@ -134,11 +134,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-12-04 · Flag Quiz: Which Color Is Wrong? #1 Spot the Real  · @calmeelelaon · id `Ugw9lWazA5kqoIIAqv54AaABAg`  
   „4/4“
-- 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @AxialDash · id `Ugz2jkWpaFIzZ_YBVHl4AaABAg`  
-  „4/4 Ez“
 
 ## SONSTIGES (83)
 
+- 2026-12-25 · Flag Blitz #3: Christmas Colors Edition – Name All · @MalyuunMohamed-g6m **[OFFEN]** · id `UgxLNf3snx9XutEahJJ4AaABAg`  
+  „Hocvyuu6“
 - 2026-12-25 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @FayzAlimov-p7j · id `UgyqUoDfcphsy-9KQd94AaABAg`  
   „Morocco!!“
 - 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @Sabbycooks · id `UgwEy-3FkitD_Am46T54AaABAg`  
@@ -257,5 +257,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „“
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @patricenelson9164 · id `Ugy0CnW-Zr-DrxHOKox4AaABAg`  
   „“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @HanaHenry-b5w · id `UgwYJO1-iRu6CqrGq2d4AaABAg`  
-  „👉👈👉👈“
