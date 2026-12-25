@@ -2,8 +2,8 @@
  "id": "flashlight-7",
  "publishAt": "21:00",
  "youtube": {
-  "title": "Flashlight Flag Quiz #7: Can You Beat the Light? 🔦 #shorts",
-  "description": "One small light, three hidden flags – can you name them before the reveal? 🔦 2 flags revealed, the last one is up to YOU. Last time's mystery flag was Kyrgyzstan – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for Flashlight Flag Quiz #8! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "title": "Flashlight Flag Quiz #7: The Flag With No Red, White or Blue 🔦 #shorts",
+  "description": "Which flag uses no red, no white and no blue? 🔦 Last time's mystery flag was Kyrgyzstan – its sun has 40 rays for the 40 tribes of the Manas legend.\nJamaica's flag uses only black, green and gold – it is the only current national flag with none of red, white or blue.\nThe last flag is up to YOU – comment your answer 👇\n\nFollow for Flashlight Flag Quiz #8! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nSources: Wikipedia (Flag of Kyrgyzstan), Flagpedia, WorldAtlas, World Population Review.\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
@@ -16,7 +16,7 @@
    "geography quiz",
    "shorts"
   ],
-  "comment": "Last time's mystery flag was Kyrgyzstan 🇰🇬 – did you get it?\nWhich flag was the LAST one this time? Comment your answer 👇 Answer drops in #8!\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Last time's mystery flag was Kyrgyzstan 🇰🇬 – did you get it?\nWhich flag was the LAST one this time? And can you name another flag without red? 👇 Answer drops in #8!"
  },
  "story": {
   "id": "flashlight-7",
@@ -77,7 +77,7 @@
     ],
     "lines": {
      "q": "Last time's mystery. Did you get it?",
-     "a": "Kyrgyzstan! A yellow sun on red."
+     "a": "Kyrgyzstan! Forty rays for forty tribes."
     },
     "guesses": [
      {
@@ -114,8 +114,8 @@
      ]
     ],
     "lines": {
-     "q": "Flag two! Stay sharp!",
-     "a": "Jamaica! No red, white or blue."
+     "q": "No red, white or blue here!",
+     "a": "Jamaica! Only black, green and gold."
     },
     "guesses": [
      {
@@ -165,6 +165,34 @@
       "who": 2,
       "text": "My lips are sealed!"
      }
+    ]
+   }
+  ]
+ },
+ "differentiator": {
+  "kind": "quiz_mechanic",
+  "coreIdea": "Ein Regel-Rätsel: Unter den Lichtflecken steckt eine Flagge, die keine der Farben Rot, Weiß oder Blau benutzt."
+ },
+ "evidence": {
+  "claims": [
+   {
+    "text": "it is the only current national flag with none of red, white or blue",
+    "source": "https://worldpopulationreview.com/country-rankings/countries-with-flags-without-red-white-or-blue"
+   }
+  ],
+  "facts": [
+   {
+    "text": "Jamaica: no red, white or blue",
+    "sources": [
+     "https://worldpopulationreview.com/country-rankings/countries-with-flags-without-red-white-or-blue",
+     "https://www.worldatlas.com/webimage/flags/countrys/cribbean/jamaica.htm"
+    ]
+   },
+   {
+    "text": "Kyrgyzstan 40 rays = 40 tribes",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan",
+     "https://flagpedia.net/kg"
     ]
    }
   ]

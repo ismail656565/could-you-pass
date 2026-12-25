@@ -1,0 +1,98 @@
+{
+ "id": "flag-duel-olympics-1936",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Two Countries, One Flag: Who Changed It After 1936? 🏅 #shorts",
+  "description": "Berlin, 1936: at the opening ceremony, spectators noticed that Liechtenstein and Haiti were marching under the same flag – plain blue over red.\nOne country changed its flag the next year. On 24 June 1937 Liechtenstein added the gold crown, to mark it as a principality and tell it apart from Haiti's flag.\nComment your answer 👇\n\nFollow for more flag stories! 🌍\n\n#flagquiz #flaghistory #liechtenstein #haiti #flags #geography #shorts\n\nSources: Wikipedia (Flag of Liechtenstein), The Flag Institute (Flag of Liechtenstein), WorldAtlas.\nFlag images: flag-icons by Lipis (MIT licence); the 1936 blue-red flag is the same file without the crown. Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "flag history",
+   "liechtenstein flag",
+   "haiti flag",
+   "same flag",
+   "1936 olympics",
+   "flag facts",
+   "guess the flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "If two countries had the same flag today, which one should have to change – and how? 👇"
+ },
+ "differentiator": {
+  "kind": "story",
+  "coreIdea": "Zwei Länder merken bei einer Eröffnungsfeier, dass sie dieselbe Flagge haben – der Zuschauer rät erst, welche welche ist (unmöglich), dann, wer danach etwas geändert hat und warum."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "1936 Olympics: Liechtenstein and Haiti flags identical",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Liechtenstein",
+     "https://www.flaginstitute.org/wp/flag-facts/flag-of-liechtenstein/"
+    ]
+   },
+   {
+    "text": "Crown added 24 June 1937 to mark principality and distinguish from Haiti",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Liechtenstein",
+     "https://www.flaginstitute.org/wp/flag-facts/flag-of-liechtenstein/"
+    ]
+   }
+  ]
+ },
+ "story": {
+  "id": "flag-duel-olympics-1936",
+  "type": "flagduel",
+  "title": "Two Countries, One Flag",
+  "kicker": "BERLIN, 1936",
+  "hookLine": "",
+  "music": "longv3/bed.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "DID YOU KNOW IT?",
+  "outroSub": "FOLLOW FOR MORE FLAG STORIES",
+  "rounds": [
+   {
+    "level": "STORY",
+    "target": "LIECHTENSTEIN",
+    "a": {
+     "flag": "fake/li-1936",
+     "name": "Liechtenstein"
+    },
+    "b": {
+     "flag": "fake/li-1936",
+     "name": "Haiti"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Olympics, 1936. Two teams march in. Which flag is Liechtenstein?",
+     "a": "Left. But Haiti had the exact same flag!"
+    },
+    "think": 2.0
+   },
+   {
+    "level": "STORY",
+    "target": "LIECHTENSTEIN",
+    "a": {
+     "flag": "fake/li-1936",
+     "name": "Haiti"
+    },
+    "b": {
+     "flag": "li",
+     "name": "Liechtenstein"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "A year later, one of them changed. Which one is Liechtenstein now?",
+     "a": "Right! It added a crown, the sign of a principality."
+    },
+    "think": 2.2
+   }
+  ]
+ }
+}

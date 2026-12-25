@@ -2,8 +2,8 @@
  "id": "flag-zoom-5",
  "publishAt": "16:00",
  "youtube": {
-  "title": "Zoomed In Flag Quiz #5: Name It From One Tiny Piece 🔎 #shorts",
-  "description": "One tiny piece is all you get – name the flag before it zooms out 🔎 South Korea, Bangladesh, South Africa and Uzbekistan.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "title": "Zoomed In Flag Quiz #5: Tiny Details, Big Meanings 🔎 #shorts",
+  "description": "Name the flag from one tiny piece – then find out what that detail means 🔎\nSouth Korea: the four trigrams stand for heaven, earth, water and fire.\nBangladesh: the red disc is set slightly toward the pole so it looks centred when the flag flies.\nSouth Africa: the Y can be read as diverse elements coming together in unity.\nUzbekistan: the twelve stars are often linked to the twelve months or the zodiac; other readings exist.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nSources: Wikipedia (flags of Bangladesh, South Africa), Korean Ministry of Foreign Affairs, Flags of the World, gov.za, WorldAtlas.\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "zoomed in flag quiz",
    "flag quiz",
@@ -17,7 +17,7 @@
    "geography quiz",
    "shorts"
   ],
-  "comment": "Comment your score /4 AND your country 👇\nWhich piece fooled YOU? 🔎\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Comment your score /4 👇\nWhich meaning surprised you more: the off-centre disc or the trigrams? 🔎"
  },
  "story": {
   "id": "flag-zoom-5",
@@ -56,7 +56,7 @@
      0.5
     ],
     "q": "One tiny piece. Name the flag.",
-    "a": "South Korea! The red and blue taegeuk.",
+    "a": "South Korea! Heaven, earth, water and fire.",
     "zoom": 9
    },
    {
@@ -75,7 +75,7 @@
      0.62
     ],
     "q": "Piece two. Any idea?",
-    "a": "Bangladesh! A red disc on green.",
+    "a": "Bangladesh! Off-centre, so it looks centred flying.",
     "zoom": 9
    },
    {
@@ -93,8 +93,8 @@
      0.42,
      0.5
     ],
-    "q": "Number three. This one is sneaky!",
-    "a": "South Africa! Six colours and a big Y.",
+    "q": "Number three. Sneaky!",
+    "a": "South Africa! The Y is read as unity.",
     "zoom": 9
    },
    {
@@ -113,8 +113,44 @@
      0.14
     ],
     "q": "Last one. Legend level!",
-    "a": "Uzbekistan! Twelve stars and a moon. Follow for number six!",
+    "a": "Uzbekistan! Twelve stars, often read as months. Follow for number six!",
     "zoom": 9
+   }
+  ]
+ },
+ "differentiator": {
+  "kind": "explanation",
+  "coreIdea": "Erst den winzigen Ausschnitt erraten, dann erfährt man, was genau dieses Detail bedeutet oder warum es so gezeichnet ist."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Korean trigrams heaven/sky, earth, water, fire",
+    "sources": [
+     "https://overseas.mofa.go.kr/no-en/brd/m_21237/view.do?seq=13",
+     "https://crwflags.com/FotW/flags/kr.html"
+    ]
+   },
+   {
+    "text": "Bangladesh disc offset toward hoist to appear centred when flying",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Bangladesh",
+     "https://crwflags.com/FotW/Flags/bd.html"
+    ]
+   },
+   {
+    "text": "South Africa Y interpreted as convergence of diverse elements, unity",
+    "sources": [
+     "https://www.gov.za/xh/about-sa/national-flag",
+     "https://en.wikipedia.org/wiki/Flag_of_South_Africa"
+    ]
+   },
+   {
+    "text": "Uzbekistan 12 stars: months / zodiac",
+    "sources": [
+     "https://www.worldatlas.com/flags/uzbekistan",
+     "https://crwflags.com/FotW/Flags/uz.html"
+    ]
    }
   ]
  }

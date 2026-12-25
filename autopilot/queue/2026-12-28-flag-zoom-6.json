@@ -2,8 +2,8 @@
  "id": "flag-zoom-6",
  "publishAt": "21:00",
  "youtube": {
-  "title": "Zoomed In Flag Quiz #6: Only Flag Experts Get 4/4 🔎 #shorts",
-  "description": "Way too close – can you still name the flag? 🔎 Philippines, Pakistan, Antigua and Barbuda and Equatorial Guinea.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "title": "Zoomed In Flag Quiz #6: Four Symbols – What Do They Stand For? 🔎 #shorts",
+  "description": "Four symbols, four meanings 🔎 Name the flag from one close-up, then learn what the symbol stands for.\nPhilippines: the sun's eight rays stand for the eight provinces that rose against Spanish rule in 1896.\nPakistan: the crescent stands for progress, the star for light and knowledge.\nAntigua and Barbuda: the rising sun symbolises the dawn of a new era.\nEquatorial Guinea: by local tradition, the first treaty with Spain was signed under a silk-cotton tree.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nSources: Wikipedia (flags of the Philippines, Antigua and Barbuda, Equatorial Guinea), Flags of the World, WorldAtlas, Flagpedia.\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "zoomed in flag quiz",
    "flag quiz",
@@ -17,7 +17,7 @@
    "geography quiz",
    "shorts"
   ],
-  "comment": "Comment your score /4 AND your country 👇\nBe honest: which one did you guess? 😅\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Comment your score /4 👇\nWhich symbol would YOU put on a flag – and what would it stand for? 🔎"
  },
  "story": {
   "id": "flag-zoom-6",
@@ -55,8 +55,8 @@
      0.13,
      0.5
     ],
-    "q": "Too close to tell? Name it.",
-    "a": "The Philippines! A sun with eight rays.",
+    "q": "Too close? Name it.",
+    "a": "The Philippines! Eight rays, eight provinces in revolt.",
     "zoom": 9
    },
    {
@@ -75,7 +75,7 @@
      0.42
     ],
     "q": "Flag two. Keep looking!",
-    "a": "Pakistan! A white crescent and a star.",
+    "a": "Pakistan! Crescent for progress, star for knowledge.",
     "zoom": 9
    },
    {
@@ -94,7 +94,7 @@
      0.3
     ],
     "q": "Three. Any guess?",
-    "a": "Antigua and Barbuda! A rising sun.",
+    "a": "Antigua and Barbuda! A sun for a new era.",
     "zoom": 9
    },
    {
@@ -112,9 +112,45 @@
      0.5,
      0.46
     ],
-    "q": "Final flag. Experts only!",
-    "a": "Equatorial Guinea! A silk cotton tree. Follow for number seven!",
+    "q": "Final flag. Legend level!",
+    "a": "Equatorial Guinea! A tree from its first Spanish treaty. Follow for number seven!",
     "zoom": 9
+   }
+  ]
+ },
+ "differentiator": {
+  "kind": "explanation",
+  "coreIdea": "Vier Flaggen mit einem Symbol in der Mitte: Jede Auflösung sagt in einem Satz, wofür das Symbol steht."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Philippines 8 rays = 8 provinces in revolt against Spain",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_the_Philippines",
+     "https://crwflags.com/FotW/flags/ph.html"
+    ]
+   },
+   {
+    "text": "Pakistan crescent progress, star light and knowledge",
+    "sources": [
+     "https://www.worldatlas.com/flags/pakistan",
+     "https://flagpedia.net/pk"
+    ]
+   },
+   {
+    "text": "Antigua rising sun = dawn of a new era",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Antigua_and_Barbuda",
+     "https://www.worldatlas.com/flags/antigua-and-barbuda"
+    ]
+   },
+   {
+    "text": "Equatorial Guinea silk-cotton tree: first treaty with Spain (local legend)",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Equatorial_Guinea",
+     "https://crwflags.com/FotW/FLAGS/gq.html"
+    ]
    }
   ]
  }

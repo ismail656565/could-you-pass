@@ -43,8 +43,3 @@ Nur Shorts mit Analytics-Daten (2–3 Tage Verzug). Zusammenhang ist kein Beweis
 ## Warteschlange: kein bekanntes Land in Runde 1–3
 
 - 2026-12-31-flag-duel-27
-- 2027-01-16-flag-duel-31
-- 2027-01-18-missing-symbol-21
-- 2027-01-26-flag-duel-33
-- 2027-01-30-real-fake-flag-26
-- 2027-02-01-missing-symbol-26

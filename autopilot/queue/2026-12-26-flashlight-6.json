@@ -2,8 +2,8 @@
  "id": "flashlight-6",
  "publishAt": "16:00",
  "youtube": {
-  "title": "Flashlight Flag Quiz #6: Name the Flag Before the Light Finds It 🔦 #shorts",
-  "description": "The light moves fast – can you name the flag from tiny glimpses? 🔦 2 flags revealed, the last one is up to YOU. Last time's mystery flag was Portugal – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for Flashlight Flag Quiz #7! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "title": "Flashlight Flag Quiz #6: Every Flag Hides a Reason 🔦 #shorts",
+  "description": "Every flag hides a reason 🔦 Name each flag from tiny glimpses – and learn why the detail is there. Last time's mystery flag was Portugal – well done if you got it!\nWhy it's there: Portugal's armillary sphere recalls its Age of Discoveries. The Dominican Republic's shield holds a Bible open at John 8:32.\nThe last flag is up to YOU – comment your answer 👇\n\nFollow for Flashlight Flag Quiz #7! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nSources: Wikipedia (Flag of Portugal, Coat of arms of the Dominican Republic), portugal.com, The Culture Trip, WorldAtlas.\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
@@ -16,7 +16,7 @@
    "geography quiz",
    "shorts"
   ],
-  "comment": "Last time's mystery flag was Portugal 🇵🇹 – did you get it?\nWhich flag was the LAST one this time? Comment your answer 👇 Answer drops in the next episode!\nSend this to a friend who thinks they know flags 👀"
+  "comment": "Last time's mystery flag was Portugal 🇵🇹 – did you get it?\nWhich flag was the LAST one this time – and what do you think its symbol stands for? 👇 Answer drops in the next episode!"
  },
  "story": {
   "id": "flashlight-6",
@@ -77,7 +77,7 @@
     ],
     "lines": {
      "q": "Last time's mystery. Did you get it?",
-     "a": "Portugal! Green, red and a shield."
+     "a": "Portugal! The sphere honours sea explorers."
     },
     "guesses": [
      {
@@ -115,12 +115,12 @@
     ],
     "lines": {
      "q": "Flag two! Don't blink!",
-     "a": "Dominican Republic! A white cross, four blocks."
+     "a": "Dominican Republic! A Bible in its shield."
     },
     "guesses": [
      {
       "who": 2,
-      "text": "Blue and red blocks, a white cross... Dominican Republic!",
+      "text": "Blue, red, a white cross... Dominican Republic!",
       "correct": true
      }
     ]
@@ -165,6 +165,28 @@
       "who": 1,
       "text": "Not telling!"
      }
+    ]
+   }
+  ]
+ },
+ "differentiator": {
+  "kind": "explanation",
+  "coreIdea": "Jede Auflösung erklärt in einem Satz, warum das Detail, das man im Lichtkegel gesehen hat, auf der Flagge ist."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Armillary sphere represents the Age of Discoveries",
+    "sources": [
+     "https://www.portugal.com/history-and-culture/meaning-of-the-portuguese-flag/",
+     "https://theculturetrip.com/europe/portugal/articles/8-cool-facts-about-the-portuguese-flag"
+    ]
+   },
+   {
+    "text": "Dominican coat of arms: Bible open at John 8:32",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Coat_of_arms_of_the_Dominican_Republic",
+     "https://worldatlas.com/flags/dominican-republic"
     ]
    }
   ]
