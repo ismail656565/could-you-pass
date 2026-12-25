@@ -1,0 +1,35 @@
+name: Film upload
+# Runs only on film-upload-* branches and only on the first attempt. main and the autopilots stay untouched.
+on:
+  push:
+    branches: ['film-upload-*']
+permissions:
+  contents: write   # needed to read the draft release that holds the films
+concurrency:
+  group: film-upload
+  cancel-in-progress: false
+jobs:
+  upload:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q google-api-python-client google-auth-oauthlib
+      - name: Fetch the films from the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "${GITHUB_REF_NAME/film-upload-/films-}" -D /tmp/films
+      - name: Check channel, checksum and duplicates, then upload
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          WT_GOOGLE_REFRESH_TOKEN: ${{ secrets.WT_GOOGLE_REFRESH_TOKEN }}
+          YT_TOKENS_JSON: ${{ secrets.YT_TOKENS_JSON }}
+        run: |
+          python autopilot/publish_batch.py batch.json /tmp/films --check
+          python autopilot/publish_batch.py batch.json /tmp/films
