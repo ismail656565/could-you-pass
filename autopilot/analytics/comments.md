@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-25 17:31
+# Zuschauer-Kommentare – Stand 2026-12-25 17:50
 
-Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 126 Kommentare, 7 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -133,9 +133,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-04 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @SophioGlonti · id `UgxsH5FGm3mxKInLemR4AaABAg`  
   „4/4“
 
-## SONSTIGES (84)
+## SONSTIGES (83)
 
-- 2026-12-25 · Flag Quiz: Which Color Is Wrong? #9 Spot the Real  · @BridgetteFlores-f9x **[OFFEN]** · id `UgwuG550o0-yVqWkYVB4AaABAg`  
+- 2026-12-25 · Flag Quiz: Which Color Is Wrong? #9 Spot the Real  · @BridgetteFlores-f9x · id `UgwuG550o0-yVqWkYVB4AaABAg`  
   „“
 - 2026-12-25 · Flag Blitz #3: Christmas Colors Edition – Name All · @MalyuunMohamed-g6m **[OFFEN]** · id `UgxLNf3snx9XutEahJJ4AaABAg`  
   „Hocvyuu6“
