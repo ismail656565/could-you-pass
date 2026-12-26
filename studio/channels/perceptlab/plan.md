@@ -1,7 +1,7 @@
-# Plan 2026-12-25
-Data (stats 25.12. 11:45 UTC; shorts ≥ 48 h, median ~1,050): STARE purple star 1,381 (2 days, 23 likes), candy cane 1,012, stairs (SEE-FIRST #3) 1,058, ferris spin 1,019. Revolving door spin (030) only 257 at ~1 day. Gift box (031) out today, 032 = first 3D CAMERA REVEAL (26.12.).
-Verdict: STARE COLOUR rule stays permanent. Revolving door weak so far → 036 decision rule below (likely stare-apple). No other changes.
-Competitors (25.12. scan, thumbnails looked at): Dramatic_science 5.0× / 4.9× / 4.1× "reverse the spin … using your brain" (wine glass of dots, glitch cube – black background, thin white serif text "LEVEL – HARD"), MindWarp 6.4× / 5.1× "STARE AT THE CENTER" op-art rings. Adopt the LEVEL tag pattern for spins (see 036).
+# Plan 2026-12-26
+Data (stats 26.12. 11:14 UTC; shorts ≥ 48 h, median ~1,050): STARE green gift box 877 at ~1 day (13 likes), purple star 1,394, candy cane 1,012, stairs 1,091. Revolving door spin (030) 349 at ~2 days → heading for < 400 at 72 h = spin strike 1. 032 impossible triangle (first 3D CAMERA REVEAL) out today.
+Verdict: STARE stays the backbone (1 in 2). 036 = stare-apple unless the door reaches 400 by 27.12. (very unlikely). Spin top (034, 28.12.) decides the spin lane.
+Competitors (26.12. scan): Dramatic_science 4.9× / 4.7× / 4.0× "can you reverse this spin using your brain" (again spins), MindWarp 7.6× "Question REALITY", 5.2× "STARE AT THE CENTER" – no new pattern; direction questions stay strong → SEE-FIRST #5 with a direction question (037).
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – EXCEPT spin/stare/op-art plates (camera must stay still there)
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -30,14 +30,14 @@ Competitors (25.12. scan, thumbnails looked at): Dramatic_science 5.0× / 4.9× 
 - Never remake an own topic, plate or title skeleton within 30 days (spiral 1,276 → remake 88). Stare subjects used: flag, spiral, B&W picture, pulse rings, bulb, colour swap, heart, sun, moon, cat, tree, snowflake, candy cane, penguin, star, gift box. Spin objects used: windmill, fan, ferris wheel, revolving door, spinning top.
 
 ## Queue
-030-spin-revolving-door public (24.12.), 031-stare-gift-box (25.12.), 032-impossible-triangle 3D (26.12.), 033-see-first-bird (27.12.), 034-spin-top (28.12.). Next writer number = 035.
-
+030-spin-revolving-door public (24.12.), 031-stare-gift-box (25.12.), 032-impossible-triangle 3D (26.12.), 033-see-first-bird (27.12.), 034-spin-top (28.12.), 035-stare-lemon (29.12.). Next writer number = 036.
 ## Next 3 episodes
-1. 033-see-first-bird and 034-spin-top – DONE (written; do not write again).
-2. 035-stare-lemon (written: episodes/035-stare-lemon) – STARE #17 (exploit, STARE COLOUR rule; for 29.12.): "Stare at This Yellow Lemon for 20 Seconds. Then Look at the White 🍋 #shorts" – one huge solid saturated yellow lemon (filled, ≥ 60 % of the frame, one small solid green leaf), fixation dot in RED on its centre, slow pulse from frame 0, countdown 20→0 → white → blue/violet lemon afterimage. Last line "Blink. Now look again." 20–25 s. Painted episode.py like 029-stare-star (stare plates keep the 2D path – camera must stay still).
-3. 036 (for 30.12.): if the revolving door (030) has ≥ 400 views at 72 h → 036-spin-carousel "Can You Make the Merry-Go-Round Spin Backwards? Spin Test #9 🎠 #shorts" (bold black/white silhouette from slightly above, ambiguous rotation like 030/034, silent loop, top card "SPIN TEST #9" plus a small second line "LEVEL: HARD" – competitor Dramatic_science pattern), voice line 1 "Make it spin the other way. Just with your mind." 12–18 s. Otherwise → 036-stare-apple = STARE #18 "Stare at This Red Apple for 20 Seconds. Then Look at the White 🍎 #shorts" with the lemon rules (red apple, small green leaf, fixation dot WHITE-ringed black, afterimage cyan/green).
-Idea bank: washing-machine drum (spin), purple umbrella / green frog (stare), CAMERA REVEAL #2 only after the 032 verdict.
+1. 033–035 – DONE (written; do not write again).
+2. 036 (for 30.12.): if the revolving door (030) has ≥ 400 views at 72 h → 036-spin-carousel "Can You Make the Merry-Go-Round Spin Backwards? Spin Test #9 🎠 #shorts" (bold black/white silhouette from slightly above, ambiguous rotation like 030/034, silent loop, top card "SPIN TEST #9" plus a small second line "LEVEL: HARD"), voice line 1 "Make it spin the other way. Just with your mind." 12–18 s. Otherwise (expected) → 036-stare-apple = STARE #18 "Stare at This Red Apple for 20 Seconds. Then Look at the White 🍎 #shorts": one huge solid saturated red apple (≥ 60 % of the frame, small solid green leaf), fixation dot black with white ring on its centre, slow pulse from frame 0, countdown 20→0 → white → cyan/green apple afterimage. Last line "Blink. Now look again." 20–25 s. Painted episode.py like 029-stare-star (stare keeps the 2D path – camera must stay still).
+3. 037-see-first-bus – WHAT DID YOU SEE FIRST? #5 (exploit, DIRECTION question – stairs 1,091 was the best of the lane; for 31.12.): "Which Way Is the Bus Driving? What Did You See First? #5 🚌 #shorts". One big flat cartoon city bus seen exactly from the side, doors NOT visible (classic ambiguous-direction puzzle – own drawing, own colours: yellow bus, black windows, two wheels), bright sky-blue background, bold arrows "⬅ LEFT?" / "RIGHT? ➡" pulsing from frame 0. Voice line 1 "Left or right? Answer in one second." Countdown 3-2-1, then the reveal: camera rotates (painted plate stages) to show the door side – in countries that drive on the right the doors face the kerb on the right, so the bus drives LEFT in the picture (state it as "if you drive on the right side of the road" – UK/Japan viewers get the opposite, say that in one line, it triggers comments). Last line "Comment what you saw first." 15–20 s.
+Idea bank: washing-machine drum (spin), purple umbrella / green frog (stare), CAMERA REVEAL #2 only after the 032 verdict (29.12.).
 ## Experiments
+- (26.12.) Revolving door 349 at ~2 days = spin strike 1 expected (verdict 27.12.). SEE-FIRST #5 (037 bus, direction): if ≥ 900 at 72 h → 1 in 3.
 - (25.12.) Spin: revolving door 257 at ~1 day = possible strike 1 (verdict 27.12., gate 400).
 - STARE COLOUR rule: CONFIRMED 24.12. (star 1,315 vs penguin 437) → permanent.
 - CAMERA REVEAL (NEW, 3D, 032 impossible triangle): verdict 72 h after publish; ≥ 1,000 views or stayed ≥ 50 % → 1 in 4, next one 036.
