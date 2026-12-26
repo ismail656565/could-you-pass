@@ -1580,3 +1580,10 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Neu (E65): `2026-12-28-flag-duel-olympics-1936` 16:00, 2 Runden (1936 identische Flaggen → wer hat 1937 geändert). Neue Datei `flags/fake/li-1936.svg` = flag-icons-li ohne Krone (MIT, Eintrag `flags/fake/*.svg`). Testbilder mit Remotion gerendert und angesehen (Karten, Bälle, Krone, Abspann ok). Hinweis: Abspann zeigt fest „HOW MANY DID YOU GET?“.
 - Zoom #10 hatte den neuen Titel schon. Guard: 0 Sperren, 29 Tests ok. Lokaler Remotion-Still braucht `--browser-executable` = Playwright-Chromium (Proxy-Zertifikat).
 - 26.12. 21:00 bleibt leer (kein zweites Video mit eigenem Kern).
+
+## 2026-12-26 – Research
+- Report 25.12. 17:31: **467 Abos**. UD #11 7.319 n. 3,3 T (Ø 93,9 %, 11 Abos ≈ 2,4/1k) gegen Zoom #2 1.356 / Blitz #1 1.296 (Ø 82–85 %, ≈ 0,4–0,8 Abos/1k) → gute Ø-Werte, trotzdem wenig Reichweite: Wiederholungen scheitern am Klick-Grund, nicht an der Länge.
+- Countryball-Short des Besitzers „Russia Underestimated Japan“ 2.121 Views n. ≈ 17 h – höchster Start dieser Woche (1 Video, Vorbehalt).
+- Neuer Serienkern recherchiert: „Same symbol, different meaning“ – der einzelne Stern steht je nach Land für Unabhängigkeit (Kuba), afrikanische Freiheit (Ghana, „Black Star of Africa“) usw. (CIA World Factbook, FOTW, Wikipedia, flagdb). Start mit Flashlight #8 (30.12.).
+- Umriss-Folgen: Kamerun-Nordspitze reicht an den Tschadsee (Wikipedia „Geography of Cameroon“, WorldAtlas) → Shape #1 bekommt „Warum sieht es so aus?“-Kern.
+- Planänderung: Zoom #7 und Flashlight #9 geparkt (wiederholte Aufgaben, kein Kern), 29.12. 21:00 und 30.12. 16:00 bleiben leer.
