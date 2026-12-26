@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26T11:42",
+ "fetched": "2026-12-26T15:55",
  "channel": "WILDLY TRUE",
  "subscribers": "62",
  "audience": {
@@ -135,6 +135,54 @@
  },
  "videos": [
   {
+   "id": "TdKSPF5Jal0",
+   "title": "You Can Boil It. The Crystals Inside Just Hide 🧊🔥 #shorts",
+   "published": "2026-12-26T14:00:13Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 47,
+   "publicViews": "32",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
+   "id": "gwPzKU6EFbc",
+   "title": "Google Was First Called Something Really Weird 🔍 #shorts",
+   "published": "2026-12-26T11:43:17Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 26,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "nwQ1NMtimEk",
    "title": "Snowflake Arms Never Talk, Yet They Grow Alike ❄️ #shorts",
    "published": "2026-12-26T01:49:30Z",
@@ -189,30 +237,6 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 48,
-   "publicViews": "0",
-   "status": {
-    "privacyStatus": "private",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   }
-  },
-  {
-   "id": "TdKSPF5Jal0",
-   "title": "You Can Boil It. The Crystals Inside Just Hide 🧊🔥 #shorts",
-   "published": "2026-12-26T01:01:48Z",
-   "retention": [],
-   "trafficSources": {},
-   "durationSec": 47,
    "publicViews": "0",
    "status": {
     "privacyStatus": "private",
@@ -333,7 +357,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "240",
+   "publicViews": "255",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -354,10 +378,9 @@
    "id": "TJXvpfVlOO0",
    "title": "What If the Sun Vanished? You'd Have 8 Minutes. ☀️ #shorts",
    "published": "2026-12-24T17:00:12Z",
-   "retention": [],
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "1433",
+   "publicViews": "1449",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -528,13 +551,6 @@
    "likes": 23,
    "comments": 1,
    "subscribersGained": 2,
-   "trafficSources": {
-    "SHORTS": 1042,
-    "YT_SEARCH": 35,
-    "YT_OTHER_PAGE": 13,
-    "YT_CHANNEL": 1,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 25,
    "publicViews": "1093",
    "status": {
@@ -1457,32 +1473,7 @@
   {
    "id": "hiAZHrWkmZk",
    "title": "gameboy",
-   "published": "2026-10-11T07:10:32Z",
-   "views": 1643,
-   "engagedViews": 625,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 62.62,
-   "likes": 25,
-   "comments": 1,
-   "subscribersGained": 1,
-   "durationSec": 26,
-   "publicViews": "1643",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.38
+   "published": "2026-10-11T07:10:32Z"
   },
   {
    "id": "2s5ae39wHFo",
@@ -1575,9 +1566,34 @@
    "engagedShare": 0.225
   },
   {
-   "id": "t3UV1sPwtIE",
-   "title": "Jackie Chan „A stunt cracked his skull. He still has a hole in his head.\"",
-   "published": "2026-10-07T10:00:02Z"
+   "id": "hiAZHrWkmZk",
+   "title": "gameboy",
+   "published": "2026-10-11T07:10:32Z",
+   "views": 1643,
+   "engagedViews": 625,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 62.62,
+   "likes": 25,
+   "comments": 1,
+   "subscribersGained": 1,
+   "durationSec": 26,
+   "publicViews": "1643",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   },
+   "engagedShare": 0.38
   },
   {
    "id": "t3UV1sPwtIE",
@@ -1591,7 +1607,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 32,
-   "publicViews": "1226",
+   "publicViews": "1228",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3032,36 +3048,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.235
-  },
-  {
-   "id": "nrOD7Cw4RGY",
-   "title": "Alone in Open Ocean? Do THIS First #shorts",
-   "published": "2026-09-20T15:35:31Z",
-   "views": 1104,
-   "engagedViews": 427,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 63.82,
-   "likes": 15,
-   "comments": 0,
-   "subscribersGained": 2,
-   "durationSec": 28,
-   "publicViews": "1104",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.387
   }
  ]
 }
