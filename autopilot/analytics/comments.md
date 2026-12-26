@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-26 15:39
+# Zuschauer-Kommentare – Stand 2026-12-26 16:49
 
-Letzte 21 Tage, ohne unsere eigenen. 119 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 122 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -131,8 +131,14 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @Goose4758Leo · id `Ugx7iq8FE7hJIY8hBq94AaABAg`  
   „5/5“
 
-## SONSTIGES (77)
+## SONSTIGES (80)
 
+- 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @Vallie_Play **[OFFEN]** · id `UgxdlT9l43cMnidLxrt4AaABAg`  
+  „Kyrgyzstan“
+- 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @MuhammadBorz-q9p · id `UgxLgOgCmtQmpnt7ZQZ4AaABAg`  
+  „Kyrgystan“
+- 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @SimonaBorovská-y1j · id `UgxZdUbQgEwE2pvqpzV4AaABAg`  
+  „Kyrgystan“
 - 2026-12-25 · 85oB_Exfaw8 · @ramlisgt7961 · id `UgxxOQZtDFwclQvHV8p4AaABAg`  
   „😮😮😅😅“
 - 2026-12-25 · 85oB_Exfaw8 · @ramlisgt7961 **[OFFEN]** · id `UgyXK6n5NtXrR07rvEJ4AaABAg`  
@@ -247,9 +253,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Hi“
 - 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @EyadMalik-f2e · id `UgyqqeD3nVvEWm8poIV4AaABAg`  
   „Got it all right“
-- 2026-12-08 · Real or Fake Flag? #12 Spot the Real Armenia – You · @fernandoornelas5055 · id `Ugymj64os6oODbkqEh94AaABAg`  
-  „Mexico.“
-- 2026-12-08 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @Goose4758Leo · id `UgytmYxWF65bgRma8kV4AaABAg`  
-  „Five out of five“
-- 2026-12-08 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @TuanDungNguyen-r9s · id `UgzzqeYDc-Fkz-qPMux4AaABAg`  
-  „“

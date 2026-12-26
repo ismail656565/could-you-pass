@@ -2,6 +2,7 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-26 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](39wIUwte8lU.md) | Quiz Daily | 7,044 | 3.6 |
 | 2026-12-25 | [Test Your IQ In 8 Minutes , Are You Genius?](wOxK-VLbxoc.md) | Clear Think  | 97,842 | 67.1 |
 | 2026-12-25 | [Wales and Ireland: A Geography Mix-Up #shorts](nCEloh93RHk.md) | FlameTimer | 49,937 | 4.4 |
 | 2026-12-25 | [Really? #smart #school #learn #testandlearn #generalknowledge #student](C2SKvwGwPm4.md) | Your.bummy.quizzes | 164,578 | 3.6 |

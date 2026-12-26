@@ -1,4 +1,4 @@
-# Scoreboard – Stand 2026-12-26T14:11 (471 Abos)
+# Scoreboard – Stand 2026-12-26T16:49 (473 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
@@ -14,7 +14,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 73 | 2934 | 2173 | 14267 | 54.2 | 82.7 | 281.0 |
+| – | 73 | 2935 | 2173 | 14267 | 54.2 | 82.7 | 281.0 |
 | WHO'S IN THE DARK? | 4 | 1842 | 1798 | 2505 | 55.7 | 78.7 | 18.0 |
 
 ### Shorts nach Layout
@@ -27,10 +27,10 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| music-tension.wav | 71 | 2991 | 2257 | 14267 | 54.5 | 83.1 | 287.0 |
+| music-tension.wav | 71 | 2992 | 2257 | 14267 | 54.5 | 83.1 | 287.0 |
 | ladder-groove.wav | 1 | 1892 | 1892 | 1892 | 44.4 | 64.2 | 1.0 |
 | game-show.wav | 2 | 1810 | 1810 | 3518 | 56.2 | 94.0 | 7.0 |
-| – | 3 | 1222 | 1185 | 1422 | 50.1 | 65.0 | 4.0 |
+| – | 3 | 1222 | 1185 | 1423 | 50.1 | 65.0 | 4.0 |
 
 ### Shorts nach Sendezeit
 
@@ -38,7 +38,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | 15:00 | 2 | 9553 | 9553 | 10496 | 52.7 | 93.5 | 43.0 |
 | 18:00 | 3 | 4009 | 2505 | 8269 | 54.7 | 77.7 | 25.0 |
-| 12:00 | 25 | 3267 | 2338 | 8470 | 54.8 | 83.2 | 106.0 |
+| 12:00 | 25 | 3268 | 2338 | 8470 | 54.8 | 83.2 | 106.0 |
 | 21:00 | 24 | 2259 | 2014 | 4578 | 56.3 | 81.3 | 74.0 |
 | 16:00 | 22 | 2425 | 1888 | 14267 | 51.2 | 82.5 | 50.0 |
 | 14:00 | 1 | 1186 | 1186 | 1186 | 56.9 | 83.8 | 1.0 |
@@ -51,7 +51,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 - 8470 Views · stayed 0.546 · 3 Fragen · comic · music-tension.wav · Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts
 - 8269 Views · stayed 0.567 · 3 Fragen · comic · music-tension.wav · Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts
 - 7789 Views · stayed 0.528 · 3 Fragen · comic · music-tension.wav · Flag Quiz #13: Which One Is Finland? The Last One Is Brutal 🌍 #shorts
-- 7407 Views · stayed 0.499 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #11: Spot the Real South Korea – Can You Get 4/4? 🙃 #shorts
+- 7411 Views · stayed 0.499 · 3 Fragen · comic · music-tension.wav · Upside Down Flag Quiz #11: Spot the Real South Korea – Can You Get 4/4? 🙃 #shorts
 - 6588 Views · stayed 0.561 · 3 Fragen · comic · music-tension.wav · Flag Quiz #12: Which One Is Chad? The Last One Is Brutal 🌍 #shorts
 
 ### Flop 5 Shorts
