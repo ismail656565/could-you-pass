@@ -668,7 +668,8 @@ class TestPostNow(Base):
 class TestPipelineHook(unittest.TestCase):
     def test_autopilot_hook_is_guarded(self):
         src = (config.AP / 'autopilot.py').read_text(encoding='utf-8')
-        i = src.index('qa_check(mp4, item)\n        try:  # Modus')
+        i = src.index('        try:  # Modus')
+        self.assertLess(src.rindex('        qa_check(mp4, item)', 0, i), i)
         block = src[i:i + 900]
         self.assertIn("tiktok_mode = 'off'", block)       # unreadable mode → off
         self.assertIn("if tiktok_mode != 'off':", block)

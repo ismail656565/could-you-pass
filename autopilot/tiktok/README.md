@@ -170,3 +170,12 @@ test publication, even after an unclear API answer.
 - Free Buffer plan: 1 API key; 150 requests per 15 minutes, 600 per 24 hours, 1,000 per channel per
   30 days. An idle run uses about 3 requests and each published Short about 5 (upload, asset polls,
   createPost). With 2 runs a day and 3 Shorts a day that is about 20 requests a day, or 600 a month.
+
+## Kanalabgleich (seit 26.12.2026)
+Die Quiz-Automatik merkt nur Shorts vor, die sie selbst rendert. Filme aus „Film upload“ oder von Hand hochgeladene Shorts kamen deshalb nie auf TikTok.
+`.github/workflows/tiktok-sync.yml` (7× täglich, `python -m autopilot.tiktok.sync`) geht vom YouTube-Kanal aus: jedes öffentliche Hochformat-Video bis 3 Minuten
+aus den letzten 7 Tagen, das weder in der Historie der Automatik noch in `state/sync/` steht, kommt in den nächsten freien TikTok-Platz.
+- **Datei:** Entwurfs-Release `tiktok-inbox` (`<YouTube-ID>.mp4`) → Entwurfs-Releases der Film-Uploads (mit Prüfsumme) → neu rendern aus dem Repo.
+- **Von Hand hochgeladenes Short:** `gh release upload tiktok-inbox <YouTube-ID>.mp4`. Fehlt die Datei, wird der Lauf einmal rot (GitHub-Mail) und `reports/sync.json` nennt die ID.
+- **Fehler:** bis zu 3 Versuche, immer dieselbe Zeile, nie ein zweiter Post. **Nachweis:** `reports/sync.json` → `live` (TikTok-ID, Link, `public` laut TikTok-Videoseite).
+- **Von Hand:** Workflow mit `plan`, `sync` oder `now` + YouTube-ID starten. Not-Aus und `mode.txt` gelten auch hier.

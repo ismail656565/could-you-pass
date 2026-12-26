@@ -40,7 +40,27 @@ def hashtags(item):
     return core + BASE + ['#fyp']
 
 
+def build_film(item):
+    """Shorts that are not a quiz (stories, comparisons): title, the opening sentences of the description, its own hashtags"""
+    yt = item.get('youtube') or {}
+    d = re.split(r'\n\s*(?:Sources?|Quellen?)\b', yt.get('description') or '')[0]
+    text = ' '.join(l.strip() for l in d.splitlines() if l.strip() and not re.search(r'https?://|^#', l.strip()))
+    lead = ''
+    for sent in re.split(r'(?<=[.!?])\s+', text):
+        if len(lead) + len(sent) > 180 or re.search(r'subscribe|youtube|\bpart \d', sent, re.I):
+            break
+        lead = (lead + ' ' + sent).strip()
+    tags = []
+    for h in re.findall(r'#[A-Za-z]\w*', f"{yt.get('title') or ''} {yt.get('description') or ''}"):
+        if h.lower() not in tags and h.lower() not in NON_TIKTOK:
+            tags.append(h.lower())
+    tags = tags[:MAX_TAGS - 1] + ['#fyp']
+    return '\n\n'.join(x for x in (clean_title(yt.get('title')), lead, 'Follow for more! 👇', ' '.join(dict.fromkeys(tags))) if x)
+
+
 def build(item):
+    if (item.get('story') or {}).get('type') == 'film':
+        return build_film(item)
     title = clean_title((item.get('youtube') or {}).get('title') or (item.get('story') or {}).get('title') or 'Quiz')
     cta = 'Comment your score 👇 Follow for a new quiz every day!'
     text = f'{title}\n\n{cta}\n\n' + ' '.join(hashtags(item))
