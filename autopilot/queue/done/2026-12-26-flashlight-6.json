@@ -1,0 +1,574 @@
+{
+ "id": "flashlight-6",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #6: Every Flag Hides a Reason 🔦 #shorts",
+  "description": "Every flag hides a reason 🔦 Name each flag from tiny glimpses – and learn why the detail is there. Last time's mystery flag was Portugal – well done if you got it!\nWhy it's there: Portugal's armillary sphere recalls its Age of Discoveries. The Dominican Republic's shield holds a Bible open at John 8:32.\nThe last flag is up to YOU – comment your answer 👇\n\nFollow for Flashlight Flag Quiz #7! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nSources: Wikipedia (Flag of Portugal, Coat of arms of the Dominican Republic), portugal.com, The Culture Trip, WorldAtlas.\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flags of the world",
+   "portugal flag",
+   "dominican republic flag",
+   "mystery flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Last time's mystery flag was Portugal 🇵🇹 – did you get it?\nWhich flag was the LAST one this time – and what do you think its symbol stands for? 👇 Answer drops in the next episode!"
+ },
+ "story": {
+  "id": "flashlight-6",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #6",
+  "header": "WHO'S IN THE DARK?",
+  "music": "longv3/bed4.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "tr",
+    "name": "TURKEY",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "th",
+    "name": "THAILAND",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "uy",
+    "name": "URUGUAY",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "pt",
+    "name": "PORTUGAL",
+    "radius": 0.075,
+    "path": [
+     [
+      0.88,
+      0.8
+     ],
+     [
+      0.7,
+      0.25
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.3,
+      0.8
+     ],
+     [
+      0.12,
+      0.2
+     ]
+    ],
+    "lines": {
+     "q": "Last time's mystery. Did you get it?",
+     "a": "Portugal! The sphere honours sea explorers."
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Green and red with a shield... Portugal!",
+      "correct": true,
+      "audio": "audio/flashlight-6/g1-1.mp3",
+      "start": 4.49,
+      "end": 6.93
+     }
+    ],
+    "start": 0.0,
+    "qAudio": "audio/flashlight-6/q1.mp3",
+    "lightStart": 2.04,
+    "lightEnd": 4.34,
+    "reveal": 7.18,
+    "aAudio": "audio/flashlight-6/a1.mp3",
+    "aStart": 7.63,
+    "end": 10.24
+   },
+   {
+    "flag": "do",
+    "name": "DOMINICAN REPUBLIC",
+    "radius": 0.07,
+    "path": [
+     [
+      0.1,
+      0.8
+     ],
+     [
+      0.35,
+      0.2
+     ],
+     [
+      0.5,
+      0.45
+     ],
+     [
+      0.7,
+      0.8
+     ],
+     [
+      0.9,
+      0.25
+     ]
+    ],
+    "lines": {
+     "q": "Flag two! Don't blink!",
+     "a": "Dominican Republic! A Bible in its shield."
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "Blue, red, a white cross... Dominican Republic!",
+      "correct": true,
+      "audio": "audio/flashlight-6/g2-1.mp3",
+      "start": 14.04,
+      "end": 16.66
+     }
+    ],
+    "start": 10.24,
+    "qAudio": "audio/flashlight-6/q2.mp3",
+    "lightStart": 11.59,
+    "lightEnd": 13.89,
+    "reveal": 16.91,
+    "aAudio": "audio/flashlight-6/a2.mp3",
+    "aStart": 17.36,
+    "end": 20.12
+   },
+   {
+    "flag": "kg",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.12,
+      0.85
+     ],
+     [
+      0.4,
+      0.2
+     ],
+     [
+      0.58,
+      0.62
+     ],
+     [
+      0.8,
+      0.3
+     ],
+     [
+      0.92,
+      0.8
+     ]
+    ],
+    "lines": {
+     "q": "Last one. Watch the light!",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "Lots of red... no idea!",
+      "audio": "audio/flashlight-6/g3-1.mp3",
+      "start": 24.08,
+      "end": 25.53
+     },
+     {
+      "who": 1,
+      "text": "Not telling!",
+      "audio": "audio/flashlight-6/g3-2.mp3",
+      "start": 25.63,
+      "end": 26.51
+     }
+    ],
+    "start": 20.12,
+    "qAudio": "audio/flashlight-6/q3.mp3",
+    "lightStart": 21.63,
+    "lightEnd": 23.93,
+    "reveal": 26.76,
+    "aAudio": "audio/flashlight-6/a3.mp3",
+    "aStart": 26.86,
+    "end": 29.45
+   }
+  ],
+  "captions": [
+   {
+    "w": "Last",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": "time's",
+    "s": 0.26,
+    "e": 0.62
+   },
+   {
+    "w": "mystery.",
+    "s": 0.62,
+    "e": 1.06
+   },
+   {
+    "w": "Did",
+    "s": 1.06,
+    "e": 1.28
+   },
+   {
+    "w": "you",
+    "s": 1.28,
+    "e": 1.5
+   },
+   {
+    "w": "get",
+    "s": 1.5,
+    "e": 1.72
+   },
+   {
+    "w": "it?",
+    "s": 1.72,
+    "e": 1.94
+   },
+   {
+    "w": "Green",
+    "s": 4.49,
+    "e": 4.85,
+    "who": 1
+   },
+   {
+    "w": "and",
+    "s": 4.85,
+    "e": 5.1,
+    "who": 1
+   },
+   {
+    "w": "red",
+    "s": 5.1,
+    "e": 5.35,
+    "who": 1
+   },
+   {
+    "w": "with",
+    "s": 5.35,
+    "e": 5.66,
+    "who": 1
+   },
+   {
+    "w": "a",
+    "s": 5.66,
+    "e": 5.81,
+    "who": 1
+   },
+   {
+    "w": "shield...",
+    "s": 5.81,
+    "e": 6.37,
+    "who": 1
+   },
+   {
+    "w": "Portugal!",
+    "s": 6.37,
+    "e": 6.93,
+    "who": 1
+   },
+   {
+    "w": "Portugal!",
+    "s": 7.63,
+    "e": 8.11
+   },
+   {
+    "w": "The",
+    "s": 8.11,
+    "e": 8.32
+   },
+   {
+    "w": "sphere",
+    "s": 8.32,
+    "e": 8.67
+   },
+   {
+    "w": "honours",
+    "s": 8.67,
+    "e": 9.06
+   },
+   {
+    "w": "sea",
+    "s": 9.06,
+    "e": 9.27
+   },
+   {
+    "w": "explorers.",
+    "s": 9.27,
+    "e": 9.79
+   },
+   {
+    "w": "Flag",
+    "s": 10.24,
+    "e": 10.52
+   },
+   {
+    "w": "two!",
+    "s": 10.52,
+    "e": 10.8
+   },
+   {
+    "w": "Don't",
+    "s": 10.8,
+    "e": 11.12
+   },
+   {
+    "w": "blink!",
+    "s": 11.12,
+    "e": 11.49
+   },
+   {
+    "w": "Blue,",
+    "s": 14.04,
+    "e": 14.37,
+    "who": 2
+   },
+   {
+    "w": "red,",
+    "s": 14.37,
+    "e": 14.66,
+    "who": 2
+   },
+   {
+    "w": "a",
+    "s": 14.66,
+    "e": 14.8,
+    "who": 2
+   },
+   {
+    "w": "white",
+    "s": 14.8,
+    "e": 15.14,
+    "who": 2
+   },
+   {
+    "w": "cross...",
+    "s": 15.14,
+    "e": 15.61,
+    "who": 2
+   },
+   {
+    "w": "Dominican",
+    "s": 15.61,
+    "e": 16.14,
+    "who": 2
+   },
+   {
+    "w": "Republic!",
+    "s": 16.14,
+    "e": 16.66,
+    "who": 2
+   },
+   {
+    "w": "Dominican",
+    "s": 17.36,
+    "e": 17.87
+   },
+   {
+    "w": "Republic!",
+    "s": 17.87,
+    "e": 18.38
+   },
+   {
+    "w": "A",
+    "s": 18.38,
+    "e": 18.51
+   },
+   {
+    "w": "Bible",
+    "s": 18.51,
+    "e": 18.84
+   },
+   {
+    "w": "in",
+    "s": 18.84,
+    "e": 19.02
+   },
+   {
+    "w": "its",
+    "s": 19.02,
+    "e": 19.25
+   },
+   {
+    "w": "shield.",
+    "s": 19.25,
+    "e": 19.67
+   },
+   {
+    "w": "Last",
+    "s": 20.12,
+    "e": 20.38
+   },
+   {
+    "w": "one.",
+    "s": 20.38,
+    "e": 20.65
+   },
+   {
+    "w": "Watch",
+    "s": 20.65,
+    "e": 20.96
+   },
+   {
+    "w": "the",
+    "s": 20.96,
+    "e": 21.18
+   },
+   {
+    "w": "light!",
+    "s": 21.18,
+    "e": 21.53
+   },
+   {
+    "w": "Lots",
+    "s": 24.08,
+    "e": 24.38,
+    "who": 0
+   },
+   {
+    "w": "of",
+    "s": 24.38,
+    "e": 24.58,
+    "who": 0
+   },
+   {
+    "w": "red...",
+    "s": 24.58,
+    "e": 24.98,
+    "who": 0
+   },
+   {
+    "w": "no",
+    "s": 24.98,
+    "e": 25.18,
+    "who": 0
+   },
+   {
+    "w": "idea!",
+    "s": 25.18,
+    "e": 25.53,
+    "who": 0
+   },
+   {
+    "w": "Not",
+    "s": 25.63,
+    "e": 25.92,
+    "who": 1
+   },
+   {
+    "w": "telling!",
+    "s": 25.92,
+    "e": 26.51,
+    "who": 1
+   },
+   {
+    "w": "Who",
+    "s": 26.86,
+    "e": 27.07
+   },
+   {
+    "w": "is",
+    "s": 27.07,
+    "e": 27.24
+   },
+   {
+    "w": "it?",
+    "s": 27.24,
+    "e": 27.45
+   },
+   {
+    "w": "Comment",
+    "s": 27.45,
+    "e": 27.82
+   },
+   {
+    "w": "your",
+    "s": 27.82,
+    "e": 28.07
+   },
+   {
+    "w": "answer!",
+    "s": 28.07,
+    "e": 28.45
+   }
+  ],
+  "durationInSeconds": 29.45
+ },
+ "differentiator": {
+  "kind": "explanation",
+  "coreIdea": "Jede Auflösung erklärt in einem Satz, warum das Detail, das man im Lichtkegel gesehen hat, auf der Flagge ist."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Armillary sphere represents the Age of Discoveries",
+    "sources": [
+     "https://www.portugal.com/history-and-culture/meaning-of-the-portuguese-flag/",
+     "https://theculturetrip.com/europe/portugal/articles/8-cool-facts-about-the-portuguese-flag"
+    ]
+   },
+   {
+    "text": "Dominican coat of arms: Bible open at John 8:32",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Coat_of_arms_of_the_Dominican_Republic",
+     "https://worldatlas.com/flags/dominican-republic"
+    ]
+   }
+  ]
+ },
+ "guard": {
+  "stage": "vor dem Hochladen",
+  "at": "2026-12-26T06:27",
+  "status": "interner Hinweis",
+  "blocks": [],
+  "warnings": [
+   "kurze Auflösungen (2.3 Inhaltswörter je Runde)"
+  ],
+  "metrics": {
+   "textaehnlichkeit": 0.33,
+   "aehnlichsteFolge": "2026-12-24-flashlight-5",
+   "neuheit": 0.37,
+   "bereitsBenutzteAufgaben": 0.33,
+   "lookAnteil14Tage": 0.1,
+   "erklaerwoerterJeRunde": 2.3
+  },
+  "note": "interne Einschätzung, keine Freigabe durch YouTube"
+ },
+ "qa": {
+  "lufs": -18.6,
+  "truePeak": -4.7,
+  "lra": 8.0,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 53.4,
+  "hasAudio": true,
+  "durationSec": 29.5,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-26T16:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "YgCLiOyUwBU",
+  "at": "2026-12-26T06:27"
+ }
+}

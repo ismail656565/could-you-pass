@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-26 00:16
+# Zuschauer-Kommentare – Stand 2026-12-26 06:26
 
-Letzte 21 Tage, ohne unsere eigenen. 125 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 123 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -133,9 +133,9 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-05 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @Twinklepurple-h3s · id `UgxBVXe-zSBhZlxOt3d4AaABAg`  
   „Yes 4/4“
 
-## SONSTIGES (82)
+## SONSTIGES (80)
 
-- 2026-12-25 · 85oB_Exfaw8 · @ramlisgt7961 **[OFFEN]** · id `UgxxOQZtDFwclQvHV8p4AaABAg`  
+- 2026-12-25 · 85oB_Exfaw8 · @ramlisgt7961 · id `UgxxOQZtDFwclQvHV8p4AaABAg`  
   „😮😮😅😅“
 - 2026-12-25 · 85oB_Exfaw8 · @ramlisgt7961 **[OFFEN]** · id `UgyXK6n5NtXrR07rvEJ4AaABAg`  
   „Fahh“
