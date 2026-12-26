@@ -36,6 +36,6 @@ In der Warteschlange: Flashlight #6–#14, Zoom #5–#11, Shape #1/#2, Neujahrs-
 | 23.1. | Welche Flagge zeigt Menschen? (Belize) | Build the Flag | Detail erst in der letzten Schicht |
 | 24.1. | Die Monatsprüfung | Quiz | Fragt nur ab, was die Folgen erzählt haben |
 
-## Longfilme (Besitzer, Ziel 1 pro Woche)
-30.12. Broken Midnight · danach wöchentlich ein eigener Konflikt. Automatik erst nach Engine-Test und Freigabe (`python autopilot/monetization/longform.py`).
+## Longfilme (Besitzer, Ziel 2 pro Woche bei gesicherter Qualität – STRATEGIE 26.12.)
+30.12. Broken Midnight · danach je Film ein eigener Konflikt. Jeder Film bekommt mindestens einen thematisch verknüpften Short. Automatik erst nach Engine-Test und Freigabe (`python autopilot/monetization/longform.py`).
 „They Called Japan Tiny“ (E63) ist verschoben, bis es ein eigenes Ende hat und nicht mehr eng dem Vorbild folgt.

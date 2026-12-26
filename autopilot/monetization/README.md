@@ -22,6 +22,9 @@ Diese Werte sind selbst gesetzt, stammen nicht von YouTube und **sperren nie**. 
 
 **Ein eigenständiges Quiz braucht keine Handlung.** Eine eigene Mechanik, Frage oder Erklärung genügt.
 
+## YPP-Strategie
+Freigegeben 26.12.2026: [ypp-strategie.md](ypp-strategie.md) und STRATEGIE in `autopilot/analytics/learnings.md`. Monatlicher Monetarisierungs-Check am 1. Offizielle YPP-Zahlen nur aus YouTube Studio → „Verdienen“; alles andere ist eine Schätzung. Bestehende Videos werden nie gelöscht, versteckt oder privat gestellt.
+
 ## Befehle
 ```
 python autopilot/monetization/guard.py --plan DATEI ...   vor dem Einreihen
@@ -61,7 +64,7 @@ Geprüft werden Technik (Bild, Ton, Lautheit, Schwarzbild, Stille, Standbild), R
 - Andere Kanäle laufen nicht durch den Guard.
 
 ## Longfilme
-Ziel: ein hochwertiger Countryball-Film pro Woche. Bis zur Freigabe baut der Besitzer sie auf seinem Mac.
+Ziel: zwei eigenständige Countryball-Filme pro Woche, nur bei gesicherter Qualität (STRATEGIE 26.12.2026). Bis zur Freigabe baut der Besitzer sie auf seinem Mac.
 Die Automatik startet erst, wenn **alles** erfüllt ist:
 1. Die Engine liegt vor und rendert einen kompletten Testfilm ohne Fehler (Bild, Ton, Untertitel, −14 LUFS).
 2. Drehbuch, Projektdateien und Rechte an Musik, Stimmen und Bildern sind belegt.

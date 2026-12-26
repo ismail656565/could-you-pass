@@ -1595,3 +1595,17 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Geparkt: Zoom #7, Flashlight #9 (Plan) und **Flashlight #10** (31.12.; löste das Mystery des geparkten #9 auf, kein Kern). 30.12. 16:00 bleibt leer, 31.12. nur Kiribati-Duell 12:00.
 - Offen für die nächsten Läufe: **Flashlight #11 (2.1.) löst „Kenya“ aus dem geparkten #10 auf** → vor dem 2.1. umschreiben (Auflösung VN aus #8 + Kern) oder parken. Kiribati-Duell (31.12.) hat noch keinen `differentiator`/Beleg – Kern „first into 2027“ prüfen oder parken.
 - Guard (intern): 0 Sperren, 29 Tests ok. Queue: 27.12. 2 · 28.12. 2 · 29.12. 1 · 30.12. 1 · 31.12. 1.
+
+## 2026-12-26 – STRATEGIE Monetarisierung (Besitzer: YPP-Strategie freigegeben, mit Anpassungen) – GILT AB SOFORT, DAUERHAFT, ergänzt die Strategien vom 25.12.
+Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt dieser Abschnitt.
+1. **Bestehende Videos nie löschen, verstecken, nicht gelistet oder privat stellen.** Auch Titel, Beschreibung und Vorschaubild veröffentlichter Videos bleiben unverändert. Der Kanal ändert sein Bild nur über neue Folgen.
+2. **Repetitive Quiz-Vorlagen reduzieren.** Keine neuen „Spot the Real X“-Varianten (Upside Down, Missing Symbol, Wrong Color, Real/Fake) ohne eigenen Kern. Internes Ziel: kein Look über 40 % der letzten 30 Tage.
+3. **Höchstens 2 hochwertige Shorts pro Tag.** Kein Tages-Soll, leere Plätze bleiben erlaubt.
+4. **Longs: Ziel 2 eigenständige Countryball-Filme pro Woche, nur bei gesicherter Qualität.** Gebaut vom Besitzer. Die Agenten legen keine Longs an und setzen keine Engine-Freigaben (`longform.py`), bis der Besitzer die Automatik freigibt.
+5. **Shorts thematisch mit den Longs verknüpfen:** Zu jedem Film plant der Channel-Manager mindestens einen passenden Short (gleiches Land, gleicher Konflikt oder gleiche Frage) mit eigenem Kern; Beschreibung und angepinnter Kommentar verweisen auf den Film. Nur bei veröffentlichtem Film (keine Ankündigung ins Leere).
+6. **Zuschauerbindung und Wiedergabezeit vor Reichweite:** Ø angesehen, „stayed to watch“ und Long-Wiedergabestunden sind die Hauptkennzahlen in Plan und Verdicts; Views sind zweitrangig.
+7. **Analytics automatisch auswerten:** Jeder Plan- und Produktionslauf liest den neuesten Report und nennt Ø angesehen, Wiedergabezeit, Abos. Keine kostenpflichtigen Werkzeuge.
+8. **Monetarisierungs-Check monatlich** (Lauf am 1. jedes Monats, erster am 1.1.2027): Abschnitt „Monetarisierungs-Check JJJJ-MM“ in learnings.md mit Look-Anteilen (30 T), Anteil Folgen mit `differentiator`, Kern-Anteil unter den 10 meistgesehenen Videos (90 T), Long-Wiedergabestunden, Shorts-Views (90 T), Abos, Risiken und Gegenmaßnahmen. Bewerbung erst, wenn die Bedingungen aus ypp-strategie.md Phase D erfüllt sind – die Entscheidung trifft der Besitzer.
+9. **Offizielle YPP-Zahlen getrennt halten:** Nur die Werte in YouTube Studio → „Verdienen“ (qualifizierte Wiedergabestunden, qualifizierte Shorts-Views, Abos) sind offiziell. Zahlen aus der API, aus Reports oder Schätzungen immer als „Schätzung (Analytics)“ kennzeichnen und nie als Studio-Wert ausgeben. Liegt kein Studio-Wert vor, das so sagen.
+10. **Interne Ziele sind keine YouTube-Vorschriften:** Look-Anteil, Kern-Quote, Phase-D-Bedingungen und Guard-Hinweise sind eigene Qualitätsziele. Nie als Vorgabe, Prüfung oder Freigabe von YouTube darstellen; keine Wörter wie „YouTube-konform“ oder „monetarisierbar“.
+11. Keine zusätzlichen Kosten (kein vidIQ, keine Credits, keine bezahlten Dienste).

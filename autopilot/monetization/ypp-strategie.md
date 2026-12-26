@@ -1,6 +1,6 @@
-# Vorschlag: Weg zur YPP-Aufnahme ohne Ablehnung wegen „inauthentic/repetitive content“
+# YPP-Strategie: Weg zur YPP-Aufnahme ohne Ablehnung wegen „inauthentic/repetitive content“
 
-Stand 26.12.2026 · **Vorschlag, vom Besitzer noch nicht freigegeben.** Gilt erst als Vorgabe, wenn er in learnings.md als STRATEGIE steht.
+Stand 26.12.2026 · **Vom Besitzer am 26.12.2026 freigegeben, mit Anpassungen (siehe STRATEGIE in learnings.md vom 26.12.2026, sie geht diesem Text vor).**
 Alle Zahlen sind eigene Schätzungen. Über die Aufnahme entscheidet allein YouTube.
 
 ## 1. Wo wir stehen
@@ -26,13 +26,13 @@ Realistischster Weg zu Werbeeinnahmen: **4.000 Stunden über die Countryball-Lon
 ## 4. Strategie in 4 Phasen
 **Phase A – ab sofort (läuft schon):** 1–2 Shorts/Tag, jede mit eigenem Kern und gesprochener Erklärung. Keine neuen „Spot the Real X“-Varianten. So kippt das Bild der *neuesten* Videos bis Ende Januar.
 
-**Phase B – Wiedergabezeit aufbauen (Besitzer, Jan.–März):** 1 Countryball-Film pro Woche mit eigener Geschichte. Ziel: die Longs werden der größte Anteil Wiedergabezeit. Jeder Short mit passendem Thema verlinkt den Film („Related video“). Mindestens ein Teil der Folgen mit **eigener Stimme oder sichtbarer Autorenschaft** (Kommentar, Gesicht/Hände, eigenes Skript) – das ist der stärkste Beleg gegen „automatisch hergestellt“.
+**Phase B – Wiedergabezeit aufbauen (Besitzer, Jan.–März):** Ziel 2 eigenständige Countryball-Filme pro Woche (nur bei gesicherter Qualität, gebaut vom Besitzer). Ziel: die Longs werden der größte Anteil Wiedergabezeit. Jeder Short mit passendem Thema verlinkt den Film („Related video“). Mindestens ein Teil der Folgen mit **eigener Stimme oder sichtbarer Autorenschaft** (Kommentar, Gesicht/Hände, eigenes Skript) – das ist der stärkste Beleg gegen „automatisch hergestellt“.
 
-**Phase C – Kanal lesbar machen (vor der Bewerbung):** Kanalinfo schreibt, wer die Folgen macht und was jede Reihe erklärt. Playlists nach Reihe mit Beschreibung. Kanal-Trailer = bester Longfilm. Optional, **nur auf Entscheidung des Besitzers:** reine Duplikat-Folgen auf „nicht gelistet“ stellen – kostet Views, die für die Schwelle zählen; frühestens 4 Wochen vor der Bewerbung, nie während der Prüfung.
+**Phase C – Kanal lesbar machen (vor der Bewerbung):** Kanalinfo schreibt, wer die Folgen macht und was jede Reihe erklärt. Playlists nach Reihe mit Beschreibung. Kanal-Trailer = bester Longfilm. **Bestehende Videos werden nie gelöscht, versteckt, nicht gelistet oder privat gestellt** (Entscheidung des Besitzers 26.12.2026). Das Bild des Kanals ändert sich nur über neue Folgen und Longfilme.
 
 **Phase D – Bewerbung erst, wenn alles stimmt:**
 - Schwelle erreicht (Studio → Verdienen zeigt es an) **und**
-- die letzten 30 Tage: kein Look > 40 %, jede Folge mit `differentiator`, ≥ 4 Longfilme, 0 Sperren im Guard **und**
+- die letzten 30 Tage: kein Look > 40 %, jede Folge mit `differentiator`, ≥ 4 Longfilme (Ziel 8), 0 Sperren im Guard **und**
 - unter den 10 meistgesehenen Videos der letzten 90 Tage mindestens 5 mit eigenem Kern oder Geschichte.
 Bei Ablehnung: Begründung lesen, Einspruch nur mit konkretem Gegenbeleg, sonst 30 Tage nutzen und gezielt nachbessern.
 
