@@ -33,6 +33,13 @@
    "license": "",
    "source": "",
    "note": "Fremdclips: Uploader-Recht muss je Clip geprüft und hier eingetragen werden"
+  },
+  {
+   "match": "npm:world-atlas/countries-50m.json",
+   "status": "belegt",
+   "license": "ISC (world-atlas 2.0.2); Kartendaten Natural Earth, gemeinfrei",
+   "source": "https://www.naturalearthdata.com/about/",
+   "note": "Kein Datei-Pfad in public/: CountryShape.tsx lädt die Umrisse aus dem npm-Paket world-atlas (Weitergabe der Natural-Earth-Vektordaten 4.1.0, https://npmjs.com/package/world-atlas). Geprüft 2026-12-26."
   }
  ],
  "engineAssets": {

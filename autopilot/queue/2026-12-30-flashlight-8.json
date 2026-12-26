@@ -1,0 +1,203 @@
+{
+ "id": "flashlight-8",
+ "publishAt": "21:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #8: Same Star, Different Meaning 🔦 #shorts",
+  "description": "Three flags with a star – but each star means something else 🔦 Last time's mystery flag was Cuba: its lone star means freedom.\nGhana's black star stands for all of Africa and its freedom.\nThe last flag has a star too – name it AND tell us what its star means 👇\n\nFollow for Flashlight Flag Quiz #9! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nSources: FOTW Flags of the World (Cuba, Ghana), WorldAtlas (Flag of Cuba), Wikipedia (Flag of Ghana, Black Star of Africa).\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "flag meanings",
+   "star flags",
+   "cuba flag",
+   "ghana flag",
+   "mystery flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Last time's mystery flag was Cuba – did you get it?\nThe last flag has a star too: which country is it, and what do you think its star stands for? 👇 Answer drops in #9!"
+ },
+ "story": {
+  "id": "flashlight-8",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #8",
+  "header": "WHO'S IN THE DARK?",
+  "music": "longv3/bed4.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "ar",
+    "name": "ARGENTINA",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "ro",
+    "name": "ROMANIA",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "ie",
+    "name": "IRELAND",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "cu",
+    "name": "CUBA",
+    "radius": 0.075,
+    "path": [
+     [
+      0.9,
+      0.2
+     ],
+     [
+      0.65,
+      0.8
+     ],
+     [
+      0.45,
+      0.3
+     ],
+     [
+      0.22,
+      0.5
+     ],
+     [
+      0.1,
+      0.85
+     ]
+    ],
+    "lines": {
+     "q": "Last time's mystery. Did you get it?",
+     "a": "Cuba! Its lone star means freedom."
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "White star, red triangle... Cuba!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "gh",
+    "name": "GHANA",
+    "radius": 0.07,
+    "path": [
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.3,
+      0.8
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.7,
+      0.2
+     ],
+     [
+      0.9,
+      0.85
+     ]
+    ],
+    "lines": {
+     "q": "Another star. Different meaning!",
+     "a": "Ghana! Its black star stands for Africa."
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "A black star on gold... Ghana!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "vn",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.12,
+      0.1
+     ],
+     [
+      0.35,
+      0.6
+     ],
+     [
+      0.55,
+      0.25
+     ],
+     [
+      0.75,
+      0.9
+     ],
+     [
+      0.9,
+      0.45
+     ]
+    ],
+    "lines": {
+     "q": "Last star. Watch the light!",
+     "a": "Who is it? What does its star mean?"
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "I almost had it!"
+     },
+     {
+      "who": 0,
+      "text": "No spoilers from me!"
+     }
+    ]
+   }
+  ]
+ },
+ "differentiator": {
+  "kind": "explanation",
+  "coreIdea": "Dasselbe Symbol, verschiedene Bedeutungen: Jeder Stern unter dem Licht steht für etwas anderes, und das Rätsel fragt auch nach der Bedeutung."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Cuba: the lone star stands for freedom",
+    "sources": [
+     "https://crwflags.com/FOTW/Flags/cu.html",
+     "https://www.worldatlas.com/flags/cuba",
+     "https://en.wikipedia.org/wiki/Flag_of_Cuba"
+    ]
+   },
+   {
+    "text": "Ghana: black star = freedom/emancipation of Africa",
+    "sources": [
+     "https://crwflags.com/FotW/Flags/gh.html",
+     "https://en.wikipedia.org/wiki/Flag_of_Ghana",
+     "https://en.wikipedia.org/wiki/Black_Star_of_Africa"
+    ]
+   },
+   {
+    "text": "Vietnam (mystery, resolved in #9): five points = five groups of society",
+    "sources": [
+     "https://flagpedia.net/vn",
+     "https://crwflags.com/fotw/Flags/vn.html"
+    ]
+   }
+  ]
+ }
+}

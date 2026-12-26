@@ -2,8 +2,8 @@
  "id": "country-shape-1",
  "publishAt": "16:00",
  "youtube": {
-  "title": "Guess the Country by Its Shape #1: Can You Get 4/4? 🗺️ #shorts",
-  "description": "No flag, just the outline – name the country before time runs out 🗺️ Vietnam, Greece, Mexico and Cameroon.\nComment your score out of 4 👇\n\nFollow for more geography quizzes! 🌍\n\n#geographyquiz #guessthecountry #countryshapes #maps #geography #quiz #shorts\n\nMap data: Natural Earth (public domain). Flag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "title": "Guess the Country by Its Shape #1: Why Does It Look Like That? 🗺️ #shorts",
+  "description": "No flag, just the outline 🗺️ Name the country – then find out WHY it has that shape.\nVietnam is a long S along the sea. Greece breaks into peninsulas and thousands of islands. Mexico's long arm is the Baja California peninsula (about 1,250 km). Cameroon's northern tip reaches Lake Chad.\nComment your score out of 4 👇\n\n#geographyquiz #guessthecountry #countryshapes #maps #geography #quiz #shorts\n\nSources: Vinpearl & Vietnam Government Portal (S-shaped Vietnam); Wikipedia (List of islands of Greece), Protothema (Greek islands); WorldAtlas & Wikipedia (Baja California Peninsula); Wikipedia (Geography of Cameroon), CountryReports (Cameroon geography).\nMap data: Natural Earth (public domain) via world-atlas (ISC licence). Flag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "guess the country by its shape",
    "country shape quiz",
@@ -17,7 +17,7 @@
    "cameroon map",
    "shorts"
   ],
-  "comment": "Comment your score /4 AND your country 👇\nWhich country should we outline next? 🗺️\nSend this to a friend who thinks they know maps 👀"
+  "comment": "Which shape was hardest for you – and did you know WHY it looks like that? 👇\nWhich country's shape should we explain next? 🗺️"
  },
  "story": {
   "id": "country-shape-1",
@@ -57,7 +57,7 @@
      0.5
     ],
     "q": "No flag. Just the shape. Which country?",
-    "a": "Vietnam! Shaped like a long letter S.",
+    "a": "Vietnam! A long S along the sea.",
     "corner": "bl"
    },
    {
@@ -76,7 +76,7 @@
      0.5
     ],
     "q": "Shape two. Which country?",
-    "a": "Greece! It has thousands of islands.",
+    "a": "Greece! Peninsulas and thousands of islands.",
     "corner": "bl"
    },
    {
@@ -95,7 +95,7 @@
      0.5
     ],
     "q": "Number three. Look at the coasts!",
-    "a": "Mexico! That long arm is Baja California.",
+    "a": "Mexico! That arm is the Baja California peninsula.",
     "corner": "bl"
    },
    {
@@ -114,8 +114,44 @@
      0.5
     ],
     "q": "Last one. Legend level!",
-    "a": "Cameroon! Its tip touches Lake Chad. Got all four? Go again!",
+    "a": "Cameroon! Its northern tip reaches Lake Chad. Got all four?",
     "corner": "tl"
+   }
+  ]
+ },
+ "differentiator": {
+  "kind": "explanation",
+  "coreIdea": "Erst den Umriss erraten, dann erklärt ein Satz, woher die Form kommt (Küste, Halbinsel, Inseln, Grenzsee)."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Vietnam is S-shaped along a long coastline",
+    "sources": [
+     "https://vinpearl.com/en/vietnam-location-whats-special-about-the-s-shaped-country",
+     "https://thanglong.chinhphu.vn/english/overview-of-s-shaped-vn-110972.htm"
+    ]
+   },
+   {
+    "text": "Greece has thousands of islands (estimates 1,200 to 6,000+)",
+    "sources": [
+     "https://en.wikipedia.org/wiki/List_of_islands_of_Greece",
+     "https://en.protothema.gr/2014/08/31/how-many-islands-does-greece-have/"
+    ]
+   },
+   {
+    "text": "Baja California is a Mexican peninsula about 1,247 km long",
+    "sources": [
+     "https://www.worldatlas.com/peninsulas/baja-california-peninsula.html",
+     "https://wikiwand.com/EN/Baja_California_Peninsula"
+    ]
+   },
+   {
+    "text": "Cameroon's northern tip reaches Lake Chad",
+    "sources": [
+     "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/g/Geography_of_Cameroon.htm",
+     "https://www.countryreports.org/country/Cameroon/geography.htm"
+    ]
    }
   ]
  }

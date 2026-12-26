@@ -1587,3 +1587,11 @@ Ziel: bei der YPP-Prüfung und danach nicht als „inauthentic content“ (masse
 - Neuer Serienkern recherchiert: „Same symbol, different meaning“ – der einzelne Stern steht je nach Land für Unabhängigkeit (Kuba), afrikanische Freiheit (Ghana, „Black Star of Africa“) usw. (CIA World Factbook, FOTW, Wikipedia, flagdb). Start mit Flashlight #8 (30.12.).
 - Umriss-Folgen: Kamerun-Nordspitze reicht an den Tschadsee (Wikipedia „Geography of Cameroon“, WorldAtlas) → Shape #1 bekommt „Warum sieht es so aus?“-Kern.
 - Planänderung: Zoom #7 und Flashlight #9 geparkt (wiederholte Aufgaben, kein Kern), 29.12. 21:00 und 30.12. 16:00 bleiben leer.
+
+## 2026-12-26 07:xx – Produktion
+- Umgesetzt nach Plan 26.12. (E66): **Shape #1** (29.12. 16:00) neu als „Why Does It Look Like That?“ – jede Auflösung nennt die Ursache der Form (VN S-Form entlang der Küste, GR Halbinseln + tausende Inseln, MX Baja-California-Halbinsel ≈ 1.250 km, CM Nordspitze am Tschadsee). 52 Wörter. **Flashlight #8** auf 30.12. 21:00 verschoben und als „Same Star, Different Meaning“ umgebaut: CU (Stern = Freiheit) · GH (schwarzer Stern = Afrika) · Mystery VN (fragt auch nach der Bedeutung; Auflösung „fünf Spitzen = fünf Gesellschaftsgruppen“ ist belegt und gehört in die nächste Flashlight-Folge). 64 → 55 Wörter gekürzt (30-s-Grenze).
+- 7 Fakten mit je 2–3 Quellen (in `evidence.facts`). Hinweis: CIA World Factbook ist eingestellt (Feb. 2026) → FOTW, Wikipedia, WorldAtlas, Flagpedia als Quellen. Kubas Stern wird uneinheitlich gedeutet (Freiheit/Unabhängigkeit/Einheit) → nur „freedom“ (FOTW, WorldAtlas, Wikipedia).
+- Umriss-Rechte belegt: CountryShape lädt `world-atlas` 2.0.2 (ISC, Natural-Earth-Daten gemeinfrei) → Eintrag in assets.json. Kontaktbogen VN/GR/MX/CM angesehen: Umrisse korrekt, kein Text.
+- Geparkt: Zoom #7, Flashlight #9 (Plan) und **Flashlight #10** (31.12.; löste das Mystery des geparkten #9 auf, kein Kern). 30.12. 16:00 bleibt leer, 31.12. nur Kiribati-Duell 12:00.
+- Offen für die nächsten Läufe: **Flashlight #11 (2.1.) löst „Kenya“ aus dem geparkten #10 auf** → vor dem 2.1. umschreiben (Auflösung VN aus #8 + Kern) oder parken. Kiribati-Duell (31.12.) hat noch keinen `differentiator`/Beleg – Kern „first into 2027“ prüfen oder parken.
+- Guard (intern): 0 Sperren, 29 Tests ok. Queue: 27.12. 2 · 28.12. 2 · 29.12. 1 · 30.12. 1 · 31.12. 1.
