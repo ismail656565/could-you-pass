@@ -8,32 +8,57 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 8 | 113.5 | 49.99 | 13.5 | 0 | – | – | ja |
-| Short | 48h | 6 | 123.5 | 56.13 | 15.5 | 0 | – | – | nein |
-| Short | 7d | 3 | 180 | 56.71 | 16 | 0 | – | – | nein |
+| Short | 24h | 22 | 167 | 53.46 | 14 | 0 | – | – | ja |
+| Short | 48h | 22 | 193 | 56.13 | 14 | 0 | – | – | ja |
+| Short | 7d | 20 | 393 | 57.91 | 13.5 | 0 | – | – | ja |
+| Short | 28d | 1 | 180 | 56.71 | 17 | 0 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 94 %, YT_SEARCH 6 %, YT_OTHER_PAGE 1 %, NO_LINK_OTHER 0 %, YT_CHANNEL 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 94 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, EXT_URL 0 %, SUBSCRIBER 0 %, NO_LINK_OTHER 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Your Body Glows in the Dark. Your Eyes Just Can't  | 24h | 414 | 5.1 s (−7.0) | But the light is about a thousand times too faint for your eyes. |
-| Your Body Glows in the Dark. Your Eyes Just Can't  | 24h | 414 | 1.1 s (−3.3) | Right now, you are glowing. |
+| You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 24h | 371 | 6.0 s (−9.2) | The orange is a pigment called beta-carotene. It slides down into your stomach. |
+| You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 24h | 371 | 1.0 s (−3.1) | You eat a carrot. Now follow the orange. |
+| Your Body Glows in the Dark. Your Eyes Just Can't  | 48h | 777 | 5.1 s (−5.6) | But the light is about a thousand times too faint for your eyes. |
+| Your Body Glows in the Dark. Your Eyes Just Can't  | 48h | 777 | 8.4 s (−4.1) | In two thousand nine, scientists in Japan filmed five men in total darkness with a super sensitive camera. |
 | You Eat a Hot Chili. Here's Where the Burn Goes. 🌶 | 48h | 111 | 4.5 s (−17.4) | Its capsaicin trips the heat sensors on your tongue. The ones that fire at forty-three degrees. |
 | You Eat a Hot Chili. Here's Where the Burn Goes. 🌶 | 48h | 111 | 7.8 s (−8.7) | But nothing is really hot. It's a fake fire alarm. |
 | About 8% of Your DNA Came From Ancient Viruses. 🧬  | 48h | 136 | 1.4 s (−5.6) | Part of your DNA isn't really yours. |
 | About 8% of Your DNA Came From Ancient Viruses. 🧬  | 48h | 136 | 7.4 s (−5.6) | Millions of years ago, viruses infected the eggs and sperm of our ancestors. |
 | A Bee Stings You. Here's Where the Venom Goes. 🐝 # | 48h | 26 | 8.7 s (−10.0) | Tiny barbs work it deeper into your skin, like a one-way hook. |
 | A Bee Stings You. Here's Where the Venom Goes. 🐝 # | 48h | 26 | 1.4 s (−10.0) | A bee stings you. Its stinger stays in. |
-| Your Heart Started Beating Smaller Than a Rice Gra | 24h | 64 | 9.0 s (−9.1) | Your whole body was less than five millimetres long. |
-| Your Heart Started Beating Smaller Than a Rice Gra | 24h | 64 | 5.3 s (−9.1) | About twenty-two days in, a tiny tube began to twitch. |
-| Space Makes Your Heart Round. Then It Changes Back | 7d | 50 | 8.4 s (−14.3) | Twelve astronauts scanned their own hearts with ultrasound on the space station. |
-| Space Makes Your Heart Round. Then It Changes Back | 7d | 50 | 18.6 s (−7.2) | Take gravity away, and even your heart's shape changes. |
-| Above 8,000 m, Your Body Starts Dying 🏔️ #shorts | 7d | 796 | 7.2 s (−5.7) | Each breath brings about a third of the oxygen you get at sea level. |
-| Above 8,000 m, Your Body Starts Dying 🏔️ #shorts | 7d | 796 | 12.2 s (−2.3) | Your heart races, even while you rest. |
-| Her Body Cooled to 13.7 °C. She Survived. 🧊 #short | 7d | 180 | 5.9 s (−6.9) | In nineteen ninety-nine, a young doctor, Anna Bågenholm, fell through ice while skiing in Norway. |
-| Her Body Cooled to 13.7 °C. She Survived. 🧊 #short | 7d | 180 | 1.2 s (−5.2) | Her heart stopped for hours. And she survived. |
+| Your Heart Started Beating Smaller Than a Rice Gra | 48h | 65 | 9.0 s (−9.1) | Your whole body was less than five millimetres long. |
+| Your Heart Started Beating Smaller Than a Rice Gra | 48h | 65 | 5.3 s (−9.1) | About twenty-two days in, a tiny tube began to twitch. |
+| Tiny Mites Live in Your Face. They Come Out at Nig | 7d | 106 | 5.0 s (−10.7) | At night, they crawl out of your pores to mate. |
+| Tiny Mites Live in Your Face. They Come Out at Nig | 7d | 106 | 16.3 s (−7.1) | By day they stay hidden, eating the oil in your pores. |
+| A Horse Beats You in a Sprint. Over 35 km, You Can | 7d | 138 | 6.5 s (−5.5) | Your secret is sweat. It pours over almost bare skin and dumps heat as you run. |
+| A Horse Beats You in a Sprint. Over 35 km, You Can | 7d | 138 | 20.3 s (−3.7) | Humans have won just five times. The first was in two thousand four. |
+| Your Bones Are Eating Themselves. Right Now. 🦴 #sh | 7d | 180 | 4.8 s (−11.1) | Tiny cells seal onto the bone and pour acid onto it. |
+| Your Bones Are Eating Themselves. Right Now. 🦴 #sh | 7d | 180 | 17.8 s (−3.7) | That's how your skeleton clears out tiny cracks and stays strong. |
+| You Drink One Sip of Water. Here's Where It Goes.  | 7d | 528 | 4.8 s (−7.8) | It slides down your esophagus and splashes into your stomach. |
+| You Drink One Sip of Water. Here's Where It Goes.  | 7d | 528 | 1.1 s (−5.2) | Take a sip of water. Now follow it. |
+| Your Mom's Cells Are Still Living Inside You. 🧬 #s | 7d | 502 | 6.2 s (−5.9) | Before you were born, cells crossed the placenta, in both directions. |
+| Your Mom's Cells Are Still Living Inside You. 🧬 #s | 7d | 502 | 10.3 s (−2.9) | Some of hers settled in your body. Some of yours settled in hers. |
+| Your Stomach Starts the Size of a Fist. Then It St | 7d | 968 | 8.0 s (−5.3) | Empty, its lining is crumpled into deep folds called rugae. |
+| Your Stomach Starts the Size of a Fist. Then It St | 7d | 968 | 4.8 s (−2.2) | But it can stretch to hold up to four litres. |
+| How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 7d | 201 | 7.9 s (−6.4) | Around day six, it turns green, as your body breaks the old blood down into a green pigment. |
+| How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 7d | 201 | 4.4 s (−6.4) | At first, the spot turns red. |
+| You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 7d | 984 | 1.4 s (−5.4) | You just swallowed your gum. |
+| You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 7d | 984 | 6.2 s (−4.5) | It slides down your esophagus, into a pool of stomach acid. |
+| A Kidney Stone Starts as One Tiny Crystal. Then It | 7d | 434 | 5.7 s (−7.5) | Too many minerals, too little water. More crystals stick to it. Layer after layer. |
+| A Kidney Stone Starts as One Tiny Crystal. Then It | 7d | 434 | 1.2 s (−4.8) | A tiny crystal just formed inside your kidney. |
+| A Clot Breaks Off in Your Leg. Here's Where It Goe | 7d | 1293 | 1.1 s (−5.3) | A blood clot just broke off deep in your leg. |
+| A Clot Breaks Off in Your Leg. Here's Where It Goe | 7d | 1293 | 6.4 s (−4.6) | Now it rides your bloodstream upward, through bigger and bigger veins. |
+| Your Stomach Is Digesting Itself. Right Now. 🔥 #sh | 7d | 416 | 5.0 s (−6.5) | It's full of acid, around pH two. The same acid that breaks down your food. |
+| Your Stomach Is Digesting Itself. Right Now. 🔥 #sh | 7d | 416 | 1.1 s (−3.6) | Right now, your stomach is trying to digest itself. |
+| In Space, Your Muscles Start Vanishing. Up to 20%  | 7d | 188 | 4.6 s (−12.3) | Up to a fifth of them. In under two weeks. |
+| In Space, Your Muscles Start Vanishing. Up to 20%  | 7d | 188 | 9.2 s (−7.4) | Without gravity, your legs and back don't have to hold you up anymore. |
+| How a Cut Becomes a Scar. It Never Fully Heals. 🩹  | 7d | 584 | 8.4 s (−8.3) | First, platelets plug the cut. Then white blood cells clean it out for days. |
+| How a Cut Becomes a Scar. It Never Fully Heals. 🩹  | 7d | 584 | 4.6 s (−6.4) | But the patch they build is weaker. Forever. |
+| In Space, Your Eyeballs Get Squashed. Some Stay Th | 7d | 126 | 4.8 s (−7.1) | Fluid floats up into your head and presses on them, for months. |
+| In Space, Your Eyeballs Get Squashed. Some Stay Th | 7d | 126 | 16.3 s (−4.8) | And for some astronauts, the vision changes were still there years after landing. |
 
 ## Hypothesen
 

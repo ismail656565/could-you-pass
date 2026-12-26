@@ -8,9 +8,9 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 31 | 431 | 81.97 | 23 | 0 | – | – | ja |
-| Short | 48h | 30 | 461 | 81.6 | 22 | 0 | – | – | ja |
-| Short | 7d | 25 | 440 | 80.52 | 22 | 0 | – | – | ja |
+| Short | 24h | 32 | 431.5 | 81.96 | 23.5 | 0 | – | – | ja |
+| Short | 48h | 31 | 477 | 81.52 | 22 | 0 | – | – | ja |
+| Short | 7d | 26 | 443 | 81.41 | 22 | 0 | – | – | ja |
 
 **Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 93 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 1 %, SUBSCRIBER 0 %, EXT_URL 0 %
 
@@ -18,8 +18,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Stare at This Red Candy Cane for 20 Seconds. Then  | 24h | 1001 | 1.4 s (−11.0) | Stare at the dot on the candy cane. Don't blink. |
-| Stare at This Red Candy Cane for 20 Seconds. Then  | 24h | 1001 | 5.4 s (−4.6) | Stare at the dot on the candy cane. Don't blink. |
+| Stare at This Orange Penguin for 20 Seconds. Then  | 24h | 438 | 1.4 s (−10.3) | Stare at the dot on the penguin. Don't blink. |
+| Stare at This Orange Penguin for 20 Seconds. Then  | 24h | 438 | 5.0 s (−6.2) | Stare at the dot on the penguin. Don't blink. |
+| Stare at This Red Candy Cane for 20 Seconds. Then  | 48h | 1012 | 1.4 s (−10.8) | Stare at the dot on the candy cane. Don't blink. |
+| Stare at This Red Candy Cane for 20 Seconds. Then  | 48h | 1012 | 5.4 s (−4.5) | Stare at the dot on the candy cane. Don't blink. |
 | Stairs Going Up or Down? What Did You See First? # | 48h | 1039 | 6.9 s (−3.1) | What did you see first? Stairs going up, or hanging down? |
 | Stairs Going Up or Down? What Did You See First? # | 48h | 1039 | 9.9 s (−1.9) | What did you see first? Stairs going up, or hanging down? |
 | Can You Make the Ferris Wheel Spin Backwards? Spin | 48h | 1004 | 4.6 s (−2.7) | Make the wheel spin the other way. Just with your mind. |
@@ -28,8 +30,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Stare at This Orange Snowflake for 20 Seconds. The | 48h | 443 | 28.4 s (−3.7) | Now look at the white. What colour is the snowflake now? |
 | Stare at This Green Tree for 20 Seconds. Then Look | 48h | 1441 | 1.4 s (−8.3) | Stare at the dot on the tree. Don't blink. |
 | Stare at This Green Tree for 20 Seconds. Then Look | 48h | 1441 | 4.8 s (−4.1) | Stare at the dot on the tree. Don't blink. |
-| Stare at This Blue Cat for 20 Seconds. Then Look a | 48h | 1417 | 1.4 s (−9.9) | Stare at the dot on the cat. Don't blink. |
-| Stare at This Blue Cat for 20 Seconds. Then Look a | 48h | 1417 | 4.8 s (−3.3) | Stare at the dot on the cat. Don't blink. |
+| Stare at This Blue Cat for 20 Seconds. Then Look a | 7d | 1457 | 1.4 s (−9.7) | Stare at the dot on the cat. Don't blink. |
+| Stare at This Blue Cat for 20 Seconds. Then Look a | 7d | 1457 | 4.8 s (−3.3) | Stare at the dot on the cat. Don't blink. |
 | What Did You See First? A Duck or a Rabbit? #2 👀 # | 7d | 676 | 8.3 s (−3.6) | What did you see first? A duck, or a rabbit? |
 | What Did You See First? A Duck or a Rabbit? #2 👀 # | 7d | 676 | 4.5 s (−2.8) | What did you see first? A duck, or a rabbit? |
 | Stare at the Blue Moon for 20 Seconds. Then Look a | 7d | 1344 | 1.4 s (−8.2) | Stare at the dot on the moon. Don't blink. |
@@ -56,8 +58,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Which Yellow Dot Disappears? Percept Lab #005 👁️ # | 7d | 231 | 1.5 s (−4.2) | – |
 | Can You Make the Windmill Turn Backwards? Spin Tes | 7d | 1185 | 14.1 s (−9.2) | Don't blink. Just decide. |
 | Can You Make the Windmill Turn Backwards? Spin Tes | 7d | 1185 | 6.5 s (−2.5) | Don't blink. Just decide. |
-| One Thing in This Room Can't Exist. Find It in 10  | 7d | 129 | 22.1 s (−12.5) | But the whole shape is an impossible triangle. Comment your time. |
-| One Thing in This Room Can't Exist. Find It in 10  | 7d | 129 | 6.0 s (−5.4) | Find it before the timer hits zero. |
 
 ## Hypothesen
 

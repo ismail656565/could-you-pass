@@ -8,18 +8,21 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 29 | 166 | 75.75 | 15 | 0 | – | – | ja |
-| Short | 48h | 27 | 166 | 75.75 | 15 | 0 | – | – | ja |
-| Short | 7d | 22 | 12 | 80 | 15.5 | 0 | – | – | ja |
+| Short | 24h | 30 | 248.5 | 76.98 | 15 | 0 | – | – | ja |
+| Short | 48h | 30 | 273 | 77.85 | 15.5 | 0 | – | – | ja |
+| Short | 7d | 31 | 168 | 78.75 | 15 | 0 | – | – | ja |
+| Short | 28d | 1 | 1241 | 82.55 | 18 | 2 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 96 %, YT_SEARCH 3 %, YT_CHANNEL 0 %, YT_OTHER_PAGE 0 %, RELATED_VIDEO 0 %, EXT_URL 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 97 %, YT_SEARCH 3 %, YT_OTHER_PAGE 0 %, YT_CHANNEL 0 %, RELATED_VIDEO 0 %, EXT_URL 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| When You Level Up and Every Enemy Levels Up Too #s | 24h | 1000 | 5.3 s (−3.0) | Then the tiny slime outside started glowing. Level fifty. |
-| When You Level Up and Every Enemy Levels Up Too #s | 24h | 1000 | 8.5 s (−2.4) | The shopkeeper. Level fifty. A chicken. Level fifty. |
+| ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 24h | 1193 | 7.8 s (−4.8) | Then the whole playground joined in. Then the bus driver. |
+| ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 24h | 1193 | 18.2 s (−2.5) | And from inside a snowman, the principal announced: snow day. |
+| When You Level Up and Every Enemy Levels Up Too #s | 48h | 1009 | 5.3 s (−3.0) | Then the tiny slime outside started glowing. Level fifty. |
+| When You Level Up and Every Enemy Levels Up Too #s | 48h | 1009 | 1.6 s (−2.3) | I finally hit level fifty! |
 | The Hamster Got Out ONCE. The Whole School Is LOOK | 48h | 1007 | 18.2 s (−6.1) | He lifted the hat to show everyone. It was empty again. |
 | The Hamster Got Out ONCE. The Whole School Is LOOK | 48h | 1007 | 5.7 s (−4.9) | Peanut was gone. The whole class searched under every desk. |
 | When the Final Boss Is the Training Dummy #shorts | 48h | 380 | 17.3 s (−11.8) | It hit me once. Four hundred and one. |
@@ -28,8 +31,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | When All Your Loot Drops Next to the Boss #shorts | 48h | 709 | 1.4 s (−2.7) | I lost. And all my loot dropped right at the boss. |
 | When Your Co-op Partner Opens Every Chest First #s | 48h | 496 | 5.3 s (−7.7) | Chest two. Chest three. My hand was always one second late. |
 | When Your Co-op Partner Opens Every Chest First #s | 48h | 496 | 18.2 s (−3.6) | Wick opened it like a chest. Oh, found something! |
-| The New Kid Sneezed ONCE. School Got EVACUATED. 🤣  | 48h | 1495 | 5.0 s (−5.5) | Achoo! Every worksheet in the room took off. |
-| The New Kid Sneezed ONCE. School Got EVACUATED. 🤣  | 48h | 1495 | 8.2 s (−2.1) | The paper storm hit the fire alarm. Sprinklers. Everywhere. |
+| The New Kid Sneezed ONCE. School Got EVACUATED. 🤣  | 7d | 1499 | 5.0 s (−5.5) | Achoo! Every worksheet in the room took off. |
+| The New Kid Sneezed ONCE. School Got EVACUATED. 🤣  | 7d | 1499 | 8.2 s (−2.1) | The paper storm hit the fire alarm. Sprinklers. Everywhere. |
 | When You Skip the Save Point Right Before the Boss | 7d | 1044 | 4.4 s (−5.8) | Boss door. Full health. Let's go. |
 | When You Skip the Save Point Right Before the Boss | 7d | 1044 | 8.4 s (−2.0) | Back in the very first village. Level one. With a spoon. |
 | When the Slime You Spared Shows Up at the Final Bo | 7d | 958 | 4.4 s (−3.8) | Then I hear a tiny boing. |
@@ -48,6 +51,14 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | I Hear Footsteps in My Attic Every Night. So I Cli | 7d | 414 | 4.6 s (−4.9) | Always the same twelve steps. Then it stops. |
 | In My Town, Every Shadow Has a Color. Mine Just Tu | 7d | 1218 | 27.0 s (−5.8) | Should I follow it? Comment yellow for part two. |
 | In My Town, Every Shadow Has a Color. Mine Just Tu | 7d | 1218 | 6.1 s (−2.9) | And there is only one rule. |
+| He Hired the Cheapest Plumber in Town. Big Mistake | 7d | 440 | 4.4 s (−7.9) | He looked at the leaking sink and said: stand back. |
+| He Hired the Cheapest Plumber in Town. Big Mistake | 7d | 440 | 8.6 s (−4.2) | By evening, the kitchen was full. An octopus was doing the dishes. |
+| My Parrot Says One Name Every Night. Nobody Here H | 7d | 429 | 1.6 s (−5.6) | Every night at nine, my parrot says: Hello, Margaret. |
+| My Parrot Says One Name Every Night. Nobody Here H | 7d | 429 | 6.4 s (−5.6) | Nobody in this house is called Margaret. Not me. Not anyone. |
+| My Printer Prints One Page Every Night. I Read It. | 7d | 132 | 7.0 s (−5.9) | The first page read: hello. Another one read: buy milk. |
+| My Printer Prints One Page Every Night. I Read It. | 7d | 132 | 10.6 s (−5.9) | Page thirty was a perfect drawing of me, asleep. |
+| His Dog Stared at One Wall for a Week. Then He Ope | 7d | 1223 | 6.1 s (−3.4) | So he knocked. Something knocked back. Very softly. |
+| His Dog Stared at One Wall for a Week. Then He Ope | 7d | 1223 | 15.5 s (−1.6) | Warm little lights, fresh bread, and a tiny chef who waved hello. |
 
 ## Hypothesen
 
