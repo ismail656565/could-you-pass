@@ -1,0 +1,16 @@
+{
+ "title": "This Fish Pretends to Be a Cleaner. Then It Bites. 🐟 #shorts",
+ "lines": [
+  "This little fish runs a fake cleaning service.",
+  "Its customers pay with a piece of their fin.",
+  "Real cleaner wrasse eat parasites off big fish. Both sides win.",
+  "The fake copies their blue colour, their black stripe, even the way they swim.",
+  "A big fish relaxes and lets it come close. Then: chomp!",
+  "Scientists found it bites more fins when other reef food runs short.",
+  "So next time a cleaner smiles at you… check the stripe."
+ ],
+ "gaps": [0.1, 0.3, 0.35, 0.3, 0.3, 0.35, 0.35],
+ "tail": 1.2,
+ "voice": "am_michael",
+ "music": {"style": "mystery", "level": 1.0, "stop": [["L4:then", "L4:chomp+0.3"]]}
+}
