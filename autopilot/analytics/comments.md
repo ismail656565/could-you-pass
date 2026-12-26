@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-26 19:28
+# Zuschauer-Kommentare – Stand 2026-12-26 23:47
 
-Letzte 21 Tage, ohne unsere eigenen. 122 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 121 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -131,8 +131,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @Goose4758Leo · id `Ugx7iq8FE7hJIY8hBq94AaABAg`  
   „5/5“
 
-## SONSTIGES (80)
+## SONSTIGES (79)
 
+- 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @LosHermanos2099 **[OFFEN]** · id `Ugw3kkbUMZ3wFsyYE354AaABAg`  
+  „Kyrgyzstan“
 - 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @ScratchKralı · id `UgwK1ANUH-7RpFkMY4x4AaABAg`  
   „Kyrgystan“
 - 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @Vallie_Play · id `UgxdlT9l43cMnidLxrt4AaABAg`  
@@ -251,5 +253,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Hahaha 😂“
 - 2026-12-10 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @LiamBurch-e8b · id `UgyZ21SreWOeMLcHe2p4AaABAg`  
   „5“
-- 2026-12-09 · Flag Quiz #16: Which One Is Tanzania? Can You Get  · @KianneJovic · id `UgyK-HlWeCewd4fYIWZ4AaABAg`  
-  „Hi“

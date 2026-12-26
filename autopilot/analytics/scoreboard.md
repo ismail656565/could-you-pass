@@ -2,32 +2,32 @@
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (77 Videos)
+## Shorts (78 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 77 | 2878 | 2114 | 14267 | 54.2 | 82.4 | 299.0 |
+| 3 Fragen | 78 | 2856 | 2098 | 14267 | 54.2 | 82.4 | 299.0 |
 
 ### Shorts nach Thema/Titeltyp
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
 | – | 73 | 2935 | 2173 | 14267 | 54.2 | 82.7 | 281.0 |
-| WHO'S IN THE DARK? | 4 | 1842 | 1798 | 2505 | 55.7 | 78.7 | 18.0 |
+| WHO'S IN THE DARK? | 5 | 1705 | 1481 | 2505 | 55.7 | 78.7 | 18.0 |
 
 ### Shorts nach Layout
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 77 | 2878 | 2114 | 14267 | 54.2 | 82.4 | 299.0 |
+| comic | 78 | 2856 | 2098 | 14267 | 54.2 | 82.4 | 299.0 |
 
 ### Shorts nach Musik
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| music-tension.wav | 71 | 2992 | 2257 | 14267 | 54.5 | 83.1 | 287.0 |
+| music-tension.wav | 72 | 2966 | 2215 | 14267 | 54.5 | 83.1 | 287.0 |
 | ladder-groove.wav | 1 | 1892 | 1892 | 1892 | 44.4 | 64.2 | 1.0 |
 | game-show.wav | 2 | 1810 | 1810 | 3518 | 56.2 | 94.0 | 7.0 |
 | – | 3 | 1222 | 1185 | 1423 | 50.1 | 65.0 | 4.0 |
@@ -39,7 +39,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 | 15:00 | 2 | 9553 | 9553 | 10496 | 52.7 | 93.5 | 43.0 |
 | 18:00 | 3 | 4009 | 2505 | 8269 | 54.7 | 77.7 | 25.0 |
 | 12:00 | 25 | 3268 | 2338 | 8470 | 54.8 | 83.2 | 106.0 |
-| 21:00 | 24 | 2259 | 2014 | 4578 | 56.3 | 81.3 | 74.0 |
+| 21:00 | 25 | 2215 | 1979 | 4578 | 56.3 | 81.3 | 74.0 |
 | 16:00 | 22 | 2425 | 1888 | 14267 | 51.2 | 82.5 | 50.0 |
 | 14:00 | 1 | 1186 | 1186 | 1186 | 56.9 | 83.8 | 1.0 |
 
