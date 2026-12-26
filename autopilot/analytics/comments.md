@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-25 20:38
+# Zuschauer-Kommentare – Stand 2026-12-26 00:16
 
-Letzte 21 Tage, ohne unsere eigenen. 126 Kommentare, 7 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 125 Kommentare, 9 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -133,8 +133,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-05 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @Twinklepurple-h3s · id `UgxBVXe-zSBhZlxOt3d4AaABAg`  
   „Yes 4/4“
 
-## SONSTIGES (83)
+## SONSTIGES (82)
 
+- 2026-12-25 · 85oB_Exfaw8 · @ramlisgt7961 **[OFFEN]** · id `UgxxOQZtDFwclQvHV8p4AaABAg`  
+  „😮😮😅😅“
+- 2026-12-25 · 85oB_Exfaw8 · @ramlisgt7961 **[OFFEN]** · id `UgyXK6n5NtXrR07rvEJ4AaABAg`  
+  „Fahh“
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @adanhernandez8386 · id `UgxDQSypjsPwsbA9MTV4AaABAg`  
   „“
 - 2026-12-25 · Flag Quiz: Which Color Is Wrong? #9 Spot the Real  · @BridgetteFlores-f9x · id `UgwuG550o0-yVqWkYVB4AaABAg`  
@@ -250,8 +254,4 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-08 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @Goose4758Leo · id `UgytmYxWF65bgRma8kV4AaABAg`  
   „Five out of five“
 - 2026-12-08 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @TuanDungNguyen-r9s · id `UgzzqeYDc-Fkz-qPMux4AaABAg`  
-  „“
-- 2026-12-08 · Flag Quiz: Which Color Is Wrong? #2 Spot the Real  · @ionlyhaveswag **[OFFEN]** · id `Ugy6fQpmO2maGxcfHx94AaABAg`  
-  „yes  we can do you want you find the time for the word of your dreams in a day to make you must have lost or plant you with your heart to the country's greatest and most of your time goes on you can be the only is is a good time ah and no worries at nag if I get the chance or if they are going out o“
-- 2026-12-08 · Flag Quiz: Which Color Is Wrong? #2 Spot the Real  · @juji5649 · id `UgwvWPN265MsOiTkT7R4AaABAg`  
   „“
