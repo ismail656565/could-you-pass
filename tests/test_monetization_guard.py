@@ -241,13 +241,13 @@ class Produktion(unittest.TestCase):
     def ep(self, i, **k):
         return duel(self.PAIRS[2 * i:2 * i + 2], title=f'Folge {i}', fid=f'f{i}', **k)
 
-    def test_hoechstens_zwei_shorts_auch_mit_force(self):
+    def test_hoechstens_ein_quiz_short_auch_mit_force(self):
         for i in range(4):
             self.put(f'f{i}', {**self.ep(i), 'force': True})
         ap.produce()
         ap.produce()
-        self.assertEqual(self.uploads, ['f0', 'f1'])
-        self.assertEqual(len(list(self.q.glob('*.json'))), 2)
+        self.assertEqual(self.uploads, ['f0'])  # Besitzer 26.12.2026: ein Quiz pro Tag
+        self.assertEqual(len(list(self.q.glob('*.json'))), 3)
 
     def test_gesperrte_folge_wird_zurueckgelegt_und_naechste_rueckt_nach(self):
         self.put('a', {**self.ep(0), 'youtube': {'title': '90% Get This Wrong'}})

@@ -2,8 +2,8 @@
  "_doc": "Interne Werte. Sie stammen von uns, nicht von YouTube. Änderungen nur nach Freigabe des Besitzers.",
  "channel": "couldyoupass",
  "mode": "observe",
- "shortsPerDayMax": 2,
- "shortSlots": ["16:00", "21:00"],
+ "shortsPerDayMax": 1,
+ "shortSlots": ["16:00"],
  "fallbackGenerator": false,
  "modifyPublishedVideos": false,
  "longform": {

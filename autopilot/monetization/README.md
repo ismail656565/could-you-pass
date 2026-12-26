@@ -58,7 +58,7 @@ Geprüft werden Technik (Bild, Ton, Lautheit, Schwarzbild, Stille, Standbild), R
 ```
 
 ## Feste Vorgaben (`config.json`)
-- Höchstens 2 Shorts pro Tag, auch bei `"force": true`. Tage ohne Video sind erlaubt.
+- Höchstens 1 Quiz-Short pro Tag aus diesem Autopiloten (Besitzer 26.12.2026), auch bei `"force": true`. Dazu kommt höchstens 1 Countryball-Short um 18:30 aus dem CountryballStudio, zusammen also höchstens 2. Tage ohne Video sind erlaubt.
 - Ersatz-Generator aus.
 - Veröffentlichte Videos werden nicht verändert: kein Titel-, Beschreibungs-, Vorschaubild- oder Sichtbarkeitswechsel. Erst-Kommentare und Antworten laufen weiter.
 - Andere Kanäle laufen nicht durch den Guard.

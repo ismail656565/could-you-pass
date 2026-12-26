@@ -1609,3 +1609,9 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 9. **Offizielle YPP-Zahlen getrennt halten:** Nur die Werte in YouTube Studio → „Verdienen“ (qualifizierte Wiedergabestunden, qualifizierte Shorts-Views, Abos) sind offiziell. Zahlen aus der API, aus Reports oder Schätzungen immer als „Schätzung (Analytics)“ kennzeichnen und nie als Studio-Wert ausgeben. Liegt kein Studio-Wert vor, das so sagen.
 10. **Interne Ziele sind keine YouTube-Vorschriften:** Look-Anteil, Kern-Quote, Phase-D-Bedingungen und Guard-Hinweise sind eigene Qualitätsziele. Nie als Vorgabe, Prüfung oder Freigabe von YouTube darstellen; keine Wörter wie „YouTube-konform“ oder „monetarisierbar“.
 11. Keine zusätzlichen Kosten (kein vidIQ, keine Credits, keine bezahlten Dienste).
+
+## 2026-12-26 – ENTSCHEIDUNG (Besitzer): ein Quiz + ein Countryball-Short pro Tag
+- COULD YOU PASS? bekommt zusammen höchstens zwei Shorts pro Tag: ein Quiz (dieser Autopilot, `SHORT_SLOTS` = 16:00) und ein Countryball-Short (18:30, Produktion lokal im CountryballStudio, Upload über `film-upload-*`).
+- Tage mit zwei Quizfolgen in der Warteschlange: Die zweite rückt automatisch auf den nächsten Tag. Nichts wird gelöscht.
+- Die zwei Countryball-Langvideos pro Woche bleiben und werden getrennt produziert.
+- Nicht erhöhen, ohne den Besitzer zu fragen.
