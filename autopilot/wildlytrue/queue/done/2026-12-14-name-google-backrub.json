@@ -1,0 +1,594 @@
+{
+ "id": "name-google-backrub",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Google Was First Called Something Really Weird 🔍 #shorts",
+  "description": "Where the name Google comes from:\n• In 1996 at Stanford, Larry Page and Sergey Brin called their search engine BackRub.\n• The name came from what it did: it analysed the \"back links\" pointing to each web page.\n• In September 1997 they looked for a new name. \"Googol\" was suggested – the number 1 followed by 100 zeros.\n• The domain was registered as google.com on 15 September 1997.\n\n#google #techhistory #namesecrets #wildlytrue #shorts\n\nSources:\nhttps://graphics.stanford.edu/~dk/google_name_origin.html\nhttps://www.historyofinformation.com/detail.php?entryid=1346\nhttps://www.businessinsider.in/the-true-story-behind-googles-hilarious-first-name-backrub/articleshow/49235421.cms\n\nPhotos via Wikimedia Commons: Google’s First Production Server – Steve Jurvetson (CC BY 2.0); Computer History Museum Google First Production Server (313529529) – Takuya Oikawa (CC BY-SA 2.0); Computer History Museum Google First Production Server (313529129) – Takuya Oikawa (CC BY-SA 2.0)",
+  "tags": [
+   "google",
+   "google name",
+   "backrub",
+   "googol",
+   "tech history",
+   "name origin",
+   "internet history",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Would you say \"just BackRub it\"? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "NOT GOOGLE?",
+  "music": "sfx/wt-pulse.wav",
+  "look": "motion",
+  "sources": [
+   "https://graphics.stanford.edu/~dk/google_name_origin.html",
+   "https://www.historyofinformation.com/detail.php?entryid=1346",
+   "https://www.businessinsider.in/the-true-story-behind-googles-hilarious-first-name-backrub/articleshow/49235421.cms"
+  ],
+  "beats": [
+   {
+    "text": "Google was first called something really weird.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Google’s First Production Server.jpg",
+     "focusY": 45,
+     "label": "NOT GOOGLE?",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🔍",
+      "label": "NOT GOOGLE?"
+     },
+     "src": "wt/wt-name-google-backrub-0.jpg"
+    },
+    "start": 0.25,
+    "end": 2.88
+   },
+   {
+    "text": "Its name was BackRub.",
+    "visual": {
+     "type": "text",
+     "text": "BACKRUB",
+     "emoji": "💆"
+    },
+    "start": 2.88,
+    "end": 4.62
+   },
+   {
+    "text": "In nineteen ninety-six, two Stanford students built it to count back links.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Computer History Museum Google First Production Server (313529529).jpg",
+     "focusY": 50,
+     "label": "Counting back links",
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🔗",
+       "📄",
+       "🔗"
+      ],
+      "label": "Counting back links"
+     },
+     "src": "wt/wt-name-google-backrub-1.jpg"
+    },
+    "start": 4.62,
+    "end": 9.25
+   },
+   {
+    "text": "Links pointing back to a page. Back links. BackRub.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "📄",
+      "⬅️",
+      "🔗"
+     ],
+     "label": "Back links"
+    },
+    "start": 9.25,
+    "end": 13.51
+   },
+   {
+    "text": "In nineteen ninety-seven, they wanted a bigger name: googol.",
+    "visual": {
+     "type": "text",
+     "text": "GOOGOL?",
+     "emoji": "🤔"
+    },
+    "start": 13.51,
+    "end": 17.1
+   },
+   {
+    "text": "A googol is a one followed by one hundred zeros.",
+    "visual": {
+     "type": "number",
+     "value": 100,
+     "suffix": " zeros",
+     "emoji": "🔢",
+     "label": "One googol"
+    },
+    "start": 17.1,
+    "end": 20.41
+   },
+   {
+    "text": "The website was registered as Google.",
+    "impact": true,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Computer History Museum Google First Production Server (313529129).jpg",
+     "focusY": 50,
+     "label": "GOOGLE!",
+     "fallback": {
+      "type": "text",
+      "text": "GOOGLE!",
+      "emoji": "🔍"
+     },
+     "src": "wt/wt-name-google-backrub-2.jpg"
+    },
+    "start": 20.41,
+    "end": 22.89
+   },
+   {
+    "text": "Imagine saying: just BackRub it.",
+    "visual": {
+     "type": "text",
+     "text": "JUST BACKRUB IT",
+     "emoji": "😅"
+    },
+    "start": 22.89,
+    "end": 25.52
+   }
+  ],
+  "audio": "audio/wt-name-google-backrub.mp3",
+  "captions": [
+   {
+    "word": "Google",
+    "start": 0.25,
+    "end": 0.583
+   },
+   {
+    "word": "was",
+    "start": 0.612,
+    "end": 0.821
+   },
+   {
+    "word": "first",
+    "start": 0.839,
+    "end": 1.131
+   },
+   {
+    "word": "called",
+    "start": 1.156,
+    "end": 1.489
+   },
+   {
+    "word": "something",
+    "start": 1.518,
+    "end": 1.977
+   },
+   {
+    "word": "really",
+    "start": 2.017,
+    "end": 2.35
+   },
+   {
+    "word": "weird.",
+    "start": 2.379,
+    "end": 2.671
+   },
+   {
+    "word": "Its",
+    "start": 2.876,
+    "end": 3.164
+   },
+   {
+    "word": "name",
+    "start": 3.189,
+    "end": 3.534
+   },
+   {
+    "word": "was",
+    "start": 3.564,
+    "end": 3.852
+   },
+   {
+    "word": "BackRub.",
+    "start": 3.877,
+    "end": 4.394
+   },
+   {
+    "word": "In",
+    "start": 4.619,
+    "end": 4.812
+   },
+   {
+    "word": "nineteen",
+    "start": 4.829,
+    "end": 5.311
+   },
+   {
+    "word": "ninety-six,",
+    "start": 5.353,
+    "end": 5.883
+   },
+   {
+    "word": "two",
+    "start": 5.929,
+    "end": 6.17
+   },
+   {
+    "word": "Stanford",
+    "start": 6.191,
+    "end": 6.673
+   },
+   {
+    "word": "students",
+    "start": 6.715,
+    "end": 7.197
+   },
+   {
+    "word": "built",
+    "start": 7.239,
+    "end": 7.576
+   },
+   {
+    "word": "it",
+    "start": 7.606,
+    "end": 7.798
+   },
+   {
+    "word": "to",
+    "start": 7.815,
+    "end": 8.008
+   },
+   {
+    "word": "count",
+    "start": 8.025,
+    "end": 8.362
+   },
+   {
+    "word": "back",
+    "start": 8.392,
+    "end": 8.681
+   },
+   {
+    "word": "links.",
+    "start": 8.706,
+    "end": 9.043
+   },
+   {
+    "word": "Links",
+    "start": 9.253,
+    "end": 9.597
+   },
+   {
+    "word": "pointing",
+    "start": 9.627,
+    "end": 10.119
+   },
+   {
+    "word": "back",
+    "start": 10.161,
+    "end": 10.457
+   },
+   {
+    "word": "to",
+    "start": 10.482,
+    "end": 10.679
+   },
+   {
+    "word": "a",
+    "start": 10.696,
+    "end": 10.844
+   },
+   {
+    "word": "page.",
+    "start": 10.856,
+    "end": 11.152
+   },
+   {
+    "word": "Back",
+    "start": 11.357,
+    "end": 11.733
+   },
+   {
+    "word": "links.",
+    "start": 11.766,
+    "end": 12.204
+   },
+   {
+    "word": "BackRub.",
+    "start": 12.422,
+    "end": 13.26
+   },
+   {
+    "word": "In",
+    "start": 13.513,
+    "end": 13.703
+   },
+   {
+    "word": "nineteen",
+    "start": 13.72,
+    "end": 14.195
+   },
+   {
+    "word": "ninety-seven,",
+    "start": 14.236,
+    "end": 14.854
+   },
+   {
+    "word": "they",
+    "start": 14.908,
+    "end": 15.193
+   },
+   {
+    "word": "wanted",
+    "start": 15.218,
+    "end": 15.598
+   },
+   {
+    "word": "a",
+    "start": 15.631,
+    "end": 15.773
+   },
+   {
+    "word": "bigger",
+    "start": 15.786,
+    "end": 16.166
+   },
+   {
+    "word": "name:",
+    "start": 16.199,
+    "end": 16.484
+   },
+   {
+    "word": "googol.",
+    "start": 16.509,
+    "end": 16.889
+   },
+   {
+    "word": "A",
+    "start": 17.102,
+    "end": 17.251
+   },
+   {
+    "word": "googol",
+    "start": 17.264,
+    "end": 17.66
+   },
+   {
+    "word": "is",
+    "start": 17.695,
+    "end": 17.893
+   },
+   {
+    "word": "a",
+    "start": 17.91,
+    "end": 18.059
+   },
+   {
+    "word": "one",
+    "start": 18.072,
+    "end": 18.32
+   },
+   {
+    "word": "followed",
+    "start": 18.342,
+    "end": 18.838
+   },
+   {
+    "word": "by",
+    "start": 18.881,
+    "end": 19.079
+   },
+   {
+    "word": "one",
+    "start": 19.096,
+    "end": 19.344
+   },
+   {
+    "word": "hundred",
+    "start": 19.366,
+    "end": 19.812
+   },
+   {
+    "word": "zeros.",
+    "start": 19.851,
+    "end": 20.198
+   },
+   {
+    "word": "The",
+    "start": 20.408,
+    "end": 20.654
+   },
+   {
+    "word": "website",
+    "start": 20.675,
+    "end": 21.118
+   },
+   {
+    "word": "was",
+    "start": 21.156,
+    "end": 21.402
+   },
+   {
+    "word": "registered",
+    "start": 21.423,
+    "end": 22.013
+   },
+   {
+    "word": "as",
+    "start": 22.065,
+    "end": 22.261
+   },
+   {
+    "word": "Google.",
+    "start": 22.278,
+    "end": 22.672
+   },
+   {
+    "word": "Imagine",
+    "start": 22.886,
+    "end": 23.336
+   },
+   {
+    "word": "saying:",
+    "start": 23.375,
+    "end": 23.776
+   },
+   {
+    "word": "just",
+    "start": 23.81,
+    "end": 24.111
+   },
+   {
+    "word": "BackRub",
+    "start": 24.137,
+    "end": 24.587
+   },
+   {
+    "word": "it.",
+    "start": 24.626,
+    "end": 24.826
+   }
+  ],
+  "durationInSeconds": 25.52,
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 2.78,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Google’s First Production Server.jpg",
+     "focusY": 45,
+     "label": "NOT GOOGLE?",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🔍",
+      "label": "NOT GOOGLE?"
+     },
+     "src": "wt/wt-name-google-backrub-0.jpg"
+    }
+   },
+   {
+    "start": 2.78,
+    "end": 4.52,
+    "visual": {
+     "type": "text",
+     "text": "BACKRUB",
+     "emoji": "💆"
+    }
+   },
+   {
+    "start": 4.52,
+    "end": 9.15,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Computer History Museum Google First Production Server (313529529).jpg",
+     "focusY": 50,
+     "label": "Counting back links",
+     "fallback": {
+      "type": "emojis",
+      "items": [
+       "🔗",
+       "📄",
+       "🔗"
+      ],
+      "label": "Counting back links"
+     },
+     "src": "wt/wt-name-google-backrub-1.jpg"
+    }
+   },
+   {
+    "start": 9.15,
+    "end": 13.41,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "📄",
+      "⬅️",
+      "🔗"
+     ],
+     "label": "Back links"
+    }
+   },
+   {
+    "start": 13.41,
+    "end": 17.0,
+    "visual": {
+     "type": "text",
+     "text": "GOOGOL?",
+     "emoji": "🤔"
+    }
+   },
+   {
+    "start": 17.0,
+    "end": 20.31,
+    "visual": {
+     "type": "number",
+     "value": 100,
+     "suffix": " zeros",
+     "emoji": "🔢",
+     "label": "One googol"
+    }
+   },
+   {
+    "start": 20.31,
+    "end": 22.79,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Computer History Museum Google First Production Server (313529129).jpg",
+     "focusY": 50,
+     "label": "GOOGLE!",
+     "fallback": {
+      "type": "text",
+      "text": "GOOGLE!",
+      "emoji": "🔍"
+     },
+     "src": "wt/wt-name-google-backrub-2.jpg"
+    }
+   },
+   {
+    "start": 22.79,
+    "end": 25.52,
+    "visual": {
+     "type": "text",
+     "text": "JUST BACKRUB IT",
+     "emoji": "😅"
+    }
+   }
+  ],
+  "title": "Google Was First Called Something Really Weird 🔍 #shorts",
+  "script": "Google was first called something really weird. Its name was BackRub. In nineteen ninety-six, two Stanford students built it to count back links. Links pointing back to a page. Back links. BackRub. In nineteen ninety-seven, they wanted a bigger name: googol. A googol is a one followed by one hundred zeros. The website was registered as Google. Imagine saying: just BackRub it.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "qa": {
+  "lufs": -23.2,
+  "truePeak": -6.1,
+  "lra": 2.4,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 89.5,
+  "hasAudio": true,
+  "durationSec": 25.6,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "scheduledFor": "2026-12-26T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "gwPzKU6EFbc",
+  "at": "2026-12-26T11:43"
+ }
+}
