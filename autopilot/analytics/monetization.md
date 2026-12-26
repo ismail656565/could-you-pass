@@ -2,7 +2,7 @@
 
 > **Interne Einschätzung von COULD YOU PASS?. Keine Freigabe, Prüfung oder Zusage von YouTube. Über die Monetarisierung entscheidet allein YouTube.**
 
-Stand 26.12.2026 07:27 (Berlin) · Modus: Beobachtung · Automatisch erstellt von `autopilot/monetization/guard.py`
+Stand 26.12.2026 15:11 (Berlin) · Modus: Beobachtung · Automatisch erstellt von `autopilot/monetization/guard.py`
 
 Gesperrt wird nur bei ungeklärten Rechten, unbelegten Statistiken und eindeutigen Duplikaten. Alle anderen Werte sind Hinweise.
 
@@ -14,7 +14,7 @@ Gesperrt wird nur bei ungeklärten Rechten, unbelegten Statistiken und eindeutig
 
 ## Warteschlange
 
-16 Folgen · gesperrt: 0 · mit Hinweis: 14 · Tage mit mehr als 2 Shorts: 0
+16 Folgen · gesperrt: 0 · mit Hinweis: 14 · Tage mit mehr als 1 Shorts: 4
 
 | Folge | Stand | Gründe und Hinweise |
 |---|---|---|

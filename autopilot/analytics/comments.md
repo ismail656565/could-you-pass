@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-26 06:26
+# Zuschauer-Kommentare – Stand 2026-12-26 14:11
 
-Letzte 21 Tage, ohne unsere eigenen. 123 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 119 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (41)
+## SCORE (40)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -130,10 +130,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5“
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @Goose4758Leo · id `Ugx7iq8FE7hJIY8hBq94AaABAg`  
   „5/5“
-- 2026-12-05 · Flag Quiz #12: Which One Is Chad? The Last One Is  · @Twinklepurple-h3s · id `UgxBVXe-zSBhZlxOt3d4AaABAg`  
-  „Yes 4/4“
 
-## SONSTIGES (80)
+## SONSTIGES (77)
 
 - 2026-12-25 · 85oB_Exfaw8 · @ramlisgt7961 · id `UgxxOQZtDFwclQvHV8p4AaABAg`  
   „😮😮😅😅“

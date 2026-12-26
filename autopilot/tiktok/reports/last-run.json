@@ -1,15 +1,9 @@
 {
- "at": "2026-12-26T06:27:38+00:00",
+ "at": "2026-12-26T14:11:44+00:00",
  "mode": "live",
  "stopped": false,
- "ingested": 1,
- "created": [
-  {
-   "item": "flashlight-6",
-   "dueAt": "2026-12-26T16:00:00.000Z",
-   "status": "scheduled"
-  }
- ],
+ "ingested": 0,
+ "created": [],
  "planned": [],
  "queued": 1,
  "errors": [],
@@ -20,21 +14,17 @@
  },
  "rate": {
   "15m": {
-   "remaining": 144,
-   "resetSec": 899
+   "remaining": 146,
+   "resetSec": 900
   },
   "24h": {
-   "remaining": 553,
-   "resetSec": 216
+   "remaining": 596,
+   "resetSec": 86400
   },
   "30d": {
-   "remaining": 658,
-   "resetSec": 1665619
-  },
-  "1m": {
-   "remaining": 29,
-   "resetSec": 60
+   "remaining": 654,
+   "resetSec": 1637775
   }
  },
- "requests": 7
+ "requests": 4
 }
