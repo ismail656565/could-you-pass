@@ -1,28 +1,234 @@
 [
  {
-  "id": "jxQWAlxppNI",
-  "title": "You Eat a Carrot. Here's Where the Orange Goes. 🥕 #shorts",
-  "views": 453,
-  "start": 118,
-  "at3s": 105,
-  "mid": 34,
-  "end": 20,
+  "id": "zaVLp3qCGDQ",
+  "title": "Your Fingers Don't Wrinkle Because They're Soaked. 🛁 #shorts",
+  "views": 1082,
+  "start": 137,
+  "at3s": 123,
+  "mid": 60,
+  "end": 30,
   "cliffs": [
    {
-    "sec": 5.9,
-    "drop": 9.2,
-    "said": "Satz 1: „…called beta-carotene. It slides down into your…“"
+    "sec": 22.6,
+    "drop": 7.3,
+    "said": "Satz 5: „…Scientists still argue.…“"
    },
    {
-    "sec": 14.1,
-    "drop": 2.3,
-    "said": "Satz 3: „…vitamin A, and stores it in your…“"
+    "sec": 4.9,
+    "drop": 6.6,
+    "said": "Satz 2: „…Signals from your nervous…“"
+   }
+  ],
+  "curve": [
+   [
+    0.2,
+    137
+   ],
+   [
+    1.4,
+    129
+   ],
+   [
+    2.6,
+    123
+   ],
+   [
+    3.7,
+    121
+   ],
+   [
+    4.9,
+    103
+   ],
+   [
+    6.0,
+    87
+   ],
+   [
+    7.2,
+    76
+   ],
+   [
+    8.4,
+    70
+   ],
+   [
+    9.5,
+    65
+   ],
+   [
+    10.7,
+    62
+   ],
+   [
+    11.9,
+    60
+   ],
+   [
+    13.0,
+    58
+   ],
+   [
+    14.2,
+    56
+   ],
+   [
+    15.3,
+    55
+   ],
+   [
+    16.5,
+    54
+   ],
+   [
+    17.7,
+    50
+   ],
+   [
+    18.8,
+    47
+   ],
+   [
+    20.0,
+    45
+   ],
+   [
+    21.2,
+    42
+   ],
+   [
+    22.3,
+    38
+   ]
+  ]
+ },
+ {
+  "id": "KxHXghVtHgw",
+  "title": "Those Squiggles in Your Eye Are Real. You're Seeing Shadows. #shorts",
+  "views": 133,
+  "start": 173,
+  "at3s": 150,
+  "mid": 87,
+  "end": 63,
+  "cliffs": [
+   {
+    "sec": 10.8,
+    "drop": 13.3,
+    "said": "Satz 3: „…throws their shadows onto your retina. You're…“"
+   },
+   {
+    "sec": 6.6,
+    "drop": 10.0,
+    "said": "Satz 2: „…real. Tiny strands, inside the clear gel…“"
    }
   ],
   "curve": [
    [
     0.3,
-    118
+    173
+   ],
+   [
+    1.5,
+    157
+   ],
+   [
+    2.8,
+    150
+   ],
+   [
+    4.0,
+    150
+   ],
+   [
+    5.3,
+    137
+   ],
+   [
+    6.6,
+    127
+   ],
+   [
+    7.8,
+    123
+   ],
+   [
+    9.1,
+    110
+   ],
+   [
+    10.3,
+    107
+   ],
+   [
+    11.6,
+    87
+   ],
+   [
+    12.9,
+    87
+   ],
+   [
+    14.1,
+    87
+   ],
+   [
+    15.4,
+    83
+   ],
+   [
+    16.6,
+    77
+   ],
+   [
+    17.9,
+    77
+   ],
+   [
+    19.2,
+    73
+   ],
+   [
+    20.4,
+    73
+   ],
+   [
+    21.7,
+    73
+   ],
+   [
+    23.0,
+    70
+   ],
+   [
+    24.2,
+    67
+   ]
+  ]
+ },
+ {
+  "id": "jxQWAlxppNI",
+  "title": "You Eat a Carrot. Here's Where the Orange Goes. 🥕 #shorts",
+  "views": 454,
+  "start": 115,
+  "at3s": 105,
+  "mid": 32,
+  "end": 18,
+  "cliffs": [
+   {
+    "sec": 5.9,
+    "drop": 8.9,
+    "said": "Satz 1: „…called beta-carotene. It slides down into your…“"
+   },
+   {
+    "sec": 9.5,
+    "drop": 2.4,
+    "said": "Satz 2: „…your small intestine, where it's absorbed through…“"
+   }
+  ],
+  "curve": [
+   [
+    0.3,
+    115
    ],
    [
     1.5,
@@ -38,7 +244,7 @@
    ],
    [
     5.4,
-    79
+    80
    ],
    [
     6.7,
@@ -46,66 +252,66 @@
    ],
    [
     8.0,
-    49
+    46
    ],
    [
     9.3,
-    44
+    42
    ],
    [
     10.5,
-    41
+    38
    ],
    [
     11.8,
-    35
+    33
    ],
    [
     13.1,
-    34
+    32
    ],
    [
     14.4,
-    30
+    28
    ],
    [
     15.7,
-    27
-   ],
-   [
-    17.0,
     26
    ],
    [
-    18.3,
-    25
-   ],
-   [
-    19.5,
+    17.0,
     24
    ],
    [
-    20.8,
+    18.3,
     23
    ],
    [
-    22.1,
+    19.5,
+    22
+   ],
+   [
+    20.8,
     21
+   ],
+   [
+    22.1,
+    20
    ],
    [
     23.4,
-    21
+    19
    ],
    [
     24.7,
-    20
+    18
    ]
   ]
  },
  {
   "id": "VPUgTXw2H-A",
   "title": "Your Body Glows in the Dark. Your Eyes Just Can't See It. ✨ #shorts",
-  "views": 776,
+  "views": 780,
   "start": 119,
   "at3s": 107,
   "mid": 41,
@@ -193,7 +399,7 @@
    ],
    [
     23.0,
-    29
+    28
    ],
    [
     24.3,
@@ -208,7 +414,7 @@
  {
   "id": "qmZmh-iuOl4",
   "title": "You Eat a Hot Chili. Here's Where the Burn Goes. 🌶️ #shorts",
-  "views": 111,
+  "views": 115,
   "start": 109,
   "at3s": 100,
   "mid": 35,
@@ -311,31 +517,31 @@
  {
   "id": "MEh1zReaQU4",
   "title": "About 8% of Your DNA Came From Ancient Viruses. 🧬 #shorts",
-  "views": 144,
-  "start": 135,
-  "at3s": 114,
-  "mid": 59,
-  "end": 41,
+  "views": 145,
+  "start": 137,
+  "at3s": 113,
+  "mid": 61,
+  "end": 42,
   "cliffs": [
    {
     "sec": 7.4,
-    "drop": 5.4,
+    "drop": 5.3,
     "said": "Satz 2: „…years ago, viruses infected the eggs and…“"
    },
    {
-    "sec": 22.7,
-    "drop": 2.7,
-    "said": "Satz 5: „…where you grew.…“"
+    "sec": 12.4,
+    "drop": 2.6,
+    "said": "Satz 3: „…copied into every generation after, all the…“"
    }
   ],
   "curve": [
    [
     0.2,
-    135
+    137
    ],
    [
     1.4,
-    122
+    121
    ],
    [
     2.6,
@@ -351,11 +557,11 @@
    ],
    [
     6.2,
-    86
+    87
    ],
    [
     7.4,
-    70
+    71
    ],
    [
     8.6,
@@ -367,150 +573,47 @@
    ],
    [
     11.0,
-    65
+    66
    ],
    [
     12.2,
-    59
+    61
    ],
    [
     13.4,
-    57
+    58
    ],
    [
     14.6,
-    54
+    55
    ],
    [
     15.8,
-    54
+    55
    ],
    [
     17.0,
-    54
+    55
    ],
    [
     18.2,
-    54
+    55
    ],
    [
     19.4,
-    54
+    55
    ],
    [
     20.6,
-    49
+    50
    ],
    [
     21.8,
-    46
+    47
    ],
    [
     23.0,
-    43
-   ]
-  ]
- },
- {
-  "id": "McMOSVKe1Ro",
-  "title": "Your Heart Started Beating Smaller Than a Rice Grain. ❤️ #shorts",
-  "views": 67,
-  "start": 115,
-  "at3s": 106,
-  "mid": 29,
-  "end": 18,
-  "cliffs": [
-   {
-    "sec": 5.2,
-    "drop": 8.8,
-    "said": "Satz 1: „…About twenty-two days in, a tiny tube…“"
-   },
-   {
-    "sec": 8.9,
-    "drop": 8.8,
-    "said": "Satz 2: „…Your whole body was less than five…“"
-   }
-  ],
-  "curve": [
-   [
-    0.2,
-    115
-   ],
-   [
-    1.4,
-    109
-   ],
-   [
-    2.5,
-    106
-   ],
-   [
-    3.6,
-    106
-   ],
-   [
-    4.8,
-    94
-   ],
-   [
-    5.9,
-    76
-   ],
-   [
-    7.0,
-    71
-   ],
-   [
-    8.2,
-    56
-   ],
-   [
-    9.3,
-    44
-   ],
-   [
-    10.4,
-    41
-   ],
-   [
-    11.6,
-    29
-   ],
-   [
-    12.7,
-    29
-   ],
-   [
-    13.9,
-    29
-   ],
-   [
-    15.0,
-    26
-   ],
-   [
-    16.1,
-    21
-   ],
-   [
-    17.3,
-    18
-   ],
-   [
-    18.4,
-    18
-   ],
-   [
-    19.5,
-    18
-   ],
-   [
-    20.7,
-    18
-   ],
-   [
-    21.8,
-    18
+    45
    ]
   ]
  }
