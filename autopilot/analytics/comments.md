@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-26 17:39
+# Zuschauer-Kommentare – Stand 2026-12-26 18:03
 
-Letzte 21 Tage, ohne unsere eigenen. 123 Kommentare, 8 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 122 Kommentare, 8 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -131,7 +131,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @Goose4758Leo · id `Ugx7iq8FE7hJIY8hBq94AaABAg`  
   „5/5“
 
-## SONSTIGES (81)
+## SONSTIGES (80)
 
 - 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @ScratchKralı · id `UgwK1ANUH-7RpFkMY4x4AaABAg`  
   „Kyrgystan“
