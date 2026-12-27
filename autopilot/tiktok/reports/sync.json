@@ -1,22 +1,38 @@
 {
- "at": "2026-12-26T15:18:26+00:00",
- "checked": 20,
- "missing": [],
+ "at": "2026-12-27T00:07:35+00:00",
+ "checked": 21,
+ "missing": [
+  {
+   "youtube": "FFYzt0SxmVQ",
+   "title": "Everyone Blamed Russia. The Guilty One Was Tiny 🛗 #shorts",
+   "file": "films-ball-20261226-1128"
+  }
+ ],
  "problems": [],
  "retried": [],
- "scheduled": [],
+ "scheduled": [
+  {
+   "item": "yt-FFYzt0SxmVQ",
+   "dueAt": "2026-12-27T11:00:00.000Z",
+   "status": "scheduled"
+  }
+ ],
  "rate": {
   "15m": {
    "remaining": 144,
-   "resetSec": 900
+   "resetSec": 898
   },
   "24h": {
-   "remaining": 590,
-   "resetSec": 82397
+   "remaining": 577,
+   "resetSec": 50642
   },
   "30d": {
-   "remaining": 648,
-   "resetSec": 1633772
+   "remaining": 635,
+   "resetSec": 1602017
+  },
+  "1m": {
+   "remaining": 29,
+   "resetSec": 60
   }
  },
  "live": [
