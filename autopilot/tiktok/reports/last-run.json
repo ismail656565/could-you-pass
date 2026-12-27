@@ -1,15 +1,9 @@
 {
- "at": "2026-12-27T06:36:22+00:00",
+ "at": "2026-12-27T14:33:53+00:00",
  "mode": "live",
  "stopped": false,
- "ingested": 1,
- "created": [
-  {
-   "item": "flag-zoom-5",
-   "dueAt": "2026-12-27T16:00:00.000Z",
-   "status": "scheduled"
-  }
- ],
+ "ingested": 0,
+ "created": [],
  "planned": [],
  "queued": 1,
  "errors": [],
@@ -20,21 +14,17 @@
  },
  "rate": {
   "15m": {
-   "remaining": 144,
-   "resetSec": 899
+   "remaining": 146,
+   "resetSec": 900
   },
   "24h": {
-   "remaining": 571,
-   "resetSec": 27321
+   "remaining": 596,
+   "resetSec": 86400
   },
   "30d": {
-   "remaining": 629,
-   "resetSec": 1578696
-  },
-  "1m": {
-   "remaining": 29,
-   "resetSec": 60
+   "remaining": 625,
+   "resetSec": 1550046
   }
  },
- "requests": 7
+ "requests": 4
 }

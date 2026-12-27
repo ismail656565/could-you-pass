@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-27 06:35
+# Zuschauer-Kommentare – Stand 2026-12-27 14:33
 
-Letzte 21 Tage, ohne unsere eigenen. 123 Kommentare, 10 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 125 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -43,12 +43,14 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
   „I got 4 but I wanted 5“
 
-## FRAGE (1)
+## FRAGE (2)
 
+- 2026-12-27 · FFYzt0SxmVQ · @BIBIL_Meowl **[OFFEN]** · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAeve19kAoOq`  
+  „​@socrate00wait that not indonesia?“
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (39)
+## SCORE (38)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -126,11 +128,15 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-12-06 · Real or Fake Flag? #9 Can You Spot the Real New Ze · @Goose4758Leo · id `Ugy-X4H8krfHPSJGNrF4AaABAg`  
   „3/4“
-- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @JoaquinMatunan · id `UgxLmB0STY7RB2NZ0YZ4AaABAg`  
-  „5/5“
 
-## SONSTIGES (82)
+## SONSTIGES (84)
 
+- 2026-12-27 · FFYzt0SxmVQ · @Imitalylolhi **[OFFEN]** · id `UgwUeqREUtZEIn-ictN4AaABAg`  
+  „Erm what…“
+- 2026-12-27 · FFYzt0SxmVQ · @socrate00 **[OFFEN]** · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAev_HE4BaYf`  
+  „They have the same flag“
+- 2026-12-27 · FFYzt0SxmVQ · @BIBIL_Meowl **[OFFEN]** · id `UgxH9Ozbn5LNWAptoMV4AaABAg`  
+  „Bro is not monaco is indonesia😭“
 - 2026-12-27 · FFYzt0SxmVQ · @daveythedave **[OFFEN]** · id `UgyefwAg0gXAOKqMwIh4AaABAg`  
   „“
 - 2026-12-27 · FFYzt0SxmVQ · @TwinkleTwinkleLittle_STARLIGHT · id `UgxcQo8oZLcWlbhPFLJ4AaABAg`  
@@ -245,9 +251,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „🎉🐮🐷🐖🐖🦛🐷🐖😊“
 - 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @KurtRussellMCamama **[OFFEN]** · id `UgzeieSJdNru9PFhcvl4AaABAg`  
   „“
-- 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @angelicatiberii7 · id `UgyrjslLQ5YJUExS-Vd4AaABAg`  
-  „My dumb ahhh said me on the third i ended up eating 4 chocolate coins 💀💀💀“
-- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @KyleBroflovskiFan8765 · id `UgxoF5FkS02WzynrDtR4AaABAg`  
-  „1. left 2. right 3. right 4. left“
-- 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @ShayyanShayyan-q2g · id `Ugw0GMFcmLHlfwFSLtV4AaABAg`  
-  „D-004“
