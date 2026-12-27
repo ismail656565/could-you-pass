@@ -1615,3 +1615,9 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - Tage mit zwei Quizfolgen in der Warteschlange: Die zweite rückt automatisch auf den nächsten Tag. Nichts wird gelöscht.
 - Die zwei Countryball-Langvideos pro Woche bleiben und werden getrennt produziert.
 - Nicht erhöhen, ohne den Besitzer zu fragen.
+
+## 2026-12-27 – Research
+- Report 26.12. 16:49: **473 Abos** (+6 in ≈ 23 h). Countryball-Short des Besitzers „Russia Underestimated Japan“ 2.744 n. ≈ 1,7 T – über allen Quizfolgen der Woche (930–1.270); UD #11 7.411 n. 4,2 T flacht ab (+92/24 h). Kleine Stichprobe, Signal für Konflikt/Figuren bleibt.
+- Neuer Kern geprüft: Kiribati verschob 1995 die Datumsgrenze, der Osten übersprang den 31.12.1994; die Line Islands (UTC+14) erreichen Neujahr zuerst (Wikipedia „Time in Kiribati“, WorldAtlas, History UK, IANA-tz-Liste) → Kiribati-Duell 31.12. wird „The Country That Deleted a Day“ oder geparkt.
+- Estonia (Zuschauerwunsch 2.1.): Flagge unter Sowjetherrschaft verboten, am 24.2.1989 wieder auf dem Pikk Hermann gehisst (Wikipedia „Flag of Estonia“, „Pikk Hermann“, FOTW).
+- Technik: Nachgerückte Quizfolgen behielten ihre alte Uhrzeit (21:00) → Fix in `produce()`, 1 Quiz/Tag um 16:00 gemäß Besitzer-Entscheidung 26.12. vidIQ nicht genutzt.

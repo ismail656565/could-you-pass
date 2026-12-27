@@ -1195,7 +1195,10 @@ def produce():
                 break
             if f == 'short' and n < len(SHORT_SLOTS):
                 it = json.loads(cand[0].read_text(encoding='utf-8'))
-                if not it.get('publishAt'):
+                m_day = re.match(r'(\d{4}-\d{2}-\d{2})', cand[0].name)
+                carried = bool(m_day) and m_day.group(1) < today
+                # Besitzer 26.12.: 1 Quiz pro Tag um SHORT_SLOTS – eine vom Vortag nachgerückte Folge behält nicht ihre alte Uhrzeit (z. B. 21:00)
+                if not it.get('publishAt') or (carried and it['publishAt'] not in SHORT_SLOTS):
                     it['publishAt'] = SHORT_SLOTS[n]
                     cand[0].write_text(json.dumps(it, ensure_ascii=False, indent=1), encoding='utf-8')
             if not produce_one(cand[0]):
