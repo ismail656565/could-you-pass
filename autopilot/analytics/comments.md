@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-27 15:16
+# Zuschauer-Kommentare – Stand 2026-12-27 16:03
 
-Letzte 21 Tage, ohne unsere eigenen. 124 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 124 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -131,7 +131,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (83)
 
-- 2026-12-27 · FFYzt0SxmVQ · @Imitalylolhi **[OFFEN]** · id `UgwUeqREUtZEIn-ictN4AaABAg`  
+- 2026-12-27 · FFYzt0SxmVQ · @Imitalylolhi · id `UgwUeqREUtZEIn-ictN4AaABAg`  
   „Erm what…“
 - 2026-12-27 · FFYzt0SxmVQ · @socrate00 **[OFFEN]** · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAev_HE4BaYf`  
   „They have the same flag“
