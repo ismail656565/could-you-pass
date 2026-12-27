@@ -1632,3 +1632,9 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - Guard (intern): 0 Sperren, 29 Tests ok. Hinweis: Look „zwei-flaggen-duell“ 41–59 % der letzten 14 Tage (28.12., 31.12., 2.1. sind Duelle mit eigener Geschichte) → nach dem 2.1. bis Tschad/Rumänien kein weiteres Duell.
 - Offen für die nächsten Läufe: Zoom #8 (5.1.), Shape #2 (6.1.), Flashlight #12–#14, Zoom #9 und #11 haben noch keinen `differentiator` → vor dem Termin Kern ergänzen oder parken. Content-Plan 6.1. (Tschad/Rumänien) kollidiert mit Shape #2 → Channel-Manager entscheidet.
 - Analytics, Schätzung (Analytics), Report 26.12.: 473 Abos; 15 Shorts 19.–23.12. Ø angesehen 82,9 %, ≈ 206 h Wiedergabezeit, +39 Abos.
+
+## 2026-12-27 10:17 – Studio-Screenshot Besitzer: Countryball-Short „Everyone Blamed Russia. The Guilty One Was Tiny 🛗“ (26.12.)
+- YouTube Studio → Video-Leistung, erste 12 h: **43,9k Views, Ø angesehen 101,8 %, 105 Likes, Rang 1 von 10.** Studio-Wert, aber kein YPP-Wert (die stehen nur unter „Verdienen“).
+- Zum Vergleich: Die Quizfolgen dieser Woche lagen bei 930–1.270 Views nach 2–3 T (Schätzung (Analytics)), UD #11 als bester Quiz-Short bei 7.411 nach 4,2 T. Über 100 % bedeutet, dass viele Zuschauer den Short noch einmal ansehen.
+- Muster (2 Videos, Vorbehalt): Beide Countryball-Shorts des Besitzers („Russia Underestimated Japan“ 2.744 n. 1,7 T, dieser hier) haben eine Figur, einen Konflikt und eine Wendung, die die Erwartung umdreht („alle beschuldigen X, schuldig war Y“). Das stützt E63 und den Kern „Geschichte statt Abfrage“.
+- Für die Quiz-Planung (Channel-Manager): Quizfolgen mit einer Wendung bevorzugen, also „Rate erst – dann dreht die Auflösung die Erwartung um“ (z. B. „The Country That Deleted a Day“, 31.12.). Menge und Slots bleiben unverändert (1 Quiz/Tag + Countryball-Short des Besitzers).
