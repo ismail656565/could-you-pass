@@ -1,18 +1,18 @@
 # Studio – Status aller Kanäle
 
-Stand: 2026-12-27 12:08 UTC · verbunden: **6/9**
+Stand: 2026-12-27 12:46 UTC · verbunden: **9/9**
 
 | Kanal | Zugang | Abos | Videos | Views | Pipeline |
 |---|---|---:|---:|---:|---|
-| COULD YOU PASS? | ✅ verbunden | 494 | 224 | 368669 | live (Quiz Autopilot) |
+| COULD YOU PASS? | ✅ verbunden | 495 | 224 | 368669 | live (Quiz Autopilot) |
 | WILDLY TRUE | ✅ verbunden | 62 | 162 | 97360 | fertig (wartet nur auf Token) |
 | PERCEPT LAB | ✅ verbunden | 23 | 51 | 35045 | geplant |
 | RageLoop Clips | ✅ verbunden | 1 | 5 | 922 | geplant (Clipping-Kampagnen) |
 | PlotMelt | ✅ verbunden | 22 | 46 | 25845 | geplant |
 | The Podcast Cut | ✅ verbunden | 1 | 8 | 2144 | geplant (Clipping-Kampagnen) |
-| HiddenFrontlines | ❌ FALSCHER KANAL (Token gehört zu They Lived in This) | 6 | 37 | 12525 | geplant |
-| HUMAN LIMIT | ❌ FALSCHER KANAL (Token gehört zu Worse Before Lunch) | 10 | 34 | 15340 | geplant |
-| Myth Dug Up | ❌ FALSCHER KANAL (Token gehört zu Which Part Was True) | 2 | 64 | 4791 | geplant |
+| HiddenFrontlines | ✅ verbunden | 6 | 37 | 12525 | geplant |
+| HUMAN LIMIT | ✅ verbunden | 10 | 34 | 15340 | geplant |
+| Myth Dug Up | ✅ verbunden | 2 | 64 | 4791 | geplant |
 
 Token fehlt → einmalig lokal `autopilot/kanaele-anmelden.bat` (Windows) bzw. `kanaele-anmelden.command` (Mac).
 
