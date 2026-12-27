@@ -259,3 +259,11 @@ Outlier scan, Shorts, last 30 days, channels ≤ 100k subs, engagement ≥ 2 %. 
 - New episodes: MDU 053 vomitorium (monument myth, exploit of pyramids), PL 037 see-first bus (direction question), HF 038 Douglas Munro boat shield (AAF "one huge object word" card), HL 037 stomach acid, PlotMelt 049 goldfish bus, WT coral-snake look-alike 3D (Wildest Dose pattern).
 - Competitors (thumbnails only, no frames/transcripts in intel-media again): AAF "BAZOOKA" one-word top card adopted; AVC veteran interviews not adoptable (real people).
 - 2 web searches (Munro, vomitorium). No engine/channel.json/competitors.json changes (all ≥ 3 competitors). No queued longs with weak thumbs, no "thumb": false.
+
+## 2026-12-27 – Manager: Plan 2026-12-27
+- 3D keeps winning on every channel: HL wrinkles 1,087 at 72 h (stayed 52 %, 2D median ~140), goosebumps 1,176, taller 925; HF doubter 1,101 at ~1 day, burning bomb 877 at 72 h (stayed 54 %); MDU pyramids 954 (2D median 62); PlotMelt sold key 1,337, potions 816; WT sun vanished 1,470. Formal 3D verdict stays ~02.01.2027.
+- Verdicts: HF DOUBTER/unexpected-role PASSED → 039 Dorie Miller (ship's cook, no kill claims). HL MYTH-FLIP PASSED → 1 in 3. PL revolving door 356 at 72 h = SPIN STRIKE 1 (spin top decides 039). MDU monument myth (954) ≫ idea myth (200) → new 054 Great Wall from space.
+- Wildly True: name secrets weak (google 61, atari 293, sega 88) vs non-plan everyday-physics shorts (popcorn 1,123, crystals 776) → name secrets cut to 1 in 4, new EVERYDAY SECRET 3D experiment (fridge pumps heat out, 02.01.).
+- Competitors (thumbnails only, no frames/transcripts in intel-media again): viralpoly 17.9× low-poly 3D school short with a huge calm kid face = confirms our 3D school-chaos frame 0; MindWarp "stare at the center" + Dramatic_science spins confirm Percept Lab lanes; nothing copied.
+- New episodes: PL 038 stare frog, HL 038 tooth enamel, PlotMelt 050 save point after the boss, HF 039 ship's cook, MDU 054 Great Wall, WT everyday-fridge.
+- 1 web search (Dorie Miller). No engine/channel.json/competitors.json changes (all ≥ 3 competitors). No queued longs; no "thumb": false.
