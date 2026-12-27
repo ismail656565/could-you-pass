@@ -1,0 +1,133 @@
+{
+ "id": "deleted-a-day",
+ "publishAt": "12:00",
+ "youtube": {
+  "title": "The Country That Deleted a Day – and Now Sees 2027 First 🎆 #shorts",
+  "description": "Until 1994, Kiribati's islands sat on both sides of the International Date Line: the west was a whole day ahead of the east, and official business could only be done on four days a week.\nThe fix: the date line was moved east, and the Phoenix and Line Islands skipped 31 December 1994 entirely.\nSamoa did the same in 2011 – it went from Thursday 29 straight to Saturday 31 December, to line up with Australia and New Zealand.\nToday Kiribati's Line Islands use UTC+14, the earliest time zone on Earth – an hour ahead of Samoa (UTC+13, no daylight saving since 2021).\nWhich would you rather skip: a birthday or New Year's Eve? 👇\n\nFollow for more flag stories! 🌍\n\n#flagquiz #kiribati #samoa #newyear #dateline #geography #shorts\n\nSources: Wikipedia (Time in Kiribati, Time in Samoa), History UK (\"Kiribati skips a day\"), IANA tz database (Pacific/Kiritimati), EarthSky, timeanddate.com (Samoa removes DST).\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "kiribati",
+   "samoa",
+   "international date line",
+   "new year 2027",
+   "first country new year",
+   "skipped a day",
+   "time zones",
+   "flag facts",
+   "shorts"
+  ],
+  "comment": "If your country had to skip one day to fix its calendar, which day would you pick – and why? 👇"
+ },
+ "story": {
+  "id": "deleted-a-day",
+  "type": "flagduel",
+  "title": "The Country That Deleted a Day",
+  "kicker": "DECEMBER 31, 1994",
+  "hookLine": "",
+  "music": "longv3/bed.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "DID YOU KNOW IT?",
+  "outroSub": "FOLLOW FOR MORE FLAG STORIES",
+  "rounds": [
+   {
+    "level": "STORY",
+    "target": "DELETED A DAY",
+    "a": {
+     "flag": "ki",
+     "name": "Kiribati"
+    },
+    "b": {
+     "flag": "fj",
+     "name": "Fiji"
+    },
+    "winner": "a",
+    "lines": {
+     "q": "Until 1994, this country's islands were a whole day apart. Which one?",
+     "a": "Kiribati! So its east simply skipped December thirty first."
+    },
+    "think": 2.2
+   },
+   {
+    "level": "STORY",
+    "target": "DID IT AGAIN",
+    "a": {
+     "flag": "to",
+     "name": "Tonga"
+    },
+    "b": {
+     "flag": "ws",
+     "name": "Samoa"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "In twenty eleven, another country deleted a day. Who?",
+     "a": "Samoa! It skipped a Friday to match Australia's work week."
+    },
+    "think": 2.2
+   },
+   {
+    "level": "STORY",
+    "target": "SEES 2027 FIRST",
+    "a": {
+     "flag": "ws",
+     "name": "Samoa"
+    },
+    "b": {
+     "flag": "ki",
+     "name": "Kiribati"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "So who reaches twenty twenty seven first?",
+     "a": "Kiribati! U T C plus fourteen, one hour before Samoa."
+    },
+    "think": 2.0
+   }
+  ],
+  "ask": "WHICH COUNTRY"
+ },
+ "differentiator": {
+  "kind": "story",
+  "coreIdea": "Ein Land lag auf beiden Seiten der Datumsgrenze und strich deshalb einen ganzen Tag (31.12.1994) – der Zuschauer rät, wer das war, wer es 2011 nachmachte und wer deshalb heute als Erstes ins neue Jahr kommt."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Before 1995 Kiribati was split by the date line (Gilbert UTC+12, Phoenix UTC-11, Line UTC-10); business only on four days a week",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Time_in_Kiribati",
+     "https://history.co.uk/this-day-in-history/31-december/kiribati-skips-a-day"
+    ]
+   },
+   {
+    "text": "Phoenix and Line Islands skipped 31 December 1994 (to UTC+13/+14)",
+    "sources": [
+     "https://history.co.uk/this-day-in-history/31-december/kiribati-skips-a-day",
+     "https://lists.iana.org/hyperkitty/list/tz@iana.org/message/MV4AHHBGB6CENM3IPCFT6CLOR2AIN5KB/",
+     "https://en.wikipedia.org/wiki/Time_in_Kiribati"
+    ]
+   },
+   {
+    "text": "Samoa skipped Friday 30 December 2011 to align with Australia/New Zealand",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Time_in_Samoa",
+     "https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/"
+    ]
+   },
+   {
+    "text": "Line Islands UTC+14 = earliest time zone; Samoa UTC+13 since DST was scrapped in 2021",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Time_in_Kiribati",
+     "https://www.timeanddate.com/news/time/samoa-removes-dst.html",
+     "https://en.wikipedia.org/wiki/Time_in_Samoa"
+    ]
+   }
+  ]
+ }
+}

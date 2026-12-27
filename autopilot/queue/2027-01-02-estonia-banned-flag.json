@@ -1,0 +1,108 @@
+{
+ "id": "estonia-banned-flag",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "You Asked for Estonia: The Banned Flag That Came Back 🏰 #shorts",
+  "description": "You asked for Estonia – here is its flag's story.\nThe blue-black-white flag was first consecrated in 1884 at Otepää, for an Estonian students' society. After the Soviet takeover in 1940 it was banned, and showing it was punished.\nOn 24 February 1989 it was raised again on Pikk Hermann, the tower of Tallinn's Toompea Castle.\nLatvia's flag was banned too. Its darker carmine red was first defined in 1922 so it could be told apart from Austria's flag, and its white stripe is half as wide (2:1:2). Latvia restored it as the national flag on 27 February 1990.\nWhich country's flag story should we tell next? 👇\n\nFollow for more flag stories! 🌍\n\n#flagquiz #flaghistory #estonia #latvia #flags #geography #shorts\n\nSources: Wikipedia (Flag of Estonia, Pikk Hermann, Flag of Latvia), Flags of the World (Estonia – historical flags), President of Latvia (national symbols), The Flag Institute (Latvia).\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "flag history",
+   "estonia flag",
+   "latvia flag",
+   "austria flag",
+   "botswana flag",
+   "banned flag",
+   "pikk hermann",
+   "guess the flag",
+   "shorts"
+  ],
+  "comment": "You asked for Estonia – which country should get its flag story next? Tell us why 👇"
+ },
+ "differentiator": {
+  "kind": "viewer_request",
+  "coreIdea": "Eine Flagge, die jahrzehntelang verboten war, kehrt auf denselben Turm zurück – der Zuschauer erkennt sie unter Doppelgängern und lernt, wie man das ebenfalls verbotene Nachbar-Pendant von seinem Zwilling unterscheidet."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Estonian flag first consecrated 1884 at Otepää for a students' society",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Estonia",
+     "https://crwflags.com/fotw/flags/ee-histo.html"
+    ]
+   },
+   {
+    "text": "Banned after Soviet takeover 1940; raised again on Pikk Hermann 24 Feb 1989",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Estonia",
+     "https://en.wikipedia.org/wiki/Pikk_Hermann",
+     "https://crwflags.com/fotw/flags/ee-histo.html"
+    ]
+   },
+   {
+    "text": "Latvian flag banned under Soviet rule, restored 27 Feb 1990; carmine red first defined 1922 to distinguish it from Austria's flag; proportions 2:1:2",
+    "sources": [
+     "https://president.lv/en/national-symbols",
+     "https://en.wikipedia.org/wiki/Flag_of_Latvia",
+     "https://www.flaginstitute.org/wp/flag-facts/flag-week-latvia/"
+    ]
+   }
+  ]
+ },
+ "story": {
+  "id": "estonia-banned-flag",
+  "type": "flagduel",
+  "title": "The Banned Flag That Came Back",
+  "kicker": "YOU ASKED FOR IT",
+  "hookLine": "",
+  "music": "longv3/bed.wav",
+  "musicVolume": 0.1,
+  "timing": {
+   "think": 2.0,
+   "move": 0.7,
+   "tail": 0.2,
+   "outro": 0.5
+  },
+  "outroText": "DID YOU KNOW IT?",
+  "outroSub": "FOLLOW FOR MORE FLAG STORIES",
+  "rounds": [
+   {
+    "level": "STORY",
+    "target": "IS ESTONIA",
+    "a": {
+     "flag": "bw",
+     "name": "Botswana"
+    },
+    "b": {
+     "flag": "ee",
+     "name": "Estonia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "You asked for Estonia. Which flag is it? Left, or right?",
+     "a": "Right! Banned in nineteen forty, back on Tallinn's tower in eighty nine."
+    },
+    "think": 2.2
+   },
+   {
+    "level": "STORY",
+    "target": "WAS BANNED",
+    "a": {
+     "flag": "at",
+     "name": "Austria"
+    },
+    "b": {
+     "flag": "lv",
+     "name": "Latvia"
+    },
+    "winner": "b",
+    "lines": {
+     "q": "Its neighbour's flag was banned too. Which one?",
+     "a": "Latvia! Its darker red was set in nineteen twenty two, to differ from Austria."
+    },
+    "think": 2.2
+   }
+  ],
+  "ask": "WHICH FLAG"
+ }
+}

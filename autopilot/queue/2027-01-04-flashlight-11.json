@@ -1,0 +1,194 @@
+{
+ "id": "flashlight-11",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #11: What Do These Stars Stand For? 🔦 #shorts",
+  "description": "Lights off, three hidden flags 🔦 Find each one, then learn what its stars mean.\nLast time's mystery flag was Vietnam: the five points of its yellow star stand for five groups in society – farmers, workers and soldiers among them.\nBrazil's blue globe holds 27 stars: one for each of the 26 states and one for the Federal District around Brasília.\nThe last flag is up to YOU – comment your answer 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nSources: Wikipedia (Flag of Vietnam, Flags of Brazil), Flags of the World (Vietnam), Store norske leksikon (Brasils flagg og våpen).\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flag meanings",
+   "vietnam flag",
+   "brazil flag",
+   "mystery flag",
+   "shorts"
+  ],
+  "comment": "Last time's mystery flag was Vietnam – did you know what its five points stand for?\nNew mystery flag: who is it, and what is the gold thing in the middle? 👇 Answer drops in #12!"
+ },
+ "story": {
+  "id": "flashlight-11",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #11",
+  "header": "WHO'S IN THE DARK?",
+  "music": "longv3/bed4.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "gb",
+    "name": "UK",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "jp",
+    "name": "JAPAN",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "nl",
+    "name": "NETHERLANDS",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "vn",
+    "name": "VIETNAM",
+    "radius": 0.075,
+    "path": [
+     [
+      0.1,
+      0.8
+     ],
+     [
+      0.3,
+      0.2
+     ],
+     [
+      0.55,
+      0.7
+     ],
+     [
+      0.75,
+      0.3
+     ],
+     [
+      0.9,
+      0.6
+     ]
+    ],
+    "lines": {
+     "q": "Last mystery. Whose star was it?",
+     "a": "Vietnam! Five points for five groups, from farmers to soldiers."
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "Yellow star on red... Vietnam!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "br",
+    "name": "BRAZIL",
+    "radius": 0.07,
+    "path": [
+     [
+      0.9,
+      0.85
+     ],
+     [
+      0.7,
+      0.3
+     ],
+     [
+      0.5,
+      0.6
+     ],
+     [
+      0.28,
+      0.15
+     ],
+     [
+      0.1,
+      0.5
+     ]
+    ],
+    "lines": {
+     "q": "Now count the stars!",
+     "a": "Brazil! One star for every state, plus the capital district."
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Green, yellow, a blue circle... Brazil!",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "flag": "eg",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.88,
+      0.12
+     ],
+     [
+      0.6,
+      0.55
+     ],
+     [
+      0.42,
+      0.2
+     ],
+     [
+      0.25,
+      0.85
+     ],
+     [
+      0.1,
+      0.4
+     ]
+    ],
+    "lines": {
+     "q": "Last one. Watch the light!",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "Something gold in the middle?"
+     },
+     {
+      "who": 0,
+      "text": "Not saying a word!"
+     }
+    ]
+   }
+  ]
+ },
+ "differentiator": {
+  "kind": "explanation",
+  "coreIdea": "Fortsetzung „gleiches Symbol, andere Bedeutung“: Sterne stehen mal für Gesellschaftsgruppen (fünf Spitzen), mal zählen sie Landesteile (ein Stern pro Bundesstaat) – erst Flagge finden, dann erfahren, was die Sterne bedeuten."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Vietnam: five points of the star = five groups of society (farmers, workers, soldiers, intellectuals, ...)",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Vietnam",
+     "https://crwflags.com/fotw/Flags/vn.html",
+     "https://www.vietnamairlines.com/en/useful-information/travel-guide/national-flag-of-vietnam"
+    ]
+   },
+   {
+    "text": "Brazil: 27 stars = 26 states + Federal District",
+    "sources": [
+     "https://www.wikiwand.com/en/articles/Flags_of_Brazil",
+     "https://snl.no/Brasils_flagg_og_våpen"
+    ]
+   }
+  ]
+ }
+}
