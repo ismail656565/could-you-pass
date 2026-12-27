@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-27 18:28
+# Zuschauer-Kommentare – Stand 2026-12-27 19:52
 
-Letzte 21 Tage, ohne unsere eigenen. 123 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 122 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -127,7 +127,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @anielle0629 · id `UgxLptZz4rC62CR8-yt4AaABAg`  
   „4/4“
 
-## SONSTIGES (83)
+## SONSTIGES (82)
 
 - 2026-12-27 · FFYzt0SxmVQ · @Imitalylolhi · id `UgwUeqREUtZEIn-ictN4AaABAg`  
   „Erm what…“
