@@ -1,6 +1,6 @@
 # Studio – Status aller Kanäle
 
-Stand: 2026-12-27 12:46 UTC · verbunden: **9/9**
+Stand: 2026-12-27 12:47 UTC · verbunden: **9/9**
 
 | Kanal | Zugang | Abos | Videos | Views | Pipeline |
 |---|---|---:|---:|---:|---|
