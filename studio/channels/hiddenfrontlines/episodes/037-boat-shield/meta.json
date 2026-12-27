@@ -1,0 +1,17 @@
+{
+ "title": "The Coast Guard Signalman Who Used His Boat as a Shield for 500 Marines #shorts",
+ "description": "On 27 September 1942 near Point Cruz on Guadalcanal, nearly 500 US Marines of the 1st Battalion, 7th Marines were cut off on a beach. Signalman First Class Douglas Munro of the US Coast Guard, in charge of a group of landing craft, led the boats back in to evacuate them. When enemy fire hit the beach, he placed his own boat, armed with two small guns, between the enemy and the loaded landing craft to draw the fire. While covering a boat stuck on a reef, he was hit and died after the evacuation was nearly complete. His last words, as reported by his crewmate Raymond Evans: \"Did they get off?\" Munro received the Medal of Honor after his death – he is still the only member of the Coast Guard ever awarded it.\nSources: The National WWII Museum, 'Douglas Munro: The Coast Guard's Only Medal of Honor Recipient'; USNI Proceedings, September 2018, 'The Coast Guard's Medal of Honor Recipient'; Military Times, April 2024.\n\nReconstructed in 3D with our own code (generic models, no real portraits), narration is synthetic.",
+ "tags": ["douglas munro", "coast guard", "medal of honor", "guadalcanal", "point cruz", "higgins boat", "marines", "ww2 history", "world war 2", "true story", "3d animation", "history", "shorts"],
+ "lines": [
+  "Nearly five hundred Marines were trapped on a beach.",
+  "One small boat turned toward the guns.",
+  "It steered itself between the enemy fire and the boats full of men.",
+  "In charge of that boat: Coast Guard Signalman Douglas Munro. Guadalcanal, nineteen forty-two.",
+  "Near the end, he was hit. His last question was: Did they get off?",
+  "They did. He is still the only Coast Guardsman with the Medal of Honor."
+ ],
+ "display": [[0, "five hundred", "500"], [3, "nineteen forty-two", "1942"]],
+ "gaps": [0.1, 0.3, 0.35, 0.4, 0.5, 0.6],
+ "tail": 1.6,
+ "music": {"style": "tense", "level": 1.0, "stop": [["L4:hit", "L5"]]}
+}
