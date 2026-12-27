@@ -1,0 +1,1593 @@
+{
+ "title": "The Pope and the Machines",
+ "mood": "mystery",
+ "cast": {
+  "pope": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#EDEBE4",
+   "hair": "short",
+   "hair_col": "#9A9A9A",
+   "glasses": true
+  },
+  "cardinal": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#A3242B",
+   "hair": "short",
+   "hair_col": "#D8D8D8",
+   "glasses": true
+  },
+  "worker": {
+   "skin": "tan",
+   "outfit": "hoodie",
+   "color": "#4A5D3A",
+   "hair": "curly",
+   "hair_col": "#1C1B22",
+   "hat": "cap",
+   "hat_col": "#2F5E8C"
+  },
+  "coder": {
+   "skin": "brown",
+   "outfit": "tshirt",
+   "color": "#24324A",
+   "hair": "short",
+   "hair_col": "#1C1B22",
+   "glasses": true
+  },
+  "critic": {
+   "skin": "light",
+   "outfit": "sweater",
+   "color": "#3E5A7A",
+   "hair": "long",
+   "hair_col": "#5A3A22"
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "skyline",
+   "s": [
+    0
+   ],
+   "time": "day",
+   "tag": "DECEMBER 25 \u00b7 VATICAN CITY"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "WAKE UP",
+     "at": "wake",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    2,
+    3
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "WAR",
+     "at": 0.05
+    },
+    {
+     "name": "heart",
+     "label": "HUNGER",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "lower_third": {
+    "name": "POPE LEO XIV",
+    "sub": "FIRST AMERICAN POPE",
+    "at": "pope"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    5
+   ],
+   "icons": [
+    {
+     "name": "brain",
+     "label": "ARTIFICIAL INTELLIGENCE",
+     "at": 0.06
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6,
+    7
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "THE TWIST",
+     "at": "twist",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    8
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "HIS NAME",
+     "at": "name",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    9
+   ],
+   "left": {
+    "who": "cardinal",
+    "title": "1891: LEO XIII",
+    "emotion": "thinking",
+    "at": 0.05
+   },
+   "right": {
+    "who": "pope",
+    "title": "2026: LEO XIV",
+    "emotion": "confident",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    10,
+    11,
+    12
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PROVEN OR DEBATED?",
+     "at": "proven",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "A Name Chosen for the Machine Age",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    13
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "CONCLAVE",
+     "at": 0.05,
+     "top": "MAY",
+     "text": "2025"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    14
+   ],
+   "time": "dusk",
+   "tag": "WHITE SMOKE \u00b7 MAY 8"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    15,
+    16
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "wave",
+   "lower_third": {
+    "name": "ROBERT PREVOST",
+    "sub": "BORN IN CHICAGO",
+    "at": "prevost"
+   }
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    17,
+    18
+   ],
+   "count": 16,
+   "emotion": "shocked",
+   "highlight": "pope",
+   "at": 0.05
+  },
+  {
+   "kind": "wide",
+   "s": [
+    19,
+    20
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "pope",
+     "x": 600,
+     "emotion": "confident",
+     "pose": "explain"
+    },
+    {
+     "id": "cardinal",
+     "x": 1200,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "TWO DAYS LATER",
+     "at": "days",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    21
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "at": 0.04,
+     "text": "A LETTER ON WORKERS",
+     "title": "1891 \u00b7 RERUM NOVARUM"
+    }
+   ],
+   "stamp": {
+    "text": "RERUM NOVARUM",
+    "at": "rerum",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    22,
+    23,
+    24,
+    25
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "FACTORIES",
+     "at": 0.05
+    },
+    {
+     "name": "target",
+     "label": "WORKERS",
+     "at": 0.25
+    },
+    {
+     "name": "gift",
+     "label": "FAIR WAGES",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    26
+   ],
+   "who": "worker",
+   "set": "street",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "WHO PAYS THE PRICE?",
+     "at": "price",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    27,
+    28
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "worker",
+     "x": 700,
+     "emotion": "happy",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "FAIR WAGES + UNIONS",
+     "at": "unions",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    29,
+    30
+   ],
+   "left": {
+    "who": "worker",
+    "title": "REVOLUTION ONE: FACTORIES",
+    "emotion": "tired",
+    "at": 0.05
+   },
+   "right": {
+    "who": "coder",
+    "title": "REVOLUTION TWO: AI",
+    "emotion": "thinking",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    31
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "DIGNITY \u00b7 JUSTICE \u00b7 LABOR",
+     "at": "dignity",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    32
+   ],
+   "value": {
+    "from": 0,
+    "to": 3,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "DAYS IN OFFICE",
+   "icon": "calendar"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    33,
+    34
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "WRITTEN INTO HIS NAME",
+     "at": "written",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    35,
+    36
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "SAINTS",
+     "at": 0.05
+    },
+    {
+     "name": "trophy",
+     "label": "EARLIER POPES",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    37,
+    38
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "NOT FINISHED",
+     "at": "finished",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "One Hundred and Thirty-Five Years Later",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    39,
+    40
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "SIGNED",
+     "at": 0.05,
+     "top": "MAY 15",
+     "text": "2026"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    41,
+    42
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "pope",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "text": "ENCYCLICAL",
+     "at": "encyclical",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    43
+   ],
+   "value": {
+    "from": 0,
+    "to": 135,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "YEARS AFTER RERUM NOVARUM",
+   "icon": "hourglass"
+  },
+  {
+   "kind": "table",
+   "s": [
+    44,
+    45,
+    46
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "at": 0.04,
+     "text": "MAGNIFICENT HUMANITY",
+     "title": "MAGNIFICA HUMANITAS"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    47
+   ],
+   "value": {
+    "from": 0,
+    "to": 5,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "CHAPTERS",
+   "icon": "book"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    48,
+    49
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "MAIN SUBJECT: AI",
+     "at": "subject",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    50
+   ],
+   "who": "coder",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "A NEW TECHNOLOGY",
+     "at": "technology",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    51,
+    52,
+    53
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "MILITARY",
+     "at": 0.05
+    },
+    {
+     "name": "shopping",
+     "label": "ECONOMIC",
+     "at": 0.25
+    },
+    {
+     "name": "brain",
+     "label": "COGNITIVE",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    54
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NOT AGAINST TECH",
+     "at": "technology",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    55
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "at": 0.04,
+     "text": "PREVENT IT FROM DOMINATING HUMANITY",
+     "title": "PARAGRAPH 110"
+    }
+   ],
+   "stamp": {
+    "text": "DISARM",
+    "at": "disarm",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "versus",
+   "s": [
+    56,
+    57,
+    58
+   ],
+   "left": {
+    "who": "coder",
+    "title": "THE MACHINES",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "critic",
+    "title": "WHO CONTROLS THEM",
+    "emotion": "confident",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    59,
+    60
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "DETERMINED BY A FEW",
+     "at": "few",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    61
+   ],
+   "count": 16,
+   "emotion": "worried",
+   "highlight": "coder",
+   "at": 0.05
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    62,
+    63
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "night",
+   "emotion": "sad",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NO ALGORITHM",
+     "at": "algorithm",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    64
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "at": 0.04,
+     "text": "AN IDEA DEFENDED FOR CENTURIES",
+     "title": "JUST WAR THEORY"
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    65
+   ],
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "worker"
+    },
+    {
+     "id": "coder"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    66
+   ],
+   "who": "worker",
+   "set": "office",
+   "time": "day",
+   "emotion": "stressed",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "NO CUTS BY UNEMPLOYMENT",
+     "at": "unemployment",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    67
+   ],
+   "icons": [
+    {
+     "name": "clock",
+     "label": "SPEED OF MACHINES",
+     "at": 0.06
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    68,
+    69
+   ],
+   "number": 1,
+   "text": "PROTECT THE QUESTIONS",
+   "who": "ava",
+   "emotion": "confident"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    70
+   ],
+   "who": "coder",
+   "set": "home",
+   "time": "night",
+   "emotion": "sad",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "PERFECT MACHINES",
+     "at": "perfect",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    71,
+    72
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "THEN CAME CHRISTMAS",
+     "at": "christmas",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What He Said at Christmas",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    73
+   ],
+   "time": "night",
+   "tag": "CHRISTMAS EVE \u00b7 MIDNIGHT MASS"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    74,
+    75
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "SECOND CHRISTMAS",
+     "at": 0.05,
+     "top": "DEC 25",
+     "text": "2026"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    76
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "COMPLEX AND URGENT",
+     "at": "urgent",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "POPE LEO XIV",
+    "sub": "CHRISTMAS HOMILY",
+    "at": "homily"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    77
+   ],
+   "icons": [
+    {
+     "name": "gift",
+     "label": "CHRISTMAS",
+     "at": 0.06
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    78
+   ],
+   "left": {
+    "who": "pope",
+    "title": "HUMANITY",
+    "emotion": "happy",
+    "at": 0.05
+   },
+   "right": {
+    "who": "coder",
+    "title": "MARKET EFFICIENCY",
+    "emotion": "worried",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    79
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "at": 0.04,
+     "text": "HUMAN LIFE VS. ECONOMIC INTERESTS",
+     "title": "CHRISTMAS SERMON"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    80
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "HUMANITY AT THE CENTER",
+     "at": "center",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    81,
+    82,
+    83
+   ],
+   "time": "day",
+   "tag": "URBI ET ORBI \u00b7 NOON"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    84
+   ],
+   "value": {
+    "from": 0,
+    "to": 25000,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "PEOPLE IN THE SQUARE",
+   "icon": "target"
+  },
+  {
+   "kind": "map",
+   "s": [
+    85
+   ],
+   "places": [
+    {
+     "name": "UKRAINE"
+    },
+    {
+     "name": "GAZA"
+    },
+    {
+     "name": "SUDAN"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    86
+   ],
+   "who": "critic",
+   "set": "street",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "THIRST FOR PROFIT",
+     "at": "profit",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    87
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE LINE",
+     "at": "line",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    88
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "celebrate",
+   "labels": [
+    {
+     "text": "LET US WAKE UP",
+     "at": "wake",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    89
+   ],
+   "value": {
+    "from": 0,
+    "to": 10,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "LANGUAGES",
+   "icon": "phone"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    90
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "AFTER THE APPLAUSE",
+     "at": "applause",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Why a Pope Talks About Machines",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    91,
+    92
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "BIGGEST CHALLENGE",
+     "at": "biggest",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    93,
+    94,
+    95
+   ],
+   "number": 1,
+   "text": "THE BIGGEST CHALLENGE",
+   "who": "pope",
+   "emotion": "confident"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    96,
+    97,
+    98,
+    99
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "THE NAME",
+     "at": 0.04,
+     "top": "DAY",
+     "text": "3"
+    },
+    {
+     "name": "book",
+     "label": "ENCYCLICAL",
+     "at": 0.25
+    },
+    {
+     "name": "gift",
+     "label": "CHRISTMAS",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    100,
+    101
+   ],
+   "who": "ava",
+   "set": "home",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "THE TIMING",
+     "at": "timing",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    102,
+    103
+   ],
+   "left": {
+    "who": "coder",
+    "title": "TECH CONFERENCE",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "pope",
+    "title": "CHRISTMAS SERMON",
+    "emotion": "happy",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    104,
+    105
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "NO LAWS",
+     "at": 0.05
+    },
+    {
+     "name": "laptop",
+     "label": "NO CODE",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    106
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "A VOICE",
+     "at": "voice",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    107
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "1891",
+     "text": "SAME PROBLEM",
+     "at": 0.04
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    108,
+    109
+   ],
+   "who": "worker",
+   "set": "street",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "FAIR PAY",
+     "at": "fair",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    110
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "HISTORY REPEATS?",
+     "at": "history",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    111
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "AGAIN AND AGAIN",
+     "at": "again",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    112
+   ],
+   "count": 16,
+   "emotion": "thinking",
+   "highlight": "critic",
+   "at": 0.05
+  },
+  {
+   "kind": "versus",
+   "s": [
+    113,
+    114
+   ],
+   "left": {
+    "who": "critic",
+    "title": "STAY OUT OF TECH?",
+    "emotion": "angry",
+    "at": 0.05
+   },
+   "right": {
+    "who": "coder",
+    "title": "WORDS CHANGE NOTHING?",
+    "emotion": "smug",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    115
+   ],
+   "who": "coder",
+   "set": "office",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "NEW JOBS, NEW CURES",
+     "at": "jobs",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    116
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "KNOWN OR UNKNOWN",
+     "at": "separate",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    117
+   ],
+   "number": 1,
+   "text": "PROVEN: AI SHAPED HIS NAME",
+   "who": "pope",
+   "emotion": "confident"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    118
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "PROVEN: DISARM AI",
+     "at": "disarmed",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    119
+   ],
+   "number": 3,
+   "text": "PROVEN: WAKE UP CALL",
+   "who": "pope",
+   "emotion": "worried"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    120
+   ],
+   "who": "critic",
+   "set": "street",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "DEBATED: REAL INFLUENCE?",
+     "at": "debated",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    121
+   ],
+   "left": {
+    "who": "worker",
+    "title": "JOB FEARS",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "coder",
+    "title": "BIG BENEFITS",
+    "emotion": "happy",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    122
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "DEBATED: POSSIBLE?",
+     "at": "possible",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    123,
+    124,
+    125
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "DOCUMENTS",
+     "at": 0.04
+    },
+    {
+     "name": "phone",
+     "label": "MEETINGS",
+     "at": 0.25
+    },
+    {
+     "name": "lock",
+     "label": "NEW RULES",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    126
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "NOBODY CAN SAY",
+     "at": "nobody",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    127,
+    128
+   ],
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "DECADES",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    129
+   ],
+   "who": "pope",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NO TIME?",
+     "at": "decades",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    130,
+    131
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "THE POPE AND THE MACHINES"
+   }
+  }
+ ]
+}
