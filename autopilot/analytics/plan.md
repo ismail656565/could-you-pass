@@ -65,3 +65,8 @@ Nur 1 Quiz pro Tag um 16:00 (`SHORT_SLOTS = ['16:00']`, nicht ändern). Keine F�
 3. **Estonia-Duell (2.1.) schreiben** (Vorlage `queue/parked/2027-01-02-flag-duel-28.json` nur für die Technik): Kern „verbotene Flagge kehrt zurück“, 2 Quellen (Wikipedia „Flag of Estonia“, FOTW), keine Sowjetsymbole groß zeigen, neutral. Standbilder rendern und ansehen.
 4. **Flashlight #11 (künftig ≥ 4.1.)** löst noch „Kenya“ aus dem geparkten #10 auf → umschreiben (Auflösung VN aus #8: fünf Spitzen = fünf Gruppen, Kern dazu) oder parken.
 5. Guard + `python3 autopilot/growth/retention.py`; keine Longs anlegen, nichts Bezahltes (kein vidIQ), keine anderen Kanäle.
+
+## Nachtrag 27.12. 10:20 – Studio-Screenshot des Besitzers
+- Countryball-Short „Everyone Blamed Russia. The Guilty One Was Tiny“: **43,9k Views in 12 h, Ø angesehen 101,8 %, Rang 1 von 10** (Studio-Wert). Klarer Gewinner, E63 ✓.
+- Folge für die Quiz-Planung (ohne Änderung an Menge/Slots): ab dem nächsten Plan Quizfolgen mit **umgedrehter Erwartung** vorziehen („alle denken X – es war Y“): 31.12. „The Country That Deleted a Day“ passt; Backlog-Ideen 7 (Samoa) und 9 („Einer der drei Bälle lügt“) rücken nach oben.
+- Das veröffentlichte Video bleibt unverändert. Countryball-Shorts plant und baut weiter nur der Besitzer.
