@@ -1,38 +1,22 @@
 {
- "at": "2026-12-27T00:07:35+00:00",
- "checked": 21,
- "missing": [
-  {
-   "youtube": "FFYzt0SxmVQ",
-   "title": "Everyone Blamed Russia. The Guilty One Was Tiny 🛗 #shorts",
-   "file": "films-ball-20261226-1128"
-  }
- ],
+ "at": "2026-12-27T15:42:04+00:00",
+ "checked": 19,
+ "missing": [],
  "problems": [],
  "retried": [],
- "scheduled": [
-  {
-   "item": "yt-FFYzt0SxmVQ",
-   "dueAt": "2026-12-27T11:00:00.000Z",
-   "status": "scheduled"
-  }
- ],
+ "scheduled": [],
  "rate": {
   "15m": {
    "remaining": 144,
-   "resetSec": 898
+   "resetSec": 899
   },
   "24h": {
-   "remaining": 577,
-   "resetSec": 50642
+   "remaining": 590,
+   "resetSec": 82308
   },
   "30d": {
-   "remaining": 635,
-   "resetSec": 1602017
-  },
-  "1m": {
-   "remaining": 29,
-   "resetSec": 60
+   "remaining": 619,
+   "resetSec": 1545954
   }
  },
  "live": [
@@ -41,6 +25,13 @@
    "title": "Russia Underestimated Japan 😤 #countryballs #shorts",
    "tiktokVideoId": "7723566383551761697",
    "url": "https://tiktok.com/@couldyoupass.quiz/video/7723566383551761697",
+   "public": true
+  },
+  {
+   "youtube": "FFYzt0SxmVQ",
+   "title": "Everyone Blamed Russia. The Guilty One Was Tiny 🛗 #shorts",
+   "tiktokVideoId": "7723937193449901351",
+   "url": "https://tiktok.com/@couldyoupass.quiz/video/7723937193449901351",
    "public": true
   },
   {
