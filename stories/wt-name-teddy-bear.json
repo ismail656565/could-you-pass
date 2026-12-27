@@ -1,0 +1,673 @@
+{
+ "hookText": "A REAL HUNT.",
+ "music": "sfx/wt-pulse.wav",
+ "look": "motion",
+ "sources": [
+  "https://www.nps.gov/thrb/learn/historyculture/storyofteddybear.htm",
+  "https://www.smithsonianmag.com/history/history-teddy-bear-once-seen-dangerous-influence-young-children-180983234/"
+ ],
+ "beats": [
+  {
+   "text": "Your teddy bear is named after a real hunting trip.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Teddy bear produced in 1903 face detail, from- Teddy bear early 1900s - Smithsonian Museum of Natural History (cropped).jpg",
+    "focusY": 45,
+    "label": "A REAL HUNT.",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🧸",
+     "label": "A REAL HUNT."
+    },
+    "src": "wt/wt-name-teddy-bear-0.jpg"
+   },
+   "start": 0.25,
+   "end": 3.42
+  },
+  {
+   "text": "A president's bear hunt.",
+   "visual": {
+    "type": "text",
+    "text": "A PRESIDENT'S HUNT",
+    "emoji": "🇺🇸"
+   },
+   "start": 3.42,
+   "end": 5.08
+  },
+  {
+   "text": "Mississippi, November nineteen oh two. The hunters tied a black bear to a willow tree.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:01 Schwarzbär.jpg",
+    "focusY": 40,
+    "label": "Mississippi, 1902",
+    "fallback": {
+     "type": "emojis",
+     "items": [
+      "🐻",
+      "🌳",
+      "🪢"
+     ],
+     "label": "Mississippi, 1902"
+    },
+    "src": "wt/wt-name-teddy-bear-1.jpg"
+   },
+   "start": 5.08,
+   "end": 10.25
+  },
+  {
+   "text": "Then they invited President Theodore Roosevelt to shoot it.",
+   "visual": {
+    "type": "number",
+    "value": 1902,
+    "raw": true,
+    "emoji": "🎯",
+    "label": "The hunt"
+   },
+   "start": 10.25,
+   "end": 13.58
+  },
+  {
+   "text": "He refused. Shooting a tied-up bear was unsporting.",
+   "impact": true,
+   "visual": {
+    "type": "text",
+    "text": "HE REFUSED",
+    "emoji": "✋"
+   },
+   "start": 13.58,
+   "end": 17.22
+  },
+  {
+   "text": "Two days later, a newspaper cartoon made the story famous.",
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "📰",
+     "✏️",
+     "🐻"
+    ],
+    "label": "Washington Post"
+   },
+   "start": 17.22,
+   "end": 20.81
+  },
+  {
+   "text": "A Brooklyn shop owner sewed a toy bear and called it Teddy's bear.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg",
+    "focusY": 50,
+    "label": "Teddy's bear",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🧸",
+     "label": "Teddy's bear"
+    },
+    "src": "wt/wt-name-teddy-bear-2.jpg"
+   },
+   "start": 20.81,
+   "end": 24.71
+  },
+  {
+   "text": "Teddy was the president's nickname. So every teddy bear is a tiny piece of history.",
+   "visual": {
+    "type": "photo",
+    "commons": "File:Teddy bear produced in 1903 detail, from- Teddy bear early 1900s - Smithsonian Museum of Natural History (cropped).jpg",
+    "focusY": 45,
+    "label": "TEDDY!",
+    "fallback": {
+     "type": "text",
+     "text": "TEDDY!",
+     "emoji": "🧸"
+    },
+    "src": "wt/wt-name-teddy-bear-3.jpg"
+   },
+   "start": 24.71,
+   "end": 30.29
+  }
+ ],
+ "audio": "audio/wt-name-teddy-bear.mp3",
+ "captions": [
+  {
+   "word": "Your",
+   "start": 0.25,
+   "end": 0.52
+  },
+  {
+   "word": "teddy",
+   "start": 0.544,
+   "end": 0.859
+  },
+  {
+   "word": "bear",
+   "start": 0.887,
+   "end": 1.157
+  },
+  {
+   "word": "is",
+   "start": 1.181,
+   "end": 1.361
+  },
+  {
+   "word": "named",
+   "start": 1.377,
+   "end": 1.692
+  },
+  {
+   "word": "after",
+   "start": 1.719,
+   "end": 2.035
+  },
+  {
+   "word": "a",
+   "start": 2.062,
+   "end": 2.197
+  },
+  {
+   "word": "real",
+   "start": 2.209,
+   "end": 2.48
+  },
+  {
+   "word": "hunting",
+   "start": 2.503,
+   "end": 2.909
+  },
+  {
+   "word": "trip.",
+   "start": 2.944,
+   "end": 3.214
+  },
+  {
+   "word": "A",
+   "start": 3.418,
+   "end": 3.569
+  },
+  {
+   "word": "president's",
+   "start": 3.582,
+   "end": 4.189
+  },
+  {
+   "word": "bear",
+   "start": 4.241,
+   "end": 4.545
+  },
+  {
+   "word": "hunt.",
+   "start": 4.571,
+   "end": 4.874
+  },
+  {
+   "word": "Mississippi,",
+   "start": 5.08,
+   "end": 5.726
+  },
+  {
+   "word": "November",
+   "start": 5.782,
+   "end": 6.279
+  },
+  {
+   "word": "nineteen",
+   "start": 6.323,
+   "end": 6.819
+  },
+  {
+   "word": "oh",
+   "start": 6.863,
+   "end": 7.061
+  },
+  {
+   "word": "two.",
+   "start": 7.079,
+   "end": 7.327
+  },
+  {
+   "word": "The",
+   "start": 7.529,
+   "end": 7.734
+  },
+  {
+   "word": "hunters",
+   "start": 7.751,
+   "end": 8.12
+  },
+  {
+   "word": "tied",
+   "start": 8.152,
+   "end": 8.398
+  },
+  {
+   "word": "a",
+   "start": 8.42,
+   "end": 8.543
+  },
+  {
+   "word": "black",
+   "start": 8.553,
+   "end": 8.84
+  },
+  {
+   "word": "bear",
+   "start": 8.865,
+   "end": 9.111
+  },
+  {
+   "word": "to",
+   "start": 9.132,
+   "end": 9.296
+  },
+  {
+   "word": "a",
+   "start": 9.31,
+   "end": 9.433
+  },
+  {
+   "word": "willow",
+   "start": 9.444,
+   "end": 9.772
+  },
+  {
+   "word": "tree.",
+   "start": 9.8,
+   "end": 10.046
+  },
+  {
+   "word": "Then",
+   "start": 10.248,
+   "end": 10.503
+  },
+  {
+   "word": "they",
+   "start": 10.525,
+   "end": 10.781
+  },
+  {
+   "word": "invited",
+   "start": 10.803,
+   "end": 11.186
+  },
+  {
+   "word": "President",
+   "start": 11.22,
+   "end": 11.688
+  },
+  {
+   "word": "Theodore",
+   "start": 11.729,
+   "end": 12.155
+  },
+  {
+   "word": "Roosevelt",
+   "start": 12.192,
+   "end": 12.66
+  },
+  {
+   "word": "to",
+   "start": 12.701,
+   "end": 12.871
+  },
+  {
+   "word": "shoot",
+   "start": 12.886,
+   "end": 13.184
+  },
+  {
+   "word": "it.",
+   "start": 13.21,
+   "end": 13.381
+  },
+  {
+   "word": "He",
+   "start": 13.575,
+   "end": 13.872
+  },
+  {
+   "word": "refused.",
+   "start": 13.898,
+   "end": 14.565
+  },
+  {
+   "word": "Shooting",
+   "start": 14.803,
+   "end": 15.27
+  },
+  {
+   "word": "a",
+   "start": 15.311,
+   "end": 15.451
+  },
+  {
+   "word": "tied-up",
+   "start": 15.463,
+   "end": 15.837
+  },
+  {
+   "word": "bear",
+   "start": 15.869,
+   "end": 16.149
+  },
+  {
+   "word": "was",
+   "start": 16.174,
+   "end": 16.407
+  },
+  {
+   "word": "unsporting.",
+   "start": 16.427,
+   "end": 16.988
+  },
+  {
+   "word": "Two",
+   "start": 17.217,
+   "end": 17.451
+  },
+  {
+   "word": "days",
+   "start": 17.472,
+   "end": 17.753
+  },
+  {
+   "word": "later,",
+   "start": 17.778,
+   "end": 18.106
+  },
+  {
+   "word": "a",
+   "start": 18.135,
+   "end": 18.276
+  },
+  {
+   "word": "newspaper",
+   "start": 18.288,
+   "end": 18.804
+  },
+  {
+   "word": "cartoon",
+   "start": 18.849,
+   "end": 19.272
+  },
+  {
+   "word": "made",
+   "start": 19.308,
+   "end": 19.59
+  },
+  {
+   "word": "the",
+   "start": 19.615,
+   "end": 19.849
+  },
+  {
+   "word": "story",
+   "start": 19.87,
+   "end": 20.198
+  },
+  {
+   "word": "famous.",
+   "start": 20.227,
+   "end": 20.602
+  },
+  {
+   "word": "A",
+   "start": 20.815,
+   "end": 20.946
+  },
+  {
+   "word": "Brooklyn",
+   "start": 20.958,
+   "end": 21.397
+  },
+  {
+   "word": "shop",
+   "start": 21.435,
+   "end": 21.698
+  },
+  {
+   "word": "owner",
+   "start": 21.721,
+   "end": 22.028
+  },
+  {
+   "word": "sewed",
+   "start": 22.055,
+   "end": 22.362
+  },
+  {
+   "word": "a",
+   "start": 22.388,
+   "end": 22.52
+  },
+  {
+   "word": "toy",
+   "start": 22.531,
+   "end": 22.751
+  },
+  {
+   "word": "bear",
+   "start": 22.77,
+   "end": 23.033
+  },
+  {
+   "word": "and",
+   "start": 23.056,
+   "end": 23.275
+  },
+  {
+   "word": "called",
+   "start": 23.294,
+   "end": 23.645
+  },
+  {
+   "word": "it",
+   "start": 23.676,
+   "end": 23.851
+  },
+  {
+   "word": "Teddy's",
+   "start": 23.866,
+   "end": 24.217
+  },
+  {
+   "word": "bear.",
+   "start": 24.248,
+   "end": 24.511
+  },
+  {
+   "word": "Teddy",
+   "start": 24.714,
+   "end": 25.038
+  },
+  {
+   "word": "was",
+   "start": 25.067,
+   "end": 25.298
+  },
+  {
+   "word": "the",
+   "start": 25.319,
+   "end": 25.55
+  },
+  {
+   "word": "president's",
+   "start": 25.571,
+   "end": 26.127
+  },
+  {
+   "word": "nickname.",
+   "start": 26.175,
+   "end": 26.639
+  },
+  {
+   "word": "So",
+   "start": 26.859,
+   "end": 27.036
+  },
+  {
+   "word": "every",
+   "start": 27.052,
+   "end": 27.362
+  },
+  {
+   "word": "teddy",
+   "start": 27.389,
+   "end": 27.7
+  },
+  {
+   "word": "bear",
+   "start": 27.727,
+   "end": 27.993
+  },
+  {
+   "word": "is",
+   "start": 28.016,
+   "end": 28.193
+  },
+  {
+   "word": "a",
+   "start": 28.209,
+   "end": 28.342
+  },
+  {
+   "word": "tiny",
+   "start": 28.353,
+   "end": 28.619
+  },
+  {
+   "word": "piece",
+   "start": 28.642,
+   "end": 28.953
+  },
+  {
+   "word": "of",
+   "start": 28.98,
+   "end": 29.157
+  },
+  {
+   "word": "history.",
+   "start": 29.173,
+   "end": 29.572
+  }
+ ],
+ "durationInSeconds": 30.29,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.32,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Teddy bear produced in 1903 face detail, from- Teddy bear early 1900s - Smithsonian Museum of Natural History (cropped).jpg",
+    "focusY": 45,
+    "label": "A REAL HUNT.",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🧸",
+     "label": "A REAL HUNT."
+    },
+    "src": "wt/wt-name-teddy-bear-0.jpg"
+   }
+  },
+  {
+   "start": 3.32,
+   "end": 4.98,
+   "visual": {
+    "type": "text",
+    "text": "A PRESIDENT'S HUNT",
+    "emoji": "🇺🇸"
+   }
+  },
+  {
+   "start": 4.98,
+   "end": 10.15,
+   "visual": {
+    "type": "photo",
+    "commons": "File:01 Schwarzbär.jpg",
+    "focusY": 40,
+    "label": "Mississippi, 1902",
+    "fallback": {
+     "type": "emojis",
+     "items": [
+      "🐻",
+      "🌳",
+      "🪢"
+     ],
+     "label": "Mississippi, 1902"
+    },
+    "src": "wt/wt-name-teddy-bear-1.jpg"
+   }
+  },
+  {
+   "start": 10.15,
+   "end": 13.48,
+   "visual": {
+    "type": "number",
+    "value": 1902,
+    "raw": true,
+    "emoji": "🎯",
+    "label": "The hunt"
+   }
+  },
+  {
+   "start": 13.48,
+   "end": 17.12,
+   "visual": {
+    "type": "text",
+    "text": "HE REFUSED",
+    "emoji": "✋"
+   }
+  },
+  {
+   "start": 17.12,
+   "end": 20.71,
+   "visual": {
+    "type": "emojis",
+    "items": [
+     "📰",
+     "✏️",
+     "🐻"
+    ],
+    "label": "Washington Post"
+   }
+  },
+  {
+   "start": 20.71,
+   "end": 24.61,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg",
+    "focusY": 50,
+    "label": "Teddy's bear",
+    "fallback": {
+     "type": "hero",
+     "emoji": "🧸",
+     "label": "Teddy's bear"
+    },
+    "src": "wt/wt-name-teddy-bear-2.jpg"
+   }
+  },
+  {
+   "start": 24.61,
+   "end": 30.29,
+   "visual": {
+    "type": "photo",
+    "commons": "File:Teddy bear produced in 1903 detail, from- Teddy bear early 1900s - Smithsonian Museum of Natural History (cropped).jpg",
+    "focusY": 45,
+    "label": "TEDDY!",
+    "fallback": {
+     "type": "text",
+     "text": "TEDDY!",
+     "emoji": "🧸"
+    },
+    "src": "wt/wt-name-teddy-bear-3.jpg"
+   }
+  }
+ ],
+ "title": "The Teddy Bear Is Named After a Real Hunting Trip 🧸 #shorts",
+ "script": "Your teddy bear is named after a real hunting trip. A president's bear hunt. Mississippi, November nineteen oh two. The hunters tied a black bear to a willow tree. Then they invited President Theodore Roosevelt to shoot it. He refused. Shooting a tied-up bear was unsporting. Two days later, a newspaper cartoon made the story famous. A Brooklyn shop owner sewed a toy bear and called it Teddy's bear. Teddy was the president's nickname. So every teddy bear is a tiny piece of history.",
+ "energy": "normal",
+ "brand": "WILDLY TRUE",
+ "datelines": [],
+ "counters": [],
+ "musicVolume": 0.11
+}
