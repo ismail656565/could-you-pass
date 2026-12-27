@@ -8,10 +8,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 22 | 167 | 53.46 | 14 | 0 | – | – | ja |
-| Short | 48h | 22 | 193 | 56.13 | 14 | 0 | – | – | ja |
-| Short | 7d | 20 | 393 | 57.91 | 13.5 | 0 | – | – | ja |
-| Short | 28d | 1 | 180 | 56.71 | 17 | 0 | – | – | nein |
+| Short | 24h | 23 | 164 | 55.45 | 15 | 0 | – | – | ja |
+| Short | 48h | 23 | 201 | 55.45 | 13 | 0 | – | – | ja |
+| Short | 7d | 21 | 370 | 57.32 | 13 | 0 | – | – | ja |
+| Short | 28d | 2 | 489 | 51.21 | 14 | 0.5 | – | – | nein |
 
 **Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 94 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, EXT_URL 0 %, SUBSCRIBER 0 %, NO_LINK_OTHER 0 %
 
@@ -19,8 +19,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 24h | 371 | 6.0 s (−9.2) | The orange is a pigment called beta-carotene. It slides down into your stomach. |
-| You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 24h | 371 | 1.0 s (−3.1) | You eat a carrot. Now follow the orange. |
+| Those Squiggles in Your Eye Are Real. You're Seein | 24h | 96 | 11.2 s (−13.3) | Light throws their shadows onto your retina. You're seeing the shadows. |
+| Those Squiggles in Your Eye Are Real. You're Seein | 24h | 96 | 6.8 s (−10.0) | They're real. Tiny strands, inside the clear gel of your eye. |
+| You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 48h | 449 | 6.0 s (−8.9) | The orange is a pigment called beta-carotene. It slides down into your stomach. |
+| You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 48h | 449 | 1.0 s (−2.4) | You eat a carrot. Now follow the orange. |
 | Your Body Glows in the Dark. Your Eyes Just Can't  | 48h | 777 | 5.1 s (−5.6) | But the light is about a thousand times too faint for your eyes. |
 | Your Body Glows in the Dark. Your Eyes Just Can't  | 48h | 777 | 8.4 s (−4.1) | In two thousand nine, scientists in Japan filmed five men in total darkness with a super sensitive camera. |
 | You Eat a Hot Chili. Here's Where the Burn Goes. 🌶 | 48h | 111 | 4.5 s (−17.4) | Its capsaicin trips the heat sensors on your tongue. The ones that fire at forty-three degrees. |
@@ -29,8 +31,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | About 8% of Your DNA Came From Ancient Viruses. 🧬  | 48h | 136 | 7.4 s (−5.6) | Millions of years ago, viruses infected the eggs and sperm of our ancestors. |
 | A Bee Stings You. Here's Where the Venom Goes. 🐝 # | 48h | 26 | 8.7 s (−10.0) | Tiny barbs work it deeper into your skin, like a one-way hook. |
 | A Bee Stings You. Here's Where the Venom Goes. 🐝 # | 48h | 26 | 1.4 s (−10.0) | A bee stings you. Its stinger stays in. |
-| Your Heart Started Beating Smaller Than a Rice Gra | 48h | 65 | 9.0 s (−9.1) | Your whole body was less than five millimetres long. |
-| Your Heart Started Beating Smaller Than a Rice Gra | 48h | 65 | 5.3 s (−9.1) | About twenty-two days in, a tiny tube began to twitch. |
+| Your Heart Started Beating Smaller Than a Rice Gra | 7d | 67 | 5.3 s (−8.8) | About twenty-two days in, a tiny tube began to twitch. |
+| Your Heart Started Beating Smaller Than a Rice Gra | 7d | 67 | 1.2 s (−8.8) | Your heart started beating when you were smaller than a grain of rice. |
 | Tiny Mites Live in Your Face. They Come Out at Nig | 7d | 106 | 5.0 s (−10.7) | At night, they crawl out of your pores to mate. |
 | Tiny Mites Live in Your Face. They Come Out at Nig | 7d | 106 | 16.3 s (−7.1) | By day they stay hidden, eating the oil in your pores. |
 | A Horse Beats You in a Sprint. Over 35 km, You Can | 7d | 138 | 6.5 s (−5.5) | Your secret is sweat. It pours over almost bare skin and dumps heat as you run. |
@@ -57,8 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | In Space, Your Muscles Start Vanishing. Up to 20%  | 7d | 188 | 9.2 s (−7.4) | Without gravity, your legs and back don't have to hold you up anymore. |
 | How a Cut Becomes a Scar. It Never Fully Heals. 🩹  | 7d | 584 | 8.4 s (−8.3) | First, platelets plug the cut. Then white blood cells clean it out for days. |
 | How a Cut Becomes a Scar. It Never Fully Heals. 🩹  | 7d | 584 | 4.6 s (−6.4) | But the patch they build is weaker. Forever. |
-| In Space, Your Eyeballs Get Squashed. Some Stay Th | 7d | 126 | 4.8 s (−7.1) | Fluid floats up into your head and presses on them, for months. |
-| In Space, Your Eyeballs Get Squashed. Some Stay Th | 7d | 126 | 16.3 s (−4.8) | And for some astronauts, the vision changes were still there years after landing. |
 
 ## Hypothesen
 

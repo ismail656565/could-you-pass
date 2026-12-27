@@ -8,10 +8,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 30 | 248.5 | 76.98 | 15 | 0 | – | – | ja |
-| Short | 48h | 30 | 273 | 77.85 | 15.5 | 0 | – | – | ja |
-| Short | 7d | 31 | 168 | 78.75 | 15 | 0 | – | – | ja |
-| Short | 28d | 1 | 1241 | 82.55 | 18 | 2 | – | – | nein |
+| Short | 24h | 31 | 331 | 78.22 | 15 | 0 | – | – | ja |
+| Short | 48h | 31 | 380 | 79.95 | 16 | 0 | – | – | ja |
+| Short | 7d | 32 | 291 | 75.22 | 15 | 0 | – | – | ja |
+| Short | 28d | 2 | 1255 | 88.77 | 19.5 | 2 | – | – | nein |
 
 **Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 97 %, YT_SEARCH 3 %, YT_OTHER_PAGE 0 %, YT_CHANNEL 0 %, RELATED_VIDEO 0 %, EXT_URL 0 %
 
@@ -19,8 +19,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 24h | 1193 | 7.8 s (−4.8) | Then the whole playground joined in. Then the bus driver. |
-| ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 24h | 1193 | 18.2 s (−2.5) | And from inside a snowman, the principal announced: snow day. |
+| When the Patch Notes Nerf Your Favourite Sword #sh | 24h | 750 | 4.3 s (−3.9) | Now it's a butter knife. Three damage. |
+| When the Patch Notes Nerf Your Favourite Sword #sh | 24h | 750 | 10.4 s (−2.3) | Next patch: the slime got buffed. |
+| ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 7.8 s (−4.8) | Then the whole playground joined in. Then the bus driver. |
+| ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 18.2 s (−2.5) | And from inside a snowman, the principal announced: snow day. |
 | When You Level Up and Every Enemy Levels Up Too #s | 48h | 1009 | 5.3 s (−3.0) | Then the tiny slime outside started glowing. Level fifty. |
 | When You Level Up and Every Enemy Levels Up Too #s | 48h | 1009 | 1.6 s (−2.3) | I finally hit level fifty! |
 | The Hamster Got Out ONCE. The Whole School Is LOOK | 48h | 1007 | 18.2 s (−6.1) | He lifted the hat to show everyone. It was empty again. |
@@ -29,8 +31,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | When the Final Boss Is the Training Dummy #shorts | 48h | 380 | 7.6 s (−4.9) | A giant training dummy. With a crown. And a list. |
 | When All Your Loot Drops Next to the Boss #shorts | 48h | 709 | 4.5 s (−4.6) | I respawned in shorts. With a spoon. |
 | When All Your Loot Drops Next to the Boss #shorts | 48h | 709 | 1.4 s (−2.7) | I lost. And all my loot dropped right at the boss. |
-| When Your Co-op Partner Opens Every Chest First #s | 48h | 496 | 5.3 s (−7.7) | Chest two. Chest three. My hand was always one second late. |
-| When Your Co-op Partner Opens Every Chest First #s | 48h | 496 | 18.2 s (−3.6) | Wick opened it like a chest. Oh, found something! |
+| When Your Co-op Partner Opens Every Chest First #s | 7d | 496 | 5.3 s (−7.7) | Chest two. Chest three. My hand was always one second late. |
+| When Your Co-op Partner Opens Every Chest First #s | 7d | 496 | 18.2 s (−3.6) | Wick opened it like a chest. Oh, found something! |
 | The New Kid Sneezed ONCE. School Got EVACUATED. 🤣  | 7d | 1499 | 5.0 s (−5.5) | Achoo! Every worksheet in the room took off. |
 | The New Kid Sneezed ONCE. School Got EVACUATED. 🤣  | 7d | 1499 | 8.2 s (−2.1) | The paper storm hit the fire alarm. Sprinklers. Everywhere. |
 | When You Skip the Save Point Right Before the Boss | 7d | 1044 | 4.4 s (−5.8) | Boss door. Full health. Let's go. |
@@ -57,8 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | My Parrot Says One Name Every Night. Nobody Here H | 7d | 429 | 6.4 s (−5.6) | Nobody in this house is called Margaret. Not me. Not anyone. |
 | My Printer Prints One Page Every Night. I Read It. | 7d | 132 | 7.0 s (−5.9) | The first page read: hello. Another one read: buy milk. |
 | My Printer Prints One Page Every Night. I Read It. | 7d | 132 | 10.6 s (−5.9) | Page thirty was a perfect drawing of me, asleep. |
-| His Dog Stared at One Wall for a Week. Then He Ope | 7d | 1223 | 6.1 s (−3.4) | So he knocked. Something knocked back. Very softly. |
-| His Dog Stared at One Wall for a Week. Then He Ope | 7d | 1223 | 15.5 s (−1.6) | Warm little lights, fresh bread, and a tiny chef who waved hello. |
 
 ## Hypothesen
 

@@ -8,30 +8,32 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 23 | 220 | 50.68 | 15 | 0 | – | – | ja |
-| Short | 48h | 21 | 277 | 49.37 | 14 | 0 | – | – | ja |
-| Short | 7d | 18 | 303 | 50.81 | 14 | 0 | – | – | ja |
-| Short | 28d | 1 | 62 | 110.2 | 38 | 1 | – | – | nein |
+| Short | 24h | 24 | 237 | 51.02 | 15 | 0 | – | – | ja |
+| Short | 48h | 22 | 278.5 | 49.8 | 14.5 | 0 | – | – | ja |
+| Short | 7d | 19 | 293 | 50.26 | 14 | 0 | – | – | ja |
+| Short | 28d | 2 | 50.5 | 67.3 | 22 | 0.5 | – | – | nein |
 | Lang | 24h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 | Lang | 48h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 | Lang | 7d | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 95 %, YT_SEARCH 3 %, YT_OTHER_PAGE 2 %, YT_CHANNEL 0 %, EXT_URL 0 %, NOTIFICATION 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 95 %, YT_SEARCH 3 %, YT_OTHER_PAGE 2 %, EXT_URL 0 %, YT_CHANNEL 0 %, NOTIFICATION 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Enemy Soldiers Knocked on Her Door. She Let Them A | 24h | 895 | 4.8 s (−6.3) | Her son later said she told them: no shooting here tonight. Weapons stay outside. |
-| Enemy Soldiers Knocked on Her Door. She Let Them A | 24h | 895 | 1.2 s (−4.5) | Three American soldiers. Then four Germans. One tiny cabin. |
+| The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 24h | 945 | 4.5 s (−6.4) | So he marched up and down the beach, playing the bagpipes, under fire. |
+| The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 24h | 945 | 1.4 s (−3.7) | His commander told him: play. |
+| Enemy Soldiers Knocked on Her Door. She Let Them A | 48h | 915 | 4.8 s (−6.1) | Her son later said she told them: no shooting here tonight. Weapons stay outside. |
+| Enemy Soldiers Knocked on Her Door. She Let Them A | 48h | 915 | 1.2 s (−4.6) | Three American soldiers. Then four Germans. One tiny cabin. |
 | He Designed the AK-47. He Wished It Had Been a Law | 48h | 116 | 6.5 s (−6.1) | Years later, he told reporters he would rather have invented something to help farmers. |
 | He Designed the AK-47. He Wished It Had Been a Law | 48h | 116 | 1.1 s (−6.1) | He wished his rifle had been a lawnmower. |
 | The Germans Demanded Surrender. He Answered With O | 48h | 213 | 7.0 s (−8.0) | Four Germans had walked up under white flags, carrying a typed demand. |
 | The Germans Demanded Surrender. He Answered With O | 48h | 213 | 26.9 s (−6.0) | The town held, until American tanks broke through on December twenty-sixth. |
 | Russia Built a Tank With 9-Metre Wheels. It Got St | 48h | 277 | 4.8 s (−17.8) | Each front wheel was about nine metres high. |
 | Russia Built a Tank With 9-Metre Wheels. It Got St | 48h | 277 | 9.5 s (−4.5) | In August nineteen fifteen, the giant rolled out for its first trial. |
-| Everyone Tried to Escape Auschwitz. He Got Himself | 48h | 216 | 5.3 s (−9.8) | He let himself be caught in a street round-up. On purpose. |
-| Everyone Tried to Escape Auschwitz. He Got Himself | 48h | 216 | 1.6 s (−5.9) | Everyone wanted out of Auschwitz. He got himself sent in. |
+| Everyone Tried to Escape Auschwitz. He Got Himself | 7d | 218 | 5.3 s (−9.6) | He let himself be caught in a street round-up. On purpose. |
+| Everyone Tried to Escape Auschwitz. He Got Himself | 7d | 218 | 1.6 s (−5.8) | Everyone wanted out of Auschwitz. He got himself sent in. |
 | A Wounded Cat Kept a Trapped Warship Going. He Got | 7d | 57 | 6.1 s (−18.8) | Burns on his face, shrapnel in his legs. He went back to work anyway. |
 | A Wounded Cat Kept a Trapped Warship Going. He Got | 7d | 57 | 9.9 s (−12.5) | Rats were raiding the food stores, and the shelled ship was stuck on the river for weeks. |
 | He Fell 18,000 Feet With No Parachute. He Walked A | 7d | 82 | 8.1 s (−15.4) | The bomber was burning. He later said staying meant burning with it. |
@@ -60,8 +62,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | The 4-Pound Dog Who Saved Soldiers 3 Days of Diggi | 7d | 1015 | 1.1 s (−2.3) | Engineers sent a tiny dog into a buried pipe. |
 | The German Ace Who Spared a Dying Enemy Bomber #sh | 7d | 993 | 4.5 s (−5.6) | The bomber was full of holes. Its tail gunner was dead. Men inside were wounded. |
 | The German Ace Who Spared a Dying Enemy Bomber #sh | 7d | 993 | 10.6 s (−3.9) | So the German pilot flew alongside it, and guided it past the guns on the coast. |
-| The Army Enlisted a Bear. He Carried Artillery She | 7d | 81 | 6.3 s (−10.5) | Over two hundred kilos. And soldiers said he carried crates of artillery shells in battle. |
-| The Army Enlisted a Bear. He Carried Artillery She | 7d | 81 | 25.5 s (−5.3) | After the war, he lived at Edinburgh Zoo, until nineteen sixty-three. |
 
 ## Hypothesen
 

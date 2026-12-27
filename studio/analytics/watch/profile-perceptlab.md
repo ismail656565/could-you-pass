@@ -8,18 +8,21 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 32 | 431.5 | 81.96 | 23.5 | 0 | – | – | ja |
-| Short | 48h | 31 | 477 | 81.52 | 22 | 0 | – | – | ja |
-| Short | 7d | 26 | 443 | 81.41 | 22 | 0 | – | – | ja |
+| Short | 24h | 33 | 432 | 81.97 | 24 | 0 | – | – | ja |
+| Short | 48h | 32 | 464 | 81.33 | 23 | 0 | – | – | ja |
+| Short | 7d | 27 | 446 | 80.52 | 22 | 0 | – | – | ja |
+| Short | 28d | 1 | 90 | 84.37 | 20 | 1 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 93 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 1 %, SUBSCRIBER 0 %, EXT_URL 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 93 %, YT_SEARCH 6 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 1 %, SUBSCRIBER 0 %, EXT_URL 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Stare at This Orange Penguin for 20 Seconds. Then  | 24h | 438 | 1.4 s (−10.3) | Stare at the dot on the penguin. Don't blink. |
-| Stare at This Orange Penguin for 20 Seconds. Then  | 24h | 438 | 5.0 s (−6.2) | Stare at the dot on the penguin. Don't blink. |
+| Stare at This Purple Star for 20 Seconds. Then Loo | 24h | 1388 | 1.4 s (−8.3) | Stare at the dot in the star. Don't blink. |
+| Stare at This Purple Star for 20 Seconds. Then Loo | 24h | 1388 | 4.9 s (−4.3) | Stare at the dot in the star. Don't blink. |
+| Stare at This Orange Penguin for 20 Seconds. Then  | 48h | 451 | 1.4 s (−10.2) | Stare at the dot on the penguin. Don't blink. |
+| Stare at This Orange Penguin for 20 Seconds. Then  | 48h | 451 | 5.0 s (−6.1) | Stare at the dot on the penguin. Don't blink. |
 | Stare at This Red Candy Cane for 20 Seconds. Then  | 48h | 1012 | 1.4 s (−10.8) | Stare at the dot on the candy cane. Don't blink. |
 | Stare at This Red Candy Cane for 20 Seconds. Then  | 48h | 1012 | 5.4 s (−4.5) | Stare at the dot on the candy cane. Don't blink. |
 | Stairs Going Up or Down? What Did You See First? # | 48h | 1039 | 6.9 s (−3.1) | What did you see first? Stairs going up, or hanging down? |
@@ -28,8 +31,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Can You Make the Ferris Wheel Spin Backwards? Spin | 48h | 1004 | 1.2 s (−2.7) | Make the wheel spin the other way. Just with your mind. |
 | Stare at This Orange Snowflake for 20 Seconds. The | 48h | 443 | 1.4 s (−8.7) | Stare at the dot in the snowflake. Don't blink. |
 | Stare at This Orange Snowflake for 20 Seconds. The | 48h | 443 | 28.4 s (−3.7) | Now look at the white. What colour is the snowflake now? |
-| Stare at This Green Tree for 20 Seconds. Then Look | 48h | 1441 | 1.4 s (−8.3) | Stare at the dot on the tree. Don't blink. |
-| Stare at This Green Tree for 20 Seconds. Then Look | 48h | 1441 | 4.8 s (−4.1) | Stare at the dot on the tree. Don't blink. |
+| Stare at This Green Tree for 20 Seconds. Then Look | 7d | 1489 | 1.4 s (−8.3) | Stare at the dot on the tree. Don't blink. |
+| Stare at This Green Tree for 20 Seconds. Then Look | 7d | 1489 | 4.8 s (−4.0) | Stare at the dot on the tree. Don't blink. |
 | Stare at This Blue Cat for 20 Seconds. Then Look a | 7d | 1457 | 1.4 s (−9.7) | Stare at the dot on the cat. Don't blink. |
 | Stare at This Blue Cat for 20 Seconds. Then Look a | 7d | 1457 | 4.8 s (−3.3) | Stare at the dot on the cat. Don't blink. |
 | What Did You See First? A Duck or a Rabbit? #2 👀 # | 7d | 676 | 8.3 s (−3.6) | What did you see first? A duck, or a rabbit? |
@@ -56,8 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Stare at This Lightbulb for 20 Seconds, Then Look  | 7d | 440 | 31.5 s (−5.8) | Your eyes got tired of the bright light. Blink. It's gone. Now look again. |
 | Which Yellow Dot Disappears? Percept Lab #005 👁️ # | 7d | 231 | 9.2 s (−7.4) | – |
 | Which Yellow Dot Disappears? Percept Lab #005 👁️ # | 7d | 231 | 1.5 s (−4.2) | – |
-| Can You Make the Windmill Turn Backwards? Spin Tes | 7d | 1185 | 14.1 s (−9.2) | Don't blink. Just decide. |
-| Can You Make the Windmill Turn Backwards? Spin Tes | 7d | 1185 | 6.5 s (−2.5) | Don't blink. Just decide. |
 
 ## Hypothesen
 

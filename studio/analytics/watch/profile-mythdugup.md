@@ -8,30 +8,33 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 28 | 20.5 | 53.76 | 19 | 0 | – | – | nein |
-| Short | 48h | 29 | 20 | 56.91 | 19 | 0 | – | – | nein |
-| Short | 7d | 31 | 21 | 57.13 | 20 | 0 | – | – | nein |
-| Short | 28d | 2 | 91 | 51.7 | 19 | 0 | – | – | nein |
-| Lang | 24h | 8 | 1.5 | 5.76 | 36 | 0 | – | – | nein |
+| Short | 24h | 29 | 21 | 55.45 | 19 | 0 | – | – | ja |
+| Short | 48h | 30 | 21 | 57.02 | 19.5 | 0 | – | – | ja |
+| Short | 7d | 32 | 21.5 | 57.02 | 19.5 | 0 | – | – | nein |
+| Short | 28d | 4 | 65 | 48.59 | 18.5 | 0 | – | – | nein |
+| Lang | 24h | 9 | 2 | 0 | 0 | 0 | – | – | nein |
 | Lang | 48h | 9 | 2 | 0 | 0 | 0 | – | – | nein |
 | Lang | 7d | 9 | 2 | 11.52 | 72 | 0 | – | – | nein |
+| Lang | 28d | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 86 %, YT_SEARCH 11 %, YT_OTHER_PAGE 2 %, EXT_URL 0 %, NO_LINK_OTHER 0 %, PLAYLIST 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 87 %, YT_SEARCH 10 %, YT_OTHER_PAGE 2 %, EXT_URL 0 %, NO_LINK_OTHER 0 %, PLAYLIST 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Gladiators Rarely Fought to the Death. They Cost T | 24h | 315 | 4.8 s (−7.0) | Mostly not. Gladiators were trained professionals, and they cost a fortune to keep. |
-| Gladiators Rarely Fought to the Death. They Cost T | 24h | 315 | 8.8 s (−2.8) | Mostly not. Gladiators were trained professionals, and they cost a fortune to keep. |
+| Napoleon Wasn't Short. Blame French Inches. #short | 24h | 147 | 5.8 s (−8.2) | Wrong. He was average for his time, or a little above. |
+| Napoleon Wasn't Short. Blame French Inches. #short | 24h | 147 | 21.4 s (−6.6) | So who shrank him? British cartoonists. In eighteen oh three, James Gillray drew a tiny, raging Little Boney. The name stuck. |
+| Gladiators Rarely Fought to the Death. They Cost T | 48h | 320 | 4.8 s (−6.8) | Mostly not. Gladiators were trained professionals, and they cost a fortune to keep. |
+| Gladiators Rarely Fought to the Death. They Cost T | 48h | 320 | 26.9 s (−2.7) | Where did the myth come from? Mostly Hollywood. |
 | Vikings Never Wore Horned Helmets. Blame an Opera. | 48h | 31 | 5.9 s (−15.4) | But archaeologists have never found a single horned helmet from the Viking Age. |
 | Vikings Never Wore Horned Helmets. Blame an Opera. | 48h | 31 | 25.9 s (−15.4) | The horns came from opera. For Wagner's Ring, staged in eighteen seventy-six, designer Carl Emil Doepler put horns on the helmets. |
 | Everyone Said Farmers Came First. Then Göbekli Tep | 48h | 78 | 5.0 s (−16.1) | First farming, then towns, then monuments. That was the textbook order. Stonehenge? About five thousand years old. |
 | Everyone Said Farmers Came First. Then Göbekli Tep | 48h | 78 | 10.1 s (−6.5) | First farming, then towns, then monuments. That was the textbook order. Stonehenge? About five thousand years old. |
 | Beowulf's Ship Burial Was 'Just a Poem'. Then Sutt | 48h | 100 | 4.6 s (−12.8) | The old English epic opens with a dead king sent out in a ship piled with treasure. For centuries, it sounded like pure legend. |
 | Beowulf's Ship Burial Was 'Just a Poem'. Then Sutt | 48h | 100 | 35.3 s (−5.1) | Proven: kings really were buried in ships with gold. Debated: who this king was. Maybe Raedwald. |
-| Vesuvius Burned These Scrolls to Coal. Now AI Is R | 48h | 46 | 4.8 s (−41.7) | Over eighteen hundred of them were dug up at Herculaneum in the seventeen-fifties. Try to unroll one, and it crumbles. |
-| Vesuvius Burned These Scrolls to Coal. Now AI Is R | 48h | 46 | 17.7 s (−8.3) | In twenty twenty-three, a student read the first word inside a rolled scroll: purple. Then whole passages. Even a title. |
+| Vesuvius Burned These Scrolls to Coal. Now AI Is R | 7d | 49 | 4.8 s (−38.5) | Over eighteen hundred of them were dug up at Herculaneum in the seventeen-fifties. Try to unroll one, and it crumbles. |
+| Vesuvius Burned These Scrolls to Coal. Now AI Is R | 7d | 49 | 17.7 s (−7.7) | In twenty twenty-three, a student read the first word inside a rolled scroll: purple. Then whole passages. Even a title. |
 | Mycenae's Gold Was 'Just a Poem'. Then the Graves  | 7d | 116 | 4.9 s (−17.4) | For almost three thousand years, that was just a line in a poem. King Agamemnon's city of gold sounded like a legend. |
 | Mycenae's Gold Was 'Just a Poem'. Then the Graves  | 7d | 116 | 9.5 s (−4.3) | For almost three thousand years, that was just a line in a poem. King Agamemnon's city of gold sounded like a legend. |
 | What If Earth Stopped Spinning for 1 Second? 🌍 #hi | 7d | 65 | 2.1 s (−10.5) | – |
@@ -60,8 +63,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Nvidia Will Pay $290 Million Over Crypto. It Admit | 7d | 30 | 10.4 s (−6.7) | Investors claimed that in twenty seventeen and eighteen, it hid how much of its gaming chip sales came from crypto miners. Their estimate: over a billion dollars. |
 | SpaceX Got Approval for 1 Million Satellites. It H | 7d | 60 | 4.9 s (−13.8) | This week, America's FCC cleared SpaceX to launch up to one million satellites. Starlink has about eleven thousand today. |
 | SpaceX Got Approval for 1 Million Satellites. It H | 7d | 60 | 39.4 s (−6.9) | Proven: the approval is official. Debated: whether a million data centers in orbit can really work. |
-| Tidal Is Deleting 29 Million AI Songs. Spotify Isn | 7d | 45 | 4.9 s (−13.3) | Streaming service Tidal says forty-three percent of its recent uploads were flagged as made by AI. Now it is banning songs made fully by AI. |
-| Tidal Is Deleting 29 Million AI Songs. Spotify Isn | 7d | 45 | 9.1 s (−6.7) | Streaming service Tidal says forty-three percent of its recent uploads were flagged as made by AI. Now it is banning songs made fully by AI. |
 
 ## Hypothesen
 
