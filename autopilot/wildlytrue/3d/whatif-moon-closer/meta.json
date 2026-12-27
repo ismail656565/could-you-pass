@@ -1,0 +1,60 @@
+{
+ "title": "What If the Moon Were Twice as Close? 🌕 #shorts",
+ "lines": [
+  "The Moon just moved twice as close.",
+  "Look up. It's twice as wide in the sky.",
+  "But the real shock is the ocean.",
+  "Tidal pull grows with the cube of closeness. So tides get about eight times stronger.",
+  "The oceans would bulge out on both sides of the planet.",
+  "Every high tide would slam into the coasts far harder than today.",
+  "Relax. The real Moon is drifting away. About three point eight centimeters every year."
+ ],
+ "display": [
+  [
+   3,
+   "eight",
+   "8"
+  ],
+  [
+   6,
+   "three",
+   "3.8"
+  ],
+  [
+   6,
+   "point",
+   ""
+  ],
+  [
+   6,
+   "eight",
+   ""
+  ],
+  [
+   6,
+   "centimeters",
+   "cm"
+  ]
+ ],
+ "gaps": [
+  0.1,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.4
+ ],
+ "tail": 1.3,
+ "voice": "am_michael",
+ "music": {
+  "style": "mystery",
+  "level": 1.1,
+  "stop": [
+   [
+    "L5.end",
+    "L6:the"
+   ]
+  ]
+ }
+}
