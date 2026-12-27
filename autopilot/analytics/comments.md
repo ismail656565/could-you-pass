@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-27 14:33
+# Zuschauer-Kommentare – Stand 2026-12-27 15:16
 
-Letzte 21 Tage, ohne unsere eigenen. 125 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 124 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -129,7 +129,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-06 · Real or Fake Flag? #9 Can You Spot the Real New Ze · @Goose4758Leo · id `Ugy-X4H8krfHPSJGNrF4AaABAg`  
   „3/4“
 
-## SONSTIGES (84)
+## SONSTIGES (83)
 
 - 2026-12-27 · FFYzt0SxmVQ · @Imitalylolhi **[OFFEN]** · id `UgwUeqREUtZEIn-ictN4AaABAg`  
   „Erm what…“

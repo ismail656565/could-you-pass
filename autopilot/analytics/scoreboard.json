@@ -3,9 +3,9 @@
  "groups": {
   "short.format": {
    "3 Fragen": {
-    "n": 76,
-    "avgViews": 2900,
-    "medianViews": 2098,
+    "n": 77,
+    "avgViews": 2876,
+    "medianViews": 2082,
     "bestViews": 14272,
     "stayed": 54.0,
     "avgPct": 81.9,
@@ -14,9 +14,9 @@
   },
   "short.topic": {
    "–": {
-    "n": 71,
-    "avgViews": 2984,
-    "medianViews": 2175,
+    "n": 72,
+    "avgViews": 2957,
+    "medianViews": 2128,
     "bestViews": 14272,
     "stayed": 54.0,
     "avgPct": 82.1,
@@ -34,9 +34,9 @@
   },
   "short.layout": {
    "comic": {
-    "n": 76,
-    "avgViews": 2900,
-    "medianViews": 2098,
+    "n": 77,
+    "avgViews": 2876,
+    "medianViews": 2082,
     "bestViews": 14272,
     "stayed": 54.0,
     "avgPct": 81.9,
@@ -70,13 +70,22 @@
     "stayed": 50.1,
     "avgPct": 65.5,
     "subs": 4.0
+   },
+   "longv3/bed.wav": {
+    "n": 1,
+    "avgViews": 1080,
+    "medianViews": 1080,
+    "bestViews": 1080,
+    "stayed": null,
+    "avgPct": null,
+    "subs": 0
    }
   },
   "short.slot": {
    "16:00": {
-    "n": 22,
-    "avgViews": 2583,
-    "medianViews": 1987,
+    "n": 23,
+    "avgViews": 2517,
+    "medianViews": 1892,
     "bestViews": 14272,
     "stayed": 51.3,
     "avgPct": 81.5,
@@ -359,7 +368,7 @@
    "avgPct": 76.02,
    "subs": 2.0,
    "durationSec": 28,
-   "ageDays": 26.1,
+   "ageDays": 26.2,
    "search": null
   },
   {
@@ -435,7 +444,7 @@
    "avgPct": 83.54,
    "subs": 6.0,
    "durationSec": 29,
-   "ageDays": 25.1,
+   "ageDays": 25.2,
    "search": null
   },
   {
@@ -492,7 +501,7 @@
    "avgPct": 89.67,
    "subs": 18.0,
    "durationSec": 30,
-   "ageDays": 24.1,
+   "ageDays": 24.2,
    "search": null
   },
   {
@@ -549,7 +558,7 @@
    "avgPct": 80.85,
    "subs": 11.0,
    "durationSec": 28,
-   "ageDays": 23.1,
+   "ageDays": 23.2,
    "search": null
   },
   {
@@ -587,7 +596,7 @@
    "avgPct": 97.51,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 23.0,
+   "ageDays": 23.1,
    "search": null
   },
   {
@@ -606,7 +615,7 @@
    "avgPct": 85.59,
    "subs": 11.0,
    "durationSec": 29,
-   "ageDays": 22.1,
+   "ageDays": 22.2,
    "search": null
   },
   {
@@ -682,7 +691,7 @@
    "avgPct": 78.35,
    "subs": 1.0,
    "durationSec": 29,
-   "ageDays": 21.1,
+   "ageDays": 21.2,
    "search": null
   },
   {
@@ -720,7 +729,7 @@
    "avgPct": 89.54,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 21.0,
+   "ageDays": 21.1,
    "search": null
   },
   {
@@ -739,7 +748,7 @@
    "avgPct": 76.63,
    "subs": 9.0,
    "durationSec": 36,
-   "ageDays": 20.1,
+   "ageDays": 20.2,
    "search": null
   },
   {
@@ -834,7 +843,7 @@
    "avgPct": 80.22,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 19.1,
+   "ageDays": 19.2,
    "search": null
   },
   {
@@ -872,7 +881,7 @@
    "avgPct": 60.53999999999999,
    "subs": 1.0,
    "durationSec": 41,
-   "ageDays": 18.1,
+   "ageDays": 18.2,
    "search": null
   },
   {
@@ -929,7 +938,7 @@
    "avgPct": 68.62,
    "subs": 2.0,
    "durationSec": 41,
-   "ageDays": 17.1,
+   "ageDays": 17.2,
    "search": null
   },
   {
@@ -986,7 +995,7 @@
    "avgPct": 87.42,
    "subs": 2.0,
    "durationSec": 26,
-   "ageDays": 16.1,
+   "ageDays": 16.2,
    "search": null
   },
   {
@@ -1043,7 +1052,7 @@
    "avgPct": 103.43,
    "subs": 0.0,
    "durationSec": 26,
-   "ageDays": 15.1,
+   "ageDays": 15.2,
    "search": null
   },
   {
@@ -1100,7 +1109,7 @@
    "avgPct": 87.85,
    "subs": 5.0,
    "durationSec": 26,
-   "ageDays": 14.1,
+   "ageDays": 14.2,
    "search": null
   },
   {
@@ -1176,7 +1185,7 @@
    "avgPct": 105.14000000000001,
    "subs": 3.0,
    "durationSec": 28,
-   "ageDays": 13.1,
+   "ageDays": 13.2,
    "search": null
   },
   {
@@ -1233,7 +1242,7 @@
    "avgPct": 81.32,
    "subs": 0.0,
    "durationSec": 26,
-   "ageDays": 12.1,
+   "ageDays": 12.2,
    "search": null
   },
   {
@@ -1290,7 +1299,7 @@
    "avgPct": 75.72,
    "subs": 1.0,
    "durationSec": 28,
-   "ageDays": 11.1,
+   "ageDays": 11.2,
    "search": null
   },
   {
@@ -1347,7 +1356,7 @@
    "avgPct": 79.63,
    "subs": 1.0,
    "durationSec": 26,
-   "ageDays": 10.1,
+   "ageDays": 10.2,
    "search": null
   },
   {
@@ -1404,7 +1413,7 @@
    "avgPct": 85.44,
    "subs": 6.0,
    "durationSec": 27,
-   "ageDays": 9.1,
+   "ageDays": 9.2,
    "search": null
   },
   {
@@ -1461,7 +1470,7 @@
    "avgPct": 80.7,
    "subs": 2.0,
    "durationSec": 27,
-   "ageDays": 8.1,
+   "ageDays": 8.2,
    "search": null
   },
   {
@@ -1518,7 +1527,7 @@
    "avgPct": 84.44,
    "subs": 3.0,
    "durationSec": 29,
-   "ageDays": 7.1,
+   "ageDays": 7.2,
    "search": null
   },
   {
@@ -1556,7 +1565,7 @@
    "avgPct": 78.93,
    "subs": 1.0,
    "durationSec": 26,
-   "ageDays": 6.1,
+   "ageDays": 6.2,
    "search": null
   },
   {
@@ -1651,7 +1660,7 @@
    "avgPct": 94.73,
    "subs": 13.0,
    "durationSec": 26,
-   "ageDays": 5.1,
+   "ageDays": 5.2,
    "search": null
   },
   {
@@ -1708,7 +1717,7 @@
    "avgPct": 81.52,
    "subs": 1.0,
    "durationSec": 28,
-   "ageDays": 4.1,
+   "ageDays": 4.2,
    "search": null
   },
   {
@@ -1765,7 +1774,26 @@
    "avgPct": 82.77,
    "subs": 4.0,
    "durationSec": 26,
-   "ageDays": 3.1,
+   "ageDays": 3.2,
+   "search": null
+  },
+  {
+   "file": "2026-12-25-flag-blitz-short-3.json",
+   "id": "flag-blitz-short-3",
+   "videoId": "A-NmW2gbiNQ",
+   "kind": "short",
+   "title": "Flag Blitz #3: Christmas Colors Edition – Name All 8 ⚡ #shorts",
+   "format": "3 Fragen",
+   "topic": "–",
+   "layout": "comic",
+   "music": "longv3/bed.wav",
+   "slot": "16:00",
+   "publicViews": 1080.0,
+   "engagedShare": null,
+   "avgPct": null,
+   "subs": null,
+   "durationSec": 26,
+   "ageDays": 2.0,
    "search": null
   }
  ]
