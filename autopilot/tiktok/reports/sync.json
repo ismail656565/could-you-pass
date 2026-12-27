@@ -1,22 +1,38 @@
 {
- "at": "2026-12-27T15:42:04+00:00",
- "checked": 19,
- "missing": [],
+ "at": "2026-12-27T21:04:02+00:00",
+ "checked": 20,
+ "missing": [
+  {
+   "youtube": "Inx5OR9_kKU",
+   "title": "What If Straight Borders Were Illegal? 📏🚨 #shorts",
+   "file": "films-ball-20261226-1128"
+  }
+ ],
  "problems": [],
  "retried": [],
- "scheduled": [],
+ "scheduled": [
+  {
+   "item": "yt-Inx5OR9_kKU",
+   "dueAt": "2026-12-28T11:00:00.000Z",
+   "status": "scheduled"
+  }
+ ],
  "rate": {
   "15m": {
    "remaining": 144,
-   "resetSec": 899
+   "resetSec": 897
   },
   "24h": {
-   "remaining": 590,
-   "resetSec": 82308
+   "remaining": 577,
+   "resetSec": 62983
   },
   "30d": {
-   "remaining": 619,
-   "resetSec": 1545954
+   "remaining": 606,
+   "resetSec": 1526628
+  },
+  "1m": {
+   "remaining": 29,
+   "resetSec": 60
   }
  },
  "live": [
