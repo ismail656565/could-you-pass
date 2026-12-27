@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-27 16:03
+# Zuschauer-Kommentare – Stand 2026-12-27 17:17
 
-Letzte 21 Tage, ohne unsere eigenen. 124 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 123 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -50,7 +50,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (38)
+## SCORE (37)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -126,8 +126,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4 out of 5“
 - 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @anielle0629 · id `UgxLptZz4rC62CR8-yt4AaABAg`  
   „4/4“
-- 2026-12-06 · Real or Fake Flag? #9 Can You Spot the Real New Ze · @Goose4758Leo · id `Ugy-X4H8krfHPSJGNrF4AaABAg`  
-  „3/4“
 
 ## SONSTIGES (83)
 
