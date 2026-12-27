@@ -13,11 +13,11 @@
      "kind": "original", "pipeline": "geplant"},
     {"id": "podcastcut", "name": "The Podcast Cut", "handle": "@ThePodcastCutTV", "account": "Konto A (isot…@gmail)", "match": ["podcast cut"],
      "kind": "clips", "pipeline": "geplant (Clipping-Kampagnen)"},
-    {"id": "hiddenfrontlines", "name": "HiddenFrontlines", "handle": "@HiddenFrontlinesHQ", "account": "Konto B (isi…@gmail)", "match": ["hiddenfrontlines", "hidden frontlines"],
+    {"id": "hiddenfrontlines", "name": "HiddenFrontlines", "handle": "@HiddenFrontlinesHQ", "account": "Konto B (isi…@gmail)", "match": ["hiddenfrontlines", "hidden frontlines", "they lived in this"],
      "kind": "original", "pipeline": "geplant"},
-    {"id": "humanlimit", "name": "HUMAN LIMIT", "handle": "@HumanLimitLabb", "account": "Konto B (isi…@gmail)", "match": ["human limit"],
+    {"id": "humanlimit", "name": "HUMAN LIMIT", "handle": "@HumanLimitLabb", "account": "Konto B (isi…@gmail)", "match": ["human limit", "worse before lunch"],
      "kind": "original", "pipeline": "geplant"},
-    {"id": "mythdugup", "name": "Myth Dug Up", "handle": "@MythDugUp", "account": "Konto B (isi…@gmail)", "match": ["myth dug up"],
+    {"id": "mythdugup", "name": "Myth Dug Up", "handle": "@MythDugUp", "account": "Konto B (isi…@gmail)", "match": ["myth dug up", "which part was true"],
      "kind": "original", "pipeline": "geplant"}
   ]
 }
