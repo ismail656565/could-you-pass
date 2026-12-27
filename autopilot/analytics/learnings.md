@@ -1638,3 +1638,8 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - Zum Vergleich: Die Quizfolgen dieser Woche lagen bei 930–1.270 Views nach 2–3 T (Schätzung (Analytics)), UD #11 als bester Quiz-Short bei 7.411 nach 4,2 T. Über 100 % bedeutet, dass viele Zuschauer den Short noch einmal ansehen.
 - Muster (2 Videos, Vorbehalt): Beide Countryball-Shorts des Besitzers („Russia Underestimated Japan“ 2.744 n. 1,7 T, dieser hier) haben eine Figur, einen Konflikt und eine Wendung, die die Erwartung umdreht („alle beschuldigen X, schuldig war Y“). Das stützt E63 und den Kern „Geschichte statt Abfrage“.
 - Für die Quiz-Planung (Channel-Manager): Quizfolgen mit einer Wendung bevorzugen, also „Rate erst – dann dreht die Auflösung die Erwartung um“ (z. B. „The Country That Deleted a Day“, 31.12.). Menge und Slots bleiben unverändert (1 Quiz/Tag + Countryball-Short des Besitzers).
+
+## 2026-12-27 15:21 – Studio-Screenshot Besitzer (Dashboard): 500 Abos
+- YouTube Studio → Dashboard: **500 Abos**, letzte 28 Tage **310,8k Views, 1,5k Std. Wiedergabezeit** (Dashboard-Werte, nicht „Verdienen“; qualifizierte YPP-Werte können abweichen).
+- „Everyone Blamed Russia. The Guilty One Was Tiny“ **71k nach ≈ 17 h**, 209 Likes, 8 Kommentare. Flashlight #6 1,5k nach ≈ 23 h, 12 Kommentare (bester Kommentarwert der Quizfolgen). Countryball-Long „One Countryball Was Already Infected“ 91 nach ≈ 15 h.
+- +27 Abos seit dem Report vom 26.12. 16:49 (473), vermutlich überwiegend durch den Countryball-Short.
