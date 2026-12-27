@@ -25,7 +25,9 @@
   "title": "Guess the Flag Before It Zooms Out! #5",
   "hook": {
    "text": "JUST ONE PIECE",
-   "key": "zoom-piece"
+   "key": "zoom-piece",
+   "start": 0,
+   "end": 1.8
   },
   "timing": {
    "zoom": 3.0,
@@ -37,7 +39,8 @@
   "musicVolume": 0.08,
   "outro": {
    "text": "GOT 4/4?",
-   "sub": "FOLLOW FOR #6"
+   "sub": "FOLLOW FOR #6",
+   "start": 25.77
   },
   "rounds": [
    {
@@ -57,7 +60,14 @@
     ],
     "q": "One tiny piece. Name the flag.",
     "a": "South Korea! Heaven, earth, water and fire.",
-    "zoom": 9
+    "zoom": 9,
+    "start": 0.0,
+    "qAudio": "audio/flag-zoom-5/q1.mp3",
+    "zoomEnd": 3.0,
+    "reveal": 3.2,
+    "aAudio": "audio/flag-zoom-5/a1.mp3",
+    "aStart": 3.35,
+    "end": 6.02
    },
    {
     "level": "MEDIUM",
@@ -76,7 +86,14 @@
     ],
     "q": "Piece two. Any idea?",
     "a": "Bangladesh! Off-centre, so it looks centred flying.",
-    "zoom": 9
+    "zoom": 9,
+    "start": 6.02,
+    "qAudio": "audio/flag-zoom-5/q2.mp3",
+    "zoomEnd": 9.02,
+    "reveal": 9.22,
+    "aAudio": "audio/flag-zoom-5/a2.mp3",
+    "aStart": 9.37,
+    "end": 12.36
    },
    {
     "level": "HARD",
@@ -95,7 +112,14 @@
     ],
     "q": "Number three. Sneaky!",
     "a": "South Africa! The Y is read as unity.",
-    "zoom": 9
+    "zoom": 9,
+    "start": 12.36,
+    "qAudio": "audio/flag-zoom-5/q3.mp3",
+    "zoomEnd": 15.36,
+    "reveal": 15.56,
+    "aAudio": "audio/flag-zoom-5/a3.mp3",
+    "aStart": 15.71,
+    "end": 18.15
    },
    {
     "level": "LEGEND",
@@ -114,9 +138,17 @@
     ],
     "q": "Last one. Legend level!",
     "a": "Uzbekistan! Twelve stars, often read as months. Follow for number six!",
-    "zoom": 9
+    "zoom": 9,
+    "start": 18.15,
+    "qAudio": "audio/flag-zoom-5/q4.mp3",
+    "zoomEnd": 21.15,
+    "reveal": 21.35,
+    "aAudio": "audio/flag-zoom-5/a4.mp3",
+    "aStart": 21.5,
+    "end": 25.77
    }
-  ]
+  ],
+  "durationInSeconds": 26.77
  },
  "differentiator": {
   "kind": "explanation",
@@ -153,5 +185,43 @@
     ]
    }
   ]
+ },
+ "guard": {
+  "stage": "vor dem Hochladen",
+  "at": "2026-12-27T06:36",
+  "status": "intern unauffällig",
+  "blocks": [],
+  "warnings": [],
+  "metrics": {
+   "textaehnlichkeit": 0.07,
+   "aehnlichsteFolge": "2026-12-25-flag-zoom-4",
+   "neuheit": 0.81,
+   "bereitsBenutzteAufgaben": 0.0,
+   "lookAnteil14Tage": 0.1,
+   "erklaerwoerterJeRunde": 5.0
+  },
+  "note": "interne Einschätzung, keine Freigabe durch YouTube"
+ },
+ "qa": {
+  "lufs": -18.4,
+  "truePeak": -3.6,
+  "lra": 4.4,
+  "normalized": true,
+  "frozenShare": 0.451,
+  "longestFreezeSec": 2.2,
+  "frame0Luma": 73.4,
+  "hasAudio": true,
+  "durationSec": 26.9,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-27T16:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "xIXNKJz19cc",
+  "at": "2026-12-27T06:36"
  }
 }

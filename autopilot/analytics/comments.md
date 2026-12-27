@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-26 23:47
+# Zuschauer-Kommentare – Stand 2026-12-27 06:35
 
-Letzte 21 Tage, ohne unsere eigenen. 121 Kommentare, 9 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 123 Kommentare, 10 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -48,7 +48,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (40)
+## SCORE (39)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -128,12 +128,18 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „3/4“
 - 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @JoaquinMatunan · id `UgxLmB0STY7RB2NZ0YZ4AaABAg`  
   „5/5“
-- 2026-12-06 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @Goose4758Leo · id `Ugx7iq8FE7hJIY8hBq94AaABAg`  
-  „5/5“
 
-## SONSTIGES (79)
+## SONSTIGES (82)
 
-- 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @LosHermanos2099 **[OFFEN]** · id `Ugw3kkbUMZ3wFsyYE354AaABAg`  
+- 2026-12-27 · FFYzt0SxmVQ · @daveythedave **[OFFEN]** · id `UgyefwAg0gXAOKqMwIh4AaABAg`  
+  „“
+- 2026-12-27 · FFYzt0SxmVQ · @TwinkleTwinkleLittle_STARLIGHT · id `UgxcQo8oZLcWlbhPFLJ4AaABAg`  
+  „"IM NOT FAT! IM BIG BONED!"   —cartman“
+- 2026-12-27 · FFYzt0SxmVQ · @casimiro185 · id `Ugxv-Dpp8MiXXQeUI7p4AaABAg`  
+  „Go usa“
+- 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @DouaaSalhi-d2q **[OFFEN]** · id `Ugy3Tk0N1uJnHtUJfOZ4AaABAg`  
+  „sex, Seven🇲🇦“
+- 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @LosHermanos2099 · id `Ugw3kkbUMZ3wFsyYE354AaABAg`  
   „Kyrgyzstan“
 - 2026-12-26 · Flashlight Flag Quiz #6: Every Flag Hides a Reason · @ScratchKralı · id `UgwK1ANUH-7RpFkMY4x4AaABAg`  
   „Kyrgystan“
@@ -245,11 +251,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „1. left 2. right 3. right 4. left“
 - 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @ShayyanShayyan-q2g · id `Ugw0GMFcmLHlfwFSLtV4AaABAg`  
   „D-004“
-- 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @DoartSurdulli · id `UgyhAFw3fketvv0Fft54AaABAg`  
-  „I got everything correct“
-- 2026-12-11 · Flag Quiz #18: Which One Is Burkina Faso? Can You  · @EnherdeneBaterdene-j3e · id `Ugw2KV40j6usnkF5u1d4AaABAg`  
-  „6181“
-- 2026-12-11 · zqtEgqI4m-g · @WildlyTrue65 · id `Ugy1sRUCoUPS_XKFQ9Z4AaABAg`  
-  „Hahaha 😂“
-- 2026-12-10 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @LiamBurch-e8b · id `UgyZ21SreWOeMLcHe2p4AaABAg`  
-  „5“

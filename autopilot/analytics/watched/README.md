@@ -2,6 +2,8 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-27 | [Guess the DESCENDANTS Cast by Their CHILDHOOD Photos 👶📸 Descendants Qu](P8vASujMz2A.md) | Quiz Phoenix | 27,486 | 4.0 |
+| 2026-12-27 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](w-E07hmpHks.md) | Quiz Daily | 6,589 | 3.4 |
 | 2026-12-26 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](39wIUwte8lU.md) | Quiz Daily | 7,044 | 3.6 |
 | 2026-12-25 | [Test Your IQ In 8 Minutes , Are You Genius?](wOxK-VLbxoc.md) | Clear Think  | 97,842 | 67.1 |
 | 2026-12-25 | [Wales and Ireland: A Geography Mix-Up #shorts](nCEloh93RHk.md) | FlameTimer | 49,937 | 4.4 |
