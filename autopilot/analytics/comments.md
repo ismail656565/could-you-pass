@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-28 06:20
+# Zuschauer-Kommentare – Stand 2026-12-28 17:49
 
-Letzte 21 Tage, ohne unsere eigenen. 117 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 115 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -38,11 +38,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Zd0TLx5-ehA | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 
-## WUNSCH (1)
-
-- 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @QXreblla · id `UgyWm08B5mkcFMUwAkt4AaABAg`  
-  „I got 4 but I wanted 5“
-
 ## FRAGE (2)
 
 - 2026-12-27 · FFYzt0SxmVQ · @BIBIL_Meowl · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAeve19kAoOq`  
@@ -50,7 +45,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (35)
+## SCORE (34)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -120,11 +115,13 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5“
 - 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @susanachan446 · id `UgzuCTMzgTg3wKSLSUh4AaABAg`  
   „5/5“
-- 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @MichaelkinAdelan · id `UgyABSgX9MGtLGLmNYd4AaABAg`  
-  „5/5“
 
 ## SONSTIGES (79)
 
+- 2026-12-28 · Inx5OR9_kKU · @Zuhaad-q5f **[OFFEN]** · id `Ugy3EpRNjNr7yxRCEnF4AaABAg`  
+  „Me when Norway said ur under arrest“
+- 2026-12-28 · xSjK2eqssks · @iliyaehrenburg2374 **[OFFEN]** · id `UgyVC12dfD2ChiLQurp4AaABAg`  
+  „A vingança viria com T-34 em 1944, com as bênçãos de... Stalin. 😊“
 - 2026-12-28 · wjDDipXnbcY · @ikliminiz **[OFFEN]** · id `UgyfAKbvBbUUDy5nUwd4AaABAg.AewU-MDcUhLAexCj1BmlPL`  
   „​@CouldYouPassIt Your video is so cute! ❤“
 - 2026-12-27 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @DouaaSalhi-d2q **[OFFEN]** · id `UgyKw74kfKQzpmEFveF4AaABAg`  
@@ -241,7 +238,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Its bhutan“
 - 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @elsiebenitez4117 **[OFFEN]** · id `Ugzltt6H9JJZnd3fhsJ4AaABAg`  
   „“
-- 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @Stargirl-1.2.3 · id `UgyKN52bFYgAkTwYKmN4AaABAg`  
-  „She said the n word……..“
-- 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @UKYousuf-b6u · id `UgxjIyfostt2yJX-fgJ4AaABAg`  
-  „Bhutan“

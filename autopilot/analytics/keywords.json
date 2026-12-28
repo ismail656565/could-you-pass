@@ -5,13 +5,13 @@
    "quiz",
    "quiz game",
    "quizzes",
-   "quiz dino",
    "quiz blitz",
+   "quiz dino",
    "quizas si quizas no",
    "quiz for kids",
    "quiz game for kids",
    "quiz show",
-   "quizzy on demand"
+   "quizas quizas quizas"
   ],
   "trivia": [
    "trivia",
@@ -23,7 +23,7 @@
    "trivia music",
    "trivial pursuit",
    "trivia hard",
-   "trivia questions hard"
+   "trivia questions general knowledge"
   ],
   "general knowledge quiz": [
    "general knowledge quiz",
@@ -39,15 +39,15 @@
   ],
   "animal quiz": [
    "animal quiz",
-   "animal quiz for kids",
    "animal quiz game",
+   "animal quiz for kids",
+   "animal quizzes",
    "animal quiz hard",
    "animal quizzes for kids",
    "animal quiz challenge",
    "animal quiz lose get wet",
    "animal quiz for toddlers",
-   "animal quiz blitz",
-   "animal quiz trivia"
+   "animal quiz blitz"
   ],
   "geography quiz": [
    "geography quiz",
@@ -77,10 +77,10 @@
    "science quiz",
    "science quiz for grade 5",
    "science quiz for kids",
-   "science quiz for grade 4",
    "science quiz grade 6",
-   "science quiz for grade 2",
+   "science quiz for grade 4",
    "science quiz questions",
+   "science quiz for grade 2",
    "science quiz for grade 3",
    "science quizzes",
    "science quiz grade 7"
@@ -103,10 +103,10 @@
    "guess the",
    "guess the movie",
    "guess the country",
-   "guess the emoji",
    "guess the animal",
-   "guess the food",
+   "guess the emoji",
    "guess the elo",
+   "guess the food",
    "guess the restaurant"
   ],
   "can you pass": [
@@ -173,8 +173,8 @@
  "ranked": [
   {
    "keyword": "true or false quiz",
-   "score": 17.7,
-   "hits": 23
+   "score": 17.1,
+   "hits": 22
   },
   {
    "keyword": "how to make a true or false quiz in scratch",
@@ -183,18 +183,18 @@
   },
   {
    "keyword": "geography quiz 8th grade",
-   "score": 4.1,
+   "score": 4.0,
    "hits": 8
   },
   {
-   "keyword": "true or false quiz answers",
-   "score": 4.1,
+   "keyword": "emoji quiz new",
+   "score": 4.0,
    "hits": 6
   },
   {
-   "keyword": "country guess the country",
-   "score": 3.7,
-   "hits": 6
+   "keyword": "true or false quiz answers",
+   "score": 3.4,
+   "hits": 4
   },
   {
    "keyword": "true or false quiz game",
@@ -202,13 +202,23 @@
    "hits": 4
   },
   {
+   "keyword": "history quiz",
+   "score": 3.2,
+   "hits": 5
+  },
+  {
    "keyword": "geography quiz americans",
-   "score": 3.3,
+   "score": 3.2,
    "hits": 7
   },
   {
-   "keyword": "emoji quiz new",
-   "score": 3.0,
+   "keyword": "animal quiz kids",
+   "score": 3.1,
+   "hits": 6
+  },
+  {
+   "keyword": "country guess the country",
+   "score": 3.1,
    "hits": 5
   },
   {
@@ -227,29 +237,24 @@
    "hits": 3
   },
   {
-   "keyword": "question true or false",
-   "score": 2.8,
-   "hits": 4
-  },
-  {
-   "keyword": "history quizzes",
-   "score": 2.8,
-   "hits": 4
-  },
-  {
    "keyword": "trivia questions",
    "score": 2.7,
    "hits": 3
   },
   {
-   "keyword": "true or false quiz for seniors",
+   "keyword": "history quizzes",
    "score": 2.7,
-   "hits": 3
+   "hits": 4
   },
   {
    "keyword": "memory test adults",
-   "score": 2.6,
-   "hits": 5
+   "score": 2.7,
+   "hits": 6
+  },
+  {
+   "keyword": "true or false quiz for seniors",
+   "score": 2.7,
+   "hits": 3
   },
   {
    "keyword": "geography quiz hard",
@@ -265,11 +270,6 @@
    "keyword": "true and false quiz",
    "score": 2.5,
    "hits": 3
-  },
-  {
-   "keyword": "animal quiz kids",
-   "score": 2.4,
-   "hits": 5
   },
   {
    "keyword": "history quiz dying light 2",
@@ -292,11 +292,6 @@
    "hits": 3
   },
   {
-   "keyword": "history quiz",
-   "score": 2.2,
-   "hits": 3
-  },
-  {
    "keyword": "can you pass the jelly family guy",
    "score": 2.2,
    "hits": 4
@@ -307,9 +302,14 @@
    "hits": 3
   },
   {
-   "keyword": "country guessing game flag",
+   "keyword": "geography quiz high school",
    "score": 2.1,
    "hits": 3
+  },
+  {
+   "keyword": "country guessing game flag",
+   "score": 2.1,
+   "hits": 4
   },
   {
    "keyword": "geography quiz no multiple choice",
@@ -327,13 +327,13 @@
    "hits": 2
   },
   {
-   "keyword": "can you pass high school quiz",
+   "keyword": "country and flags quiz",
    "score": 2.0,
-   "hits": 4
+   "hits": 3
   },
   {
-   "keyword": "animal quizzes for kids",
-   "score": 1.9,
+   "keyword": "can you pass high school quiz",
+   "score": 2.0,
    "hits": 4
   },
   {
@@ -347,24 +347,14 @@
    "hits": 2
   },
   {
-   "keyword": "animal quiz for kids",
+   "keyword": "general knowledge quiz kids",
    "score": 1.9,
    "hits": 2
   },
   {
-   "keyword": "animal quiz lose get wet",
+   "keyword": "animal quiz game",
    "score": 1.9,
-   "hits": 3
-  },
-  {
-   "keyword": "animal trivia kids",
-   "score": 1.9,
-   "hits": 4
-  },
-  {
-   "keyword": "geography quiz high school",
-   "score": 1.9,
-   "hits": 3
+   "hits": 2
   },
   {
    "keyword": "history quiz game",
@@ -432,11 +422,6 @@
    "hits": 2
   },
   {
-   "keyword": "general knowledge quiz for adults",
-   "score": 1.8,
-   "hits": 2
-  },
-  {
    "keyword": "general knowledge quiz gen z",
    "score": 1.8,
    "hits": 2
@@ -447,9 +432,19 @@
    "hits": 2
   },
   {
-   "keyword": "animal quiz game",
+   "keyword": "animal quiz for kids",
    "score": 1.8,
    "hits": 2
+  },
+  {
+   "keyword": "animal quizzes for kids",
+   "score": 1.8,
+   "hits": 4
+  },
+  {
+   "keyword": "animal quiz lose get wet",
+   "score": 1.8,
+   "hits": 3
   },
   {
    "keyword": "animal quiz a to z",
@@ -507,6 +502,11 @@
    "hits": 2
   },
   {
+   "keyword": "animal trivia kids",
+   "score": 1.8,
+   "hits": 3
+  },
+  {
    "keyword": "science quiz for kids",
    "score": 1.7,
    "hits": 2
@@ -517,17 +517,17 @@
    "hits": 2
   },
   {
+   "keyword": "emoji pop quiz",
+   "score": 1.7,
+   "hits": 3
+  },
+  {
    "keyword": "youtube emoji quiz reaction",
    "score": 1.7,
    "hits": 2
   },
   {
-   "keyword": "quiz dino",
-   "score": 1.7,
-   "hits": 2
-  },
-  {
-   "keyword": "trivia for seniors",
+   "keyword": "quiz blitz",
    "score": 1.7,
    "hits": 2
   },
@@ -538,16 +538,6 @@
   },
   {
    "keyword": "general knowledge quiz multiple choice",
-   "score": 1.7,
-   "hits": 2
-  },
-  {
-   "keyword": "general knowledge quiz kids",
-   "score": 1.7,
-   "hits": 2
-  },
-  {
-   "keyword": "animal quiz hard",
    "score": 1.7,
    "hits": 2
   },
@@ -563,6 +553,16 @@
   },
   {
    "keyword": "history quiz for kids",
+   "score": 1.7,
+   "hits": 2
+  },
+  {
+   "keyword": "historical quiz",
+   "score": 1.7,
+   "hits": 4
+  },
+  {
+   "keyword": "science quiz grade 6",
    "score": 1.7,
    "hits": 2
   },
@@ -602,7 +602,17 @@
    "hits": 2
   },
   {
-   "keyword": "quiz blitz",
+   "keyword": "quiz dino",
+   "score": 1.6,
+   "hits": 2
+  },
+  {
+   "keyword": "trivia for seniors",
+   "score": 1.6,
+   "hits": 2
+  },
+  {
+   "keyword": "trivia for kids",
    "score": 1.6,
    "hits": 2
   },
@@ -612,7 +622,17 @@
    "hits": 2
   },
   {
+   "keyword": "general knowledge quiz for adults",
+   "score": 1.6,
+   "hits": 2
+  },
+  {
    "keyword": "general culture quiz english",
+   "score": 1.6,
+   "hits": 2
+  },
+  {
+   "keyword": "animal quiz hard",
    "score": 1.6,
    "hits": 2
   },
@@ -647,11 +667,6 @@
    "hits": 2
   },
   {
-   "keyword": "science quiz grade 6",
-   "score": 1.6,
-   "hits": 2
-  },
-  {
    "keyword": "which is bigger lion or tiger",
    "score": 1.6,
    "hits": 2
@@ -667,21 +682,6 @@
    "hits": 2
   },
   {
-   "keyword": "emoji 2013",
-   "score": 1.6,
-   "hits": 3
-  },
-  {
-   "keyword": "emoji choice",
-   "score": 1.6,
-   "hits": 4
-  },
-  {
-   "keyword": "emoji picture quiz",
-   "score": 1.6,
-   "hits": 3
-  },
-  {
    "keyword": "country quiz flag",
    "score": 1.6,
    "hits": 2
@@ -692,22 +692,12 @@
    "hits": 2
   },
   {
-   "keyword": "country outline quiz",
+   "keyword": "emoji choice",
    "score": 1.6,
-   "hits": 2
-  },
-  {
-   "keyword": "trivia for kids",
-   "score": 1.5,
-   "hits": 2
+   "hits": 4
   },
   {
    "keyword": "general knowledge quiz teens",
-   "score": 1.5,
-   "hits": 2
-  },
-  {
-   "keyword": "animal quiz challenge",
    "score": 1.5,
    "hits": 2
   },
@@ -737,12 +727,7 @@
    "hits": 2
   },
   {
-   "keyword": "history quiz 8th grade",
-   "score": 1.5,
-   "hits": 3
-  },
-  {
-   "keyword": "science quiz for grade 4",
+   "keyword": "science quiz questions",
    "score": 1.5,
    "hits": 2
   },
@@ -762,7 +747,7 @@
    "hits": 2
   },
   {
-   "keyword": "guess the emoji",
+   "keyword": "guess the animal",
    "score": 1.5,
    "hits": 2
   },
@@ -770,8 +755,510 @@
    "keyword": "memory test asmr",
    "score": 1.5,
    "hits": 2
+  },
+  {
+   "keyword": "memory test unlimited education",
+   "score": 1.5,
+   "hits": 2
+  },
+  {
+   "keyword": "emoji quiz in urdu",
+   "score": 1.5,
+   "hits": 2
+  },
+  {
+   "keyword": "true or false general knowledge quiz",
+   "score": 1.5,
+   "hits": 2
   }
  ],
- "trends": {},
- "trendsError": "HTTPError: 429 Client Error: unknown for url: https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=en-US&tz=0&req=%7B%22restriction%22%3A+%7B%22geo"
+ "trends": {
+  "quiz": {
+   "top": [
+    [
+     "quiz game",
+     "100"
+    ],
+    [
+     "song quiz",
+     "37"
+    ],
+    [
+     "kids quiz",
+     "25"
+    ],
+    [
+     "quiz music",
+     "24"
+    ],
+    [
+     "hero quiz",
+     "23"
+    ],
+    [
+     "christmas quiz",
+     "22"
+    ],
+    [
+     "quiz questions",
+     "22"
+    ],
+    [
+     "trivia quiz",
+     "22"
+    ],
+    [
+     "football quiz",
+     "21"
+    ],
+    [
+     "trivia",
+     "21"
+    ],
+    [
+     "general knowledge quiz",
+     "19"
+    ],
+    [
+     "quiz kpop",
+     "19"
+    ],
+    [
+     "math",
+     "18"
+    ],
+    [
+     "quiz math",
+     "18"
+    ],
+    [
+     "anime quiz",
+     "17"
+    ]
+   ],
+   "rising": [
+    [
+     "big fat quiz of the year 2026",
+     "+1,900%"
+    ],
+    [
+     "big fat quiz 2026",
+     "+1,250%"
+    ],
+    [
+     "christmas quiz for kids",
+     "+400%"
+    ],
+    [
+     "christmas quiz",
+     "+400%"
+    ],
+    [
+     "quiz de natal",
+     "+300%"
+    ],
+    [
+     "marvel quiz",
+     "+160%"
+    ],
+    [
+     "big fat quiz",
+     "+90%"
+    ],
+    [
+     "quiz de musica",
+     "+60%"
+    ],
+    [
+     "coco quiz",
+     "+60%"
+    ],
+    [
+     "harry potter quiz",
+     "+50%"
+    ],
+    [
+     "quiz material escolar",
+     "+40%"
+    ]
+   ]
+  },
+  "trivia": {
+   "top": [
+    [
+     "quiz",
+     "100"
+    ],
+    [
+     "trivia quiz",
+     "100"
+    ],
+    [
+     "christmas",
+     "40"
+    ],
+    [
+     "trivia questions",
+     "39"
+    ],
+    [
+     "trivia christmas",
+     "39"
+    ],
+    [
+     "movie trivia",
+     "27"
+    ],
+    [
+     "trivia music",
+     "25"
+    ],
+    [
+     "trivia game",
+     "25"
+    ],
+    [
+     "general trivia",
+     "16"
+    ],
+    [
+     "trivia kids",
+     "15"
+    ],
+    [
+     "song trivia",
+     "14"
+    ],
+    [
+     "trivia challenge",
+     "14"
+    ],
+    [
+     "trivia games",
+     "13"
+    ],
+    [
+     "games",
+     "13"
+    ],
+    [
+     "trivia general knowledge",
+     "11"
+    ]
+   ],
+   "rising": [
+    [
+     "doomsday trivia",
+     "+2,850%"
+    ],
+    [
+     "avengers doomsday trivia",
+     "+2,050%"
+    ],
+    [
+     "christmas trivia for kids",
+     "+1,250%"
+    ],
+    [
+     "home alone trivia",
+     "+1,000%"
+    ],
+    [
+     "mcu trivia",
+     "+950%"
+    ],
+    [
+     "kids christmas trivia",
+     "+950%"
+    ],
+    [
+     "trivia navideña",
+     "+800%"
+    ],
+    [
+     "golden trivia show",
+     "+750%"
+    ],
+    [
+     "avengers trivia",
+     "+750%"
+    ],
+    [
+     "christmas movie trivia",
+     "+650%"
+    ],
+    [
+     "holiday trivia",
+     "+650%"
+    ],
+    [
+     "christmas",
+     "+600%"
+    ],
+    [
+     "trivia christmas",
+     "+600%"
+    ],
+    [
+     "christmas trivia for seniors",
+     "+600%"
+    ],
+    [
+     "christmas music",
+     "+550%"
+    ]
+   ]
+  },
+  "general knowledge quiz": {
+   "top": [
+    [
+     "quiz questions general knowledge",
+     "100"
+    ],
+    [
+     "general knowledge questions",
+     "98"
+    ],
+    [
+     "general knowledge quiz kids",
+     "62"
+    ],
+    [
+     "kids quiz",
+     "60"
+    ],
+    [
+     "trivia",
+     "57"
+    ],
+    [
+     "general knowledge trivia quiz",
+     "57"
+    ],
+    [
+     "general knowledge trivia",
+     "57"
+    ],
+    [
+     "trivia quiz",
+     "57"
+    ],
+    [
+     "quiz for kids",
+     "46"
+    ],
+    [
+     "quiz for kids general knowledge",
+     "45"
+    ],
+    [
+     "guess the",
+     "40"
+    ],
+    [
+     "pub quiz",
+     "35"
+    ],
+    [
+     "general knowledge pub quiz",
+     "35"
+    ],
+    [
+     "general knowledge quiz multiple choice",
+     "32"
+    ],
+    [
+     "general knowledge quiz uk",
+     "27"
+    ]
+   ],
+   "rising": [
+    [
+     "christmas quiz",
+     "+350%"
+    ],
+    [
+     "general knowledge quiz uk",
+     "+80%"
+    ],
+    [
+     "pub quiz",
+     "+40%"
+    ],
+    [
+     "general knowledge pub quiz",
+     "+40%"
+    ]
+   ]
+  },
+  "guess the": {
+   "top": [
+    [
+     "guess the song",
+     "100"
+    ],
+    [
+     "guess the country",
+     "31"
+    ],
+    [
+     "guess the movie",
+     "24"
+    ],
+    [
+     "guess the emoji",
+     "22"
+    ],
+    [
+     "guess the logo",
+     "22"
+    ],
+    [
+     "guess the game",
+     "19"
+    ],
+    [
+     "guess the player",
+     "17"
+    ],
+    [
+     "quiz",
+     "17"
+    ],
+    [
+     "guess the word",
+     "15"
+    ],
+    [
+     "guess the elo",
+     "12"
+    ],
+    [
+     "guess the animal",
+     "12"
+    ],
+    [
+     "guess the songs",
+     "11"
+    ],
+    [
+     "guess the flag",
+     "10"
+    ],
+    [
+     "guess the character",
+     "10"
+    ],
+    [
+     "guess the food",
+     "8"
+    ]
+   ],
+   "rising": [
+    [
+     "guess the christmas song",
+     "+300%"
+    ],
+    [
+     "guess the footballer quiz",
+     "+250%"
+    ],
+    [
+     "guess the christmas movie",
+     "+200%"
+    ],
+    [
+     "guess the marvel character",
+     "+110%"
+    ],
+    [
+     "guess the elo",
+     "+90%"
+    ],
+    [
+     "guess the cartoon character",
+     "+80%"
+    ],
+    [
+     "gothamchess guess the elo",
+     "+50%"
+    ],
+    [
+     "guess the footballer",
+     "+40%"
+    ]
+   ]
+  },
+  "which is bigger": {
+   "top": [
+    [
+     "which one is bigger",
+     "100"
+    ],
+    [
+     "which country is bigger",
+     "87"
+    ],
+    [
+     "which number is bigger",
+     "14"
+    ],
+    [
+     "which planet is bigger",
+     "11"
+    ],
+    [
+     "which circle is bigger",
+     "9"
+    ],
+    [
+     "which country is bigger quiz",
+     "8"
+    ],
+    [
+     "9.9 or 9.11 which is bigger",
+     "3"
+    ],
+    [
+     "which planet is bigger than sun",
+     "3"
+    ],
+    [
+     "which is bigger earth or moon",
+     "2"
+    ],
+    [
+     "which is bigger china or usa",
+     "1"
+    ]
+   ],
+   "rising": [
+    [
+     "which planet is bigger",
+     "Breakout"
+    ],
+    [
+     "which country is bigger quiz",
+     "Breakout"
+    ],
+    [
+     "9.9 or 9.11 which is bigger",
+     "Breakout"
+    ],
+    [
+     "which planet is bigger than sun",
+     "Breakout"
+    ],
+    [
+     "which is bigger earth or moon",
+     "Breakout"
+    ],
+    [
+     "which is bigger china or usa",
+     "Breakout"
+    ]
+   ]
+  }
+ },
+ "trendsError": null
 }
