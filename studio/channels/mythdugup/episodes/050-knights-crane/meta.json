@@ -1,0 +1,17 @@
+{
+ "title": "Knights Never Needed a Crane to Mount. Armour Was Light. #shorts",
+ "description": "Almost everyone has seen it: a knight in shining armour lowered onto his horse by a crane. Real knights did not need one. According to the Metropolitan Museum of Art, a complete suit of field armour usually weighed only 20 to 25 kg (45–55 lbs), and that weight was spread over the whole body. Most men-at-arms could put one foot in the stirrup and mount without help; at most a stool or a squire helped. Modern experiments show that a man in well-fitted armour can run, get up after a fall and move freely.\n\nWhere did the crane come from? The Met's arms and armor curators say it appears to have started as a joke in the late 19th century, spread through popular fiction and was immortalised in 1944 by the film 'Henry V'. Smithsonian Magazine adds there is little to no evidence for the practice.\n\nBusted: knights hoisted by crane.\nStill true: armour made moving harder work – a Leeds University study measured that walking in it cost about 2.3 times the energy.\n\nSources: The Metropolitan Museum of Art, 'Arms and Armor – Common Misconceptions and Frequently Asked Questions'; Smithsonian Magazine, 'Study Shows Knights Were Pretty Spry in Their Suits of Armor' (2016).\nAnimated in 3D with our own code (generic figures), narration is synthetic. Facts as of 28 Dec 2026.\n(Myth busted)",
+ "tags": ["knights", "medieval knights", "armour", "plate armor", "knight crane myth", "myth busted", "history myths", "middle ages", "medieval history", "3d animation", "history shorts"],
+ "lines": [
+  "You picture knights hoisted onto horses by a crane.",
+  "Wrong. Real knights jumped on by themselves.",
+  "A full suit of field armour weighed only twenty to twenty-five kilos, spread over the whole body.",
+  "Modern tests show a man in armour can still run, fall and get right back up.",
+  "So where's the crane from? Museum experts say it began as a joke, and a nineteen forty-four film made it famous.",
+  "Busted: crane knights. Still true: armour made every step harder work."
+ ],
+ "display": [[2, "twenty", "20"], [2, "to", "–"], [2, "twenty-five", "25"], [2, "kilos,", "kg,"], [4, "nineteen", "1944"], [4, "forty-four", ""]],
+ "gaps": [0.1, 0.3, 0.3, 0.35, 0.35, 0.4],
+ "tail": 1.2,
+ "music": {"style": "comic", "level": 0.95, "stop": [["L0.end", "L1"]]}
+}
