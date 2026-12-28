@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-28 00:02
+# Zuschauer-Kommentare – Stand 2026-12-28 06:20
 
-Letzte 21 Tage, ohne unsere eigenen. 122 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 117 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -45,12 +45,12 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## FRAGE (2)
 
-- 2026-12-27 · FFYzt0SxmVQ · @BIBIL_Meowl **[OFFEN]** · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAeve19kAoOq`  
+- 2026-12-27 · FFYzt0SxmVQ · @BIBIL_Meowl · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAeve19kAoOq`  
   „​@socrate00wait that not indonesia?“
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (37)
+## SCORE (35)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -122,22 +122,20 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5“
 - 2026-12-07 · Flag Quiz #15: Which One Is Luxembourg? Can You Ge · @MichaelkinAdelan · id `UgyABSgX9MGtLGLmNYd4AaABAg`  
   „5/5“
-- 2026-12-07 · Real or Fake Flag? #11 Spot the Real Morocco – Can · @Yoolplaybox · id `UgzzlvMO1jAZA5hcd_l4AaABAg`  
-  „4 out of 5“
-- 2026-12-07 · Upside Down Flag Quiz #4: Spot the Real Germany 🙃  · @anielle0629 · id `UgxLptZz4rC62CR8-yt4AaABAg`  
-  „4/4“
 
-## SONSTIGES (82)
+## SONSTIGES (79)
 
+- 2026-12-28 · wjDDipXnbcY · @ikliminiz **[OFFEN]** · id `UgyfAKbvBbUUDy5nUwd4AaABAg.AewU-MDcUhLAexCj1BmlPL`  
+  „​@CouldYouPassIt Your video is so cute! ❤“
 - 2026-12-27 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @DouaaSalhi-d2q **[OFFEN]** · id `UgyKw74kfKQzpmEFveF4AaABAg`  
   „“
 - 2026-12-27 · wjDDipXnbcY · @ikliminiz · id `UgyfAKbvBbUUDy5nUwd4AaABAg`  
   „“
 - 2026-12-27 · FFYzt0SxmVQ · @Imitalylolhi · id `UgwUeqREUtZEIn-ictN4AaABAg`  
   „Erm what…“
-- 2026-12-27 · FFYzt0SxmVQ · @socrate00 **[OFFEN]** · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAev_HE4BaYf`  
+- 2026-12-27 · FFYzt0SxmVQ · @socrate00 · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAev_HE4BaYf`  
   „They have the same flag“
-- 2026-12-27 · FFYzt0SxmVQ · @BIBIL_Meowl **[OFFEN]** · id `UgxH9Ozbn5LNWAptoMV4AaABAg`  
+- 2026-12-27 · FFYzt0SxmVQ · @BIBIL_Meowl · id `UgxH9Ozbn5LNWAptoMV4AaABAg`  
   „Bro is not monaco is indonesia😭“
 - 2026-12-27 · FFYzt0SxmVQ · @daveythedave **[OFFEN]** · id `UgyefwAg0gXAOKqMwIh4AaABAg`  
   „“
@@ -247,5 +245,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „She said the n word……..“
 - 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @UKYousuf-b6u · id `UgxjIyfostt2yJX-fgJ4AaABAg`  
   „Bhutan“
-- 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Pluzhvr2763 · id `UgwTj6XvFEff8zK3RlN4AaABAg`  
-  „It Bhutan 🇧🇹“

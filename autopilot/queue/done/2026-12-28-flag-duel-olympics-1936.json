@@ -73,7 +73,15 @@
      "q": "Olympics, 1936. Two teams march in. Which flag is Liechtenstein?",
      "a": "Left. But Haiti had the exact same flag!"
     },
-    "think": 2.0
+    "think": 2.0,
+    "start": 0.0,
+    "qAudio": "audio/flag-duel-olympics-1936/q1.mp3",
+    "aAudio": "audio/flag-duel-olympics-1936/a1.mp3",
+    "thinkStart": 5.29,
+    "reveal": 7.29,
+    "moveEnd": 7.99,
+    "aStart": 7.84,
+    "end": 10.27
    },
    {
     "level": "STORY",
@@ -91,8 +99,61 @@
      "q": "A year later, one of them changed. Which one is Liechtenstein now?",
      "a": "Right! It added a crown, the sign of a principality."
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 10.27,
+    "qAudio": "audio/flag-duel-olympics-1936/q2.mp3",
+    "aAudio": "audio/flag-duel-olympics-1936/a2.mp3",
+    "thinkStart": 13.91,
+    "reveal": 16.11,
+    "moveEnd": 16.81,
+    "aStart": 16.66,
+    "end": 19.91
    }
-  ]
+  ],
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 19.91
+ },
+ "guard": {
+  "stage": "vor dem Hochladen",
+  "at": "2026-12-28T06:21",
+  "status": "interner Hinweis",
+  "blocks": [],
+  "warnings": [
+   "Look „zwei-flaggen-duell“ hat 59 % der letzten 14 Tage"
+  ],
+  "metrics": {
+   "textaehnlichkeit": 0.04,
+   "aehnlichsteFolge": "2026-12-25-flag-zoom-4",
+   "neuheit": 0.71,
+   "bereitsBenutzteAufgaben": 0.0,
+   "lookAnteil14Tage": 0.59,
+   "erklaerwoerterJeRunde": 3.5
+  },
+  "note": "interne Einschätzung, keine Freigabe durch YouTube"
+ },
+ "qa": {
+  "lufs": -17.5,
+  "truePeak": -4.6,
+  "lra": 4.9,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 138.1,
+  "hasAudio": true,
+  "durationSec": 20.0,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-28T16:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "ZCN5Sbv4t9A",
+  "at": "2026-12-28T06:21"
  }
 }

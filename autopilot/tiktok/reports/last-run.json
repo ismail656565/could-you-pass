@@ -1,11 +1,17 @@
 {
- "at": "2026-12-27T17:18:06+00:00",
+ "at": "2026-12-28T06:21:12+00:00",
  "mode": "live",
  "stopped": false,
- "ingested": 0,
- "created": [],
+ "ingested": 1,
+ "created": [
+  {
+   "item": "flag-duel-olympics-1936",
+   "dueAt": "2026-12-28T16:00:00.000Z",
+   "status": "scheduled"
+  }
+ ],
  "planned": [],
- "queued": 0,
+ "queued": 1,
  "errors": [],
  "channel": {
   "isDisconnected": false,
@@ -15,16 +21,20 @@
  "rate": {
   "15m": {
    "remaining": 144,
-   "resetSec": 900
+   "resetSec": 899
   },
   "24h": {
-   "remaining": 583,
-   "resetSec": 76547
+   "remaining": 571,
+   "resetSec": 29559
   },
   "30d": {
-   "remaining": 612,
-   "resetSec": 1540193
+   "remaining": 600,
+   "resetSec": 1493205
+  },
+  "1m": {
+   "remaining": 29,
+   "resetSec": 60
   }
  },
- "requests": 6
+ "requests": 7
 }

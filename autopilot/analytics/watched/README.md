@@ -2,6 +2,7 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-28 | [Might be #smart #korean #testandlearn #learn #school #generalknowledge](xOeKzELeoM0.md) | Your.bummy.quizzes | 157,367 | 3.2 |
 | 2026-12-27 | [Guess the DESCENDANTS Cast by Their CHILDHOOD Photos 👶📸 Descendants Qu](P8vASujMz2A.md) | Quiz Phoenix | 27,486 | 4.0 |
 | 2026-12-27 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](w-E07hmpHks.md) | Quiz Daily | 6,589 | 3.4 |
 | 2026-12-26 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](39wIUwte8lU.md) | Quiz Daily | 7,044 | 3.6 |

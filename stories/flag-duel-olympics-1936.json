@@ -1,0 +1,76 @@
+{
+ "id": "flag-duel-olympics-1936",
+ "type": "flagduel",
+ "title": "Two Countries, One Flag",
+ "kicker": "BERLIN, 1936",
+ "hookLine": "",
+ "music": "longv3/bed.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "DID YOU KNOW IT?",
+ "outroSub": "FOLLOW FOR MORE FLAG STORIES",
+ "rounds": [
+  {
+   "level": "STORY",
+   "target": "LIECHTENSTEIN",
+   "a": {
+    "flag": "fake/li-1936",
+    "name": "Liechtenstein"
+   },
+   "b": {
+    "flag": "fake/li-1936",
+    "name": "Haiti"
+   },
+   "winner": "a",
+   "lines": {
+    "q": "Olympics, 1936. Two teams march in. Which flag is Liechtenstein?",
+    "a": "Left. But Haiti had the exact same flag!"
+   },
+   "think": 2.0,
+   "start": 0.0,
+   "qAudio": "audio/flag-duel-olympics-1936/q1.mp3",
+   "aAudio": "audio/flag-duel-olympics-1936/a1.mp3",
+   "thinkStart": 5.29,
+   "reveal": 7.29,
+   "moveEnd": 7.99,
+   "aStart": 7.84,
+   "end": 10.27
+  },
+  {
+   "level": "STORY",
+   "target": "LIECHTENSTEIN",
+   "a": {
+    "flag": "fake/li-1936",
+    "name": "Haiti"
+   },
+   "b": {
+    "flag": "li",
+    "name": "Liechtenstein"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "A year later, one of them changed. Which one is Liechtenstein now?",
+    "a": "Right! It added a crown, the sign of a principality."
+   },
+   "think": 2.2,
+   "start": 10.27,
+   "qAudio": "audio/flag-duel-olympics-1936/q2.mp3",
+   "aAudio": "audio/flag-duel-olympics-1936/a2.mp3",
+   "thinkStart": 13.91,
+   "reveal": 16.11,
+   "moveEnd": 16.81,
+   "aStart": 16.66,
+   "end": 19.91
+  }
+ ],
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 19.91
+}
