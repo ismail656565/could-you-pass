@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-28 17:49
+# Zuschauer-Kommentare – Stand 2026-12-28 18:55
 
-Letzte 21 Tage, ohne unsere eigenen. 115 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 116 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -116,9 +116,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @susanachan446 · id `UgzuCTMzgTg3wKSLSUh4AaABAg`  
   „5/5“
 
-## SONSTIGES (79)
+## SONSTIGES (80)
 
-- 2026-12-28 · Inx5OR9_kKU · @Zuhaad-q5f **[OFFEN]** · id `Ugy3EpRNjNr7yxRCEnF4AaABAg`  
+- 2026-12-28 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @James-r2o **[OFFEN]** · id `UgwRuhff0YC7JkOzVL14AaABAg`  
+  „Portugal“
+- 2026-12-28 · Inx5OR9_kKU · @Zuhaad-q5f · id `Ugy3EpRNjNr7yxRCEnF4AaABAg`  
   „Me when Norway said ur under arrest“
 - 2026-12-28 · xSjK2eqssks · @iliyaehrenburg2374 **[OFFEN]** · id `UgyVC12dfD2ChiLQurp4AaABAg`  
   „A vingança viria com T-34 em 1944, com as bênçãos de... Stalin. 😊“
@@ -236,5 +238,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Bhutan“
 - 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @ThakshilaPriyadarshani-u1l · id `UgwoUS7Tuj8jdcsRq9t4AaABAg`  
   „Its bhutan“
-- 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @elsiebenitez4117 **[OFFEN]** · id `Ugzltt6H9JJZnd3fhsJ4AaABAg`  
-  „“
