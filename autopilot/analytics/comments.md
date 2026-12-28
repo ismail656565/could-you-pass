@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-27 19:52
+# Zuschauer-Kommentare – Stand 2026-12-28 00:02
 
-Letzte 21 Tage, ohne unsere eigenen. 122 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 122 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -129,6 +129,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (82)
 
+- 2026-12-27 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @DouaaSalhi-d2q **[OFFEN]** · id `UgyKw74kfKQzpmEFveF4AaABAg`  
+  „“
+- 2026-12-27 · wjDDipXnbcY · @ikliminiz · id `UgyfAKbvBbUUDy5nUwd4AaABAg`  
+  „“
 - 2026-12-27 · FFYzt0SxmVQ · @Imitalylolhi · id `UgwUeqREUtZEIn-ictN4AaABAg`  
   „Erm what…“
 - 2026-12-27 · FFYzt0SxmVQ · @socrate00 **[OFFEN]** · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAev_HE4BaYf`  
@@ -245,7 +249,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Bhutan“
 - 2026-12-13 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Pluzhvr2763 · id `UgwTj6XvFEff8zK3RlN4AaABAg`  
   „It Bhutan 🇧🇹“
-- 2026-12-13 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @BaatarBatchimeg-l8m · id `Ugxl9jlxXXK0Tekns-d4AaABAg`  
-  „🎉🐮🐷🐖🐖🦛🐷🐖😊“
-- 2026-12-13 · Flag Quiz #20: Which One Is Malta? Can You Get 4/4 · @KurtRussellMCamama **[OFFEN]** · id `UgzeieSJdNru9PFhcvl4AaABAg`  
-  „“
