@@ -8,19 +8,21 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 23 | 164 | 55.45 | 15 | 0 | – | – | ja |
-| Short | 48h | 23 | 201 | 55.45 | 13 | 0 | – | – | ja |
-| Short | 7d | 21 | 370 | 57.32 | 13 | 0 | – | – | ja |
-| Short | 28d | 2 | 489 | 51.21 | 14 | 0.5 | – | – | nein |
+| Short | 24h | 24 | 167 | 56.84 | 15 | 0 | – | – | ja |
+| Short | 48h | 24 | 193 | 56.13 | 14 | 0 | – | – | ja |
+| Short | 7d | 22 | 285.5 | 57.02 | 13.5 | 0 | – | – | ja |
+| Short | 28d | 3 | 180 | 56.71 | 16 | 0 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 94 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, EXT_URL 0 %, SUBSCRIBER 0 %, NO_LINK_OTHER 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 94 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, EXT_URL 0 %, NO_LINK_OTHER 0 %, YT_CHANNEL 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Those Squiggles in Your Eye Are Real. You're Seein | 24h | 96 | 11.2 s (−13.3) | Light throws their shadows onto your retina. You're seeing the shadows. |
-| Those Squiggles in Your Eye Are Real. You're Seein | 24h | 96 | 6.8 s (−10.0) | They're real. Tiny strands, inside the clear gel of your eye. |
+| Your Fingers Don't Wrinkle Because They're Soaked. | 24h | 1085 | 5.0 s (−6.1) | Signals from your nervous system squeeze the blood vessels in your fingertips. |
+| Your Fingers Don't Wrinkle Because They're Soaked. | 24h | 1085 | 1.2 s (−2.4) | Your fingers wrinkle in the bath. It's not the water. |
+| Those Squiggles in Your Eye Are Real. You're Seein | 48h | 132 | 11.2 s (−8.9) | Light throws their shadows onto your retina. You're seeing the shadows. |
+| Those Squiggles in Your Eye Are Real. You're Seein | 48h | 132 | 1.0 s (−6.7) | Look at something bright. See tiny squiggles floating? |
 | You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 48h | 449 | 6.0 s (−8.9) | The orange is a pigment called beta-carotene. It slides down into your stomach. |
 | You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 48h | 449 | 1.0 s (−2.4) | You eat a carrot. Now follow the orange. |
 | Your Body Glows in the Dark. Your Eyes Just Can't  | 48h | 777 | 5.1 s (−5.6) | But the light is about a thousand times too faint for your eyes. |
@@ -29,8 +31,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | You Eat a Hot Chili. Here's Where the Burn Goes. 🌶 | 48h | 111 | 7.8 s (−8.7) | But nothing is really hot. It's a fake fire alarm. |
 | About 8% of Your DNA Came From Ancient Viruses. 🧬  | 48h | 136 | 1.4 s (−5.6) | Part of your DNA isn't really yours. |
 | About 8% of Your DNA Came From Ancient Viruses. 🧬  | 48h | 136 | 7.4 s (−5.6) | Millions of years ago, viruses infected the eggs and sperm of our ancestors. |
-| A Bee Stings You. Here's Where the Venom Goes. 🐝 # | 48h | 26 | 8.7 s (−10.0) | Tiny barbs work it deeper into your skin, like a one-way hook. |
-| A Bee Stings You. Here's Where the Venom Goes. 🐝 # | 48h | 26 | 1.4 s (−10.0) | A bee stings you. Its stinger stays in. |
+| A Bee Stings You. Here's Where the Venom Goes. 🐝 # | 7d | 27 | 13.4 s (−9.1) | About half the venom is melittin. It punches holes in your cells. That's the burn. |
+| A Bee Stings You. Here's Where the Venom Goes. 🐝 # | 7d | 27 | 7.0 s (−9.1) | Tiny barbs work it deeper into your skin, like a one-way hook. |
 | Your Heart Started Beating Smaller Than a Rice Gra | 7d | 67 | 5.3 s (−8.8) | About twenty-two days in, a tiny tube began to twitch. |
 | Your Heart Started Beating Smaller Than a Rice Gra | 7d | 67 | 1.2 s (−8.8) | Your heart started beating when you were smaller than a grain of rice. |
 | Tiny Mites Live in Your Face. They Come Out at Nig | 7d | 106 | 5.0 s (−10.7) | At night, they crawl out of your pores to mate. |
@@ -57,8 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Your Stomach Is Digesting Itself. Right Now. 🔥 #sh | 7d | 416 | 1.1 s (−3.6) | Right now, your stomach is trying to digest itself. |
 | In Space, Your Muscles Start Vanishing. Up to 20%  | 7d | 188 | 4.6 s (−12.3) | Up to a fifth of them. In under two weeks. |
 | In Space, Your Muscles Start Vanishing. Up to 20%  | 7d | 188 | 9.2 s (−7.4) | Without gravity, your legs and back don't have to hold you up anymore. |
-| How a Cut Becomes a Scar. It Never Fully Heals. 🩹  | 7d | 584 | 8.4 s (−8.3) | First, platelets plug the cut. Then white blood cells clean it out for days. |
-| How a Cut Becomes a Scar. It Never Fully Heals. 🩹  | 7d | 584 | 4.6 s (−6.4) | But the patch they build is weaker. Forever. |
 
 ## Hypothesen
 

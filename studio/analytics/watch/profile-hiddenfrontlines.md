@@ -8,10 +8,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 24 | 237 | 51.02 | 15 | 0 | – | – | ja |
-| Short | 48h | 22 | 278.5 | 49.8 | 14.5 | 0 | – | – | ja |
-| Short | 7d | 19 | 293 | 50.26 | 14 | 0 | – | – | ja |
-| Short | 28d | 2 | 50.5 | 67.3 | 22 | 0.5 | – | – | nein |
+| Short | 24h | 25 | 254 | 51.37 | 15 | 0 | – | – | ja |
+| Short | 48h | 23 | 280 | 50.23 | 15 | 0 | – | – | ja |
+| Short | 7d | 20 | 286.5 | 49.81 | 14 | 0 | – | – | ja |
+| Short | 28d | 3 | 62 | 62.1 | 19 | 0 | – | – | nein |
 | Lang | 24h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 | Lang | 48h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 | Lang | 7d | 1 | 0 | 0 | 0 | 0 | – | – | nein |
@@ -22,16 +22,18 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 24h | 945 | 4.5 s (−6.4) | So he marched up and down the beach, playing the bagpipes, under fire. |
-| The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 24h | 945 | 1.4 s (−3.7) | His commander told him: play. |
+| He Picked Up a Burning Bomb With His Bare Hands. # | 24h | 765 | 7.0 s (−5.3) | Smoke hid everything. The pilot couldn't see, and the bomber was diving. |
+| He Picked Up a Burning Bomb With His Bare Hands. # | 24h | 765 | 1.4 s (−2.6) | The bomb was burning. Inside the plane. |
+| The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 48h | 950 | 4.5 s (−6.3) | So he marched up and down the beach, playing the bagpipes, under fire. |
+| The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 48h | 950 | 1.4 s (−3.6) | His commander told him: play. |
 | Enemy Soldiers Knocked on Her Door. She Let Them A | 48h | 915 | 4.8 s (−6.1) | Her son later said she told them: no shooting here tonight. Weapons stay outside. |
 | Enemy Soldiers Knocked on Her Door. She Let Them A | 48h | 915 | 1.2 s (−4.6) | Three American soldiers. Then four Germans. One tiny cabin. |
 | He Designed the AK-47. He Wished It Had Been a Law | 48h | 116 | 6.5 s (−6.1) | Years later, he told reporters he would rather have invented something to help farmers. |
 | He Designed the AK-47. He Wished It Had Been a Law | 48h | 116 | 1.1 s (−6.1) | He wished his rifle had been a lawnmower. |
 | The Germans Demanded Surrender. He Answered With O | 48h | 213 | 7.0 s (−8.0) | Four Germans had walked up under white flags, carrying a typed demand. |
 | The Germans Demanded Surrender. He Answered With O | 48h | 213 | 26.9 s (−6.0) | The town held, until American tanks broke through on December twenty-sixth. |
-| Russia Built a Tank With 9-Metre Wheels. It Got St | 48h | 277 | 4.8 s (−17.8) | Each front wheel was about nine metres high. |
-| Russia Built a Tank With 9-Metre Wheels. It Got St | 48h | 277 | 9.5 s (−4.5) | In August nineteen fifteen, the giant rolled out for its first trial. |
+| Russia Built a Tank With 9-Metre Wheels. It Got St | 7d | 280 | 4.8 s (−17.8) | Each front wheel was about nine metres high. |
+| Russia Built a Tank With 9-Metre Wheels. It Got St | 7d | 280 | 9.5 s (−4.5) | In August nineteen fifteen, the giant rolled out for its first trial. |
 | Everyone Tried to Escape Auschwitz. He Got Himself | 7d | 218 | 5.3 s (−9.6) | He let himself be caught in a street round-up. On purpose. |
 | Everyone Tried to Escape Auschwitz. He Got Himself | 7d | 218 | 1.6 s (−5.8) | Everyone wanted out of Auschwitz. He got himself sent in. |
 | A Wounded Cat Kept a Trapped Warship Going. He Got | 7d | 57 | 6.1 s (−18.8) | Burns on his face, shrapnel in his legs. He went back to work anyway. |
@@ -60,8 +62,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | On D-Day, Britain Dropped Fake Soldiers From the S | 7d | 100 | 1.2 s (−10.0) | These paratroopers were made of sacks. |
 | The 4-Pound Dog Who Saved Soldiers 3 Days of Diggi | 7d | 1015 | 4.8 s (−5.1) | Seventy feet long. Eight inches wide. Partly filled with dirt. |
 | The 4-Pound Dog Who Saved Soldiers 3 Days of Diggi | 7d | 1015 | 1.1 s (−2.3) | Engineers sent a tiny dog into a buried pipe. |
-| The German Ace Who Spared a Dying Enemy Bomber #sh | 7d | 993 | 4.5 s (−5.6) | The bomber was full of holes. Its tail gunner was dead. Men inside were wounded. |
-| The German Ace Who Spared a Dying Enemy Bomber #sh | 7d | 993 | 10.6 s (−3.9) | So the German pilot flew alongside it, and guided it past the guns on the coast. |
 
 ## Hypothesen
 

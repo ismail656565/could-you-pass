@@ -8,10 +8,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 33 | 432 | 81.97 | 24 | 0 | – | – | ja |
-| Short | 48h | 32 | 464 | 81.33 | 23 | 0 | – | – | ja |
-| Short | 7d | 27 | 446 | 80.52 | 22 | 0 | – | – | ja |
-| Short | 28d | 1 | 90 | 84.37 | 20 | 1 | – | – | nein |
+| Short | 24h | 34 | 431.5 | 82.24 | 23.5 | 0 | – | – | ja |
+| Short | 48h | 33 | 477 | 81.52 | 24 | 0 | – | – | ja |
+| Short | 7d | 28 | 450 | 80.48 | 23 | 0 | – | – | ja |
+| Short | 28d | 2 | 295 | 76.5 | 21 | 0.5 | – | – | nein |
 
 **Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 93 %, YT_SEARCH 6 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 1 %, SUBSCRIBER 0 %, EXT_URL 0 %
 
@@ -19,8 +19,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Stare at This Purple Star for 20 Seconds. Then Loo | 24h | 1388 | 1.4 s (−8.3) | Stare at the dot in the star. Don't blink. |
-| Stare at This Purple Star for 20 Seconds. Then Loo | 24h | 1388 | 4.9 s (−4.3) | Stare at the dot in the star. Don't blink. |
+| Can You Make the Revolving Door Spin Backwards? Sp | 24h | 341 | 2.1 s (−4.8) | Make it spin the other way. Just with your mind. |
+| Can You Make the Revolving Door Spin Backwards? Sp | 24h | 341 | 12.8 s (−4.1) | Look at the middle. Now flip it. |
+| Stare at This Purple Star for 20 Seconds. Then Loo | 48h | 1395 | 1.4 s (−8.6) | Stare at the dot in the star. Don't blink. |
+| Stare at This Purple Star for 20 Seconds. Then Loo | 48h | 1395 | 4.9 s (−4.3) | Stare at the dot in the star. Don't blink. |
 | Stare at This Orange Penguin for 20 Seconds. Then  | 48h | 451 | 1.4 s (−10.2) | Stare at the dot on the penguin. Don't blink. |
 | Stare at This Orange Penguin for 20 Seconds. Then  | 48h | 451 | 5.0 s (−6.1) | Stare at the dot on the penguin. Don't blink. |
 | Stare at This Red Candy Cane for 20 Seconds. Then  | 48h | 1012 | 1.4 s (−10.8) | Stare at the dot on the candy cane. Don't blink. |
@@ -29,8 +31,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Stairs Going Up or Down? What Did You See First? # | 48h | 1039 | 9.9 s (−1.9) | What did you see first? Stairs going up, or hanging down? |
 | Can You Make the Ferris Wheel Spin Backwards? Spin | 48h | 1004 | 4.6 s (−2.7) | Make the wheel spin the other way. Just with your mind. |
 | Can You Make the Ferris Wheel Spin Backwards? Spin | 48h | 1004 | 1.2 s (−2.7) | Make the wheel spin the other way. Just with your mind. |
-| Stare at This Orange Snowflake for 20 Seconds. The | 48h | 443 | 1.4 s (−8.7) | Stare at the dot in the snowflake. Don't blink. |
-| Stare at This Orange Snowflake for 20 Seconds. The | 48h | 443 | 28.4 s (−3.7) | Now look at the white. What colour is the snowflake now? |
+| Stare at This Orange Snowflake for 20 Seconds. The | 7d | 454 | 1.4 s (−8.6) | Stare at the dot in the snowflake. Don't blink. |
+| Stare at This Orange Snowflake for 20 Seconds. The | 7d | 454 | 28.4 s (−3.7) | Now look at the white. What colour is the snowflake now? |
 | Stare at This Green Tree for 20 Seconds. Then Look | 7d | 1489 | 1.4 s (−8.3) | Stare at the dot on the tree. Don't blink. |
 | Stare at This Green Tree for 20 Seconds. Then Look | 7d | 1489 | 4.8 s (−4.0) | Stare at the dot on the tree. Don't blink. |
 | Stare at This Blue Cat for 20 Seconds. Then Look a | 7d | 1457 | 1.4 s (−9.7) | Stare at the dot on the cat. Don't blink. |
@@ -57,8 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 7d | 343 | 9.5 s (−5.3) | – |
 | Stare at This Lightbulb for 20 Seconds, Then Look  | 7d | 440 | 1.5 s (−6.9) | Stare at the dot on the bulb. Don't blink. |
 | Stare at This Lightbulb for 20 Seconds, Then Look  | 7d | 440 | 31.5 s (−5.8) | Your eyes got tired of the bright light. Blink. It's gone. Now look again. |
-| Which Yellow Dot Disappears? Percept Lab #005 👁️ # | 7d | 231 | 9.2 s (−7.4) | – |
-| Which Yellow Dot Disappears? Percept Lab #005 👁️ # | 7d | 231 | 1.5 s (−4.2) | – |
 
 ## Hypothesen
 

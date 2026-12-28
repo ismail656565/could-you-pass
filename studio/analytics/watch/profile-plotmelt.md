@@ -8,19 +8,19 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 31 | 331 | 78.22 | 15 | 0 | – | – | ja |
-| Short | 48h | 31 | 380 | 79.95 | 16 | 0 | – | – | ja |
-| Short | 7d | 32 | 291 | 75.22 | 15 | 0 | – | – | ja |
-| Short | 28d | 2 | 1255 | 88.77 | 19.5 | 2 | – | – | nein |
+| Short | 24h | 32 | 248.5 | 76.98 | 15 | 0 | – | – | ja |
+| Short | 48h | 32 | 397 | 80 | 15.5 | 0 | – | – | ja |
+| Short | 7d | 33 | 414 | 78.75 | 15 | 0 | – | – | ja |
+| Short | 28d | 3 | 1241 | 94.99 | 21 | 2 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 97 %, YT_SEARCH 3 %, YT_OTHER_PAGE 0 %, YT_CHANNEL 0 %, RELATED_VIDEO 0 %, EXT_URL 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 96 %, YT_SEARCH 3 %, YT_OTHER_PAGE 0 %, YT_CHANNEL 0 %, RELATED_VIDEO 0 %, EXT_URL 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| When the Patch Notes Nerf Your Favourite Sword #sh | 24h | 750 | 4.3 s (−3.9) | Now it's a butter knife. Three damage. |
-| When the Patch Notes Nerf Your Favourite Sword #sh | 24h | 750 | 10.4 s (−2.3) | Next patch: the slime got buffed. |
+| When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 4.3 s (−3.8) | Now it's a butter knife. Three damage. |
+| When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 10.4 s (−2.2) | Next patch: the slime got buffed. |
 | ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 7.8 s (−4.8) | Then the whole playground joined in. Then the bus driver. |
 | ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 18.2 s (−2.5) | And from inside a snowman, the principal announced: snow day. |
 | When You Level Up and Every Enemy Levels Up Too #s | 48h | 1009 | 5.3 s (−3.0) | Then the tiny slime outside started glowing. Level fifty. |
@@ -29,8 +29,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | The Hamster Got Out ONCE. The Whole School Is LOOK | 48h | 1007 | 5.7 s (−4.9) | Peanut was gone. The whole class searched under every desk. |
 | When the Final Boss Is the Training Dummy #shorts | 48h | 380 | 17.3 s (−11.8) | It hit me once. Four hundred and one. |
 | When the Final Boss Is the Training Dummy #shorts | 48h | 380 | 7.6 s (−4.9) | A giant training dummy. With a crown. And a list. |
-| When All Your Loot Drops Next to the Boss #shorts | 48h | 709 | 4.5 s (−4.6) | I respawned in shorts. With a spoon. |
-| When All Your Loot Drops Next to the Boss #shorts | 48h | 709 | 1.4 s (−2.7) | I lost. And all my loot dropped right at the boss. |
+| When All Your Loot Drops Next to the Boss #shorts | 7d | 710 | 4.5 s (−4.6) | I respawned in shorts. With a spoon. |
+| When All Your Loot Drops Next to the Boss #shorts | 7d | 710 | 1.4 s (−2.7) | I lost. And all my loot dropped right at the boss. |
 | When Your Co-op Partner Opens Every Chest First #s | 7d | 496 | 5.3 s (−7.7) | Chest two. Chest three. My hand was always one second late. |
 | When Your Co-op Partner Opens Every Chest First #s | 7d | 496 | 18.2 s (−3.6) | Wick opened it like a chest. Oh, found something! |
 | The New Kid Sneezed ONCE. School Got EVACUATED. 🤣  | 7d | 1499 | 5.0 s (−5.5) | Achoo! Every worksheet in the room took off. |
