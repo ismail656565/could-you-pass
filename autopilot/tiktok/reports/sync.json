@@ -1,38 +1,22 @@
 {
- "at": "2026-12-27T21:04:02+00:00",
- "checked": 20,
- "missing": [
-  {
-   "youtube": "Inx5OR9_kKU",
-   "title": "What If Straight Borders Were Illegal? 📏🚨 #shorts",
-   "file": "films-ball-20261226-1128"
-  }
- ],
+ "at": "2026-12-28T13:44:04+00:00",
+ "checked": 19,
+ "missing": [],
  "problems": [],
  "retried": [],
- "scheduled": [
-  {
-   "item": "yt-Inx5OR9_kKU",
-   "dueAt": "2026-12-28T11:00:00.000Z",
-   "status": "scheduled"
-  }
- ],
+ "scheduled": [],
  "rate": {
   "15m": {
    "remaining": 144,
-   "resetSec": 897
+   "resetSec": 899
   },
   "24h": {
-   "remaining": 577,
-   "resetSec": 62983
+   "remaining": 565,
+   "resetSec": 2988
   },
   "30d": {
-   "remaining": 606,
-   "resetSec": 1526628
-  },
-  "1m": {
-   "remaining": 29,
-   "resetSec": 60
+   "remaining": 594,
+   "resetSec": 1466633
   }
  },
  "live": [
@@ -48,6 +32,13 @@
    "title": "Everyone Blamed Russia. The Guilty One Was Tiny 🛗 #shorts",
    "tiktokVideoId": "7723937193449901351",
    "url": "https://tiktok.com/@couldyoupass.quiz/video/7723937193449901351",
+   "public": true
+  },
+  {
+   "youtube": "Inx5OR9_kKU",
+   "title": "What If Straight Borders Were Illegal? 📏🚨 #shorts",
+   "tiktokVideoId": "7724308562851188007",
+   "url": "https://tiktok.com/@couldyoupass.quiz/video/7724308562851188007",
    "public": true
   },
   {
