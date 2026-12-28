@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-28 18:55
+# Zuschauer-Kommentare – Stand 2026-12-28 19:58
 
-Letzte 21 Tage, ohne unsere eigenen. 116 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 116 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -45,7 +45,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (34)
+## SCORE (33)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -113,11 +113,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-12-08 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @TuanDungNguyen-r9s · id `UgwCk05OaSbEG726zz14AaABAg`  
   „5/5“
-- 2026-12-07 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @susanachan446 · id `UgzuCTMzgTg3wKSLSUh4AaABAg`  
-  „5/5“
 
-## SONSTIGES (80)
+## SONSTIGES (81)
 
+- 2026-12-28 · FpmPNqKl62U · @mateoendrinal7730 **[OFFEN]** · id `UgwxNnSoAl5mJg-Gr3N4AaABAg`  
+  „Muerte a UK y USA“
 - 2026-12-28 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @James-r2o **[OFFEN]** · id `UgwRuhff0YC7JkOzVL14AaABAg`  
   „Portugal“
 - 2026-12-28 · Inx5OR9_kKU · @Zuhaad-q5f · id `Ugy3EpRNjNr7yxRCEnF4AaABAg`  
@@ -236,5 +236,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Broly did you said tygo instead of Togo“
 - 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Tristandelossantos2017 · id `Ugy5CRgGOd-YcH8VkRN4AaABAg`  
   „Bhutan“
-- 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @ThakshilaPriyadarshani-u1l · id `UgwoUS7Tuj8jdcsRq9t4AaABAg`  
-  „Its bhutan“
