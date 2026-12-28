@@ -19,6 +19,8 @@ import {MomDad, type MomDadStory} from './MomDad';
 import momDadDemo from '../stories/mom-or-dad-demo.json';
 import {FlashlightFlag, type FlashlightStory} from './FlashlightFlag';
 import {FlagStory, type FlagStoryProps} from './FlagStory';
+import {FlagMistake, type FlagMistakeStory} from './FlagMistake';
+import flagMistakeDemo from '../stories/flagmistake-test-1.json';
 import flagStoryDemo from '../stories/flagstory-test-ph.json';
 import flashlightDemo from '../stories/flashlight-test-1.json';
 import {FlagLadder, ladderDuration, type LadderStory} from './FlagLadder';
@@ -160,6 +162,18 @@ export const RemotionRoot: React.FC = () => {
       })}
     />
     <Composition id="TrueSizeThumb" component={TrueSizeThumb} width={1280} height={720} fps={FPS} durationInFrames={1} defaultProps={mapLie as unknown as TrueSizeStory} />
+    <Composition
+      id="FlagMistake"
+      component={FlagMistake}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={Math.ceil((flagMistakeDemo as unknown as FlagMistakeStory).durationInSeconds * FPS)}
+      defaultProps={flagMistakeDemo as unknown as FlagMistakeStory}
+      calculateMetadata={({props}) => ({
+        durationInFrames: Math.ceil(props.durationInSeconds * FPS),
+      })}
+    />
     <Composition
       id="FlagStory"
       component={FlagStory}
