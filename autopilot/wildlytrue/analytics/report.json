@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-27T18:17",
+ "fetched": "2026-12-28T14:19",
  "channel": "WILDLY TRUE",
- "subscribers": "62",
+ "subscribers": "65",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 9531,
-    "engagedViews": 3962
+    "views": 9623,
+    "engagedViews": 4011
    },
    {
     "country": "GB",
@@ -83,23 +83,23 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 14113,
-    "engagedViews": 5098
+    "views": 14269,
+    "engagedViews": 5158
    },
    {
     "deviceType": "TABLET",
-    "views": 2682,
-    "engagedViews": 1089
+    "views": 2699,
+    "engagedViews": 1098
    },
    {
     "deviceType": "TV",
-    "views": 2035,
-    "engagedViews": 1025
+    "views": 2097,
+    "engagedViews": 1054
    },
    {
     "deviceType": "DESKTOP",
-    "views": 774,
-    "engagedViews": 390
+    "views": 793,
+    "engagedViews": 398
    }
   ],
   "ageGroups": [
@@ -135,13 +135,85 @@
  },
  "videos": [
   {
+   "id": "_CDd0w2qieY",
+   "title": "Fire Sprinklers Don't All Go Off. A Tiny Glass Decides 🔥💧 #shorts",
+   "published": "2026-12-28T14:00:28Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 41,
+   "publicViews": "1",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
+   "id": "Xg6-af9Z4lE",
+   "title": "How a Gas Pump Knows When to Stop ⛽ #shorts",
+   "published": "2026-12-27T21:50:34Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 45,
+   "publicViews": "1030",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
+   "id": "PqdMG9k6dNA",
+   "title": "This Road Has No Eyes. It Feels Your Metal 🚦🧲 #shorts",
+   "published": "2026-12-27T21:23:31Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 44,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "93gV7rFkSdw",
    "title": "The Teddy Bear Is Named After a Real Hunting Trip 🧸 #shorts",
    "published": "2026-12-27T17:00:32Z",
    "retention": [],
    "trafficSources": {},
    "durationSec": 31,
-   "publicViews": "25",
+   "publicViews": "42",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -189,7 +261,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 48,
-   "publicViews": "191",
+   "publicViews": "317",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -237,7 +309,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 40,
-   "publicViews": "1114",
+   "publicViews": "1119",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -261,7 +333,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "65",
+   "publicViews": "86",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -285,7 +357,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 47,
-   "publicViews": "851",
+   "publicViews": "960",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -306,33 +378,8 @@
    "id": "nwQ1NMtimEk",
    "title": "Snowflake Arms Never Talk, Yet They Grow Alike ❄️ #shorts",
    "published": "2026-12-26T01:49:30Z",
-   "retention": [],
    "trafficSources": {},
    "durationSec": 42,
-   "publicViews": "0",
-   "status": {
-    "privacyStatus": "private",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   }
-  },
-  {
-   "id": "_CDd0w2qieY",
-   "title": "Fire Sprinklers Don't All Go Off. A Tiny Glass Decides 🔥💧 #shorts",
-   "published": "2026-12-26T01:49:27Z",
-   "retention": [],
-   "trafficSources": {},
-   "durationSec": 41,
    "publicViews": "0",
    "status": {
     "privacyStatus": "private",
@@ -354,7 +401,6 @@
    "id": "iOlnmxY_vkI",
    "title": "Something in Your Watch Shakes 32,768 Times a Second",
    "published": "2026-12-25T21:50:46Z",
-   "retention": [],
    "trafficSources": {},
    "durationSec": 247,
    "publicViews": "1",
@@ -424,9 +470,21 @@
    "id": "cOclG32a5m4",
    "title": "Atari's Name Is a Warning From a Much Older Game ⚫ #shorts",
    "published": "2026-12-25T17:00:38Z",
-   "trafficSources": {},
+   "views": 228,
+   "engagedViews": 89,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 52.1,
+   "likes": 5,
+   "comments": 0,
+   "subscribersGained": 0,
+   "trafficSources": {
+    "SHORTS": 216,
+    "YT_SEARCH": 6,
+    "YT_OTHER_PAGE": 6,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 26,
-   "publicViews": "310",
+   "publicViews": "314",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -441,28 +499,22 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.39
   },
   {
    "id": "TJXvpfVlOO0",
    "title": "What If the Sun Vanished? You'd Have 8 Minutes. ☀️ #shorts",
    "published": "2026-12-24T17:00:12Z",
-   "views": 1382,
-   "engagedViews": 632,
-   "averageViewDuration": 29,
-   "averageViewPercentage": 96.93,
-   "likes": 2,
+   "views": 1438,
+   "engagedViews": 659,
+   "averageViewDuration": 28,
+   "averageViewPercentage": 95.44,
+   "likes": 3,
    "comments": 2,
    "subscribersGained": 0,
-   "trafficSources": {
-    "SHORTS": 1325,
-    "YT_SEARCH": 56,
-    "YT_OTHER_PAGE": 1,
-    "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 0
-   },
    "durationSec": 30,
-   "publicViews": "1468",
+   "publicViews": "1473",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -478,27 +530,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.457
+   "engagedShare": 0.458
   },
   {
    "id": "N6Ns5Wm8m5c",
    "title": "SEGA's Name Started on Military Bases 🎮 #shorts",
    "published": "2026-12-23T17:00:14Z",
-   "views": 77,
-   "engagedViews": 20,
+   "views": 88,
+   "engagedViews": 25,
    "averageViewDuration": 16,
-   "averageViewPercentage": 62.6,
+   "averageViewPercentage": 61.6,
    "likes": 0,
    "comments": 1,
    "subscribersGained": 0,
-   "trafficSources": {
-    "SHORTS": 70,
-    "YT_SEARCH": 6,
-    "YT_OTHER_PAGE": 1,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 26,
-   "publicViews": "88",
+   "publicViews": "89",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -514,16 +560,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.26
+   "engagedShare": 0.284
   },
   {
    "id": "zZLD_0asras",
    "title": "This Bird Sleeps While Flying. Half Its Brain at a Time. 🐦 #shorts",
    "published": "2026-12-22T17:00:35Z",
-   "views": 42,
-   "engagedViews": 13,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 54.400000000000006,
+   "views": 44,
+   "engagedViews": 14,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 51.46999999999999,
    "likes": 0,
    "comments": 1,
    "subscribersGained": 0,
@@ -544,16 +590,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.31
+   "engagedShare": 0.318
   },
   {
    "id": "UP9-kkVjgiw",
    "title": "Tetris Is Named After a Number and a Sport 🧱 #shorts",
    "published": "2026-12-21T17:00:02Z",
-   "views": 13,
-   "engagedViews": 4,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 62.470000000000006,
+   "views": 14,
+   "engagedViews": 5,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 49.98,
    "likes": 0,
    "comments": 1,
    "subscribersGained": 0,
@@ -574,7 +620,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.308
+   "engagedShare": 0.357
   },
   {
    "id": "WcEE8izzxfg",
@@ -610,10 +656,10 @@
    "id": "bC-4UMHQTrk",
    "title": "Princess Zelda Was Named After a Real Woman 👑 #shorts",
    "published": "2026-12-19T17:00:09Z",
-   "views": 1091,
-   "engagedViews": 384,
+   "views": 1093,
+   "engagedViews": 385,
    "averageViewDuration": 14,
-   "averageViewPercentage": 57.00999999999999,
+   "averageViewPercentage": 57.3,
    "likes": 23,
    "comments": 1,
    "subscribersGained": 2,
@@ -768,7 +814,7 @@
    "comments": 1,
    "subscribersGained": 2,
    "durationSec": 29,
-   "publicViews": "672",
+   "publicViews": "673",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1000,10 +1046,10 @@
    "id": "XKI50NCoSwE",
    "title": "5 Animals That Freeze Solid and Come Back to Life 🧊 #shorts",
    "published": "2026-12-06T17:00:36Z",
-   "views": 600,
-   "engagedViews": 226,
+   "views": 603,
+   "engagedViews": 227,
    "averageViewDuration": 27,
-   "averageViewPercentage": 69.33,
+   "averageViewPercentage": 69.46,
    "likes": 4,
    "comments": 1,
    "subscribersGained": 0,
@@ -1024,7 +1070,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.377
+   "engagedShare": 0.376
   },
   {
    "id": "05_Y_Gvgj98",
@@ -1420,15 +1466,15 @@
    "id": "7bfUY-R0l_0",
    "title": "This Bridge Collapsed. The Only Victim Was a Dog. #shorts",
    "published": "2026-10-15T19:01:24Z",
-   "views": 149,
-   "engagedViews": 81,
+   "views": 151,
+   "engagedViews": 82,
    "averageViewDuration": 20,
-   "averageViewPercentage": 76.19,
+   "averageViewPercentage": 75.49,
    "likes": 1,
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 27,
-   "publicViews": "152",
+   "publicViews": "154",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1444,7 +1490,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.544
+   "engagedShare": 0.543
   },
   {
    "id": "Jkne5L7h4VA",
@@ -1480,16 +1526,6 @@
    "id": "rd62THQ1Nl0",
    "title": "tetris",
    "published": "2026-10-11T19:27:58Z"
-  },
-  {
-   "id": "X02Rnlf-yo0",
-   "title": "nintendosony",
-   "published": "2026-10-11T10:52:00Z"
-  },
-  {
-   "id": "hiAZHrWkmZk",
-   "title": "gameboy",
-   "published": "2026-10-11T07:10:32Z"
   },
   {
    "id": "rd62THQ1Nl0",
@@ -1580,6 +1616,66 @@
     "license": "youtube"
    },
    "engagedShare": 0.38
+  },
+  {
+   "id": "Fat2466vP_U",
+   "title": "He Survived the Atomic Bomb. Then He Survived the Second One. #shorts",
+   "published": "2026-10-07T13:45:16Z",
+   "views": 861,
+   "engagedViews": 336,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 62.1,
+   "likes": 7,
+   "comments": 0,
+   "subscribersGained": 3,
+   "durationSec": 38,
+   "publicViews": "861",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   },
+   "engagedShare": 0.39
+  },
+  {
+   "id": "Pg-b2HgPlgo",
+   "title": "Their Moon Rocket Got Hit by Lightning. Twice. #shorts",
+   "published": "2026-10-07T11:00:09Z",
+   "views": 284,
+   "engagedViews": 64,
+   "averageViewDuration": 47,
+   "averageViewPercentage": 148.51,
+   "likes": 3,
+   "comments": 0,
+   "subscribersGained": 0,
+   "durationSec": 32,
+   "publicViews": "284",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   },
+   "engagedShare": 0.225
   },
   {
    "id": "t3UV1sPwtIE",
@@ -2914,66 +3010,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.402
-  },
-  {
-   "id": "U1nGzGX7knc",
-   "title": "A 50-Foot Tank Burst — Then MOLASSES Flooded Boston #shorts",
-   "published": "2026-09-23T07:41:53Z",
-   "views": 311,
-   "engagedViews": 98,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 60.54999999999999,
-   "likes": 1,
-   "comments": 0,
-   "subscribersGained": 0,
-   "durationSec": 28,
-   "publicViews": "311",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.315
-  },
-  {
-   "id": "Gl2ANB2sQR0",
-   "title": "Your Brain Is Tricking You Into Staying Stuck #selfimprovement #motivation #mindset #personalgrowth",
-   "published": "2026-09-22T20:43:27Z",
-   "views": 42,
-   "engagedViews": 17,
-   "averageViewDuration": 28,
-   "averageViewPercentage": 48.44,
-   "likes": 0,
-   "comments": 0,
-   "subscribersGained": 0,
-   "durationSec": 59,
-   "publicViews": "42",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.405
   }
  ]
 }

@@ -1,0 +1,519 @@
+{
+ "id": "gaming-pokemon-name",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "Pokémon Had a Different Name First. It Was Already Taken. 🎒 #shorts",
+  "description": "Where the name Pokémon comes from:\n• Creator Satoshi Tajiri first wanted to call his creatures \"Capsule Monsters\", because in early drafts of the game they were stored in capsules.\n• According to the German Patent and Trade Mark Office, the rights to that name were already taken.\n• The game became \"Pocket Monsters\" – and the short form of that is Pokémon.\n• Tajiri's idea came from his childhood hobby of collecting insects (friends called him \"Dr Bug\") and from picturing little creatures travelling through the Game Boy link cable.\n• In a 1999 TIME interview he named Ultraman's capsule monsters as one of his childhood influences.\n• Pocket Monsters Red and Green came out in Japan in 1996.\n\n#pokemon #retrogaming #gaminghistory #wildlytrue #shorts\n\nSources:\nhttps://dpma.de/english/our_office/publications/background/world-trade-marks/pokemon/index.html\nhttps://time.com/archive/6951818/the-ultimate-game-freak\n\nPhotos via Wikimedia Commons: Game-Boy-FL – Evan-Amos (Public domain)",
+  "tags": [
+   "pokemon",
+   "pokemon name",
+   "capsule monsters",
+   "pocket monsters",
+   "satoshi tajiri",
+   "game boy",
+   "retro gaming",
+   "gaming history",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Would you have played Capsule Monsters? 👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "NOT POKÉMON?",
+  "music": "sfx/wt-pulse.wav",
+  "look": "motion",
+  "theme": "retro",
+  "sources": [
+   "https://dpma.de/english/our_office/publications/background/world-trade-marks/pokemon/index.html",
+   "https://time.com/archive/6951818/the-ultimate-game-freak"
+  ],
+  "beats": [
+   {
+    "text": "Pokémon almost had a completely different name.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Game-Boy-FL.jpg",
+     "focusY": 45,
+     "label": "NOT POKÉMON?",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🎮",
+      "label": "NOT POKÉMON?"
+     },
+     "src": "wt/wt-gaming-pokemon-name-0.jpg"
+    },
+    "start": 0.25,
+    "end": 3.06
+   },
+   {
+    "text": "Capsule Monsters.",
+    "impact": true,
+    "visual": {
+     "type": "text",
+     "text": "CAPSULE MONSTERS",
+     "emoji": "💊"
+    },
+    "start": 3.06,
+    "end": 4.57
+   },
+   {
+    "text": "In early drafts, every creature lived inside a little capsule.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "💊",
+      "🐛",
+      "🎒"
+     ],
+     "label": "Early drafts"
+    },
+    "start": 4.57,
+    "end": 8.3
+   },
+   {
+    "text": "But the rights to that name were already taken.",
+    "visual": {
+     "type": "text",
+     "text": "ALREADY TAKEN",
+     "emoji": "🚫"
+    },
+    "start": 8.3,
+    "end": 10.98
+   },
+   {
+    "text": "So creator Satoshi Tajiri went with Pocket Monsters instead.",
+    "visual": {
+     "type": "flag",
+     "iso": "jp",
+     "label": "Pocket Monsters"
+    },
+    "start": 10.98,
+    "end": 15.21
+   },
+   {
+    "text": "It launched in Japan in nineteen ninety-six.",
+    "visual": {
+     "type": "number",
+     "value": 1996,
+     "raw": true,
+     "emoji": "🎮",
+     "label": "Red and Green"
+    },
+    "start": 15.21,
+    "end": 17.96
+   },
+   {
+    "text": "Shorten Pocket Monsters, and you get the name you know. Pokémon.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Game-Boy-FL.jpg",
+     "focusY": 50,
+     "label": "POKÉMON",
+     "fallback": {
+      "type": "text",
+      "text": "POKÉMON",
+      "emoji": "🎒"
+     },
+     "src": "wt/wt-gaming-pokemon-name-0.jpg"
+    },
+    "start": 17.96,
+    "end": 22.81
+   }
+  ],
+  "audio": "audio/wt-gaming-pokemon-name.mp3",
+  "captions": [
+   {
+    "word": "Pokémon",
+    "start": 0.25,
+    "end": 0.654
+   },
+   {
+    "word": "almost",
+    "start": 0.689,
+    "end": 1.048
+   },
+   {
+    "word": "had",
+    "start": 1.079,
+    "end": 1.304
+   },
+   {
+    "word": "a",
+    "start": 1.323,
+    "end": 1.458
+   },
+   {
+    "word": "completely",
+    "start": 1.469,
+    "end": 2.008
+   },
+   {
+    "word": "different",
+    "start": 2.055,
+    "end": 2.548
+   },
+   {
+    "word": "name.",
+    "start": 2.591,
+    "end": 2.86
+   },
+   {
+    "word": "Capsule",
+    "start": 3.064,
+    "end": 3.64
+   },
+   {
+    "word": "Monsters.",
+    "start": 3.69,
+    "end": 4.331
+   },
+   {
+    "word": "In",
+    "start": 4.567,
+    "end": 4.751
+   },
+   {
+    "word": "early",
+    "start": 4.767,
+    "end": 5.09
+   },
+   {
+    "word": "drafts,",
+    "start": 5.118,
+    "end": 5.487
+   },
+   {
+    "word": "every",
+    "start": 5.519,
+    "end": 5.841
+   },
+   {
+    "word": "creature",
+    "start": 5.869,
+    "end": 6.331
+   },
+   {
+    "word": "lived",
+    "start": 6.371,
+    "end": 6.693
+   },
+   {
+    "word": "inside",
+    "start": 6.721,
+    "end": 7.09
+   },
+   {
+    "word": "a",
+    "start": 7.122,
+    "end": 7.261
+   },
+   {
+    "word": "little",
+    "start": 7.273,
+    "end": 7.641
+   },
+   {
+    "word": "capsule.",
+    "start": 7.674,
+    "end": 8.089
+   },
+   {
+    "word": "But",
+    "start": 8.305,
+    "end": 8.51
+   },
+   {
+    "word": "the",
+    "start": 8.528,
+    "end": 8.733
+   },
+   {
+    "word": "rights",
+    "start": 8.751,
+    "end": 9.08
+   },
+   {
+    "word": "to",
+    "start": 9.108,
+    "end": 9.273
+   },
+   {
+    "word": "that",
+    "start": 9.287,
+    "end": 9.533
+   },
+   {
+    "word": "name",
+    "start": 9.555,
+    "end": 9.801
+   },
+   {
+    "word": "were",
+    "start": 9.823,
+    "end": 10.069
+   },
+   {
+    "word": "already",
+    "start": 10.09,
+    "end": 10.46
+   },
+   {
+    "word": "taken.",
+    "start": 10.492,
+    "end": 10.78
+   },
+   {
+    "word": "So",
+    "start": 10.985,
+    "end": 11.2
+   },
+   {
+    "word": "creator",
+    "start": 11.219,
+    "end": 11.704
+   },
+   {
+    "word": "Satoshi",
+    "start": 11.746,
+    "end": 12.231
+   },
+   {
+    "word": "Tajiri",
+    "start": 12.273,
+    "end": 12.704
+   },
+   {
+    "word": "went",
+    "start": 12.742,
+    "end": 13.065
+   },
+   {
+    "word": "with",
+    "start": 13.093,
+    "end": 13.416
+   },
+   {
+    "word": "Pocket",
+    "start": 13.445,
+    "end": 13.876
+   },
+   {
+    "word": "Monsters",
+    "start": 13.913,
+    "end": 14.452
+   },
+   {
+    "word": "instead.",
+    "start": 14.499,
+    "end": 14.984
+   },
+   {
+    "word": "It",
+    "start": 15.206,
+    "end": 15.395
+   },
+   {
+    "word": "launched",
+    "start": 15.411,
+    "end": 15.884
+   },
+   {
+    "word": "in",
+    "start": 15.925,
+    "end": 16.114
+   },
+   {
+    "word": "Japan",
+    "start": 16.131,
+    "end": 16.462
+   },
+   {
+    "word": "in",
+    "start": 16.49,
+    "end": 16.68
+   },
+   {
+    "word": "nineteen",
+    "start": 16.696,
+    "end": 17.169
+   },
+   {
+    "word": "ninety-six.",
+    "start": 17.21,
+    "end": 17.73
+   },
+   {
+    "word": "Shorten",
+    "start": 17.955,
+    "end": 18.354
+   },
+   {
+    "word": "Pocket",
+    "start": 18.389,
+    "end": 18.744
+   },
+   {
+    "word": "Monsters,",
+    "start": 18.775,
+    "end": 19.219
+   },
+   {
+    "word": "and",
+    "start": 19.257,
+    "end": 19.479
+   },
+   {
+    "word": "you",
+    "start": 19.498,
+    "end": 19.72
+   },
+   {
+    "word": "get",
+    "start": 19.74,
+    "end": 19.961
+   },
+   {
+    "word": "the",
+    "start": 19.981,
+    "end": 20.203
+   },
+   {
+    "word": "name",
+    "start": 20.222,
+    "end": 20.488
+   },
+   {
+    "word": "you",
+    "start": 20.511,
+    "end": 20.733
+   },
+   {
+    "word": "know.",
+    "start": 20.752,
+    "end": 21.019
+   },
+   {
+    "word": "Pokémon.",
+    "start": 21.222,
+    "end": 22.056
+   }
+  ],
+  "durationInSeconds": 22.81,
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 2.96,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Game-Boy-FL.jpg",
+     "focusY": 45,
+     "label": "NOT POKÉMON?",
+     "fallback": {
+      "type": "hero",
+      "emoji": "🎮",
+      "label": "NOT POKÉMON?"
+     },
+     "src": "wt/wt-gaming-pokemon-name-0.jpg"
+    }
+   },
+   {
+    "start": 2.96,
+    "end": 4.47,
+    "visual": {
+     "type": "text",
+     "text": "CAPSULE MONSTERS",
+     "emoji": "💊"
+    }
+   },
+   {
+    "start": 4.47,
+    "end": 8.2,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "💊",
+      "🐛",
+      "🎒"
+     ],
+     "label": "Early drafts"
+    }
+   },
+   {
+    "start": 8.2,
+    "end": 10.88,
+    "visual": {
+     "type": "text",
+     "text": "ALREADY TAKEN",
+     "emoji": "🚫"
+    }
+   },
+   {
+    "start": 10.88,
+    "end": 15.11,
+    "visual": {
+     "type": "flag",
+     "iso": "jp",
+     "label": "Pocket Monsters"
+    }
+   },
+   {
+    "start": 15.11,
+    "end": 17.86,
+    "visual": {
+     "type": "number",
+     "value": 1996,
+     "raw": true,
+     "emoji": "🎮",
+     "label": "Red and Green"
+    }
+   },
+   {
+    "start": 17.86,
+    "end": 22.81,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Game-Boy-FL.jpg",
+     "focusY": 50,
+     "label": "POKÉMON",
+     "fallback": {
+      "type": "text",
+      "text": "POKÉMON",
+      "emoji": "🎒"
+     },
+     "src": "wt/wt-gaming-pokemon-name-0.jpg"
+    }
+   }
+  ],
+  "title": "Pokémon Had a Different Name First. It Was Already Taken. 🎒 #shorts",
+  "script": "Pokémon almost had a completely different name. Capsule Monsters. In early drafts, every creature lived inside a little capsule. But the rights to that name were already taken. So creator Satoshi Tajiri went with Pocket Monsters instead. It launched in Japan in nineteen ninety-six. Shorten Pocket Monsters, and you get the name you know. Pokémon.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "qa": {
+  "lufs": -23.5,
+  "truePeak": -3.8,
+  "lra": 2.1,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 107.8,
+  "hasAudio": true,
+  "durationSec": 22.9,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "scheduledFor": "2026-12-28T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "89JWUkA6cZs",
+  "at": "2026-12-28T14:20"
+ }
+}
