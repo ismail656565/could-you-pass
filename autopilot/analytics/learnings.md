@@ -1643,3 +1643,9 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - YouTube Studio → Dashboard: **500 Abos**, letzte 28 Tage **310,8k Views, 1,5k Std. Wiedergabezeit** (Dashboard-Werte, nicht „Verdienen“; qualifizierte YPP-Werte können abweichen).
 - „Everyone Blamed Russia. The Guilty One Was Tiny“ **71k nach ≈ 17 h**, 209 Likes, 8 Kommentare. Flashlight #6 1,5k nach ≈ 23 h, 12 Kommentare (bester Kommentarwert der Quizfolgen). Countryball-Long „One Countryball Was Already Infected“ 91 nach ≈ 15 h.
 - +27 Abos seit dem Report vom 26.12. 16:49 (473), vermutlich überwiegend durch den Countryball-Short.
+
+## 2026-12-28 – Research
+- Report 27.12. 17:17: **520 Abos** (+47 in ≈ 24 h). Countryball-Short des Besitzers „Guilty One Was Tiny“ **81.310 Views n. ≈ 20 h**. Zum Vergleich kernlose Quiz-Wiederholungen n. ≥ 3 T: 1.081–1.282 (Zoom #3/#4, Flashlight #5, Blitz #3), Ø angesehen 59–74 %, ≈ 1 Abo/1k.
+- Erste Quizfolge mit Kern (Flashlight #6) 1.583 n. 1,1 T, also schon über allen Wiederholungen, dazu 12 Kommentare. Nur 1 Video, Verdict E64 am 6.1.
+- Muster: Beide Shorts sind 28–30 s lang. Die Länge erklärt die Lücke also nicht, die Wendung schon. Neue Prüffrage für jede Folge: „Dreht die Auflösung eine Erwartung um?“ Neue Kerne: „Which animal is hiding here?“ (Zoom #8) und „Same Moon, Different Story“ (Flashlight #12, verknüpft mit dem Turkey-Film des Besitzers).
+- Kommentare: Monaco und Indonesien unter dem Countryball-Short verwechselt. Kein Fehler: Beide Flaggen sind Rot über Weiß, Monaco 4:5, Indonesien 2:3 (Wikipedia „Flag of Monaco“, Flagpedia). Daraus die Backlog-Idee „Same flag, two countries – who had it first?“. Web-Suche nach Flag-Quiz-Trends ergab nichts Verwertbares (Spam-Seiten). vidIQ nicht genutzt.

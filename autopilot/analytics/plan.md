@@ -1,72 +1,66 @@
-# Plan – 2026-12-27 (So)
+# Plan – 2026-12-28 (Mo)
 
-Neuester Report 26.12. 16:49: **473 Abos** (+6 seit 25.12. 17:31). Countryball-Short „Russia Underestimated Japan“ (Besitzer) **2.744 Views** nach ≈ 1,7 T, Time-Zones-Short (Besitzer) 852 nach ≈ 21 h; Quizfolgen dieser Woche 930–1.270. Flashlight #6 385 nach ≈ 2 h.
-Kommentare: 1 beantwortet (richtige Mystery-Lösung „Kyrgyzstan“), 6 übersprungen (leer, Zeichensalat, ohne Bezug). Keine Fehler-Hinweise, keine neuen Wünsche.
-Änderung: Laut Besitzer-Entscheidung vom 26.12. gibt es **nur noch 1 Quiz pro Tag (16:00)**, dazu sein Countryball-Short 18:30. Die Queue hat noch Tage mit zwei Quizfolgen und Folgen mit 21:00 → neu geordnet (unten). Kleiner Code-Fix: nachgerückte Folgen behalten nicht mehr ihre alte Uhrzeit.
+Neuester Report 27.12. 17:17: **520 Abos** (+47 seit 26.12. 16:49, Studio-Dashboard meldete 27.12. 15:21 die 500). Treiber ist der Countryball-Short des Besitzers „Everyone Blamed Russia. The Guilty One Was Tiny“ mit **81.310 Views nach ≈ 20 h**. Flashlight #6 1.583 nach ≈ 1,1 T (bester Quizstart der Woche), Zoom #5 742 nach ≈ 2 h.
+Kommentare: 3 beantwortet (Monaco/Indonesien-Verwechslung unter dem Countryball-Short), 8 übersprungen (leer, Zeichensalat, ohne Bezug). Kein bestätigter Fehler.
+Änderung: Die nächsten 3 Tage sind fertig in der Queue. Neu sind die Vorgaben für 5.–12.1.: Kerne für Zoom #8 und Flashlight #12. Flashlight #12 wird mit dem Turkey-Film des Besitzers verknüpft. Tschad/Rumänien kommt am 6.1., Shape #2 rückt auf den 12.1. Der Flag-Story-Renderer muss bis 6.1. stehen.
 
 ## TECHNIK-PROBLEM
-- **Behoben (Code):** `produce()` hat eine vom Vortag nachgerückte Folge mit ihrer alten Uhrzeit veröffentlicht (z. B. Flashlight #7 sonst am 28.12. um **21:00** statt 16:00). Jetzt bekommt eine nachgerückte Folge, deren Uhrzeit nicht in `SHORT_SLOTS` steht, den freien Slot (16:00). Folgen am eigenen Tag behalten eine bewusst gesetzte Uhrzeit (Kiribati 12:00). Getestet (Simulation + 68 Tests grün), gepusht.
-- Sonst keins: Läufe 26.12. grün, `queue/review/` gibt es nicht (0 Items), Guard 0 Sperren.
+Keins. Läufe 27.12. grün (zuletzt 28.12. 00:02 UTC), `queue/review/` existiert nicht (0 Items), letzte interne Prüfung „unauffällig“. Leere 21:00-Slots sind gewollt (Besitzer-Entscheidung 26.12.: 1 Quiz/Tag 16:00 + Countryball-Short 18:30).
 
 ## Zuschauer
-- Beantwortet: @LosHermanos2099 „Kyrgyzstan“ (Flashlight #6) → richtig, Auflösung kommt in Flashlight #7.
-- Übersprungen (6): 2 leere Kommentare, Zeichensalat (×2), „Fahh“, „Corps D'accord Ismo Loc“ (kein Bezug).
-- Fehler-Hinweise: keine. Wünsche: keine neuen. **Estonia (Zuschauerwunsch) bleibt am 2.1.**
+- Countryball-Short `FFYzt0SxmVQ`: @BIBIL_Meowl „Bro is not monaco is indonesia“ + Nachfrage, @socrate00 „They have the same flag“ → **kein Fehler**: Beide Flaggen sind Rot über Weiß, Monaco 4:5, Indonesien 2:3 (Wikipedia „Flag of Monaco“, Flagpedia). Auf einem runden Countryball nicht unterscheidbar. 3 kurze Antworten: „das Winzige war Monaco“.
+- Übersprungen (8): 3 leer, Zeichensalat (×2), „Fahh“, „Hocvyuu6“, „sex, Seven🇲🇦“ (kein Bezug).
+- Wünsche: keine neuen. Estonia (Wunsch) läuft am 2.1. Die Monaco/Indonesien-Verwechslung zeigt Interesse an „gleiche Flagge, zwei Länder“ → Backlog Platz 3.
 
-## Diagnose (öffentliche Views 26.12. 16:49; Ø angesehen nur, wo Analytics schon Daten hat)
+## Diagnose (öffentliche Views, Report 27.12. 17:17; Ø angesehen nur mit Analytics-Daten)
 | Video | Alter | Views | Ø angesehen / Abos | Ursache (wahrscheinlich) |
 |---|---|---|---|---|
-| UD #11 South Korea (22.12.) | 4,2 T | 7.411 | 93,9 %, 11 Abos | Bekanntes Land + klare Aufgabe – trägt weiter (+92/24 h, flacht ab) |
-| Zoom #1 (21.12.) | 5,2 T | 2.836 | 84 % | Erstausgabe eines Prinzips |
-| Color #9 India (24.12., alt geplant) | 2,2 T | 2.265 | – | Bekanntes Land, klare Aufgabe; alte Vorlage, wird nicht fortgesetzt (YPP-Strategie: keine neuen „Spot the Real“-Varianten ohne Kern) |
-| MS #16 Brazil (23.12.) | 3,2 T | 1.911 | 81,5 %, 1 Abo | Bekanntes Land, aber Vorlage zum 16. Mal |
-| Zoom #2/#3 (22./24.12.) | 4,2/2,2 T | 1.359 / 1.266 | 85 % / – | Gleiches Prinzip, nur andere Länder → Einstieg ohne neuen Klick-Grund |
-| Flashlight #4/#5 (23./24.12.) | 3,2/2,2 T | 1.266 / 1.158 | 74 %, 3 Abos / – | Mystery bringt Kommentare (6 bei #4), aber Ø angesehen niedrig: Auflösung der Vorfolge am Anfang setzt Vorwissen voraus |
-| Blitz #1/#2 (22./23.12.) | 4,2/3,2 T | 1.297 / 1.058 | 82 % / 88 %, 0 Abos | Reine Abfrage → geparkt (richtig) |
-| Countryball-Short (25.12., Besitzer) | 1,7 T | 2.744 | – | Konflikt + Figuren + eigene Geschichte – bestes Short-Signal der Woche |
-- **Eigener Kern gegen reine Quizrunden:** Erste Folgen nach neuer Regel (Flashlight #6 26.12., Zoom #5 heute) sind noch < 3 T alt → kein Urteil. Vorher: Erstausgaben/klare Aufgaben (UD #11, Zoom #1, Color #9) 2.265–7.411 gegen Wiederholungen mit nur neuen Ländern 1.058–1.359; Abos/1k ≈ 1,5 (UD #11) gegen ≈ 0–2 (kleine Zahlen). Stichprobe klein.
-- Weniger Views durch nur 1 Quiz pro Tag sind erwartet und **kein Grund, zu täglichen Duellen zurückzugehen**.
+| Countryball-Short „Guilty One Was Tiny“ (Besitzer, 26.12.) | ≈ 0,8 T | 81.310 | Studio 101,8 % (12 h) | Figur + Konflikt + Wendung („alle beschuldigen Russland, schuldig war der Kleinste“). Starker Grund, bis zum Ende zu bleiben und erneut zu schauen. |
+| Countryball-Short „Russia Underestimated Japan“ (Besitzer) | 2,7 T | 3.179 | 73,9 %, 3 Abos | Gleiches Muster, schwächere Wendung |
+| Color #9 India (24.12.) | 3,3 T | 2.310 | 82,8 %, 4 Abos | Bekanntes Land, klare Aufgabe (alte Vorlage, wird nicht fortgesetzt) |
+| Zoom #3 / Flashlight #5 (24.12.) | 3,1 T | 1.282 / 1.175 | 59 % / 74 %, je 1 Abo | Wiederholung ohne eigenen Kern; Zoom #3 verliert früh (0 bekannte Länder) |
+| Zoom #4 / Blitz #3 (25.12.) | 2,9 T | 1.120 / 1.081 | – | Wiederholung bzw. reine Abfrage |
+| Time-Zones-Short (Besitzer, 25.12.) | 2,9 T | 1.001 | – | Faktenfrage ohne Wendung, 46 s (lang für Shorts) |
+| Flashlight #6 (26.12., erste Folge mit Kern) | 1,1 T | 1.583 | – | Noch < 3 T: kein Urteil. Bester Quiz-Start seit UD #11, 12 Kommentare (Studio) |
+- **Eigener Kern gegen reine Quizrunden:** Die erste Folge mit Kern (Flashlight #6) liegt nach 1,1 T schon über allen kernlosen Wiederholungen nach ≥ 3 T (1.081–1.282). Sie hat auch die meisten Kommentare. Das ist nur 1 Video, also Vorbehalt. Abos/1k bei den Wiederholungen ≈ 0,8–1,0.
+- Die Lücke zu den Countryball-Shorts ist eine Größenordnung. Der Unterschied ist nicht die Länge (28–30 s bei beiden), sondern die **Wendung**. Folge: Quizauflösungen sollen eine Erwartung umdrehen, nicht nur bestätigen. Menge und Slots bleiben unverändert. Weniger Quiz-Views als im Dezember sind erwartet und kein Grund für mehr Duelle.
 
-## 3-Tage-Plan (27.–29.12.) – 1 Quiz pro Tag, 16:00
-Regeln: ≤ 30 s, Musik laut STRATEGIE Ton, E60, keine Mengen-Aussagen. 18:30 gehört dem Countryball-Short des Besitzers (nicht von uns geplant).
-
+## 3-Tage-Plan (28.–30.12.) – 1 Quiz pro Tag, 16:00 (18:30 = Countryball-Short des Besitzers, nicht von uns)
 | Tag / Slot | Format | Titel (EN, exakt) | Eigener Kern (1 Satz) | Runden / Ablauf | Fakten prüfen | Renderer | Erfolg |
 |---|---|---|---|---|---|---|---|
-| 27.12. 16:00 | Zoom #5 (Queue, heute früh produziert) | Zoomed In Flag Quiz #5: Tiny Details, Big Meanings 🔎 #shorts | Ausschnitt erraten, dann erfahren, was das Detail bedeutet | KR · BD · ZA · UZ | erledigt 25.12. | flagzoom (vorhanden) | ≥ 2.000 n. 3 T UND Ø angesehen ≥ 82 % |
-| 28.12. 16:00 | Duell mit Geschichte (Queue, fertig, E65) | Two Countries, One Flag: Who Changed It After 1936? 🏅 #shorts | Zwei Länder merken 1936, dass ihre Flaggen gleich sind – wer ändert was? | 1936 identisch → Liechtenstein fügt 1937 die Krone hinzu | erledigt 25.12. | flagduel (vorhanden) | ≥ 2.500 n. 3 T UND Komm. ≥ 5 |
-| 29.12. 16:00 | Flashlight #7 (Queue, fertig; von 27.12. 21:00 verschoben) | Flashlight Flag Quiz #7: The Flag With No Red, White or Blue 🔦 #shorts | Regel-Rätsel: Welche Flagge kommt ohne Rot, Weiß und Blau aus? | KG (Auflösung #6: 40 Strahlen = 40 Stämme) · JM · Mystery CU | erledigt 25.12. | flashlight (vorhanden) | ≥ 2.000 n. 3 T UND Komm. ≥ 5 |
+| 28.12. 16:00 | Duell mit Geschichte (Queue, fertig, E65) | Two Countries, One Flag: Who Changed It After 1936? 🏅 #shorts | Zwei Länder merken 1936, dass ihre Flaggen gleich sind – wer ändert was? | HT/LI identisch → Liechtenstein fügt 1937 die Krone hinzu | erledigt 25.12. | flagduel (vorhanden) | ≥ 2.500 n. 3 T UND Komm. ≥ 5 |
+| 28.12. 21:00 | – leer – | | | | | | |
+| 29.12. 16:00 | Flashlight #7 (Queue, fertig) | Flashlight Flag Quiz #7: The Flag With No Red, White or Blue 🔦 #shorts | Regel-Rätsel: Welche Flagge kommt ohne Rot, Weiß und Blau aus? | KG (Auflösung #6: 40 Strahlen = 40 Stämme) · JM · Mystery CU | erledigt 25.12. | flashlight (vorhanden) | ≥ 2.000 n. 3 T UND Komm. ≥ 5 |
+| 29.12. 21:00 | – leer – | | | | | | |
+| 30.12. 16:00 | Shape #1 (Queue, fertig, E66) | Guess the Country by Its Shape #1: Why Does It Look Like That? 🗺️ #shorts | Jede Auflösung erklärt, warum die Grenze so verläuft | VN · GR · MX · CM | erledigt 26.12. | flagzoom-shape (vorhanden) | ≥ 2.300 n. 3 T UND Ø angesehen ≥ 82 % |
+| 30.12. 21:00 | – leer – | | | | | | |
 
-Warum diese Reihenfolge: Flashlight #7 löst das Mystery von #6 auf und darf nicht hinter Shape/Zoom #6 zurückfallen; Duell (Geschichte) liegt zwischen zwei Quiz-Mechaniken → kein Format zweimal hintereinander.
+Kein Format zweimal hintereinander (Duell → Flashlight → Umriss → 31.12. Kalender-Duell 12:00 → 1.1. Flashlight #8 → 2.1. Estonia-Duell → 3.1. Zoom #6 → 4.1. Flashlight #11). Hinweis: 31.12. und 2.1. sind Duelle mit eigener Geschichte, je 1 am Tag. Danach bis 6.1. kein Duell.
 
-Ausblick (Produktion ordnet Queue so):
-- **30.12. 16:00 Shape #1** „Guess the Country by Its Shape #1: Why Does It Look Like That? 🗺️ #shorts“ (VN/GR/MX/CM, fertig).
-- **31.12. 12:00 Kiribati-Duell** – nur mit neuem Kern **„The country that deleted a day“**: Kiribati verschob 1995 die Datumsgrenze, der Osten übersprang den 31.12.1994; seitdem erreichen die Line Islands (UTC+14) Neujahr zuerst. Neuer Titel: „The Country That Deleted a Day – and Now Sees 2027 First 🎆 #shorts“. Belege: Wikipedia „Time in Kiribati“, WorldAtlas, History UK, IANA tz-Liste. Ohne Umbau → parken.
-- **1.1. 16:00 Flashlight #8** „Same Star, Different Meaning“ (löst CU aus #7 auf). Shape #2 („First Quiz of 2027“) → nach hinten (≥ 5 Tage Abstand zu Shape #1), Titel ohne Neujahrsbezug.
-- **2.1. 16:00 Estonia „You asked“** (Zuschauerwunsch, Duell mit Geschichte; Kern: verbotene Flagge kehrt 24.2.1989 auf den Pikk Hermann zurück – neutral erzählen). Fehlt die Folge bis 1.1., bleibt der Tag leer.
-- **3.1. 16:00 Zoom #6** „Four Symbols – What Do They Stand For?“.
-- Zoom #8, Flashlight #11–#14, Zoom #9–#11: rücken je 1/Tag nach; jede braucht vor ihrem Termin einen eigenen Kern oder wird geparkt.
+Ausblick 5.–12.1. (Entscheidungen heute, Umsetzung siehe unten):
+- **5.1. Zoom #8 → neuer Kern „Which animal is hiding here?“**. Titel: „Zoomed In Flag Quiz #8: Which Animal Is Hiding Here? 🔎 #shorts“. Der Ausschnitt zeigt ein Tier, die Auflösung sagt, warum genau dieses Tier auf der Flagge ist: MX Adler auf dem Kaktus (Tenochtitlan-Legende) · UG Kronenkranich (Nationalvogel) · PG Paradiesvogel · LK Löwe. Erwartung umdrehen: Beim Ausschnitt glaubt man an ein anderes Tier.
+- **6.1. Tschad/Rumänien-Duell** (Content-Plan, Renderer flagduel). Titel: „Same Flag, Two Countries: Who Had It First? 🇹🇩🇷🇴 #shorts“. Kern: Rumänien entfernte 1989 das Wappen, seitdem sind beide Flaggen fast identisch. Tschad hat seine seit 1959 und fragte 2004 bei der UNO nach. Rumänien hatte die Trikolore schon im 19. Jh. Fakten mit 2 Quellen. **Shape #2 → 12.1.**
+- **7.1. Flashlight #12 → „Same Moon, Different Story“**, verknüpft mit dem Film des Besitzers „Turkey Was the Only Country Forgotten by the Future“ (veröffentlicht 26.12.; Beschreibung + angepinnter Kommentar verweisen darauf, YPP-Strategie Punkt 5). Ablauf: Auflösung EG aus #11 · TR (Halbmond und Stern aus osmanischer Zeit, Herkunftslegenden uneinheitlich → nur „Ottoman-era symbol“) · PK (weißer Streifen = religiöse Minderheiten) · Mystery TN.
+- **8.1. Zoom #9, 9.1. Flashlight #13, 11.1. Flashlight #14** haben keinen Kern. Content-Plan: 8.1. Flag Story Paraguay, 9.1. Brasilien-Karte, 10.1. „Einer der Bälle lügt“, 11.1. Flag Story Philippinen. Steht der Flag-Story-Renderer bis 6.1. nicht, bleibt der Tag leer. Er wird nicht durch ein Duell ersetzt.
+- **12.1. Shape #2** (aus 6.1.) mit Kern „Three neighbours, one puzzle“ (Content-Plan 12.1.): Die Umrisse passen aneinander, die Auflösung zeigt die gemeinsame Grenze. **Zoom #11 (12.1.) parken** (kein Kern).
 
 ## Ideen-Backlog (gerankt)
-1. **„The country that deleted a day“** (Kiribati, 31.12.) – Zeit-/Datumsgrenzen-Geschichte, passt zum Time-Zones-Short des Besitzers.
-2. **Duell mit Geschichte:** Estonia „You asked“ (2.1.), Tschad/Rumänien (6.1.), Indonesien/Monaco (16.1.).
-3. **„Same symbol, different meaning“** als Serienkern (Stern → Sonne → Halbmond → Adler); Flashlight #8 startet.
-4. **„Why does it look like that?“** für Umriss-Folgen (Shape #1/#2).
-5. **Flag Story** (Paraguay zwei Seiten, 8.1.) – Renderer fehlt, bis 6.1. bauen.
-6. **Build the Flag** (19.1.) – Renderer fehlt.
-7. **Kalender-Kuriositäten:** Samoa übersprang den 30.12.2011 (Datumsgrenze) – Folgeidee zu #1, 2 Quellen nötig.
-8. **Wie viele Länder passen in Brasilien?** (Karte, 9.1.).
-9. **Einer der drei Bälle lügt** (Flashlight-Sonderfolge, 10.1.).
-10. **Countryball-Short mit Quiz-Frage** zum selben Land wie der Film (YPP-Strategie Punkt 5) – erst, wenn der Film veröffentlicht ist.
+1. **Wendung in jeder Auflösung** („alle denken X – es war Y“) als Prüffrage für jede neue Folge. Das ist die Lehre aus dem 81k-Countryball-Short.
+2. **Flag Story** (Paraguay mit zwei Seiten, 8.1.; Philippinen umgedreht im Krieg, 11.1.). Renderer bis 6.1. bauen.
+3. **„Same flag, two countries – who had it first?“**: Monaco (1881) / Indonesien (1945, Wurzeln im Majapahit-Reich). Angestoßen durch die Kommentare unter dem Countryball-Short, verknüpft mit dessen Monaco-Figur. Frühestens ≥ 7 T nach dem Tschad/Rumänien-Duell.
+4. **Which animal is hiding here?** (Zoom #8, 5.1.). Wenn es trägt, kommen Pflanzen (Libanon-Zeder, Kanada-Ahorn, Zypern-Olivenzweige).
+5. **„Same symbol, different meaning“**: Stern (#8) → Sterne (#11) → Halbmond (#12, Turkey-Film) → Adler.
+6. **„Einer der drei Bälle lügt“** (Flashlight-Sonderfolge, 10.1.): Wendung eingebaut.
+7. **Samoa übersprang den 30.12.2011**: als Auflösung schon im Kalender-Duell 31.12. enthalten, also keine eigene Folge.
+8. **Build the Flag** (Belize 23.1.): Renderer fehlt, nach Flag Story bauen.
+9. **Wie viele Länder passen in Brasilien?** (Karte, 9.1.).
+10. **Countryball-Short + Quiz zum selben Land**: zu jedem neuen Film des Besitzers ein Short mit eigenem Kern (z. B. Zombie-Film → „Which country closed its borders first?“, nur mit belegten Fakten).
 
-## Für den Produktions-Agenten (heute, 27.12.)
-Nur 1 Quiz pro Tag um 16:00 (`SHORT_SLOTS = ['16:00']`, nicht ändern). Keine Füller. Geparkte Folgen bleiben geparkt. Veröffentlichte Videos nicht anfassen. Reihenfolge = Priorität:
-1. **Queue neu ordnen (umbenennen + `publishAt`):** `2026-12-27-flashlight-7` → `2026-12-29-flashlight-7` 16:00 · `2026-12-28-flag-zoom-6` → `2027-01-03-flag-zoom-6` 16:00 · `2026-12-29-country-shape-1` → `2026-12-30-country-shape-1` 16:00 · `2026-12-30-flashlight-8` → `2027-01-01-flashlight-8` 16:00 · `2027-01-01-country-shape-2` → `2027-01-06-country-shape-2` 16:00 (Titel ohne „First Quiz of 2027“) · `2027-01-01-flag-zoom-8` und alle späteren Folgen so verschieben, dass **höchstens 1 Folge pro Tag** liegt (alle 16:00). Danach darf kein Tag zwei Dateien haben.
-2. **Kiribati-Duell (31.12. 12:00) umbauen** zu „The Country That Deleted a Day – and Now Sees 2027 First 🎆 #shorts“: `differentiator.coreIdea` = Datumsgrenze 1995 verschoben, 31.12.1994 im Osten übersprungen, Line Islands UTC+14 zuerst im neuen Jahr; jede Runde eine geprüfte Erklärung; Fakten mit 2 Quellen in `evidence.facts`. Gelingt das nicht sauber → parken, 31.12. bleibt leer.
-3. **Estonia-Duell (2.1.) schreiben** (Vorlage `queue/parked/2027-01-02-flag-duel-28.json` nur für die Technik): Kern „verbotene Flagge kehrt zurück“, 2 Quellen (Wikipedia „Flag of Estonia“, FOTW), keine Sowjetsymbole groß zeigen, neutral. Standbilder rendern und ansehen.
-4. **Flashlight #11 (künftig ≥ 4.1.)** löst noch „Kenya“ aus dem geparkten #10 auf → umschreiben (Auflösung VN aus #8: fünf Spitzen = fünf Gruppen, Kern dazu) oder parken.
-5. Guard + `python3 autopilot/growth/retention.py`; keine Longs anlegen, nichts Bezahltes (kein vidIQ), keine anderen Kanäle.
-
-## Nachtrag 27.12. 10:20 – Studio-Screenshot des Besitzers
-- Countryball-Short „Everyone Blamed Russia. The Guilty One Was Tiny“: **43,9k Views in 12 h, Ø angesehen 101,8 %, Rang 1 von 10** (Studio-Wert). Klarer Gewinner, E63 ✓.
-- Folge für die Quiz-Planung (ohne Änderung an Menge/Slots): ab dem nächsten Plan Quizfolgen mit **umgedrehter Erwartung** vorziehen („alle denken X – es war Y“): 31.12. „The Country That Deleted a Day“ passt; Backlog-Ideen 7 (Samoa) und 9 („Einer der drei Bälle lügt“) rücken nach oben.
-- Das veröffentlichte Video bleibt unverändert. Countryball-Shorts plant und baut weiter nur der Besitzer.
+## Für den Produktions-Agenten (heute, 28.12.)
+1 Quiz/Tag um 16:00 (`SHORT_SLOTS = ['16:00']`, nicht ändern). Keine Füller, geparkte Folgen bleiben geparkt, veröffentlichte Videos nicht anfassen, nichts Bezahltes (kein vidIQ), keine anderen Kanäle, keine Longs. Reihenfolge = Priorität:
+1. **Heutige Folge** `2026-12-28-flag-duel-olympics-1936` normal produzieren und für 16:00 planen.
+2. **Renderer „Flag Story“ bauen** (`src/FlagStory.tsx`, in `Root.tsx` registrieren): Eine Flagge verändert sich Schritt für Schritt mit der Erzählung (Element einblenden/entfernen, Flagge drehen/umdrehen, Vorder-/Rückseite umklappen). Untertitel-Zeilen wie bei flashlight, Musik `longv3/bed3.wav`, Klänge nur aus `sfx/cc0/`, ≤ 30 s. Testfolge Paraguay (Vorderseite Wappen, Rückseite Schatzsiegel) als Standbilder rendern und ansehen. Noch keine Queue-Datei einplanen, das macht der nächste Plan, sobald der Renderer steht.
+3. **Zoom #8 (5.1.) umschreiben** auf „Which Animal Is Hiding Here?“ (MX · UG · PG · LK): `differentiator.coreIdea`, je Runde eine Erklärung, 2 Quellen je Fakt in `evidence.facts`, ≤ 52 Wörter, Titel wie oben. Geht ein Fakt nicht sauber → Land tauschen (Ersatz: Dominica-Papagei) oder parken.
+4. **Flashlight #12 (7.1.) umschreiben** auf „Same Moon, Different Story“ (EG-Auflösung · TR · PK · Mystery TN), Titel „Flashlight Flag Quiz #12: Same Moon, Different Story 🔦 #shorts“. Beschreibung und angepinnter Kommentar verweisen auf den Film „Turkey Was the Only Country Forgotten by the Future“. Keine religiösen Wertungen, nur belegte Bedeutungen.
+5. **Queue umstellen:** `2027-01-06-country-shape-2` → `2027-01-12-country-shape-2` (Kern „Three neighbours, one puzzle“ ergänzen oder parken). `2027-01-12-flag-zoom-11` → `queue/parked/`. Das Tschad/Rumänien-Duell für den 6.1. schreibt spätestens der Lauf am 4.1. Bis dahin bleibt der 6.1. leer.
+6. Guard + `python3 autopilot/growth/retention.py`. Beim nächsten Lauf Ø angesehen von Flashlight #6 und Zoom #5 in learnings.md notieren (Schätzung (Analytics)).
