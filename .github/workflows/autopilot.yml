@@ -124,6 +124,15 @@ jobs:
           RENDER_CONCURRENCY: '100%'
         run: python autopilot/autopilot.py $MODE ${{ github.event.inputs.args }}
 
+      # Eine Kopie je Video im Release-Entwurf quiz-originale-JJJJ-MM; blockiert YouTube und TikTok nie (28.12.2026)
+      - name: Quiz-Originale dauerhaft sichern
+        if: always() && env.MODE == 'all'
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python autopilot/originale.py
+
       - name: TikTok über Buffer (eigener Status, blockiert YouTube nie)
         if: always() && vars.TIKTOK_MODE != 'off' && env.MODE == 'all'
         continue-on-error: true
