@@ -2,27 +2,27 @@
  "id": "flashlight-12",
  "publishAt": "16:00",
  "youtube": {
-  "title": "Flashlight Flag Quiz #12: Can You Beat the Countryballs? 🔦 #shorts",
-  "description": "The countryballs think they're faster than you 🔦 Name each hidden flag before they do – the last one is up to YOU. Last time's mystery flag was Egypt – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "title": "Flashlight Flag Quiz #12: Same Moon, Different Story 🔦 #shorts",
+  "description": "Lights off, three flags with a crescent moon 🔦 Same symbol – but each flag tells its own story.\nLast time's mystery flag was Egypt: the gold bird in the white band is the Eagle of Saladin.\nTurkey: the crescent and star come from Ottoman flags; the design was first set by law in 1936.\nPakistan: green for the Muslim majority, the white stripe for religious minorities.\nThe last flag is up to YOU – comment your answer 👇\n\nWant the full Turkey story? Watch our countryball film \"Turkey Was the Only Country Forgotten by the Future\": https://youtu.be/wjDDipXnbcY\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nSources: Wikipedia (Flag of Egypt, Eagle of Saladin, Flag of Pakistan), Flags of the World (Turkey, Egypt), Flagpedia (Pakistan).\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
    "flashlight flag quiz",
    "countryballs",
-   "flags of the world",
+   "crescent flags",
+   "turkey flag",
+   "pakistan flag",
    "egypt flag",
-   "germany flag",
    "mystery flag",
-   "flag challenge",
    "shorts"
   ],
-  "comment": "Last time's mystery flag was Egypt 🇪🇬 – did you beat the countryballs?\nNew mystery flag: who is it? Comment your guess 👇\nTag a friend who's faster than a countryball 👀"
+  "comment": "Last time's mystery flag was Egypt – did you spot the Eagle of Saladin?\nNew mystery moon: which country is it? 👇 Answer drops in the next Flashlight quiz.\nFull Turkey story in our countryball film: https://youtu.be/wjDDipXnbcY"
  },
  "story": {
   "id": "flashlight-12",
   "type": "flashlight",
   "title": "Flashlight Flag Quiz #12",
-  "header": "WHO'S IN THE DARK?",
+  "header": "SAME MOON?",
   "music": "longv3/bed4.wav",
   "musicVolume": 0.08,
   "timing": {
@@ -50,8 +50,8 @@
   ],
   "rounds": [
    {
-    "flag": "eg",
-    "name": "EGYPT",
+    "flag": "tr",
+    "name": "TURKEY",
     "radius": 0.075,
     "path": [
      [
@@ -76,20 +76,20 @@
      ]
     ],
     "lines": {
-     "q": "The countryballs think they're faster. Prove them wrong!",
-     "a": "Egypt! A golden eagle in the middle."
+     "q": "Last time: Egypt, the Eagle of Saladin! Now find the moon.",
+     "a": "Turkey! Crescent and star from the old Ottoman flags."
     },
     "guesses": [
      {
       "who": 0,
-      "text": "Red, white, black, an eagle... Egypt!",
+      "text": "Red, a white crescent... Turkey!",
       "correct": true
      }
     ]
    },
    {
-    "flag": "de",
-    "name": "GERMANY",
+    "flag": "pk",
+    "name": "PAKISTAN",
     "radius": 0.07,
     "path": [
      [
@@ -114,19 +114,19 @@
      ]
     ],
     "lines": {
-     "q": "Flag two. Beat them to it!",
-     "a": "Germany! Black, red and gold."
+     "q": "Same moon, different story!",
+     "a": "Pakistan! The white stripe stands for religious minorities."
     },
     "guesses": [
      {
       "who": 1,
-      "text": "Black, red, gold... Germany!",
+      "text": "Green and white... Pakistan!",
       "correct": true
      }
     ]
    },
    {
-    "flag": "jo",
+    "flag": "tn",
     "name": "?",
     "open": true,
     "radius": 0.065,
@@ -153,20 +153,53 @@
      ]
     ],
     "lines": {
-     "q": "Last one. Faster than them?",
+     "q": "Last one. Another moon!",
      "a": "Who is it? Comment your answer!"
     },
     "guesses": [
      {
       "who": 2,
-      "text": "I saw a triangle!"
+      "text": "A circle around it?"
      },
      {
       "who": 1,
-      "text": "My lips are sealed!"
+      "text": "Not telling!"
      }
     ]
    }
   ]
+ },
+ "differentiator": {
+  "kind": "explanation",
+  "coreIdea": "„Gleiches Symbol, andere Geschichte“: Drei Flaggen mit Halbmond – bei der einen stammt er aus osmanischen Flaggen, bei der anderen erzählt ausgerechnet der weiße Streifen daneben die Geschichte (religiöse Minderheiten); verknüpft mit dem Turkey-Film."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Egypt: central emblem is the Eagle of Saladin in the white band",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Egypt",
+     "https://crwflags.com/FotW/FLAGS/eg.html"
+    ]
+   },
+   {
+    "text": "Turkey: crescent and star from Ottoman flags (1793/1844), first official adoption by law 1936",
+    "sources": [
+     "https://crwflags.com/fotw/Flags/tr.html",
+     "https://en.wikipedia.org/wiki/Flags_of_the_Ottoman_Empire"
+    ]
+   },
+   {
+    "text": "Pakistan: white stripe = religious minorities",
+    "sources": [
+     "https://flagpedia.net/pk",
+     "https://en.wikipedia.org/wiki/Flag_of_Pakistan"
+    ]
+   }
+  ]
+ },
+ "linkedFilm": {
+  "youtubeId": "wjDDipXnbcY",
+  "title": "Turkey Was the Only Country Forgotten by the Future"
  }
 }

@@ -1,0 +1,78 @@
+{
+ "id": "flagstory-test-py",
+ "type": "flagstory",
+ "title": "Flag Story test PY",
+ "header": "TWO DIFFERENT SIDES?",
+ "music": "longv3/bed3.wav",
+ "beats": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "Front side.",
+   "state": {
+    "flag": "py"
+   }
+  },
+  {
+   "start": 3,
+   "end": 6,
+   "text": "Turn it around.",
+   "state": {
+    "flag": "py",
+    "side": "back"
+   }
+  },
+  {
+   "start": 6,
+   "end": 9,
+   "text": "And back again.",
+   "state": {
+    "flag": "py",
+    "side": "front"
+   }
+  }
+ ],
+ "durationInSeconds": 9,
+ "captions": [
+  {
+   "w": "Front",
+   "s": 0.1,
+   "e": 1.45
+  },
+  {
+   "w": "side",
+   "s": 1.45,
+   "e": 2.8
+  },
+  {
+   "w": "Turn",
+   "s": 3.1,
+   "e": 4.0
+  },
+  {
+   "w": "it",
+   "s": 4.0,
+   "e": 4.9
+  },
+  {
+   "w": "around",
+   "s": 4.9,
+   "e": 5.8
+  },
+  {
+   "w": "And",
+   "s": 6.1,
+   "e": 7.0
+  },
+  {
+   "w": "back",
+   "s": 7.0,
+   "e": 7.9
+  },
+  {
+   "w": "again",
+   "s": 7.9,
+   "e": 8.8
+  }
+ ]
+}

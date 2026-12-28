@@ -2,30 +2,30 @@
  "id": "flag-zoom-8",
  "publishAt": "16:00",
  "youtube": {
-  "title": "Zoomed In Flag Quiz #8: One Tiny Piece – Which Flag? 🔎 #shorts",
-  "description": "One tiny piece of each flag – how many can you name before it zooms out? 🔎 Argentina, Canada, the USA and Sri Lanka.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
+  "title": "Zoomed In Flag Quiz #8: Which Animal Is Hiding Here? 🔎 #shorts",
+  "description": "One close-up, one animal 🔎 Name the flag, then learn why that animal is on it.\nMexico: the eagle on a cactus comes from the Aztec legend – their god told them to build their city where they saw an eagle on a cactus eating a snake (Tenochtitlan).\nSri Lanka: the lion stands for the Sinhala people, the sword for the country's sovereignty.\nUganda: the grey crowned crane is the national bird; its raised leg is read as the country moving forward.\nPapua New Guinea: the bird of paradise was drawn by Susan Karike, a 15-year-old schoolgirl, who won a national design competition in 1971.\nComment your score out of 4 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #zoomquiz #flags #geography #guesstheflag #quiz #shorts\n\nSources: Wikipedia (Coat of arms of Mexico, flags of Sri Lanka, Uganda and Papua New Guinea), Government of Mexico (history of the Mexican flag), WorldAtlas.\nFlag images: flag-icons by Lipis (MIT licence). Music: original.",
   "tags": [
    "zoomed in flag quiz",
    "flag quiz",
    "guess the flag",
-   "zoom quiz",
-   "guess the flag before it zooms out",
-   "argentina flag",
-   "canada flag",
-   "usa flag",
+   "animals on flags",
+   "flag meanings",
+   "mexico flag",
    "sri lanka flag",
+   "uganda flag",
+   "papua new guinea flag",
    "geography quiz",
    "shorts"
   ],
-  "comment": "Comment your score /4 AND where you're from 👇\nWhich tiny piece fooled YOU? 🔎\nTag a friend who never misses a flag 👀"
+  "comment": "Comment your score /4 👇\nWhich animal fooled you – and which animal would YOU put on your country's flag? 🔎"
  },
  "story": {
   "id": "flag-zoom-8",
   "type": "flagzoom",
-  "title": "Guess the Flag Before It Zooms Out! #8",
+  "title": "Zoomed In Flag Quiz #8: Which Animal?",
   "hook": {
-   "text": "ONE TINY PIECE",
-   "key": "zoom-tiny-8"
+   "text": "WHICH ANIMAL?",
+   "key": "zoom-animal-8"
   },
   "timing": {
    "zoom": 3.0,
@@ -42,79 +42,115 @@
   "rounds": [
    {
     "level": "EASY",
-    "flag": "ar",
-    "name": "Argentina",
+    "flag": "mx",
+    "name": "Mexico",
     "options": [
-     "Uruguay",
-     "Argentina",
-     "Honduras",
-     "Nicaragua"
+     "Ecuador",
+     "Mexico",
+     "Albania",
+     "Zambia"
     ],
     "correct": 1,
     "focus": [
      0.5,
-     0.5
+     0.45
     ],
-    "q": "One tiny piece. Name the flag!",
-    "a": "Argentina! The Sun of May, with a face.",
+    "q": "Which animal? Whose flag?",
+    "a": "Mexico! The Aztec sign: an eagle on a cactus.",
     "zoom": 9
    },
    {
     "level": "MEDIUM",
-    "flag": "ca",
-    "name": "Canada",
-    "options": [
-     "Peru",
-     "Lebanon",
-     "Denmark",
-     "Canada"
-    ],
-    "correct": 3,
-    "focus": [
-     0.5,
-     0.2
-    ],
-    "q": "Piece two. Look closer!",
-    "a": "Canada! The tip of the maple leaf.",
-    "zoom": 9
-   },
-   {
-    "level": "HARD",
-    "flag": "us",
-    "name": "USA",
-    "options": [
-     "Liberia",
-     "USA",
-     "Malaysia",
-     "Chile"
-    ],
-    "correct": 1,
-    "focus": [
-     0.37,
-     0.55
-    ],
-    "q": "Number three. Stars and a stripe!",
-    "a": "USA! Fifty stars and thirteen stripes.",
-    "zoom": 9
-   },
-   {
-    "level": "LEGEND",
     "flag": "lk",
     "name": "Sri Lanka",
     "options": [
      "Bhutan",
      "Montenegro",
      "Sri Lanka",
-     "Albania"
+     "Iran"
     ],
     "correct": 2,
     "focus": [
-     0.48,
+     0.55,
      0.5
     ],
-    "q": "Last one. Legend level!",
-    "a": "Sri Lanka! A lion holding a sword. Got all four? Go again!",
+    "q": "Animal two!",
+    "a": "Sri Lanka! A lion for the Sinhala people.",
+    "zoom": 7
+   },
+   {
+    "level": "HARD",
+    "flag": "ug",
+    "name": "Uganda",
+    "options": [
+     "Uganda",
+     "Zambia",
+     "Kiribati",
+     "Dominica"
+    ],
+    "correct": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "q": "Which bird is this?",
+    "a": "Uganda! The crowned crane, its national bird.",
     "zoom": 9
+   },
+   {
+    "level": "LEGEND",
+    "flag": "pg",
+    "name": "Papua New Guinea",
+    "options": [
+     "Samoa",
+     "Vanuatu",
+     "Solomon Islands",
+     "Papua New Guinea"
+    ],
+    "correct": 3,
+    "focus": [
+     0.6,
+     0.25
+    ],
+    "q": "Legend level!",
+    "a": "Papua New Guinea! A bird of paradise, drawn by a 15-year-old girl.",
+    "zoom": 6
+   }
+  ]
+ },
+ "differentiator": {
+  "kind": "explanation",
+  "coreIdea": "Jeder Ausschnitt zeigt ein Tier; die Auflösung erklärt, warum genau dieses Tier auf der Flagge ist – und die letzte dreht die Erwartung: der Paradiesvogel stammt von einer 15-jährigen Schülerin."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Mexico: eagle on cactus eating snake = Aztec founding legend of Tenochtitlan",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Coat_of_arms_of_Mexico",
+     "https://www.gob.mx/sre/articulos/learn-about-the-history-of-the-mexican-flag-esmibandera"
+    ]
+   },
+   {
+    "text": "Sri Lanka: lion = Sinhala people, sword = sovereignty",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Sri_Lanka",
+     "https://www.worldatlas.com/webimage/countrys/asia/srilanka/lkflags.htm"
+    ]
+   },
+   {
+    "text": "Uganda: grey crowned crane = national bird, raised leg = moving forward",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Uganda",
+     "https://www.worldatlas.com/articles/what-do-the-colors-and-symbols-of-the-flag-of-uganda-mean.html"
+    ]
+   },
+   {
+    "text": "Papua New Guinea: Raggiana bird-of-paradise, flag designed by 15-year-old Susan Karike, competition 1971",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Papua_New_Guinea",
+     "https://www.worldatlas.com/articles/what-do-the-colors-and-symbols-of-the-flag-of-papua-new-guinea-mean.html"
+    ]
    }
   ]
  }
