@@ -4,14 +4,16 @@
  "title": "Mistake or Rule? #1",
  "drawer": {
   "flag": "jp",
-  "name": "JAPAN"
+  "name": "JAPAN",
+  "voice": "am_puck"
  },
  "music": "longv3/bed.wav",
- "musicVolume": 0.08,
+ "musicVolume": 0.07,
  "timing": {
-  "draw": 2.6,
-  "think": 2.4,
-  "tail": 0.5,
+  "draw": 2.4,
+  "think": 2.0,
+  "gap": 0.1,
+  "tail": 0.4,
   "outro": 1.0
  },
  "outro": {
@@ -22,6 +24,7 @@
   {
    "country": "SOUTH KOREA",
    "flag": "kr",
+   "voice": "bm_george",
    "drawn": "flags/fake/kr-mirrored.svg",
    "verdict": "mistake",
    "marks": [
@@ -36,41 +39,109 @@
      "r": 0.13
     }
    ],
-   "lines": {
-    "q": "Japan draws South Korea. Mistake or correct?",
-    "a": "Mistake! It's mirrored. Heaven, three solid bars, belongs top left."
+   "say": {
+    "draw": "Korea! Perfect copy, look!",
+    "react": "Hmm... wait.",
+    "answer": "You mirrored me! Heaven goes top left!",
+    "after": "Oops."
    },
    "start": 0.0,
-   "qAudio": "audio/flagmistake-test-1/q1.mp3",
-   "drawEnd": 3.07,
-   "reveal": 5.47,
-   "aAudio": "audio/flagmistake-test-1/a1.mp3",
-   "aStart": 5.82,
-   "end": 10.16
+   "drawEnd": 2.4,
+   "reveal": 5.52,
+   "lines": [
+    {
+     "who": "drawer",
+     "text": "Korea! Perfect copy, look!",
+     "audio": "audio/flagmistake-test-1/r1-draw.mp3",
+     "start": 0.1,
+     "end": 1.48,
+     "mood": "happy"
+    },
+    {
+     "who": "owner",
+     "text": "Hmm... wait.",
+     "audio": "audio/flagmistake-test-1/r1-react.mp3",
+     "start": 2.45,
+     "end": 3.42,
+     "mood": "calm"
+    },
+    {
+     "who": "owner",
+     "text": "You mirrored me! Heaven goes top left!",
+     "audio": "audio/flagmistake-test-1/r1-answer.mp3",
+     "start": 5.82,
+     "end": 8.17,
+     "mood": "angry"
+    },
+    {
+     "who": "drawer",
+     "text": "Oops.",
+     "audio": "audio/flagmistake-test-1/r1-after.mp3",
+     "start": 8.27,
+     "end": 8.71,
+     "mood": "sad"
+    }
+   ],
+   "end": 9.11
   },
   {
    "country": "PHILIPPINES",
    "flag": "ph",
+   "voice": "af_bella",
    "drawn": "flags/fake/ph-redtop.svg",
    "verdict": "rule",
-   "drawnLabel": "WAR",
-   "realLabel": "PEACE",
+   "drawnLabel": "IN WAR",
+   "realLabel": "IN PEACE",
    "stamp": "IT'S THE LAW!",
-   "lines": {
-    "q": "Now the Philippines. Red on top?",
-    "a": "Correct! In wartime, the law puts red on top."
+   "say": {
+    "draw": "Philippines! Red on top.",
+    "react": "Interesting...",
+    "answer": "Correct! In war, my law puts red on top.",
+    "after": "Nailed it!"
    },
-   "start": 10.16,
-   "qAudio": "audio/flagmistake-test-1/q2.mp3",
-   "drawEnd": 12.76,
-   "reveal": 15.16,
-   "aAudio": "audio/flagmistake-test-1/a2.mp3",
-   "aStart": 15.51,
-   "end": 18.44
+   "start": 9.11,
+   "drawEnd": 11.51,
+   "reveal": 14.37,
+   "lines": [
+    {
+     "who": "drawer",
+     "text": "Philippines! Red on top.",
+     "audio": "audio/flagmistake-test-1/r2-draw.mp3",
+     "start": 9.21,
+     "end": 10.44,
+     "mood": "happy"
+    },
+    {
+     "who": "owner",
+     "text": "Interesting...",
+     "audio": "audio/flagmistake-test-1/r2-react.mp3",
+     "start": 11.56,
+     "end": 12.27,
+     "mood": "calm"
+    },
+    {
+     "who": "owner",
+     "text": "Correct! In war, my law puts red on top.",
+     "audio": "audio/flagmistake-test-1/r2-answer.mp3",
+     "start": 14.67,
+     "end": 17.07,
+     "mood": "happy"
+    },
+    {
+     "who": "drawer",
+     "text": "Nailed it!",
+     "audio": "audio/flagmistake-test-1/r2-after.mp3",
+     "start": 17.17,
+     "end": 17.74,
+     "mood": "happy"
+    }
+   ],
+   "end": 18.14
   },
   {
    "country": "BANGLADESH",
    "flag": "bd",
+   "voice": "am_adam",
    "drawn": "flags/fake/bd-centred.svg",
    "verdict": "mistake",
    "marks": [
@@ -81,281 +152,52 @@
      "realX": 0.4375
     }
    ],
-   "lines": {
-    "q": "Last one. Bangladesh. Look closely!",
-    "a": "Mistake! The real disc sits nearer the pole, so it looks centred when it flies."
+   "centerLine": true,
+   "say": {
+    "draw": "Bangladesh. Dead centre. Easy!",
+    "react": "Look again.",
+    "answer": "My disc sits nearer the pole, so it looks centred when I fly!",
+    "after": "No way!"
    },
-   "start": 18.44,
-   "qAudio": "audio/flagmistake-test-1/q3.mp3",
-   "drawEnd": 21.04,
-   "reveal": 23.44,
-   "aAudio": "audio/flagmistake-test-1/a3.mp3",
-   "aStart": 23.79,
-   "end": 28.0,
-   "centerLine": true
+   "start": 18.14,
+   "drawEnd": 20.54,
+   "reveal": 23.4,
+   "lines": [
+    {
+     "who": "drawer",
+     "text": "Bangladesh. Dead centre. Easy!",
+     "audio": "audio/flagmistake-test-1/r3-draw.mp3",
+     "start": 18.24,
+     "end": 19.83,
+     "mood": "happy"
+    },
+    {
+     "who": "owner",
+     "text": "Look again.",
+     "audio": "audio/flagmistake-test-1/r3-react.mp3",
+     "start": 20.59,
+     "end": 21.3,
+     "mood": "calm"
+    },
+    {
+     "who": "owner",
+     "text": "My disc sits nearer the pole, so it looks centred when I fly!",
+     "audio": "audio/flagmistake-test-1/r3-answer.mp3",
+     "start": 23.7,
+     "end": 26.68,
+     "mood": "angry"
+    },
+    {
+     "who": "drawer",
+     "text": "No way!",
+     "audio": "audio/flagmistake-test-1/r3-after.mp3",
+     "start": 26.78,
+     "end": 27.35,
+     "mood": "sad"
+    }
+   ],
+   "end": 27.75
   }
  ],
- "captions": [
-  {
-   "w": "Japan",
-   "s": 0.05,
-   "e": 0.44
-  },
-  {
-   "w": "draws",
-   "s": 0.44,
-   "e": 0.82
-  },
-  {
-   "w": "South",
-   "s": 0.82,
-   "e": 1.21
-  },
-  {
-   "w": "Korea.",
-   "s": 1.21,
-   "e": 1.65
-  },
-  {
-   "w": "Mistake",
-   "s": 1.65,
-   "e": 2.15
-  },
-  {
-   "w": "or",
-   "s": 2.15,
-   "e": 2.37
-  },
-  {
-   "w": "correct?",
-   "s": 2.37,
-   "e": 2.92
-  },
-  {
-   "w": "Mistake!",
-   "s": 5.82,
-   "e": 6.31
-  },
-  {
-   "w": "It's",
-   "s": 6.31,
-   "e": 6.61
-  },
-  {
-   "w": "mirrored.",
-   "s": 6.61,
-   "e": 7.15
-  },
-  {
-   "w": "Heaven,",
-   "s": 7.15,
-   "e": 7.59
-  },
-  {
-   "w": "three",
-   "s": 7.59,
-   "e": 7.94
-  },
-  {
-   "w": "solid",
-   "s": 7.94,
-   "e": 8.28
-  },
-  {
-   "w": "bars,",
-   "s": 8.28,
-   "e": 8.63
-  },
-  {
-   "w": "belongs",
-   "s": 8.63,
-   "e": 9.07
-  },
-  {
-   "w": "top",
-   "s": 9.07,
-   "e": 9.32
-  },
-  {
-   "w": "left.",
-   "s": 9.32,
-   "e": 9.66
-  },
-  {
-   "w": "Now",
-   "s": 10.21,
-   "e": 10.45
-  },
-  {
-   "w": "the",
-   "s": 10.45,
-   "e": 10.68
-  },
-  {
-   "w": "Philippines.",
-   "s": 10.68,
-   "e": 11.35
-  },
-  {
-   "w": "Red",
-   "s": 11.35,
-   "e": 11.59
-  },
-  {
-   "w": "on",
-   "s": 11.59,
-   "e": 11.78
-  },
-  {
-   "w": "top?",
-   "s": 11.78,
-   "e": 12.06
-  },
-  {
-   "w": "Correct!",
-   "s": 15.51,
-   "e": 15.95
-  },
-  {
-   "w": "In",
-   "s": 15.95,
-   "e": 16.13
-  },
-  {
-   "w": "wartime,",
-   "s": 16.13,
-   "e": 16.57
-  },
-  {
-   "w": "the",
-   "s": 16.57,
-   "e": 16.79
-  },
-  {
-   "w": "law",
-   "s": 16.79,
-   "e": 17.01
-  },
-  {
-   "w": "puts",
-   "s": 17.01,
-   "e": 17.28
-  },
-  {
-   "w": "red",
-   "s": 17.28,
-   "e": 17.5
-  },
-  {
-   "w": "on",
-   "s": 17.5,
-   "e": 17.67
-  },
-  {
-   "w": "top.",
-   "s": 17.67,
-   "e": 17.94
-  },
-  {
-   "w": "Last",
-   "s": 18.49,
-   "e": 18.78
-  },
-  {
-   "w": "one.",
-   "s": 18.78,
-   "e": 19.06
-  },
-  {
-   "w": "Bangladesh.",
-   "s": 19.06,
-   "e": 19.69
-  },
-  {
-   "w": "Look",
-   "s": 19.69,
-   "e": 19.97
-  },
-  {
-   "w": "closely!",
-   "s": 19.97,
-   "e": 20.45
-  },
-  {
-   "w": "Mistake!",
-   "s": 23.79,
-   "e": 24.18
-  },
-  {
-   "w": "The",
-   "s": 24.18,
-   "e": 24.38
-  },
-  {
-   "w": "real",
-   "s": 24.38,
-   "e": 24.61
-  },
-  {
-   "w": "disc",
-   "s": 24.61,
-   "e": 24.84
-  },
-  {
-   "w": "sits",
-   "s": 24.84,
-   "e": 25.08
-  },
-  {
-   "w": "nearer",
-   "s": 25.08,
-   "e": 25.39
-  },
-  {
-   "w": "the",
-   "s": 25.39,
-   "e": 25.59
-  },
-  {
-   "w": "pole,",
-   "s": 25.59,
-   "e": 25.86
-  },
-  {
-   "w": "so",
-   "s": 25.86,
-   "e": 26.02
-  },
-  {
-   "w": "it",
-   "s": 26.02,
-   "e": 26.17
-  },
-  {
-   "w": "looks",
-   "s": 26.17,
-   "e": 26.45
-  },
-  {
-   "w": "centred",
-   "s": 26.45,
-   "e": 26.8
-  },
-  {
-   "w": "when",
-   "s": 26.8,
-   "e": 27.03
-  },
-  {
-   "w": "it",
-   "s": 27.03,
-   "e": 27.19
-  },
-  {
-   "w": "flies.",
-   "s": 27.19,
-   "e": 27.5
-  }
- ],
- "durationInSeconds": 29.0
+ "durationInSeconds": 28.75
 }

@@ -1,13 +1,14 @@
-"""Stimme + Zeitplan für „Mistake or Rule?“ (story.type "flagmistake", Remotion-Komposition "FlagMistake").
+"""Stimmen + Zeitplan für „Mistake or Rule?“ (story.type "flagmistake", Remotion-Komposition "FlagMistake").
 Aufruf:  python autopilot/mistake_voice.py stories/flagmistake-test-1.json
-Je Runde: Sprecher stellt die Frage, während der Ball zeichnet (mind. timing.draw s) → Rate-Zeit (timing.think s)
-→ Auflösung + Erklärung. Schreibt Audio nach public/audio/<id>/ und Zeiten + Wortzeiten zurück in die Story."""
+Je Runde (say): Zeichner-Ball gibt beim Zeichnen an (draw) → gezeichneter Ball reagiert kurz (react, optional)
+→ Rate-Zeit (timing.think s) → Auflösung durch den gezeichneten Ball (answer) → Zeichner antwortet (after, optional).
+Jede Figur hat ihre eigene Kokoro-Stimme. Schreibt Audio nach public/audio/<id>/ und Zeiten in round.lines."""
 import json, sys
 from pathlib import Path
 
 AP = Path(__file__).parent
 sys.path.insert(0, str(AP))
-import flashlight_voice as fv  # clip() und words() wiederverwenden
+import flashlight_voice as fv  # clip() wiederverwenden
 
 
 def main(path, autopilot_module=None):
@@ -22,24 +23,34 @@ def main(path, autopilot_module=None):
     sid = st['id']
     d = ap.ROOT / 'public' / 'audio' / sid
     d.mkdir(parents=True, exist_ok=True)
-    narrator = st.get('voice') or ap.DEFAULT_VOICE
+    dv = st['drawer'].get('voice') or 'am_puck'
     tm = st.get('timing') or {}
-    draw, think, tail = tm.get('draw', 2.6), tm.get('think', 2.4), tm.get('tail', 0.5)
-    t, caps = 0.0, []
+    draw, think, gap, tail = tm.get('draw', 2.4), tm.get('think', 2.2), tm.get('gap', 0.12), tm.get('tail', 0.45)
+    t = 0.0
     for i, r in enumerate(st['rounds']):
+        ov = r.get('voice') or 'bm_george'
+        ok = r['verdict'] == 'rule'
+        s = r['say']
         r['start'] = round(t, 2)
-        dq = fv.clip(r['lines']['q'], narrator, d / f'q{i + 1}.mp3')
-        r['qAudio'] = f'audio/{sid}/q{i + 1}.mp3'
-        caps += fv.words(r['lines']['q'], t + 0.05, dq)
-        r['drawEnd'] = round(t + max(draw, dq + 0.2), 2)
-        r['reveal'] = round(r['drawEnd'] + think, 2)
-        da = fv.clip(r['lines']['a'], narrator, d / f'a{i + 1}.mp3')
-        r['aAudio'] = f'audio/{sid}/a{i + 1}.mp3'
-        r['aStart'] = round(r['reveal'] + 0.35, 2)
-        caps += fv.words(r['lines']['a'], r['aStart'], da)
-        r['end'] = round(r['aStart'] + da + tail, 2)
+        lines = []
+
+        def say(who, text, at, mood, n):
+            dur = fv.clip(text, dv if who == 'drawer' else ov, d / f'r{i + 1}-{n}.mp3', 1.08)
+            lines.append({'who': who, 'text': text, 'audio': f'audio/{sid}/r{i + 1}-{n}.mp3', 'start': round(at, 2), 'end': round(at + dur, 2), 'mood': mood})
+            return at + dur
+
+        e = say('drawer', s['draw'], t + 0.1, 'happy', 'draw')
+        r['drawEnd'] = round(max(t + draw, e + 0.1), 2)
+        t = r['drawEnd']
+        if s.get('react'):
+            t = say('owner', s['react'], t + 0.05, 'calm', 'react') + gap
+        r['reveal'] = round(t + think, 2)
+        t = say('owner', s['answer'], r['reveal'] + 0.3, 'happy' if ok else 'angry', 'answer')
+        if s.get('after'):
+            t = say('drawer', s['after'], t + gap, 'happy' if ok else 'sad', 'after')
+        r['lines'] = lines
+        r['end'] = round(t + tail, 2)
         t = r['end']
-    st['captions'] = caps
     st['durationInSeconds'] = round(t + (tm.get('outro', 1.0) if st.get('outro') else 0), 2)
     p.write_text(json.dumps(st, indent=1, ensure_ascii=False), encoding='utf8')
     return st['durationInSeconds']
