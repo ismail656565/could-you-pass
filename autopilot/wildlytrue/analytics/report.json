@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-29T17:33",
+ "fetched": "2026-12-29T20:30",
  "channel": "WILDLY TRUE",
  "subscribers": "65",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 10579,
-    "engagedViews": 4531
+    "views": 11930,
+    "engagedViews": 5248
    },
    {
     "country": "PH",
@@ -83,57 +83,81 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 15591,
-    "engagedViews": 5939
+    "views": 16719,
+    "engagedViews": 6525
    },
    {
     "deviceType": "TABLET",
-    "views": 2860,
-    "engagedViews": 1207
+    "views": 3022,
+    "engagedViews": 1308
    },
    {
     "deviceType": "TV",
-    "views": 2326,
-    "engagedViews": 1158
+    "views": 2580,
+    "engagedViews": 1274
    },
    {
     "deviceType": "DESKTOP",
-    "views": 857,
-    "engagedViews": 435
+    "views": 921,
+    "engagedViews": 479
    }
   ],
   "ageGroups": [
    {
     "ageGroup": "age13-17",
-    "viewerPercentage": 19.8
+    "viewerPercentage": 20.9
    },
    {
     "ageGroup": "age18-24",
-    "viewerPercentage": 6.7
+    "viewerPercentage": 7.2
    },
    {
     "ageGroup": "age25-34",
-    "viewerPercentage": 26.9
+    "viewerPercentage": 26.8
    },
    {
     "ageGroup": "age35-44",
-    "viewerPercentage": 30.3
+    "viewerPercentage": 29.2
    },
    {
     "ageGroup": "age45-54",
-    "viewerPercentage": 13.4
+    "viewerPercentage": 13.1
    },
    {
     "ageGroup": "age55-64",
-    "viewerPercentage": 1.7
+    "viewerPercentage": 1.6
    },
    {
     "ageGroup": "age65-",
-    "viewerPercentage": 1.2
+    "viewerPercentage": 1.1
    }
   ]
  },
  "videos": [
+  {
+   "id": "UGwLdK7_xAA",
+   "title": "They Painted ONE Wind Turbine Blade Black. Then They Counted the Birds. 🦅 #shorts",
+   "published": "2026-12-29T20:00:01Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 23,
+   "publicViews": "142",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
   {
    "id": "4Cnhr064ET0",
    "title": "5 Tiny Animals That Are Stronger Than You 💪 #shorts",
@@ -141,7 +165,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 33,
-   "publicViews": "10",
+   "publicViews": "28",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -189,7 +213,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 45,
-   "publicViews": "1073",
+   "publicViews": "1079",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -261,7 +285,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 42,
-   "publicViews": "400",
+   "publicViews": "414",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -285,7 +309,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 23,
-   "publicViews": "165",
+   "publicViews": "167",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -309,7 +333,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 41,
-   "publicViews": "46",
+   "publicViews": "47",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -330,8 +354,521 @@
    "id": "Xg6-af9Z4lE",
    "title": "How a Gas Pump Knows When to Stop ⛽ #shorts",
    "published": "2026-12-27T21:50:34Z",
-   "retention": [],
-   "trafficSources": {},
+   "views": 1025,
+   "engagedViews": 525,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 69.69,
+   "likes": 17,
+   "comments": 1,
+   "subscribersGained": 3,
+   "retention": [
+    [
+     0.01,
+     1.389,
+     0.634
+    ],
+    [
+     0.02,
+     1.375,
+     0.604
+    ],
+    [
+     0.03,
+     1.309,
+     0.574
+    ],
+    [
+     0.04,
+     1.255,
+     0.547
+    ],
+    [
+     0.05,
+     1.206,
+     0.524
+    ],
+    [
+     0.06,
+     1.181,
+     0.505
+    ],
+    [
+     0.07,
+     1.173,
+     0.489
+    ],
+    [
+     0.08,
+     1.158,
+     0.474
+    ],
+    [
+     0.09,
+     1.149,
+     0.462
+    ],
+    [
+     0.1,
+     1.143,
+     0.45
+    ],
+    [
+     0.11,
+     1.095,
+     0.44
+    ],
+    [
+     0.12,
+     1.051,
+     0.431
+    ],
+    [
+     0.13,
+     1.03,
+     0.424
+    ],
+    [
+     0.14,
+     1.01,
+     0.419
+    ],
+    [
+     0.15,
+     0.994,
+     0.415
+    ],
+    [
+     0.16,
+     0.977,
+     0.411
+    ],
+    [
+     0.17,
+     0.96,
+     0.409
+    ],
+    [
+     0.18,
+     0.945,
+     0.408
+    ],
+    [
+     0.19,
+     0.931,
+     0.407
+    ],
+    [
+     0.2,
+     0.928,
+     0.407
+    ],
+    [
+     0.21,
+     0.922,
+     0.407
+    ],
+    [
+     0.22,
+     0.916,
+     0.408
+    ],
+    [
+     0.23,
+     0.91,
+     0.409
+    ],
+    [
+     0.24,
+     0.903,
+     0.41
+    ],
+    [
+     0.25,
+     0.899,
+     0.411
+    ],
+    [
+     0.26,
+     0.893,
+     0.413
+    ],
+    [
+     0.27,
+     0.886,
+     0.414
+    ],
+    [
+     0.28,
+     0.867,
+     0.415
+    ],
+    [
+     0.29,
+     0.844,
+     0.416
+    ],
+    [
+     0.3,
+     0.823,
+     0.417
+    ],
+    [
+     0.31,
+     0.808,
+     0.418
+    ],
+    [
+     0.32,
+     0.768,
+     0.42
+    ],
+    [
+     0.33,
+     0.75,
+     0.421
+    ],
+    [
+     0.34,
+     0.726,
+     0.424
+    ],
+    [
+     0.35,
+     0.701,
+     0.426
+    ],
+    [
+     0.36,
+     0.697,
+     0.429
+    ],
+    [
+     0.37,
+     0.686,
+     0.432
+    ],
+    [
+     0.38,
+     0.68,
+     0.435
+    ],
+    [
+     0.39,
+     0.676,
+     0.438
+    ],
+    [
+     0.4,
+     0.676,
+     0.442
+    ],
+    [
+     0.41,
+     0.672,
+     0.446
+    ],
+    [
+     0.42,
+     0.663,
+     0.45
+    ],
+    [
+     0.43,
+     0.65,
+     0.454
+    ],
+    [
+     0.44,
+     0.646,
+     0.459
+    ],
+    [
+     0.45,
+     0.638,
+     0.464
+    ],
+    [
+     0.46,
+     0.632,
+     0.47
+    ],
+    [
+     0.47,
+     0.621,
+     0.475
+    ],
+    [
+     0.48,
+     0.615,
+     0.482
+    ],
+    [
+     0.49,
+     0.611,
+     0.488
+    ],
+    [
+     0.5,
+     0.604,
+     0.496
+    ],
+    [
+     0.51,
+     0.602,
+     0.504
+    ],
+    [
+     0.52,
+     0.596,
+     0.512
+    ],
+    [
+     0.53,
+     0.592,
+     0.522
+    ],
+    [
+     0.54,
+     0.587,
+     0.532
+    ],
+    [
+     0.55,
+     0.585,
+     0.542
+    ],
+    [
+     0.56,
+     0.585,
+     0.554
+    ],
+    [
+     0.57,
+     0.585,
+     0.566
+    ],
+    [
+     0.58,
+     0.581,
+     0.579
+    ],
+    [
+     0.59,
+     0.579,
+     0.592
+    ],
+    [
+     0.6,
+     0.579,
+     0.606
+    ],
+    [
+     0.61,
+     0.579,
+     0.621
+    ],
+    [
+     0.62,
+     0.577,
+     0.637
+    ],
+    [
+     0.63,
+     0.575,
+     0.653
+    ],
+    [
+     0.64,
+     0.573,
+     0.669
+    ],
+    [
+     0.65,
+     0.568,
+     0.685
+    ],
+    [
+     0.66,
+     0.566,
+     0.701
+    ],
+    [
+     0.67,
+     0.564,
+     0.717
+    ],
+    [
+     0.68,
+     0.562,
+     0.732
+    ],
+    [
+     0.69,
+     0.562,
+     0.746
+    ],
+    [
+     0.7,
+     0.558,
+     0.759
+    ],
+    [
+     0.71,
+     0.556,
+     0.771
+    ],
+    [
+     0.72,
+     0.552,
+     0.781
+    ],
+    [
+     0.73,
+     0.547,
+     0.79
+    ],
+    [
+     0.74,
+     0.545,
+     0.798
+    ],
+    [
+     0.75,
+     0.541,
+     0.805
+    ],
+    [
+     0.76,
+     0.539,
+     0.81
+    ],
+    [
+     0.77,
+     0.539,
+     0.815
+    ],
+    [
+     0.78,
+     0.537,
+     0.819
+    ],
+    [
+     0.79,
+     0.531,
+     0.823
+    ],
+    [
+     0.8,
+     0.528,
+     0.825
+    ],
+    [
+     0.81,
+     0.528,
+     0.828
+    ],
+    [
+     0.82,
+     0.528,
+     0.829
+    ],
+    [
+     0.83,
+     0.524,
+     0.831
+    ],
+    [
+     0.84,
+     0.524,
+     0.832
+    ],
+    [
+     0.85,
+     0.524,
+     0.833
+    ],
+    [
+     0.86,
+     0.518,
+     0.833
+    ],
+    [
+     0.87,
+     0.516,
+     0.833
+    ],
+    [
+     0.88,
+     0.51,
+     0.834
+    ],
+    [
+     0.89,
+     0.507,
+     0.834
+    ],
+    [
+     0.9,
+     0.505,
+     0.834
+    ],
+    [
+     0.91,
+     0.505,
+     0.835
+    ],
+    [
+     0.92,
+     0.497,
+     0.836
+    ],
+    [
+     0.93,
+     0.482,
+     0.837
+    ],
+    [
+     0.94,
+     0.465,
+     0.839
+    ],
+    [
+     0.95,
+     0.453,
+     0.842
+    ],
+    [
+     0.96,
+     0.444,
+     0.844
+    ],
+    [
+     0.97,
+     0.436,
+     0.847
+    ],
+    [
+     0.98,
+     0.425,
+     0.849
+    ],
+    [
+     0.99,
+     0.417,
+     0.85
+    ],
+    [
+     1,
+     0.413,
+     0.851
+    ]
+   ],
+   "trafficSources": {
+    "SHORTS": 997,
+    "YT_OTHER_PAGE": 15,
+    "YT_SEARCH": 13,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 45,
    "publicViews": "1030",
    "status": {
@@ -348,13 +885,13 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.512
   },
   {
    "id": "PqdMG9k6dNA",
    "title": "This Road Has No Eyes. It Feels Your Metal 🚦🧲 #shorts",
    "published": "2026-12-27T21:23:31Z",
-   "retention": [],
    "trafficSources": {},
    "durationSec": 44,
    "publicViews": "0",
@@ -378,9 +915,21 @@
    "id": "93gV7rFkSdw",
    "title": "The Teddy Bear Is Named After a Real Hunting Trip 🧸 #shorts",
    "published": "2026-12-27T17:00:32Z",
-   "trafficSources": {},
+   "views": 41,
+   "engagedViews": 18,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 62.95,
+   "likes": 0,
+   "comments": 1,
+   "subscribersGained": 0,
+   "trafficSources": {
+    "SHORTS": 39,
+    "YT_OTHER_PAGE": 2,
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 0
+   },
    "durationSec": 31,
-   "publicViews": "47",
+   "publicViews": "53",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -395,7 +944,8 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.439
   },
   {
    "id": "GgpOrPKWio4",
@@ -424,7 +974,19 @@
    "id": "I96E42aygco",
    "title": "Your Bank Card Is Dead Until You Tap It 💳⚡ #shorts",
    "published": "2026-12-27T14:00:19Z",
-   "trafficSources": {},
+   "views": 309,
+   "engagedViews": 183,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 52.38,
+   "likes": 5,
+   "comments": 0,
+   "subscribersGained": 0,
+   "trafficSources": {
+    "SHORTS": 298,
+    "YT_SEARCH": 9,
+    "YT_OTHER_PAGE": 2,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 48,
    "publicViews": "347",
    "status": {
@@ -441,23 +1003,24 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.592
   },
   {
    "id": "rqTtPMfgyXk",
    "title": "Popcorn Grows a Leg, Then Does a 490° Flip 🍿 #shorts",
    "published": "2026-12-26T20:00:10Z",
-   "views": 1121,
-   "engagedViews": 577,
+   "views": 1128,
+   "engagedViews": 580,
    "averageViewDuration": 31,
    "averageViewPercentage": 78.79,
-   "likes": 5,
+   "likes": 6,
    "comments": 0,
    "subscribersGained": 0,
    "trafficSources": {
-    "SHORTS": 1092,
-    "YT_SEARCH": 27,
-    "YT_OTHER_PAGE": 2,
+    "SHORTS": 1097,
+    "YT_SEARCH": 28,
+    "YT_OTHER_PAGE": 3,
     "NO_LINK_OTHER": 0
    },
    "durationSec": 40,
@@ -477,26 +1040,19 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.515
+   "engagedShare": 0.514
   },
   {
    "id": "gwPzKU6EFbc",
    "title": "Google Was First Called Something Really Weird 🔍 #shorts",
    "published": "2026-12-26T17:00:29Z",
-   "views": 63,
-   "engagedViews": 27,
-   "averageViewDuration": 9,
-   "averageViewPercentage": 38.32,
-   "likes": 1,
+   "views": 84,
+   "engagedViews": 33,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 39.05,
+   "likes": 2,
    "comments": 1,
    "subscribersGained": 0,
-   "trafficSources": {
-    "SHORTS": 53,
-    "YT_SEARCH": 5,
-    "YT_OTHER_PAGE": 3,
-    "EXT_URL": 2,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 26,
    "publicViews": "92",
    "status": {
@@ -514,21 +1070,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.429
+   "engagedShare": 0.393
   },
   {
    "id": "TdKSPF5Jal0",
    "title": "You Can Boil It. The Crystals Inside Just Hide 🧊🔥 #shorts",
    "published": "2026-12-26T14:00:13Z",
-   "views": 787,
-   "engagedViews": 450,
+   "views": 961,
+   "engagedViews": 549,
    "averageViewDuration": 29,
-   "averageViewPercentage": 63.25999999999999,
-   "likes": 10,
+   "averageViewPercentage": 62.29,
+   "likes": 15,
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 47,
-   "publicViews": "991",
+   "publicViews": "992",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -544,7 +1100,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.572
+   "engagedShare": 0.571
   },
   {
    "id": "iOlnmxY_vkI",
@@ -599,35 +1155,13 @@
    }
   },
   {
-   "id": "UGwLdK7_xAA",
-   "title": "They Painted ONE Wind Turbine Blade Black. Then They Counted the Birds. 🦅 #shorts",
-   "published": "2026-12-25T20:43:40Z",
-   "durationSec": 23,
-   "publicViews": "0",
-   "status": {
-    "privacyStatus": "private",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   }
-  },
-  {
    "id": "cOclG32a5m4",
    "title": "Atari's Name Is a Warning From a Much Older Game ⚫ #shorts",
    "published": "2026-12-25T17:00:38Z",
-   "views": 293,
-   "engagedViews": 112,
+   "views": 318,
+   "engagedViews": 122,
    "averageViewDuration": 13,
-   "averageViewPercentage": 51.65,
+   "averageViewPercentage": 50.5,
    "likes": 5,
    "comments": 0,
    "subscribersGained": 0,
@@ -648,16 +1182,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.382
+   "engagedShare": 0.384
   },
   {
    "id": "TJXvpfVlOO0",
    "title": "What If the Sun Vanished? You'd Have 8 Minutes. ☀️ #shorts",
    "published": "2026-12-24T17:00:12Z",
-   "views": 1472,
-   "engagedViews": 676,
+   "views": 1475,
+   "engagedViews": 679,
    "averageViewDuration": 28,
-   "averageViewPercentage": 94.72,
+   "averageViewPercentage": 94.54,
    "likes": 3,
    "comments": 2,
    "subscribersGained": 0,
@@ -678,7 +1212,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.459
+   "engagedShare": 0.46
   },
   {
    "id": "N6Ns5Wm8m5c",
@@ -1584,7 +2118,7 @@
    "id": "w8feMmrJZ9g",
    "title": "This Bird Collects Blue Objects for an Audience #shorts",
    "published": "2026-11-01T13:26:42Z",
-   "views": 763,
+   "views": 764,
    "engagedViews": 237,
    "averageViewDuration": 37,
    "averageViewPercentage": 117.68,
@@ -1608,13 +2142,13 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.311
+   "engagedShare": 0.31
   },
   {
    "id": "7bfUY-R0l_0",
    "title": "This Bridge Collapsed. The Only Victim Was a Dog. #shorts",
    "published": "2026-10-15T19:01:24Z",
-   "views": 151,
+   "views": 152,
    "engagedViews": 82,
    "averageViewDuration": 20,
    "averageViewPercentage": 75.49,
@@ -1638,7 +2172,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.543
+   "engagedShare": 0.539
   },
   {
    "id": "Jkne5L7h4VA",
@@ -1854,15 +2388,15 @@
    "id": "t3UV1sPwtIE",
    "title": "Jackie Chan „A stunt cracked his skull. He still has a hole in his head.\"",
    "published": "2026-10-07T10:00:02Z",
-   "views": 1231,
-   "engagedViews": 517,
+   "views": 1232,
+   "engagedViews": 518,
    "averageViewDuration": 15,
-   "averageViewPercentage": 47.23,
+   "averageViewPercentage": 47.31,
    "likes": 21,
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 32,
-   "publicViews": "1232",
+   "publicViews": "1233",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2754,7 +3288,7 @@
    "id": "7NxskRMJFX0",
    "title": "A Cruise Ship Hit Rock — Then Rolled Onto Its SIDE #shorts",
    "published": "2026-09-26T10:44:01Z",
-   "views": 1045,
+   "views": 1047,
    "engagedViews": 414,
    "averageViewDuration": 19,
    "averageViewPercentage": 69.7,
@@ -2778,7 +3312,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.396
+   "engagedShare": 0.395
   },
   {
    "id": "lgxqCDj_tX8",
