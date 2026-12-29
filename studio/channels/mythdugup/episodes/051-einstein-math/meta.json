@@ -1,0 +1,16 @@
+{
+ "title": "Einstein Never Failed Math. A Newspaper Column Got It Wrong. #shorts",
+ "description": "Almost everyone has heard it: Albert Einstein failed math at school. He didn't. In 1935 a rabbi showed Einstein a 'Believe It or Not!' newspaper item claiming that the greatest living mathematician had failed in mathematics. According to TIME, Einstein laughed and replied: 'I never failed in mathematics. Before I was fifteen I had mastered differential and integral calculus.'\n\nHis 1896 school-leaving certificate from Aarau, Switzerland, shows top marks in algebra and geometry: a 6, the best grade on the Swiss scale. The myth may also have been helped by the fact that, at 16, he failed the entrance exam of the Zurich Polytechnic – but on the non-science subjects, while doing exceptionally well in mathematics and physics.\n\nBusted: Einstein flunked math.\nStill true: at sixteen he failed a university entrance exam – just not the math part.\n\nSources: TIME, 'Did Einstein flunk math?'; HowStuffWorks, 'Did Einstein really fail math?'; History.com, '9 Things You May Not Know About Albert Einstein'; Ripley's Believe It or Not!, 'Did Einstein fail math?'.\nAnimated in 3D with our own code (generic figures, no portraits), narration is synthetic. Facts as of 29 Dec 2026.\n(Myth busted)",
+ "tags": ["einstein", "albert einstein", "einstein failed math", "math myth", "myth busted", "history myths", "science history", "genius myths", "3d animation", "history shorts"],
+ "lines": [
+  "Einstein failed math? It never happened.",
+  "In nineteen thirty-five, a newspaper item claimed the greatest living mathematician had failed math.",
+  "Einstein laughed. He said he never failed, and had mastered calculus before fifteen.",
+  "His Swiss school certificate shows top marks in algebra and geometry. A six, the best grade.",
+  "Busted: Einstein flunking math. Still true: at sixteen he failed a university entrance exam, just not the math part."
+ ],
+ "display": [[1, "nineteen", "1935"], [1, "thirty-five,", ""], [2, "fifteen.", "15."], [3, "six,", "6,"], [4, "sixteen", "16"]],
+ "gaps": [0.1, 0.3, 0.3, 0.35, 0.4],
+ "tail": 1.3,
+ "music": {"style": "comic", "level": 0.95, "stop": [["L0.end", "L1"]]}
+}
