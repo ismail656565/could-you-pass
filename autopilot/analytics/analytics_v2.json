@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T06:19",
+ "built": "2026-12-29T15:48",
  "notes": {
   "impressions/ctr": "unavailable – YouTube Analytics liefert im bestehenden Abruf HttpError 400; Werte nur aus Studio-Screenshots (learnings.md)",
   "shares": "unavailable – wird im bestehenden Abruf nicht abgefragt",
@@ -8,11 +8,11 @@
  },
  "formatSummary": {
   "flagduel": {
-   "uploads": 17,
-   "median72h": 2372.0,
-   "median72hN": 16,
-   "avgStayed": 0.551,
-   "subsPer1k": 0.82
+   "uploads": 15,
+   "median72h": 2607.5,
+   "median72hN": 14,
+   "avgStayed": 0.56,
+   "subsPer1k": 0.93
   },
   "wrongcolor": {
    "uploads": 9,
@@ -29,8 +29,8 @@
    "subsPer1k": 1.18
   },
   "flashlight": {
-   "uploads": 6,
-   "median72h": 1622.0,
+   "uploads": 7,
+   "median72h": 1629.5,
    "median72hN": 6,
    "avgStayed": 0.532,
    "subsPer1k": 2.72
@@ -44,7 +44,7 @@
   },
   "flagzoom": {
    "uploads": 5,
-   "median72h": 1355,
+   "median72h": 1356,
    "median72hN": 5,
    "avgStayed": 0.57,
    "subsPer1k": 0.74
@@ -404,7 +404,7 @@
    "title": "Flag Quiz #24: Which One Is Romania? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-20T20:00:08Z",
    "lengthSec": 26,
-   "publicViews": "3606",
+   "publicViews": "3608",
    "views": 3594,
    "engagedViews": 2082,
    "stayedToWatch": 0.579,
@@ -422,7 +422,7 @@
     "24h": 3368,
     "72h": 3535,
     "7d": 3595,
-    "14d": 3606
+    "14d": 3608
    }
   },
   {
@@ -521,7 +521,7 @@
    "title": "Upside Down Flag Quiz #11: Spot the Real South Korea – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-22T11:00:29Z",
    "lengthSec": 26,
-   "publicViews": "7544",
+   "publicViews": "7548",
    "views": 7469,
    "engagedViews": 3741,
    "stayedToWatch": 0.501,
@@ -538,8 +538,8 @@
    "viewsAt": {
     "24h": 5825,
     "72h": 7319,
-    "7d": 7544,
-    "14d": 7544
+    "7d": 7548,
+    "14d": 7548
    }
   },
   {
@@ -559,7 +559,7 @@
    "title": "Zoomed In Flag Quiz #5: Tiny Details, Big Meanings 🔎 #shorts",
    "published": "2026-12-27T15:00:07Z",
    "lengthSec": 27,
-   "publicViews": "1355",
+   "publicViews": "1389",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -575,7 +575,7 @@
    "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 1319,
-    "72h": 1355,
+    "72h": 1389,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -721,7 +721,7 @@
    "title": "Flag Blitz #3: Christmas Colors Edition – Name All 8 ⚡ #shorts",
    "published": "2026-12-25T15:00:33Z",
    "lengthSec": 26,
-   "publicViews": "1159",
+   "publicViews": "1164",
    "views": 1076,
    "engagedViews": 506,
    "stayedToWatch": 0.47,
@@ -738,7 +738,7 @@
    "viewsAt": {
     "24h": 1044,
     "72h": 1143,
-    "7d": 1159,
+    "7d": 1164,
     "14d": "unavailable"
    }
   },
@@ -796,7 +796,7 @@
    "title": "Flashlight Flag Quiz #6: Every Flag Hides a Reason 🔦 #shorts",
    "published": "2026-12-26T15:00:18Z",
    "lengthSec": 30,
-   "publicViews": "1780",
+   "publicViews": "1795",
    "views": 1374,
    "engagedViews": 669,
    "stayedToWatch": 0.487,
@@ -820,8 +820,8 @@
    },
    "viewsAt": {
     "24h": 1583,
-    "72h": 1780,
-    "7d": "unavailable",
+    "72h": 1795,
+    "7d": 1795,
     "14d": "unavailable"
    }
   },
@@ -1077,7 +1077,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerland 🎨 #shorts",
    "published": "2026-12-16T15:00:01Z",
    "lengthSec": 27,
-   "publicViews": "2745",
+   "publicViews": "2746",
    "views": 2741,
    "engagedViews": 1370,
    "stayedToWatch": 0.5,
@@ -1095,7 +1095,7 @@
     "24h": 2181,
     "72h": 2649,
     "7d": 2724,
-    "14d": 2745
+    "14d": 2746
    }
   },
   {
@@ -1195,7 +1195,7 @@
    "title": "Zoomed In Flag Quiz #1: Can You Guess It Before It Zooms Out? 🔎 #shorts",
    "published": "2026-12-21T15:00:18Z",
    "lengthSec": 23,
-   "publicViews": "2852",
+   "publicViews": "2854",
    "views": 2844,
    "engagedViews": 1662,
    "stayedToWatch": 0.584,
@@ -1213,7 +1213,7 @@
     "24h": 1898,
     "72h": 2821,
     "7d": 2850,
-    "14d": 2852
+    "14d": 2854
    }
   },
   {
@@ -1317,7 +1317,7 @@
    "title": "Flag Quiz #25: Which One Is the Netherlands? First to 4/4 Wins 🌍 #shorts",
    "published": "2026-12-21T11:00:40Z",
    "lengthSec": 26,
-   "publicViews": "1401",
+   "publicViews": "1402",
    "views": 1393,
    "engagedViews": 749,
    "stayedToWatch": 0.538,
@@ -1335,7 +1335,7 @@
     "24h": 1293,
     "72h": 1379,
     "7d": 1398,
-    "14d": 1401
+    "14d": 1402
    }
   },
   {
@@ -1436,7 +1436,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #9 Spot the Real India 🎨 #shorts",
    "published": "2026-12-24T11:00:37Z",
    "lengthSec": 26,
-   "publicViews": "2333",
+   "publicViews": "2335",
    "views": 2302,
    "engagedViews": 1228,
    "stayedToWatch": 0.533,
@@ -1453,7 +1453,7 @@
    "viewsAt": {
     "24h": 2085,
     "72h": 2310,
-    "7d": 2333,
+    "7d": 2335,
     "14d": "unavailable"
    }
   },
@@ -1553,7 +1553,7 @@
    "title": "Flag Quiz #13: Which One Is Finland? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-12-05T11:00:13Z",
    "lengthSec": 29,
-   "publicViews": "7789",
+   "publicViews": "7791",
    "views": 7788,
    "engagedViews": 4112,
    "stayedToWatch": 0.528,
@@ -1748,7 +1748,7 @@
    "title": "Upside Down Flag Quiz #9: Spot the Real Turkey – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-18T11:00:06Z",
    "lengthSec": 27,
-   "publicViews": "2611",
+   "publicViews": "2612",
    "views": 2612,
    "engagedViews": 1383,
    "stayedToWatch": 0.529,
@@ -1766,7 +1766,7 @@
     "24h": 2166,
     "72h": 2562,
     "7d": 2604,
-    "14d": 2611
+    "14d": 2612
    }
   },
   {
@@ -1799,7 +1799,7 @@
     "24h": 1065,
     "72h": 1159,
     "7d": 1177,
-    "14d": 1188
+    "14d": "unavailable"
    }
   },
   {
@@ -1819,7 +1819,7 @@
    "title": "Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shorts",
    "published": "2026-12-25T20:00:04Z",
    "lengthSec": 25,
-   "publicViews": "1186",
+   "publicViews": "1187",
    "views": 1088,
    "engagedViews": 610,
    "stayedToWatch": 0.561,
@@ -1832,18 +1832,11 @@
    "subsPer1k": 1.84,
    "impressions": "unavailable",
    "ctr": "unavailable",
-   "trafficSources": {
-    "SHORTS": 1027,
-    "YT_SEARCH": 36,
-    "YT_CHANNEL": 14,
-    "SUBSCRIBER": 5,
-    "YT_OTHER_PAGE": 2,
-    "NO_LINK_OTHER": 0
-   },
+   "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 931,
     "72h": 1179,
-    "7d": 1186,
+    "7d": 1187,
     "14d": "unavailable"
    }
   },
@@ -1964,6 +1957,43 @@
     "72h": 1389,
     "7d": 1414,
     "14d": 1421
+   }
+  },
+  {
+   "videoId": "W4HUZjGX3mE",
+   "item": "flashlight-7",
+   "family": "flashlight",
+   "format": "short",
+   "publishAt": "16:00",
+   "hook": "unavailable",
+   "countries": [
+    "cu",
+    "jm",
+    "kg"
+   ],
+   "thumbVariant": "unavailable",
+   "title": "Flashlight Flag Quiz #7: The Flag With No Red, White or Blue 🔦 #shorts",
+   "published": "2026-12-29T15:00:11Z",
+   "lengthSec": 30,
+   "publicViews": "270",
+   "views": "unavailable",
+   "engagedViews": "unavailable",
+   "stayedToWatch": "unavailable",
+   "avgPercentViewed": "unavailable",
+   "avgViewDurationSec": "unavailable",
+   "likes": "unavailable",
+   "comments": "unavailable",
+   "shares": "unavailable",
+   "subscribersGained": "unavailable",
+   "subsPer1k": "unavailable",
+   "impressions": "unavailable",
+   "ctr": "unavailable",
+   "trafficSources": "unavailable",
+   "viewsAt": {
+    "24h": "unavailable",
+    "72h": "unavailable",
+    "7d": "unavailable",
+    "14d": "unavailable"
    }
   },
   {
@@ -2101,7 +2131,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #8 Spot the Real Jamaica 🎨 #shorts",
    "published": "2026-12-20T15:00:18Z",
    "lengthSec": 26,
-   "publicViews": "3125",
+   "publicViews": "3127",
    "views": 3116,
    "engagedViews": 1609,
    "stayedToWatch": 0.516,
@@ -2119,7 +2149,7 @@
     "24h": 2631,
     "72h": 3038,
     "7d": 3117,
-    "14d": 3125
+    "14d": 3127
    }
   },
   {
@@ -2254,7 +2284,7 @@
    "title": "Zoomed In Flag Quiz #3: One Tiny Piece – Can You Name It? 🔎 #shorts",
    "published": "2026-12-24T15:00:14Z",
    "lengthSec": 26,
-   "publicViews": "1301",
+   "publicViews": "1302",
    "views": 1279,
    "engagedViews": 720,
    "stayedToWatch": 0.563,
@@ -2271,7 +2301,7 @@
    "viewsAt": {
     "24h": 1252,
     "72h": 1282,
-    "7d": 1301,
+    "7d": 1302,
     "14d": "unavailable"
    }
   },
@@ -2292,7 +2322,7 @@
    "title": "Real or Fake Flag? #15 Spot the Real Bahrain – Can You Get 4/4? 🧐 #shorts",
    "published": "2026-12-14T20:00:21Z",
    "lengthSec": 28,
-   "publicViews": "1473",
+   "publicViews": "1475",
    "views": 1471,
    "engagedViews": 862,
    "stayedToWatch": 0.586,
@@ -2334,7 +2364,7 @@
    "title": "Flag Blitz #2: How Many of These 8 Flags Can You Name? ⚡ #shorts",
    "published": "2026-12-23T20:00:08Z",
    "lengthSec": 26,
-   "publicViews": "1080",
+   "publicViews": "1081",
    "views": 1073,
    "engagedViews": 496,
    "stayedToWatch": 0.462,
@@ -2351,8 +2381,8 @@
    "viewsAt": {
     "24h": 900,
     "72h": 1058,
-    "7d": 1080,
-    "14d": "unavailable"
+    "7d": 1081,
+    "14d": 1081
    }
   },
   {
@@ -2371,7 +2401,7 @@
    "title": "Flashlight Flag Quiz #5: Can You Name All 3 Flags in the Dark? 🔦 #shorts",
    "published": "2026-12-24T20:00:02Z",
    "lengthSec": 29,
-   "publicViews": "1217",
+   "publicViews": "1220",
    "views": 1173,
    "engagedViews": 558,
    "stayedToWatch": 0.476,
@@ -2388,7 +2418,7 @@
    "viewsAt": {
     "24h": 1099,
     "72h": 1175,
-    "7d": 1217,
+    "7d": 1220,
     "14d": "unavailable"
    }
   },
@@ -2490,7 +2520,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #shorts",
    "published": "2026-12-14T15:00:23Z",
    "lengthSec": 27,
-   "publicViews": "2624",
+   "publicViews": "2626",
    "views": 2623,
    "engagedViews": 1337,
    "stayedToWatch": 0.51,
@@ -2719,7 +2749,7 @@
    "title": "Two Countries, One Flag: Who Changed It After 1936? 🏅 #shorts",
    "published": "2026-12-28T15:00:22Z",
    "lengthSec": 21,
-   "publicViews": "692",
+   "publicViews": "883",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -2734,7 +2764,7 @@
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": 692,
+    "24h": 883,
     "72h": "unavailable",
     "7d": "unavailable",
     "14d": "unavailable"
@@ -2780,48 +2810,6 @@
     "72h": 1975,
     "7d": 1990,
     "14d": 1995
-   }
-  },
-  {
-   "videoId": "I6fYv7G_S7s",
-   "item": "flag-duel-10",
-   "family": "flagduel",
-   "format": "short",
-   "publishAt": "16:00",
-   "hook": null,
-   "countries": [
-    "cm",
-    "co",
-    "ie",
-    "ml",
-    "ng",
-    "ni",
-    "ro",
-    "sv"
-   ],
-   "thumbVariant": "unavailable",
-   "title": "Flag Quiz #10: Which One Is El Salvador? The Last One Is Brutal 🌍 #shorts",
-   "published": "2026-12-01T15:00:01Z",
-   "lengthSec": 28,
-   "publicViews": "148",
-   "views": 147,
-   "engagedViews": 62,
-   "stayedToWatch": 0.422,
-   "avgPercentViewed": 78.39,
-   "avgViewDurationSec": 21,
-   "likes": 3,
-   "comments": 3,
-   "shares": "unavailable",
-   "subscribersGained": 0,
-   "subsPer1k": 0.0,
-   "impressions": "unavailable",
-   "ctr": "unavailable",
-   "trafficSources": "unavailable",
-   "viewsAt": {
-    "24h": 66,
-    "72h": 123,
-    "7d": 138,
-    "14d": 145
    }
   },
   {
@@ -3087,48 +3075,6 @@
    }
   },
   {
-   "videoId": "SZ25amnjLUY",
-   "item": "flag-duel-21",
-   "family": "flagduel",
-   "format": "short",
-   "publishAt": "12:00",
-   "hook": null,
-   "countries": [
-    "ci",
-    "cr",
-    "cu",
-    "ie",
-    "ni",
-    "pr",
-    "sv",
-    "th"
-   ],
-   "thumbVariant": "unavailable",
-   "title": "Flag Quiz #21: Which One Is Cuba? Can You Get 4/4? 🌍 #shorts",
-   "published": "2026-12-15T11:00:25Z",
-   "lengthSec": 26,
-   "publicViews": "1496",
-   "views": 1494,
-   "engagedViews": 814,
-   "stayedToWatch": 0.545,
-   "avgPercentViewed": 81.25,
-   "avgViewDurationSec": 21,
-   "likes": 7,
-   "comments": 1,
-   "shares": "unavailable",
-   "subscribersGained": 0,
-   "subsPer1k": 0.0,
-   "impressions": "unavailable",
-   "ctr": "unavailable",
-   "trafficSources": "unavailable",
-   "viewsAt": {
-    "24h": 1324,
-    "72h": 1460,
-    "7d": 1484,
-    "14d": 1496
-   }
-  },
-  {
    "videoId": "K1DlzdlBElQ",
    "item": "flashlight-4",
    "family": "flashlight",
@@ -3162,7 +3108,7 @@
     "24h": 1203,
     "72h": 1266,
     "7d": 1284,
-    "14d": "unavailable"
+    "14d": 1284
    }
   },
   {
@@ -3182,7 +3128,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #4 Spot the Real Germany 🎨 #shorts",
    "published": "2026-12-12T15:00:39Z",
    "lengthSec": 26,
-   "publicViews": "3479",
+   "publicViews": "3480",
    "views": 3477,
    "engagedViews": 1743,
    "stayedToWatch": 0.501,

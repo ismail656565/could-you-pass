@@ -5,6 +5,7 @@
 | 2026-12-29 | [guess the animals quiz challenge](iUigoROwUUg.md) | Math Quiz  | 9,481 | 3.2 |
 | 2026-12-29 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](PAOeikJc9yQ.md) | Quiz Daily | 5,823 | 3.1 |
 | 2026-12-29 | [guess the product #quiz](4UWtpQr7maE.md) | Math Quiz  | 9,094 | 3.1 |
+| 2026-12-29 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](8B48Qlsuh-4.md) | Quiz Daily | 5,745 | 3.1 |
 | 2026-12-28 | [Might be #smart #korean #testandlearn #learn #school #generalknowledge](xOeKzELeoM0.md) | Your.bummy.quizzes | 157,367 | 3.2 |
 | 2026-12-28 | [Are You Smarter Than A 12 Year Old? 🤔 #trivia #quiz](_DU4X-5fBdw.md) | Studio Seven | 10,231 | 3.2 |
 | 2026-12-28 | [English QuizZ iq test time](rWM3pim2Ouw.md) | Math Quiz  | 9,946 | 3.2 |

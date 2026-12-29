@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-29 06:17
+# Zuschauer-Kommentare – Stand 2026-12-29 15:47
 
-Letzte 21 Tage, ohne unsere eigenen. 116 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 116 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -45,7 +45,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (33)
+## SCORE (32)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -111,11 +111,17 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5“
 - 2026-12-08 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @Goose4758Leo · id `Ugyw25L82fwXvW3RE_x4AaABAg`  
   „4/4“
-- 2026-12-08 · Real or Fake Flag? #10 Spot the Real Japan – Can Y · @TuanDungNguyen-r9s · id `UgwCk05OaSbEG726zz14AaABAg`  
-  „5/5“
 
-## SONSTIGES (81)
+## SONSTIGES (82)
 
+- 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @EvyM-s9c · id `UgyecBcT5LWR0pRH_Yx4AaABAg`  
+  „Cuba“
+- 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @red_skybox · id `Ugzk2iF3Y-pkmahvrZd4AaABAg`  
+  „[First] Cuba🇨🇺“
+- 2026-12-29 · Inx5OR9_kKU · @ArchieWeisswolf **[OFFEN]** · id `Ugwa43MwnY8bFCjd13V4AaABAg`  
+  „A straight border is a ruler and a deadline in the same room. The coastline, as usual, was not consulted.“
+- 2026-12-29 · wjDDipXnbcY · @ikliminiz **[OFFEN]** · id `UgyfAKbvBbUUDy5nUwd4AaABAg.AewU-MDcUhLAezyv4Mu6Pa`  
+  „​@CouldYouPassIt Youre welcome no problem, I've always subscribed.“
 - 2026-12-28 · FpmPNqKl62U · @mateoendrinal7730 **[OFFEN]** · id `UgwxNnSoAl5mJg-Gr3N4AaABAg`  
   „Muerte a UK y USA“
 - 2026-12-28 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @James-r2o · id `UgwRuhff0YC7JkOzVL14AaABAg`  
@@ -228,11 +234,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „@CouldYouPassIttry something really hard like Tuvalu 🇹🇻 or Fiji 🇫🇯“
 - 2026-12-16 · Real or Fake Flag? #16 Spot the Real Vatican City  · @SethZhuang · id `UgwCIRAFCLse6O-rXDR4AaABAg`  
   „First pls pin“
-- 2026-12-16 · Upside Down Flag Quiz #8: Spot the Real Finland –  · @GrovesKids-n2s · id `UgyS5ltFWBvTaA0HBP54AaABAg`  
-  „First comment 😁“
-- 2026-12-16 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeU-XL1mslJ`  
-  „@CouldYouPassItI genuinely do not know, they were all pretty easy“
-- 2026-12-16 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @Thewoodtouch63 · id `UgyexqjdTi-Qpe2xUqJ4AaABAg`  
-  „Broly did you said tygo instead of Togo“
-- 2026-12-14 · Flashlight Flag Quiz #2: Who's Hiding in the Dark? · @Tristandelossantos2017 · id `Ugy5CRgGOd-YcH8VkRN4AaABAg`  
-  „Bhutan“
