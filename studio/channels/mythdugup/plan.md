@@ -1,7 +1,7 @@
-# Plan 2026-12-28
-Data (stats 28.12. 13:37 UTC): 049 PYRAMIDS 3D 1,064 at 3 days, stayed 57.0 % (old 2D best 320, 2D median 57) = channel record. 048 flat earth 3D 200 (stayed 33.3 %). 050 knights 3D out today (0 views yet). News longs (other pipeline, 016 Pope today) still 0–4 views.
-Verdict: 3D MYTH BUSTED + REASON title is the only short format. MONUMENT myths first (pyramids 1,064 vs flat earth 200) – 053 vomitorium, 054 Great Wall, new 055 Stonehenge keep that line.
-Competitors (28.12. scan, thumbnails only): Logically Answered business longs 22×/16×, toldinstone Roman building longs 2.6×/2.0× – no Shorts pattern; Roman/monument interest supports 053–055.
+# Plan 2026-12-29
+Data (stats 29.12. 12:59 UTC): 049 PYRAMIDS 3D 1,065 (stayed 57.0 %) = channel record; 050 knights 3D 218 at ~1 day, 048 flat earth 3D 200 (stayed 34.5 %); non-plan 2D Pied Piper 115. 051 Einstein out today. News longs (other pipeline) 2–8 views.
+Verdict: 3D MYTH BUSTED + REASON title stays the only short format. MONUMENT/PLACE myths beat object/idea myths (pyramids 1,065 vs knights 218, flat earth 200) → after the queued 052 ostrich, monument myths only (053–055). Idea myths need a huge physical object in frame 0.
+Competitors (29.12. scan, thumbnails only): Logically Answered business longs 22×/16× – no Shorts pattern; toldinstone/Stefan Milo monument interest supports 053–055.
 ## VISUAL RULES (owner 30.11.: "more motion") – EVERY new episode
 - `punch=0.08` in EPISODE (zoom on every narration line) – always
 - A NEW image every 2–3 s (own plate stage or camera move per line); frame 0.4 s and frame 5 s must look clearly different.
@@ -34,7 +34,7 @@ Competitors (28.12. scan, thumbnails only): Logically Answered business longs 22
 - Real people: generic figures/text only.
 
 ## Queue
-045 viking 31, 046 gladiators 320, 047 napoleon 163, 048 flat earth 3D 200, 049 pyramids 3D 1,064, 050 knights 3D (28.12.). Next writer number = 051.
+045 viking 31, 046 gladiators 320, 047 napoleon 163, 048 flat earth 3D 200, 049 pyramids 3D 1,065, 050 knights 3D 218 (~1 day), 051 einstein 3D (29.12.). Next writer number = 052.
 ## Next 3 episodes
 1. 051-einstein-math, 052-ostrich-heads, 053-vomitorium – UNCHANGED from plan 27.12. (MYTH BUSTED, 3D, for 29./30./31.12.):
    - 051: "Einstein Never Failed Math. A Newspaper Column Got It Wrong. #shorts". Facts (verified 24.12.: TIME "Did Einstein flunk math?", Ripley's "einstein-fail-math", HowStuffWorks): a 1935 Ripley's "Believe It or Not!" item claimed he failed maths; Einstein replied he never failed in mathematics and had mastered calculus before 15; his 1896 Swiss certificate shows top maths grades (6 = best – only state the reversed scale if 2 sources say so). Line 1 "Einstein failed math? Never happened." Line 2 "A 1935 newspaper item started it." Frame 0: a giant report card with a red "F" stamping down, red X "MYTH"; reveal: card flips to "6 = BEST", green "REAL". NO real face/likeness (generic cartoon figure from behind, or only card + chalkboard). 25–35 s.
@@ -44,6 +44,7 @@ Competitors (28.12. scan, thumbnails only): Logically Answered business longs 22
 3. 055-stonehenge-druids – MYTH BUSTED (NEW, monument exploit of 049; 3D `set.field` + own standing stones via obj() boxes/lintels + robed toy figures; for 02.01.): "Druids Didn't Build Stonehenge. It's 2,000 Years Older Than Them. #shorts". Facts (search 28.12.: English Heritage "Research on Stonehenge" + "Archaeologists of Stonehenge" pages, JSTOR Daily "Stonehenge Before the Druids", Big Think "Stonehenge druids"): the monument was built in stages from about 3000 BC to about 1500 BC by Neolithic/Bronze Age people; Iron Age druids came far later (use the gap the sources give – "2,000 years" in the title ONLY if 2 sources support it, else "Thousands of Years"); the druid link was popularised by 17th–18th-century antiquarians (John Aubrey, William Stukeley – name them only as the sources do, no portraits). Line 1 "You picture druids building Stonehenge." Line 2 "It was finished long before any druid existed." Frame 0: robed figures hauling a giant stone upright at sunset, red X card "MYTH"; reveal: a timeline bar shoots across the ground – stones at one end, tiny druid figure far at the other, green card "REAL: FARMERS". Last line "Busted: druid builders. Still true: druids gather there today." (only if a source says modern druids hold ceremonies). 25–30 s.
 Idea bank (MYTH BUSTED, monument first, REASON title, verify 2 sources): "Goldfish don't have a 3-second memory", "The Leaning Tower was never meant to lean – soft ground did it", "Medieval people didn't only drink beer". No stories about living people.
 ## Experiments
+- (29.12.) Knights 218 at ~1 day (object myth) vs pyramids 1,065 → monument/place myths first; after 055 next idea bank pick = "The Leaning Tower Was Never Meant to Lean – Soft Ground Did It" (monument). Formal 3D verdict about 02.01.2027.
 - (28.12.) Pyramids 1,064 / stayed 57.0 % at 72 h = 18× the 2D median → monument myths keep priority (053–055). Formal 3D verdict about 02.01.2027.
 - (27.12.) Monument myth 954 vs idea myth 200 → monument myths first (053, 054). Formal 3D verdict about 02.01.2027.
 - (26.12.) 3D MYTH BUSTED pyramids 948 at ~1 day (old best 320) → every new short 3D MYTH BUSTED; monument myths first (053). Formal 3D verdict about 02.01.2027.

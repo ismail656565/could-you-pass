@@ -274,3 +274,11 @@ Outlier scan, Shorts, last 30 days, channels ≤ 100k subs, engagement ≥ 2 %. 
 - New episodes: MDU 055 Stonehenge/druids (monument myth), HF 039 Four Chaplains (unexpected-role rescue) + 040 decided by the Johnston FOUND DEEP verdict, HL 039 brain feels no pain (MYTH-FLIP), PlotMelt 051 snowman RULE STORY 3D test (non-plan Kevin rule story 1,268 supports it), PL 040 stare whale, WT everyday-microwave.
 - Competitors (thumbnails only again, no frames/transcripts in intel-media): same outliers as 27.12. (MindWarp rings, Dramatic_science spins, AVC interviews, Morbidly Curious sea animals, viralpoly 3D school, Zealot tropes) – nothing new to adopt, nothing copied.
 - 2 web searches (Stonehenge/druids, Four Chaplains). No engine/channel.json/competitors.json changes (all ≥ 3 competitors). All long meta.json have thumbs; no "thumb": false.
+
+## 2026-12-29 – Manager: Plan 2026-12-29
+- PlotMelt QUIET OBJECT MYSTERY (owner section 29.12.): "The Smallest Doll Has Nothing Inside. Then the Table Tips" (painted 2D) 5,833 at < 1 day = 6× channel median, channel record. Owner gate (≥ 1,500 at 72 h) already beaten → 050 snow globe written next; 053 = quiet object #3 (teacup) if 050 ≥ 1,500 at 24 h, else school chaos.
+- 3D keeps winning: HL can't tickle 1,308 at ~1 day (5/5 distributed 3D ≥ 990); HF two grenades 1,169, enemy sailors 926; PlotMelt sold key 1,367. MDU knights 3D only 218 at ~1 day vs pyramids 1,065 → monument/place myths first.
+- Verdicts: Percept Lab CAMERA REVEAL FAILED (triangle 408 at 72 h, stayed 43.1 %) → stopped. Spin top 634 at ~1 day → washer expected for 039.
+- Competitors (thumbnails only again, no frames/transcripts in intel-media): Deep Wreck Diver 29.4× B-24 pilot found – wreck visible in frame 0 + 2-word caption with yellow keyword → HF 041 Lexington FOUND DEEP #3 (if Johnston ≥ 500). Nothing copied.
+- New episodes: HF 041 Lexington/conditional, HL 040 blood vessels around Earth, PL 041 stare pig, PlotMelt 053 conditional. WT: everyday secrets need a visible moving process (bank card 345 vs popcorn 1,119).
+- 0 web searches. No engine/channel.json/competitors.json changes (all ≥ 3 competitors). No queued longs with weak thumbs, no "thumb": false checked below.
