@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-29 03:04
+# Zuschauer-Kommentare – Stand 2026-12-29 06:17
 
-Letzte 21 Tage, ohne unsere eigenen. 116 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 116 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -118,13 +118,13 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 - 2026-12-28 · FpmPNqKl62U · @mateoendrinal7730 **[OFFEN]** · id `UgwxNnSoAl5mJg-Gr3N4AaABAg`  
   „Muerte a UK y USA“
-- 2026-12-28 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @James-r2o **[OFFEN]** · id `UgwRuhff0YC7JkOzVL14AaABAg`  
+- 2026-12-28 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @James-r2o · id `UgwRuhff0YC7JkOzVL14AaABAg`  
   „Portugal“
 - 2026-12-28 · Inx5OR9_kKU · @Zuhaad-q5f · id `Ugy3EpRNjNr7yxRCEnF4AaABAg`  
   „Me when Norway said ur under arrest“
 - 2026-12-28 · xSjK2eqssks · @iliyaehrenburg2374 **[OFFEN]** · id `UgyVC12dfD2ChiLQurp4AaABAg`  
   „A vingança viria com T-34 em 1944, com as bênçãos de... Stalin. 😊“
-- 2026-12-28 · wjDDipXnbcY · @ikliminiz **[OFFEN]** · id `UgyfAKbvBbUUDy5nUwd4AaABAg.AewU-MDcUhLAexCj1BmlPL`  
+- 2026-12-28 · wjDDipXnbcY · @ikliminiz · id `UgyfAKbvBbUUDy5nUwd4AaABAg.AewU-MDcUhLAexCj1BmlPL`  
   „​@CouldYouPassIt Your video is so cute! ❤“
 - 2026-12-27 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @DouaaSalhi-d2q **[OFFEN]** · id `UgyKw74kfKQzpmEFveF4AaABAg`  
   „“

@@ -1,0 +1,586 @@
+{
+ "id": "flashlight-7",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Flashlight Flag Quiz #7: The Flag With No Red, White or Blue 🔦 #shorts",
+  "description": "Which flag uses no red, no white and no blue? 🔦 Last time's mystery flag was Kyrgyzstan – its sun has 40 rays for the 40 tribes of the Manas legend.\nJamaica's flag uses only black, green and gold – it is the only current national flag with none of red, white or blue.\nThe last flag is up to YOU – comment your answer 👇\n\nFollow for Flashlight Flag Quiz #8! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nSources: Wikipedia (Flag of Kyrgyzstan), Flagpedia, WorldAtlas, World Population Review.\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "tags": [
+   "flag quiz",
+   "guess the flag",
+   "flashlight flag quiz",
+   "countryballs",
+   "flags of the world",
+   "kyrgyzstan flag",
+   "jamaica flag",
+   "mystery flag",
+   "geography quiz",
+   "shorts"
+  ],
+  "comment": "Last time's mystery flag was Kyrgyzstan 🇰🇬 – did you get it?\nWhich flag was the LAST one this time? And can you name another flag without red? 👇 Answer drops in #8!"
+ },
+ "story": {
+  "id": "flashlight-7",
+  "type": "flashlight",
+  "title": "Flashlight Flag Quiz #7",
+  "header": "WHO'S IN THE DARK?",
+  "music": "longv3/bed4.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "sweep": 2.3,
+   "gap": 0.1,
+   "tail": 0.45,
+   "outro": 1.0
+  },
+  "cast": [
+   {
+    "flag": "fi",
+    "name": "FINLAND",
+    "voice": "am_michael"
+   },
+   {
+    "flag": "be",
+    "name": "BELGIUM",
+    "voice": "bm_george"
+   },
+   {
+    "flag": "pl",
+    "name": "POLAND",
+    "voice": "af_bella"
+   }
+  ],
+  "rounds": [
+   {
+    "flag": "kg",
+    "name": "KYRGYZSTAN",
+    "radius": 0.075,
+    "path": [
+     [
+      0.1,
+      0.2
+     ],
+     [
+      0.3,
+      0.75
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.7,
+      0.2
+     ],
+     [
+      0.9,
+      0.8
+     ]
+    ],
+    "lines": {
+     "q": "Last time's mystery. Did you get it?",
+     "a": "Kyrgyzstan! Forty rays for forty tribes."
+    },
+    "guesses": [
+     {
+      "who": 2,
+      "text": "Red, with a golden sun... Kyrgyzstan!",
+      "correct": true,
+      "audio": "audio/flashlight-7/g1-1.mp3",
+      "start": 4.49,
+      "end": 6.62
+     }
+    ],
+    "start": 0.0,
+    "qAudio": "audio/flashlight-7/q1.mp3",
+    "lightStart": 2.04,
+    "lightEnd": 4.34,
+    "reveal": 6.87,
+    "aAudio": "audio/flashlight-7/a1.mp3",
+    "aStart": 7.32,
+    "end": 10.28
+   },
+   {
+    "flag": "jm",
+    "name": "JAMAICA",
+    "radius": 0.07,
+    "path": [
+     [
+      0.9,
+      0.5
+     ],
+     [
+      0.7,
+      0.15
+     ],
+     [
+      0.5,
+      0.8
+     ],
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.1,
+      0.55
+     ]
+    ],
+    "lines": {
+     "q": "No red, white or blue here!",
+     "a": "Jamaica! Only black, green and gold."
+    },
+    "guesses": [
+     {
+      "who": 0,
+      "text": "Black, green and a gold cross... Jamaica!",
+      "correct": true,
+      "audio": "audio/flashlight-7/g2-1.mp3",
+      "start": 14.44,
+      "end": 16.91
+     }
+    ],
+    "start": 10.28,
+    "qAudio": "audio/flashlight-7/q2.mp3",
+    "lightStart": 11.99,
+    "lightEnd": 14.29,
+    "reveal": 17.16,
+    "aAudio": "audio/flashlight-7/a2.mp3",
+    "aStart": 17.61,
+    "end": 20.24
+   },
+   {
+    "flag": "cu",
+    "name": "?",
+    "open": true,
+    "radius": 0.065,
+    "path": [
+     [
+      0.92,
+      0.15
+     ],
+     [
+      0.7,
+      0.7
+     ],
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.3,
+      0.85
+     ],
+     [
+      0.12,
+      0.25
+     ]
+    ],
+    "lines": {
+     "q": "Last one. Watch the light!",
+     "a": "Who is it? Comment your answer!"
+    },
+    "guesses": [
+     {
+      "who": 1,
+      "text": "Too fast for me!",
+      "audio": "audio/flashlight-7/g3-1.mp3",
+      "start": 24.2,
+      "end": 25.37
+     },
+     {
+      "who": 2,
+      "text": "My lips are sealed!",
+      "audio": "audio/flashlight-7/g3-2.mp3",
+      "start": 25.47,
+      "end": 26.33
+     }
+    ],
+    "start": 20.24,
+    "qAudio": "audio/flashlight-7/q3.mp3",
+    "lightStart": 21.75,
+    "lightEnd": 24.05,
+    "reveal": 26.58,
+    "aAudio": "audio/flashlight-7/a3.mp3",
+    "aStart": 26.68,
+    "end": 29.27
+   }
+  ],
+  "captions": [
+   {
+    "w": "Last",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": "time's",
+    "s": 0.26,
+    "e": 0.62
+   },
+   {
+    "w": "mystery.",
+    "s": 0.62,
+    "e": 1.06
+   },
+   {
+    "w": "Did",
+    "s": 1.06,
+    "e": 1.28
+   },
+   {
+    "w": "you",
+    "s": 1.28,
+    "e": 1.5
+   },
+   {
+    "w": "get",
+    "s": 1.5,
+    "e": 1.72
+   },
+   {
+    "w": "it?",
+    "s": 1.72,
+    "e": 1.94
+   },
+   {
+    "w": "Red,",
+    "s": 4.49,
+    "e": 4.78,
+    "who": 2
+   },
+   {
+    "w": "with",
+    "s": 4.78,
+    "e": 5.07,
+    "who": 2
+   },
+   {
+    "w": "a",
+    "s": 5.07,
+    "e": 5.22,
+    "who": 2
+   },
+   {
+    "w": "golden",
+    "s": 5.22,
+    "e": 5.6,
+    "who": 2
+   },
+   {
+    "w": "sun...",
+    "s": 5.6,
+    "e": 5.99,
+    "who": 2
+   },
+   {
+    "w": "Kyrgyzstan!",
+    "s": 5.99,
+    "e": 6.62,
+    "who": 2
+   },
+   {
+    "w": "Kyrgyzstan!",
+    "s": 7.32,
+    "e": 8.01
+   },
+   {
+    "w": "Forty",
+    "s": 8.01,
+    "e": 8.39
+   },
+   {
+    "w": "rays",
+    "s": 8.39,
+    "e": 8.71
+   },
+   {
+    "w": "for",
+    "s": 8.71,
+    "e": 8.98
+   },
+   {
+    "w": "forty",
+    "s": 8.98,
+    "e": 9.35
+   },
+   {
+    "w": "tribes.",
+    "s": 9.35,
+    "e": 9.83
+   },
+   {
+    "w": "No",
+    "s": 10.28,
+    "e": 10.47
+   },
+   {
+    "w": "red,",
+    "s": 10.47,
+    "e": 10.75
+   },
+   {
+    "w": "white",
+    "s": 10.75,
+    "e": 11.08
+   },
+   {
+    "w": "or",
+    "s": 11.08,
+    "e": 11.27
+   },
+   {
+    "w": "blue",
+    "s": 11.27,
+    "e": 11.56
+   },
+   {
+    "w": "here!",
+    "s": 11.56,
+    "e": 11.89
+   },
+   {
+    "w": "Black,",
+    "s": 14.44,
+    "e": 14.84,
+    "who": 0
+   },
+   {
+    "w": "green",
+    "s": 14.84,
+    "e": 15.2,
+    "who": 0
+   },
+   {
+    "w": "and",
+    "s": 15.2,
+    "e": 15.45,
+    "who": 0
+   },
+   {
+    "w": "a",
+    "s": 15.45,
+    "e": 15.6,
+    "who": 0
+   },
+   {
+    "w": "gold",
+    "s": 15.6,
+    "e": 15.9,
+    "who": 0
+   },
+   {
+    "w": "cross...",
+    "s": 15.9,
+    "e": 16.41,
+    "who": 0
+   },
+   {
+    "w": "Jamaica!",
+    "s": 16.41,
+    "e": 16.91,
+    "who": 0
+   },
+   {
+    "w": "Jamaica!",
+    "s": 17.61,
+    "e": 18.12
+   },
+   {
+    "w": "Only",
+    "s": 18.12,
+    "e": 18.42
+   },
+   {
+    "w": "black,",
+    "s": 18.42,
+    "e": 18.83
+   },
+   {
+    "w": "green",
+    "s": 18.83,
+    "e": 19.18
+   },
+   {
+    "w": "and",
+    "s": 19.18,
+    "e": 19.44
+   },
+   {
+    "w": "gold.",
+    "s": 19.44,
+    "e": 19.79
+   },
+   {
+    "w": "Last",
+    "s": 20.24,
+    "e": 20.5
+   },
+   {
+    "w": "one.",
+    "s": 20.5,
+    "e": 20.77
+   },
+   {
+    "w": "Watch",
+    "s": 20.77,
+    "e": 21.08
+   },
+   {
+    "w": "the",
+    "s": 21.08,
+    "e": 21.3
+   },
+   {
+    "w": "light!",
+    "s": 21.3,
+    "e": 21.65
+   },
+   {
+    "w": "Too",
+    "s": 24.2,
+    "e": 24.48,
+    "who": 1
+   },
+   {
+    "w": "fast",
+    "s": 24.48,
+    "e": 24.81,
+    "who": 1
+   },
+   {
+    "w": "for",
+    "s": 24.81,
+    "e": 25.09,
+    "who": 1
+   },
+   {
+    "w": "me!",
+    "s": 25.09,
+    "e": 25.37,
+    "who": 1
+   },
+   {
+    "w": "My",
+    "s": 25.47,
+    "e": 25.61,
+    "who": 2
+   },
+   {
+    "w": "lips",
+    "s": 25.61,
+    "e": 25.83,
+    "who": 2
+   },
+   {
+    "w": "are",
+    "s": 25.83,
+    "e": 26.01,
+    "who": 2
+   },
+   {
+    "w": "sealed!",
+    "s": 26.01,
+    "e": 26.33,
+    "who": 2
+   },
+   {
+    "w": "Who",
+    "s": 26.68,
+    "e": 26.89
+   },
+   {
+    "w": "is",
+    "s": 26.89,
+    "e": 27.06
+   },
+   {
+    "w": "it?",
+    "s": 27.06,
+    "e": 27.27
+   },
+   {
+    "w": "Comment",
+    "s": 27.27,
+    "e": 27.64
+   },
+   {
+    "w": "your",
+    "s": 27.64,
+    "e": 27.89
+   },
+   {
+    "w": "answer!",
+    "s": 27.89,
+    "e": 28.27
+   }
+  ],
+  "durationInSeconds": 29.27
+ },
+ "differentiator": {
+  "kind": "quiz_mechanic",
+  "coreIdea": "Ein Regel-Rätsel: Unter den Lichtflecken steckt eine Flagge, die keine der Farben Rot, Weiß oder Blau benutzt."
+ },
+ "evidence": {
+  "claims": [
+   {
+    "text": "it is the only current national flag with none of red, white or blue",
+    "source": "https://worldpopulationreview.com/country-rankings/countries-with-flags-without-red-white-or-blue"
+   }
+  ],
+  "facts": [
+   {
+    "text": "Jamaica: no red, white or blue",
+    "sources": [
+     "https://worldpopulationreview.com/country-rankings/countries-with-flags-without-red-white-or-blue",
+     "https://www.worldatlas.com/webimage/flags/countrys/cribbean/jamaica.htm"
+    ]
+   },
+   {
+    "text": "Kyrgyzstan 40 rays = 40 tribes",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan",
+     "https://flagpedia.net/kg"
+    ]
+   }
+  ]
+ },
+ "guard": {
+  "stage": "vor dem Hochladen",
+  "at": "2026-12-29T06:18",
+  "status": "interner Hinweis",
+  "blocks": [],
+  "warnings": [
+   "wenig neue Formulierungen (0.3)",
+   "kurze Auflösungen (1.7 Inhaltswörter je Runde)"
+  ],
+  "metrics": {
+   "textaehnlichkeit": 0.3,
+   "aehnlichsteFolge": "2026-12-24-flashlight-5",
+   "neuheit": 0.3,
+   "bereitsBenutzteAufgaben": 0.33,
+   "lookAnteil14Tage": 0.11,
+   "erklaerwoerterJeRunde": 1.7
+  },
+  "note": "interne Einschätzung, keine Freigabe durch YouTube"
+ },
+ "qa": {
+  "lufs": -18.6,
+  "truePeak": -4.3,
+  "lra": 7.9,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 54.3,
+  "hasAudio": true,
+  "durationSec": 29.4,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2026-12-29T16:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "W4HUZjGX3mE",
+  "at": "2026-12-29T06:18"
+ }
+}
