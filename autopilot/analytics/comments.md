@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-29 18:34
+# Zuschauer-Kommentare – Stand 2026-12-29 18:55
 
-Letzte 21 Tage, ohne unsere eigenen. 116 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 117 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -112,8 +112,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-08 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @Goose4758Leo · id `Ugyw25L82fwXvW3RE_x4AaABAg`  
   „4/4“
 
-## SONSTIGES (82)
+## SONSTIGES (83)
 
+- 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @VegitoTheUltimateFusionAltAcc1 **[OFFEN]** · id `UgwMjmFBbs8mwtQl4t94AaABAg`  
+  „Cuba“
 - 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @EvyM-s9c · id `UgyecBcT5LWR0pRH_Yx4AaABAg`  
   „Cuba“
 - 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @red_skybox · id `Ugzk2iF3Y-pkmahvrZd4AaABAg`  
@@ -232,5 +234,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Pls put Estonia in a vid“
 - 2026-12-17 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeWXrQQ3PvM`  
   „@CouldYouPassIttry something really hard like Tuvalu 🇹🇻 or Fiji 🇫🇯“
-- 2026-12-16 · Real or Fake Flag? #16 Spot the Real Vatican City  · @SethZhuang · id `UgwCIRAFCLse6O-rXDR4AaABAg`  
-  „First pls pin“
