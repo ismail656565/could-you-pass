@@ -1,0 +1,1542 @@
+{
+ "title": "The Law Nobody Voted Against",
+ "mood": "tense",
+ "cast": {
+  "president": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#1F2A44",
+   "hair": "slick",
+   "hair_col": "#D9C27A"
+  },
+  "senator1": {
+   "skin": "fair",
+   "outfit": "dress",
+   "color": "#2F5E8C",
+   "hair": "short",
+   "hair_col": "#C9C9C9",
+   "glasses": true
+  },
+  "senator2": {
+   "skin": "brown",
+   "outfit": "suit",
+   "color": "#3A3A3A",
+   "hair": "short",
+   "hair_col": "#1C1B22"
+  },
+  "diplomat": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#7A1F1F",
+   "hair": "short",
+   "hair_col": "#1C1B22",
+   "glasses": true
+  },
+  "farmer": {
+   "skin": "tan",
+   "outfit": "tshirt",
+   "color": "#4A5D3A",
+   "hair": "short",
+   "hair_col": "#5A3A22",
+   "hat": "cap",
+   "hat_col": "#A3242B",
+   "beard": true
+  },
+  "engineer": {
+   "skin": "olive",
+   "outfit": "hoodie",
+   "color": "#24324A",
+   "hair": "curly",
+   "hair_col": "#1C1B22",
+   "glasses": true
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "skyline",
+   "s": [
+    0
+   ],
+   "time": "night",
+   "tag": "DECEMBER 24 · WASHINGTON"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1
+   ],
+   "who": "president",
+   "set": "office",
+   "time": "day",
+   "emotion": "angry",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "RIDICULOUS",
+     "at": "ridiculous",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    2
+   ],
+   "who": "president",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "LAW ANYWAY",
+     "at": "anyway",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    3
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "ZERO NO VOTES",
+     "at": 0.06
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    4
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "AI CHIPS",
+     "at": 0.06
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    5
+   ],
+   "left": {
+    "who": "president",
+    "title": "THE PRESIDENT",
+    "emotion": "angry",
+    "at": 0.05
+   },
+   "right": {
+    "who": "diplomat",
+    "title": "CHINA TRADE DEAL",
+    "emotion": "worried",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "NOBODY OPPOSED",
+     "at": "nobody",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    7,
+    8
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PROVEN OR DEBATED?",
+     "at": "proven",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "A Law Born From a Scandal",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    9
+   ],
+   "who": "engineer",
+   "set": "home",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "THE CHIPS",
+     "at": "chips",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    10,
+    11
+   ],
+   "icons": [
+    {
+     "name": "brain",
+     "label": "AI SYSTEMS",
+     "at": 0.05
+    },
+    {
+     "name": "laptop",
+     "label": "NVIDIA PROCESSORS",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    12
+   ],
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "TENS OF THOUSANDS",
+     "at": 0.05
+    },
+    {
+     "name": "warning",
+     "label": "STRATEGIC WEAPONS",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "map",
+   "s": [
+    13
+   ],
+   "places": [
+    {
+     "name": "UNITED STATES"
+    },
+    {
+     "name": "CHINA"
+    }
+   ],
+   "vehicle": "plane",
+   "at": 0.1
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    14,
+    15
+   ],
+   "who": "engineer",
+   "set": "home",
+   "time": "night",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "CHATBOTS OR MILITARY?",
+     "at": "military",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    16,
+    17
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "at": 0.04,
+     "text": "CAN BE LOOSENED IN ONE DECISION",
+     "title": "AGENCY RULES"
+    }
+   ],
+   "stamp": {
+    "text": "CHANGED",
+    "at": "changed",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    18
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "senator1",
+     "x": 600,
+     "emotion": "worried",
+     "pose": "explain"
+    },
+    {
+     "id": "senator2",
+     "x": 1200,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "BOTH PARTIES",
+     "at": "parties",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    19,
+    20
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "at": 0.04,
+     "text": "THE NVIDIA SCANDAL",
+     "title": "AUTUMN 2026"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    21
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "SHOOK TRUST",
+     "at": "trust",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    22
+   ],
+   "who": "diplomat",
+   "set": "office",
+   "time": "day",
+   "emotion": "stressed",
+   "pose": "explain",
+   "lower_third": {
+    "name": "HOWARD LUTNICK",
+    "sub": "COMMERCE SECRETARY",
+    "at": "lutnick"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    23
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "SINGAPORE BUYER",
+     "at": 0.06
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    24,
+    25
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "senator1",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "text": "INTO LAW",
+     "at": "law",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    26
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "THE REAL STORY",
+     "at": "story",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Six Bills in One",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "table",
+   "s": [
+    27
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "at": 0.04,
+     "text": "2026",
+     "title": "EXPORT CONTROLS MODERNIZATION ACT"
+    }
+   ]
+  },
+  {
+   "kind": "walk",
+   "s": [
+    28,
+    29
+   ],
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "senator1"
+    },
+    {
+     "id": "senator2"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    30,
+    31
+   ],
+   "value": {
+    "from": 0,
+    "to": 6,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "BILLS IN ONE LAW",
+   "icon": "book"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    32
+   ],
+   "who": "senator2",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "AI OVERWATCH ACT",
+     "at": "overwatch",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    33,
+    34
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "RESTRICTED CHIPS",
+     "at": 0.05
+    },
+    {
+     "name": "warning",
+     "label": "LICENSE DENIED",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    35
+   ],
+   "left": {
+    "who": "engineer",
+    "title": "BLACKWELL CHIPS",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "diplomat",
+    "title": "CHINA",
+    "emotion": "angry",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    36
+   ],
+   "value": {
+    "from": 0,
+    "to": 15,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "DAYS NOTICE TO CONGRESS",
+   "icon": "calendar"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    37,
+    38
+   ],
+   "who": "engineer",
+   "set": "home",
+   "time": "night",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "THE CLOUD",
+     "at": "cloud",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    39,
+    40
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "RENTED POWER",
+     "at": 0.06
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    41
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "shocked",
+     "pose": "point"
+    }
+   ],
+   "labels": [
+    {
+     "text": "INSIDE AMERICA TOO",
+     "at": "american",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    42
+   ],
+   "value": {
+    "from": 0,
+    "to": 60,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "DAYS TO WRITE CLOUD RULES",
+   "icon": "clock"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    43
+   ],
+   "who": "senator1",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "CHIP SECURITY ACT",
+     "at": "security",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    44
+   ],
+   "value": {
+    "from": 0,
+    "to": 1,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "YEAR TO PROVE LOCATION",
+   "icon": "hourglass"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    45
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "AUDITS",
+     "at": 0.05
+    },
+    {
+     "name": "lock",
+     "label": "PROMISES",
+     "at": 0.25
+    },
+    {
+     "name": "phone",
+     "label": "DIGITAL PING",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    46
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "THE MISSED DETAIL",
+     "at": "missed",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    47,
+    48
+   ],
+   "who": "engineer",
+   "set": "home",
+   "time": "night",
+   "emotion": "smile",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "NO KILL SWITCH",
+     "at": "kill",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    49,
+    50
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PROOF, NOT CONTROL",
+     "at": "proof",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Penalties and the Vote",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    51
+   ],
+   "value": {
+    "from": 0,
+    "to": 300000,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": ""
+   },
+   "caption": "OLD MAXIMUM PER VIOLATION",
+   "icon": "warning"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    52
+   ],
+   "value": {
+    "from": 0,
+    "to": 1.2,
+    "at": 0.06,
+    "prefix": "$",
+    "suffix": " MILLION"
+   },
+   "caption": "NEW MAXIMUM PER VIOLATION",
+   "icon": "warning"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    53,
+    54
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "TIME LIMIT",
+     "at": 0.05,
+     "top": "YEARS",
+     "text": "10"
+    },
+    {
+     "name": "hourglass",
+     "label": "WAS FIVE YEARS",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    55
+   ],
+   "who": "senator2",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "ALLIES",
+     "at": "allies",
+     "color": "sky"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    56
+   ],
+   "value": {
+    "from": 0,
+    "to": 90,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "DAYS TO NAME THE MACHINES",
+   "icon": "target"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    57
+   ],
+   "value": {
+    "from": 0,
+    "to": 150,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "DAYS TO REPORT ON ALLIES",
+   "icon": "calendar"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    58
+   ],
+   "who": "senator2",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "FOREIGN TOOLS",
+     "at": "foreign",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    59,
+    60
+   ],
+   "who": "engineer",
+   "set": "home",
+   "time": "night",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "BLADE ACT",
+     "at": "blade",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    61,
+    62
+   ],
+   "icons": [
+    {
+     "name": "brain",
+     "label": "MODEL EXTRACTION",
+     "at": 0.05
+    },
+    {
+     "name": "warning",
+     "label": "NEW BLACKLIST",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    63
+   ],
+   "value": {
+    "from": 0,
+    "to": 90,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "DAY TARGET FOR LICENSES",
+   "icon": "clock"
+  },
+  {
+   "kind": "counter",
+   "s": [
+    64,
+    65
+   ],
+   "value": {
+    "from": 0,
+    "to": 30,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "EXPORT CONTROL OFFICERS",
+   "icon": "phone"
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    66,
+    67
+   ],
+   "time": "dusk",
+   "tag": "DECEMBER 21 · WASHINGTON"
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    68,
+    69
+   ],
+   "count": 16,
+   "emotion": "happy",
+   "highlight": "senator1",
+   "at": 0.05
+  },
+  {
+   "kind": "versus",
+   "s": [
+    70,
+    71
+   ],
+   "left": {
+    "who": "senator1",
+    "title": "DEMOCRAT: WARREN",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "senator2",
+    "title": "REPUBLICAN: SCOTT",
+    "emotion": "confident",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    72,
+    73
+   ],
+   "who": "president",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "SHOULD BE EASY",
+     "at": "easy",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Three Days, Two Answers",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    74,
+    75
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "TRADE TRUCE",
+     "at": 0.05,
+     "top": "TRUCE",
+     "text": "+6"
+    },
+    {
+     "name": "clock",
+     "label": "SIX MORE MONTHS",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    76,
+    77
+   ],
+   "who": "president",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "lower_third": {
+    "name": "THE PRESIDENT",
+    "sub": "NBC NEWS INTERVIEW",
+    "at": "nbc"
+   }
+  },
+  {
+   "kind": "table",
+   "s": [
+    78
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "at": 0.04,
+     "text": "I'M GOING TO SIGN IT",
+     "title": "DECEMBER 24"
+    }
+   ],
+   "stamp": {
+    "text": "NO VETO",
+    "at": "veto",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    79
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "SUNDAY",
+     "at": 0.06,
+     "top": "DEC",
+     "text": "27"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    80
+   ],
+   "items": [
+    {
+     "type": "phone",
+     "at": 0.04,
+     "text": "WILL NOT SIGN IT",
+     "title": "SOCIAL MEDIA POST"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    81
+   ],
+   "who": "president",
+   "set": "office",
+   "time": "day",
+   "emotion": "angry",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "RIDICULOUS",
+     "at": "ridiculous",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    82
+   ],
+   "left": {
+    "who": "president",
+    "title": "WASHINGTON",
+    "emotion": "angry",
+    "at": 0.05
+   },
+   "right": {
+    "who": "diplomat",
+    "title": "BEIJING",
+    "emotion": "worried",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    83
+   ],
+   "who": "farmer",
+   "set": "street",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "DOUBLE FARM PURCHASES?",
+     "at": "farm",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    84,
+    85
+   ],
+   "who": "farmer",
+   "set": "street",
+   "time": "day",
+   "emotion": "sad",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "ALL OF THAT IS DEAD",
+     "at": "dead",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    86,
+    87,
+    88
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "NO VETO",
+     "at": 0.05
+    },
+    {
+     "name": "calendar",
+     "label": "TAKES EFFECT",
+     "at": 0.25,
+     "top": "JAN",
+     "text": "2027"
+    },
+    {
+     "name": "book",
+     "label": "NO SIGNATURE",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    89
+   ],
+   "value": {
+    "from": 0,
+    "to": 3,
+    "at": 0.06,
+    "prefix": "",
+    "suffix": ""
+   },
+   "caption": "LAWS WITHOUT HIS SIGNATURE",
+   "icon": "book"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    90,
+    91
+   ],
+   "who": "diplomat",
+   "set": "office",
+   "time": "day",
+   "emotion": "angry",
+   "pose": "point",
+   "lower_third": {
+    "name": "CHINA",
+    "sub": "THREATENS COUNTERMEASURES",
+    "at": "beijing"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    92,
+    93
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHO IS RIGHT?",
+     "at": "right",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    94,
+    95
+   ],
+   "who": "farmer",
+   "set": "street",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "FARMERS PAY?",
+     "at": "farmers",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    96
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "president",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PRESIDENT STEERS TALKS",
+     "at": "president",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    97,
+    98
+   ],
+   "who": "senator1",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "SECURITY FIRST",
+     "at": "security",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    99
+   ],
+   "count": 16,
+   "emotion": "confident",
+   "highlight": "senator2",
+   "at": 0.05
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    100,
+    101
+   ],
+   "who": "senator2",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "lower_third": {
+    "name": "CHUCK SCHUMER",
+    "sub": "SET TO LEAD THE SENATE",
+    "at": "schumer"
+   }
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    102
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "thinking",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "KNOWN OR UNKNOWN",
+     "at": "separate",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    103
+   ],
+   "number": 1,
+   "text": "PROVEN: UNANIMOUS VOTE",
+   "who": "senator1",
+   "emotion": "confident"
+  },
+  {
+   "kind": "list",
+   "s": [
+    104
+   ],
+   "number": 2,
+   "text": "PROVEN: SIGN, THEN RIDICULOUS",
+   "who": "president",
+   "emotion": "angry"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    105
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "PROVEN: TOUGHER PENALTIES",
+     "at": "penalties",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    106,
+    107
+   ],
+   "who": "farmer",
+   "set": "street",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "DEBATED: FARM DEAL?",
+     "at": "debated",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    108
+   ],
+   "left": {
+    "who": "engineer",
+    "title": "STOPS SMUGGLING?",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "diplomat",
+    "title": "SLIPS THROUGH?",
+    "emotion": "smug",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    109,
+    110
+   ],
+   "who": "diplomat",
+   "set": "office",
+   "time": "day",
+   "emotion": "angry",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "DEBATED: RETALIATION",
+     "at": "retaliate",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    111
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "ONE MORE QUESTION",
+     "at": "question",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    112,
+    113
+   ],
+   "icons": [
+    {
+     "name": "clock",
+     "label": "TIGHT CLOCK",
+     "at": 0.05
+    },
+    {
+     "name": "book",
+     "label": "THE RULES",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    114,
+    115
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE NEXT CHAPTER",
+     "at": "chapter",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    116,
+    117
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "THE LAW NOBODY OPPOSED"
+   }
+  }
+ ]
+}
