@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-29T15:47",
+ "fetched": "2026-12-29T18:34",
  "groups": {
   "short.format": {
    "3 Fragen": {
     "n": 74,
-    "avgViews": 2930,
+    "avgViews": 2931,
     "medianViews": 2084,
     "bestViews": 14274,
     "stayed": 53.9,
@@ -24,8 +24,8 @@
    },
    "WHO'S IN THE DARK?": {
     "n": 6,
-    "avgViews": 1735,
-    "medianViews": 1642,
+    "avgViews": 1738,
+    "medianViews": 1650,
     "bestViews": 2508,
     "stayed": 53.2,
     "avgPct": 77.6,
@@ -35,7 +35,7 @@
   "short.layout": {
    "comic": {
     "n": 74,
-    "avgViews": 2930,
+    "avgViews": 2931,
     "medianViews": 2084,
     "bestViews": 14274,
     "stayed": 53.9,
@@ -46,7 +46,7 @@
   "short.music": {
    "music-tension.wav": {
     "n": 66,
-    "avgViews": 3117,
+    "avgViews": 3118,
     "medianViews": 2298,
     "bestViews": 14274,
     "stayed": 54.4,
@@ -82,18 +82,18 @@
    },
    "longv3/bed2.wav": {
     "n": 2,
-    "avgViews": 1288,
-    "medianViews": 1288,
-    "bestViews": 1389,
+    "avgViews": 1306,
+    "medianViews": 1306,
+    "bestViews": 1425,
     "stayed": 56.1,
     "avgPct": 74.5,
     "subs": 2.0
    },
    "longv3/bed4.wav": {
     "n": 1,
-    "avgViews": 1795,
-    "medianViews": 1795,
-    "bestViews": 1795,
+    "avgViews": 1811,
+    "medianViews": 1811,
+    "bestViews": 1811,
     "stayed": 48.7,
     "avgPct": 75.7,
     "subs": 7.0
@@ -113,14 +113,14 @@
     "n": 24,
     "avgViews": 2107,
     "medianViews": 1898,
-    "bestViews": 4582,
+    "bestViews": 4586,
     "stayed": 55.7,
     "avgPct": 80.1,
     "subs": 61.0
    },
    "16:00": {
     "n": 23,
-    "avgViews": 2565,
+    "avgViews": 2568,
     "medianViews": 1888,
     "bestViews": 14274,
     "stayed": 51.2,
@@ -151,7 +151,7 @@
     "n": 3,
     "avgViews": 229,
     "medianViews": 226,
-    "bestViews": 263,
+    "bestViews": 264,
     "stayed": 64.2,
     "avgPct": 20.9,
     "subs": 2.0
@@ -160,9 +160,9 @@
   "long.topic": {
    "Geografie": {
     "n": 2,
-    "avgViews": 230,
-    "medianViews": 230,
-    "bestViews": 263,
+    "avgViews": 231,
+    "medianViews": 231,
+    "bestViews": 264,
     "stayed": 72.4,
     "avgPct": 19.0,
     "subs": 2.0
@@ -182,7 +182,7 @@
     "n": 3,
     "avgViews": 229,
     "medianViews": 226,
-    "bestViews": 263,
+    "bestViews": 264,
     "stayed": 64.2,
     "avgPct": 20.9,
     "subs": 2.0
@@ -209,9 +209,9 @@
    },
    "–": {
     "n": 1,
-    "avgViews": 263,
-    "medianViews": 263,
-    "bestViews": 263,
+    "avgViews": 264,
+    "medianViews": 264,
+    "bestViews": 264,
     "stayed": 66.0,
     "avgPct": 17.9,
     "subs": 1.0
@@ -222,7 +222,7 @@
     "n": 3,
     "avgViews": 229,
     "medianViews": 226,
-    "bestViews": 263,
+    "bestViews": 264,
     "stayed": 64.2,
     "avgPct": 20.9,
     "subs": 2.0
@@ -246,7 +246,7 @@
    "avgPct": 70.9,
    "subs": 3.0,
    "durationSec": 29,
-   "ageDays": 28.0,
+   "ageDays": 28.1,
    "search": null
   },
   {
@@ -398,7 +398,7 @@
    "avgPct": 92.24,
    "subs": 16.0,
    "durationSec": 29,
-   "ageDays": 26.0,
+   "ageDays": 26.1,
    "search": null
   },
   {
@@ -436,7 +436,7 @@
    "avgPct": 69.91,
    "subs": 7.0,
    "durationSec": 49,
-   "ageDays": 25.0,
+   "ageDays": 25.1,
    "search": null
   },
   {
@@ -455,7 +455,7 @@
    "avgPct": 97.51,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 25.1,
+   "ageDays": 25.2,
    "search": null
   },
   {
@@ -588,7 +588,7 @@
    "avgPct": 89.53,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 23.1,
+   "ageDays": 23.2,
    "search": null
   },
   {
@@ -621,7 +621,7 @@
    "layout": "comic",
    "music": "–",
    "slot": "14:00",
-   "publicViews": 263.0,
+   "publicViews": 264.0,
    "engagedShare": 0.66,
    "avgPct": 17.95,
    "subs": 1.0,
@@ -697,7 +697,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1273.0,
+   "publicViews": 1274.0,
    "engagedShare": 0.548,
    "avgPct": 80.22,
    "subs": 0.0,
@@ -868,7 +868,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 4582.0,
+   "publicViews": 4586.0,
    "engagedShare": 0.518,
    "avgPct": 93.25,
    "subs": 6.0,
@@ -1343,7 +1343,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 3608.0,
+   "publicViews": 3609.0,
    "engagedShare": 0.579,
    "avgPct": 84.02,
    "subs": 3.0,
@@ -1400,7 +1400,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1402.0,
+   "publicViews": 1403.0,
    "engagedShare": 0.538,
    "avgPct": 78.68,
    "subs": 1.0,
@@ -1419,7 +1419,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 2854.0,
+   "publicViews": 2856.0,
    "engagedShare": 0.584,
    "avgPct": 84.43,
    "subs": 1.0,
@@ -1438,7 +1438,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1489.0,
+   "publicViews": 1490.0,
    "engagedShare": 0.556,
    "avgPct": 81.36,
    "subs": 5.0,
@@ -1457,7 +1457,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 1309.0,
+   "publicViews": 1310.0,
    "engagedShare": 0.429,
    "avgPct": 85.84,
    "subs": 0.0,
@@ -1476,7 +1476,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1370.0,
+   "publicViews": 1371.0,
    "engagedShare": 0.57,
    "avgPct": 85.47,
    "subs": 0.0,
@@ -1495,7 +1495,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 7548.0,
+   "publicViews": 7549.0,
    "engagedShare": 0.501,
    "avgPct": 94.4,
    "subs": 14.0,
@@ -1533,7 +1533,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 1284.0,
+   "publicViews": 1286.0,
    "engagedShare": 0.497,
    "avgPct": 75.67,
    "subs": 3.0,
@@ -1571,7 +1571,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "16:00",
-   "publicViews": 1302.0,
+   "publicViews": 1303.0,
    "engagedShare": 0.563,
    "avgPct": 59.8,
    "subs": 1.0,
@@ -1590,7 +1590,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 1220.0,
+   "publicViews": 1221.0,
    "engagedShare": 0.476,
    "avgPct": 73.79,
    "subs": 1.0,
@@ -1666,7 +1666,7 @@
    "layout": "comic",
    "music": "longv3/bed4.wav",
    "slot": "16:00",
-   "publicViews": 1795.0,
+   "publicViews": 1811.0,
    "engagedShare": 0.487,
    "avgPct": 75.66,
    "subs": 7.0,
@@ -1685,7 +1685,7 @@
    "layout": "comic",
    "music": "longv3/bed2.wav",
    "slot": "16:00",
-   "publicViews": 1389.0,
+   "publicViews": 1425.0,
    "engagedShare": null,
    "avgPct": null,
    "subs": null,
