@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-29 19:53
+# Zuschauer-Kommentare – Stand 2026-12-29 20:46
 
-Letzte 21 Tage, ohne unsere eigenen. 117 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 115 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -112,7 +112,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-08 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @Goose4758Leo · id `Ugyw25L82fwXvW3RE_x4AaABAg`  
   „4/4“
 
-## SONSTIGES (83)
+## SONSTIGES (81)
 
 - 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @VegitoTheUltimateFusionAltAcc1 **[OFFEN]** · id `UgwMjmFBbs8mwtQl4t94AaABAg`  
   „Cuba“
