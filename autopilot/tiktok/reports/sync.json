@@ -1,22 +1,38 @@
 {
- "at": "2026-12-28T13:44:04+00:00",
+ "at": "2026-12-29T00:49:10+00:00",
  "checked": 19,
- "missing": [],
+ "missing": [
+  {
+   "youtube": "FpmPNqKl62U",
+   "title": "The Trawler Played a Song Instead of Its Name. Iceland Cut the Net ✂️ #shorts",
+   "file": "films-ball-20261227-1051"
+  }
+ ],
  "problems": [],
  "retried": [],
- "scheduled": [],
+ "scheduled": [
+  {
+   "item": "yt-FpmPNqKl62U",
+   "dueAt": "2026-12-29T11:00:00.000Z",
+   "status": "scheduled"
+  }
+ ],
  "rate": {
   "15m": {
    "remaining": 144,
-   "resetSec": 899
+   "resetSec": 898
   },
   "24h": {
-   "remaining": 565,
-   "resetSec": 2988
+   "remaining": 584,
+   "resetSec": 61210
   },
   "30d": {
-   "remaining": 594,
-   "resetSec": 1466633
+   "remaining": 577,
+   "resetSec": 1426719
+  },
+  "1m": {
+   "remaining": 29,
+   "resetSec": 60
   }
  },
  "live": [
