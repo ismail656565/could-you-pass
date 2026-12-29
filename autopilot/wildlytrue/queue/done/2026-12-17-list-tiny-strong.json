@@ -1,0 +1,786 @@
+{
+ "id": "list-tiny-strong",
+ "publishAt": "18:00",
+ "youtube": {
+  "title": "5 Tiny Animals That Are Stronger Than You 💪 #shorts",
+  "description": "Five tiny animals with superhuman strength:\n5. Trap-jaw ants close their jaws at 35–64 metres per second (78–145 mph) – one of the fastest self-powered strikes known (UC Berkeley, 2006).\n4. Mantis shrimp strike with their club at up to 23 m/s; in captivity they have been known to break the glass walls of their tank (UC Berkeley, 2004).\n3. An Asian weaver ant hanging upside down from a smooth surface held a weight 100 times its own body weight (University of Cambridge, 2010).\n2. Rhinoceros beetles carried up to 100 times their own weight on their backs in Rodger Kram's 1996 study (Journal of Experimental Biology).\n1. The horned dung beetle Onthophagus taurus pulled 1,141 times its own body weight – like a 70 kg person pulling 80 tonnes, about six full double-decker buses (Queen Mary University of London, 2010).\n\n#animals #insects #strongestanimal #dungbeetle #mantisshrimp #wildlytrue #shorts\n\nSources:\nhttps://www.qmul.ac.uk/news/latest-news/2010/se/pulling-power-points-the-way-to-the-worlds-strongest-insect.html\nhttps://www.sciencedaily.com/releases/2010/03/100323212158.htm\nhttps://www.discovermagazine.com/beetle-of-burden-2157\nhttps://cob.silverchair.com/jeb/article-pdf/199/3/609/3389605/jexbio_199_3_609.pdf\nhttps://www.cam.ac.uk/node/24594\nhttps://www.cbc.ca/technology/story/2010/02/22/tech-biology-photo-ant.html\nhttps://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml\nhttps://doi.org/10.1038/428819a\nhttps://newsarchive.berkeley.edu/news/media/releases/2006/08/21_ant.shtml\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC1568925\n\nPhotos via Wikimedia Commons: Rhinoceros Beetle Top – Quartl (CC BY-SA 3.0); OdontodactylusScyllarus – Silke Baron (CC BY 2.0); Xylotrupes socrates (Siamese rhinoceros beetle) – Basile Morin (CC BY-SA 4.0)",
+  "tags": [
+   "strongest animals",
+   "tiny animals stronger than you",
+   "dung beetle",
+   "strongest insect",
+   "mantis shrimp punch",
+   "trap jaw ant",
+   "weaver ant",
+   "rhinoceros beetle",
+   "animal facts",
+   "wildly true",
+   "shorts"
+  ],
+  "comment": "Which one would you want as a superpower? 💪👇",
+  "categoryId": "27"
+ },
+ "story": {
+  "hookText": "STRONGER THAN YOU.",
+  "music": "sfx/wt-pulse.wav",
+  "sources": [
+   "https://www.qmul.ac.uk/news/latest-news/2010/se/pulling-power-points-the-way-to-the-worlds-strongest-insect.html",
+   "https://www.sciencedaily.com/releases/2010/03/100323212158.htm",
+   "https://www.discovermagazine.com/beetle-of-burden-2157",
+   "https://cob.silverchair.com/jeb/article-pdf/199/3/609/3389605/jexbio_199_3_609.pdf",
+   "https://www.cam.ac.uk/node/24594",
+   "https://www.cbc.ca/technology/story/2010/02/22/tech-biology-photo-ant.html",
+   "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
+   "https://doi.org/10.1038/428819a",
+   "https://newsarchive.berkeley.edu/news/media/releases/2006/08/21_ant.shtml",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1568925"
+  ],
+  "beats": [
+   {
+    "text": "These five tiny animals are stronger than you.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Rhinoceros Beetle Top.JPG",
+     "label": "STRONGER",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "💪",
+      "label": "Stronger than you"
+     },
+     "src": "wt/wt-list-tiny-strong-0.jpg"
+    },
+    "start": 0.25,
+    "end": 3.03
+   },
+   {
+    "text": "Five: the trap-jaw ant snaps its jaws shut at up to one hundred forty-five miles per hour.",
+    "visual": {
+     "type": "number",
+     "value": 145,
+     "suffix": " mph",
+     "emoji": "🐜",
+     "label": "#5 Trap-jaw ant"
+    },
+    "start": 3.03,
+    "end": 8.74
+   },
+   {
+    "text": "Four: the mantis shrimp punches so hard it can break the glass of its tank.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:OdontodactylusScyllarus.jpg",
+     "label": "PUNCH",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦐",
+      "label": "#4 Mantis shrimp"
+     },
+     "src": "wt/wt-list-tiny-strong-1.jpg"
+    },
+    "start": 8.74,
+    "end": 13.17
+   },
+   {
+    "text": "Three: a weaver ant can hang upside down holding one hundred times its weight.",
+    "visual": {
+     "type": "hero",
+     "emoji": "🐜",
+     "label": "#3 Weaver ant"
+    },
+    "start": 13.17,
+    "end": 17.61
+   },
+   {
+    "text": "Two: a rhinoceros beetle can carry up to one hundred times its weight on its back.",
+    "visual": {
+     "type": "photo",
+     "commons": "File:Xylotrupes socrates (Siamese rhinoceros beetle).jpg",
+     "label": "CARRY",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🪲",
+      "label": "#2 Rhino beetle"
+     },
+     "src": "wt/wt-list-tiny-strong-2.jpg"
+    },
+    "start": 17.61,
+    "end": 22.43
+   },
+   {
+    "text": "And number one: a tiny horned dung beetle.",
+    "impact": true,
+    "visual": {
+     "type": "hero",
+     "emoji": "🪲",
+     "label": "#1 Dung beetle"
+    },
+    "start": 22.43,
+    "end": 25.19
+   },
+   {
+    "text": "It can pull one thousand one hundred forty-one times its own weight.",
+    "visual": {
+     "type": "number",
+     "value": 1141,
+     "suffix": "×",
+     "emoji": "🪲",
+     "label": "Its own weight"
+    },
+    "start": 25.19,
+    "end": 28.95
+   },
+   {
+    "text": "For you, that's like pulling six full double-decker buses.",
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🧍",
+      "🚌",
+      "🚌",
+      "🚌"
+     ],
+     "label": "Six full buses"
+    },
+    "start": 28.95,
+    "end": 32.76
+   }
+  ],
+  "audio": "audio/wt-list-tiny-strong.mp3",
+  "captions": [
+   {
+    "word": "These",
+    "start": 0.25,
+    "end": 0.56
+   },
+   {
+    "word": "five",
+    "start": 0.587,
+    "end": 0.852
+   },
+   {
+    "word": "tiny",
+    "start": 0.875,
+    "end": 1.141
+   },
+   {
+    "word": "animals",
+    "start": 1.164,
+    "end": 1.562
+   },
+   {
+    "word": "are",
+    "start": 1.597,
+    "end": 1.818
+   },
+   {
+    "word": "stronger",
+    "start": 1.838,
+    "end": 2.28
+   },
+   {
+    "word": "than",
+    "start": 2.319,
+    "end": 2.584
+   },
+   {
+    "word": "you.",
+    "start": 2.607,
+    "end": 2.829
+   },
+   {
+    "word": "Five:",
+    "start": 3.028,
+    "end": 3.322
+   },
+   {
+    "word": "the",
+    "start": 3.347,
+    "end": 3.592
+   },
+   {
+    "word": "trap-jaw",
+    "start": 3.613,
+    "end": 4.054
+   },
+   {
+    "word": "ant",
+    "start": 4.092,
+    "end": 4.337
+   },
+   {
+    "word": "snaps",
+    "start": 4.358,
+    "end": 4.701
+   },
+   {
+    "word": "its",
+    "start": 4.731,
+    "end": 4.975
+   },
+   {
+    "word": "jaws",
+    "start": 4.997,
+    "end": 5.29
+   },
+   {
+    "word": "shut",
+    "start": 5.316,
+    "end": 5.61
+   },
+   {
+    "word": "at",
+    "start": 5.635,
+    "end": 5.831
+   },
+   {
+    "word": "up",
+    "start": 5.848,
+    "end": 6.044
+   },
+   {
+    "word": "to",
+    "start": 6.061,
+    "end": 6.257
+   },
+   {
+    "word": "one",
+    "start": 6.274,
+    "end": 6.518
+   },
+   {
+    "word": "hundred",
+    "start": 6.54,
+    "end": 6.98
+   },
+   {
+    "word": "forty-five",
+    "start": 7.018,
+    "end": 7.557
+   },
+   {
+    "word": "miles",
+    "start": 7.604,
+    "end": 7.946
+   },
+   {
+    "word": "per",
+    "start": 7.976,
+    "end": 8.221
+   },
+   {
+    "word": "hour.",
+    "start": 8.242,
+    "end": 8.536
+   },
+   {
+    "word": "Four:",
+    "start": 8.742,
+    "end": 9.005
+   },
+   {
+    "word": "the",
+    "start": 9.028,
+    "end": 9.248
+   },
+   {
+    "word": "mantis",
+    "start": 9.267,
+    "end": 9.618
+   },
+   {
+    "word": "shrimp",
+    "start": 9.649,
+    "end": 10.0
+   },
+   {
+    "word": "punches",
+    "start": 10.031,
+    "end": 10.426
+   },
+   {
+    "word": "so",
+    "start": 10.46,
+    "end": 10.636
+   },
+   {
+    "word": "hard",
+    "start": 10.651,
+    "end": 10.915
+   },
+   {
+    "word": "it",
+    "start": 10.938,
+    "end": 11.113
+   },
+   {
+    "word": "can",
+    "start": 11.129,
+    "end": 11.348
+   },
+   {
+    "word": "break",
+    "start": 11.367,
+    "end": 11.675
+   },
+   {
+    "word": "the",
+    "start": 11.701,
+    "end": 11.921
+   },
+   {
+    "word": "glass",
+    "start": 11.94,
+    "end": 12.248
+   },
+   {
+    "word": "of",
+    "start": 12.274,
+    "end": 12.45
+   },
+   {
+    "word": "its",
+    "start": 12.465,
+    "end": 12.685
+   },
+   {
+    "word": "tank.",
+    "start": 12.704,
+    "end": 12.968
+   },
+   {
+    "word": "Three:",
+    "start": 13.17,
+    "end": 13.472
+   },
+   {
+    "word": "a",
+    "start": 13.498,
+    "end": 13.627
+   },
+   {
+    "word": "weaver",
+    "start": 13.639,
+    "end": 13.983
+   },
+   {
+    "word": "ant",
+    "start": 14.013,
+    "end": 14.228
+   },
+   {
+    "word": "can",
+    "start": 14.247,
+    "end": 14.462
+   },
+   {
+    "word": "hang",
+    "start": 14.481,
+    "end": 14.74
+   },
+   {
+    "word": "upside",
+    "start": 14.762,
+    "end": 15.107
+   },
+   {
+    "word": "down",
+    "start": 15.137,
+    "end": 15.395
+   },
+   {
+    "word": "holding",
+    "start": 15.417,
+    "end": 15.805
+   },
+   {
+    "word": "one",
+    "start": 15.839,
+    "end": 16.054
+   },
+   {
+    "word": "hundred",
+    "start": 16.073,
+    "end": 16.46
+   },
+   {
+    "word": "times",
+    "start": 16.494,
+    "end": 16.796
+   },
+   {
+    "word": "its",
+    "start": 16.822,
+    "end": 17.037
+   },
+   {
+    "word": "weight.",
+    "start": 17.056,
+    "end": 17.4
+   },
+   {
+    "word": "Two:",
+    "start": 17.61,
+    "end": 17.83
+   },
+   {
+    "word": "a",
+    "start": 17.849,
+    "end": 17.981
+   },
+   {
+    "word": "rhinoceros",
+    "start": 17.993,
+    "end": 18.52
+   },
+   {
+    "word": "beetle",
+    "start": 18.566,
+    "end": 18.918
+   },
+   {
+    "word": "can",
+    "start": 18.949,
+    "end": 19.168
+   },
+   {
+    "word": "carry",
+    "start": 19.188,
+    "end": 19.495
+   },
+   {
+    "word": "up",
+    "start": 19.522,
+    "end": 19.698
+   },
+   {
+    "word": "to",
+    "start": 19.713,
+    "end": 19.889
+   },
+   {
+    "word": "one",
+    "start": 19.904,
+    "end": 20.124
+   },
+   {
+    "word": "hundred",
+    "start": 20.143,
+    "end": 20.539
+   },
+   {
+    "word": "times",
+    "start": 20.574,
+    "end": 20.881
+   },
+   {
+    "word": "its",
+    "start": 20.908,
+    "end": 21.128
+   },
+   {
+    "word": "weight",
+    "start": 21.147,
+    "end": 21.499
+   },
+   {
+    "word": "on",
+    "start": 21.529,
+    "end": 21.705
+   },
+   {
+    "word": "its",
+    "start": 21.721,
+    "end": 21.94
+   },
+   {
+    "word": "back.",
+    "start": 21.959,
+    "end": 22.223
+   },
+   {
+    "word": "And",
+    "start": 22.426,
+    "end": 22.668
+   },
+   {
+    "word": "number",
+    "start": 22.69,
+    "end": 23.077
+   },
+   {
+    "word": "one:",
+    "start": 23.111,
+    "end": 23.353
+   },
+   {
+    "word": "a",
+    "start": 23.374,
+    "end": 23.519
+   },
+   {
+    "word": "tiny",
+    "start": 23.532,
+    "end": 23.823
+   },
+   {
+    "word": "horned",
+    "start": 23.848,
+    "end": 24.236
+   },
+   {
+    "word": "dung",
+    "start": 24.269,
+    "end": 24.56
+   },
+   {
+    "word": "beetle.",
+    "start": 24.585,
+    "end": 24.973
+   },
+   {
+    "word": "It",
+    "start": 25.187,
+    "end": 25.353
+   },
+   {
+    "word": "can",
+    "start": 25.368,
+    "end": 25.576
+   },
+   {
+    "word": "pull",
+    "start": 25.594,
+    "end": 25.844
+   },
+   {
+    "word": "one",
+    "start": 25.866,
+    "end": 26.074
+   },
+   {
+    "word": "thousand",
+    "start": 26.093,
+    "end": 26.509
+   },
+   {
+    "word": "one",
+    "start": 26.546,
+    "end": 26.754
+   },
+   {
+    "word": "hundred",
+    "start": 26.772,
+    "end": 27.147
+   },
+   {
+    "word": "forty-one",
+    "start": 27.18,
+    "end": 27.596
+   },
+   {
+    "word": "times",
+    "start": 27.633,
+    "end": 27.924
+   },
+   {
+    "word": "its",
+    "start": 27.95,
+    "end": 28.158
+   },
+   {
+    "word": "own",
+    "start": 28.176,
+    "end": 28.385
+   },
+   {
+    "word": "weight.",
+    "start": 28.403,
+    "end": 28.736
+   },
+   {
+    "word": "For",
+    "start": 28.945,
+    "end": 29.171
+   },
+   {
+    "word": "you,",
+    "start": 29.19,
+    "end": 29.416
+   },
+   {
+    "word": "that's",
+    "start": 29.436,
+    "end": 29.751
+   },
+   {
+    "word": "like",
+    "start": 29.779,
+    "end": 30.05
+   },
+   {
+    "word": "pulling",
+    "start": 30.073,
+    "end": 30.479
+   },
+   {
+    "word": "six",
+    "start": 30.515,
+    "end": 30.74
+   },
+   {
+    "word": "full",
+    "start": 30.76,
+    "end": 31.03
+   },
+   {
+    "word": "double-decker",
+    "start": 31.054,
+    "end": 31.686
+   },
+   {
+    "word": "buses.",
+    "start": 31.741,
+    "end": 32.056
+   }
+  ],
+  "durationInSeconds": 32.76,
+  "look": "motion",
+  "scenes": [
+   {
+    "start": 0.0,
+    "end": 2.93,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Rhinoceros Beetle Top.JPG",
+     "label": "STRONGER",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "💪",
+      "label": "Stronger than you"
+     },
+     "src": "wt/wt-list-tiny-strong-0.jpg"
+    }
+   },
+   {
+    "start": 2.93,
+    "end": 8.64,
+    "visual": {
+     "type": "number",
+     "value": 145,
+     "suffix": " mph",
+     "emoji": "🐜",
+     "label": "#5 Trap-jaw ant"
+    }
+   },
+   {
+    "start": 8.64,
+    "end": 13.07,
+    "visual": {
+     "type": "photo",
+     "commons": "File:OdontodactylusScyllarus.jpg",
+     "label": "PUNCH",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🦐",
+      "label": "#4 Mantis shrimp"
+     },
+     "src": "wt/wt-list-tiny-strong-1.jpg"
+    }
+   },
+   {
+    "start": 13.07,
+    "end": 17.51,
+    "visual": {
+     "type": "hero",
+     "emoji": "🐜",
+     "label": "#3 Weaver ant"
+    }
+   },
+   {
+    "start": 17.51,
+    "end": 22.33,
+    "visual": {
+     "type": "photo",
+     "commons": "File:Xylotrupes socrates (Siamese rhinoceros beetle).jpg",
+     "label": "CARRY",
+     "focusY": 50,
+     "fallback": {
+      "type": "hero",
+      "emoji": "🪲",
+      "label": "#2 Rhino beetle"
+     },
+     "src": "wt/wt-list-tiny-strong-2.jpg"
+    }
+   },
+   {
+    "start": 22.33,
+    "end": 25.09,
+    "visual": {
+     "type": "hero",
+     "emoji": "🪲",
+     "label": "#1 Dung beetle"
+    }
+   },
+   {
+    "start": 25.09,
+    "end": 28.85,
+    "visual": {
+     "type": "number",
+     "value": 1141,
+     "suffix": "×",
+     "emoji": "🪲",
+     "label": "Its own weight"
+    }
+   },
+   {
+    "start": 28.85,
+    "end": 32.76,
+    "visual": {
+     "type": "emojis",
+     "items": [
+      "🧍",
+      "🚌",
+      "🚌",
+      "🚌"
+     ],
+     "label": "Six full buses"
+    }
+   }
+  ],
+  "title": "5 Tiny Animals That Are Stronger Than You 💪 #shorts",
+  "script": "These five tiny animals are stronger than you. Five: the trap-jaw ant snaps its jaws shut at up to one hundred forty-five miles per hour. Four: the mantis shrimp punches so hard it can break the glass of its tank. Three: a weaver ant can hang upside down holding one hundred times its weight. Two: a rhinoceros beetle can carry up to one hundred times its weight on its back. And number one: a tiny horned dung beetle. It can pull one thousand one hundred forty-one times its own weight. For you, that's like pulling six full double-decker buses.",
+  "energy": "normal",
+  "brand": "WILDLY TRUE",
+  "datelines": [],
+  "counters": [],
+  "musicVolume": 0.11
+ },
+ "qa": {
+  "lufs": -24.3,
+  "truePeak": -6.0,
+  "lra": 2.7,
+  "normalized": true,
+  "frozenShare": 0.006,
+  "longestFreezeSec": 0.2,
+  "frame0Luma": 90.0,
+  "hasAudio": true,
+  "durationSec": 32.8,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "playlist": "Wildly True Facts 🌍",
+ "scheduledFor": "2026-12-29T18:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "4Cnhr064ET0",
+  "at": "2026-12-29T13:34"
+ }
+}

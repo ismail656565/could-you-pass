@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-28T23:01",
+ "fetched": "2026-12-29T13:32",
  "channel": "WILDLY TRUE",
  "subscribers": "65",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 10620,
-    "engagedViews": 4545
+    "views": 10579,
+    "engagedViews": 4531
    },
    {
     "country": "PH",
@@ -83,23 +83,23 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 15830,
-    "engagedViews": 5987
+    "views": 15591,
+    "engagedViews": 5939
    },
    {
     "deviceType": "TABLET",
-    "views": 2911,
-    "engagedViews": 1219
+    "views": 2860,
+    "engagedViews": 1207
    },
    {
     "deviceType": "TV",
-    "views": 2334,
-    "engagedViews": 1163
+    "views": 2326,
+    "engagedViews": 1158
    },
    {
     "deviceType": "DESKTOP",
-    "views": 862,
-    "engagedViews": 437
+    "views": 857,
+    "engagedViews": 435
    }
   ],
   "ageGroups": [
@@ -189,7 +189,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 42,
-   "publicViews": "240",
+   "publicViews": "385",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -213,7 +213,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 23,
-   "publicViews": "92",
+   "publicViews": "139",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -237,7 +237,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 41,
-   "publicViews": "30",
+   "publicViews": "43",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -309,7 +309,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 31,
-   "publicViews": "42",
+   "publicViews": "47",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -357,7 +357,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 48,
-   "publicViews": "330",
+   "publicViews": "347",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -596,7 +596,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 26,
-   "publicViews": "315",
+   "publicViews": "316",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -716,7 +716,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 25,
-   "publicViews": "14",
+   "publicViews": "15",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1946,7 +1946,7 @@
    "comments": 0,
    "subscribersGained": 2,
    "durationSec": 34,
-   "publicViews": "1340",
+   "publicViews": "1343",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
