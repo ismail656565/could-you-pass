@@ -2,31 +2,31 @@
  "id": "flashlight-13",
  "publishAt": "16:00",
  "youtube": {
-  "title": "Flashlight Flag Quiz #13: 3 Flags, 1 Tiny Light 🔦 #shorts",
-  "description": "One tiny light, three hidden flags 🔦 Can you name them before the countryballs do? Last time's mystery flag was Jordan – well done if you got it!\nComment your answer for the last flag 👇\n\nFollow for more flag quizzes! 🌍\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
+  "title": "Flashlight Flag Quiz #13: One of the Balls Is Lying 🔦 #shorts",
+  "description": "Lights off – three countryballs talk about each flag, but ONE of them is lying 🔦 Can you catch the liar before the reveal?\nLast time's mystery moon was Tunisia: a red flag with a white disc, a red crescent and a five-pointed star.\nGermany: black-red-gold goes back to 1848, but the German Empire of 1871 flew black, white and red.\n\nDid you catch both liars? Comment which ball you'd never trust 👇\n\n#flagquiz #guesstheflag #countryballs #flags #geography #quiz #shorts\n\nSources: CIA World Factbook (Tunisia flag), Wikipedia (Flag of Tunisia, Flag of Germany, National colours of Germany), German Bundestag (Black, red and gold).\nFlag images: flag-icons by Lipis (MIT licence). Characters and music: original.",
   "tags": [
    "flag quiz",
    "guess the flag",
    "flashlight flag quiz",
    "countryballs",
    "flags of the world",
-   "jordan flag",
-   "india flag",
-   "mystery flag",
-   "flag challenge",
+   "tunisia flag",
+   "germany flag",
+   "who is lying",
+   "flag facts",
    "shorts"
   ],
-  "comment": "Last time's mystery flag was Jordan 🇯🇴 – did you beat the countryballs?\nNew mystery flag: who is it? Comment your guess 👇\nThe answer comes in #14 tomorrow 👀"
+  "comment": "Last time's mystery moon was Tunisia 🔦 Did you catch both liars?\nYour turn: tell us ONE true fact and ONE lie about your country's flag – others guess which is which 👇"
  },
  "story": {
   "id": "flashlight-13",
   "type": "flashlight",
   "title": "Flashlight Flag Quiz #13",
-  "header": "WHO'S IN THE DARK?",
+  "header": "WHO'S LYING?",
   "music": "longv3/bed4.wav",
   "musicVolume": 0.08,
   "timing": {
-   "sweep": 2.3,
+   "sweep": 2.0,
    "gap": 0.1,
    "tail": 0.45,
    "outro": 1.0
@@ -50,8 +50,8 @@
   ],
   "rounds": [
    {
-    "flag": "jo",
-    "name": "JORDAN",
+    "flag": "tn",
+    "name": "TUNISIA",
     "radius": 0.075,
     "path": [
      [
@@ -76,20 +76,30 @@
      ]
     ],
     "lines": {
-     "q": "Did you beat the countryballs?",
-     "a": "Jordan! The star has seven points."
+     "q": "One ball is lying. Watch!",
+     "a": "UK lied! Five points, not six."
     },
     "guesses": [
      {
       "who": 0,
-      "text": "A red triangle with a star... Jordan!",
+      "text": "Last time's moon... Tunisia!",
       "correct": true
+     },
+     {
+      "who": 2,
+      "text": "A crescent and a star inside!",
+      "correct": true
+     },
+     {
+      "who": 1,
+      "text": "And the star has six points!",
+      "correct": false
      }
     ]
    },
    {
-    "flag": "in",
-    "name": "INDIA",
+    "flag": "de",
+    "name": "GERMANY",
     "radius": 0.07,
     "path": [
      [
@@ -114,57 +124,47 @@
      ]
     ],
     "lines": {
-     "q": "Flag two. Quick!",
-     "a": "India! The wheel has twenty four spokes."
+     "q": "Who's lying now?",
+     "a": "USA lied! In 1871: black, white, red."
     },
     "guesses": [
      {
       "who": 2,
-      "text": "Orange, white, green, a wheel... India!",
+      "text": "Black, red, gold. Germany!",
       "correct": true
-     }
-    ]
-   },
-   {
-    "flag": "tr",
-    "name": "?",
-    "open": true,
-    "radius": 0.065,
-    "path": [
-     [
-      0.9,
-      0.15
-     ],
-     [
-      0.7,
-      0.65
-     ],
-     [
-      0.48,
-      0.3
-     ],
-     [
-      0.28,
-      0.8
-     ],
-     [
-      0.1,
-      0.5
-     ]
-    ],
-    "lines": {
-     "q": "Last one. Who's hiding?",
-     "a": "Who is it? Comment your answer!"
-    },
-    "guesses": [
+     },
      {
       "who": 1,
-      "text": "Something white... was it curved?"
+      "text": "Used back in 1848!",
+      "correct": true
      },
      {
       "who": 0,
-      "text": "Not telling!"
+      "text": "Same flag since 1871!",
+      "correct": false
      }
+    ]
+   }
+  ]
+ },
+ "differentiator": {
+  "kind": "quiz_mechanic",
+  "coreIdea": "Nicht die Flagge ist das Rätsel, sondern die Aussagen: Drei Bälle sagen etwas über die Flagge, genau einer lügt – der Zuschauer muss den Lügner finden, die Auflösung korrigiert die Lüge mit einem geprüften Detail (Tunesiens fünfzackiger Stern, Deutschlands Schwarz-Weiß-Rot von 1871)."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Tunisia: red flag, white disc with red crescent and red five-pointed star",
+    "sources": [
+     "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/tunisia/flag",
+     "https://en.wikipedia.org/wiki/Flag_of_Tunisia"
+    ]
+   },
+   {
+    "text": "Germany: black-red-gold used by the Frankfurt Parliament 1848; German Empire 1871 used black-white-red",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Germany",
+     "https://www.bundestag.de/en/parliament/symbols/flag"
     ]
    }
   ]
