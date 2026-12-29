@@ -8,23 +8,25 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 30 | 25 | 56.18 | 19.5 | 0 | – | – | ja |
-| Short | 48h | 31 | 22 | 57.13 | 20 | 0 | – | – | ja |
-| Short | 7d | 33 | 21 | 57.13 | 20 | 0 | – | – | nein |
-| Short | 28d | 6 | 56.5 | 49.09 | 19.5 | 0 | – | – | nein |
-| Lang | 24h | 9 | 2 | 0 | 0 | 0 | – | – | nein |
+| Short | 24h | 31 | 29 | 56.91 | 20 | 0 | – | – | ja |
+| Short | 48h | 32 | 26.5 | 57.22 | 20 | 0 | – | – | ja |
+| Short | 7d | 34 | 21.5 | 57.22 | 20 | 0 | – | – | nein |
+| Short | 28d | 8 | 50 | 49.09 | 19.5 | 0 | – | – | nein |
+| Lang | 24h | 10 | 2 | 1.395 | 7.5 | 0 | – | – | nein |
 | Lang | 48h | 10 | 2 | 0 | 0 | 0 | – | – | nein |
 | Lang | 7d | 10 | 2 | 5.76 | 36 | 0 | – | – | nein |
-| Lang | 28d | 1 | 0 | 0 | 0 | 0 | – | – | nein |
+| Lang | 28d | 2 | 2.5 | 6.155 | 38 | 0 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 88 %, YT_SEARCH 10 %, YT_OTHER_PAGE 2 %, EXT_URL 0 %, SUBSCRIBER 0 %, NO_LINK_OTHER 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 90 %, YT_SEARCH 7 %, YT_OTHER_PAGE 2 %, EXT_URL 0 %, SUBSCRIBER 0 %, NO_LINK_OTHER 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Medieval People Knew the Earth Was Round. Their Bo | 24h | 192 | 9.9 s (−6.2) | One textbook, from around twelve thirty, proved it with a ship. From the deck, the tower is hidden. From the mast, you see it. |
-| Medieval People Knew the Earth Was Round. Their Bo | 24h | 192 | 5.4 s (−6.2) | Wrong. Their students learned it was round. |
+| The Pyramids Weren't Built by Slaves. Their Tombs  | 24h | 1068 | 4.8 s (−4.3) | Wrong. In twenty ten, archaeologists showed the builders' own tombs, right next to the pyramids. |
+| The Pyramids Weren't Built by Slaves. Their Tombs  | 24h | 1068 | 19.7 s (−2.8) | Nearby, a whole workers' town: big bakeries, and enough cattle bones to feed thousands, with meat every day. |
+| Medieval People Knew the Earth Was Round. Their Bo | 48h | 200 | 5.1 s (−5.8) | Wrong. Their students learned it was round. |
+| Medieval People Knew the Earth Was Round. Their Bo | 48h | 200 | 9.9 s (−5.8) | One textbook, from around twelve thirty, proved it with a ship. From the deck, the tower is hidden. From the mast, you see it. |
 | Napoleon Wasn't Short. Blame French Inches. #short | 48h | 163 | 5.8 s (−7.1) | Wrong. He was average for his time, or a little above. |
 | Napoleon Wasn't Short. Blame French Inches. #short | 48h | 163 | 21.4 s (−5.7) | So who shrank him? British cartoonists. In eighteen oh three, James Gillray drew a tiny, raging Little Boney. The name stuck. |
 | Gladiators Rarely Fought to the Death. They Cost T | 48h | 320 | 4.8 s (−6.8) | Mostly not. Gladiators were trained professionals, and they cost a fortune to keep. |
@@ -33,8 +35,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Vikings Never Wore Horned Helmets. Blame an Opera. | 48h | 31 | 25.9 s (−15.4) | The horns came from opera. For Wagner's Ring, staged in eighteen seventy-six, designer Carl Emil Doepler put horns on the helmets. |
 | Everyone Said Farmers Came First. Then Göbekli Tep | 48h | 78 | 5.0 s (−16.1) | First farming, then towns, then monuments. That was the textbook order. Stonehenge? About five thousand years old. |
 | Everyone Said Farmers Came First. Then Göbekli Tep | 48h | 78 | 10.1 s (−6.5) | First farming, then towns, then monuments. That was the textbook order. Stonehenge? About five thousand years old. |
-| Beowulf's Ship Burial Was 'Just a Poem'. Then Sutt | 48h | 100 | 4.6 s (−12.8) | The old English epic opens with a dead king sent out in a ship piled with treasure. For centuries, it sounded like pure legend. |
-| Beowulf's Ship Burial Was 'Just a Poem'. Then Sutt | 48h | 100 | 35.3 s (−5.1) | Proven: kings really were buried in ships with gold. Debated: who this king was. Maybe Raedwald. |
+| Beowulf's Ship Burial Was 'Just a Poem'. Then Sutt | 7d | 100 | 4.6 s (−12.8) | The old English epic opens with a dead king sent out in a ship piled with treasure. For centuries, it sounded like pure legend. |
+| Beowulf's Ship Burial Was 'Just a Poem'. Then Sutt | 7d | 100 | 35.3 s (−5.1) | Proven: kings really were buried in ships with gold. Debated: who this king was. Maybe Raedwald. |
 | Vesuvius Burned These Scrolls to Coal. Now AI Is R | 7d | 49 | 4.8 s (−38.5) | Over eighteen hundred of them were dug up at Herculaneum in the seventeen-fifties. Try to unroll one, and it crumbles. |
 | Vesuvius Burned These Scrolls to Coal. Now AI Is R | 7d | 49 | 17.7 s (−7.7) | In twenty twenty-three, a student read the first word inside a rolled scroll: purple. Then whole passages. Even a title. |
 | Mycenae's Gold Was 'Just a Poem'. Then the Graves  | 7d | 116 | 4.9 s (−17.4) | For almost three thousand years, that was just a line in a poem. King Agamemnon's city of gold sounded like a legend. |
@@ -61,8 +63,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Why Is Netflix Paying Italy €420,000 Over One Joke | 7d | 36 | 3.3 s (−10.0) | A Florence appeal court ordered Netflix and the film's producers to pay four hundred twenty thousand euros, over one joke. |
 | 72 Banned Nvidia Chips in Shanghai. The Trail Led  | 7d | 29 | 11.9 s (−10.0) | Bloomberg reported a server system with seventy-two Blackwell chips, chips America bans for China, running in a Shanghai data center. |
 | 72 Banned Nvidia Chips in Shanghai. The Trail Led  | 7d | 29 | 4.7 s (−10.0) | Bloomberg reported a server system with seventy-two Blackwell chips, chips America bans for China, running in a Shanghai data center. |
-| Nvidia Will Pay $290 Million Over Crypto. It Admit | 7d | 30 | 4.7 s (−13.3) | Investors claimed that in twenty seventeen and eighteen, it hid how much of its gaming chip sales came from crypto miners. Their estimate: over a billion dollars. |
-| Nvidia Will Pay $290 Million Over Crypto. It Admit | 7d | 30 | 10.4 s (−6.7) | Investors claimed that in twenty seventeen and eighteen, it hid how much of its gaming chip sales came from crypto miners. Their estimate: over a billion dollars. |
 
 ## Hypothesen
 

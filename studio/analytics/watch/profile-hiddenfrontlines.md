@@ -8,10 +8,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 25 | 254 | 51.37 | 15 | 0 | – | – | ja |
-| Short | 48h | 23 | 280 | 50.23 | 15 | 0 | – | – | ja |
-| Short | 7d | 20 | 286.5 | 49.81 | 14 | 0 | – | – | ja |
-| Short | 28d | 3 | 62 | 62.1 | 19 | 0 | – | – | nein |
+| Short | 24h | 26 | 255 | 52.5 | 15 | 0 | – | – | ja |
+| Short | 48h | 24 | 286.5 | 50.8 | 15 | 0 | – | – | ja |
+| Short | 7d | 21 | 280 | 49.37 | 14 | 0 | – | – | ja |
+| Short | 28d | 4 | 122 | 57.42 | 16.5 | 0 | – | – | nein |
 | Lang | 24h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 | Lang | 48h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 | Lang | 7d | 1 | 0 | 0 | 0 | 0 | – | – | nein |
@@ -22,8 +22,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| He Picked Up a Burning Bomb With His Bare Hands. # | 24h | 765 | 7.0 s (−5.3) | Smoke hid everything. The pilot couldn't see, and the bomber was diving. |
-| He Picked Up a Burning Bomb With His Bare Hands. # | 24h | 765 | 1.4 s (−2.6) | The bomb was burning. Inside the plane. |
+| His Wingman Was Trapped. He Crash-Landed On Purpos | 24h | 796 | 7.8 s (−8.0) | Korea, nineteen fifty. Jesse Brown's fighter was hit, and came down on a frozen mountain behind enemy lines. |
+| His Wingman Was Trapped. He Crash-Landed On Purpos | 24h | 796 | 4.6 s (−3.1) | Then he ran to the smoking plane. |
+| He Picked Up a Burning Bomb With His Bare Hands. # | 48h | 877 | 7.0 s (−5.4) | Smoke hid everything. The pilot couldn't see, and the bomber was diving. |
+| He Picked Up a Burning Bomb With His Bare Hands. # | 48h | 877 | 1.4 s (−2.7) | The bomb was burning. Inside the plane. |
 | The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 48h | 950 | 4.5 s (−6.3) | So he marched up and down the beach, playing the bagpipes, under fire. |
 | The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 48h | 950 | 1.4 s (−3.6) | His commander told him: play. |
 | Enemy Soldiers Knocked on Her Door. She Let Them A | 48h | 915 | 4.8 s (−6.1) | Her son later said she told them: no shooting here tonight. Weapons stay outside. |
@@ -60,8 +62,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Britain Gave a Dead Man a Fake Life. Hitler Believ | 7d | 293 | 8.1 s (−6.8) | His body was found floating off Spain, with secret letters chained to him. |
 | On D-Day, Britain Dropped Fake Soldiers From the S | 7d | 100 | 6.1 s (−10.0) | They fell with firecrackers that sounded like rifle fire. |
 | On D-Day, Britain Dropped Fake Soldiers From the S | 7d | 100 | 1.2 s (−10.0) | These paratroopers were made of sacks. |
-| The 4-Pound Dog Who Saved Soldiers 3 Days of Diggi | 7d | 1015 | 4.8 s (−5.1) | Seventy feet long. Eight inches wide. Partly filled with dirt. |
-| The 4-Pound Dog Who Saved Soldiers 3 Days of Diggi | 7d | 1015 | 1.1 s (−2.3) | Engineers sent a tiny dog into a buried pipe. |
 
 ## Hypothesen
 

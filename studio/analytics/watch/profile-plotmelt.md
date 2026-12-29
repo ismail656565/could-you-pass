@@ -8,17 +8,19 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 32 | 248.5 | 76.98 | 15 | 0 | – | – | ja |
-| Short | 48h | 32 | 397 | 80 | 15.5 | 0 | – | – | ja |
-| Short | 7d | 33 | 414 | 78.75 | 15 | 0 | – | – | ja |
-| Short | 28d | 3 | 1241 | 94.99 | 21 | 2 | – | – | nein |
+| Short | 24h | 33 | 331 | 78.22 | 15 | 0 | – | – | ja |
+| Short | 48h | 33 | 380 | 79.95 | 15 | 0 | – | – | ja |
+| Short | 7d | 34 | 397 | 79.35 | 15 | 0 | – | – | ja |
+| Short | 28d | 5 | 1121 | 94.99 | 18 | 1 | – | – | ja |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 96 %, YT_SEARCH 3 %, YT_OTHER_PAGE 0 %, YT_CHANNEL 0 %, RELATED_VIDEO 0 %, EXT_URL 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 96 %, YT_SEARCH 3 %, YT_OTHER_PAGE 0 %, YT_CHANNEL 0 %, EXT_URL 0 %, RELATED_VIDEO 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
+| When the Final Door Needs the Key You Sold 40 Hour | 24h | 1342 | 1.2 s (−3.6) | The final door. Forty hours of playing. |
+| When the Final Door Needs the Key You Sold 40 Hour | 24h | 1342 | 4.5 s (−3.4) | Forty hours ago, I sold it. For one gold. |
 | When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 4.3 s (−3.8) | Now it's a butter knife. Three damage. |
 | When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 10.4 s (−2.2) | Next patch: the slime got buffed. |
 | ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 7.8 s (−4.8) | Then the whole playground joined in. Then the bus driver. |
@@ -27,8 +29,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | When You Level Up and Every Enemy Levels Up Too #s | 48h | 1009 | 1.6 s (−2.3) | I finally hit level fifty! |
 | The Hamster Got Out ONCE. The Whole School Is LOOK | 48h | 1007 | 18.2 s (−6.1) | He lifted the hat to show everyone. It was empty again. |
 | The Hamster Got Out ONCE. The Whole School Is LOOK | 48h | 1007 | 5.7 s (−4.9) | Peanut was gone. The whole class searched under every desk. |
-| When the Final Boss Is the Training Dummy #shorts | 48h | 380 | 17.3 s (−11.8) | It hit me once. Four hundred and one. |
-| When the Final Boss Is the Training Dummy #shorts | 48h | 380 | 7.6 s (−4.9) | A giant training dummy. With a crown. And a list. |
+| When the Final Boss Is the Training Dummy #shorts | 7d | 380 | 17.3 s (−11.8) | It hit me once. Four hundred and one. |
+| When the Final Boss Is the Training Dummy #shorts | 7d | 380 | 7.6 s (−4.9) | A giant training dummy. With a crown. And a list. |
 | When All Your Loot Drops Next to the Boss #shorts | 7d | 710 | 4.5 s (−4.6) | I respawned in shorts. With a spoon. |
 | When All Your Loot Drops Next to the Boss #shorts | 7d | 710 | 1.4 s (−2.7) | I lost. And all my loot dropped right at the boss. |
 | When Your Co-op Partner Opens Every Chest First #s | 7d | 496 | 5.3 s (−7.7) | Chest two. Chest three. My hand was always one second late. |
@@ -57,8 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | He Hired the Cheapest Plumber in Town. Big Mistake | 7d | 440 | 8.6 s (−4.2) | By evening, the kitchen was full. An octopus was doing the dishes. |
 | My Parrot Says One Name Every Night. Nobody Here H | 7d | 429 | 1.6 s (−5.6) | Every night at nine, my parrot says: Hello, Margaret. |
 | My Parrot Says One Name Every Night. Nobody Here H | 7d | 429 | 6.4 s (−5.6) | Nobody in this house is called Margaret. Not me. Not anyone. |
-| My Printer Prints One Page Every Night. I Read It. | 7d | 132 | 7.0 s (−5.9) | The first page read: hello. Another one read: buy milk. |
-| My Printer Prints One Page Every Night. I Read It. | 7d | 132 | 10.6 s (−5.9) | Page thirty was a perfect drawing of me, asleep. |
 
 ## Hypothesen
 

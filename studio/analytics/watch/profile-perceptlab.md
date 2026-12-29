@@ -8,19 +8,21 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 34 | 431.5 | 82.24 | 23.5 | 0 | – | – | ja |
-| Short | 48h | 33 | 477 | 81.52 | 24 | 0 | – | – | ja |
-| Short | 7d | 28 | 450 | 80.48 | 23 | 0 | – | – | ja |
-| Short | 28d | 2 | 295 | 76.5 | 21 | 0.5 | – | – | nein |
+| Short | 24h | 35 | 432 | 82.51 | 24 | 0 | – | – | ja |
+| Short | 48h | 34 | 464 | 81.79 | 23 | 0 | – | – | ja |
+| Short | 7d | 29 | 454 | 80.52 | 22 | 0 | – | – | ja |
+| Short | 28d | 3 | 500 | 80.45 | 22 | 0 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 93 %, YT_SEARCH 6 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 1 %, SUBSCRIBER 0 %, EXT_URL 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 93 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 1 %, SUBSCRIBER 0 %, EXT_URL 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Can You Make the Revolving Door Spin Backwards? Sp | 24h | 341 | 2.1 s (−4.8) | Make it spin the other way. Just with your mind. |
-| Can You Make the Revolving Door Spin Backwards? Sp | 24h | 341 | 12.8 s (−4.1) | Look at the middle. Now flip it. |
+| Stare at This Green Gift Box for 20 Seconds. Then  | 24h | 1066 | 1.8 s (−7.0) | Stare at the dot on the gift. Don't blink. |
+| Stare at This Green Gift Box for 20 Seconds. Then  | 24h | 1066 | 4.9 s (−4.9) | Stare at the dot on the gift. Don't blink. |
+| Can You Make the Revolving Door Spin Backwards? Sp | 48h | 352 | 2.1 s (−5.3) | Make it spin the other way. Just with your mind. |
+| Can You Make the Revolving Door Spin Backwards? Sp | 48h | 352 | 12.8 s (−3.9) | Look at the middle. Now flip it. |
 | Stare at This Purple Star for 20 Seconds. Then Loo | 48h | 1395 | 1.4 s (−8.6) | Stare at the dot in the star. Don't blink. |
 | Stare at This Purple Star for 20 Seconds. Then Loo | 48h | 1395 | 4.9 s (−4.3) | Stare at the dot in the star. Don't blink. |
 | Stare at This Orange Penguin for 20 Seconds. Then  | 48h | 451 | 1.4 s (−10.2) | Stare at the dot on the penguin. Don't blink. |
@@ -29,8 +31,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Stare at This Red Candy Cane for 20 Seconds. Then  | 48h | 1012 | 5.4 s (−4.5) | Stare at the dot on the candy cane. Don't blink. |
 | Stairs Going Up or Down? What Did You See First? # | 48h | 1039 | 6.9 s (−3.1) | What did you see first? Stairs going up, or hanging down? |
 | Stairs Going Up or Down? What Did You See First? # | 48h | 1039 | 9.9 s (−1.9) | What did you see first? Stairs going up, or hanging down? |
-| Can You Make the Ferris Wheel Spin Backwards? Spin | 48h | 1004 | 4.6 s (−2.7) | Make the wheel spin the other way. Just with your mind. |
-| Can You Make the Ferris Wheel Spin Backwards? Spin | 48h | 1004 | 1.2 s (−2.7) | Make the wheel spin the other way. Just with your mind. |
+| Can You Make the Ferris Wheel Spin Backwards? Spin | 7d | 1017 | 4.6 s (−2.7) | Make the wheel spin the other way. Just with your mind. |
+| Can You Make the Ferris Wheel Spin Backwards? Spin | 7d | 1017 | 1.2 s (−2.7) | Make the wheel spin the other way. Just with your mind. |
 | Stare at This Orange Snowflake for 20 Seconds. The | 7d | 454 | 1.4 s (−8.6) | Stare at the dot in the snowflake. Don't blink. |
 | Stare at This Orange Snowflake for 20 Seconds. The | 7d | 454 | 28.4 s (−3.7) | Now look at the white. What colour is the snowflake now? |
 | Stare at This Green Tree for 20 Seconds. Then Look | 7d | 1489 | 1.4 s (−8.3) | Stare at the dot on the tree. Don't blink. |
@@ -57,8 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | This Sound Rises Forever. Percept Lab #007 🎧 #shor | 7d | 64 | 1.4 s (−12.5) | – |
 | Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 7d | 343 | 18.2 s (−12.0) | – |
 | Which Bar Is Faster? Percept Lab #006 👁️ #shorts | 7d | 343 | 9.5 s (−5.3) | – |
-| Stare at This Lightbulb for 20 Seconds, Then Look  | 7d | 440 | 1.5 s (−6.9) | Stare at the dot on the bulb. Don't blink. |
-| Stare at This Lightbulb for 20 Seconds, Then Look  | 7d | 440 | 31.5 s (−5.8) | Your eyes got tired of the bright light. Blink. It's gone. Now look again. |
 
 ## Hypothesen
 
