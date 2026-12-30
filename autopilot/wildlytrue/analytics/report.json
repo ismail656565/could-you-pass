@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-30T17:19",
+ "fetched": "2026-12-30T19:56",
  "channel": "WILDLY TRUE",
- "subscribers": "65",
+ "subscribers": "67",
  "audience": {
   "countries": [
    {
@@ -131,6 +131,30 @@
  },
  "videos": [
   {
+   "id": "W1VLXr5y4nQ",
+   "title": "A Storm Pulled Her Higher Than Everest. She Was Asleep ⛈️ #shorts",
+   "published": "2026-12-30T17:39:20Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 43,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "OQcyDsPGThA",
    "title": "Your Coffee Flask Was Built to Keep Things Cold ☕🧊 #shorts",
    "published": "2026-12-30T17:11:53Z",
@@ -161,7 +185,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 28,
-   "publicViews": "128",
+   "publicViews": "601",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -185,7 +209,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 47,
-   "publicViews": "424",
+   "publicViews": "617",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -209,7 +233,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 23,
-   "publicViews": "881",
+   "publicViews": "876",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -233,7 +257,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 33,
-   "publicViews": "289",
+   "publicViews": "314",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -350,10 +374,9 @@
    "id": "nwQ1NMtimEk",
    "title": "Snowflake Arms Never Talk, Yet They Grow Alike ❄️ #shorts",
    "published": "2026-12-28T20:00:14Z",
-   "retention": [],
    "trafficSources": {},
    "durationSec": 42,
-   "publicViews": "450",
+   "publicViews": "458",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -376,7 +399,7 @@
    "published": "2026-12-28T17:00:14Z",
    "trafficSources": {},
    "durationSec": 23,
-   "publicViews": "214",
+   "publicViews": "223",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -486,12 +509,6 @@
    "likes": 0,
    "comments": 1,
    "subscribersGained": 0,
-   "trafficSources": {
-    "SHORTS": 39,
-    "YT_OTHER_PAGE": 2,
-    "NO_LINK_OTHER": 0,
-    "YT_SEARCH": 0
-   },
    "durationSec": 31,
    "publicViews": "53",
    "status": {
@@ -755,7 +772,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 26,
-   "publicViews": "93",
+   "publicViews": "94",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3022,36 +3039,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.545
-  },
-  {
-   "id": "F3Jk_ZiCnf4",
-   "title": "This Jellyfish Can Become Young Again 😳 #shorts",
-   "published": "2026-09-24T20:50:26Z",
-   "views": 513,
-   "engagedViews": 100,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 156.87,
-   "likes": 7,
-   "comments": 0,
-   "subscribersGained": 1,
-   "durationSec": 11,
-   "publicViews": "513",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.195
   }
  ]
 }
