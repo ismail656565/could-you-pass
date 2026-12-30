@@ -4,6 +4,11 @@
   python -m autopilot.tiktok.sync --plan               read only: what is missing and where its file is
   python -m autopilot.tiktok.sync --now <videoId>      post one missing Short now and wait (bounded) for the public TikTok id
 
+Backfill (owner 30.12.2026): older public Shorts follow too, at most TIKTOK_BACKFILL_PER_DAY (default 2) a day, most viewed
+first. Quiz Shorts are re-rendered from the repository; old music without proof of origin (sfx/music-tension.wav) is replaced
+by the licensed bed of the same format, and the guard's rights and statistics checks must pass. A Short that cannot follow
+gets a 'skipped' row with the reason (report: backfillSkipped) and is not tried again.
+
 The Quiz Autopilot hands over only what it renders itself. Films uploaded by other workflows or by hand never reached TikTok.
 This pass starts from the YouTube channel instead. It keeps its own history (state/sync/), so it never writes into the
 autopilot's files, and it reads the autopilot's history to know what is already on TikTok.
@@ -27,6 +32,10 @@ from .store import Store
 CHANNEL = 'COULD YOU PASS?'
 DAYS, MAX_SEC, MAX_TRIES = 7, 180, 3
 MIN_AGE = 45  # minutes: the Quiz Autopilot first saves its own hand-over
+BACKFILL_PER_DAY = int(os.environ.get('TIKTOK_BACKFILL_PER_DAY') or 2)
+BACKFILL_TRIES = 4        # candidates looked at per pass (renders cost time)
+BACKFILL_RESERVE = 150    # Buffer requests left in 30 days that stay reserved for new Shorts
+UNPROVEN_MUSIC = 'sfx/music-tension.wav'   # no proof of origin (STRATEGIE Ton 25.12.2026)
 REPO = os.environ.get('GITHUB_REPOSITORY', 'ismail656565/could-you-pass')
 SYNC_DB = config.STATE_DIR / 'sync' / 'tiktok_publish.sqlite3'
 PENDING = Path(os.environ.get('RUNNER_TEMP') or tempfile.gettempdir()) / 'tiktok-sync'
@@ -53,17 +62,31 @@ def youtube():
     return build('youtube', 'v3', credentials=c, cache_discovery=False)
 
 
-def recent_shorts(y, now):
-    """public vertical videos of at most 3 minutes from the last 7 days, oldest first (3 quota units)"""
+def channel_shorts(y, now, *, all_pages=False):
+    """public vertical videos of at most 3 minutes, oldest first. all_pages=False: only the newest 50 (3 quota units).
+    all_pages=True: the whole channel, split into (last 7 days, older); about 2 quota units per 50 videos."""
     ch = y.channels().list(mine=True, part='snippet,contentDetails').execute()['items'][0]
     if ch['snippet']['title'].strip() != CHANNEL:
         raise SystemExit(f"wrong channel: {ch['snippet']['title']}")
     pl = ch['contentDetails']['relatedPlaylists']['uploads']
-    ids = [i['contentDetails']['videoId'] for i in y.playlistItems().list(playlistId=pl, part='contentDetails', maxResults=50).execute()['items']]
-    return select(y.videos().list(id=','.join(ids), part='snippet,status,contentDetails,fileDetails').execute()['items'], now)
+    items, token = [], None
+    while True:
+        page = y.playlistItems().list(playlistId=pl, part='contentDetails', maxResults=50, pageToken=token).execute()
+        ids = [i['contentDetails']['videoId'] for i in page['items']]
+        if ids:
+            items += y.videos().list(id=','.join(ids), part='snippet,status,contentDetails,fileDetails,statistics').execute()['items']
+        token = page.get('nextPageToken')
+        if not (all_pages and token):
+            break
+    return select(items, now), (select(items, now, days=None) if all_pages else [])
 
 
-def select(items, now):
+def recent_shorts(y, now):
+    return channel_shorts(y, now)[0]
+
+
+def select(items, now, days=DAYS):
+    """days=DAYS: Shorts of the last 7 days. days=None: the older ones (backfill), with their view count"""
     out = []
     for v in items:
         at = slots.parse_iso(v['snippet']['publishedAt'])
@@ -72,9 +95,11 @@ def select(items, now):
         w, h = st.get('widthPixels') or 0, st.get('heightPixels') or 0
         if st.get('rotation') in ('clockwise', 'counterClockwise'):
             w, h = h, w
-        if v['status']['privacyStatus'] != 'public' or at < now - dt.timedelta(days=DAYS) or at > now - dt.timedelta(minutes=MIN_AGE) or not 0 < sec <= MAX_SEC or (w and h <= w):
+        fresh = at >= now - dt.timedelta(days=DAYS)
+        if v['status']['privacyStatus'] != 'public' or fresh != (days is not None) or at > now - dt.timedelta(minutes=MIN_AGE) or not 0 < sec <= MAX_SEC or (w and h <= w):
             continue
-        out.append({'id': v['id'], 'title': v['snippet']['title'], 'description': v['snippet'].get('description', ''), 'publishedAt': at.isoformat()})
+        out.append({'id': v['id'], 'title': v['snippet']['title'], 'description': v['snippet'].get('description', ''), 'publishedAt': at.isoformat(),
+                    'views': int((v.get('statistics') or {}).get('viewCount') or 0)})
     return sorted(out, key=lambda v: v['publishedAt'])
 
 
@@ -133,7 +158,42 @@ def queue_item(vid):
     return None, None
 
 
-def fetch(v, src, plan=False):
+BEDS = {'flagduel': 'longv3/bed.wav', 'flagblitzshort': 'longv3/bed.wav', 'flagblitz': 'longv3/bed.wav', 'flagzoom': 'longv3/bed2.wav',
+        'flashlight': 'longv3/bed4.wav'}
+
+
+def licensed_bed(story):
+    if story.get('type') == 'flagzoom' and story.get('mode') == 'shape':
+        return 'longv3/bed3.wav'
+    return BEDS.get(story.get('type'), 'longv3/bed.wav')
+
+
+def guard_problems(item):
+    """the guard's blocking rights and statistics checks (duplicates do not apply: the Short is already public)"""
+    sys.path.insert(0, str(config.AP / 'monetization'))
+    import guard  # noqa: E402
+    return [f'rights: {x}' for x in guard.rights_problems(item)] + [f'statistics: {x}' for x in guard.claim_problems(item)]
+
+
+def prepare_backfill(name, q):
+    """old Short → (item ready to re-render, None) or (None, reason). Replaces music without proof of origin in the
+    committed story (only in this checkout; the workflow never commits stories/) and runs the guard's blocking checks."""
+    from .store import norm_item
+    story_p = config.ROOT / 'stories' / f'{norm_item(name)}.json'
+    try:
+        story = json.loads(story_p.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return None, 'story file missing'
+    q = json.loads(json.dumps(q))
+    for st in (story, q.setdefault('story', {})):
+        if st.get('music') == UNPROVEN_MUSIC:
+            st['music'] = licensed_bed(story)
+    story_p.write_text(json.dumps(story, ensure_ascii=False, indent=1), encoding='utf-8')
+    why = guard_problems(q)
+    return (None, 'guard: ' + '; '.join(why)) if why else (q, None)
+
+
+def fetch(v, src, plan=False, backfill=False):
     """→ (where, item) and the file at PENDING/yt-<id>.mp4, or (None, reason)"""
     dst = PENDING / f"yt-{v['id']}.mp4"
     item = {'id': 'yt-' + v['id'], 'youtube': {'title': v['title'], 'description': v['description']}, 'story': {'type': 'film', 'format': 'short', 'title': v['title']},
@@ -152,12 +212,17 @@ def fetch(v, src, plan=False):
             return None, f"no file: put it into the draft release tiktok-inbox as {v['id']}.mp4"
         if plan:
             return 're-render', q
+        if backfill:
+            q, why = prepare_backfill(name, q)
+            if why:
+                return None, why
         try:
-            mp4, q = publisher.render_from_repo(name)
+            mp4, rq = publisher.render_from_repo(name)
         except bc.BufferError as ex:
             return None, f'{ex.code}: {ex}'
         PENDING.mkdir(parents=True, exist_ok=True)
         dst.write_bytes(Path(mp4).read_bytes())
+        q = dict(q, qa=rq.get('qa')) if backfill else rq
         return 're-render', dict(q, uploaded={'videoId': v['id']})
     info = publisher.probe(dst)
     r = subprocess.run(['ffmpeg', '-hide_banner', '-i', str(dst), '-t', '5', '-map', '0:a:0', '-f', 'null', '-'], capture_output=True)
@@ -213,7 +278,38 @@ def retry_failed(store):
     return n
 
 
-def one_pass(shorts, *, main, store, client=None, now=None, plan=False, only=None, settings=None):
+def backfill_key(now):
+    return 'backfill:' + now.astimezone(publisher._berlin()).date().isoformat()
+
+
+def backfill(older, *, main, store, src, rep, now, plan, rate_left):
+    """at most BACKFILL_PER_DAY older Shorts a day, most viewed first; failures are recorded once and not tried again"""
+    rep['backfill'], rep['backfillSkipped'] = [], []
+    if rate_left is not None and rate_left < BACKFILL_RESERVE:
+        rep['backfillNote'] = f'paused: only {rate_left} Buffer requests left in 30 days (reserve {BACKFILL_RESERVE} for new Shorts)'
+        return
+    gone = sorted(missing(older, main, store), key=lambda v: -v.get('views', 0))
+    rep['backfillLeft'] = len(gone)
+    left = BACKFILL_PER_DAY - int(store.get_meta(backfill_key(now), 0) or 0)
+    for v in gone[:BACKFILL_TRIES]:
+        if left <= 0:
+            break
+        where, item = fetch(v, src, plan, backfill=True)
+        if where:
+            left -= 1
+            rep['backfill'].append({'youtube': v['id'], 'title': v['title'], 'views': v.get('views', 0), 'file': where})
+            rep['missing'].append({'youtube': v['id'], 'title': v['title'], 'file': where, 'backfill': True})
+            if not plan:
+                put(v, item, store)
+                store.set_meta(backfill_key(now), str(BACKFILL_PER_DAY - left))
+        else:
+            rep['backfillSkipped'].append(f"{v['id']} ({v['title'][:60]}): {item}")
+            if not plan:
+                store.add(sha256='skip:' + v['id'], item_id='yt-' + v['id'], status='skipped', youtube_video_id=v['id'], title=v['title'],
+                          item_date=v['publishedAt'][:10], last_error=str(item)[:300])
+
+
+def one_pass(shorts, *, main, store, client=None, now=None, plan=False, only=None, settings=None, older=(), rate_left=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     settings = settings or config.load()
     rep = {'at': now.isoformat(timespec='seconds'), 'checked': len(shorts), 'missing': [], 'problems': []}
@@ -225,7 +321,7 @@ def one_pass(shorts, *, main, store, client=None, now=None, plan=False, only=Non
     gone = missing(shorts, main, store)
     open_ = {r['youtube_video_id'] for r in store.with_status('pending', 'uploading', 'uploaded')}
     todo = gone + [v for v in shorts if v['id'] in open_]
-    src = sources() if todo else {}
+    src = sources() if todo or (older and not only) else {}
     for v in todo:
         if only and v['id'] != only:
             continue
@@ -235,6 +331,8 @@ def one_pass(shorts, *, main, store, client=None, now=None, plan=False, only=Non
             rep['problems'].append(f"{v['id']}: {item}")
         elif not plan:
             put(v, item, store)
+    if older and not only:
+        backfill(older, main=main, store=store, src=src, rep=rep, now=now, plan=plan, rate_left=rate_left)
     if plan:
         return rep
     due = [r for r in store.with_status('scheduled', 'uncertain') if not r['due_at'] or slots.parse_iso(r['due_at']) < now - dt.timedelta(minutes=30)]
@@ -270,12 +368,17 @@ def main():
     if only and not re.fullmatch(r'[\w-]{11}', only):
         raise SystemExit('--now needs a YouTube video id')
     now = dt.datetime.now(dt.timezone.utc)
-    rep = one_pass(recent_shorts(youtube(), now), main=Store(), store=Store(SYNC_DB), now=now, plan='--plan' in a, only=only)
+    out = config.REPORTS_DIR / 'sync.json'
+    try:
+        rate_left = json.loads(out.read_text(encoding='utf-8'))['rate']['30d']['remaining']
+    except (OSError, ValueError, KeyError, TypeError):
+        rate_left = None
+    recent, older = channel_shorts(youtube(), now, all_pages=BACKFILL_PER_DAY > 0 and not only)
+    rep = one_pass(recent, main=Store(), store=Store(SYNC_DB), now=now, plan='--plan' in a, only=only, older=older, rate_left=rate_left)
     txt = json.dumps(rep, indent=1, ensure_ascii=False, default=str)
     k = config.api_key()
     txt = txt.replace(k, '***') if k else txt
     print(txt)
-    out = config.REPORTS_DIR / 'sync.json'
     if '--plan' in a:
         if os.environ.get('GITHUB_OUTPUT'):
             with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
@@ -285,7 +388,7 @@ def main():
         before = json.loads(out.read_text(encoding='utf-8')).get('problems', [])
     except (OSError, ValueError):
         before = []
-    if rep['missing'] or rep.get('live') or rep.get('retried') or rep['problems'] != before or not out.exists():
+    if rep['missing'] or rep.get('live') or rep.get('retried') or rep.get('backfillSkipped') or rep['problems'] != before or not out.exists():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(txt + '\n', encoding='utf-8')
     return 1 if set(rep['problems']) - set(before) else 0   # a red run (and GitHub's mail) once per new problem

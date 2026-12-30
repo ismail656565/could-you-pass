@@ -1694,3 +1694,8 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - Nicht geschafft: Flag-Story-Sprachanbindung (Ziel 6.1. für 8.1.) – dritter Lauf ohne Beginn → nächster Lauf zuerst, sonst bleibt der 8.1. leer. Hinweis: Plan-Titel „This Flag Has Two Different Sides 🇵🇾“ verrät mit dem Emoji die Antwort → ohne Flaggen-Emoji.
 - Neu geschrieben: nichts (31.12. absichtlich leer, 1.1./2.1. fertig). Guard (intern): 0 Sperren. Queue: 30.12. 1 · 31.12. 0 · 1.1. 1 · 2.1. 1 · 3.1. 1 · 4.1. 1 · 5.1. 1.
 - Analytics, Schätzung (Analytics), Report 29.12. 18:34: 540 Abos; Flashlight #6 Ø 75,7 %, 7 Abos/1.374 Views; Zoom #4 74,5 %, Blitz #3 84,3 %; Long-Wiedergabe ≈ 19,6 h (Schätzung). Ø angesehen für Zoom #5, Duell 1936, Flashlight #7 noch nicht verfügbar (Verzug).
+
+## 2026-12-30 – ENTSCHEIDUNG (Besitzer): alle veröffentlichten Shorts auch auf TikTok
+- Besitzer: „Lade auch alle veröffentlichten Shorts von YT auf TikTok.“ Gewählt: alte Quiz-Shorts **mit belegter Musik neu rendern** (music-tension.wav → bed/bed2/bed3/bed4 je Format) und **2 alte pro Tag**.
+- Umsetzung im Kanalabgleich (`autopilot/tiktok/sync.py`, Workflow „TikTok – Kanalabgleich“): ganzer Kanal wird gelesen, meistgesehene zuerst, 2 pro Tag in zwei zusätzlichen TikTok-Plätzen (09:00, 14:30). Rechte- und Statistik-Prüfung des Guards muss bestehen; was nicht darf, wird einmal mit Grund als `skipped` vermerkt (Bericht `backfillSkipped`). Pause bei < 150 Buffer-Anfragen in 30 T. YouTube bleibt unverändert.
+- Lokale Vorprüfung der Queue-Dateien ohne TikTok-Eintrag: ≈ 49 Quiz-Shorts dürfen nach, ≈ 90 ältere (Okt./Nov.) bleiben gesperrt (ungeklärte Klänge wie brain-pulse.wav, Titel wie „90% Get Wrong“, „Only Geniuses“). Dazu kommen ältere Besitzer-Filme aus den Film-Releases.

@@ -46,6 +46,15 @@ committed file `autopilot/tiktok/mode.txt`, which currently says **`dryrun`**.
 production run hands over right after their QA, and only if that was **no more than 2 days ago**
 (`TIKTOK_MAX_AGE_DAYS`). Anything older is marked `skipped – no backfill`.
 
+**Exception: channel backfill (owner, 30.12.2026).** `python -m autopilot.tiktok.sync` (workflow "TikTok – Kanalabgleich")
+also takes the older public Shorts of the channel: at most 2 a day (`TIKTOK_BACKFILL_PER_DAY`), most viewed first, in two
+extra slots (09:00 and 14:30 next to 12:00, 17:00, 21:00). Quiz Shorts are re-rendered from the repository; the old music
+`sfx/music-tension.wav` (no proof of origin) is replaced by the licensed bed of the same format (only in the CI checkout),
+and the guard's rights and statistics checks must pass. Shorts that cannot follow (no file, unproven sound, unsupported
+claim such as "90% get wrong") get a `skipped` row in `state/sync/` with the reason and are listed under `backfillSkipped`
+in `reports/sync.json`; they are not tried again. Backfill pauses while fewer than 150 Buffer requests are left in
+30 days, so new Shorts always have room. Set `TIKTOK_BACKFILL_PER_DAY: '0'` in the workflow to stop it.
+
 **Frequency = production.** Production uploads 3 Shorts a day, and TikTok has 3 slots a day (12:00,
 17:00, 21:00). Each new Short takes the next free slot. Nothing is ever repeated or filled in, so on a
 day with fewer Shorts TikTok simply gets fewer posts.

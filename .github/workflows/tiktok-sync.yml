@@ -28,6 +28,9 @@ jobs:
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
+      # Besitzer 30.12.2026: alle älteren öffentlichen Shorts nachholen, 2 pro Tag (meistgesehene zuerst) → 2 Plätze mehr
+      TIKTOK_BACKFILL_PER_DAY: '2'
+      TIKTOK_SLOTS: '09:00,12:00,14:30,17:00,21:00'
       GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
       GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
       GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
