@@ -1,0 +1,18 @@
+{
+ "title": "The Snow Globe Is Empty. Then It Starts Snowing Outside ❄️ #shorts",
+ "description": "Grandma's snow globe never had any snow in it. Tonight it turned all by itself – and the window behind it went white.\n\nAn original short story. Animated in 3D with our own code, narration is synthetic.",
+ "tags": ["short story", "snow globe", "quiet mystery", "cozy mystery", "twist ending", "animated story", "3d animation", "plotmelt", "shorts"],
+ "thumb": {"text": "NO SNOW", "hl": "SNOW"},
+ "lines": [
+  "Grandma's snow globe has no snow inside. It never had.",
+  "Tonight, it turned. All by itself.",
+  "Then the window behind it went white.",
+  "Snow. In July.",
+  "I looked back at the globe.",
+  "One single flake was falling inside."
+ ],
+ "gaps": [0.1, 0.9, 0.8, 0.9, 1.0, 0.8],
+ "tail": 1.7,
+ "speed": 0.92,
+ "music": {"style": "mystery", "level": 0.8, "stop": [["L4", "L5:flake+0.4"]]}
+}
