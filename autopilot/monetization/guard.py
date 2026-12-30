@@ -324,6 +324,24 @@ def explain_words(item, voc):
     return round(sum(n) / len(n), 1) if n else None
 
 
+_GENERIC = set("""flag flags quiz shorts short guess country countries look closer could pass round time first last
+quizzes zoomed flashlight shape why does like different same meaning hides reason every with from that than they them
+their there these those this into only other again never ever before after where when what which while would changed
+moved beat until""".split())
+
+
+def owner_keywords(item):
+    """Stichwörter (≥ 4 Buchstaben) aus Titel und Rundennamen, ohne Quiz-Allerweltswörter"""
+    yt = item.get('youtube') or {}
+    words = set(re.findall(r"[a-z]+", norm(yt.get('title')).replace('-', ' ')))
+    for r in _rows(item.get('story') or {}):  # gelöste Länder der Runden; keine Antwortoptionen, keine Moderator-Bälle
+        for o in (r, r.get('a'), r.get('b')):
+            if isinstance(o, dict):
+                for k in ('name', 'target'):
+                    words |= set(re.findall(r"[a-z]+", str(o.get(k) or '').lower()))
+    return {w for w in words if len(w) >= 4 and w not in _GENERIC and w not in _STOP}
+
+
 def warnings(item, hist, cfg, day=None):
     w, m = cfg['warnings'], {}
     day = dt.date.fromisoformat(day) if day else dt.date.today()
@@ -364,6 +382,14 @@ def warnings(item, hist, cfg, day=None):
     sens = sorted(words & set(cfg.get('sensitiveTerms') or []))
     if sens:
         notes.append('sensibles Thema, Werbeeignung ansehen: ' + ', '.join(sens))
+    hand = [h for h in hist if h['look'] == 'hand-upload' and 0 <= age(h) <= 7]
+    if hand:  # Plan 30.12.: Besitzer-Shorts der letzten 7 Tage nicht wiederholen (nur Hinweis)
+        mine_kw = owner_keywords(item)
+        for h in hand:
+            common = sorted(mine_kw & owner_keywords(h['item']))
+            if common:
+                m.setdefault('besitzerUeberschneidung', []).append({'video': h['name'], 'woerter': common})
+                notes.append(f"Überschneidung mit Besitzer-Short {h['name']} (≤ 7 T): {', '.join(common)} – Kern vergleichen")
     if not (item.get('differentiator') or {}).get('coreIdea'):
         notes.append('eigener Kern der Folge ist nicht beschrieben (differentiator.coreIdea)')
     return notes, m

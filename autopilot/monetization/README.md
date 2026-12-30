@@ -17,7 +17,7 @@ Nur diese drei Fälle. Die Folge wandert mit Begründung nach `autopilot/queue/r
 Kann eine dieser Prüfungen nicht laufen, wird nicht veröffentlicht. Geprüft wird vor dem Rendern und noch einmal vor dem Hochladen.
 
 ## Was nur ein Hinweis ist
-Textähnlichkeit, Neuheit, wiederholte Aufgaben, Look-Anteil, Erklärwörter je Runde, sensible Wörter und ein fehlender `differentiator`.
+Textähnlichkeit, Neuheit, wiederholte Aufgaben, Look-Anteil, Erklärwörter je Runde, sensible Wörter, ein fehlender `differentiator` und Stichwort-Überschneidungen (Titel + gelöste Länder) mit Besitzer-Shorts der letzten 7 Tage (seit 30.12.2026).
 Diese Werte sind selbst gesetzt, stammen nicht von YouTube und **sperren nie**. Es gibt bewusst keinen Schalter dafür.
 
 **Ein eigenständiges Quiz braucht keine Handlung.** Eine eigene Mechanik, Frage oder Erklärung genügt.

@@ -139,6 +139,21 @@ class Warnwerte(unittest.TestCase):
         self.assertGreaterEqual(r['metrics']['textaehnlichkeit'], 0.9)
         self.assertEqual(r['blocks'], [])
 
+    def test_besitzer_short_der_letzten_7_tage_nur_hinweis(self):
+        """Plan 30.12.: Thema eines Besitzer-Shorts (Hand-Upload) ≤ 7 T → Hinweis, nie Sperre; älter → still"""
+        def hand(title, days):
+            e = g.entry('Video abc', {'youtube': {'title': title}}, (dt.date.today() - dt.timedelta(days=days)).isoformat())
+            e['look'] = 'hand-upload'
+            return e
+        item = duel(A, title='Which Flag Belongs to Poland? #shorts', fid='neu')
+        r = check(item, [hand('Poland Moved Its Border West 🧭 #shorts', 2)])
+        self.assertEqual(r['blocks'], [])
+        self.assertTrue(any('Besitzer-Short' in w and 'poland' in w for w in r['warnings']))
+        r = check(item, [hand('Poland Moved Its Border West 🧭 #shorts', 9)])
+        self.assertFalse(any('Besitzer-Short' in w for w in r['warnings']))
+        r = check(item, [hand('Everyone Blamed Russia #shorts', 1)])
+        self.assertFalse(any('Besitzer-Short' in w for w in r['warnings']))
+
     def test_keine_youtube_freigabe_behauptet(self):
         r = check(duel(A))
         self.assertIn('Keine Freigabe', r['disclaimer'])

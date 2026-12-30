@@ -49,5 +49,4 @@ Nur Shorts mit Analytics-Daten (2–3 Tage Verzug). Zusammenhang ist kein Beweis
 
 ## Warteschlange: kein bekanntes Land in Runde 1–3
 
-- 2026-12-31-deleted-a-day
 - 2027-01-02-estonia-banned-flag
