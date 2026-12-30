@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-30 01:24
+# Zuschauer-Kommentare – Stand 2026-12-30 06:14
 
-Letzte 21 Tage, ohne unsere eigenen. 113 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 114 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -109,17 +109,19 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-09 · Zd0TLx5-ehA · @冯莉敏 · id `UgwEZgeHLEbUzz0pytN4AaABAg`  
   „5/5“
 
-## SONSTIGES (80)
+## SONSTIGES (81)
 
-- 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @VegitoTheUltimateFusionAltAcc1 **[OFFEN]** · id `UgwMjmFBbs8mwtQl4t94AaABAg`  
+- 2026-12-30 · Two Countries, One Flag: Who Changed It After 1936 · @Putera3005 **[OFFEN]** · id `UgzX3iXP4v5tNPFcWjp4AaABAg`  
+  „BRO, WHAT'S THE DEFRENT BETWEEN LEFT AND RIGHT AT THE FIRST QUASTION“
+- 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @VegitoTheUltimateFusionAltAcc1 · id `UgwMjmFBbs8mwtQl4t94AaABAg`  
   „Cuba“
 - 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @EvyM-s9c · id `UgyecBcT5LWR0pRH_Yx4AaABAg`  
   „Cuba“
 - 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @red_skybox · id `Ugzk2iF3Y-pkmahvrZd4AaABAg`  
   „[First] Cuba🇨🇺“
-- 2026-12-29 · Inx5OR9_kKU · @ArchieWeisswolf **[OFFEN]** · id `Ugwa43MwnY8bFCjd13V4AaABAg`  
+- 2026-12-29 · Inx5OR9_kKU · @ArchieWeisswolf · id `Ugwa43MwnY8bFCjd13V4AaABAg`  
   „A straight border is a ruler and a deadline in the same room. The coastline, as usual, was not consulted.“
-- 2026-12-29 · wjDDipXnbcY · @ikliminiz **[OFFEN]** · id `UgyfAKbvBbUUDy5nUwd4AaABAg.AewU-MDcUhLAezyv4Mu6Pa`  
+- 2026-12-29 · wjDDipXnbcY · @ikliminiz · id `UgyfAKbvBbUUDy5nUwd4AaABAg.AewU-MDcUhLAezyv4Mu6Pa`  
   „​@CouldYouPassIt Youre welcome no problem, I've always subscribed.“
 - 2026-12-28 · FpmPNqKl62U · @mateoendrinal7730 **[OFFEN]** · id `UgwxNnSoAl5mJg-Gr3N4AaABAg`  
   „Muerte a UK y USA“
@@ -229,5 +231,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Nice Video, Full video watching done“
 - 2026-12-17 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg`  
   „Pls put Estonia in a vid“
-- 2026-12-17 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeWXrQQ3PvM`  
-  „@CouldYouPassIttry something really hard like Tuvalu 🇹🇻 or Fiji 🇫🇯“

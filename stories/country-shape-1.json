@@ -1,0 +1,132 @@
+{
+ "id": "country-shape-1",
+ "type": "flagzoom",
+ "mode": "shape",
+ "title": "Guess the Country by Its Shape #1",
+ "hook": {
+  "text": "JUST THE SHAPE!",
+  "key": "shape-only",
+  "start": 0,
+  "end": 1.8
+ },
+ "timing": {
+  "zoom": 3.0,
+  "gap": 0.2,
+  "tail": 0.25,
+  "outro": 1.0
+ },
+ "music": "longv3/bed3.wav",
+ "musicVolume": 0.08,
+ "outro": {
+  "text": "GOT 4/4?",
+  "sub": "FOLLOW FOR MORE",
+  "start": 24.92
+ },
+ "rounds": [
+  {
+   "level": "EASY",
+   "flag": "vn",
+   "name": "Vietnam",
+   "options": [
+    "Laos",
+    "Vietnam",
+    "Thailand",
+    "Myanmar"
+   ],
+   "correct": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "q": "No flag. Just the shape. Which country?",
+   "a": "Vietnam! A long S along the sea.",
+   "corner": "bl",
+   "start": 0.0,
+   "qAudio": "audio/country-shape-1/q1.mp3",
+   "zoomEnd": 3.0,
+   "reveal": 3.2,
+   "aAudio": "audio/country-shape-1/a1.mp3",
+   "aStart": 3.35,
+   "end": 5.53
+  },
+  {
+   "level": "MEDIUM",
+   "flag": "gr",
+   "name": "Greece",
+   "options": [
+    "Turkey",
+    "Albania",
+    "Greece",
+    "Bulgaria"
+   ],
+   "correct": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "q": "Shape two. Which country?",
+   "a": "Greece! Peninsulas and thousands of islands.",
+   "corner": "bl",
+   "start": 5.53,
+   "qAudio": "audio/country-shape-1/q2.mp3",
+   "zoomEnd": 8.53,
+   "reveal": 8.73,
+   "aAudio": "audio/country-shape-1/a2.mp3",
+   "aStart": 8.88,
+   "end": 11.51
+  },
+  {
+   "level": "HARD",
+   "flag": "mx",
+   "name": "Mexico",
+   "options": [
+    "Chile",
+    "Colombia",
+    "Peru",
+    "Mexico"
+   ],
+   "correct": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "q": "Number three. Look at the coasts!",
+   "a": "Mexico! That arm is the Baja California peninsula.",
+   "corner": "bl",
+   "start": 11.51,
+   "qAudio": "audio/country-shape-1/q3.mp3",
+   "zoomEnd": 14.51,
+   "reveal": 14.71,
+   "aAudio": "audio/country-shape-1/a3.mp3",
+   "aStart": 14.86,
+   "end": 18.15
+  },
+  {
+   "level": "LEGEND",
+   "flag": "cm",
+   "name": "Cameroon",
+   "options": [
+    "Nigeria",
+    "Cameroon",
+    "Gabon",
+    "Chad"
+   ],
+   "correct": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "q": "Last one. Legend level!",
+   "a": "Cameroon! Its northern tip reaches Lake Chad. Got all four?",
+   "corner": "tl",
+   "start": 18.15,
+   "qAudio": "audio/country-shape-1/q4.mp3",
+   "zoomEnd": 21.15,
+   "reveal": 21.35,
+   "aAudio": "audio/country-shape-1/a4.mp3",
+   "aStart": 21.5,
+   "end": 24.92
+  }
+ ],
+ "durationInSeconds": 25.92
+}

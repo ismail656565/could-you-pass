@@ -1,11 +1,17 @@
 {
- "at": "2026-12-29T18:34:48+00:00",
+ "at": "2026-12-30T06:16:03+00:00",
  "mode": "live",
  "stopped": false,
- "ingested": 0,
- "created": [],
+ "ingested": 1,
+ "created": [
+  {
+   "item": "country-shape-1",
+   "dueAt": "2026-12-30T20:00:00.000Z",
+   "status": "scheduled"
+  }
+ ],
  "planned": [],
- "queued": 0,
+ "queued": 2,
  "errors": [],
  "channel": {
   "isDisconnected": false,
@@ -15,16 +21,20 @@
  "rate": {
   "15m": {
    "remaining": 144,
-   "resetSec": 900
+   "resetSec": 898
   },
   "24h": {
-   "remaining": 594,
-   "resetSec": 86400
+   "remaining": 573,
+   "resetSec": 44323
   },
   "30d": {
-   "remaining": 561,
-   "resetSec": 1362790
+   "remaining": 540,
+   "resetSec": 1320714
+  },
+  "1m": {
+   "remaining": 29,
+   "resetSec": 60
   }
  },
- "requests": 6
+ "requests": 7
 }
