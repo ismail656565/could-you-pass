@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-29T20:30",
+ "fetched": "2026-12-30T12:52",
  "channel": "WILDLY TRUE",
  "subscribers": "65",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 11930,
-    "engagedViews": 5248
+    "views": 11407,
+    "engagedViews": 5027
    },
    {
     "country": "PH",
@@ -16,8 +16,8 @@
    },
    {
     "country": "GB",
-    "views": 563,
-    "engagedViews": 247
+    "views": 544,
+    "engagedViews": 236
    },
    {
     "country": "ID",
@@ -36,8 +36,8 @@
    },
    {
     "country": "CA",
-    "views": 293,
-    "engagedViews": 133
+    "views": 273,
+    "engagedViews": 122
    },
    {
     "country": "VN",
@@ -55,14 +55,14 @@
     "engagedViews": 70
    },
    {
-    "country": "AU",
-    "views": 129,
-    "engagedViews": 67
-   },
-   {
     "country": "ZA",
     "views": 102,
     "engagedViews": 43
+   },
+   {
+    "country": "AU",
+    "views": 98,
+    "engagedViews": 50
    },
    {
     "country": "JP",
@@ -83,53 +83,49 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 16719,
-    "engagedViews": 6525
+    "views": 15972,
+    "engagedViews": 6229
    },
    {
     "deviceType": "TABLET",
-    "views": 3022,
-    "engagedViews": 1308
+    "views": 2968,
+    "engagedViews": 1286
    },
    {
     "deviceType": "TV",
-    "views": 2580,
-    "engagedViews": 1274
+    "views": 2556,
+    "engagedViews": 1260
    },
    {
     "deviceType": "DESKTOP",
-    "views": 921,
-    "engagedViews": 479
+    "views": 885,
+    "engagedViews": 465
    }
   ],
   "ageGroups": [
    {
     "ageGroup": "age13-17",
-    "viewerPercentage": 20.9
+    "viewerPercentage": 21.9
    },
    {
     "ageGroup": "age18-24",
-    "viewerPercentage": 7.2
+    "viewerPercentage": 7.6
    },
    {
     "ageGroup": "age25-34",
-    "viewerPercentage": 26.8
+    "viewerPercentage": 28
    },
    {
     "ageGroup": "age35-44",
-    "viewerPercentage": 29.2
+    "viewerPercentage": 29.6
    },
    {
     "ageGroup": "age45-54",
-    "viewerPercentage": 13.1
+    "viewerPercentage": 12.5
    },
    {
     "ageGroup": "age55-64",
-    "viewerPercentage": 1.6
-   },
-   {
-    "ageGroup": "age65-",
-    "viewerPercentage": 1.1
+    "viewerPercentage": 0.5
    }
   ]
  },
@@ -141,7 +137,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 23,
-   "publicViews": "142",
+   "publicViews": "879",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +161,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 33,
-   "publicViews": "28",
+   "publicViews": "252",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -213,7 +209,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 45,
-   "publicViews": "1079",
+   "publicViews": "1111",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -285,7 +281,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 42,
-   "publicViews": "414",
+   "publicViews": "448",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -309,7 +305,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 23,
-   "publicViews": "167",
+   "publicViews": "206",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -333,7 +329,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 41,
-   "publicViews": "47",
+   "publicViews": "54",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -988,7 +984,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 48,
-   "publicViews": "347",
+   "publicViews": "349",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1018,13 +1014,13 @@
    "comments": 0,
    "subscribersGained": 0,
    "trafficSources": {
-    "SHORTS": 1097,
+    "SHORTS": 1087,
     "YT_SEARCH": 28,
     "YT_OTHER_PAGE": 3,
     "NO_LINK_OTHER": 0
    },
    "durationSec": 40,
-   "publicViews": "1119",
+   "publicViews": "1118",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1054,7 +1050,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 26,
-   "publicViews": "92",
+   "publicViews": "95",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1158,12 +1154,12 @@
    "id": "cOclG32a5m4",
    "title": "Atari's Name Is a Warning From a Much Older Game ⚫ #shorts",
    "published": "2026-12-25T17:00:38Z",
-   "views": 318,
+   "views": 315,
    "engagedViews": 122,
    "averageViewDuration": 13,
    "averageViewPercentage": 50.5,
    "likes": 5,
-   "comments": 0,
+   "comments": 1,
    "subscribersGained": 0,
    "durationSec": 26,
    "publicViews": "316",
@@ -1182,7 +1178,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.384
+   "engagedShare": 0.387
   },
   {
    "id": "TJXvpfVlOO0",
@@ -1226,7 +1222,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 26,
-   "publicViews": "89",
+   "publicViews": "93",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
