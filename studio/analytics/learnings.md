@@ -282,3 +282,9 @@ Outlier scan, Shorts, last 30 days, channels ≤ 100k subs, engagement ≥ 2 %. 
 - Competitors (thumbnails only again, no frames/transcripts in intel-media): Deep Wreck Diver 29.4× B-24 pilot found – wreck visible in frame 0 + 2-word caption with yellow keyword → HF 041 Lexington FOUND DEEP #3 (if Johnston ≥ 500). Nothing copied.
 - New episodes: HF 041 Lexington/conditional, HL 040 blood vessels around Earth, PL 041 stare pig, PlotMelt 053 conditional. WT: everyday secrets need a visible moving process (bank card 345 vs popcorn 1,119).
 - 0 web searches. No engine/channel.json/competitors.json changes (all ≥ 3 competitors). No queued longs with weak thumbs, no "thumb": false checked below.
+
+## 2026-12-30 – Manager: Plan 2026-12-30
+- PlotMelt QUIET OBJECT doll 12,606 at ~1.5 days (13× channel median) → lane 1 in 3: 050 snow globe next, 053 teacup confirmed; stop rule 2 in a row < 600 at 72 h. Marble school chaos 1,187 at < 1 day.
+- HF FOUND DEEP Johnston 948 at ~1 day → 040 Roberts + 041 Lexington confirmed early. 2D oddities stopped (toilet sub 201). PL spin top 692 → 039 washer; goose 117 at 72 h = see-first strike 1. HL 7/7 distributed 3D ≥ 960 (tickle 1,527). MDU still only pyramids (1,066) → monument lane, new 056 Easter Island bodies. WT hidden-mechanism everyday secrets best (two keys 1,110) → new toilet float 04.01.
+- Competitors (thumbnails only again, no frames/transcripts): I Found Out 8.4× "Chimps 1.35x stronger" → HL 041 thigh bone vs concrete (number-vs-you test); toldinstone 200-ton columns supports MDU monuments; nothing copied.
+- 0 web searches. No engine/channel.json/competitors.json changes (all ≥ 3 competitors). All long meta.json have thumbs; no "thumb": false.
