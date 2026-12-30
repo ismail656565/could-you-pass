@@ -5,7 +5,7 @@
   python -m autopilot.tiktok.sync --now <videoId>      post one missing Short now and wait (bounded) for the public TikTok id
 
 Backfill (owner 30.12.2026): older public Shorts follow too, at most TIKTOK_BACKFILL_PER_DAY (default 2) a day, most viewed
-first. Quiz Shorts are re-rendered from the repository; old music without proof of origin (sfx/music-tension.wav) is replaced
+first. Quiz Shorts are re-rendered from the repository; old music without proof of origin (sfx/music-tension.wav and any other track the guard flags) is replaced
 by the licensed bed of the same format, and the guard's rights and statistics checks must pass. A Short that cannot follow
 gets a 'skipped' row with the reason (report: backfillSkipped) and is not tried again.
 
@@ -185,8 +185,9 @@ def prepare_backfill(name, q):
     except (OSError, ValueError):
         return None, 'story file missing'
     q = json.loads(json.dumps(q))
-    for st in (story, q.setdefault('story', {})):
-        if st.get('music') == UNPROVEN_MUSIC:
+    music = story.get('music') or (q.get('story') or {}).get('music')
+    if music and (music == UNPROVEN_MUSIC or any(music in x for x in guard_problems({'youtube': {'title': 'x'}, 'story': {'music': music}}))):
+        for st in (story, q.setdefault('story', {})):   # any music without proof of origin → licensed bed of the format
             st['music'] = licensed_bed(story)
     story_p.write_text(json.dumps(story, ensure_ascii=False, indent=1), encoding='utf-8')
     why = guard_problems(q)

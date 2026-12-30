@@ -188,6 +188,16 @@ class TestPrepareBackfill(Base):
         why = ' '.join(sync.guard_problems(it))
         self.assertIn('statistics', why)
 
+    def test_other_unproven_music_replaced_too(self):
+        import json
+        root = self.tmp / 'root'
+        (root / 'stories').mkdir(parents=True)
+        (root / 'stories' / 'missing-symbol-1.json').write_text(json.dumps({'type': 'flagduel', 'music': 'sfx/brain-pulse.wav', 'rounds': []}))
+        q = {'youtube': {'title': 'Missing Symbol #1'}, 'story': {'type': 'flagduel', 'music': 'sfx/brain-pulse.wav', 'rounds': []}}
+        with mock.patch.object(sync.config, 'ROOT', root):
+            out, why = sync.prepare_backfill('2026-11-27-missing-symbol-1', q)
+        self.assertEqual(out['story']['music'], 'longv3/bed.wav')
+
     def test_shape_bed(self):
         self.assertEqual(sync.licensed_bed({'type': 'flagzoom', 'mode': 'shape'}), 'longv3/bed3.wav')
         self.assertEqual(sync.licensed_bed({'type': 'flagduel'}), 'longv3/bed.wav')
