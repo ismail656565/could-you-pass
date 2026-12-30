@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-29 21:51
+# Zuschauer-Kommentare – Stand 2026-12-30 01:24
 
-Letzte 21 Tage, ohne unsere eigenen. 115 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 113 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -36,7 +36,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 | Zd0TLx5-ehA | 5/5 |
-| Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
 
 ## FRAGE (2)
 
@@ -45,7 +44,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (32)
+## SCORE (31)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -109,10 +108,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-12-09 · Zd0TLx5-ehA · @冯莉敏 · id `UgwEZgeHLEbUzz0pytN4AaABAg`  
   „5/5“
-- 2026-12-08 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @Goose4758Leo · id `Ugyw25L82fwXvW3RE_x4AaABAg`  
-  „4/4“
 
-## SONSTIGES (81)
+## SONSTIGES (80)
 
 - 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @VegitoTheUltimateFusionAltAcc1 **[OFFEN]** · id `UgwMjmFBbs8mwtQl4t94AaABAg`  
   „Cuba“
