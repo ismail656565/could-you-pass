@@ -1,45 +1,37 @@
 {
- "at": "2026-12-30T12:20:18+00:00",
- "checked": 18,
+ "at": "2026-12-30T20:27:56+00:00",
+ "checked": 17,
  "missing": [
   {
-   "youtube": "byIbXaPWSD8",
-   "title": "Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts",
-   "file": "re-render",
-   "backfill": true
+   "youtube": "EPSow9D8W6Y",
+   "title": "One of These Flags Is Fake. Look Closer 🛂 #shorts",
+   "file": "films-cyp2027-20261227"
   }
  ],
  "problems": [],
  "retried": [],
- "backfill": [
-  {
-   "youtube": "byIbXaPWSD8",
-   "title": "Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts",
-   "views": 14257,
-   "file": "re-render"
-  }
- ],
+ "backfill": [],
  "backfillSkipped": [],
- "backfillLeft": 145,
+ "backfillLeft": 146,
  "scheduled": [
   {
-   "item": "yt-byIbXaPWSD8",
-   "dueAt": "2026-12-31T08:00:00.000Z",
+   "item": "yt-EPSow9D8W6Y",
+   "dueAt": "2026-12-31T11:00:00.000Z",
    "status": "scheduled"
   }
  ],
  "rate": {
   "15m": {
-   "remaining": 144,
-   "resetSec": 899
+   "remaining": 140,
+   "resetSec": 895
   },
   "24h": {
-   "remaining": 558,
-   "resetSec": 22400
+   "remaining": 590,
+   "resetSec": 86395
   },
   "30d": {
-   "remaining": 525,
-   "resetSec": 1298791
+   "remaining": 506,
+   "resetSec": 1269589
   },
   "1m": {
    "remaining": 29,
@@ -47,6 +39,13 @@
   }
  },
  "live": [
+  {
+   "youtube": "_8Au-PDBN10",
+   "title": "Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts",
+   "tiktokVideoId": "7725088989471870247",
+   "url": "https://tiktok.com/@couldyoupass.quiz/video/7725088989471870247",
+   "public": true
+  },
   {
    "youtube": "xSjK2eqssks",
    "title": "Russia Underestimated Japan 😤 #countryballs #shorts",
@@ -80,6 +79,13 @@
    "title": "Kiribati Moved the Date Line and Beat New Zealand 🎆 #shorts",
    "tiktokVideoId": "7725050751097015585",
    "url": "https://tiktok.com/@couldyoupass.quiz/video/7725050751097015585",
+   "public": true
+  },
+  {
+   "youtube": "1BjHUh3smZg",
+   "title": "\"Is That Gold?\" \"No. Potatoes.\" Poland, 1939 🥔 #shorts",
+   "tiktokVideoId": "7725128474708512033",
+   "url": "https://tiktok.com/@couldyoupass.quiz/video/7725128474708512033",
    "public": true
   },
   {
