@@ -2,6 +2,8 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-30 | [guess the correct missing latter #quiz](XWnot46UsnQ.md) | Math Quiz  | 8,882 | 3.2 |
+| 2026-12-30 | [15 Words Or Less 🚨 #wordgame](hZCslo-uqPc.md) | Studio Seven | 8,999 | 3.0 |
 | 2026-12-29 | [guess the animals quiz challenge](iUigoROwUUg.md) | Math Quiz  | 9,481 | 3.2 |
 | 2026-12-29 | [HOW GOOD IS YOUR GENERAL KNOWLEDGE? // GENERAL KNOWLEDGE QUIZ](PAOeikJc9yQ.md) | Quiz Daily | 5,823 | 3.1 |
 | 2026-12-29 | [guess the product #quiz](4UWtpQr7maE.md) | Math Quiz  | 9,094 | 3.1 |

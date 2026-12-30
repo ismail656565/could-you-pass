@@ -1,31 +1,31 @@
 {
- "fetched": "2026-12-30T15:07",
+ "fetched": "2026-12-30T18:20",
  "groups": {
   "short.format": {
    "3 Fragen": {
-    "n": 73,
-    "avgViews": 2910,
-    "medianViews": 2004,
+    "n": 70,
+    "avgViews": 2943,
+    "medianViews": 1996,
     "bestViews": 14279,
     "stayed": 54.1,
-    "avgPct": 81.7,
-    "subs": 281.0
+    "avgPct": 81.8,
+    "subs": 274.0
    }
   },
   "short.topic": {
    "–": {
-    "n": 67,
-    "avgViews": 3015,
-    "medianViews": 2052,
+    "n": 64,
+    "avgViews": 3055,
+    "medianViews": 2028,
     "bestViews": 14279,
-    "stayed": 54.2,
-    "avgPct": 82.1,
-    "subs": 254.0
+    "stayed": 54.1,
+    "avgPct": 82.2,
+    "subs": 247.0
    },
    "WHO'S IN THE DARK?": {
     "n": 6,
     "avgViews": 1742,
-    "medianViews": 1660,
+    "medianViews": 1662,
     "bestViews": 2508,
     "stayed": 53.2,
     "avgPct": 77.6,
@@ -34,24 +34,24 @@
   },
   "short.layout": {
    "comic": {
-    "n": 73,
-    "avgViews": 2910,
-    "medianViews": 2004,
+    "n": 70,
+    "avgViews": 2943,
+    "medianViews": 1996,
     "bestViews": 14279,
     "stayed": 54.1,
-    "avgPct": 81.7,
-    "subs": 281.0
+    "avgPct": 81.8,
+    "subs": 274.0
    }
   },
   "short.music": {
    "music-tension.wav": {
-    "n": 64,
-    "avgViews": 3127,
-    "medianViews": 2298,
+    "n": 61,
+    "avgViews": 3175,
+    "medianViews": 2326,
     "bestViews": 14279,
     "stayed": 54.5,
-    "avgPct": 83.1,
-    "subs": 265.0
+    "avgPct": 83.3,
+    "subs": 258.0
    },
    "ladder-groove.wav": {
     "n": 1,
@@ -73,8 +73,8 @@
    },
    "longv3/bed.wav": {
     "n": 2,
-    "avgViews": 1119,
-    "medianViews": 1119,
+    "avgViews": 1122,
+    "medianViews": 1122,
     "bestViews": 1166,
     "stayed": 47.3,
     "avgPct": 84.0,
@@ -82,50 +82,41 @@
    },
    "longv3/bed2.wav": {
     "n": 2,
-    "avgViews": 1326,
-    "medianViews": 1326,
-    "bestViews": 1462,
+    "avgViews": 1328,
+    "medianViews": 1328,
+    "bestViews": 1466,
     "stayed": 58.8,
     "avgPct": 73.1,
     "subs": 3.0
    },
    "longv3/bed4.wav": {
     "n": 1,
-    "avgViews": 1829,
-    "medianViews": 1829,
-    "bestViews": 1829,
+    "avgViews": 1833,
+    "medianViews": 1833,
+    "bestViews": 1833,
     "stayed": 49.0,
     "avgPct": 76.1,
     "subs": 7.0
    }
   },
   "short.slot": {
-   "16:00": {
-    "n": 24,
-    "avgViews": 2508,
-    "medianViews": 1858,
-    "bestViews": 14279,
-    "stayed": 51.7,
-    "avgPct": 80.8,
-    "subs": 57.0
+   "12:00": {
+    "n": 21,
+    "avgViews": 3460,
+    "medianViews": 2343,
+    "bestViews": 8478,
+    "stayed": 54.7,
+    "avgPct": 83.7,
+    "subs": 98.0
    },
    "21:00": {
-    "n": 23,
-    "avgViews": 2101,
+    "n": 22,
+    "avgViews": 2098,
     "medianViews": 1832,
     "bestViews": 4586,
     "stayed": 55.6,
     "avgPct": 80.0,
-    "subs": 59.0
-   },
-   "12:00": {
-    "n": 22,
-    "avgViews": 3364,
-    "medianViews": 2341,
-    "bestViews": 8478,
-    "stayed": 54.6,
-    "avgPct": 83.4,
-    "subs": 99.0
+    "subs": 57.0
    },
    "18:00": {
     "n": 2,
@@ -144,6 +135,15 @@
     "stayed": 52.7,
     "avgPct": 93.5,
     "subs": 43.0
+   },
+   "16:00": {
+    "n": 23,
+    "avgViews": 2491,
+    "medianViews": 1833,
+    "bestViews": 14279,
+    "stayed": 51.6,
+    "avgPct": 80.8,
+    "subs": 53.0
    }
   },
   "long.format": {
@@ -231,44 +231,6 @@
  },
  "videos": [
   {
-   "file": "2026-12-02-flag-duel-11.json",
-   "id": "flag-duel-11",
-   "videoId": "-xtUe91woao",
-   "kind": "short",
-   "title": "Flag Quiz #11: Which One Is Cameroon? The Last One Is Brutal 🌍 #shorts",
-   "format": "3 Fragen",
-   "topic": "–",
-   "layout": "comic",
-   "music": "music-tension.wav",
-   "slot": "16:00",
-   "publicViews": 2924.0,
-   "engagedShare": 0.537,
-   "avgPct": 81.19,
-   "subs": 4.0,
-   "durationSec": 28,
-   "ageDays": 28.1,
-   "search": null
-  },
-  {
-   "file": "2026-12-02-real-fake-flag-8.json",
-   "id": "real-fake-flag-8",
-   "videoId": "uAGb0df1odA",
-   "kind": "short",
-   "title": "Real or Fake Flag? #8 Can You Spot the Real India? 🧐 #shorts",
-   "format": "3 Fragen",
-   "topic": "–",
-   "layout": "comic",
-   "music": "music-tension.wav",
-   "slot": "21:00",
-   "publicViews": 2175.0,
-   "engagedShare": 0.563,
-   "avgPct": 80.87,
-   "subs": 2.0,
-   "durationSec": 29,
-   "ageDays": 27.9,
-   "search": null
-  },
-  {
    "file": "2026-12-03-flag-blitz-2.json",
    "id": "flag-blitz-2",
    "videoId": "gBT-go8jH8M",
@@ -303,7 +265,7 @@
    "avgPct": 89.66,
    "subs": 18.0,
    "durationSec": 30,
-   "ageDays": 27.2,
+   "ageDays": 27.3,
    "search": null
   },
   {
@@ -341,7 +303,7 @@
    "avgPct": 92.23,
    "subs": 16.0,
    "durationSec": 29,
-   "ageDays": 27.0,
+   "ageDays": 27.1,
    "search": null
   },
   {
@@ -360,7 +322,7 @@
    "avgPct": 80.85,
    "subs": 11.0,
    "durationSec": 28,
-   "ageDays": 26.2,
+   "ageDays": 26.3,
    "search": null
   },
   {
@@ -379,7 +341,7 @@
    "avgPct": 69.88,
    "subs": 7.0,
    "durationSec": 49,
-   "ageDays": 26.0,
+   "ageDays": 26.1,
    "search": null
   },
   {
@@ -398,7 +360,7 @@
    "avgPct": 97.5,
    "subs": 7.0,
    "durationSec": 30,
-   "ageDays": 26.1,
+   "ageDays": 26.2,
    "search": null
   },
   {
@@ -417,7 +379,7 @@
    "avgPct": 85.59,
    "subs": 11.0,
    "durationSec": 29,
-   "ageDays": 25.2,
+   "ageDays": 25.3,
    "search": null
   },
   {
@@ -493,7 +455,7 @@
    "avgPct": 78.37,
    "subs": 1.0,
    "durationSec": 29,
-   "ageDays": 24.2,
+   "ageDays": 24.3,
    "search": null
   },
   {
@@ -531,7 +493,7 @@
    "avgPct": 89.52,
    "subs": 36.0,
    "durationSec": 29,
-   "ageDays": 24.1,
+   "ageDays": 24.2,
    "search": null
   },
   {
@@ -550,7 +512,7 @@
    "avgPct": 76.63,
    "subs": 9.0,
    "durationSec": 36,
-   "ageDays": 23.2,
+   "ageDays": 23.3,
    "search": null
   },
   {
@@ -645,7 +607,7 @@
    "avgPct": 80.22,
    "subs": 0.0,
    "durationSec": 36,
-   "ageDays": 22.2,
+   "ageDays": 22.3,
    "search": null
   },
   {
@@ -683,7 +645,7 @@
    "avgPct": 60.53999999999999,
    "subs": 1.0,
    "durationSec": 41,
-   "ageDays": 21.2,
+   "ageDays": 21.3,
    "search": null
   },
   {
@@ -735,12 +697,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 1257.0,
+   "publicViews": 1258.0,
    "engagedShare": 0.605,
    "avgPct": 68.63,
    "subs": 2.0,
    "durationSec": 41,
-   "ageDays": 20.2,
+   "ageDays": 20.3,
    "search": null
   },
   {
@@ -797,7 +759,7 @@
    "avgPct": 87.42,
    "subs": 2.0,
    "durationSec": 26,
-   "ageDays": 19.2,
+   "ageDays": 19.3,
    "search": null
   },
   {
@@ -854,7 +816,7 @@
    "avgPct": 103.43,
    "subs": 0.0,
    "durationSec": 26,
-   "ageDays": 18.2,
+   "ageDays": 18.3,
    "search": null
   },
   {
@@ -868,7 +830,7 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "21:00",
-   "publicViews": 2566.0,
+   "publicViews": 2563.0,
    "engagedShare": 0.469,
    "avgPct": 82.21,
    "subs": 2.0,
@@ -911,7 +873,7 @@
    "avgPct": 87.85,
    "subs": 5.0,
    "durationSec": 26,
-   "ageDays": 17.2,
+   "ageDays": 17.3,
    "search": null
   },
   {
@@ -987,7 +949,7 @@
    "avgPct": 105.10999999999999,
    "subs": 3.0,
    "durationSec": 28,
-   "ageDays": 16.2,
+   "ageDays": 16.3,
    "search": null
   },
   {
@@ -1044,7 +1006,7 @@
    "avgPct": 81.25,
    "subs": 0.0,
    "durationSec": 26,
-   "ageDays": 15.2,
+   "ageDays": 15.3,
    "search": null
   },
   {
@@ -1083,25 +1045,6 @@
    "subs": 1.0,
    "durationSec": 28,
    "ageDays": 13.9,
-   "search": null
-  },
-  {
-   "file": "2026-12-16-upside-down-8.json",
-   "id": "upside-down-8",
-   "videoId": "ycbWSBMX79g",
-   "kind": "short",
-   "title": "Upside Down Flag Quiz #8: Spot the Real Finland – Can You Get 4/4? 🙃 #shorts",
-   "format": "3 Fragen",
-   "topic": "–",
-   "layout": "comic",
-   "music": "music-tension.wav",
-   "slot": "12:00",
-   "publicViews": 1353.0,
-   "engagedShare": 0.533,
-   "avgPct": 75.67,
-   "subs": 1.0,
-   "durationSec": 28,
-   "ageDays": 14.2,
    "search": null
   },
   {
@@ -1153,12 +1096,12 @@
    "layout": "comic",
    "music": "music-tension.wav",
    "slot": "12:00",
-   "publicViews": 2342.0,
+   "publicViews": 2343.0,
    "engagedShare": 0.515,
    "avgPct": 79.5,
    "subs": 1.0,
    "durationSec": 26,
-   "ageDays": 13.2,
+   "ageDays": 13.3,
    "search": null
   },
   {
@@ -1215,7 +1158,7 @@
    "avgPct": 85.28,
    "subs": 6.0,
    "durationSec": 27,
-   "ageDays": 12.2,
+   "ageDays": 12.3,
    "search": null
   },
   {
@@ -1272,7 +1215,7 @@
    "avgPct": 80.65,
    "subs": 2.0,
    "durationSec": 27,
-   "ageDays": 11.2,
+   "ageDays": 11.3,
    "search": null
   },
   {
@@ -1329,7 +1272,7 @@
    "avgPct": 84.28,
    "subs": 3.0,
    "durationSec": 29,
-   "ageDays": 10.2,
+   "ageDays": 10.3,
    "search": null
   },
   {
@@ -1367,7 +1310,7 @@
    "avgPct": 78.68,
    "subs": 1.0,
    "durationSec": 26,
-   "ageDays": 9.2,
+   "ageDays": 9.3,
    "search": null
   },
   {
@@ -1462,7 +1405,7 @@
    "avgPct": 94.03,
    "subs": 15.0,
    "durationSec": 26,
-   "ageDays": 8.2,
+   "ageDays": 8.3,
    "search": null
   },
   {
@@ -1519,7 +1462,7 @@
    "avgPct": 81.42,
    "subs": 1.0,
    "durationSec": 28,
-   "ageDays": 7.2,
+   "ageDays": 7.3,
    "search": null
   },
   {
@@ -1576,7 +1519,7 @@
    "avgPct": 89.15,
    "subs": 6.0,
    "durationSec": 26,
-   "ageDays": 6.2,
+   "ageDays": 6.3,
    "search": null
   },
   {
@@ -1628,13 +1571,13 @@
    "layout": "comic",
    "music": "longv3/bed4.wav",
    "slot": "16:00",
-   "publicViews": 1829.0,
+   "publicViews": 1833.0,
    "engagedShare": 0.49,
    "avgPct": 76.11,
    "subs": 7.0,
    "durationSec": 30,
    "ageDays": 4.1,
-   "search": 70
+   "search": null
   },
   {
    "file": "2026-12-27-flag-zoom-5.json",
@@ -1647,7 +1590,7 @@
    "layout": "comic",
    "music": "longv3/bed2.wav",
    "slot": "16:00",
-   "publicViews": 1462.0,
+   "publicViews": 1466.0,
    "engagedShare": 0.621,
    "avgPct": 71.37,
    "subs": 1.0,
@@ -1666,7 +1609,7 @@
    "layout": "comic",
    "music": "longv3/bed.wav",
    "slot": "16:00",
-   "publicViews": 1072.0,
+   "publicViews": 1079.0,
    "engagedShare": null,
    "avgPct": null,
    "subs": null,

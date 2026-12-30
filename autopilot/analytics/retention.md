@@ -6,9 +6,9 @@ Nur Shorts mit Analytics-Daten (2–3 Tage Verzug). Zusammenhang ist kein Beweis
 
 | Gruppe | Shorts | Median Views | Ø angesehen | ≥ 4.000 Views |
 |---|---|---|---|---|
-| < 75 % | 22 | 1255 | 70 % | 0 |
-| 75–82 % | 27 | 1829 | 79 % | 2 |
-| 82–88 % | 26 | 2585 | 85 % | 4 |
+| < 75 % | 22 | 1256 | 70 % | 0 |
+| 75–82 % | 27 | 1831 | 79 % | 2 |
+| 82–88 % | 26 | 2584 | 85 % | 4 |
 | ≥ 88 % | 31 | 3797 | 94 % | 14 |
 
 ## E60: bekannte Länder in Runde 1–3 (Duelle)
@@ -24,7 +24,7 @@ Nur Shorts mit Analytics-Daten (2–3 Tage Verzug). Zusammenhang ist kein Beweis
 
 | Gruppe | Shorts | Median Views | Ø angesehen | ≥ 4.000 Views |
 |---|---|---|---|---|
-| mind. 2 bekannte | 7 | 1462 | 83 % | 1 |
+| mind. 2 bekannte | 7 | 1466 | 83 % | 1 |
 | 0–1 bekannte | 3 | 1166 | 76 % | 0 |
 
 ## Letzte 15 Shorts: Verlust je Runde (Prozentpunkte)
@@ -44,8 +44,8 @@ Nur Shorts mit Analytics-Daten (2–3 Tage Verzug). Zusammenhang ist kein Beweis
 | 2026-12-24 | Flashlight Flag Quiz #5: Can You Name All 3 Flags  | 1221 | 74 % | – |
 | 2026-12-25 | Flag Blitz #3: Christmas Colors Edition – Name All | 1166 | 84 % | – |
 | 2026-12-25 | Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor | 1189 | 75 % | – |
-| 2026-12-26 | Flashlight Flag Quiz #6: Every Flag Hides a Reason | 1829 | 76 % | 45 / 23 / 22 |
-| 2026-12-27 | Zoomed In Flag Quiz #5: Tiny Details, Big Meanings | 1462 | 71 % | – |
+| 2026-12-26 | Flashlight Flag Quiz #6: Every Flag Hides a Reason | 1833 | 76 % | 45 / 23 / 22 |
+| 2026-12-27 | Zoomed In Flag Quiz #5: Tiny Details, Big Meanings | 1466 | 71 % | – |
 
 ## Warteschlange: kein bekanntes Land in Runde 1–3
 

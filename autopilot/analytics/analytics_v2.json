@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T16:57",
+ "built": "2026-12-30T18:21",
  "notes": {
   "impressions/ctr": "unavailable – YouTube Analytics liefert im bestehenden Abruf HttpError 400; Werte nur aus Studio-Screenshots (learnings.md)",
   "shares": "unavailable – wird im bestehenden Abruf nicht abgefragt",
@@ -15,11 +15,11 @@
    "subsPer1k": 1.13
   },
   "flagduel": {
-   "uploads": 16,
-   "median72h": 2372.0,
-   "median72hN": 16,
-   "avgStayed": 0.559,
-   "subsPer1k": 0.87
+   "uploads": 15,
+   "median72h": 2290,
+   "median72hN": 15,
+   "avgStayed": 0.56,
+   "subsPer1k": 0.84
   },
   "other": {
    "uploads": 3,
@@ -29,11 +29,11 @@
    "subsPer1k": 1.17
   },
   "upsidedown": {
-   "uploads": 9,
-   "median72h": 3732,
-   "median72hN": 9,
-   "avgStayed": 0.526,
-   "subsPer1k": 1.49
+   "uploads": 8,
+   "median72h": 5525.5,
+   "median72hN": 8,
+   "avgStayed": 0.525,
+   "subsPer1k": 1.59
   },
   "wrongcolor": {
    "uploads": 9,
@@ -43,11 +43,11 @@
    "subsPer1k": 1.36
   },
   "realfake": {
-   "uploads": 10,
-   "median72h": 1849.0,
-   "median72hN": 10,
-   "avgStayed": 0.568,
-   "subsPer1k": 1.19
+   "uploads": 9,
+   "median72h": 1771,
+   "median72hN": 9,
+   "avgStayed": 0.569,
+   "subsPer1k": 1.22
   },
   "flagzoom": {
    "uploads": 5,
@@ -146,7 +146,7 @@
    "title": "Two Countries, One Flag: Who Changed It After 1936? 🏅 #shorts",
    "published": "2026-12-28T15:00:22Z",
    "lengthSec": 21,
-   "publicViews": "1072",
+   "publicViews": "1079",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -162,7 +162,7 @@
    "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 906,
-    "72h": 1072,
+    "72h": 1079,
     "7d": "unavailable",
     "14d": "unavailable"
    }
@@ -198,48 +198,6 @@
     "72h": 1373,
     "7d": 1423,
     "14d": 1426
-   }
-  },
-  {
-   "videoId": "-xtUe91woao",
-   "item": "flag-duel-11",
-   "family": "flagduel",
-   "format": "short",
-   "publishAt": "16:00",
-   "hook": null,
-   "countries": [
-    "cm",
-    "co",
-    "fr",
-    "mc",
-    "nl",
-    "pl",
-    "sn",
-    "ve"
-   ],
-   "thumbVariant": "unavailable",
-   "title": "Flag Quiz #11: Which One Is Cameroon? The Last One Is Brutal 🌍 #shorts",
-   "published": "2026-12-02T15:00:15Z",
-   "lengthSec": 28,
-   "publicViews": "2924",
-   "views": 2924,
-   "engagedViews": 1571,
-   "stayedToWatch": 0.537,
-   "avgPercentViewed": 81.19,
-   "avgViewDurationSec": 22,
-   "likes": 39,
-   "comments": 1,
-   "shares": "unavailable",
-   "subscribersGained": 4,
-   "subsPer1k": 1.37,
-   "impressions": "unavailable",
-   "ctr": "unavailable",
-   "trafficSources": "unavailable",
-   "viewsAt": {
-    "24h": 1659,
-    "72h": 2761,
-    "7d": 2904,
-    "14d": 2915
    }
   },
   {
@@ -745,7 +703,7 @@
    "title": "Zoomed In Flag Quiz #5: Tiny Details, Big Meanings 🔎 #shorts",
    "published": "2026-12-27T15:00:07Z",
    "lengthSec": 27,
-   "publicViews": "1462",
+   "publicViews": "1466",
    "views": 1231,
    "engagedViews": 764,
    "stayedToWatch": 0.621,
@@ -768,8 +726,8 @@
    },
    "viewsAt": {
     "24h": 1319,
-    "72h": 1462,
-    "7d": 1462,
+    "72h": 1466,
+    "7d": 1466,
     "14d": "unavailable"
    }
   },
@@ -796,7 +754,7 @@
    "title": "Flag Quiz #17: Which One Is Kenya? Can You Get 5/5? 🌍 #shorts",
    "published": "2026-12-10T11:00:03Z",
    "lengthSec": 41,
-   "publicViews": "1257",
+   "publicViews": "1258",
    "views": 1257,
    "engagedViews": 760,
    "stayedToWatch": 0.605,
@@ -933,44 +891,6 @@
     "72h": 8512,
     "7d": 8560,
     "14d": 8593
-   }
-  },
-  {
-   "videoId": "uAGb0df1odA",
-   "item": "real-fake-flag-8",
-   "family": "realfake",
-   "format": "short",
-   "publishAt": "21:00",
-   "hook": null,
-   "countries": [
-    "bd",
-    "in",
-    "uy",
-    "vn"
-   ],
-   "thumbVariant": "unavailable",
-   "title": "Real or Fake Flag? #8 Can You Spot the Real India? 🧐 #shorts",
-   "published": "2026-12-02T20:00:33Z",
-   "lengthSec": 29,
-   "publicViews": "2175",
-   "views": 2175,
-   "engagedViews": 1224,
-   "stayedToWatch": 0.563,
-   "avgPercentViewed": 80.87,
-   "avgViewDurationSec": 23,
-   "likes": 17,
-   "comments": 1,
-   "shares": "unavailable",
-   "subscribersGained": 2,
-   "subsPer1k": 0.92,
-   "impressions": "unavailable",
-   "ctr": "unavailable",
-   "trafficSources": "unavailable",
-   "viewsAt": {
-    "24h": 1172,
-    "72h": 2081,
-    "7d": 2158,
-    "14d": 2170
    }
   },
   {
@@ -1308,7 +1228,7 @@
    "title": "Flag Quiz #22: Which One Is the Netherlands? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-17T11:00:20Z",
    "lengthSec": 26,
-   "publicViews": "2342",
+   "publicViews": "2343",
    "views": 2342,
    "engagedViews": 1205,
    "stayedToWatch": 0.515,
@@ -1326,7 +1246,7 @@
     "24h": 2179,
     "72h": 2290,
     "7d": 2330,
-    "14d": 2342
+    "14d": 2343
    }
   },
   {
@@ -1534,7 +1454,7 @@
    "title": "Flashlight Flag Quiz #6: Every Flag Hides a Reason 🔦 #shorts",
    "published": "2026-12-26T15:00:18Z",
    "lengthSec": 30,
-   "publicViews": "1829",
+   "publicViews": "1833",
    "views": 1727,
    "engagedViews": 846,
    "stayedToWatch": 0.49,
@@ -1547,19 +1467,11 @@
    "subsPer1k": 4.05,
    "impressions": "unavailable",
    "ctr": "unavailable",
-   "trafficSources": {
-    "SHORTS": 1606,
-    "YT_SEARCH": 70,
-    "YT_CHANNEL": 34,
-    "YT_OTHER_PAGE": 4,
-    "NO_LINK_OTHER": 2,
-    "SUBSCRIBER": 2,
-    "EXT_URL": 2
-   },
+   "trafficSources": "unavailable",
    "viewsAt": {
     "24h": 1583,
     "72h": 1811,
-    "7d": 1829,
+    "7d": 1833,
     "14d": "unavailable"
    }
   },
@@ -1813,44 +1725,6 @@
    }
   },
   {
-   "videoId": "ycbWSBMX79g",
-   "item": "upside-down-8",
-   "family": "upsidedown",
-   "format": "short",
-   "publishAt": "12:00",
-   "hook": null,
-   "countries": [
-    "ba",
-    "cd",
-    "cy",
-    "fi"
-   ],
-   "thumbVariant": "unavailable",
-   "title": "Upside Down Flag Quiz #8: Spot the Real Finland – Can You Get 4/4? 🙃 #shorts",
-   "published": "2026-12-16T11:00:25Z",
-   "lengthSec": 28,
-   "publicViews": "1353",
-   "views": 1353,
-   "engagedViews": 721,
-   "stayedToWatch": 0.533,
-   "avgPercentViewed": 75.67,
-   "avgViewDurationSec": 21,
-   "likes": 8,
-   "comments": 2,
-   "shares": "unavailable",
-   "subscribersGained": 1,
-   "subsPer1k": 0.74,
-   "impressions": "unavailable",
-   "ctr": "unavailable",
-   "trafficSources": "unavailable",
-   "viewsAt": {
-    "24h": 1142,
-    "72h": 1300,
-    "7d": 1343,
-    "14d": 1353
-   }
-  },
-  {
    "videoId": "WCGLbPpnjLw",
    "item": "real-fake-flag-14",
    "family": "realfake",
@@ -1867,7 +1741,7 @@
    "title": "Real or Fake Flag? #14 Asia Edition – You Asked for It 🧐 #shorts",
    "published": "2026-12-12T20:00:29Z",
    "lengthSec": 27,
-   "publicViews": "2566",
+   "publicViews": "2563",
    "views": 2563,
    "engagedViews": 1202,
    "stayedToWatch": 0.469,
@@ -1923,7 +1797,7 @@
     "24h": 934,
     "72h": 1149,
     "7d": 1175,
-    "14d": 1191
+    "14d": "unavailable"
    }
   },
   {
@@ -2060,7 +1934,7 @@
    "title": "Flashlight Flag Quiz #7: The Flag With No Red, White or Blue 🔦 #shorts",
    "published": "2026-12-29T15:00:11Z",
    "lengthSec": 30,
-   "publicViews": "1021",
+   "publicViews": "1020",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -2075,7 +1949,7 @@
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": 1021,
+    "24h": 1020,
     "72h": "unavailable",
     "7d": "unavailable",
     "14d": "unavailable"
@@ -2411,7 +2285,7 @@
    "title": "Guess the Country by Its Shape #1: Why Does It Look Like That? 🗺️ #shorts",
    "published": "2026-12-30T15:00:36Z",
    "lengthSec": 27,
-   "publicViews": "58",
+   "publicViews": "655",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",

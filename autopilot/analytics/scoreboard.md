@@ -1,38 +1,38 @@
-# Scoreboard – Stand 2026-12-30T15:07 (545 Abos)
+# Scoreboard – Stand 2026-12-30T18:20 (547 Abos)
 
 Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind). Views = öffentliche Aufrufe (live); stayed/angesehen/Abos aus YouTube Analytics (2–3 Tage Verzug).
 
-## Shorts (73 Videos)
+## Shorts (70 Videos)
 
 ### Shorts nach Format
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| 3 Fragen | 73 | 2910 | 2004 | 14279 | 54.1 | 81.7 | 281.0 |
+| 3 Fragen | 70 | 2943 | 1996 | 14279 | 54.1 | 81.8 | 274.0 |
 
 ### Shorts nach Thema/Titeltyp
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| – | 67 | 3015 | 2052 | 14279 | 54.2 | 82.1 | 254.0 |
-| WHO'S IN THE DARK? | 6 | 1742 | 1660 | 2508 | 53.2 | 77.6 | 27.0 |
+| – | 64 | 3055 | 2028 | 14279 | 54.1 | 82.2 | 247.0 |
+| WHO'S IN THE DARK? | 6 | 1742 | 1662 | 2508 | 53.2 | 77.6 | 27.0 |
 
 ### Shorts nach Layout
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| comic | 73 | 2910 | 2004 | 14279 | 54.1 | 81.7 | 281.0 |
+| comic | 70 | 2943 | 1996 | 14279 | 54.1 | 81.8 | 274.0 |
 
 ### Shorts nach Musik
 
 | Gruppe | Videos | Ø Views | Median | Bestes | Ø stayed % | Ø angesehen % | Abos |
 |---|---|---|---|---|---|---|---|
-| music-tension.wav | 64 | 3127 | 2298 | 14279 | 54.5 | 83.1 | 265.0 |
+| music-tension.wav | 61 | 3175 | 2326 | 14279 | 54.5 | 83.3 | 258.0 |
 | ladder-groove.wav | 1 | 1892 | 1892 | 1892 | 44.5 | 64.2 | 1.0 |
-| longv3/bed4.wav | 1 | 1829 | 1829 | 1829 | 49.0 | 76.1 | 7.0 |
-| longv3/bed2.wav | 2 | 1326 | 1326 | 1462 | 58.8 | 73.1 | 3.0 |
+| longv3/bed4.wav | 1 | 1833 | 1833 | 1833 | 49.0 | 76.1 | 7.0 |
+| longv3/bed2.wav | 2 | 1328 | 1328 | 1466 | 58.8 | 73.1 | 3.0 |
 | – | 3 | 1226 | 1188 | 1426 | 50.0 | 65.5 | 4.0 |
-| longv3/bed.wav | 2 | 1119 | 1119 | 1166 | 47.3 | 84.0 | 1.0 |
+| longv3/bed.wav | 2 | 1122 | 1122 | 1166 | 47.3 | 84.0 | 1.0 |
 
 ### Shorts nach Sendezeit
 
@@ -40,9 +40,9 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 |---|---|---|---|---|---|---|---|
 | 15:00 | 2 | 9562 | 9562 | 10505 | 52.7 | 93.5 | 43.0 |
 | 18:00 | 2 | 5390 | 5390 | 8271 | 59.1 | 81.1 | 23.0 |
-| 12:00 | 22 | 3364 | 2341 | 8478 | 54.6 | 83.4 | 99.0 |
-| 16:00 | 24 | 2508 | 1858 | 14279 | 51.7 | 80.8 | 57.0 |
-| 21:00 | 23 | 2101 | 1832 | 4586 | 55.6 | 80.0 | 59.0 |
+| 12:00 | 21 | 3460 | 2343 | 8478 | 54.7 | 83.7 | 98.0 |
+| 16:00 | 23 | 2491 | 1833 | 14279 | 51.6 | 80.8 | 53.0 |
+| 21:00 | 22 | 2098 | 1832 | 4586 | 55.6 | 80.0 | 57.0 |
 
 ### Top 8 Shorts
 
@@ -60,7 +60,7 @@ Automatisch aus queue/done + report.json (nur Videos, die ≥ 2 Tage online sind
 - 1139 Views · 3 Fragen · Real or Fake Flag? #12 Spot the Real Armenia – You Asked for It 🧐 #shorts
 - 1097 Views · 3 Fragen · Black and White Flag Quiz #1: Can You Get 4/4? ⚫⚪ #shorts
 - 1082 Views · 3 Fragen · Flag Blitz #2: How Many of These 8 Flags Can You Name? ⚡ #shorts
-- 1072 Views · 3 Fragen · Two Countries, One Flag: Who Changed It After 1936? 🏅 #shorts
+- 1079 Views · 3 Fragen · Two Countries, One Flag: Who Changed It After 1936? 🏅 #shorts
 - 1063 Views · 3 Fragen · Flag Detective #2: Can You Solve All 5 Cases? 🔎 #shorts
 
 ## Lange Videos (3 Videos)
