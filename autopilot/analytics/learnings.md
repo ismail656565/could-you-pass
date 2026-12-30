@@ -1678,3 +1678,9 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - Guard (intern): 0 Sperren, 29 Tests ok. Hinweise: kurze Auflösung #13 (1,5 Inhaltswörter/Runde – die Korrektur der Lüge ist die Erklärung, mehr passt nicht in 30 s), Look „flashlight“ 42 % (14 T), Shape #2 (12.1.) weiter ohne `differentiator`.
 - Flag Story Sprachanbindung (Ziel 6.1.) heute nicht begonnen → nächster Lauf.
 - Analytics, Schätzung (Analytics), Report 28.12. 21:26: 533 Abos; Flashlight #6 Ø 76 %, 7 Abos auf 1.374 Views; Shorts 20.–25.12. Ø 85,4 %, ≈ 210 h Wiedergabezeit (Report 27.12.).
+
+## 2026-12-30 – Research
+- Report 29.12. 18:34: **540 Abos** (+7 in ≈ 21 h). Besitzer „Guilty One Was Tiny“ 134.763 (Wachstum gestoppt nach Tag 2), „Straight Borders“ 35.785 (steht).
+- Kern vs. Wiederholung: Kern-Folgen ≥ 2,5 T 1.425–1.811 Views vs. kernlos 1.164–1.327 (+≈ 25 %); Abos/1k ≈ 5,1 vs. 0,8–2,6 (nur 1 Folge mit Analytics) – Tendenz, kein Beleg.
+- **Dublette erkannt:** Besitzer-Short „Kiribati Moved the Date Line and Beat New Zealand“ (`dxE9HAhi4Nk`, 29.12.) = Kern unseres Kalender-Duells 31.12. → geparkt, 31.12. leer. Ab jetzt jede Folge gegen Besitzer-Shorts der letzten 7 T prüfen.
+- Konkurrenz: „Name the script“ (Chauncey Asks, 10,6× Median, 2,9 Mio.) und „Guess the F1 Team by Its Old Name“ (12,6×) → eigene Ideen „Which Country Writes Like This?“ und „Guess the Country by Its Old Name“ (Siam→Thailand 1939, Ceylon→Sri Lanka 1972, Dahomey→Benin 1975; gov.uk-Zeitleiste, WorldAtlas). vidIQ nicht genutzt.
