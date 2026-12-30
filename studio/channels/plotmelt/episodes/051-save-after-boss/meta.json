@@ -1,0 +1,18 @@
+{
+ "title": "When the Save Point Is Right AFTER the Boss Who Killed You 12 Times #shorts",
+ "description": "Attempt thirteen. Sir Bun walks all the way back, dodges the same spikes, beats the boss with one HP left… and finds the save crystal right behind the door.\n\nAn original animated meme with our own characters (no real games). Animated in 3D with our own code, narration is synthetic.",
+ "tags": ["gaming meme", "rpg humor", "save point", "boss fight", "checkpoint", "game logic", "funny animation", "3d animation", "relatable gaming", "shorts"],
+ "thumb": {"text": "NOW YOU SAVE?", "hl": "NOW"},
+ "lines": [
+  "Try number thirteen. Back at the entrance. Again.",
+  "The long walk. The same spikes. The same boss.",
+  "This time I win. With one HP left.",
+  "I stagger through the door.",
+  "And there it is. The save crystal.",
+  "Right after the boss. Of course."
+ ],
+ "display": [[0, "thirteen", "13"], [2, "one", "1"]],
+ "gaps": [0.1, 0.45, 0.45, 0.5, 0.5, 0.6],
+ "tail": 1.7,
+ "music": {"style": "comic", "stop": [["L4", "L4:crystal+0.4"]]}
+}
