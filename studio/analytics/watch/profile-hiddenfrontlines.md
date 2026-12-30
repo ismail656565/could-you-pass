@@ -8,10 +8,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 26 | 255 | 52.5 | 15 | 0 | – | – | ja |
-| Short | 48h | 24 | 286.5 | 50.8 | 15 | 0 | – | – | ja |
-| Short | 7d | 21 | 280 | 49.37 | 14 | 0 | – | – | ja |
-| Short | 28d | 4 | 122 | 57.42 | 16.5 | 0 | – | – | nein |
+| Short | 24h | 27 | 256 | 53.63 | 15 | 0 | – | – | ja |
+| Short | 48h | 25 | 293 | 51.37 | 15 | 0 | – | – | ja |
+| Short | 7d | 22 | 280 | 49.81 | 14 | 0 | – | – | ja |
+| Short | 28d | 5 | 83 | 52.75 | 14 | 0 | – | – | nein |
 | Lang | 24h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 | Lang | 48h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 | Lang | 7d | 1 | 0 | 0 | 0 | 0 | – | – | nein |
@@ -22,8 +22,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| His Wingman Was Trapped. He Crash-Landed On Purpos | 24h | 796 | 7.8 s (−8.0) | Korea, nineteen fifty. Jesse Brown's fighter was hit, and came down on a frozen mountain behind enemy lines. |
-| His Wingman Was Trapped. He Crash-Landed On Purpos | 24h | 796 | 4.6 s (−3.1) | Then he ran to the smoking plane. |
+| Too Small for the Marines. Then He Climbed a Burni | 24h | 1186 | 6.5 s (−7.0) | Audie Murphy. The Army took him in nineteen forty-two. |
+| Too Small for the Marines. Then He Climbed a Burni | 24h | 1186 | 25.1 s (−1.6) | He led the counterattack, and became one of America's most decorated soldiers of the war. |
+| His Wingman Was Trapped. He Crash-Landed On Purpos | 48h | 792 | 7.8 s (−8.0) | Korea, nineteen fifty. Jesse Brown's fighter was hit, and came down on a frozen mountain behind enemy lines. |
+| His Wingman Was Trapped. He Crash-Landed On Purpos | 48h | 792 | 4.6 s (−3.1) | Then he ran to the smoking plane. |
 | He Picked Up a Burning Bomb With His Bare Hands. # | 48h | 877 | 7.0 s (−5.4) | Smoke hid everything. The pilot couldn't see, and the bomber was diving. |
 | He Picked Up a Burning Bomb With His Bare Hands. # | 48h | 877 | 1.4 s (−2.7) | The bomb was burning. Inside the plane. |
 | The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 48h | 950 | 4.5 s (−6.3) | So he marched up and down the beach, playing the bagpipes, under fire. |
@@ -32,8 +34,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Enemy Soldiers Knocked on Her Door. She Let Them A | 48h | 915 | 1.2 s (−4.6) | Three American soldiers. Then four Germans. One tiny cabin. |
 | He Designed the AK-47. He Wished It Had Been a Law | 48h | 116 | 6.5 s (−6.1) | Years later, he told reporters he would rather have invented something to help farmers. |
 | He Designed the AK-47. He Wished It Had Been a Law | 48h | 116 | 1.1 s (−6.1) | He wished his rifle had been a lawnmower. |
-| The Germans Demanded Surrender. He Answered With O | 48h | 213 | 7.0 s (−8.0) | Four Germans had walked up under white flags, carrying a typed demand. |
-| The Germans Demanded Surrender. He Answered With O | 48h | 213 | 26.9 s (−6.0) | The town held, until American tanks broke through on December twenty-sixth. |
+| The Germans Demanded Surrender. He Answered With O | 7d | 213 | 7.0 s (−8.0) | Four Germans had walked up under white flags, carrying a typed demand. |
+| The Germans Demanded Surrender. He Answered With O | 7d | 213 | 26.9 s (−6.0) | The town held, until American tanks broke through on December twenty-sixth. |
 | Russia Built a Tank With 9-Metre Wheels. It Got St | 7d | 280 | 4.8 s (−17.8) | Each front wheel was about nine metres high. |
 | Russia Built a Tank With 9-Metre Wheels. It Got St | 7d | 280 | 9.5 s (−4.5) | In August nineteen fifteen, the giant rolled out for its first trial. |
 | Everyone Tried to Escape Auschwitz. He Got Himself | 7d | 218 | 5.3 s (−9.6) | He let himself be caught in a street round-up. On purpose. |
@@ -60,8 +62,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | He Invented 27 Fake Spies. Both Sides Gave Him a M | 7d | 23 | 6.4 s (−10.0) | He invented every one, and at first wrote their reports from a tourist guidebook. |
 | Britain Gave a Dead Man a Fake Life. Hitler Believ | 7d | 293 | 4.6 s (−13.6) | This officer never existed. Germany moved troops because of him. |
 | Britain Gave a Dead Man a Fake Life. Hitler Believ | 7d | 293 | 8.1 s (−6.8) | His body was found floating off Spain, with secret letters chained to him. |
-| On D-Day, Britain Dropped Fake Soldiers From the S | 7d | 100 | 6.1 s (−10.0) | They fell with firecrackers that sounded like rifle fire. |
-| On D-Day, Britain Dropped Fake Soldiers From the S | 7d | 100 | 1.2 s (−10.0) | These paratroopers were made of sacks. |
 
 ## Hypothesen
 

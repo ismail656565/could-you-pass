@@ -9,11 +9,11 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | Short | 24h | 31 | 29 | 56.91 | 20 | 0 | – | – | ja |
-| Short | 48h | 32 | 26.5 | 57.22 | 20 | 0 | – | – | ja |
-| Short | 7d | 34 | 21.5 | 57.22 | 20 | 0 | – | – | nein |
-| Short | 28d | 8 | 50 | 49.09 | 19.5 | 0 | – | – | nein |
+| Short | 48h | 33 | 31 | 57.3 | 20 | 0 | – | – | ja |
+| Short | 7d | 35 | 22 | 57.13 | 20 | 0 | – | – | nein |
+| Short | 28d | 9 | 47 | 49.91 | 20 | 0 | – | – | nein |
 | Lang | 24h | 10 | 2 | 1.395 | 7.5 | 0 | – | – | nein |
-| Lang | 48h | 10 | 2 | 0 | 0 | 0 | – | – | nein |
+| Lang | 48h | 11 | 2 | 0 | 0 | 0 | – | – | nein |
 | Lang | 7d | 10 | 2 | 5.76 | 36 | 0 | – | – | nein |
 | Lang | 28d | 2 | 2.5 | 6.155 | 38 | 0 | – | – | nein |
 
@@ -23,8 +23,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| The Pyramids Weren't Built by Slaves. Their Tombs  | 24h | 1068 | 4.8 s (−4.3) | Wrong. In twenty ten, archaeologists showed the builders' own tombs, right next to the pyramids. |
-| The Pyramids Weren't Built by Slaves. Their Tombs  | 24h | 1068 | 19.7 s (−2.8) | Nearby, a whole workers' town: big bakeries, and enough cattle bones to feed thousands, with meat every day. |
+| The Pyramids Weren't Built by Slaves. Their Tombs  | 48h | 1065 | 4.8 s (−4.3) | Wrong. In twenty ten, archaeologists showed the builders' own tombs, right next to the pyramids. |
+| The Pyramids Weren't Built by Slaves. Their Tombs  | 48h | 1065 | 19.7 s (−2.8) | Nearby, a whole workers' town: big bakeries, and enough cattle bones to feed thousands, with meat every day. |
 | Medieval People Knew the Earth Was Round. Their Bo | 48h | 200 | 5.1 s (−5.8) | Wrong. Their students learned it was round. |
 | Medieval People Knew the Earth Was Round. Their Bo | 48h | 200 | 9.9 s (−5.8) | One textbook, from around twelve thirty, proved it with a ship. From the deck, the tower is hidden. From the mast, you see it. |
 | Napoleon Wasn't Short. Blame French Inches. #short | 48h | 163 | 5.8 s (−7.1) | Wrong. He was average for his time, or a little above. |
@@ -33,8 +33,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Gladiators Rarely Fought to the Death. They Cost T | 48h | 320 | 26.9 s (−2.7) | Where did the myth come from? Mostly Hollywood. |
 | Vikings Never Wore Horned Helmets. Blame an Opera. | 48h | 31 | 5.9 s (−15.4) | But archaeologists have never found a single horned helmet from the Viking Age. |
 | Vikings Never Wore Horned Helmets. Blame an Opera. | 48h | 31 | 25.9 s (−15.4) | The horns came from opera. For Wagner's Ring, staged in eighteen seventy-six, designer Carl Emil Doepler put horns on the helmets. |
-| Everyone Said Farmers Came First. Then Göbekli Tep | 48h | 78 | 5.0 s (−16.1) | First farming, then towns, then monuments. That was the textbook order. Stonehenge? About five thousand years old. |
-| Everyone Said Farmers Came First. Then Göbekli Tep | 48h | 78 | 10.1 s (−6.5) | First farming, then towns, then monuments. That was the textbook order. Stonehenge? About five thousand years old. |
+| Everyone Said Farmers Came First. Then Göbekli Tep | 7d | 78 | 5.0 s (−16.1) | First farming, then towns, then monuments. That was the textbook order. Stonehenge? About five thousand years old. |
+| Everyone Said Farmers Came First. Then Göbekli Tep | 7d | 78 | 10.1 s (−6.5) | First farming, then towns, then monuments. That was the textbook order. Stonehenge? About five thousand years old. |
 | Beowulf's Ship Burial Was 'Just a Poem'. Then Sutt | 7d | 100 | 4.6 s (−12.8) | The old English epic opens with a dead king sent out in a ship piled with treasure. For centuries, it sounded like pure legend. |
 | Beowulf's Ship Burial Was 'Just a Poem'. Then Sutt | 7d | 100 | 35.3 s (−5.1) | Proven: kings really were buried in ships with gold. Debated: who this king was. Maybe Raedwald. |
 | Vesuvius Burned These Scrolls to Coal. Now AI Is R | 7d | 49 | 4.8 s (−38.5) | Over eighteen hundred of them were dug up at Herculaneum in the seventeen-fifties. Try to unroll one, and it crumbles. |

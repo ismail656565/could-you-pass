@@ -8,10 +8,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 33 | 331 | 78.22 | 15 | 0 | – | – | ja |
-| Short | 48h | 33 | 380 | 79.95 | 15 | 0 | – | – | ja |
-| Short | 7d | 34 | 397 | 79.35 | 15 | 0 | – | – | ja |
-| Short | 28d | 5 | 1121 | 94.99 | 18 | 1 | – | – | ja |
+| Short | 24h | 34 | 364 | 79.09 | 15 | 0 | – | – | ja |
+| Short | 48h | 34 | 397 | 80 | 15.5 | 0 | – | – | ja |
+| Short | 7d | 35 | 414 | 79.95 | 15 | 0 | – | – | ja |
+| Short | 28d | 7 | 1121 | 82.55 | 15 | 1 | – | – | ja |
 
 **Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 96 %, YT_SEARCH 3 %, YT_OTHER_PAGE 0 %, YT_CHANNEL 0 %, EXT_URL 0 %, RELATED_VIDEO 0 %
 
@@ -19,16 +19,18 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| When the Final Door Needs the Key You Sold 40 Hour | 24h | 1342 | 1.2 s (−3.6) | The final door. Forty hours of playing. |
-| When the Final Door Needs the Key You Sold 40 Hour | 24h | 1342 | 4.5 s (−3.4) | Forty hours ago, I sold it. For one gold. |
+| When You Saved Every Potion for the Final Boss #sh | 24h | 906 | 4.3 s (−3.4) | I was saving them. For the final boss. |
+| When You Saved Every Potion for the Final Boss #sh | 24h | 906 | 1.1 s (−3.4) | Forty hours. Zero potions used. |
+| When the Final Door Needs the Key You Sold 40 Hour | 48h | 1360 | 1.2 s (−3.8) | The final door. Forty hours of playing. |
+| When the Final Door Needs the Key You Sold 40 Hour | 48h | 1360 | 4.5 s (−3.4) | Forty hours ago, I sold it. For one gold. |
 | When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 4.3 s (−3.8) | Now it's a butter knife. Three damage. |
 | When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 10.4 s (−2.2) | Next patch: the slime got buffed. |
 | ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 7.8 s (−4.8) | Then the whole playground joined in. Then the bus driver. |
 | ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 18.2 s (−2.5) | And from inside a snowman, the principal announced: snow day. |
 | When You Level Up and Every Enemy Levels Up Too #s | 48h | 1009 | 5.3 s (−3.0) | Then the tiny slime outside started glowing. Level fifty. |
 | When You Level Up and Every Enemy Levels Up Too #s | 48h | 1009 | 1.6 s (−2.3) | I finally hit level fifty! |
-| The Hamster Got Out ONCE. The Whole School Is LOOK | 48h | 1007 | 18.2 s (−6.1) | He lifted the hat to show everyone. It was empty again. |
-| The Hamster Got Out ONCE. The Whole School Is LOOK | 48h | 1007 | 5.7 s (−4.9) | Peanut was gone. The whole class searched under every desk. |
+| The Hamster Got Out ONCE. The Whole School Is LOOK | 7d | 1007 | 18.2 s (−6.1) | He lifted the hat to show everyone. It was empty again. |
+| The Hamster Got Out ONCE. The Whole School Is LOOK | 7d | 1007 | 5.7 s (−4.9) | Peanut was gone. The whole class searched under every desk. |
 | When the Final Boss Is the Training Dummy #shorts | 7d | 380 | 17.3 s (−11.8) | It hit me once. Four hundred and one. |
 | When the Final Boss Is the Training Dummy #shorts | 7d | 380 | 7.6 s (−4.9) | A giant training dummy. With a crown. And a list. |
 | When All Your Loot Drops Next to the Boss #shorts | 7d | 710 | 4.5 s (−4.6) | I respawned in shorts. With a spoon. |
@@ -57,8 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | In My Town, Every Shadow Has a Color. Mine Just Tu | 7d | 1218 | 6.1 s (−2.9) | And there is only one rule. |
 | He Hired the Cheapest Plumber in Town. Big Mistake | 7d | 440 | 4.4 s (−7.9) | He looked at the leaking sink and said: stand back. |
 | He Hired the Cheapest Plumber in Town. Big Mistake | 7d | 440 | 8.6 s (−4.2) | By evening, the kitchen was full. An octopus was doing the dishes. |
-| My Parrot Says One Name Every Night. Nobody Here H | 7d | 429 | 1.6 s (−5.6) | Every night at nine, my parrot says: Hello, Margaret. |
-| My Parrot Says One Name Every Night. Nobody Here H | 7d | 429 | 6.4 s (−5.6) | Nobody in this house is called Margaret. Not me. Not anyone. |
 
 ## Hypothesen
 
