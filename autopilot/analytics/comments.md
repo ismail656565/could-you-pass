@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-30 06:14
+# Zuschauer-Kommentare – Stand 2026-12-30 15:07
 
-Letzte 21 Tage, ohne unsere eigenen. 114 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 113 Kommentare, 12 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -72,7 +72,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊“
 - 2026-12-12 · Flag Quiz: Which Color Is Wrong? #4 Spot the Real  · @susanachan446 · id `Ugwxw-eD5jzNOJnuA_t4AaABAg`  
   „4/4“
-- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @KyleBroflovskiFan8765 · id `UgwA5i03rO-wcR7AVuR4AaABAg.AeIX9axjTRWAeK7Sn255nY`  
+- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @KyleyTheJew2027 · id `UgwA5i03rO-wcR7AVuR4AaABAg.AeIX9axjTRWAeK7Sn255nY`  
   „4/4“
 - 2026-12-12 · Flag Quiz #13: Which One Is Finland? The Last One  · @susanachan446 · id `Ugy7pLFupJUFwR_dnZ14AaABAg`  
   „4/4😊“
@@ -109,7 +109,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-09 · Zd0TLx5-ehA · @冯莉敏 · id `UgwEZgeHLEbUzz0pytN4AaABAg`  
   „5/5“
 
-## SONSTIGES (81)
+## SONSTIGES (80)
 
 - 2026-12-30 · Two Countries, One Flag: Who Changed It After 1936 · @Putera3005 **[OFFEN]** · id `UgzX3iXP4v5tNPFcWjp4AaABAg`  
   „BRO, WHAT'S THE DEFRENT BETWEEN LEFT AND RIGHT AT THE FIRST QUASTION“

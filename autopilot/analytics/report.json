@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-30T06:14",
+ "fetched": "2026-12-30T15:07",
  "channel": "COULD YOU PASS?",
- "subscribers": "544",
+ "subscribers": "545",
  "audience": {
   "countries": [
    {
@@ -80,28 +80,7 @@
     "engagedViews": 2007
    }
   ],
-  "devices": [
-   {
-    "deviceType": "MOBILE",
-    "views": 205555,
-    "engagedViews": 108609
-   },
-   {
-    "deviceType": "TV",
-    "views": 102904,
-    "engagedViews": 45476
-   },
-   {
-    "deviceType": "TABLET",
-    "views": 75841,
-    "engagedViews": 42559
-   },
-   {
-    "deviceType": "DESKTOP",
-    "views": 14249,
-    "engagedViews": 8444
-   }
-  ],
+  "devicesError": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-02&endDate=2026-12-30&metric",
   "ageGroups": [
    {
     "ageGroup": "age13-17",
@@ -135,13 +114,37 @@
  },
  "videos": [
   {
+   "id": "V8F4Xfog4uA",
+   "title": "Guess the Country by Its Shape #1: Why Does It Look Like That? 🗺️ #shorts",
+   "published": "2026-12-30T15:00:36Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 27,
+   "publicViews": "58",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "YO6IqTLo4Fo",
    "title": "Argentina vs France – The Craziest World Cup Final | Countryballs",
    "published": "2026-12-30T00:31:23Z",
    "retention": [],
    "trafficSources": {},
    "durationSec": 424,
-   "publicViews": "96",
+   "publicViews": "668",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +168,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 39,
-   "publicViews": "909",
+   "publicViews": "950",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -189,7 +192,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 26,
-   "publicViews": "902",
+   "publicViews": "951",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -213,7 +216,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "1005",
+   "publicViews": "1021",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -263,7 +266,7 @@
     "NO_LINK_OTHER": 1
    },
    "durationSec": 32,
-   "publicViews": "1008",
+   "publicViews": "1010",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -287,7 +290,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 21,
-   "publicViews": "949",
+   "publicViews": "1072",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -818,7 +821,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 362,
-   "publicViews": "90",
+   "publicViews": "105",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -870,508 +873,6 @@
    "likes": 134,
    "comments": 1,
    "subscribersGained": 13,
-   "retention": [
-    [
-     0.01,
-     1.825,
-     0.771
-    ],
-    [
-     0.02,
-     1.792,
-     0.779
-    ],
-    [
-     0.03,
-     1.734,
-     0.786
-    ],
-    [
-     0.04,
-     1.641,
-     0.793
-    ],
-    [
-     0.05,
-     1.564,
-     0.799
-    ],
-    [
-     0.06,
-     1.497,
-     0.803
-    ],
-    [
-     0.07,
-     1.454,
-     0.807
-    ],
-    [
-     0.08,
-     1.413,
-     0.809
-    ],
-    [
-     0.09,
-     1.387,
-     0.81
-    ],
-    [
-     0.1,
-     1.363,
-     0.811
-    ],
-    [
-     0.11,
-     1.342,
-     0.81
-    ],
-    [
-     0.12,
-     1.327,
-     0.809
-    ],
-    [
-     0.13,
-     1.313,
-     0.807
-    ],
-    [
-     0.14,
-     1.301,
-     0.805
-    ],
-    [
-     0.15,
-     1.292,
-     0.802
-    ],
-    [
-     0.16,
-     1.283,
-     0.8
-    ],
-    [
-     0.17,
-     1.274,
-     0.798
-    ],
-    [
-     0.18,
-     1.256,
-     0.796
-    ],
-    [
-     0.19,
-     1.243,
-     0.795
-    ],
-    [
-     0.2,
-     1.234,
-     0.793
-    ],
-    [
-     0.21,
-     1.224,
-     0.792
-    ],
-    [
-     0.22,
-     1.214,
-     0.791
-    ],
-    [
-     0.23,
-     1.205,
-     0.791
-    ],
-    [
-     0.24,
-     1.196,
-     0.79
-    ],
-    [
-     0.25,
-     1.186,
-     0.791
-    ],
-    [
-     0.26,
-     1.175,
-     0.791
-    ],
-    [
-     0.27,
-     1.166,
-     0.792
-    ],
-    [
-     0.28,
-     1.159,
-     0.792
-    ],
-    [
-     0.29,
-     1.152,
-     0.794
-    ],
-    [
-     0.3,
-     1.145,
-     0.795
-    ],
-    [
-     0.31,
-     1.136,
-     0.796
-    ],
-    [
-     0.32,
-     1.126,
-     0.797
-    ],
-    [
-     0.33,
-     1.115,
-     0.799
-    ],
-    [
-     0.34,
-     1.106,
-     0.8
-    ],
-    [
-     0.35,
-     1.096,
-     0.802
-    ],
-    [
-     0.36,
-     1.089,
-     0.803
-    ],
-    [
-     0.37,
-     1.081,
-     0.805
-    ],
-    [
-     0.38,
-     1.073,
-     0.806
-    ],
-    [
-     0.39,
-     1.065,
-     0.808
-    ],
-    [
-     0.4,
-     1.056,
-     0.809
-    ],
-    [
-     0.41,
-     1.049,
-     0.811
-    ],
-    [
-     0.42,
-     1.042,
-     0.812
-    ],
-    [
-     0.43,
-     1.037,
-     0.813
-    ],
-    [
-     0.44,
-     1.034,
-     0.815
-    ],
-    [
-     0.45,
-     1.031,
-     0.816
-    ],
-    [
-     0.46,
-     1.027,
-     0.817
-    ],
-    [
-     0.47,
-     1.023,
-     0.818
-    ],
-    [
-     0.48,
-     1.02,
-     0.819
-    ],
-    [
-     0.49,
-     1.017,
-     0.82
-    ],
-    [
-     0.5,
-     1.014,
-     0.821
-    ],
-    [
-     0.51,
-     1.011,
-     0.822
-    ],
-    [
-     0.52,
-     1.007,
-     0.823
-    ],
-    [
-     0.53,
-     1.004,
-     0.824
-    ],
-    [
-     0.54,
-     1.002,
-     0.825
-    ],
-    [
-     0.55,
-     0.999,
-     0.826
-    ],
-    [
-     0.56,
-     0.997,
-     0.826
-    ],
-    [
-     0.57,
-     0.993,
-     0.827
-    ],
-    [
-     0.58,
-     0.991,
-     0.827
-    ],
-    [
-     0.59,
-     0.988,
-     0.827
-    ],
-    [
-     0.6,
-     0.987,
-     0.827
-    ],
-    [
-     0.61,
-     0.986,
-     0.828
-    ],
-    [
-     0.62,
-     0.986,
-     0.828
-    ],
-    [
-     0.63,
-     0.985,
-     0.827
-    ],
-    [
-     0.64,
-     0.983,
-     0.827
-    ],
-    [
-     0.65,
-     0.982,
-     0.827
-    ],
-    [
-     0.66,
-     0.98,
-     0.827
-    ],
-    [
-     0.67,
-     0.978,
-     0.827
-    ],
-    [
-     0.68,
-     0.975,
-     0.826
-    ],
-    [
-     0.69,
-     0.974,
-     0.826
-    ],
-    [
-     0.7,
-     0.971,
-     0.826
-    ],
-    [
-     0.71,
-     0.969,
-     0.825
-    ],
-    [
-     0.72,
-     0.968,
-     0.825
-    ],
-    [
-     0.73,
-     0.965,
-     0.825
-    ],
-    [
-     0.74,
-     0.962,
-     0.824
-    ],
-    [
-     0.75,
-     0.958,
-     0.824
-    ],
-    [
-     0.76,
-     0.955,
-     0.824
-    ],
-    [
-     0.77,
-     0.95,
-     0.824
-    ],
-    [
-     0.78,
-     0.944,
-     0.824
-    ],
-    [
-     0.79,
-     0.937,
-     0.824
-    ],
-    [
-     0.8,
-     0.93,
-     0.824
-    ],
-    [
-     0.81,
-     0.925,
-     0.825
-    ],
-    [
-     0.82,
-     0.92,
-     0.826
-    ],
-    [
-     0.83,
-     0.913,
-     0.827
-    ],
-    [
-     0.84,
-     0.907,
-     0.828
-    ],
-    [
-     0.85,
-     0.901,
-     0.83
-    ],
-    [
-     0.86,
-     0.897,
-     0.833
-    ],
-    [
-     0.87,
-     0.893,
-     0.836
-    ],
-    [
-     0.88,
-     0.891,
-     0.839
-    ],
-    [
-     0.89,
-     0.89,
-     0.843
-    ],
-    [
-     0.9,
-     0.887,
-     0.847
-    ],
-    [
-     0.91,
-     0.886,
-     0.851
-    ],
-    [
-     0.92,
-     0.884,
-     0.856
-    ],
-    [
-     0.93,
-     0.881,
-     0.86
-    ],
-    [
-     0.94,
-     0.876,
-     0.865
-    ],
-    [
-     0.95,
-     0.873,
-     0.87
-    ],
-    [
-     0.96,
-     0.87,
-     0.875
-    ],
-    [
-     0.97,
-     0.851,
-     0.879
-    ],
-    [
-     0.98,
-     0.85,
-     0.883
-    ],
-    [
-     0.99,
-     0.849,
-     0.887
-    ],
-    [
-     1,
-     0.827,
-     0.89
-    ]
-   ],
    "trafficSources": {
     "SHORTS": 30811,
     "YT_SEARCH": 751,
@@ -1384,7 +885,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 25,
-   "publicViews": "36119",
+   "publicViews": "36531",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1422,7 +923,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 27,
-   "publicViews": "1441",
+   "publicViews": "1462",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1461,7 +962,7 @@
     "PLAYLIST": 1
    },
    "durationSec": 487,
-   "publicViews": "299",
+   "publicViews": "335",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1504,7 +1005,7 @@
     "SOUND_PAGE": 1
    },
    "durationSec": 30,
-   "publicViews": "137321",
+   "publicViews": "140035",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1543,7 +1044,7 @@
     "EXT_URL": 2
    },
    "durationSec": 30,
-   "publicViews": "1819",
+   "publicViews": "1829",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1572,16 +1073,8 @@
    "likes": 4,
    "comments": 2,
    "subscribersGained": 0,
-   "trafficSources": {
-    "SUBSCRIBER": 101,
-    "RELATED_VIDEO": 67,
-    "YT_SEARCH": 7,
-    "NO_LINK_OTHER": 3,
-    "YT_CHANNEL": 2,
-    "YT_OTHER_PAGE": 2
-   },
    "durationSec": 307,
-   "publicViews": "279",
+   "publicViews": "284",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1693,7 +1186,7 @@
    "comments": 2,
    "subscribersGained": 1,
    "durationSec": 26,
-   "publicViews": "1165",
+   "publicViews": "1166",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1723,7 +1216,7 @@
    "comments": 2,
    "subscribersGained": 2,
    "durationSec": 341,
-   "publicViews": "1403",
+   "publicViews": "1467",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1753,7 +1246,7 @@
    "comments": 1,
    "subscribersGained": 8,
    "durationSec": 28,
-   "publicViews": "3396",
+   "publicViews": "3402",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1843,7 +1336,7 @@
    "comments": 3,
    "subscribersGained": 6,
    "durationSec": 26,
-   "publicViews": "2338",
+   "publicViews": "2340",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2023,7 +1516,7 @@
    "comments": 1,
    "subscribersGained": 15,
    "durationSec": 26,
-   "publicViews": "7551",
+   "publicViews": "7552",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2143,7 +1636,7 @@
    "comments": 4,
    "subscribersGained": 3,
    "durationSec": 26,
-   "publicViews": "3611",
+   "publicViews": "3612",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2563,7 +2056,7 @@
    "comments": 1,
    "subscribersGained": 12,
    "durationSec": 435,
-   "publicViews": "4743",
+   "publicViews": "4768",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2623,7 +2116,7 @@
    "comments": 0,
    "subscribersGained": 1,
    "durationSec": 304,
-   "publicViews": "534",
+   "publicViews": "536",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2713,7 +2206,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 26,
-   "publicViews": "1496",
+   "publicViews": "1497",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2773,7 +2266,7 @@
    "comments": 2,
    "subscribersGained": 0,
    "durationSec": 27,
-   "publicViews": "2626",
+   "publicViews": "2627",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3073,7 +2566,7 @@
    "comments": 6,
    "subscribersGained": 8,
    "durationSec": 26,
-   "publicViews": "14276",
+   "publicViews": "14279",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3103,7 +2596,7 @@
    "comments": 1,
    "subscribersGained": 3,
    "durationSec": 314,
-   "publicViews": "431",
+   "publicViews": "432",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -4003,7 +3496,7 @@
    "comments": 1,
    "subscribersGained": 1,
    "durationSec": 644,
-   "publicViews": "198",
+   "publicViews": "199",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -4110,36 +3603,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.537
-  },
-  {
-   "id": "rScS8Z6gecw",
-   "title": "Missing Symbol Flag Quiz #6: Spot the Real Brazil 🔍 #shorts",
-   "published": "2026-12-02T11:00:08Z",
-   "views": 3622,
-   "engagedViews": 2010,
-   "averageViewDuration": 24,
-   "averageViewPercentage": 83.51,
-   "likes": 41,
-   "comments": 3,
-   "subscribersGained": 6,
-   "durationSec": 29,
-   "publicViews": "3623",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.555
   }
  ]
 }
