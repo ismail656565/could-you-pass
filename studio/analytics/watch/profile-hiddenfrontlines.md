@@ -8,22 +8,26 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 27 | 256 | 53.63 | 15 | 0 | – | – | ja |
-| Short | 48h | 25 | 293 | 51.37 | 15 | 0 | – | – | ja |
-| Short | 7d | 22 | 280 | 49.81 | 14 | 0 | – | – | ja |
-| Short | 28d | 5 | 83 | 52.75 | 14 | 0 | – | – | nein |
-| Lang | 24h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
+| Short | 24h | 28 | 271 | 54.38 | 15 | 0 | – | – | ja |
+| Short | 48h | 26 | 303 | 52.5 | 15 | 0 | – | – | ja |
+| Short | 7d | 23 | 280 | 50.26 | 14 | 0 | – | – | ja |
+| Short | 28d | 6 | 132.5 | 51.5 | 14 | 0 | – | – | nein |
+| Lang | 24h | 2 | 18.5 | 4.635 | 19.5 | 0 | – | – | nein |
 | Lang | 48h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 | Lang | 7d | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 95 %, YT_SEARCH 3 %, YT_OTHER_PAGE 2 %, EXT_URL 0 %, YT_CHANNEL 0 %, NOTIFICATION 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 95 %, YT_SEARCH 3 %, YT_OTHER_PAGE 2 %, SUBSCRIBER 0 %, EXT_URL 0 %, NO_LINK_OTHER 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Too Small for the Marines. Then He Climbed a Burni | 24h | 1186 | 6.5 s (−7.0) | Audie Murphy. The Army took him in nineteen forty-two. |
-| Too Small for the Marines. Then He Climbed a Burni | 24h | 1186 | 25.1 s (−1.6) | He led the counterattack, and became one of America's most decorated soldiers of the war. |
+| The 17-Year-Old Who Covered Two Grenades to Save H | 24h | 1171 | 6.1 s (−11.1) | Iwo Jima, February nineteen forty-five. Private Jack Lucas covered one grenade with his body, and pulled the second under him. |
+| The 17-Year-Old Who Covered Two Grenades to Save H | 24h | 1171 | 1.5 s (−2.0) | Two grenades landed in the trench. |
+| 22 Men. Two Boats. They Turned Them Upside Down. | 24h | 37 | 25.3 s (−25.0) | – |
+| 22 Men. Two Boats. They Turned Them Upside Down. | 24h | 37 | 12.7 s (−16.7) | – |
+| Too Small for the Marines. Then He Climbed a Burni | 48h | 1190 | 6.5 s (−7.0) | Audie Murphy. The Army took him in nineteen forty-two. |
+| Too Small for the Marines. Then He Climbed a Burni | 48h | 1190 | 25.1 s (−1.5) | He led the counterattack, and became one of America's most decorated soldiers of the war. |
 | His Wingman Was Trapped. He Crash-Landed On Purpos | 48h | 792 | 7.8 s (−8.0) | Korea, nineteen fifty. Jesse Brown's fighter was hit, and came down on a frozen mountain behind enemy lines. |
 | His Wingman Was Trapped. He Crash-Landed On Purpos | 48h | 792 | 4.6 s (−3.1) | Then he ran to the smoking plane. |
 | He Picked Up a Burning Bomb With His Bare Hands. # | 48h | 877 | 7.0 s (−5.4) | Smoke hid everything. The pilot couldn't see, and the bomber was diving. |
@@ -32,8 +36,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 48h | 950 | 1.4 s (−3.6) | His commander told him: play. |
 | Enemy Soldiers Knocked on Her Door. She Let Them A | 48h | 915 | 4.8 s (−6.1) | Her son later said she told them: no shooting here tonight. Weapons stay outside. |
 | Enemy Soldiers Knocked on Her Door. She Let Them A | 48h | 915 | 1.2 s (−4.6) | Three American soldiers. Then four Germans. One tiny cabin. |
-| He Designed the AK-47. He Wished It Had Been a Law | 48h | 116 | 6.5 s (−6.1) | Years later, he told reporters he would rather have invented something to help farmers. |
-| He Designed the AK-47. He Wished It Had Been a Law | 48h | 116 | 1.1 s (−6.1) | He wished his rifle had been a lawnmower. |
+| He Designed the AK-47. He Wished It Had Been a Law | 7d | 116 | 6.5 s (−6.1) | Years later, he told reporters he would rather have invented something to help farmers. |
+| He Designed the AK-47. He Wished It Had Been a Law | 7d | 116 | 1.1 s (−6.1) | He wished his rifle had been a lawnmower. |
 | The Germans Demanded Surrender. He Answered With O | 7d | 213 | 7.0 s (−8.0) | Four Germans had walked up under white flags, carrying a typed demand. |
 | The Germans Demanded Surrender. He Answered With O | 7d | 213 | 26.9 s (−6.0) | The town held, until American tanks broke through on December twenty-sixth. |
 | Russia Built a Tank With 9-Metre Wheels. It Got St | 7d | 280 | 4.8 s (−17.8) | Each front wheel was about nine metres high. |
@@ -58,10 +62,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | He Kept Fighting World War II for 29 Years. Nobody | 7d | 471 | 8.7 s (−4.1) | Leaflets said the war was over. He thought they were an enemy trick. |
 | He Captured 42 Soldiers in WWII. With a Sword. #sh | 7d | 686 | 4.6 s (−7.1) | In nineteen forty-three, one British officer went into battle with a sword. |
 | He Captured 42 Soldiers in WWII. With a Sword. #sh | 7d | 686 | 8.1 s (−2.8) | Only one corporal went with him into the enemy-held town. |
-| He Invented 27 Fake Spies. Both Sides Gave Him a M | 7d | 23 | 13.1 s (−20.0) | Before D-Day, he sent over five hundred radio messages. The real invasion, he said, would hit Calais. |
-| He Invented 27 Fake Spies. Both Sides Gave Him a M | 7d | 23 | 6.4 s (−10.0) | He invented every one, and at first wrote their reports from a tourist guidebook. |
-| Britain Gave a Dead Man a Fake Life. Hitler Believ | 7d | 293 | 4.6 s (−13.6) | This officer never existed. Germany moved troops because of him. |
-| Britain Gave a Dead Man a Fake Life. Hitler Believ | 7d | 293 | 8.1 s (−6.8) | His body was found floating off Spain, with secret letters chained to him. |
 
 ## Hypothesen
 

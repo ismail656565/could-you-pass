@@ -8,27 +8,33 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 55 | 1677 | 81.79 | 22 | 2 | – | – | ja |
-| Short | 48h | 53 | 1766 | 82.25 | 22 | 2 | – | – | ja |
-| Short | 7d | 37 | 2038 | 82.22 | 23 | 2 | – | – | ja |
-| Lang | 24h | 8 | 231 | 23.91 | 87.5 | 1 | – | – | ja |
-| Lang | 48h | 6 | 671 | 23.29 | 81.5 | 1.5 | – | – | ja |
+| Short | 24h | 57 | 1677 | 81.79 | 22 | 2 | – | – | ja |
+| Short | 48h | 55 | 1791 | 82.25 | 22 | 2 | – | – | ja |
+| Short | 7d | 40 | 1999 | 81.84 | 23 | 2 | – | – | ja |
+| Lang | 24h | 9 | 205 | 24.96 | 97 | 1 | – | – | ja |
+| Lang | 48h | 8 | 298.5 | 24.93 | 88.5 | 1 | – | – | ja |
 | Lang | 7d | 5 | 461 | 24.11 | 83 | 1 | – | – | ja |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 92 %, YT_SEARCH 4 %, RELATED_VIDEO 2 %, SUBSCRIBER 1 %, YT_CHANNEL 1 %, YT_OTHER_PAGE 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 93 %, YT_SEARCH 3 %, RELATED_VIDEO 2 %, SUBSCRIBER 1 %, YT_CHANNEL 1 %, YT_OTHER_PAGE 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| One Countryball Was Already Infected | 24h | 173 | 9.7 s (−20.3) | – |
-| One Countryball Was Already Infected | 24h | 173 | 24.4 s (−7.6) | – |
-| Everyone Blamed Russia. The Guilty One Was Tiny 🛗  | 24h | 131513 | 1.2 s (−14.1) | – |
-| Everyone Blamed Russia. The Guilty One Was Tiny 🛗  | 24h | 131513 | 4.8 s (−1.5) | – |
-| Flashlight Flag Quiz #6: Every Flag Hides a Reason | 24h | 1727 | 28.8 s (−4.1) | – |
-| Flashlight Flag Quiz #6: Every Flag Hides a Reason | 24h | 1727 | 9.9 s (−3.1) | – |
-| Turkey Was the Only Country Forgotten by the Futur | 24h | 186 | 6.1 s (−8.4) | – |
-| Turkey Was the Only Country Forgotten by the Futur | 24h | 186 | 15.4 s (−6.3) | – |
+| 8 Suspects. 9 Cups. Can You Solve It? | 24h | 42 | 7.2 s (−41.4) | – |
+| 8 Suspects. 9 Cups. Can You Solve It? | 24h | 42 | 25.3 s (−13.8) | – |
+| What If Straight Borders Were Illegal? 📏🚨 #shorts | 24h | 35897 | 1.0 s (−9.6) | – |
+| What If Straight Borders Were Illegal? 📏🚨 #shorts | 24h | 35897 | 4.5 s (−1.7) | – |
+| Zoomed In Flag Quiz #5: Tiny Details, Big Meanings | 24h | 1374 | 4.6 s (−3.8) | – |
+| Zoomed In Flag Quiz #5: Tiny Details, Big Meanings | 24h | 1374 | 10.5 s (−3.5) | – |
+| One Countryball Was Already Infected | 48h | 257 | 9.7 s (−17.2) | – |
+| One Countryball Was Already Infected | 48h | 257 | 39.0 s (−8.6) | – |
+| Everyone Blamed Russia. The Guilty One Was Tiny 🛗  | 48h | 134503 | 1.2 s (−14.1) | – |
+| Everyone Blamed Russia. The Guilty One Was Tiny 🛗  | 48h | 134503 | 4.8 s (−1.5) | – |
+| Flashlight Flag Quiz #6: Every Flag Hides a Reason | 48h | 1791 | 28.8 s (−4.4) | – |
+| Flashlight Flag Quiz #6: Every Flag Hides a Reason | 48h | 1791 | 9.9 s (−3.1) | – |
+| Turkey Was the Only Country Forgotten by the Futur | 48h | 233 | 9.2 s (−9.4) | – |
+| Turkey Was the Only Country Forgotten by the Futur | 48h | 233 | 6.1 s (−8.6) | – |
 | Which Country Has the Most Time Zones? 🌍 #shorts | 48h | 1021 | 5.5 s (−7.5) | – |
 | Which Country Has the Most Time Zones? 🌍 #shorts | 48h | 1021 | 40.9 s (−4.3) | – |
 | Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor | 48h | 1175 | 24.0 s (−4.0) | – |
@@ -55,12 +61,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Zoomed In Flag Quiz #2: Can You Guess It Before It | 48h | 1354 | 4.6 s (−2.3) | – |
 | Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  | 48h | 1280 | 25.9 s (−6.7) | – |
 | Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  | 48h | 1280 | 5.7 s (−2.8) | – |
-| Upside Down Flag Quiz #11: Spot the Real South Kor | 48h | 7288 | 1.3 s (−5.3) | – |
-| Upside Down Flag Quiz #11: Spot the Real South Kor | 48h | 7288 | 24.7 s (−2.1) | – |
-| Flashlight Flag Quiz #3: Can You Name All 3 Flags  | 48h | 1464 | 27.5 s (−5.5) | – |
-| Flashlight Flag Quiz #3: Can You Name All 3 Flags  | 48h | 1464 | 10.4 s (−3.2) | – |
-| Zoomed In Flag Quiz #1: Can You Guess It Before It | 48h | 2811 | 20.9 s (−3.4) | – |
-| Zoomed In Flag Quiz #1: Can You Guess It Before It | 48h | 2811 | 4.6 s (−2.6) | – |
 
 ## Hypothesen
 

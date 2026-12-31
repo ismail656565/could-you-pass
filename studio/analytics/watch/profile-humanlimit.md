@@ -8,19 +8,21 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 26 | 270.5 | 58.49 | 15 | 0 | – | – | ja |
-| Short | 48h | 26 | 308 | 57.53 | 15 | 0 | – | – | ja |
-| Short | 7d | 24 | 194.5 | 57.02 | 14 | 0 | – | – | ja |
-| Short | 28d | 5 | 371 | 56.71 | 16 | 0 | – | – | nein |
+| Short | 24h | 27 | 371 | 58.74 | 15 | 0 | – | – | ja |
+| Short | 48h | 27 | 415 | 58.24 | 15 | 0 | – | – | ja |
+| Short | 7d | 25 | 201 | 56.71 | 14 | 0 | – | – | ja |
+| Short | 28d | 6 | 275.5 | 58.27 | 14.5 | 0 | – | – | ja |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 94 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, EXT_URL 0 %, YT_CHANNEL 0 %, NO_LINK_OTHER 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 94 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 0 %, EXT_URL 0 %, NO_LINK_OTHER 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| You're Taller in the Morning. By Evening, You've S | 24h | 1001 | 1.4 s (−5.8) | You're taller in the morning than at night. |
-| You're Taller in the Morning. By Evening, You've S | 24h | 1001 | 7.1 s (−3.7) | Between your vertebrae are soft discs, full of water. |
+| Your Nose Only Breathes Through One Side. Then It  | 24h | 991 | 6.3 s (−3.9) | Inside your nose, soft tissue on one side fills with blood and swells. |
+| Your Nose Only Breathes Through One Side. Then It  | 24h | 991 | 1.3 s (−2.6) | Right now, one of your nostrils is resting. |
+| You're Taller in the Morning. By Evening, You've S | 48h | 998 | 1.4 s (−5.8) | You're taller in the morning than at night. |
+| You're Taller in the Morning. By Evening, You've S | 48h | 998 | 7.1 s (−3.7) | Between your vertebrae are soft discs, full of water. |
 | Goosebumps Are Your Body Trying to Puff Up Fur You | 48h | 1182 | 5.5 s (−4.7) | Tiny muscles in your skin flex and pull each hair upright. |
 | Goosebumps Are Your Body Trying to Puff Up Fur You | 48h | 1182 | 10.6 s (−2.9) | On a furry animal, that traps a layer of warm air near the skin. |
 | Your Fingers Don't Wrinkle Because They're Soaked. | 48h | 1088 | 5.0 s (−6.0) | Signals from your nervous system squeeze the blood vessels in your fingertips. |
@@ -29,8 +31,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Those Squiggles in Your Eye Are Real. You're Seein | 48h | 132 | 1.0 s (−6.7) | Look at something bright. See tiny squiggles floating? |
 | You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 48h | 449 | 6.0 s (−8.9) | The orange is a pigment called beta-carotene. It slides down into your stomach. |
 | You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 48h | 449 | 1.0 s (−2.4) | You eat a carrot. Now follow the orange. |
-| Your Body Glows in the Dark. Your Eyes Just Can't  | 48h | 777 | 5.1 s (−5.6) | But the light is about a thousand times too faint for your eyes. |
-| Your Body Glows in the Dark. Your Eyes Just Can't  | 48h | 777 | 8.4 s (−4.1) | In two thousand nine, scientists in Japan filmed five men in total darkness with a super sensitive camera. |
+| Your Body Glows in the Dark. Your Eyes Just Can't  | 7d | 782 | 5.1 s (−5.6) | But the light is about a thousand times too faint for your eyes. |
+| Your Body Glows in the Dark. Your Eyes Just Can't  | 7d | 782 | 8.4 s (−4.1) | In two thousand nine, scientists in Japan filmed five men in total darkness with a super sensitive camera. |
 | You Eat a Hot Chili. Here's Where the Burn Goes. 🌶 | 7d | 117 | 4.5 s (−16.0) | Its capsaicin trips the heat sensors on your tongue. The ones that fire at forty-three degrees. |
 | You Eat a Hot Chili. Here's Where the Burn Goes. 🌶 | 7d | 117 | 7.8 s (−8.0) | But nothing is really hot. It's a fake fire alarm. |
 | About 8% of Your DNA Came From Ancient Viruses. 🧬  | 7d | 146 | 1.4 s (−7.7) | Part of your DNA isn't really yours. |
@@ -57,8 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 7d | 984 | 6.2 s (−4.5) | It slides down your esophagus, into a pool of stomach acid. |
 | A Kidney Stone Starts as One Tiny Crystal. Then It | 7d | 434 | 5.7 s (−7.5) | Too many minerals, too little water. More crystals stick to it. Layer after layer. |
 | A Kidney Stone Starts as One Tiny Crystal. Then It | 7d | 434 | 1.2 s (−4.8) | A tiny crystal just formed inside your kidney. |
-| A Clot Breaks Off in Your Leg. Here's Where It Goe | 7d | 1293 | 1.1 s (−5.3) | A blood clot just broke off deep in your leg. |
-| A Clot Breaks Off in Your Leg. Here's Where It Goe | 7d | 1293 | 6.4 s (−4.6) | Now it rides your bloodstream upward, through bigger and bigger veins. |
 
 ## Hypothesen
 

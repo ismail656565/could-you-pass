@@ -8,9 +8,9 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 34 | 364 | 79.09 | 15 | 0 | – | – | ja |
-| Short | 48h | 34 | 397 | 80 | 15.5 | 0 | – | – | ja |
-| Short | 7d | 35 | 414 | 79.95 | 15 | 0 | – | – | ja |
+| Short | 24h | 36 | 430.5 | 80 | 15.5 | 0 | – | – | ja |
+| Short | 48h | 35 | 414 | 80.06 | 16 | 0 | – | – | ja |
+| Short | 7d | 36 | 421.5 | 80 | 15 | 0 | – | – | ja |
 | Short | 28d | 7 | 1121 | 82.55 | 15 | 1 | – | – | ja |
 
 **Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 96 %, YT_SEARCH 3 %, YT_OTHER_PAGE 0 %, YT_CHANNEL 0 %, EXT_URL 0 %, RELATED_VIDEO 0 %
@@ -19,16 +19,20 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| When You Saved Every Potion for the Final Boss #sh | 24h | 906 | 4.3 s (−3.4) | I was saving them. For the final boss. |
-| When You Saved Every Potion for the Final Boss #sh | 24h | 906 | 1.1 s (−3.4) | Forty hours. Zero potions used. |
+| I Blew ONE Bubble in Class. Now the School Is FLOA | 24h | 786 | 5.6 s (−5.6) | Then it filled the room. My teacher floated past, still writing. |
+| I Blew ONE Bubble in Class. Now the School Is FLOA | 24h | 786 | 1.4 s (−3.8) | I blew just one bubble. In math class. |
+| My Boss Had ONE Rule: Never Feed Kevin. 🦖 #shorts | 24h | 1273 | 1.1 s (−6.3) | – |
+| My Boss Had ONE Rule: Never Feed Kevin. 🦖 #shorts | 24h | 1273 | 6.1 s (−2.7) | – |
+| When You Saved Every Potion for the Final Boss #sh | 48h | 952 | 4.3 s (−3.5) | I was saving them. For the final boss. |
+| When You Saved Every Potion for the Final Boss #sh | 48h | 952 | 1.1 s (−3.5) | Forty hours. Zero potions used. |
 | When the Final Door Needs the Key You Sold 40 Hour | 48h | 1360 | 1.2 s (−3.8) | The final door. Forty hours of playing. |
 | When the Final Door Needs the Key You Sold 40 Hour | 48h | 1360 | 4.5 s (−3.4) | Forty hours ago, I sold it. For one gold. |
 | When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 4.3 s (−3.8) | Now it's a butter knife. Three damage. |
 | When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 10.4 s (−2.2) | Next patch: the slime got buffed. |
 | ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 7.8 s (−4.8) | Then the whole playground joined in. Then the bus driver. |
 | ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 18.2 s (−2.5) | And from inside a snowman, the principal announced: snow day. |
-| When You Level Up and Every Enemy Levels Up Too #s | 48h | 1009 | 5.3 s (−3.0) | Then the tiny slime outside started glowing. Level fifty. |
-| When You Level Up and Every Enemy Levels Up Too #s | 48h | 1009 | 1.6 s (−2.3) | I finally hit level fifty! |
+| When You Level Up and Every Enemy Levels Up Too #s | 7d | 1015 | 5.3 s (−3.0) | Then the tiny slime outside started glowing. Level fifty. |
+| When You Level Up and Every Enemy Levels Up Too #s | 7d | 1015 | 8.5 s (−2.3) | The shopkeeper. Level fifty. A chicken. Level fifty. |
 | The Hamster Got Out ONCE. The Whole School Is LOOK | 7d | 1007 | 18.2 s (−6.1) | He lifted the hat to show everyone. It was empty again. |
 | The Hamster Got Out ONCE. The Whole School Is LOOK | 7d | 1007 | 5.7 s (−4.9) | Peanut was gone. The whole class searched under every desk. |
 | When the Final Boss Is the Training Dummy #shorts | 7d | 380 | 17.3 s (−11.8) | It hit me once. Four hundred and one. |
@@ -55,10 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Grandpa's Clock Stops at 3:17 Every Night. So I Op | 7d | 1016 | 8.2 s (−3.2) | So last night, I opened the clock face. |
 | I Hear Footsteps in My Attic Every Night. So I Cli | 7d | 414 | 1.5 s (−5.4) | Every night at midnight, something walks across my attic. |
 | I Hear Footsteps in My Attic Every Night. So I Cli | 7d | 414 | 4.6 s (−4.9) | Always the same twelve steps. Then it stops. |
-| In My Town, Every Shadow Has a Color. Mine Just Tu | 7d | 1218 | 27.0 s (−5.8) | Should I follow it? Comment yellow for part two. |
-| In My Town, Every Shadow Has a Color. Mine Just Tu | 7d | 1218 | 6.1 s (−2.9) | And there is only one rule. |
-| He Hired the Cheapest Plumber in Town. Big Mistake | 7d | 440 | 4.4 s (−7.9) | He looked at the leaking sink and said: stand back. |
-| He Hired the Cheapest Plumber in Town. Big Mistake | 7d | 440 | 8.6 s (−4.2) | By evening, the kitchen was full. An octopus was doing the dishes. |
 
 ## Hypothesen
 
