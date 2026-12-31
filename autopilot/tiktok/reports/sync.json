@@ -1,76 +1,43 @@
 {
- "at": "2026-12-31T01:22:18+00:00",
+ "at": "2026-12-31T08:38:24+00:00",
  "checked": 18,
  "missing": [
   {
    "youtube": "zajsvBlfgK0",
    "title": "Which Country Can Survive the Heat? 🥵🔥 #countryballs #shorts",
    "file": null
-  },
-  {
-   "youtube": "qEkM45oEAVQ",
-   "title": "Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts",
-   "file": "re-render",
-   "backfill": true
-  },
-  {
-   "youtube": "3PGS_reIIvk",
-   "title": "Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts",
-   "file": "re-render",
-   "backfill": true
   }
  ],
  "problems": [
   "zajsvBlfgK0: no file: put it into the draft release tiktok-inbox as zajsvBlfgK0.mp4"
  ],
  "retried": [],
- "backfill": [
-  {
-   "youtube": "qEkM45oEAVQ",
-   "title": "Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts",
-   "views": 8848,
-   "file": "re-render"
-  },
-  {
-   "youtube": "3PGS_reIIvk",
-   "title": "Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts",
-   "views": 8692,
-   "file": "re-render"
-  }
- ],
+ "backfill": [],
  "backfillSkipped": [],
- "backfillLeft": 145,
- "scheduled": [
-  {
-   "item": "yt-3PGS_reIIvk",
-   "dueAt": "2026-12-31T13:30:00.000Z",
-   "status": "scheduled"
-  },
-  {
-   "item": "yt-qEkM45oEAVQ",
-   "dueAt": "2026-12-31T16:00:00.000Z",
-   "status": "scheduled"
-  }
- ],
+ "backfillLeft": 143,
+ "scheduled": [],
  "rate": {
   "15m": {
-   "remaining": 141,
-   "resetSec": 897
+   "remaining": 142,
+   "resetSec": 899
   },
   "24h": {
-   "remaining": 579,
-   "resetSec": 68631
+   "remaining": 563,
+   "resetSec": 42572
   },
   "30d": {
-   "remaining": 495,
-   "resetSec": 1251825
-  },
-  "1m": {
-   "remaining": 28,
-   "resetSec": 59
+   "remaining": 479,
+   "resetSec": 1225766
   }
  },
  "live": [
+  {
+   "youtube": "byIbXaPWSD8",
+   "title": "Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts",
+   "tiktokVideoId": "7725375290158877991",
+   "url": "https://tiktok.com/@couldyoupass.quiz/video/7725375290158877991",
+   "public": true
+  },
   {
    "youtube": "_8Au-PDBN10",
    "title": "Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts",
