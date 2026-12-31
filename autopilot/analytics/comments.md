@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-30 21:28
+# Zuschauer-Kommentare – Stand 2026-12-31 01:09
 
-Letzte 21 Tage, ohne unsere eigenen. 112 Kommentare, 12 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 112 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -35,7 +35,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts | 10/10 |
 | Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 5/5 |
 | Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
-| Zd0TLx5-ehA | 5/5 |
 
 ## FRAGE (2)
 
@@ -44,7 +43,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (31)
+## SCORE (30)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -106,11 +105,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5 can I have 14th part“
 - 2026-12-10 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @เอเลี่ยนธาตุไฟ · id `UgzjkvnXf4h9lOkbLN54AaABAg`  
   „4/4“
-- 2026-12-09 · Zd0TLx5-ehA · @冯莉敏 · id `UgwEZgeHLEbUzz0pytN4AaABAg`  
-  „5/5“
 
-## SONSTIGES (79)
+## SONSTIGES (80)
 
+- 2026-12-31 · FFYzt0SxmVQ · @Ratatouille-d8q **[OFFEN]** · id `UgxcQo8oZLcWlbhPFLJ4AaABAg.AeuIVPIuzLVAf3SYHtAG6F`  
+  „Then you must have a big bone in your ass then -Kyle“
 - 2026-12-30 · Two Countries, One Flag: Who Changed It After 1936 · @Putera3005 **[OFFEN]** · id `UgzX3iXP4v5tNPFcWjp4AaABAg`  
   „BRO, WHAT'S THE DEFRENT BETWEEN LEFT AND RIGHT AT THE FIRST QUASTION“
 - 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @VegitoTheUltimateFusionAltAcc1 · id `UgwMjmFBbs8mwtQl4t94AaABAg`  
@@ -229,5 +228,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Nice Video, Full video watching done“
 - 2026-12-17 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg`  
   „Pls put Estonia in a vid“
-- 2026-12-17 · Missing Symbol Flag Quiz #13: Spot the Real Liberi · @mikeymusicanimations · id `Ugz3o-LyKQBKMLcfBO94AaABAg.AeSNiCbOPylAeWXrQQ3PvM`  
-  „@CouldYouPassIttry something really hard like Tuvalu 🇹🇻 or Fiji 🇫🇯“
