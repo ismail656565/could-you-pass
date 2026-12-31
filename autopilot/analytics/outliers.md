@@ -1,61 +1,61 @@
-# Ausreißer-Scan 2026-12-25 (letzte 30 Tage, Kanäle ≤ 100,000 Abos, ≥ 5.000 Views)
+# Ausreißer-Scan 2026-12-31 (letzte 30 Tage, Kanäle ≤ 100,000 Abos, ≥ 5.000 Views)
 
 ## Lange Videos – Top 25 nach Views/Abos
 
 | Views | Views/Tag | Abos | × | Länge | Titel | Kanal |
 |---|---|---|---|---|---|---|
-| 1,018,078 | 37,695 | 1,940 | 524.8 | 15:24 | [Name a COUNTRY from A to Z 🌎🚩 Can You Complete the Alphabet? / Geography Quiz](https://youtube.com/watch?v=LI1MsK235ik) | Shelly Quiz |
-| 1,333,450 | 57,998 | 2,710 | 492.0 | 20:54 | [Find the ODD One Out - Christmas Edition 🎄🎅 Emoji Quiz / Easy, Medium, Hard](https://youtube.com/watch?v=0MCDEq9cL1Q) | Alien Quiz |
-| 503,017 | 17,924 | 1,090 | 461.5 | 11:18 | [Can You Identify All 50 Hindu Gods? 🔱 Emoji Quiz Challenge](https://youtube.com/watch?v=qZ2NS5owR8I) | Quizziano |
-| 565,907 | 23,618 | 1,690 | 334.9 | 25:37 | [Can You Pass This Math Quiz? 🤓➕ Easy to IMPOSSIBLE 😱 No Calculator Allowed!](https://youtube.com/watch?v=bDD_urw5LXo) | Quiz Pug |
-| 1,427,289 | 54,068 | 4,280 | 333.5 | 11:02 | [Guess the bollywood song by emoji Challenge 💪 / part 8/ Only 5% can guess / puzzle / song](https://youtube.com/watch?v=IHFsLhMhhD0) | Tune Iq  |
-| 518,379 | 17,873 | 1,830 | 283.3 | 18:35 | [Can You Guess the Word by Emoji? 🤔 60 Emoji Puzzles: Easy to Impossible!](https://youtube.com/watch?v=bulzURF0iGk) | BrainPulse |
-| 140,448 | 7,263 | 418 | 280.9 | 14:32 | [36 Tricky Riddles That Will Test Your IQ! 🧠🔥 / Only Geniuses Can Solve All 36!](https://youtube.com/watch?v=6MvaFuXhBBE) | QuizLomi |
-| 699,980 | 28,135 | 2,860 | 244.7 | 8:50 | [Guess Cat Meme #1 / 2026 Famous Meme Quiz / Aya Quiz](https://youtube.com/watch?v=wbpQncR7ITc) | Aya Quiz |
-| 640,343 | 69,752 | 2,910 | 220.0 | 21:44 | [15 Filipino High School Students vs General Knowledge Quiz](https://youtube.com/watch?v=qxOGgE0uAm4) | Hagwow |
-| 104,163 | 4,011 | 274 | 208.3 | 13:48 | [Car Brand Quiz 🏎️ Guess 50 Cars by Photo, Logo & Sound](https://youtube.com/watch?v=g1PRxAFlaCk) | DViralQuiz |
-| 691,806 | 28,107 | 3,910 | 176.9 | 10:35 | [Only Real Music Fans Can Sing a Song for Every Word 🎤 Song Association](https://youtube.com/watch?v=GNDChPg53FI) | Unserious Quiz |
-| 1,242,401 | 87,751 | 7,160 | 173.5 | 8:28 | [​11 Tricky Riddles Only High-IQ Geniuses Can Solve! 🧠](https://youtube.com/watch?v=t7MGDVAi3M0) | Sherlock Paws |
-| 85,781 | 7,043 | 418 | 171.6 | 8:28 | [16 Tricky Picture Riddles Only Geniuses Can Solve! 🧠🔥](https://youtube.com/watch?v=bvHMEO2dNQg) | QuizLomi |
-| 79,496 | 12,018 | 207 | 159.0 | 8:48 | [TEST YOUR IQ LEVEL IN 8 MINUTES (70 to 160)](https://youtube.com/watch?v=z5MqlsR8G5Y) | Mind Levels |
-| 599,142 | 24,974 | 3,940 | 152.1 | 9:54 | [GUESS THE PLAYER BY NATIONALITY AND CLUB ⚽ Can You Name a Player? / Football Quiz 2026](https://youtube.com/watch?v=mdYd3wWN4uQ) | Quiz Zippy |
-| 722,081 | 102,671 | 4,820 | 149.8 | 19:31 | [ADIVINHE A MÚSICA DOS ANIMADINHOS EM PRETO E BRANCO! 🎬🎵 Celular do Vovô, Morto-Vivo](https://youtube.com/watch?v=3XgCQ-KTkqg) | Quiz Brigadeiro |
-| 580,968 | 59,181 | 3,910 | 148.6 | 14:32 | [Only Real Music Fans Can Sing a Song for Every Singer🎤 Song Association](https://youtube.com/watch?v=Q3qIcqeHebQ) | Unserious Quiz |
-| 533,833 | 34,344 | 3,740 | 142.7 | 9:10 | [Guess Who Is Singing? / Salish Matter, King Ferran, Lay Lay, MrBeast, Nidal Wonder and more](https://youtube.com/watch?v=yvZa3Ec51_g) | Quiz Trivlo |
-| 179,111 | 6,590 | 1,310 | 136.7 | 12:11 | [Avengers Doomsday Quiz 🔥 50 Marvel Questions / Easy to Impossible](https://youtube.com/watch?v=zNM71epkM9M) | Quiz Fuiz |
-| 406,339 | 19,410 | 2,980 | 136.4 | 15:32 | [Riddles That Drive The Best Detectives Crazy 😵](https://youtube.com/watch?v=kVs6fFf3mWY) | Purrlock Holmes |
-| 256,335 | 12,433 | 2,070 | 123.8 | 24:19 | [Can You Pass This Math Quiz? ➗🧠 80 Questions Easy to Impossible](https://youtube.com/watch?v=Xl11TwuyRgk) | Let's Quiz |
-| 60,926 | 4,073 | 144 | 121.9 | 14:51 | [Test Your IQ In 15 Minutes, Are You A Genius?](https://youtube.com/watch?v=g4rQNE38tu4) | Just You Stories |
-| 505,801 | 16,865 | 4,820 | 104.9 | 11:44 | [GUESS THE FOOTBALL PLAYER BY THEIR HAIR 😱 WORLD CUP 2026 ⚽️🏆Ronaldo, Olise, Yamal, Neymar, Haaland](https://youtube.com/watch?v=TX1XrzTKWEo) | Goal Football Quiz |
-| 488,448 | 17,487 | 5,340 | 91.5 | 3:01 | [cmnt your right answers #gkinhindi #gkquestion #gkquiz #generalknowledgequiz](https://youtube.com/watch?v=5l3Ye1wuXLA) | General Knowledge |
-| 104,931 | 4,275 | 1,230 | 85.3 | 15:30 | [Friends Trivia: 30 Questions for Game Night ☕](https://youtube.com/watch?v=gnas63Oxqes) | Trivia Cut |
+| 358,651 | 53,118 | 657 | 545.9 | 12:33 | [Si Completas Estos 3 Refranes de la Abuela, Tu Memoria es de Oro](https://youtube.com/watch?v=r2ExDUxoZ8M) | Sabiduría Popular TV |
+| 1,568,019 | 54,046 | 3,200 | 490.0 | 20:54 | [Find the ODD One Out - Christmas Edition 🎄🎅 Emoji Quiz / Easy, Medium, Hard](https://youtube.com/watch?v=0MCDEq9cL1Q) | Alien Quiz |
+| 310,029 | 10,344 | 803 | 386.1 | 12:06 | [Disney Princesses as Animals in Real Life 🐾👑 / Guess the Voice! 🔊 / Elsa, Ariel, Rapunzel & More!](https://youtube.com/watch?v=oCgMPnPf6ag) | Bear Quiz |
+| 179,952 | 15,766 | 188 | 359.9 | 7:46 | [How Many Gates Does Jannah Have? / 20 Urdu/Hindi GK Questions](https://youtube.com/watch?v=Ixo9DIEpPi4) | Taqwa Quiz |
+| 261,226 | 21,527 | 826 | 316.3 | 11:16 | [How Fast Is Your Brain? 10 Reaction Tests (Can You Score 10/10?)](https://youtube.com/watch?v=wRPF3Gw1Rs8) | Quizify |
+| 147,714 | 16,622 | 183 | 295.4 | 7:55 | [😱 99% OF SENIORS FAIL THIS QUIZ! CAN YOU SCORE ABOVE 3? / 20 Tricky GK Questions](https://youtube.com/watch?v=McCJTnJAdGg) | Brain Battle |
+| 141,372 | 5,575 | 431 | 282.7 | 14:32 | [36 Tricky Riddles That Will Test Your IQ! 🧠🔥 / Only Geniuses Can Solve All 36!](https://youtube.com/watch?v=6MvaFuXhBBE) | QuizLomi |
+| 239,653 | 10,019 | 925 | 259.1 | 10:11 | [99% FAIL This Addition Quiz! Can You Score 40/40? Brain Test 🤔](https://youtube.com/watch?v=E2-0EGkhmMQ) | QUIZ INFINITY |
+| 816,038 | 53,681 | 3,440 | 237.2 | 21:44 | [15 Filipino High School Students vs General Knowledge Quiz](https://youtube.com/watch?v=qxOGgE0uAm4) | Hagwow |
+| 111,916 | 8,857 | 287 | 223.8 | 8:48 | [TEST YOUR IQ LEVEL IN 8 MINUTES (70 to 160)](https://youtube.com/watch?v=z5MqlsR8G5Y) | Mind Levels |
+| 91,825 | 5,045 | 431 | 183.7 | 8:28 | [16 Tricky Picture Riddles Only Geniuses Can Solve! 🧠🔥](https://youtube.com/watch?v=bvHMEO2dNQg) | QuizLomi |
+| 84,632 | 7,599 | 407 | 169.3 | 9:43 | [Fun Brain Quiz for Kids 🧠 / Picture Quiz & Thinking Games / Quiz Popp](https://youtube.com/watch?v=v5TtSZV59-4) | Quiz Popp |
+| 929,303 | 71,188 | 5,610 | 165.7 | 19:31 | [ADIVINHE A MÚSICA DOS ANIMADINHOS EM PRETO E BRANCO! 🎬🎵 Celular do Vovô, Morto-Vivo](https://youtube.com/watch?v=3XgCQ-KTkqg) | Quiz Brigadeiro |
+| 1,669,513 | 82,733 | 10,400 | 160.5 | 8:28 | [​11 Tricky Riddles Only High-IQ Geniuses Can Solve! 🧠](https://youtube.com/watch?v=t7MGDVAi3M0) | Sherlock Paws |
+| 80,123 | 3,819 | 172 | 160.2 | 14:51 | [Only 1% Can Pass This 15 Minute IQ Test](https://youtube.com/watch?v=g4rQNE38tu4) | Just You Stories |
+| 756,427 | 47,760 | 4,920 | 153.7 | 14:32 | [Only Real Music Fans Can Sing a Song for Every Singer🎤 Song Association](https://youtube.com/watch?v=Q3qIcqeHebQ) | Unserious Quiz |
+| 194,138 | 27,682 | 1,270 | 152.9 | 8:20 | [15 Tricky Riddle QUIZ Only High-IQ Geniuses Can Solve!🧠 Quizigma🔎](https://youtube.com/watch?v=ZyDEYt-6HFA) | Quiz igma |
+| 381,122 | 47,754 | 2,650 | 143.8 | 9:04 | [Think You're Smart? Solve These 15 Tricky Riddles!](https://youtube.com/watch?v=DHsbiirgRjQ) | Jake Quiz |
+| 424,147 | 15,735 | 3,100 | 136.8 | 15:32 | [Riddles That Drive The Best Detectives Crazy 😵](https://youtube.com/watch?v=kVs6fFf3mWY) | Purrlock Holmes |
+| 1,163,470 | 55,260 | 10,000 | 116.3 | 12:32 | [Guess Who's Singing? 🎤🎶 Who Sings Better?/ Salish Matter, K-pop Demon Hunters, King Ferran, Lay Lay](https://youtube.com/watch?v=UYPWsJkS2BA) | QuizTube |
+| 414,480 | 15,560 | 3,880 | 106.8 | 24:19 | [Can You Pass This Math Quiz? ➗🧠 80 Questions Easy to Impossible](https://youtube.com/watch?v=Xl11TwuyRgk) | Let's Quiz |
+| 203,851 | 8,404 | 1,980 | 103.0 | 5:08 | [KATSEYE DANCE QUIZ 🥳](https://youtube.com/watch?v=j77bdSvf5Ao) | Sisi in Roblox |
+| 601,210 | 20,752 | 5,940 | 101.2 | 12:27 | [😂 Who Is Most Likely To…? / Family Edition 🏠 / Bomb Quiz](https://youtube.com/watch?v=x-lK2YWgfdI) | Bomb Quiz |
+| 325,166 | 24,790 | 3,240 | 100.4 | 6:45 | [Guess the Bollywood Song 🤯🤐 // Guess the Song by Emoji Challenge l/ Guess the Song // Part 2](https://youtube.com/watch?v=0r1ucnG6ZWY) | Arif Puzzle TV |
+| 322,565 | 13,364 | 3,280 | 98.3 | 3:01 | [Amazing General Knowledge Sawal Jawab Hindi / General Quiz / Question Answer Hindi / Common Sense](https://youtube.com/watch?v=gXuBNsnZSiQ) | DZ Quiz |
 
 ## Shorts – Top 25 nach Views/Abos
 
 | Views | Views/Tag | Abos | × | Länge | Titel | Kanal |
 |---|---|---|---|---|---|---|
-| 7,396,754 | 411,749 | 7,260 | 1018.8 | 1:15 | [Only True 2000s Kids Can Pass This Nostalgia Quiz! 🎮🔥 #shorts](https://youtube.com/watch?v=H8h0r5G75Hw) | Street Talk Highlights |
-| 1,054,773 | 341,235 | 1,490 | 707.9 | 1:01 | [GUESS THE MOVIE ?                                        #tfi #prabhas #movies #maheshbabu #movies](https://youtube.com/watch?v=WAFt2MZFefk) | Jksentertainment098 |
-| 231,047 | 76,111 | 173 | 462.1 | 1:04 | [5 Times Simu Liu Destroyed the Doomsday Cast at Marvel Trivia #doomsday #avengersdoomsday](https://youtube.com/watch?v=5JOeL9CtdhU) | updownrank |
-| 2,896,823 | 248,481 | 7,400 | 391.5 | 1:18 | [Bible Quiz: How Well Do You Know the Bible? 📖 Test Yourself! #shorts](https://youtube.com/watch?v=FggT5hU8n60) | quizZWizZ |
-| 907,661 | 91,531 | 2,820 | 321.9 | 1:01 | [CULTURA GENERAL #quiz #culturageneral #preguntasyrespuestas #conocimiento #trivia #knowledge](https://youtube.com/watch?v=H9amW8Lx9ks) | Aprende Más |
-| 801,619 | 133,918 | 3,310 | 242.2 | 0:32 | [Can You Guess 15 Songs From Just ONE Note? 🎵](https://youtube.com/watch?v=d2V5yHoy7oo) | KinetPop |
-| 769,130 | 191,103 | 3,390 | 226.9 | 1:38 | [guaranteed top 1% method on krillion #krillion #deepcut #oneinakrillion](https://youtube.com/watch?v=upm7i4zjjZc) | GeoTom |
-| 111,897 | 57,368 | 648 | 172.7 | 0:17 | [Only 1% Can Spot the Different Hand!🖐️🤯 Visual IQ Test #Shorts #trending #viral #quiz #puzzlefrenzy](https://youtube.com/watch?v=IAdhS12x3zE) | SpotNova Quiz |
-| 15,052,919 | 2,538,818 | 87,600 | 171.8 | 1:18 | [AVENGERS Doomsday Cast Testing their MCU Knowledge...😂😂😂 #avengers #doomsday #funny #trivia #foryou](https://youtube.com/watch?v=6qSOgL_FKK0) | RankStellar |
-| 105,138 | 17,691 | 648 | 162.2 | 0:17 | [Gas Cylinder Is Different! 🔥 Can You Spot It? #Shorts #spotthedifferencegam #trending #viral #quiz](https://youtube.com/watch?v=lGMh7NqOkyc) | SpotNova Quiz |
-| 3,026,692 | 267,925 | 18,700 | 161.9 | 1:10 | [🧠 Can You Guess The Opposite Of These 10 Words? 🔥 #shorts](https://youtube.com/watch?v=kkor9I96eEc) | BrainBuzz Quiz |
-| 808,848 | 28,388 | 5,540 | 146.0 | 1:04 | [Vegetable quiz, General knowledge quiz #quiz #vegetables](https://youtube.com/watch?v=9vjwMyu7Zn0) | Quiz Baazi |
-| 98,235 | 14,592 | 699 | 140.5 | 0:20 | [Can you find the 7 animals in this photo? / #brainteaser #iqtest #quiz #shorts #youtubeshorts](https://youtube.com/watch?v=d4chobqBwo8) | IQ TEST ARENA |
-| 724,835 | 35,958 | 5,290 | 137.0 | 1:07 | [Can you name these 10 countries by their flag? #flags #quiz #geography #trivia](https://youtube.com/watch?v=wLtq3D6l_N4) | Name It Quiz |
-| 1,795,562 | 376,012 | 13,500 | 133.0 | 1:01 | [ARE YOU COLOR BLIND? TAKE THIS 10-SECOND TEST! 🎨](https://youtube.com/watch?v=xXrs2gbhFrk) | AB Shorts  |
-| 86,448 | 9,726 | 699 | 123.7 | 0:19 | [Can you find the difference? /#iqtest​ #brainteaser​ #viral​ #youtubeshorts​ #shorts​](https://youtube.com/watch?v=DcRfsaFwNkQ) | IQ TEST ARENA |
-| 577,995 | 67,571 | 5,090 | 113.6 | 1:27 | [Test de Marvel: ¿aciertas 8 de 10 preguntas?](https://youtube.com/watch?v=660EpjyOhQ0) | Dato Épico |
-| 686,899 | 86,230 | 6,370 | 107.8 | 0:31 | [Guess the Voice! 🎤 / Andrea, The Weeknd, Elsa & More](https://youtube.com/watch?v=iFVbNsnnco8) | Quiz Zeni |
-| 247,625 | 11,837 | 2,300 | 107.7 | 1:03 | [#iqtest #quiz #deutsch #wissen #iq](https://youtube.com/watch?v=jepNwRdIM-U) | quiz.arena0 |
-| 63,861 | 13,061 | 699 | 91.4 | 0:20 | [Which traffic light is different? /  #brainteaser #iqtest #puzzle #shorts #youtubeshorts](https://youtube.com/watch?v=s7YblyQLK5Q) | IQ TEST ARENA |
-| 67,779 | 8,997 | 760 | 89.2 | 1:45 | [Islamic Quiz ✨ How Strong Is Your Iman?#IslamicQuiz #Iman #Islam #Trivia](https://youtube.com/watch?v=iSGeAxbC1d4) | USA QUIZ  |
-| 1,063,446 | 147,884 | 12,400 | 85.8 | 1:27 | [IQ TEST 🧠 Can You Get 9/9?](https://youtube.com/watch?v=fAmaHdKnUVw) | EnglishQuizeTime |
-| 769,866 | 71,328 | 9,080 | 84.8 | 1:05 | [ERKENNE DEN FUSSBALLER CHALLENGE🕵🏻‍♂️](https://youtube.com/watch?v=IKC0VyP_-jg) | MSN FC |
-| 1,321,704 | 48,016 | 16,900 | 78.2 | 1:50 | [🇮🇳 30 Most Important General Knowledge Questions About India / Indian GK Questions & Answers](https://youtube.com/watch?v=mWdUcFEiFfM) | study education with Bhaskar  |
-| 1,474,447 | 243,104 | 19,800 | 74.5 | 0:22 | [Guess the Voice! 🎤 / Andrea, IShowSpeed, Salish matter & lisa #Shorts #Quiz](https://youtube.com/watch?v=vHRsreevnLU) | QuizTrails |
+| 8,460,429 | 719,268 | 2,480 | 3411.5 | 0:40 | [SIMU Is The Best! Simu VS AVENGERS CAST IN TRIVIA 😂 #avengersdoomsday #avengers](https://youtube.com/watch?v=RI5IzcxTIgM) | TheHeckMeme |
+| 8,419,355 | 351,019 | 7,800 | 1079.4 | 1:15 | [Only True 2000s Kids Can Pass This Nostalgia Quiz! 🎮🔥 #shorts](https://youtube.com/watch?v=H8h0r5G75Hw) | Street Talk Highlights |
+| 306,764 | 33,871 | 312 | 613.5 | 1:04 | [5 Times Simu Liu Destroyed the Doomsday Cast at Marvel Trivia #doomsday #avengersdoomsday](https://youtube.com/watch?v=5JOeL9CtdhU) | updownrank |
+| 241,164 | 57,760 | 330 | 482.3 | 0:45 | [Xotirang kuchlimi? 44 soniyada tekshir! 🧠](https://youtube.com/watch?v=gDD1-v90cd8) | AImedicus |
+| 242,772 | 22,384 | 550 | 441.4 | 1:01 | [Islamic General Knowledge Questions#IslamicQuiz #UrduQuiz #BrainTest  #IslamicQuestion #Islamic](https://youtube.com/watch?v=BcMsB_r3UEY) | Brain Test |
+| 3,159,501 | 178,711 | 7,830 | 403.5 | 1:18 | [Bible Quiz: How Well Do You Know the Bible? 📖 Test Yourself! #shorts](https://youtube.com/watch?v=FggT5hU8n60) | quizZWizZ |
+| 182,805 | 20,715 | 171 | 365.6 | 1:25 | [Top 5 moments of the Avengers Trivia💀 # #marvel #mcushorts #shorts #marvelquiz](https://youtube.com/watch?v=ZyUHRLIFiBI) | BitFlip |
+| 1,117,766 | 111,265 | 3,530 | 316.6 | 1:38 | [guaranteed top 1% method on krillion #krillion #deepcut #oneinakrillion](https://youtube.com/watch?v=upm7i4zjjZc) | GeoTom |
+| 2,279,463 | 257,069 | 7,600 | 299.9 | 0:15 | [Can You Guess the Animal? Wait for the Eyes](https://youtube.com/watch?v=XLLbwup77iE) | Simsy |
+| 994,442 | 82,821 | 3,990 | 249.2 | 0:32 | [Can You Guess 15 Songs From Just ONE Note? 🎵](https://youtube.com/watch?v=d2V5yHoy7oo) | KinetPop |
+| 618,077 | 51,802 | 3,400 | 181.8 | 0:59 | [CULTURA GENERAL #quiz #culturageneral #preguntas #conocimiento #knowledge #trivia #aprender #test](https://youtube.com/watch?v=T10e1FX0n30) | Aprende Más |
+| 1,070,928 | 152,310 | 6,110 | 175.3 | 1:01 | [⚡Guess the animal🎉? 🇺🇸#quiz #usaquiz #usa](https://youtube.com/watch?v=gu3C9I_rIbs) | Trivia loop 🇺🇸 |
+| 16,214,798 | 1,356,846 | 96,000 | 168.9 | 1:18 | [AVENGERS Doomsday Cast Testing their MCU Knowledge...😂😂😂 #avengers #doomsday #funny #trivia #foryou](https://youtube.com/watch?v=6qSOgL_FKK0) | RankStellar |
+| 116,307 | 14,590 | 711 | 163.6 | 0:17 | [Only 1% Can Spot the Different Hand!🖐️🤯 Visual IQ Test #Shorts #trending #viral #quiz #puzzlefrenzy](https://youtube.com/watch?v=IAdhS12x3zE) | SpotNova Quiz |
+| 3,802,987 | 219,597 | 23,600 | 161.1 | 1:10 | [🧠 Can You Guess The Opposite Of These 10 Words? 🔥 #shorts](https://youtube.com/watch?v=kkor9I96eEc) | BrainBuzz Quiz |
+| 264,306 | 31,791 | 1,820 | 145.2 | 1:16 | [ISLAMIC STREET QUIZ! 😂 / Test Your Islamic Knowledge / Muslim Street Interview #IslamicStreetQuiz](https://youtube.com/watch?v=tGf_uK6Ppdk) | Arabic Learning For Beginners |
+| 2,914,104 | 269,911 | 22,800 | 127.8 | 1:01 | [ARE YOU COLOR BLIND? TAKE THIS 10-SECOND TEST! 🎨](https://youtube.com/watch?v=xXrs2gbhFrk) | AB Shorts  |
+| 63,469 | 17,751 | 41 | 126.9 | 0:04 | [Memory Test _ Find The Odd Emoji -- Out Emoji Puzzle Quiz #shorts -- -- ##viral # #shortsvideo #Memo](https://youtube.com/watch?v=2Ia7HybkY0w) | Dk _short _007 |
+| 777,996 | 60,172 | 6,390 | 121.8 | 1:04 | [Guess The Marvel Movie From One Frame / E003](https://youtube.com/watch?v=zUKqVLRJT6Q) | RObros YouTube |
+| 57,098 | 7,697 | 200 | 114.2 | 0:32 | [10 sec IQ test: Gift Kis Glass Mein Hai? 🎁 Round 3 Mein 99% Fail!](https://youtube.com/watch?v=JBh_cM3I60A) | Outsmart Daily |
+| 55,808 | 14,279 | 303 | 111.6 | 0:08 | [Which name is WRONG? 🎬 90% Miss This Classic Star! #quiz](https://youtube.com/watch?v=011kU3m9akQ) | heirloom quiz |
+| 101,078 | 33,321 | 914 | 110.6 | 1:20 | [Can You Remember All 5 Lives? 🧠😱 / Memory Challenge #Shorts](https://youtube.com/watch?v=vCzyFbmqPWY) | Luck or Lose  |
+| 257,166 | 9,546 | 2,380 | 108.1 | 1:03 | [#iqtest #quiz #deutsch #wissen #iq](https://youtube.com/watch?v=jepNwRdIM-U) | quiz.arena0 |
+| 265,241 | 59,256 | 2,710 | 97.9 | 1:32 | [Hanuman Ji Ke 10 Sawaal / Dekhte Hai Aap Kitne Sahi Bata Pate Hai / Jai Bajrangbali](https://youtube.com/watch?v=Cc6k5N2DCvQ) | Stick Orbit |
+| 46,086 | 8,329 | 56 | 92.2 | 1:21 | [General Knowledge Quiz Without Googling 🧠 / TrueIQ #englishquiz  #BrainTeaser #IQTest #Shorts](https://youtube.com/watch?v=tPeLaOWqoR8) | TrueIQQuiz |

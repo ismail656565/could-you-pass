@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-31 06:32
+# Zuschauer-Kommentare – Stand 2026-12-31 15:18
 
-Letzte 21 Tage, ohne unsere eigenen. 123 Kommentare, 24 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 28 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -40,8 +40,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-31 · zajsvBlfgK0 · @OppeyRhodes **[OFFEN]** · id `UgyeS0Ao7FPoENmRV5x4AaABAg`  
   „104 Fahrenheit is what 40 Celsius is I can wear two jackets and snow pants and not care unless it's humid then it's actually hot“
 
-## FRAGE (2)
+## FRAGE (3)
 
+- 2026-12-31 · zajsvBlfgK0 · @Putera3005 **[OFFEN]** · id `UgwgA6fy4693JYdXj_94AaABAg`  
+  „Что вы имеете в виду? (Do Not Translate It)“
 - 2026-12-27 · FFYzt0SxmVQ · @BIBIL_Meowl · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAeve19kAoOq`  
   „​@socrate00wait that not indonesia?“
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
@@ -108,13 +110,25 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-10 · Real or Fake Flag? #13 Spot the Real Canada – Can  · @ObaidKhan-bh5iw · id `UgxAnk521DC1FEPJ7aR4AaABAg`  
   „5/5 can I have 14th part“
 
-## SONSTIGES (91)
+## SONSTIGES (97)
 
+- 2026-12-31 · zajsvBlfgK0 · @satwikalestari3480 **[OFFEN]** · id `Ugz35t9VH4kLBMd-Oo14AaABAg`  
+  „what about Russia“
+- 2026-12-31 · zajsvBlfgK0 · @chadborja3738 · id `Ugy00WCX6k3cyNjhukl4AaABAg`  
+  „😊Pilippines heat“
+- 2026-12-31 · zajsvBlfgK0 · @venzalbar **[OFFEN]** · id `UgxENGw5ONZgsnzrQS14AaABAg`  
+  „Philippines cause everyone here work in the sun and they been working for years“
+- 2026-12-31 · Inx5OR9_kKU · @Putera3005 **[OFFEN]** · id `UgyncYW5eUHZqwwZjt54AaABAg`  
+  „There's no country at antartica“
+- 2026-12-31 · Two Countries, One Flag: Who Changed It After 1936 · @Putera3005 **[OFFEN]** · id `UgzX3iXP4v5tNPFcWjp4AaABAg.Af17KiGHWNLAf4CC9XLtcL`  
+  „So how did we answer it which one​@CouldYouPassIt“
+- 2026-12-31 · zajsvBlfgK0 · @Larphamed-J2y5oMMZ · id `UgynLYIp4Wh2tTvZvu94AaABAg`  
+  „The hottest recorded temperature on earth is 134°F (56.7°C) In Greenland Ranch (Now Furnace Creek) In Death Valley, California“
 - 2026-12-31 · zajsvBlfgK0 · @cassandracamsell9091 **[OFFEN]** · id `UgzaWbajTaiISgohxMx4AaABAg`  
   „WITH SOME CANADA AND GREENLAND I’m from Canada btw“
 - 2026-12-31 · zajsvBlfgK0 · @Jhaaaaaa-36 **[OFFEN]** · id `UgxpHrGud6pyiohY86Z4AaABAg`  
   „In philipines“
-- 2026-12-31 · zajsvBlfgK0 · @MahmoudAlrfae-k2j **[OFFEN]** · id `Ugyp4GzpQuji3tfJwIJ4AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @MahmoudAlrfae-k2j · id `Ugyp4GzpQuji3tfJwIJ4AaABAg`  
   „In Nederland bro if it is 100 AM COOKT“
 - 2026-12-31 · zajsvBlfgK0 · @TracyPeterIlagan-g9m **[OFFEN]** · id `Ugw204ApSdqosSRUVJx4AaABAg`  
   „he has no head“
@@ -218,15 +232,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Morroco“
 - 2026-12-22 · Zoomed In Flag Quiz #2: Can You Guess It Before It · @OfficialLemonsdancingguys · id `Ugxf43CRKRLSNIk-I114AaABAg`  
   „Mexico 1    Switzerland 2  India 3  Erling haaland 4.“
-- 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ДамирФёдоров-в3н · id `Ugy_RGsCPp5zOq8TALJ4AaABAg`  
-  „Albania“
-- 2026-12-22 · XT-ncfSAjTI · @manuelrosa7502 · id `UgzFj_fv3Tc_OuW8v1B4AaABAg`  
-  „I think its meme version“
-- 2026-12-22 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @ronadelrule4983 · id `UgzB2MRle6vF8aNIpmt4AaABAg`  
-  „Albinia“
-- 2026-12-21 · Flag Quiz #25: Which One Is the Netherlands? First · @Drashion_xd · id `Ugxr-_C4oP2SdBtZAyR4AaABAg`  
-  „Team Netherlands  👇“
-- 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @Joasim-u8n · id `Ugxo9Z4m1qTwgbQ8ZWh4AaABAg`  
-  „🇦🇱“
-- 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @LiannaMujovic · id `UgzXztUe_UOB5yfFJ394AaABAg`  
-  „Albania,🇦🇱🇦🇱🇦🇱“
