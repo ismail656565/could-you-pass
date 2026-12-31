@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-31 19:47
+# Zuschauer-Kommentare – Stand 2026-12-31 20:31
 
-Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 28 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 29 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -110,8 +110,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-10 · Real or Fake Flag? #13 Spot the Real Canada – Can  · @ObaidKhan-bh5iw · id `UgxAnk521DC1FEPJ7aR4AaABAg`  
   „5/5 can I have 14th part“
 
-## SONSTIGES (96)
+## SONSTIGES (97)
 
+- 2026-12-31 · zajsvBlfgK0 · @mohmd1011 **[OFFEN]** · id `UgzQBuguTfVhJs-39Ql4AaABAg`  
+  „First, we are in winter. Second, 45 degrees is considered extreme heat in Al Wukair, Qatar, where it was recorded in mid-summer, and you literally cannot live without air conditioning.“
 - 2026-12-31 · zajsvBlfgK0 · @satwikalestari3480 **[OFFEN]** · id `Ugz35t9VH4kLBMd-Oo14AaABAg`  
   „what about Russia“
 - 2026-12-31 · zajsvBlfgK0 · @chadborja3738 · id `Ugy00WCX6k3cyNjhukl4AaABAg`  
@@ -230,5 +232,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Morocco“
 - 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @Master09148 · id `UgwmX_wYs3mpJaMffQx4AaABAg`  
   „Morroco“
-- 2026-12-22 · Zoomed In Flag Quiz #2: Can You Guess It Before It · @OfficialLemonsdancingguys · id `Ugxf43CRKRLSNIk-I114AaABAg`  
-  „Mexico 1    Switzerland 2  India 3  Erling haaland 4.“
