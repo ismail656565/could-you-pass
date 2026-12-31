@@ -1,41 +1,73 @@
 {
- "at": "2026-12-30T20:27:56+00:00",
- "checked": 17,
+ "at": "2026-12-31T01:22:18+00:00",
+ "checked": 18,
  "missing": [
   {
-   "youtube": "EPSow9D8W6Y",
-   "title": "One of These Flags Is Fake. Look Closer 🛂 #shorts",
-   "file": "films-cyp2027-20261227"
+   "youtube": "zajsvBlfgK0",
+   "title": "Which Country Can Survive the Heat? 🥵🔥 #countryballs #shorts",
+   "file": null
+  },
+  {
+   "youtube": "qEkM45oEAVQ",
+   "title": "Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts",
+   "file": "re-render",
+   "backfill": true
+  },
+  {
+   "youtube": "3PGS_reIIvk",
+   "title": "Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts",
+   "file": "re-render",
+   "backfill": true
   }
  ],
- "problems": [],
+ "problems": [
+  "zajsvBlfgK0: no file: put it into the draft release tiktok-inbox as zajsvBlfgK0.mp4"
+ ],
  "retried": [],
- "backfill": [],
+ "backfill": [
+  {
+   "youtube": "qEkM45oEAVQ",
+   "title": "Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts",
+   "views": 8848,
+   "file": "re-render"
+  },
+  {
+   "youtube": "3PGS_reIIvk",
+   "title": "Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts",
+   "views": 8692,
+   "file": "re-render"
+  }
+ ],
  "backfillSkipped": [],
- "backfillLeft": 146,
+ "backfillLeft": 145,
  "scheduled": [
   {
-   "item": "yt-EPSow9D8W6Y",
-   "dueAt": "2026-12-31T11:00:00.000Z",
+   "item": "yt-3PGS_reIIvk",
+   "dueAt": "2026-12-31T13:30:00.000Z",
+   "status": "scheduled"
+  },
+  {
+   "item": "yt-qEkM45oEAVQ",
+   "dueAt": "2026-12-31T16:00:00.000Z",
    "status": "scheduled"
   }
  ],
  "rate": {
   "15m": {
-   "remaining": 140,
-   "resetSec": 895
+   "remaining": 141,
+   "resetSec": 897
   },
   "24h": {
-   "remaining": 590,
-   "resetSec": 86395
+   "remaining": 579,
+   "resetSec": 68631
   },
   "30d": {
-   "remaining": 506,
-   "resetSec": 1269589
+   "remaining": 495,
+   "resetSec": 1251825
   },
   "1m": {
-   "remaining": 29,
-   "resetSec": 60
+   "remaining": 28,
+   "resetSec": 59
   }
  },
  "live": [
