@@ -61,6 +61,7 @@ def spoken(item):
         l = r.get('lines') or {}
         out += [l.get('q'), l.get('a')] + [r.get(k) for k in ('q', 'a', 'line', 'fact')]
         out += [g.get('text') for g in r.get('guesses') or []]
+    out += [b.get('text') for b in s.get('beats') or [] if isinstance(b, dict)]  # Flag Story: Satz je Szene
     out += [s.get('outroLine'), item.get('outroLine')]
     return [t for t in out if isinstance(t, str) and t.strip()]
 
@@ -93,6 +94,11 @@ def tasks(item):
             k.add('paar:' + '|'.join(sorted(map(str, r['flags']))) + ':' + str(r.get('target', '')).lower())
         elif r.get('flag'):
             k.add(f"{typ}:{r['flag']}")
+    if s.get('type') == 'flagstory':  # Flag Story: Aufgabe = Flagge + gezeigter Zustand (z. B. Rückseite)
+        for b in s.get('beats') or []:
+            st = b.get('state') or {} if isinstance(b, dict) else {}
+            if b.get('question') and st.get('flag'):
+                k.add(f"{typ}:{st['flag']}:{st.get('side') or ''}{':flipY' if st.get('flipY') else ''}")
     for q in s.get('questions') or []:
         ans, c = [norm(a) for a in q.get('answers') or []], q.get('correct')
         # gleiche Frage zählt nur mit gleicher Lösung als gleiche Aufgabe (Vergleichsquiz: gleiche Frage, andere Länder)
@@ -176,7 +182,8 @@ def rights_problems(item, assets=None, credits=None):
             elif audio_db.credit_needed(f) and audio_db.credit_needed(f) not in desc:
                 bad.append(f'Ton-Nachweis fehlt in der Beschreibung: {audio_db.credit_needed(f)}')
             continue
-        hit = next((a for a in assets['assets'] if fnmatch.fnmatch(f, a['match'])), None)
+        hit = next((a for a in assets['assets'] if fnmatch.fnmatch(f, a['match'])
+                    and (not a.get('noSubdirs') or f.count('/') == a['match'].count('/'))), None)
         if not hit:
             bad.append(f'Datei ohne Rechte-Eintrag: {f}')
         elif hit.get('status') != 'belegt' or not hit.get('source'):

@@ -3,16 +3,39 @@
  "checked": "2026-12-25",
  "assets": [
   {
+   "match": "flags/story/py-back.svg",
+   "status": "belegt",
+   "license": "Public domain (Wikimedia Commons: Flag of Paraguay (reverse).svg, Autor Republica del Paraguay; Hinweis 'insignia' = Hoheitszeichen), von uns auf 3:2 gesetzt",
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay_(reverse).svg",
+   "checked": "2026-12-31"
+  },
+  {
+   "match": "flags/story/py-front.svg",
+   "status": "belegt",
+   "license": "MIT (flag-icons py.svg), von uns auf 3:2 gesetzt",
+   "source": "https://github.com/lipis/flag-icons",
+   "checked": "2026-12-31"
+  },
+  {
    "match": "flags/fake/*.svg",
    "status": "belegt",
    "license": "MIT (flag-icons), von uns bearbeitet",
    "source": "https://github.com/lipis/flag-icons"
   },
   {
+   "match": "flags/script/*.svg",
+   "status": "belegt",
+   "license": "SIL OFL 1.1 (Noto-Schriften), Schrift-Karten selbst erzeugt mit autopilot/make_script_svg.py (Text als Pfade)",
+   "source": "https://github.com/notofonts/notofonts.github.io",
+   "checked": "2026-12-31"
+  },
+  {
    "match": "flags/*.svg",
    "status": "belegt",
    "license": "MIT",
-   "source": "https://github.com/lipis/flag-icons"
+   "source": "https://github.com/lipis/flag-icons",
+   "noSubdirs": true,
+   "note": "nur Dateien direkt in flags/ (flag-icons); Unterordner brauchen eigenen Eintrag"
   },
   {
    "match": "audio/*",
@@ -90,6 +113,11 @@
   "quiz": [
    "sfx/cc0/tick-2.wav",
    "sfx/cc0/whoosh-2.wav",
+   "sfx/cc0/correct-1.wav"
+  ],
+  "flagstory": [
+   "sfx/cc0/whoosh-1.wav",
+   "sfx/cc0/tick-1.wav",
    "sfx/cc0/correct-1.wav"
   ]
  }

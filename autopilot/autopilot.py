@@ -1006,7 +1006,7 @@ def produce_one(p):
     log(f'Produziere {name} ({fmt_of(item)})')
     try:
         story = item['story']
-        if story.get('type') not in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight', 'gameshowv3', 'flagzoom', 'flagblitzshort', 'gameshow') and story.get('layout') != 'exam':
+        if story.get('type') not in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight', 'gameshowv3', 'flagzoom', 'flagblitzshort', 'gameshow', 'flagstory') and story.get('layout') != 'exam':
             # Besitzer 25.11.: tvshow (und alle alten Quiz-Layouts) gelöscht – jedes Quiz läuft im Prüfungsbogen-Look
             log(f"Layout {story.get('layout') or 'comic'} ist abgeschaltet – nutze exam")
             story['layout'] = 'exam'
@@ -1047,6 +1047,16 @@ def produce_one(p):
             sp.write_text(json.dumps(story, indent=1, ensure_ascii=False), encoding='utf-8')
             flashlight_voice.main(sp, sys.modules[__name__])
             story = item['story'] = json.loads(sp.read_text(encoding='utf-8'))
+        elif story.get('type') == 'flagstory':
+            # Flag Story: Kanalstimme je Szene + Wortuntertitel (autopilot/flagstory_voice.py), Komposition FlagStory
+            import flagstory_voice
+            story['id'] = name
+            sp = ROOT / 'stories' / f'{name}.json'
+            sp.write_text(json.dumps(story, indent=1, ensure_ascii=False), encoding='utf-8')
+            flagstory_voice.main(sp, sys.modules[__name__])
+            story = item['story'] = json.loads(sp.read_text(encoding='utf-8'))
+            if story['durationInSeconds'] > 30:
+                raise RuntimeError(f"Flag-Story-QA: {story['durationInSeconds']} s > 30 s")
         elif story.get('type') in ('truesize', 'flagduel', 'flagblitz', 'flagladder'):
             # Karten-Short / Flaggen-Duell "The map is lying" (Komposition TrueSize): eigene Stimme/Zeitplan, keine Fragenliste
             import atlas_voice
@@ -1058,7 +1068,7 @@ def produce_one(p):
         else:
             story['audio'] = f'audio/{name}.mp3'
             build_audio(item, ROOT / 'public' / 'audio' / f'{name}.mp3')
-        if story.get('type') in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight', 'gameshowv3', 'flagzoom', 'flagblitzshort', 'gameshow'):
+        if story.get('type') in ('truesize', 'flagduel', 'flagblitz', 'flagladder', 'flashlight', 'gameshowv3', 'flagzoom', 'flagblitzshort', 'gameshow', 'flagstory'):
             pass
         elif story.get('layout') == 'stick':
             # 2D-Strichmännchen-Look: KI-Doodle-Clips von LTX statt echter B-Roll-Fotos

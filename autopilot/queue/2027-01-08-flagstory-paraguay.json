@@ -1,0 +1,132 @@
+{
+ "id": "flagstory-paraguay",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "This Flag Has Two Different Sides #shorts",
+  "description": "Turn this flag around and the picture changes.\nFront: the national coat of arms – a yellow star in a wreath, \"República del Paraguay\".\nBack: the treasury seal – a lion under a red cap of liberty, with the motto \"Paz y Justicia\" (Peace and Justice).\nParaguay is the only national flag with a different emblem on each side.\n\n#flagquiz #flags #paraguay #geography #flagfacts #shorts\n\nSources: FOTW Flags of the World (Paraguay), Wikipedia (Flag of Paraguay), CIA World Factbook 2002 (Paraguay, flag description).\nFlag images: flag-icons by Lipis (MIT licence); reverse seal: Wikimedia Commons \"Flag of Paraguay (reverse).svg\" (public domain), re-laid out by us. Music: original.",
+  "tags": [
+   "flag quiz",
+   "paraguay flag",
+   "flag facts",
+   "two sided flag",
+   "flag of paraguay",
+   "treasury seal",
+   "geography quiz",
+   "flags",
+   "shorts"
+  ],
+  "comment": "Before the flip: what did you think was on the back – the same star, or something else? 👇"
+ },
+ "story": {
+  "id": "flagstory-paraguay",
+  "type": "flagstory",
+  "title": "Flag Story #1",
+  "header": "TWO DIFFERENT SIDES?",
+  "music": "longv3/bed3.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "lead": 0.3,
+   "hold": 0.35,
+   "think": 2.0,
+   "outroSec": 1.4
+  },
+  "beats": [
+   {
+    "text": "This flag has two different sides.",
+    "state": {
+     "flag": "story/py-front",
+     "back": "flags/story/py-back.svg",
+     "side": "front"
+    }
+   },
+   {
+    "text": "The front shows a star. What's on the back?",
+    "question": true,
+    "state": {
+     "flag": "story/py-front",
+     "back": "flags/story/py-back.svg",
+     "side": "front",
+     "highlight": {
+      "x": 0.39,
+      "y": 0.335,
+      "w": 0.222,
+      "h": 0.333
+     }
+    }
+   },
+   {
+    "text": "A lion under a red cap of liberty: the treasury seal.",
+    "state": {
+     "flag": "story/py-front",
+     "back": "flags/story/py-back.svg",
+     "side": "back",
+     "highlight": {
+      "x": 0.39,
+      "y": 0.335,
+      "w": 0.222,
+      "h": 0.333
+     }
+    }
+   },
+   {
+    "text": "Its motto: peace and justice.",
+    "state": {
+     "flag": "story/py-front",
+     "back": "flags/story/py-back.svg",
+     "side": "back",
+     "label": "PAZ Y JUSTICIA"
+    }
+   },
+   {
+    "text": "It's Paraguay, the only national flag with a different emblem on each side.",
+    "state": {
+     "flag": "story/py-front",
+     "back": "flags/story/py-back.svg",
+     "side": "front",
+     "label": "PARAGUAY"
+    }
+   }
+  ],
+  "outro": {
+   "text": "FRONT OR BACK?",
+   "sub": "Which side wins? 👇"
+  },
+  "captions": [],
+  "durationInSeconds": 0
+ },
+ "differentiator": {
+  "kind": "quiz_mechanic",
+  "coreIdea": "Die Flagge wird live umgedreht: Zuschauer raten, was auf der Rückseite steht – Paraguay zeigt vorne das Staatswappen (Stern) und hinten das Schatzsiegel (Löwe unter roter Freiheitsmütze, „Paz y Justicia“), als einzige Nationalflagge mit zwei verschiedenen Seiten."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "Obverse: national coat of arms – yellow five-pointed star in a wreath, 'REPUBLICA DEL PARAGUAY'",
+    "sources": [
+     "https://crwflags.com/fotw/FLAGS/py.html",
+     "https://en.wikipedia.org/wiki/Flag_of_Paraguay",
+     "https://user.iiasa.ac.at/~marek/fbook/02/flags/pa-flag.html"
+    ]
+   },
+   {
+    "text": "Reverse: treasury seal – yellow lion below a red cap of liberty (Phrygian cap) on a staff, motto 'Paz y Justicia'",
+    "sources": [
+     "https://crwflags.com/fotw/FLAGS/py.html",
+     "https://en.wikipedia.org/wiki/Flag_of_Paraguay",
+     "https://user.iiasa.ac.at/~marek/fbook/02/flags/pa-flag.html"
+    ]
+   },
+   {
+    "text": "Only sovereign state / national flag with different charges on each side (CIA 2002: 'unusual in that the emblem is different on each side')",
+    "sources": [
+     "https://crwflags.com/fotw/FLAGS/py.html",
+     "https://en.wikipedia.org/wiki/Flag_of_Paraguay"
+    ]
+   }
+  ],
+  "assets": [
+   "public/flags/story/py-back.svg: Seal aus Wikimedia Commons File:Flag of Paraguay (reverse).svg, Lizenz 'pd' (Public domain, Autor Republica del Paraguay, Restriction 'insignia'), abgerufen 31.12.2026 über die Commons-API",
+   "public/flags/story/py-front.svg: flag-icons py.svg (MIT), neu auf 3:2 gesetzt"
+  ]
+ }
+}

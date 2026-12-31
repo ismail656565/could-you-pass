@@ -67,6 +67,19 @@ class Sperren(unittest.TestCase):
         for t in ('Can You Get 4/4? #shorts', 'Only Flag Experts Get 4/4', 'One in 2017, One in 2020', '8 Flags, 3 Seconds'):
             self.assertEqual(check(duel(A, title=t))['blocks'], [], t)
 
+    def test_flagstory_szenen_text_und_rechte(self):
+        it = {'id': 'fs-1', 'publishAt': '16:00', 'youtube': {'title': 'This Flag Has Two Different Sides #shorts', 'description': 'x', 'comment': 'y'},
+              'story': {'type': 'flagstory', 'music': 'longv3/bed3.wav', 'beats': [
+                  {'text': 'This flag has two sides.', 'state': {'flag': 'story/py-front', 'back': 'flags/story/py-back.svg'}},
+                  {'text': 'What is on the back?', 'question': True, 'state': {'flag': 'story/py-front', 'side': 'front'}}]}}
+        self.assertEqual(check(it)['blocks'], [])
+        self.assertIn('flagstory::story/py-front:front', g.tasks(it))
+        it['story']['beats'][0]['text'] = 'Most people get this wrong.'
+        self.assertTrue(any(b.startswith('Statistik') for b in check(it)['blocks']))
+        it['story']['beats'][0]['text'] = 'Fine.'
+        it['story']['beats'][0]['state']['back'] = 'flags/story/unbekannt.svg'
+        self.assertTrue(check(it)['blocks'])
+
     def test_prozent_als_fakt_im_sprechtext_erlaubt(self):
         self.assertEqual(check(duel(A, say='{n}! Forests cover 73 percent of it.'))['blocks'], [])
 

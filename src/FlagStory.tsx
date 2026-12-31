@@ -36,6 +36,7 @@ export type FlagBeat = {
   audio?: string;
   state: FlagState;
   question?: boolean; // Rate-Moment: Countdown-Balken bis end
+  audioDelay?: number; // Sprechbeginn nach start (s), gesetzt von autopilot/flagstory_voice.py
 };
 export type FlagStoryProps = {
   id: string;
@@ -209,7 +210,7 @@ export const FlagStory: React.FC<FlagStoryProps> = (story) => {
             </Sequence>
           ) : null}
           {x.audio ? (
-            <Sequence from={Math.round(x.start * fps)}>
+            <Sequence from={Math.round((x.start + (x.audioDelay ?? 0)) * fps)}>
               <Audio src={staticFile(x.audio)} />
             </Sequence>
           ) : null}
