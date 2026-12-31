@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-31 01:09
+# Zuschauer-Kommentare – Stand 2026-12-31 06:32
 
-Letzte 21 Tage, ohne unsere eigenen. 112 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 123 Kommentare, 24 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -34,7 +34,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #s | 4/5 |
 | Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts | 10/10 |
 | Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 5/5 |
-| Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts | 4/4 |
+
+## FEHLER-HINWEIS (1)
+
+- 2026-12-31 · zajsvBlfgK0 · @OppeyRhodes **[OFFEN]** · id `UgyeS0Ao7FPoENmRV5x4AaABAg`  
+  „104 Fahrenheit is what 40 Celsius is I can wear two jackets and snow pants and not care unless it's humid then it's actually hot“
 
 ## FRAGE (2)
 
@@ -43,7 +47,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (30)
+## SCORE (29)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -103,14 +107,34 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „10/10🎉🎉🎉“
 - 2026-12-10 · Real or Fake Flag? #13 Spot the Real Canada – Can  · @ObaidKhan-bh5iw · id `UgxAnk521DC1FEPJ7aR4AaABAg`  
   „5/5 can I have 14th part“
-- 2026-12-10 · Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #s · @เอเลี่ยนธาตุไฟ · id `UgzjkvnXf4h9lOkbLN54AaABAg`  
-  „4/4“
 
-## SONSTIGES (80)
+## SONSTIGES (91)
 
+- 2026-12-31 · zajsvBlfgK0 · @cassandracamsell9091 **[OFFEN]** · id `UgzaWbajTaiISgohxMx4AaABAg`  
+  „WITH SOME CANADA AND GREENLAND I’m from Canada btw“
+- 2026-12-31 · zajsvBlfgK0 · @Jhaaaaaa-36 **[OFFEN]** · id `UgxpHrGud6pyiohY86Z4AaABAg`  
+  „In philipines“
+- 2026-12-31 · zajsvBlfgK0 · @MahmoudAlrfae-k2j **[OFFEN]** · id `Ugyp4GzpQuji3tfJwIJ4AaABAg`  
+  „In Nederland bro if it is 100 AM COOKT“
+- 2026-12-31 · zajsvBlfgK0 · @TracyPeterIlagan-g9m **[OFFEN]** · id `Ugw204ApSdqosSRUVJx4AaABAg`  
+  „he has no head“
+- 2026-12-31 · zajsvBlfgK0 · @RittiyaNeng **[OFFEN]** · id `UgykwkN-SI_FSKAcSeZ4AaABAg`  
+  „Just cone to Thailand at 12.00 you will see😅“
+- 2026-12-31 · zajsvBlfgK0 · @kylamestiola5339 **[OFFEN]** · id `UgxIjTEGSSmlePY-ZUZ4AaABAg`  
+  „Like the Philippines love hot it 30-60 btw i“
+- 2026-12-31 · zajsvBlfgK0 · @HortonSasao **[OFFEN]** · id `UgzkCNC29EuJVWjKtQ94AaABAg`  
+  „Philippines el Niño“
+- 2026-12-31 · zajsvBlfgK0 · @Hussain-f6n1r **[OFFEN]** · id `Ugzdvt5n8WN_cU3UMqF4AaABAg`  
+  „Us kuwaitis can“
+- 2026-12-31 · zajsvBlfgK0 · @Cris_T_Table **[OFFEN]** · id `Ugxtnj9nzYsA333CgUF4AaABAg`  
+  „Bro I live in the USA and all those temperatures are my lowest on a cold day“
+- 2026-12-31 · zajsvBlfgK0 · @0.0lili **[OFFEN]** · id `Ugx90Vdncm-yOyzrVOR4AaABAg`  
+  „Philippines running in sun for 60 minutes“
+- 2026-12-31 · EPSow9D8W6Y · @analondono463 **[OFFEN]** · id `UgyR8ZzhfUCcI9Pwlpt4AaABAg`  
+  „Garmaty“
 - 2026-12-31 · FFYzt0SxmVQ · @Ratatouille-d8q **[OFFEN]** · id `UgxcQo8oZLcWlbhPFLJ4AaABAg.AeuIVPIuzLVAf3SYHtAG6F`  
   „Then you must have a big bone in your ass then -Kyle“
-- 2026-12-30 · Two Countries, One Flag: Who Changed It After 1936 · @Putera3005 **[OFFEN]** · id `UgzX3iXP4v5tNPFcWjp4AaABAg`  
+- 2026-12-30 · Two Countries, One Flag: Who Changed It After 1936 · @Putera3005 · id `UgzX3iXP4v5tNPFcWjp4AaABAg`  
   „BRO, WHAT'S THE DEFRENT BETWEEN LEFT AND RIGHT AT THE FIRST QUASTION“
 - 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @VegitoTheUltimateFusionAltAcc1 · id `UgwMjmFBbs8mwtQl4t94AaABAg`  
   „Cuba“
@@ -206,25 +230,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „🇦🇱“
 - 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @LiannaMujovic · id `UgzXztUe_UOB5yfFJ394AaABAg`  
   „Albania,🇦🇱🇦🇱🇦🇱“
-- 2026-12-21 · Flashlight Flag Quiz #3: Can You Name All 3 Flags  · @liahdolz6719 · id `UgyBwrqKzL1X0pZWA8B4AaABAg`  
-  „🇦🇱 Albania“
-- 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 · id `Ugwm2Ni_zCoWuc3FzgB4AaABAg`  
-  „🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩“
-- 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @nikkijones7693 · id `UgyUTCEWyZ-E81p3AuR4AaABAg`  
-  „🇮🇩“
-- 2026-12-20 · Flag Quiz #24: Which One Is Romania? Can You Get 4 · @terryflores8835 · id `UgyNEQTJMYeoVYeNS994AaABAg`  
-  „Hi“
-- 2026-12-20 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @SinethRajakaruna · id `UgzVzOFYB3Dtc_ZjduJ4AaABAg`  
-  „All“
-- 2026-12-19 · Flag Detective #3: Can You Spot Every Fake? 🔎 #sho · @DanieRoble · id `UgypEL2Tt11zDS0bAWd4AaABAg`  
-  „LOL“
-- 2026-12-19 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeaJEin2pEZ`  
-  „​the max ofc“
-- 2026-12-18 · Upside Down Flag Quiz #9: Spot the Real Turkey – C · @ILOVETÜRKİYEE · id `UgwzFQUyTSb_6DUtgdp4AaABAg`  
-  „“
-- 2026-12-18 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg.AeWedS2focbAeYoi3MdxQJ`  
-  „​hell yea“
-- 2026-12-17 · 0qQgXuCo-u4 · @brainyfactsplus · id `UgwUEG4KhCT3hB6C98Z4AaABAg`  
-  „Nice Video, Full video watching done“
-- 2026-12-17 · Flag Quiz #22: Which One Is the Netherlands? Can Y · @Ner0zurr15 · id `UgzDHgvbLKUeXoEWtyt4AaABAg`  
-  „Pls put Estonia in a vid“

@@ -2,6 +2,7 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2026-12-31 | [Name the chord](C6TWWk8RtgM.md) | Chauncey Asks | 817,086 | 3.2 |
 | 2026-12-30 | [guess the correct missing latter #quiz](XWnot46UsnQ.md) | Math Quiz  | 8,882 | 3.2 |
 | 2026-12-30 | [15 Words Or Less 🚨 #wordgame](hZCslo-uqPc.md) | Studio Seven | 8,999 | 3.0 |
 | 2026-12-29 | [guess the animals quiz challenge](iUigoROwUUg.md) | Math Quiz  | 9,481 | 3.2 |

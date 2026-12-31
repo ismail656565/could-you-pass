@@ -1,111 +1,111 @@
 {
- "fetched": "2026-12-30T18:20",
+ "fetched": "2026-12-31T06:32",
  "channel": "COULD YOU PASS?",
- "subscribers": "547",
+ "subscribers": "584",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 119592,
-    "engagedViews": 61716
+    "views": 120308,
+    "engagedViews": 61993
    },
    {
     "country": "PH",
-    "views": 41721,
-    "engagedViews": 21378
+    "views": 41589,
+    "engagedViews": 21247
    },
    {
     "country": "IN",
-    "views": 32235,
-    "engagedViews": 15876
+    "views": 32984,
+    "engagedViews": 16221
    },
    {
     "country": "GB",
-    "views": 14941,
-    "engagedViews": 7943
+    "views": 15129,
+    "engagedViews": 8032
    },
    {
     "country": "ID",
-    "views": 14634,
-    "engagedViews": 7720
+    "views": 14575,
+    "engagedViews": 7731
    },
    {
     "country": "DE",
-    "views": 11246,
-    "engagedViews": 5784
+    "views": 11567,
+    "engagedViews": 5942
    },
    {
     "country": "CA",
-    "views": 9035,
-    "engagedViews": 4807
+    "views": 9056,
+    "engagedViews": 4806
    },
    {
     "country": "MY",
-    "views": 8709,
-    "engagedViews": 4422
+    "views": 8702,
+    "engagedViews": 4405
    },
    {
     "country": "IT",
-    "views": 6359,
-    "engagedViews": 3257
+    "views": 6435,
+    "engagedViews": 3298
    },
    {
     "country": "RO",
-    "views": 5516,
-    "engagedViews": 2596
+    "views": 5670,
+    "engagedViews": 2668
    },
    {
     "country": "BR",
-    "views": 4423,
-    "engagedViews": 2253
+    "views": 4465,
+    "engagedViews": 2284
    },
    {
     "country": "SE",
-    "views": 4228,
-    "engagedViews": 2224
+    "views": 4226,
+    "engagedViews": 2222
    },
    {
     "country": "AU",
-    "views": 4141,
-    "engagedViews": 2216
-   },
-   {
-    "country": "BD",
-    "views": 3938,
-    "engagedViews": 1958
+    "views": 4167,
+    "engagedViews": 2224
    },
    {
     "country": "NL",
-    "views": 3919,
-    "engagedViews": 2007
+    "views": 3958,
+    "engagedViews": 2017
+   },
+   {
+    "country": "VN",
+    "views": 3894,
+    "engagedViews": 1993
    }
   ],
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 205555,
-    "engagedViews": 108609
+    "views": 207077,
+    "engagedViews": 109279
    },
    {
     "deviceType": "TV",
-    "views": 102904,
-    "engagedViews": 45476
+    "views": 103209,
+    "engagedViews": 45556
    },
    {
     "deviceType": "TABLET",
-    "views": 75841,
-    "engagedViews": 42559
+    "views": 76078,
+    "engagedViews": 42618
    },
    {
     "deviceType": "DESKTOP",
-    "views": 14249,
-    "engagedViews": 8444
+    "views": 14826,
+    "engagedViews": 8758
    }
   ],
   "ageGroups": [
    {
     "ageGroup": "age13-17",
-    "viewerPercentage": 15.4
+    "viewerPercentage": 15.5
    },
    {
     "ageGroup": "age18-24",
@@ -113,11 +113,11 @@
    },
    {
     "ageGroup": "age25-34",
-    "viewerPercentage": 24.1
+    "viewerPercentage": 24
    },
    {
     "ageGroup": "age35-44",
-    "viewerPercentage": 35.1
+    "viewerPercentage": 34.9
    },
    {
     "ageGroup": "age45-54",
@@ -134,6 +134,102 @@
   ]
  },
  "videos": [
+  {
+   "id": "IyuOipvTuwI",
+   "title": "12 Countryballs Trapped on a Sinking Island – The Last Island",
+   "published": "2026-12-30T23:08:00Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 222,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
+   "id": "hS04IHUcF78",
+   "title": "Can All 195 Countries Fit on Another Planet?",
+   "published": "2026-12-30T21:21:05Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 435,
+   "publicViews": "180",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
+   "id": "zajsvBlfgK0",
+   "title": "Which Country Can Survive the Heat? 🥵🔥 #countryballs #shorts",
+   "published": "2026-12-30T21:02:14Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 30,
+   "publicViews": "8922",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
+   "id": "Vn0SbC1c0no",
+   "title": "6 Countryballs Trapped Underwater – The Last Airlock",
+   "published": "2026-12-30T19:47:56Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 211,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
   {
    "id": "gt9UDQXgryo",
    "title": "Belgium Moved the Front Door. Now It's a Different Country 🚪 #shorts",
@@ -163,9 +259,11 @@
    "title": "One of These Flags Is Fake. Look Closer 🛂 #shorts",
    "published": "2026-12-30T17:30:28Z",
    "retention": [],
-   "trafficSources": {},
+   "trafficSources": {
+    "EXT_URL": 1
+   },
    "durationSec": 38,
-   "publicViews": "910",
+   "publicViews": "6360",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -186,10 +284,10 @@
    "id": "gtbze9h4sgc",
    "title": "USA vs USSR – The Cuban Missile Crisis | Countryballs",
    "published": "2026-12-30T17:14:53Z",
-   "retentionError": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2020-01-01&endDate=2026-12-30&metrics=audienceWatchRatio%2CrelativeRetentionPerformanc",
+   "retention": [],
    "trafficSources": {},
    "durationSec": 211,
-   "publicViews": "3",
+   "publicViews": "13",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -213,7 +311,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 27,
-   "publicViews": "655",
+   "publicViews": "850",
    "status": {
     "privacyStatus": "private",
     "madeForKids": false,
@@ -237,7 +335,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 424,
-   "publicViews": "1047",
+   "publicViews": "1912",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -261,7 +359,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 39,
-   "publicViews": "950",
+   "publicViews": "1015",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -282,10 +380,11 @@
    "id": "dxE9HAhi4Nk",
    "title": "Kiribati Moved the Date Line and Beat New Zealand 🎆 #shorts",
    "published": "2026-12-29T17:16:08Z",
-   "retention": [],
-   "trafficSources": {},
+   "trafficSources": {
+    "EXT_URL": 2
+   },
    "durationSec": 26,
-   "publicViews": "1009",
+   "publicViews": "1085",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -306,10 +405,9 @@
    "id": "W4HUZjGX3mE",
    "title": "Flashlight Flag Quiz #7: The Flag With No Red, White or Blue 🔦 #shorts",
    "published": "2026-12-29T15:00:11Z",
-   "retention": [],
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "1020",
+   "publicViews": "1039",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -330,8 +428,9 @@
    "id": "_MdEaD-gxWc",
    "title": "The Land Nobody Wants: Two Countries Keep Giving It Away 🏜️ #shorts",
    "published": "2026-12-28T22:13:50Z",
-   "retention": [],
-   "trafficSources": {},
+   "trafficSources": {
+    "EXT_URL": 2
+   },
    "durationSec": 30,
    "publicViews": "2",
    "status": {
@@ -354,12 +453,23 @@
    "id": "FpmPNqKl62U",
    "title": "The Trawler Played a Song Instead of Its Name. Iceland Cut the Net ✂️ #shorts",
    "published": "2026-12-28T17:30:31Z",
-   "retention": [],
+   "views": 946,
+   "engagedViews": 526,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 66.56,
+   "likes": 5,
+   "comments": 1,
+   "subscribersGained": 0,
    "trafficSources": {
+    "SHORTS": 917,
+    "YT_SEARCH": 17,
+    "YT_CHANNEL": 5,
+    "YT_OTHER_PAGE": 4,
+    "EXT_URL": 2,
     "NO_LINK_OTHER": 1
    },
    "durationSec": 32,
-   "publicViews": "1010",
+   "publicViews": "1019",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -374,15 +484,30 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.556
   },
   {
    "id": "ZCN5Sbv4t9A",
    "title": "Two Countries, One Flag: Who Changed It After 1936? 🏅 #shorts",
    "published": "2026-12-28T15:00:22Z",
-   "trafficSources": {},
+   "views": 834,
+   "engagedViews": 385,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 87.25,
+   "likes": 3,
+   "comments": 1,
+   "subscribersGained": 0,
+   "trafficSources": {
+    "SHORTS": 799,
+    "YT_SEARCH": 27,
+    "YT_CHANNEL": 6,
+    "SUBSCRIBER": 1,
+    "YT_OTHER_PAGE": 1,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 21,
-   "publicViews": "1079",
+   "publicViews": "1103",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -397,21 +522,15 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.462
   },
   {
    "id": "Fu2CwJt4HS0",
    "title": "8 Suspects. 9 Cups. Can You Solve It?",
    "published": "2026-12-27T21:04:30Z",
-   "trafficSources": {
-    "RELATED_VIDEO": 10,
-    "SUBSCRIBER": 3,
-    "SHORTS_CONTENT_LINKS": 3,
-    "YT_CHANNEL": 1,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 362,
-   "publicViews": "105",
+   "publicViews": "133",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -432,26 +551,15 @@
    "id": "Inx5OR9_kKU",
    "title": "What If Straight Borders Were Illegal? 📏🚨 #shorts",
    "published": "2026-12-27T19:32:06Z",
-   "views": 31825,
-   "engagedViews": 15176,
-   "averageViewDuration": 26,
-   "averageViewPercentage": 104.44,
-   "likes": 134,
-   "comments": 1,
-   "subscribersGained": 13,
-   "trafficSources": {
-    "SHORTS": 30811,
-    "YT_SEARCH": 751,
-    "YT_OTHER_PAGE": 234,
-    "SUBSCRIBER": 13,
-    "YT_CHANNEL": 11,
-    "EXT_URL": 2,
-    "SOUND_PAGE": 2,
-    "RELATED_VIDEO": 1,
-    "NO_LINK_OTHER": 0
-   },
+   "views": 35898,
+   "engagedViews": 17258,
+   "averageViewDuration": 25,
+   "averageViewPercentage": 103.43,
+   "likes": 149,
+   "comments": 4,
+   "subscribersGained": 15,
    "durationSec": 25,
-   "publicViews": "36652",
+   "publicViews": "37023",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -467,29 +575,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.477
+   "engagedShare": 0.481
   },
   {
    "id": "xIXNKJz19cc",
    "title": "Zoomed In Flag Quiz #5: Tiny Details, Big Meanings 🔎 #shorts",
    "published": "2026-12-27T15:00:07Z",
-   "views": 1231,
-   "engagedViews": 764,
+   "views": 1374,
+   "engagedViews": 839,
    "averageViewDuration": 19,
-   "averageViewPercentage": 71.37,
-   "likes": 9,
+   "averageViewPercentage": 71.4,
+   "likes": 11,
    "comments": 1,
-   "subscribersGained": 1,
-   "trafficSources": {
-    "SHORTS": 1188,
-    "YT_SEARCH": 31,
-    "YT_CHANNEL": 7,
-    "YT_OTHER_PAGE": 3,
-    "SUBSCRIBER": 2,
-    "NO_LINK_OTHER": 0
-   },
+   "subscribersGained": 2,
    "durationSec": 27,
-   "publicViews": "1466",
+   "publicViews": "1482",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -505,30 +605,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.621
+   "engagedShare": 0.611
   },
   {
    "id": "ZpDoXpwFQFo",
    "title": "One Countryball Was Already Infected",
    "published": "2026-12-26T23:12:17Z",
-   "views": 173,
-   "engagedViews": 119,
-   "averageViewDuration": 153,
-   "averageViewPercentage": 31.6,
-   "likes": 3,
+   "views": 257,
+   "engagedViews": 175,
+   "averageViewDuration": 151,
+   "averageViewPercentage": 31.14,
+   "likes": 4,
    "comments": 1,
    "subscribersGained": 1,
-   "trafficSources": {
-    "RELATED_VIDEO": 92,
-    "SUBSCRIBER": 70,
-    "YT_SEARCH": 5,
-    "YT_CHANNEL": 3,
-    "NO_LINK_OTHER": 1,
-    "YT_OTHER_PAGE": 1,
-    "PLAYLIST": 1
-   },
    "durationSec": 487,
-   "publicViews": "374",
+   "publicViews": "436",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -544,21 +635,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.688
+   "engagedShare": 0.681
   },
   {
    "id": "FFYzt0SxmVQ",
    "title": "Everyone Blamed Russia. The Guilty One Was Tiny 🛗 #shorts",
    "published": "2026-12-26T21:17:42Z",
-   "views": 131513,
-   "engagedViews": 61069,
+   "views": 134503,
+   "engagedViews": 62609,
    "averageViewDuration": 28,
-   "averageViewPercentage": 96.54,
-   "likes": 440,
+   "averageViewPercentage": 96.39,
+   "likes": 451,
    "comments": 5,
-   "subscribersGained": 68,
+   "subscribersGained": 70,
    "durationSec": 30,
-   "publicViews": "140324",
+   "publicViews": "140912",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -574,21 +665,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.464
+   "engagedShare": 0.465
   },
   {
    "id": "YgCLiOyUwBU",
    "title": "Flashlight Flag Quiz #6: Every Flag Hides a Reason 🔦 #shorts",
    "published": "2026-12-26T15:00:18Z",
-   "views": 1727,
-   "engagedViews": 846,
+   "views": 1791,
+   "engagedViews": 880,
    "averageViewDuration": 22,
-   "averageViewPercentage": 76.11,
-   "likes": 18,
+   "averageViewPercentage": 75.83,
+   "likes": 19,
    "comments": 7,
    "subscribersGained": 7,
    "durationSec": 30,
-   "publicViews": "1833",
+   "publicViews": "1840",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -604,21 +695,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.49
+   "engagedShare": 0.491
   },
   {
    "id": "wjDDipXnbcY",
    "title": "Turkey Was the Only Country Forgotten by the Future",
    "published": "2026-12-26T13:00:05Z",
-   "views": 186,
-   "engagedViews": 96,
-   "averageViewDuration": 108,
-   "averageViewPercentage": 35.23,
+   "views": 233,
+   "engagedViews": 117,
+   "averageViewDuration": 100,
+   "averageViewPercentage": 32.88,
    "likes": 4,
    "comments": 2,
-   "subscribersGained": 0,
+   "subscribersGained": 1,
    "durationSec": 307,
-   "publicViews": "284",
+   "publicViews": "297",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -634,7 +725,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.516
+   "engagedShare": 0.502
   },
   {
    "id": "LDJqVsKgR70",
@@ -662,15 +753,15 @@
    "id": "P_CJFcCBiLc",
    "title": "Which Country Has the Most Time Zones? 🌍 #shorts",
    "published": "2026-12-25T20:11:41Z",
-   "views": 1021,
-   "engagedViews": 560,
+   "views": 1028,
+   "engagedViews": 565,
    "averageViewDuration": 28,
-   "averageViewPercentage": 61.3,
+   "averageViewPercentage": 61.01,
    "likes": 11,
    "comments": 0,
    "subscribersGained": 1,
    "durationSec": 46,
-   "publicViews": "1031",
+   "publicViews": "1037",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -686,21 +777,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.548
+   "engagedShare": 0.55
   },
   {
    "id": "shMVy8Fk1xY",
    "title": "Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shorts",
    "published": "2026-12-25T20:00:04Z",
-   "views": 1175,
-   "engagedViews": 652,
+   "views": 1186,
+   "engagedViews": 659,
    "averageViewDuration": 18,
-   "averageViewPercentage": 74.84,
+   "averageViewPercentage": 74.51,
    "likes": 3,
    "comments": 3,
    "subscribersGained": 2,
    "durationSec": 25,
-   "publicViews": "1189",
+   "publicViews": "1191",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -716,21 +807,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.555
+   "engagedShare": 0.556
   },
   {
    "id": "A-NmW2gbiNQ",
    "title": "Flag Blitz #3: Christmas Colors Edition – Name All 8 ⚡ #shorts",
    "published": "2026-12-25T15:00:33Z",
-   "views": 1126,
-   "engagedViews": 533,
+   "views": 1162,
+   "engagedViews": 557,
    "averageViewDuration": 21,
-   "averageViewPercentage": 83.96,
+   "averageViewPercentage": 83.54,
    "likes": 5,
    "comments": 2,
    "subscribersGained": 1,
    "durationSec": 26,
-   "publicViews": "1166",
+   "publicViews": "1168",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -746,21 +837,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.473
+   "engagedShare": 0.479
   },
   {
    "id": "85oB_Exfaw8",
    "title": "Zombie Outbreak: Nobody Leaves Exit 13 | Countryballs",
    "published": "2026-12-25T12:52:51Z",
-   "views": 1025,
-   "engagedViews": 840,
-   "averageViewDuration": 79,
-   "averageViewPercentage": 23.41,
-   "likes": 5,
+   "views": 1235,
+   "engagedViews": 1018,
+   "averageViewDuration": 77,
+   "averageViewPercentage": 22.8,
+   "likes": 8,
    "comments": 2,
-   "subscribersGained": 2,
+   "subscribersGained": 5,
    "durationSec": 341,
-   "publicViews": "1509",
+   "publicViews": "1587",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -776,21 +867,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.82
+   "engagedShare": 0.824
   },
   {
    "id": "xSjK2eqssks",
    "title": "Russia Underestimated Japan 😤 #countryballs #shorts",
    "published": "2026-12-25T00:46:33Z",
-   "views": 3296,
-   "engagedViews": 1767,
-   "averageViewDuration": 22,
-   "averageViewPercentage": 78.79,
+   "views": 3379,
+   "engagedViews": 1818,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 78.54,
    "likes": 35,
    "comments": 1,
    "subscribersGained": 8,
    "durationSec": 28,
-   "publicViews": "3402",
+   "publicViews": "3414",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -806,21 +897,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.536
+   "engagedShare": 0.538
   },
   {
    "id": "EnVw6pqWeGs",
    "title": "Flashlight Flag Quiz #5: Can You Name All 3 Flags in the Dark? 🔦 #shorts",
    "published": "2026-12-24T20:00:02Z",
-   "views": 1195,
-   "engagedViews": 570,
+   "views": 1217,
+   "engagedViews": 580,
    "averageViewDuration": 21,
-   "averageViewPercentage": 73.65,
+   "averageViewPercentage": 74.06,
    "likes": 6,
-   "comments": 6,
+   "comments": 7,
    "subscribersGained": 1,
    "durationSec": 29,
-   "publicViews": "1221",
+   "publicViews": "1226",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -842,15 +933,15 @@
    "id": "HEyvy3MitNU",
    "title": "Zoomed In Flag Quiz #3: One Tiny Piece – Can You Name It? 🔎 #shorts",
    "published": "2026-12-24T15:00:14Z",
-   "views": 1294,
-   "engagedViews": 730,
+   "views": 1301,
+   "engagedViews": 735,
    "averageViewDuration": 15,
-   "averageViewPercentage": 59.77,
+   "averageViewPercentage": 59.81000000000001,
    "likes": 5,
    "comments": 1,
    "subscribersGained": 1,
    "durationSec": 26,
-   "publicViews": "1303",
+   "publicViews": "1306",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -866,21 +957,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.564
+   "engagedShare": 0.565
   },
   {
    "id": "22t97q2u8gU",
    "title": "Flag Quiz: Which Color Is Wrong? #9 Spot the Real India 🎨 #shorts",
    "published": "2026-12-24T11:00:37Z",
-   "views": 2331,
-   "engagedViews": 1244,
+   "views": 2333,
+   "engagedViews": 1246,
    "averageViewDuration": 23,
-   "averageViewPercentage": 89.15,
+   "averageViewPercentage": 89.06,
    "likes": 27,
    "comments": 3,
    "subscribersGained": 6,
    "durationSec": 26,
-   "publicViews": "2340",
+   "publicViews": "2343",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -902,7 +993,7 @@
    "id": "ncSAwAgkl1M",
    "title": "Flag Blitz #2: How Many of These 8 Flags Can You Name? ⚡ #shorts",
    "published": "2026-12-23T20:00:08Z",
-   "views": 1079,
+   "views": 1080,
    "engagedViews": 498,
    "averageViewDuration": 21,
    "averageViewPercentage": 82.91,
@@ -910,7 +1001,7 @@
    "comments": 2,
    "subscribersGained": 0,
    "durationSec": 26,
-   "publicViews": "1082",
+   "publicViews": "1085",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -926,21 +1017,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.462
+   "engagedShare": 0.461
   },
   {
    "id": "K1DlzdlBElQ",
    "title": "Flashlight Flag Quiz #4: Who's Hiding in the Dark? 🔦 #shorts",
    "published": "2026-12-23T15:00:37Z",
-   "views": 1283,
-   "engagedViews": 638,
+   "views": 1284,
+   "engagedViews": 639,
    "averageViewDuration": 22,
-   "averageViewPercentage": 75.53,
+   "averageViewPercentage": 75.47,
    "likes": 12,
    "comments": 8,
    "subscribersGained": 3,
    "durationSec": 30,
-   "publicViews": "1286",
+   "publicViews": "1287",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -956,13 +1047,13 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.497
+   "engagedShare": 0.498
   },
   {
    "id": "dQJJZAab2E4",
    "title": "Missing Symbol Flag Quiz #16: Spot the Real Brazil – Only Flag Experts Get 4/4 🔍 #shorts",
    "published": "2026-12-23T11:00:00Z",
-   "views": 1930,
+   "views": 1932,
    "engagedViews": 1054,
    "averageViewDuration": 22,
    "averageViewPercentage": 81.42,
@@ -970,7 +1061,7 @@
    "comments": 1,
    "subscribersGained": 1,
    "durationSec": 28,
-   "publicViews": "1934",
+   "publicViews": "1935",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -992,7 +1083,7 @@
    "id": "vyUZVMhTimo",
    "title": "Zoomed In Flag Quiz #2: Can You Guess It Before It Zooms Out? 🔎 #shorts",
    "published": "2026-12-22T20:00:25Z",
-   "views": 1369,
+   "views": 1370,
    "engagedViews": 778,
    "averageViewDuration": 20,
    "averageViewPercentage": 85.47,
@@ -1000,7 +1091,7 @@
    "comments": 2,
    "subscribersGained": 0,
    "durationSec": 24,
-   "publicViews": "1371",
+   "publicViews": "1372",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1022,7 +1113,7 @@
    "id": "jJ2zCTDHjvk",
    "title": "Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡ #shorts",
    "published": "2026-12-22T15:00:05Z",
-   "views": 1308,
+   "views": 1309,
    "engagedViews": 560,
    "averageViewDuration": 23,
    "averageViewPercentage": 85.72,
@@ -1030,7 +1121,7 @@
    "comments": 2,
    "subscribersGained": 0,
    "durationSec": 27,
-   "publicViews": "1310",
+   "publicViews": "1311",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1052,15 +1143,15 @@
    "id": "8jc0qoj5INY",
    "title": "Upside Down Flag Quiz #11: Spot the Real South Korea – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-22T11:00:29Z",
-   "views": 7542,
-   "engagedViews": 3780,
+   "views": 7548,
+   "engagedViews": 3781,
    "averageViewDuration": 24,
    "averageViewPercentage": 94.03,
    "likes": 48,
    "comments": 1,
    "subscribersGained": 15,
    "durationSec": 26,
-   "publicViews": "7552",
+   "publicViews": "7554",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1082,7 +1173,7 @@
    "id": "5kgLbuR4Gug",
    "title": "Flashlight Flag Quiz #3: Can You Name All 3 Flags in the Dark? 🔦 #shorts",
    "published": "2026-12-21T20:00:37Z",
-   "views": 1488,
+   "views": 1489,
    "engagedViews": 826,
    "averageViewDuration": 23,
    "averageViewPercentage": 81.29,
@@ -1090,7 +1181,7 @@
    "comments": 6,
    "subscribersGained": 5,
    "durationSec": 29,
-   "publicViews": "1492",
+   "publicViews": "1493",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1112,15 +1203,15 @@
    "id": "UKNcvvbmyJ8",
    "title": "Zoomed In Flag Quiz #1: Can You Guess It Before It Zooms Out? 🔎 #shorts",
    "published": "2026-12-21T15:00:18Z",
-   "views": 2850,
-   "engagedViews": 1665,
+   "views": 2853,
+   "engagedViews": 1667,
    "averageViewDuration": 19,
-   "averageViewPercentage": 84.4,
+   "averageViewPercentage": 84.37,
    "likes": 6,
    "comments": 2,
    "subscribersGained": 1,
    "durationSec": 23,
-   "publicViews": "2856",
+   "publicViews": "2858",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1142,15 +1233,15 @@
    "id": "OiFEtalC9no",
    "title": "Flag Quiz #25: Which One Is the Netherlands? First to 4/4 Wins 🌍 #shorts",
    "published": "2026-12-21T11:00:40Z",
-   "views": 1398,
-   "engagedViews": 749,
+   "views": 1401,
+   "engagedViews": 750,
    "averageViewDuration": 20,
-   "averageViewPercentage": 78.68,
+   "averageViewPercentage": 78.67,
    "likes": 8,
    "comments": 2,
    "subscribersGained": 1,
    "durationSec": 26,
-   "publicViews": "1403",
+   "publicViews": "1405",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1166,21 +1257,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.536
+   "engagedShare": 0.535
   },
   {
    "id": "42CnElsTy8g",
    "title": "Flag Quiz #24: Which One Is Romania? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-20T20:00:08Z",
-   "views": 3602,
-   "engagedViews": 2087,
+   "views": 3606,
+   "engagedViews": 2090,
    "averageViewDuration": 21,
-   "averageViewPercentage": 84.23,
-   "likes": 27,
+   "averageViewPercentage": 84.18,
+   "likes": 28,
    "comments": 4,
    "subscribersGained": 3,
    "durationSec": 26,
-   "publicViews": "3612",
+   "publicViews": "3616",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1196,21 +1287,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.579
+   "engagedShare": 0.58
   },
   {
    "id": "xf48vaNLbWw",
    "title": "Flag Quiz: Which Color Is Wrong? #8 Spot the Real Jamaica 🎨 #shorts",
    "published": "2026-12-20T15:00:18Z",
-   "views": 3119,
-   "engagedViews": 1610,
+   "views": 3125,
+   "engagedViews": 1615,
    "averageViewDuration": 25,
-   "averageViewPercentage": 96.93,
+   "averageViewPercentage": 96.76,
    "likes": 15,
    "comments": 2,
    "subscribersGained": 1,
    "durationSec": 26,
-   "publicViews": "3127",
+   "publicViews": "3128",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1226,21 +1317,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.516
+   "engagedShare": 0.517
   },
   {
    "id": "qBtK6hpTQKY",
    "title": "Upside Down Flag Quiz #10: Spot the Real Australia – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-20T11:00:29Z",
-   "views": 2436,
-   "engagedViews": 1255,
+   "views": 2439,
+   "engagedViews": 1256,
    "averageViewDuration": 24,
    "averageViewPercentage": 84.28,
    "likes": 10,
    "comments": 1,
    "subscribersGained": 3,
    "durationSec": 29,
-   "publicViews": "2439",
+   "publicViews": "2441",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1270,7 +1361,7 @@
    "comments": 1,
    "subscribersGained": 4,
    "durationSec": 27,
-   "publicViews": "2571",
+   "publicViews": "2572",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1300,7 +1391,7 @@
    "comments": 2,
    "subscribersGained": 1,
    "durationSec": 28,
-   "publicViews": "1426",
+   "publicViews": "1427",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1412,7 +1503,7 @@
    "id": "aqrJ93o9ovE",
    "title": "Upside Down Flag Quiz #9: Spot the Real Turkey – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-18T11:00:06Z",
-   "views": 2611,
+   "views": 2612,
    "engagedViews": 1384,
    "averageViewDuration": 23,
    "averageViewPercentage": 85.28,
@@ -1531,41 +1622,6 @@
   {
    "id": "fgOksFjoaNY",
    "title": "Real or Fake Flag? #16 Spot the Real Vatican City – You Asked for It 🧐 #shorts",
-   "published": "2026-12-16T20:00:28Z"
-  },
-  {
-   "id": "rYevEYa9hp0",
-   "title": "Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerland 🎨 #shorts",
-   "published": "2026-12-16T15:00:01Z",
-   "views": 2744,
-   "engagedViews": 1371,
-   "averageViewDuration": 23,
-   "averageViewPercentage": 88.88,
-   "likes": 14,
-   "comments": 2,
-   "subscribersGained": 4,
-   "durationSec": 27,
-   "publicViews": "2746",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.5
-  },
-  {
-   "id": "fgOksFjoaNY",
-   "title": "Real or Fake Flag? #16 Spot the Real Vatican City – You Asked for It 🧐 #shorts",
    "published": "2026-12-16T20:00:28Z",
    "views": 1191,
    "engagedViews": 658,
@@ -1594,18 +1650,18 @@
    "engagedShare": 0.552
   },
   {
-   "id": "0qQgXuCo-u4",
-   "title": "Countryballs vs. a Christmas Zombie Apocalypse!",
-   "published": "2026-12-16T14:00:26Z",
-   "views": 4557,
-   "engagedViews": 3271,
-   "averageViewDuration": 108,
-   "averageViewPercentage": 24.92,
-   "likes": 18,
-   "comments": 1,
-   "subscribersGained": 12,
-   "durationSec": 435,
-   "publicViews": "4768",
+   "id": "rYevEYa9hp0",
+   "title": "Flag Quiz: Which Color Is Wrong? #6 Spot the Real Switzerland 🎨 #shorts",
+   "published": "2026-12-16T15:00:01Z",
+   "views": 2745,
+   "engagedViews": 1372,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 88.84,
+   "likes": 14,
+   "comments": 2,
+   "subscribersGained": 4,
+   "durationSec": 27,
+   "publicViews": "2746",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1621,16 +1677,76 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.718
+   "engagedShare": 0.5
+  },
+  {
+   "id": "0qQgXuCo-u4",
+   "title": "Countryballs vs. a Christmas Zombie Apocalypse!",
+   "published": "2026-12-16T14:00:26Z",
+   "views": 4672,
+   "engagedViews": 3361,
+   "averageViewDuration": 108,
+   "averageViewPercentage": 25.05,
+   "likes": 19,
+   "comments": 1,
+   "subscribersGained": 12,
+   "durationSec": 435,
+   "publicViews": "4800",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   },
+   "engagedShare": 0.719
+  },
+  {
+   "id": "ycbWSBMX79g",
+   "title": "Upside Down Flag Quiz #8: Spot the Real Finland – Can You Get 4/4? 🙃 #shorts",
+   "published": "2026-12-16T11:00:25Z",
+   "views": 1353,
+   "engagedViews": 721,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 75.67,
+   "likes": 8,
+   "comments": 2,
+   "subscribersGained": 1,
+   "durationSec": 28,
+   "publicViews": "1353",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   },
+   "engagedShare": 0.533
   },
   {
    "id": "Xmm1NqEHcT4",
    "title": "Countryballs vs. a Roller Coaster in a Storm!",
    "published": "2026-12-15T20:47:20Z",
-   "views": 524,
-   "engagedViews": 378,
-   "averageViewDuration": 71,
-   "averageViewPercentage": 23.67,
+   "views": 527,
+   "engagedViews": 381,
+   "averageViewDuration": 72,
+   "averageViewPercentage": 23.77,
    "likes": 3,
    "comments": 0,
    "subscribersGained": 1,
@@ -1651,7 +1767,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.721
+   "engagedShare": 0.723
   },
   {
    "id": "zxnDreVuU-I",
@@ -1717,10 +1833,10 @@
    "id": "SZ25amnjLUY",
    "title": "Flag Quiz #21: Which One Is Cuba? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-15T11:00:25Z",
-   "views": 1495,
-   "engagedViews": 814,
+   "views": 1496,
+   "engagedViews": 815,
    "averageViewDuration": 21,
-   "averageViewPercentage": 81.25,
+   "averageViewPercentage": 81.27,
    "likes": 7,
    "comments": 1,
    "subscribersGained": 0,
@@ -1741,7 +1857,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.544
+   "engagedShare": 0.545
   },
   {
    "id": "ofKr06aBXm8",
@@ -1837,10 +1953,10 @@
    "id": "dEtOLyw_E18",
    "title": "Missing Symbol Flag Quiz #12: Spot the Real Somalia – Can You Get 4/4? 🔍 #shorts",
    "published": "2026-12-13T20:00:18Z",
-   "views": 1988,
-   "engagedViews": 1079,
+   "views": 1989,
+   "engagedViews": 1080,
    "averageViewDuration": 23,
-   "averageViewPercentage": 86.07,
+   "averageViewPercentage": 85.99,
    "likes": 7,
    "comments": 1,
    "subscribersGained": 3,
@@ -1897,7 +2013,7 @@
    "id": "jjG00DI7Mug",
    "title": "Flag Quiz #20: Which One Is Malta? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-13T11:00:30Z",
-   "views": 4290,
+   "views": 4291,
    "engagedViews": 2265,
    "averageViewDuration": 22,
    "averageViewPercentage": 87.85,
@@ -1927,15 +2043,15 @@
    "id": "XT-ncfSAjTI",
    "title": "12 Countryballs vs a Sinking Cruise Ship — Only 6 Seats!",
    "published": "2026-12-12T22:19:17Z",
-   "views": 2382,
-   "engagedViews": 1927,
-   "averageViewDuration": 86,
-   "averageViewPercentage": 20.45,
-   "likes": 10,
+   "views": 2402,
+   "engagedViews": 1945,
+   "averageViewDuration": 87,
+   "averageViewPercentage": 20.66,
+   "likes": 11,
    "comments": 1,
    "subscribersGained": 2,
    "durationSec": 423,
-   "publicViews": "2415",
+   "publicViews": "2417",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1951,7 +2067,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.809
+   "engagedShare": 0.81
   },
   {
    "id": "WCGLbPpnjLw",
@@ -2047,10 +2163,10 @@
    "id": "YcwqbfpU-oM",
    "title": "Missing Symbol Flag Quiz #11: Spot the Real Philippines – Can You Get 4/4? 🔍 #shorts",
    "published": "2026-12-11T20:00:35Z",
-   "views": 4581,
-   "engagedViews": 2371,
+   "views": 4582,
+   "engagedViews": 2372,
    "averageViewDuration": 24,
-   "averageViewPercentage": 93.25,
+   "averageViewPercentage": 93.23,
    "likes": 27,
    "comments": 4,
    "subscribersGained": 6,
@@ -2085,7 +2201,7 @@
    "comments": 6,
    "subscribersGained": 8,
    "durationSec": 26,
-   "publicViews": "14279",
+   "publicViews": "14278",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2107,10 +2223,10 @@
    "id": "zqtEgqI4m-g",
    "title": "How a Dinner Bill Started a Trade War",
    "published": "2026-12-11T11:18:39Z",
-   "views": 426,
-   "engagedViews": 318,
+   "views": 429,
+   "engagedViews": 320,
    "averageViewDuration": 81,
-   "averageViewPercentage": 26.11,
+   "averageViewPercentage": 26.090000000000003,
    "likes": 5,
    "comments": 1,
    "subscribersGained": 3,
@@ -2287,8 +2403,8 @@
    "id": "TB08SPmIJ0c",
    "title": "Guess the Flag by Visual Illusion 🌍 | 53 Flags From Easy to Impossible",
    "published": "2026-12-09T20:30:59Z",
-   "views": 251,
-   "engagedViews": 215,
+   "views": 253,
+   "engagedViews": 216,
    "averageViewDuration": 97,
    "averageViewPercentage": 20.73,
    "likes": 1,
@@ -2311,13 +2427,13 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.857
+   "engagedShare": 0.854
   },
   {
    "id": "Zd0TLx5-ehA",
    "title": "Can You Guess All 5 Flags Without Their Symbols? 🌍 #shorts  #quiz #countryballs #geography #flagquiz",
    "published": "2026-12-09T20:18:46Z",
-   "views": 1229,
+   "views": 1230,
    "engagedViews": 558,
    "averageViewDuration": 22,
    "averageViewPercentage": 69.35,
@@ -2527,10 +2643,10 @@
    "id": "u3em-PQZx_U",
    "title": "Upside Down Flag Quiz #5: Spot the Real Spain 🙃 #shorts",
    "published": "2026-12-07T20:00:33Z",
-   "views": 3744,
-   "engagedViews": 2204,
+   "views": 3745,
+   "engagedViews": 2205,
    "averageViewDuration": 26,
-   "averageViewPercentage": 85.5,
+   "averageViewPercentage": 85.51,
    "likes": 35,
    "comments": 3,
    "subscribersGained": 6,
@@ -2587,10 +2703,10 @@
    "id": "-3u73GL9nC4",
    "title": "Guess the Flag Quiz: Spot the Missing Symbol – 50 Rounds 🔍",
    "published": "2026-12-07T13:00:29Z",
-   "views": 262,
-   "engagedViews": 173,
+   "views": 263,
+   "engagedViews": 174,
    "averageViewDuration": 103,
-   "averageViewPercentage": 17.95,
+   "averageViewPercentage": 17.85,
    "likes": 1,
    "comments": 1,
    "subscribersGained": 1,
@@ -2611,7 +2727,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.66
+   "engagedShare": 0.662
   },
   {
    "id": "375F9yrOa6c",
@@ -2677,8 +2793,8 @@
    "id": "_8Au-PDBN10",
    "title": "Upside Down Flag Quiz #4: Spot the Real Germany 🙃 #shorts",
    "published": "2026-12-06T14:00:07Z",
-   "views": 10502,
-   "engagedViews": 5633,
+   "views": 10505,
+   "engagedViews": 5635,
    "averageViewDuration": 25,
    "averageViewPercentage": 89.52,
    "likes": 163,
@@ -2805,7 +2921,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 327,
-   "publicViews": "226",
+   "publicViews": "229",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2827,10 +2943,10 @@
    "id": "vDtHr1pinuk",
    "title": "Flag Quiz #13: Which One Is Finland? The Last One Is Brutal 🌍 #shorts",
    "published": "2026-12-05T11:00:13Z",
-   "views": 7789,
-   "engagedViews": 4112,
+   "views": 7791,
+   "engagedViews": 4113,
    "averageViewDuration": 24,
-   "averageViewPercentage": 85.59,
+   "averageViewPercentage": 85.6,
    "likes": 55,
    "comments": 5,
    "subscribersGained": 11,
@@ -2857,10 +2973,10 @@
    "id": "ODM1z5KXqKk",
    "title": "Flashlight Flag Quiz #1: Who's Hiding in the Dark? 🔦 #shorts",
    "published": "2026-12-04T17:00:15Z",
-   "views": 2508,
-   "engagedViews": 1540,
+   "views": 2509,
+   "engagedViews": 1541,
    "averageViewDuration": 34,
-   "averageViewPercentage": 69.88,
+   "averageViewPercentage": 69.9,
    "likes": 25,
    "comments": 7,
    "subscribersGained": 7,
@@ -2887,8 +3003,8 @@
    "id": "Tn6RWpit3DU",
    "title": "Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts",
    "published": "2026-12-04T14:00:01Z",
-   "views": 8617,
-   "engagedViews": 4460,
+   "views": 8619,
+   "engagedViews": 4461,
    "averageViewDuration": 29,
    "averageViewPercentage": 97.5,
    "likes": 56,
@@ -2942,126 +3058,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.561
-  },
-  {
-   "id": "tChQfm0xfNE",
-   "title": "Real or Fake Flag? #9 Can You Spot the Real New Zealand? 🧐 #shorts",
-   "published": "2026-12-03T20:00:28Z",
-   "views": 1515,
-   "engagedViews": 847,
-   "averageViewDuration": 21,
-   "averageViewPercentage": 73.15,
-   "likes": 21,
-   "comments": 2,
-   "subscribersGained": 2,
-   "durationSec": 29,
-   "publicViews": "1515",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.559
-  },
-  {
-   "id": "7E8TvDymzbg",
-   "title": "Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts",
-   "published": "2026-12-03T17:00:06Z",
-   "views": 8271,
-   "engagedViews": 4690,
-   "averageViewDuration": 26,
-   "averageViewPercentage": 92.23,
-   "likes": 66,
-   "comments": 5,
-   "subscribersGained": 16,
-   "durationSec": 29,
-   "publicViews": "8271",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.567
-  },
-  {
-   "id": "gBT-go8jH8M",
-   "title": "Flag Quiz: 100 Flags in 3 Seconds – Can You Get 80? 🌍",
-   "published": "2026-12-03T13:00:20Z",
-   "views": 198,
-   "engagedViews": 156,
-   "averageViewDuration": 128,
-   "averageViewPercentage": 19.91,
-   "likes": 3,
-   "comments": 1,
-   "subscribersGained": 1,
-   "durationSec": 644,
-   "publicViews": "199",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.788
-  },
-  {
-   "id": "OWqjZvc-uUY",
-   "title": "Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts",
-   "published": "2026-12-03T11:00:05Z",
-   "views": 8476,
-   "engagedViews": 4631,
-   "averageViewDuration": 26,
-   "averageViewPercentage": 89.66,
-   "likes": 78,
-   "comments": 6,
-   "subscribersGained": 18,
-   "durationSec": 30,
-   "publicViews": "8478",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.546
   }
  ]
 }
