@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-30T19:56",
+ "fetched": "2026-12-31T13:08",
  "channel": "WILDLY TRUE",
- "subscribers": "67",
+ "subscribers": "66",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 11407,
-    "engagedViews": 5027
+    "views": 11196,
+    "engagedViews": 4959
    },
    {
     "country": "PH",
@@ -16,8 +16,8 @@
    },
    {
     "country": "GB",
-    "views": 544,
-    "engagedViews": 236
+    "views": 427,
+    "engagedViews": 187
    },
    {
     "country": "ID",
@@ -31,8 +31,8 @@
    },
    {
     "country": "DE",
-    "views": 307,
-    "engagedViews": 142
+    "views": 283,
+    "engagedViews": 130
    },
    {
     "country": "CA",
@@ -55,11 +55,6 @@
     "engagedViews": 70
    },
    {
-    "country": "ZA",
-    "views": 102,
-    "engagedViews": 43
-   },
-   {
     "country": "AU",
     "views": 98,
     "engagedViews": 50
@@ -78,50 +73,55 @@
     "country": "BR",
     "views": 75,
     "engagedViews": 34
+   },
+   {
+    "country": "ZA",
+    "views": 74,
+    "engagedViews": 32
    }
   ],
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 15972,
-    "engagedViews": 6229
+    "views": 15607,
+    "engagedViews": 6109
    },
    {
     "deviceType": "TABLET",
-    "views": 2968,
-    "engagedViews": 1286
+    "views": 2813,
+    "engagedViews": 1244
    },
    {
     "deviceType": "TV",
-    "views": 2556,
-    "engagedViews": 1260
+    "views": 2431,
+    "engagedViews": 1195
    },
    {
     "deviceType": "DESKTOP",
-    "views": 885,
-    "engagedViews": 465
+    "views": 850,
+    "engagedViews": 451
    }
   ],
   "ageGroups": [
    {
     "ageGroup": "age13-17",
-    "viewerPercentage": 21.9
+    "viewerPercentage": 21.8
    },
    {
     "ageGroup": "age18-24",
-    "viewerPercentage": 7.6
+    "viewerPercentage": 7.9
    },
    {
     "ageGroup": "age25-34",
-    "viewerPercentage": 28
+    "viewerPercentage": 28.3
    },
    {
     "ageGroup": "age35-44",
-    "viewerPercentage": 29.6
+    "viewerPercentage": 29.3
    },
    {
     "ageGroup": "age45-54",
-    "viewerPercentage": 12.5
+    "viewerPercentage": 12.3
    },
    {
     "ageGroup": "age55-64",
@@ -130,6 +130,54 @@
   ]
  },
  "videos": [
+  {
+   "id": "BFJzkW5Y3tY",
+   "title": "This Calculator Runs on Lamp Light. Some Only Pretend 🧮💡 #shorts",
+   "published": "2026-12-30T20:18:47Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 44,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
+   "id": "PqdMG9k6dNA",
+   "title": "This Road Has No Eyes. It Feels Your Metal 🚦🧲 #shorts",
+   "published": "2026-12-30T20:00:02Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 44,
+   "publicViews": "979",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
   {
    "id": "W1VLXr5y4nQ",
    "title": "A Storm Pulled Her Higher Than Everest. She Was Asleep ⛈️ #shorts",
@@ -185,7 +233,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 28,
-   "publicViews": "601",
+   "publicViews": "949",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -209,7 +257,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 47,
-   "publicViews": "617",
+   "publicViews": "697",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -233,7 +281,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 23,
-   "publicViews": "876",
+   "publicViews": "1170",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -257,7 +305,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 33,
-   "publicViews": "314",
+   "publicViews": "346",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -305,7 +353,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 45,
-   "publicViews": "1103",
+   "publicViews": "1107",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -326,7 +374,6 @@
    "id": "fZqLCpYBu6M",
    "title": "Hail Rings Are Not a Count of Elevator Rides 🧊🧅 #shorts",
    "published": "2026-12-28T22:51:51Z",
-   "retention": [],
    "trafficSources": {},
    "durationSec": 51,
    "publicViews": "0",
@@ -350,7 +397,6 @@
    "id": "mid4ma1x4qk",
    "title": "This Road Stud Washes Its Own Eyes 👀 #shorts",
    "published": "2026-12-28T22:13:54Z",
-   "retention": [],
    "trafficSources": {},
    "durationSec": 36,
    "publicViews": "0",
@@ -374,9 +420,22 @@
    "id": "nwQ1NMtimEk",
    "title": "Snowflake Arms Never Talk, Yet They Grow Alike ❄️ #shorts",
    "published": "2026-12-28T20:00:14Z",
-   "trafficSources": {},
+   "views": 383,
+   "engagedViews": 226,
+   "averageViewDuration": 23,
+   "averageViewPercentage": 55.04,
+   "likes": 4,
+   "comments": 0,
+   "subscribersGained": 0,
+   "trafficSources": {
+    "SHORTS": 369,
+    "YT_SEARCH": 11,
+    "EXT_URL": 2,
+    "YT_OTHER_PAGE": 1,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 42,
-   "publicViews": "458",
+   "publicViews": "493",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -391,15 +450,29 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.59
   },
   {
    "id": "89JWUkA6cZs",
    "title": "Pokémon Had a Different Name First. It Was Already Taken. 🎒 #shorts",
    "published": "2026-12-28T17:00:14Z",
-   "trafficSources": {},
+   "views": 135,
+   "engagedViews": 37,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 85.42,
+   "likes": 1,
+   "comments": 1,
+   "subscribersGained": 0,
+   "trafficSources": {
+    "SHORTS": 126,
+    "YT_SEARCH": 7,
+    "YT_OTHER_PAGE": 1,
+    "EXT_URL": 1,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 23,
-   "publicViews": "223",
+   "publicViews": "225",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -414,13 +487,24 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.274
   },
   {
    "id": "_CDd0w2qieY",
    "title": "Fire Sprinklers Don't All Go Off. A Tiny Glass Decides 🔥💧 #shorts",
    "published": "2026-12-28T14:00:28Z",
-   "trafficSources": {},
+   "views": 42,
+   "engagedViews": 21,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 49,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "trafficSources": {
+    "SHORTS": 40,
+    "YT_SEARCH": 2
+   },
    "durationSec": 41,
    "publicViews": "54",
    "status": {
@@ -437,25 +521,20 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.5
   },
   {
    "id": "Xg6-af9Z4lE",
    "title": "How a Gas Pump Knows When to Stop ⛽ #shorts",
    "published": "2026-12-27T21:50:34Z",
-   "views": 1025,
-   "engagedViews": 525,
+   "views": 1033,
+   "engagedViews": 528,
    "averageViewDuration": 31,
-   "averageViewPercentage": 69.69,
+   "averageViewPercentage": 70.18,
    "likes": 17,
    "comments": 1,
    "subscribersGained": 3,
-   "trafficSources": {
-    "SHORTS": 997,
-    "YT_OTHER_PAGE": 15,
-    "YT_SEARCH": 13,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 45,
    "publicViews": "1030",
    "status": {
@@ -473,39 +552,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.512
-  },
-  {
-   "id": "PqdMG9k6dNA",
-   "title": "This Road Has No Eyes. It Feels Your Metal 🚦🧲 #shorts",
-   "published": "2026-12-27T21:23:31Z",
-   "trafficSources": {},
-   "durationSec": 44,
-   "publicViews": "0",
-   "status": {
-    "privacyStatus": "private",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   }
+   "engagedShare": 0.511
   },
   {
    "id": "93gV7rFkSdw",
    "title": "The Teddy Bear Is Named After a Real Hunting Trip 🧸 #shorts",
    "published": "2026-12-27T17:00:32Z",
-   "views": 41,
-   "engagedViews": 18,
-   "averageViewDuration": 19,
-   "averageViewPercentage": 62.95,
+   "views": 47,
+   "engagedViews": 22,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 57.26,
    "likes": 0,
    "comments": 1,
    "subscribersGained": 0,
@@ -526,21 +582,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.439
+   "engagedShare": 0.468
   },
   {
    "id": "I96E42aygco",
    "title": "Your Bank Card Is Dead Until You Tap It 💳⚡ #shorts",
    "published": "2026-12-27T14:00:19Z",
-   "views": 309,
-   "engagedViews": 183,
+   "views": 343,
+   "engagedViews": 199,
    "averageViewDuration": 25,
-   "averageViewPercentage": 52.38,
-   "likes": 5,
+   "averageViewPercentage": 52.39,
+   "likes": 6,
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 48,
-   "publicViews": "349",
+   "publicViews": "348",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -556,14 +612,14 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.592
+   "engagedShare": 0.58
   },
   {
    "id": "rqTtPMfgyXk",
    "title": "Popcorn Grows a Leg, Then Does a 490° Flip 🍿 #shorts",
    "published": "2026-12-26T20:00:10Z",
-   "views": 1128,
-   "engagedViews": 580,
+   "views": 1118,
+   "engagedViews": 578,
    "averageViewDuration": 31,
    "averageViewPercentage": 78.79,
    "likes": 6,
@@ -586,21 +642,21 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.514
+   "engagedShare": 0.517
   },
   {
    "id": "gwPzKU6EFbc",
    "title": "Google Was First Called Something Really Weird 🔍 #shorts",
    "published": "2026-12-26T17:00:29Z",
-   "views": 84,
-   "engagedViews": 33,
-   "averageViewDuration": 10,
-   "averageViewPercentage": 39.05,
+   "views": 92,
+   "engagedViews": 37,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 38.45,
    "likes": 2,
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 26,
-   "publicViews": "95",
+   "publicViews": "96",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -616,17 +672,17 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.393
+   "engagedShare": 0.402
   },
   {
    "id": "TdKSPF5Jal0",
    "title": "You Can Boil It. The Crystals Inside Just Hide 🧊🔥 #shorts",
    "published": "2026-12-26T14:00:13Z",
-   "views": 961,
-   "engagedViews": 549,
+   "views": 992,
+   "engagedViews": 567,
    "averageViewDuration": 29,
-   "averageViewPercentage": 62.29,
-   "likes": 15,
+   "averageViewPercentage": 61.95,
+   "likes": 16,
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 47,
@@ -646,7 +702,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.571
+   "engagedShare": 0.572
   },
   {
    "id": "iOlnmxY_vkI",
@@ -704,7 +760,7 @@
    "id": "cOclG32a5m4",
    "title": "Atari's Name Is a Warning From a Much Older Game ⚫ #shorts",
    "published": "2026-12-25T17:00:38Z",
-   "views": 315,
+   "views": 316,
    "engagedViews": 122,
    "averageViewDuration": 13,
    "averageViewPercentage": 50.5,
@@ -712,7 +768,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 26,
-   "publicViews": "316",
+   "publicViews": "320",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -728,14 +784,14 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.387
+   "engagedShare": 0.386
   },
   {
    "id": "TJXvpfVlOO0",
    "title": "What If the Sun Vanished? You'd Have 8 Minutes. ☀️ #shorts",
    "published": "2026-12-24T17:00:12Z",
-   "views": 1475,
-   "engagedViews": 679,
+   "views": 1473,
+   "engagedViews": 678,
    "averageViewDuration": 28,
    "averageViewPercentage": 94.54,
    "likes": 3,
@@ -764,7 +820,7 @@
    "id": "N6Ns5Wm8m5c",
    "title": "SEGA's Name Started on Military Bases 🎮 #shorts",
    "published": "2026-12-23T17:00:14Z",
-   "views": 88,
+   "views": 89,
    "engagedViews": 25,
    "averageViewDuration": 16,
    "averageViewPercentage": 61.6,
@@ -788,7 +844,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.284
+   "engagedShare": 0.281
   },
   {
    "id": "zZLD_0asras",
@@ -824,7 +880,7 @@
    "id": "UP9-kkVjgiw",
    "title": "Tetris Is Named After a Number and a Sport 🧱 #shorts",
    "published": "2026-12-21T17:00:02Z",
-   "views": 14,
+   "views": 15,
    "engagedViews": 5,
    "averageViewDuration": 12,
    "averageViewPercentage": 49.98,
@@ -848,7 +904,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.357
+   "engagedShare": 0.333
   },
   {
    "id": "WcEE8izzxfg",
@@ -1034,7 +1090,7 @@
    "id": "wERHK_iYhBM",
    "title": "Sonic Is Blue Because of Sega's Own Logo 💙 #shorts",
    "published": "2026-12-15T17:00:11Z",
-   "views": 672,
+   "views": 673,
    "engagedViews": 180,
    "averageViewDuration": 47,
    "averageViewPercentage": 164.95,
@@ -1058,7 +1114,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.268
+   "engagedShare": 0.267
   },
   {
    "id": "Xi-6QAB7WvM",
@@ -1664,10 +1720,10 @@
    "id": "w8feMmrJZ9g",
    "title": "This Bird Collects Blue Objects for an Audience #shorts",
    "published": "2026-11-01T13:26:42Z",
-   "views": 764,
-   "engagedViews": 237,
+   "views": 765,
+   "engagedViews": 238,
    "averageViewDuration": 37,
-   "averageViewPercentage": 117.68,
+   "averageViewPercentage": 117.24,
    "likes": 13,
    "comments": 0,
    "subscribersGained": 1,
@@ -1688,16 +1744,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.31
+   "engagedShare": 0.311
   },
   {
    "id": "7bfUY-R0l_0",
    "title": "This Bridge Collapsed. The Only Victim Was a Dog. #shorts",
    "published": "2026-10-15T19:01:24Z",
-   "views": 152,
-   "engagedViews": 82,
+   "views": 154,
+   "engagedViews": 83,
    "averageViewDuration": 20,
-   "averageViewPercentage": 75.49,
+   "averageViewPercentage": 75.86,
    "likes": 1,
    "comments": 1,
    "subscribersGained": 0,
@@ -3009,36 +3065,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.272
-  },
-  {
-   "id": "j6n-BTooczU",
-   "title": "Roblox in 2006 vs 2026… Then THIS Happened 😳 #shorts",
-   "published": "2026-09-24T21:20:01Z",
-   "views": 33,
-   "engagedViews": 18,
-   "averageViewDuration": 15,
-   "averageViewPercentage": 90.9,
-   "likes": 2,
-   "comments": 3,
-   "subscribersGained": 0,
-   "durationSec": 17,
-   "publicViews": "33",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.545
   }
  ]
 }
