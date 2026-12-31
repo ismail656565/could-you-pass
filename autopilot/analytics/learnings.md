@@ -1700,3 +1700,9 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - Umsetzung im Kanalabgleich (`autopilot/tiktok/sync.py`, Workflow „TikTok – Kanalabgleich“): ganzer Kanal wird gelesen, meistgesehene zuerst, 2 pro Tag in zwei zusätzlichen TikTok-Plätzen (09:00, 14:30). Rechte- und Statistik-Prüfung des Guards muss bestehen; was nicht darf, wird einmal mit Grund als `skipped` vermerkt (Bericht `backfillSkipped`). Pause bei < 150 Buffer-Anfragen in 30 T. YouTube bleibt unverändert.
 - Erster Lauf 30.12. 11:37 UTC: 146 ältere Shorts fehlen auf TikTok; Upside Down #4 (10.505 Views) für 30.12. 14:30 geplant. 3 wurden wegen ungeklärter Musik (brain-pulse.wav, game-show.wav) übersprungen → Austausch gilt jetzt für jede Musik ohne Nachweis, die 3 werden erneut versucht.
 - Lokale Vorprüfung aller Quiz-Dateien: ≈ 108 dürfen nach, ≈ 65 bleiben gesperrt (39 unbelegte Aussagen wie „90% Get Wrong“/„Only Geniuses“, 24 ungeklärte Bild-/Layoutrechte). Dazu kommen ältere Besitzer-Filme aus den Film-Releases.
+
+## 2026-12-31 – Research
+- Report 30.12. 18:20: **547 Abos** (+7 in ≈ 24 h). Kern-Folgen ≥ 3 T: Flashlight #6 1.833 (Ø 76,1 %, 7 Abos), Zoom #5 1.466 (Ø 71,4 %, 1 Abo) vs. kernlos Zoom #4 1.189 / Blitz #3 1.166 (Ø 74,8 / 84,0 %) → Kern +≈ 30 % Views, aber Ø angesehen nicht höher (Schätzung (Analytics), 2 Folgen).
+- E64 und E65 verfehlen das Views-Ziel (2.000 bzw. 2.500). Duell 1936 1.079 n. 2,1 T; Zuschauer fragte nach dem „Unterschied“ → identische Flaggen wirken ohne Ansage wie ein Fehler. Lehre: Wendung im Titel/ersten Bild zeigen, Erklärung ≤ 1 Satz.
+- Fakt für Backlog „Old Name“: Siam → Thailand 1939, 1945 zurück zu Siam, 11.5.1949 endgültig Thailand (Bangkok Post Timeline, WorldAtlas, History Today).
+- Web: Nordkorea hat 2026 seine Flagge geändert (geo.tv) – politisch, nicht verwendet. Restliche Treffer zu „flag update 2026“ sind Spam-Seiten. vidIQ nicht genutzt.
