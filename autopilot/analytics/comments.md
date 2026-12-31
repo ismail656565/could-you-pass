@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-31 16:19
+# Zuschauer-Kommentare – Stand 2026-12-31 17:07
 
-Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 28 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 28 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -110,7 +110,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-10 · Real or Fake Flag? #13 Spot the Real Canada – Can  · @ObaidKhan-bh5iw · id `UgxAnk521DC1FEPJ7aR4AaABAg`  
   „5/5 can I have 14th part“
 
-## SONSTIGES (97)
+## SONSTIGES (96)
 
 - 2026-12-31 · zajsvBlfgK0 · @satwikalestari3480 **[OFFEN]** · id `Ugz35t9VH4kLBMd-Oo14AaABAg`  
   „what about Russia“
