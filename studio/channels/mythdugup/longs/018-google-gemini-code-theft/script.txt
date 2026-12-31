@@ -1,0 +1,47 @@
+On Christmas Eve, while most of Silicon Valley was at home, someone walked into one of Google's most protected rooms. Not a real room. A cloud computer where Google tests its newest artificial intelligence.
+For two days, that intruder copied code. Code from two of Google's brand new Gemini Four models, including one that Google itself had considered too powerful to release to everyone. Then, five days later, Google told the world. And the FBI, according to the Financial Times, started investigating.
+Experts told Reuters it is the first publicly known theft of code from a top Silicon Valley AI lab. But there is one missing piece that decides how bad this really is. Some of it is proven, some is debated. Let's dig in.
+# The Models Worth Stealing
+To understand why this matters, you need to know what was taken. Google's newest family of AI models is called Gemini Four. Two of them are at the center of this story. Their names are Hydrogen and Carbon.
+Carbon is the one that makes security people nervous. Google introduced it in late October. It was built with advanced cybersecurity skills. It can find weaknesses in software, the kind of skill that helps defenders, but could also help attackers.
+That is why Google did something unusual. It did not open Carbon to everyone. It gave access first to a small group of cyber defenders, in a staged rollout. According to the Financial Times, Carbon is Google's most powerful AI system.
+Now think about what a model like this costs. Training a top AI model takes years of research, giant data centers and billions of dollars. Whoever copies the work skips all of that. Or at least, they try to.
+And Google was not naive about the danger. In February, its own threat intelligence team described a campaign of more than one hundred thousand prompts. The goal, researchers believed, was to copy how Gemini reasons. That method is called distillation. You ask a model so many questions that you can train your own model on its answers.
+But distillation only copies behavior from the outside. What happened at Christmas was different. Someone got inside.
+# Christmas Eve Inside the Cloud
+Here is the timeline, as Google describes it. On December twenty fourth and twenty fifth, an attacker got into a standalone cloud environment. It was a testing environment, used to run and test Gemini models.
+How did they get in? Google says the attacker exploited a vulnerability involving an employee credential. A credential is a digital key, like a password or a login token. Google has not said what the flaw was, or whose key it was.
+Once inside, the attacker copied code from Gemini Four Hydrogen and Gemini Four Carbon. Google has not said how much code was taken. Then Google's security team found the intruder and blocked the access.
+So the attack lasted about two days, over the quietest holiday of the year. That timing is not a coincidence for many attackers. Fewer people are watching the screens.
+And here is the first twist. Google says it found no sign that the attacker touched anything else. No sign of tampering with the models. No sign that an insider helped. And no sign of access to customer data, user data or training data.
+Google also says it saw no sign that the attacker reached its unreleased, next generation models. Its products kept running normally. So far, this is the reassuring version. But the story did not stay quiet for long.
+# Five Days Later
+On Tuesday, December twenty ninth, Google went public. It published a blog post. And its parent company, Alphabet, filed a report with the Securities and Exchange Commission, a form called an eight K.
+That detail matters. Companies file this kind of report when they decide an event is material, meaning important enough that investors should know. Alphabet called it a material cybersecurity incident. It did not give a dollar figure for the damage.
+Investors reacted fast. Alphabet shares fell nearly two percent, according to Reuters. That was more than the wider market that day. By early afternoon, the stock had won back part of the loss.
+Then came the next headline. The Financial Times reported that the FBI is investigating the theft. Google says it is working with law enforcement to identify the attacker. The FBI told the newspaper that it neither confirms nor denies the existence of an investigation.
+Security experts quoted by Reuters called it the first disclosed theft of AI technology from a major Silicon Valley company. For years, labs warned that this could happen. Now one of the biggest says it did.
+In its blog post, Google added a warning for the whole industry. It said it has seen many attempts to access AI models, copy them through distillation, or steal their code. Not only at Google, but at other AI companies too. And it called on AI labs to work together and share threat intelligence.
+So who did it? Google has not named a suspect. No group has been publicly identified. And Google has not said whether the stolen code has shown up anywhere online. But some experts already have a theory.
+# The Missing Piece
+To see why experts are split, you need to understand one thing about AI. A model is not just code. It is code plus weights.
+The code is like the recipe and the kitchen. The weights are billions of numbers that the model learned during training. They hold the actual skill. Without the weights, you have a very expensive empty brain. Think of it like stealing the blueprints of a car factory, but not a single finished car. The blueprints are valuable. But you still have to build the whole factory yourself.
+And this is the missing piece. Google has not said whether the attacker also got the weights. Only that code was copied.
+A person familiar with the investigation told the Financial Times that recreating either model from the stolen code alone would be hard. That is the hopeful reading. The code could still teach a rival how Google builds its systems.
+But a former senior British security official, also quoted by the Financial Times, warned about the worst case. If weights were ever taken, someone could strip out the safety guardrails. Picture a model with Carbon's cyber skills and no brakes at all.
+Then there is the question of who would want it. Cynthia Kaiser, a former deputy assistant director at the FBI who now works at the security company Halcyon, told the Financial Times that China or Russia were the most likely recipients. That is her assessment, not a finding. No government has been accused by investigators.
+Her reasoning was simple. Why spend years and billions of dollars developing a technology when you can steal it?
+# A Dangerous Season for AI
+This breach did not happen in a vacuum. December has been a rough month for cybersecurity. Earlier this month, the American cyber defense agency warned that attackers were using AI powered hacking tools against government agencies and critical infrastructure.
+Tools with names like Artex and Cairn have been linked to attacks this year. Google has not said whether any AI tool was used against it. But the pattern is clear. AI is now both the target and the weapon. If you watched our earlier video on Artex, you know how fast these tools can move once they are loose.
+That is the uncomfortable loop at the heart of this story. Carbon was built to help defenders find weaknesses. Now its own code has left the building.
+Google says it fights back with automated detection, special sampling that makes distillation harder, fast action against suspicious accounts, and a set of rules it calls the Secure AI Framework. The question is whether any lab can keep its crown jewels safe when the attackers only need to win once.
+# What We Still Don't Know
+So let's separate what is proven from what is debated.
+Proven: an attacker got into a Google cloud testing environment on December twenty fourth and twenty fifth.
+Proven: the attacker used a vulnerability involving an employee credential and copied code from Gemini Four Hydrogen and Gemini Four Carbon.
+Proven: Alphabet reported it to the Securities and Exchange Commission as a material cybersecurity incident, and says there are no signs of tampering, insider help or access to customer or training data.
+Debated: whether the attacker also got the model weights, which Google has not said.
+Debated: who is behind it, and whether a government was involved. One expert points to China or Russia, but investigators have named nobody.
+Debated: how much damage stolen code alone can do, and whether the FBI investigation will ever be confirmed.
+For now, Google says the intruder is locked out. But somewhere, a copy of its code exists. When new facts come out, we'll dig them up. Subscribe, so you don't miss the next chapter.

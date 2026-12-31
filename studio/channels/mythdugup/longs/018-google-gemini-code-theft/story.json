@@ -1,0 +1,1649 @@
+{
+ "title": "Who Stole Gemini?",
+ "mood": "tense",
+ "cast": {
+  "hacker": {
+   "skin": "light",
+   "outfit": "hoodie",
+   "color": "#1C1B22",
+   "hair": "short",
+   "hair_col": "#2B2B2B",
+   "glasses": true
+  },
+  "engineer": {
+   "skin": "brown",
+   "outfit": "sweater",
+   "color": "#2F5E8C",
+   "hair": "curly",
+   "hair_col": "#1C1B22",
+   "glasses": true
+  },
+  "investor": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#3A3A3A",
+   "hair": "slick",
+   "hair_col": "#8A6A3A"
+  },
+  "agent": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#1F2A44",
+   "hair": "short",
+   "hair_col": "#1C1B22",
+   "moustache": true
+  },
+  "kaiser": {
+   "skin": "fair",
+   "outfit": "dress",
+   "color": "#7A1F1F",
+   "hair": "long",
+   "hair_col": "#C9A86A"
+  },
+  "official": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#4A4A5A",
+   "hair": "short",
+   "hair_col": "#C9C9C9",
+   "beard": true
+  },
+  "ava": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#C9822F",
+   "hair": "bun",
+   "hair_col": "#3B2A1E",
+   "hat": "fedora",
+   "hat_col": "#6B4A2E"
+  }
+ },
+ "shots": [
+  {
+   "kind": "skyline",
+   "s": [
+    0
+   ],
+   "time": "night",
+   "tag": "DECEMBER 24 · SILICON VALLEY"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    1,
+    2
+   ],
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hacker",
+     "x": 900,
+     "emotion": "smug",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CLOUD TEST COMPUTER",
+     "at": "cloud",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    3
+   ],
+   "icons": [
+    {
+     "name": "clock",
+     "label": "TWO DAYS",
+     "at": 0.06
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    4
+   ],
+   "who": "hacker",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "GEMINI FOUR",
+     "at": "gemini",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    5
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "at": 0.04,
+     "title": "DECEMBER 29",
+     "text": "GOOGLE CONFIRMS BREACH"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    6
+   ],
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "FBI",
+     "at": "fbi",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    7
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "FIRST KNOWN THEFT",
+     "at": 0.06
+    },
+    {
+     "name": "lock",
+     "label": "TOP AI LAB",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    8
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "THE MISSING PIECE",
+     "at": "missing",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    9,
+    10
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PROVEN OR DEBATED?",
+     "at": "proven",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Models Worth Stealing",
+   "sub": "CHAPTER ONE"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    11,
+    12
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 700,
+     "emotion": "confident",
+     "pose": "explain"
+    }
+   ],
+   "labels": [
+    {
+     "text": "GEMINI FOUR",
+     "at": "gemini",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    13,
+    14
+   ],
+   "left": {
+    "who": "engineer",
+    "title": "HYDROGEN",
+    "emotion": "confident",
+    "at": 0.05
+   },
+   "right": {
+    "who": "engineer",
+    "title": "CARBON",
+    "emotion": "thinking",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    15
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "NERVOUS",
+     "at": "nervous",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    16,
+    17
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "INTRODUCED",
+     "at": 0.05,
+     "top": "MONTH",
+     "text": "OCT"
+    },
+    {
+     "name": "brain",
+     "label": "CYBER SKILLS",
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    18
+   ],
+   "who": "hacker",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "HELPS ATTACKERS?",
+     "at": "attackers",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    19,
+    20
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 800,
+     "emotion": "thinking",
+     "pose": "arms_crossed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NOT FOR EVERYONE",
+     "at": "everyone",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    21
+   ],
+   "count": 12,
+   "emotion": "confident",
+   "highlight": "engineer",
+   "at": "defenders"
+  },
+  {
+   "kind": "table",
+   "s": [
+    22
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "at": 0.04,
+     "title": "FINANCIAL TIMES",
+     "text": "GOOGLE'S MOST POWERFUL AI"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    23,
+    24
+   ],
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "YEARS",
+     "at": 0.04
+    },
+    {
+     "name": "house",
+     "label": "DATA CENTERS",
+     "at": 0.25
+    },
+    {
+     "name": "shopping",
+     "label": "BILLIONS",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    25,
+    26
+   ],
+   "who": "hacker",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "SKIP IT ALL",
+     "at": "skips",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    27,
+    28
+   ],
+   "value": {
+    "from": 0,
+    "to": 100000,
+    "prefix": "",
+    "suffix": "+",
+    "at": 0.06
+   },
+   "caption": "PROMPTS IN ONE CAMPAIGN",
+   "icon": "warning"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    29,
+    30
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "thinking",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "DISTILLATION",
+     "at": "distillation",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    31
+   ],
+   "icons": [
+    {
+     "name": "phone",
+     "label": "QUESTIONS",
+     "at": 0.05
+    },
+    {
+     "name": "brain",
+     "label": "COPY MODEL",
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    32,
+    34
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "INSIDE",
+     "at": "inside",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Christmas Eve Inside the Cloud",
+   "sub": "CHAPTER TWO"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    35,
+    36
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "BREAK IN",
+     "at": 0.05,
+     "top": "DEC",
+     "text": "24"
+    },
+    {
+     "name": "calendar",
+     "label": "DAY TWO",
+     "at": 0.3,
+     "top": "DEC",
+     "text": "25"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    37
+   ],
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hacker",
+     "x": 900,
+     "emotion": "smug",
+     "pose": "hold"
+    }
+   ],
+   "labels": [
+    {
+     "text": "TESTING ENVIRONMENT",
+     "at": "testing",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    38,
+    39
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "EMPLOYEE CREDENTIAL",
+     "at": "credential",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    40,
+    41
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "DIGITAL KEY",
+     "at": 0.05
+    },
+    {
+     "name": "warning",
+     "label": "FLAW UNKNOWN",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    42
+   ],
+   "left": {
+    "who": "hacker",
+    "title": "COPIED CODE",
+    "emotion": "smug",
+    "at": 0.05
+   },
+   "right": {
+    "who": "engineer",
+    "title": "HYDROGEN + CARBON",
+    "emotion": "shocked",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    43
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "HOW MUCH?",
+     "at": "much",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    44
+   ],
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 620,
+     "emotion": "angry",
+     "pose": "point"
+    },
+    {
+     "id": "hacker",
+     "x": 1300,
+     "emotion": "shocked",
+     "pose": "stressed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "BLOCKED",
+     "at": "blocked",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    45
+   ],
+   "value": {
+    "from": 0,
+    "to": 2,
+    "prefix": "",
+    "suffix": "",
+    "at": 0.06
+   },
+   "caption": "DAYS OVER CHRISTMAS",
+   "icon": "clock"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    46,
+    47
+   ],
+   "who": "hacker",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "hold",
+   "labels": [
+    {
+     "text": "FEWER WATCHING",
+     "at": "fewer",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    48,
+    49
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "FIRST TWIST",
+     "at": "twist",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    50
+   ],
+   "number": 1,
+   "text": "NO TAMPERING",
+   "who": "engineer",
+   "emotion": "confident"
+  },
+  {
+   "kind": "list",
+   "s": [
+    51
+   ],
+   "number": 2,
+   "text": "NO INSIDER HELP",
+   "who": "engineer",
+   "emotion": "confident"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    52
+   ],
+   "icons": [
+    {
+     "name": "lock",
+     "label": "CUSTOMER DATA",
+     "at": 0.05
+    },
+    {
+     "name": "lock",
+     "label": "USER DATA",
+     "at": 0.25
+    },
+    {
+     "name": "lock",
+     "label": "TRAINING DATA",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    53,
+    54
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NEXT GENERATION SAFE",
+     "at": "unreleased",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    55,
+    56
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "worried",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NOT QUIET FOR LONG",
+     "at": "quiet",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "Five Days Later",
+   "sub": "CHAPTER THREE"
+  },
+  {
+   "kind": "icon",
+   "s": [
+    57,
+    58
+   ],
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "GOING PUBLIC",
+     "at": 0.05,
+     "top": "DEC",
+     "text": "29"
+    },
+    {
+     "name": "laptop",
+     "label": "BLOG POST",
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    59
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "at": 0.04,
+     "title": "FORM EIGHT K",
+     "text": "SECURITIES AND EXCHANGE COMMISSION"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    60,
+    61
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "MATERIAL",
+     "at": "material",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    62,
+    63
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "at": 0.04,
+     "title": "ALPHABET",
+     "text": "MATERIAL CYBERSECURITY INCIDENT"
+    }
+   ],
+   "stamp": {
+    "text": "NO DOLLAR FIGURE",
+    "at": "dollar",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    64
+   ],
+   "who": "investor",
+   "set": "office",
+   "time": "day",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "labels": [
+    {
+     "text": "SELL",
+     "at": "fast",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    65,
+    66
+   ],
+   "value": {
+    "from": 0,
+    "to": 2,
+    "prefix": "",
+    "suffix": "%",
+    "at": 0.06
+   },
+   "caption": "ALPHABET SHARES DOWN",
+   "icon": "warning"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    67
+   ],
+   "who": "investor",
+   "set": "office",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "PART OF THE LOSS BACK",
+     "at": "loss",
+     "color": "lime"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    68,
+    69
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "at": 0.04,
+     "title": "FINANCIAL TIMES",
+     "text": "FBI INVESTIGATES THEFT"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    70
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 620,
+     "emotion": "confident",
+     "pose": "explain"
+    },
+    {
+     "id": "agent",
+     "x": 1300,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "LAW ENFORCEMENT",
+     "at": "enforcement",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    71
+   ],
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "bubble": {
+    "who": "agent",
+    "text": "We neither confirm nor deny.",
+    "at": "neither",
+    "thought": false
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    72
+   ],
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "FIRST DISCLOSED",
+     "at": 0.06
+    },
+    {
+     "name": "warning",
+     "label": "AI TECHNOLOGY",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    73,
+    74
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "IT HAPPENED",
+     "at": "did",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    75,
+    76
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "at": 0.04,
+     "title": "GOOGLE BLOG",
+     "text": "MANY ATTEMPTS TO STEAL AI MODELS"
+    }
+   ]
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    77,
+    78
+   ],
+   "count": 14,
+   "emotion": "worried",
+   "highlight": "engineer",
+   "at": "companies"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    79,
+    80
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "NO SUSPECT",
+     "at": "suspect",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    81,
+    83
+   ],
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "hacker",
+     "x": 900,
+     "emotion": "smug",
+     "pose": "arms_crossed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "UNKNOWN",
+     "at": "identified",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "The Missing Piece",
+   "sub": "CHAPTER FOUR"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    84,
+    86
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "CODE + WEIGHTS",
+     "at": "weights",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    87,
+    89
+   ],
+   "icons": [
+    {
+     "name": "book",
+     "label": "CODE",
+     "at": 0.05
+    },
+    {
+     "name": "brain",
+     "label": "WEIGHTS",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    90
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "smile",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "EMPTY BRAIN",
+     "at": "empty",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    91,
+    93
+   ],
+   "icons": [
+    {
+     "name": "house",
+     "label": "BLUEPRINTS",
+     "at": 0.05
+    },
+    {
+     "name": "warning",
+     "label": "NO FINISHED CAR",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    94,
+    96
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WEIGHTS?",
+     "at": "weights",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    97,
+    98
+   ],
+   "items": [
+    {
+     "type": "newspaper",
+     "at": 0.04,
+     "title": "FINANCIAL TIMES",
+     "text": "RECREATING IT WOULD BE HARD"
+    }
+   ],
+   "stamp": {
+    "text": "HOPEFUL",
+    "at": "hopeful",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    99
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "HOW GOOGLE BUILDS",
+     "at": "builds",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    100,
+    101
+   ],
+   "who": "official",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "NO GUARDRAILS",
+     "at": "guardrails",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "FORMER SECURITY OFFICIAL",
+    "sub": "UNITED KINGDOM",
+    "at": "british"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    102
+   ],
+   "icons": [
+    {
+     "name": "warning",
+     "label": "NO BRAKES",
+     "at": 0.06
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    103,
+    104
+   ],
+   "who": "kaiser",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "CHINA OR RUSSIA?",
+     "at": "russia",
+     "color": "red"
+    }
+   ],
+   "lower_third": {
+    "name": "CYNTHIA KAISER",
+    "sub": "FORMER FBI, NOW HALCYON",
+    "at": "kaiser"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    105,
+    106
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "arms_crossed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "NOT A FINDING",
+     "at": "finding",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    107,
+    108
+   ],
+   "who": "kaiser",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "point",
+   "lower_third": {
+    "name": "CYNTHIA KAISER",
+    "sub": "HALCYON",
+    "at": "reasoning"
+   },
+   "bubble": {
+    "who": "kaiser",
+    "text": "Why not steal it?",
+    "at": "steal",
+    "thought": false
+   }
+  },
+  {
+   "kind": "title",
+   "text": "A Dangerous Season for AI",
+   "sub": "CHAPTER FIVE"
+  },
+  {
+   "kind": "skyline",
+   "s": [
+    109,
+    110
+   ],
+   "time": "dusk",
+   "tag": "DECEMBER 2026 · CYBER WARNINGS"
+  },
+  {
+   "kind": "table",
+   "s": [
+    111
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "at": 0.04,
+     "title": "CYBER DEFENSE AGENCY",
+     "text": "AI HACKING TOOLS IN USE"
+    }
+   ],
+   "stamp": {
+    "text": "WARNING",
+    "at": "warned",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "icon",
+   "s": [
+    112,
+    113
+   ],
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "ARTEX",
+     "at": 0.05
+    },
+    {
+     "name": "laptop",
+     "label": "CAIRN",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    114,
+    115
+   ],
+   "left": {
+    "who": "engineer",
+    "title": "TARGET",
+    "emotion": "worried",
+    "at": 0.05
+   },
+   "right": {
+    "who": "hacker",
+    "title": "WEAPON",
+    "emotion": "smug",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    116
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "point",
+   "labels": [
+    {
+     "text": "ARTEX",
+     "at": "artex",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    117,
+    119
+   ],
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "engineer",
+     "x": 800,
+     "emotion": "sad",
+     "pose": "facepalm"
+    }
+   ],
+   "labels": [
+    {
+     "text": "LEFT THE BUILDING",
+     "at": "building",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "s": [
+    120
+   ],
+   "icons": [
+    {
+     "name": "target",
+     "label": "DETECTION",
+     "at": 0.05
+    },
+    {
+     "name": "lock",
+     "label": "SAMPLING",
+     "at": 0.25
+    },
+    {
+     "name": "book",
+     "label": "SECURE AI",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    121
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "WIN ONCE",
+     "at": "once",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "What We Still Don't Know",
+   "sub": "CHAPTER SIX"
+  },
+  {
+   "kind": "wide",
+   "s": [
+    122
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "PROVEN VS DEBATED",
+     "at": "separate",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "s": [
+    123
+   ],
+   "number": 1,
+   "text": "PROVEN: BREAK IN DEC 24 TO 25",
+   "who": "hacker",
+   "emotion": "smug"
+  },
+  {
+   "kind": "table",
+   "s": [
+    124
+   ],
+   "items": [
+    {
+     "type": "letter",
+     "at": 0.04,
+     "title": "PROVEN",
+     "text": "HYDROGEN AND CARBON CODE COPIED"
+    }
+   ],
+   "stamp": {
+    "text": "CREDENTIAL",
+    "at": "credential",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "list",
+   "s": [
+    125
+   ],
+   "number": 2,
+   "text": "PROVEN: REPORTED AS MATERIAL",
+   "who": "investor",
+   "emotion": "thinking"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    126
+   ],
+   "who": "ava",
+   "set": "board",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "shrug",
+   "labels": [
+    {
+     "text": "DEBATED: WEIGHTS",
+     "at": "weights",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "versus",
+   "s": [
+    127,
+    128
+   ],
+   "left": {
+    "who": "kaiser",
+    "title": "CHINA OR RUSSIA?",
+    "emotion": "thinking",
+    "at": 0.05
+   },
+   "right": {
+    "who": "agent",
+    "title": "NO ONE NAMED",
+    "emotion": "thinking",
+    "at": 0.45
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    129
+   ],
+   "who": "agent",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "pose": "arms_crossed",
+   "labels": [
+    {
+     "text": "DEBATED: DAMAGE",
+     "at": "damage",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    130,
+    131
+   ],
+   "who": "engineer",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "pose": "think",
+   "labels": [
+    {
+     "text": "A COPY EXISTS",
+     "at": "copy",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    132,
+    133
+   ],
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "ava",
+     "x": 900,
+     "emotion": "happy",
+     "pose": "wave"
+    }
+   ],
+   "polaroid": {
+    "at": "subscribe",
+    "who": "ava",
+    "caption": "WHO STOLE GEMINI?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "title": "Google's Gemini 4 Code Stolen Over Christmas: The Hack, the FBI Probe and the Missing Piece",
+ "description": "An attacker broke into a Google cloud testing environment on December 24 and 25 and copied code from two Gemini 4 models, Hydrogen and Carbon. Google went public five days later, and the Financial Times reports the FBI is investigating.\nWhat was taken, how the attacker got in, and the one question that decides how bad it is: were the model weights stolen too?\nProven: the attacker used a vulnerability involving an employee credential, copied Gemini 4 Hydrogen and Carbon code, and Alphabet reported a material cybersecurity incident to the SEC with no signs of tampering, insider help or access to customer or training data; Alphabet shares fell nearly 2%.\nDebated: whether model weights were taken, who is behind the attack (one former FBI official points to China or Russia, no one has been named), and how much damage the stolen code alone can do.\nSources: Reuters, Financial Times, Bloomberg, BleepingComputer, Alphabet SEC filing, Google blog.\nAnimated with code, narration is synthetic. Facts as of Dec 30, 2026.",
+ "tags": [
+  "google gemini hack",
+  "gemini 4 carbon",
+  "gemini 4 hydrogen",
+  "google data breach",
+  "ai model theft",
+  "fbi investigation",
+  "alphabet sec filing",
+  "ai security",
+  "ai news",
+  "news explained"
+ ],
+ "thumb": {
+  "text": "WHO STOLE GEMINI?",
+  "hl": "GEMINI",
+  "shot": 3,
+  "side": "left"
+ }
+}
