@@ -1,0 +1,16 @@
+{
+ "title": "Ostriches Don't Bury Their Heads. They're Turning Eggs. #shorts",
+ "description": "Almost everyone has heard it: a scared ostrich buries its head in the sand. It doesn't – it couldn't even breathe down there.\n\nOstriches don't build real nests. They scratch a shallow hole in the sand or dirt and lay their eggs in it. Several times a day the bird lowers its head into that hole to turn the eggs. Their heads are small, so from far away the head seems to vanish into the ground – it only looks buried. When ostriches feed with their heads low, or lie flat with the neck on the ground to hide, the illusion is the same.\n\nBusted: heads in the sand.\nStill true: in danger ostriches usually run – in short bursts up to about 70 km/h (43 mph).\n\nSources: San Diego Zoo Wildlife Alliance, 'Ostrich' fact sheet; National Geographic Kids, 'Animal Myths Busted'; Live Science, 'Do ostriches really bury their heads in the sand?' (citing Smithsonian's National Zoo).\nAnimated in 3D with our own code (own models), narration is synthetic. Facts as of 31 Dec 2026.\n(Myth busted)",
+ "tags": ["ostrich", "ostriches", "ostrich head in sand", "animal myths", "myth busted", "ostrich eggs", "nature facts", "animal facts", "3d animation", "myth dug up"],
+ "lines": [
+  "Ostriches bury their heads when they're scared? Never.",
+  "They couldn't even breathe down there. So what are they doing?",
+  "Their eggs lie in a shallow hole dug in the ground. Several times a day, the bird lowers its head to turn them.",
+  "From far away, that small head simply vanishes. It only looks buried.",
+  "Busted: heads in the sand. Still true: in danger, ostriches run, at up to seventy kilometres an hour."
+ ],
+ "display": [[4, "seventy", "70"], [4, "kilometres", "km/h"], [4, "an", ""], [4, "hour.", ""]],
+ "gaps": [0.1, 0.3, 0.3, 0.35, 0.4],
+ "tail": 1.3,
+ "music": {"style": "comic", "level": 0.95, "stop": [["L0.end", "L1"]]}
+}
