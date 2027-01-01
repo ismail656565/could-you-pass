@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2027-01-01 18:54
+# Zuschauer-Kommentare – Stand 2027-01-01 19:46
 
-Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -29,7 +29,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
 | Zd0TLx5-ehA | 5/5 |
 | Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
-| Upside Down Flag Quiz #6: Spot the Real India – Can You Get  | 3/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -47,7 +46,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (25)
+## SCORE (24)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -97,8 +96,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5“
 - 2026-12-11 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @RaquelBilogAquino · id `UgzQGQt33t09lLwQNiZ4AaABAg`  
   „4/4“
-- 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @susanachan446 · id `Ugy1KXGt438AM82wCmx4AaABAg`  
-  „Only 3/4😢“
 
 ## SONSTIGES (100)
 
