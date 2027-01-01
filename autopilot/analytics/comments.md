@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2027-01-01 17:18
+# Zuschauer-Kommentare – Stand 2027-01-01 18:46
 
-Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -30,8 +30,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Zd0TLx5-ehA | 5/5 |
 | Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
 | Upside Down Flag Quiz #6: Spot the Real India – Can You Get  | 3/4 |
-| Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 3/5 |
-| Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #s | 4/5 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -49,7 +47,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (27)
+## SCORE (25)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -101,13 +99,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4“
 - 2026-12-11 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @susanachan446 · id `Ugy1KXGt438AM82wCmx4AaABAg`  
   „Only 3/4😢“
-- 2026-12-11 · Real or Fake Flag? #13 Spot the Real Canada – Can  · @susanachan446 · id `UgzhA84oSC89470oQD14AaABAg`  
-  „3/5“
-- 2026-12-11 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @susanachan446 · id `UgxYeCxNf3upt-P5E814AaABAg`  
-  „4/5“
 
-## SONSTIGES (99)
+## SONSTIGES (100)
 
+- 2027-01-01 · _MdEaD-gxWc · @BigLuke23 · id `UgwtLMFjR7ELL-92k4x4AaABAg`  
+  „No it’s mine“
 - 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @SunnyDng · id `UgzI8giIqvHvkraNifx4AaABAg`  
   „Vietnam 🇻🇳“
 - 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @BlackPencil-nm9dv · id `UgwRONU6m0NWV3QX-zB4AaABAg`  
@@ -226,5 +222,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Portugal“
 - 2026-12-24 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @DouaaSalhi-d2q **[OFFEN]** · id `UgyEyAlm_TPlCV5HUnN4AaABAg`  
   „Corps D’accord Ismo Loc“
-- 2026-12-24 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @Sprunki.plushies · id `UgytpIj5-7OGTw5grLh4AaABAg`  
-  „Saint lucia“
