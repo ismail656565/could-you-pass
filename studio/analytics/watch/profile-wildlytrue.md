@@ -8,25 +8,31 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 35 | 580 | 62.01 | 17 | 0 | – | – | ja |
-| Short | 48h | 32 | 635 | 61.75 | 17 | 0 | – | – | ja |
-| Short | 7d | 25 | 664 | 57.17 | 17 | 0 | – | – | ja |
-| Short | 28d | 2 | 201.5 | 61.38 | 17.5 | 0.5 | – | – | nein |
+| Short | 24h | 38 | 499 | 62.15 | 17 | 0 | – | – | ja |
+| Short | 48h | 35 | 622 | 61.6 | 17 | 0 | – | – | ja |
+| Short | 7d | 26 | 644 | 56.95 | 16.5 | 0 | – | – | ja |
+| Short | 28d | 4 | 300 | 61.38 | 17.5 | 1 | – | – | nein |
 | Lang | 24h | 1 | 1 | 0 | 0 | 0 | – | – | nein |
 | Lang | 48h | 1 | 1 | 0 | 0 | 0 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 96 %, YT_SEARCH 3 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 0 %, SUBSCRIBER 0 %, EXT_URL 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 96 %, YT_SEARCH 3 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 0 %, EXT_URL 0 %, SUBSCRIBER 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| How a Gas Pump Knows When to Stop ⛽ #shorts | 24h | 1033 | 1.3 s (−6.8) | – |
-| How a Gas Pump Knows When to Stop ⛽ #shorts | 24h | 1033 | 5.0 s (−4.7) | – |
-| The Teddy Bear Is Named After a Real Hunting Trip  | 24h | 47 | 5.3 s (−18.2) | – |
-| The Teddy Bear Is Named After a Real Hunting Trip  | 24h | 47 | 26.0 s (−9.1) | – |
-| Your Bank Card Is Dead Until You Tap It 💳⚡ #shorts | 24h | 343 | 10.6 s (−5.1) | – |
-| Your Bank Card Is Dead Until You Tap It 💳⚡ #shorts | 24h | 343 | 1.4 s (−3.5) | – |
+| Snowflake Arms Never Talk, Yet They Grow Alike ❄️  | 24h | 441 | 7.1 s (−6.7) | – |
+| Snowflake Arms Never Talk, Yet They Grow Alike ❄️  | 24h | 441 | 1.3 s (−5.1) | – |
+| Pokémon Had a Different Name First. It Was Already | 24h | 201 | 5.1 s (−9.7) | – |
+| Pokémon Had a Different Name First. It Was Already | 24h | 201 | 21.2 s (−3.2) | – |
+| Fire Sprinklers Don't All Go Off. A Tiny Glass Dec | 24h | 54 | 12.7 s (−8.0) | – |
+| Fire Sprinklers Don't All Go Off. A Tiny Glass Dec | 24h | 54 | 5.3 s (−8.0) | – |
+| How a Gas Pump Knows When to Stop ⛽ #shorts | 48h | 1030 | 1.3 s (−6.8) | – |
+| How a Gas Pump Knows When to Stop ⛽ #shorts | 48h | 1030 | 5.0 s (−4.7) | – |
+| The Teddy Bear Is Named After a Real Hunting Trip  | 48h | 53 | 5.3 s (−17.4) | – |
+| The Teddy Bear Is Named After a Real Hunting Trip  | 48h | 53 | 26.0 s (−8.7) | – |
+| Your Bank Card Is Dead Until You Tap It 💳⚡ #shorts | 48h | 346 | 10.6 s (−5.0) | – |
+| Your Bank Card Is Dead Until You Tap It 💳⚡ #shorts | 48h | 346 | 1.4 s (−3.5) | – |
 | Popcorn Grows a Leg, Then Does a 490° Flip 🍿 #shor | 48h | 1118 | 7.2 s (−3.5) | – |
 | Popcorn Grows a Leg, Then Does a 490° Flip 🍿 #shor | 48h | 1118 | 1.6 s (−3.1) | – |
 | Google Was First Called Something Really Weird 🔍 # | 48h | 92 | 6.0 s (−13.5) | – |
@@ -39,8 +45,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | What If the Sun Vanished? You'd Have 8 Minutes. ☀️ | 48h | 1472 | 4.5 s (−3.3) | – |
 | SEGA's Name Started on Military Bases 🎮 #shorts | 48h | 88 | 4.4 s (−12.0) | – |
 | SEGA's Name Started on Military Bases 🎮 #shorts | 48h | 88 | 23.4 s (−8.0) | – |
-| This Bird Sleeps While Flying. Half Its Brain at a | 48h | 42 | 4.8 s (−15.4) | – |
-| This Bird Sleeps While Flying. Half Its Brain at a | 48h | 42 | 19.5 s (−7.7) | – |
+| This Bird Sleeps While Flying. Half Its Brain at a | 7d | 44 | 4.8 s (−21.4) | – |
+| This Bird Sleeps While Flying. Half Its Brain at a | 7d | 44 | 20.8 s (−7.2) | – |
 | The Xbox Was Almost Called Something Much Weirder  | 7d | 1446 | 4.6 s (−8.8) | – |
 | The Xbox Was Almost Called Something Much Weirder  | 7d | 1446 | 8.4 s (−1.8) | – |
 | Princess Zelda Was Named After a Real Woman 👑 #sho | 7d | 1094 | 4.5 s (−7.0) | – |
@@ -55,12 +61,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Why You Should Never Mistake This for a Rock 🪨 #sh | 7d | 624 | 10.6 s (−4.4) | – |
 | Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 7d | 664 | 5.5 s (−6.2) | – |
 | Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 7d | 664 | 1.5 s (−5.6) | – |
-| The Statue of Liberty Is Hiding Broken Chains 🗽 #s | 7d | 326 | 7.4 s (−7.2) | – |
-| The Statue of Liberty Is Hiding Broken Chains 🗽 #s | 7d | 326 | 15.8 s (−5.2) | – |
-| The Konami Code Was Made for a Bad Player 🎮 #short | 7d | 1279 | 1.2 s (−4.7) | – |
-| The Konami Code Was Made for a Bad Player 🎮 #short | 7d | 1279 | 4.5 s (−4.2) | – |
-| What If You Jumped Into a Tunnel Through the Earth | 7d | 863 | 7.3 s (−5.5) | – |
-| What If You Jumped Into a Tunnel Through the Earth | 7d | 863 | 1.1 s (−2.4) | – |
 
 ## Hypothesen
 

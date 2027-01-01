@@ -8,29 +8,33 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 31 | 29 | 56.91 | 20 | 0 | – | – | ja |
+| Short | 24h | 33 | 34 | 56.91 | 20 | 0 | – | – | ja |
 | Short | 48h | 33 | 31 | 57.3 | 20 | 0 | – | – | ja |
-| Short | 7d | 36 | 25.5 | 57.22 | 20 | 0 | – | – | nein |
+| Short | 7d | 37 | 29 | 57.3 | 20 | 0 | – | – | ja |
 | Short | 28d | 11 | 32 | 49.91 | 20 | 0 | – | – | nein |
-| Lang | 24h | 10 | 2 | 1.395 | 7.5 | 0 | – | – | nein |
+| Lang | 24h | 11 | 2 | 2.79 | 15 | 0 | – | – | nein |
 | Lang | 48h | 11 | 2 | 0 | 0 | 0 | – | – | nein |
 | Lang | 7d | 11 | 2 | 0 | 0 | 0 | – | – | nein |
-| Lang | 28d | 2 | 2.5 | 6.155 | 38 | 0 | – | – | nein |
+| Lang | 28d | 3 | 1 | 0 | 0 | 0 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 90 %, YT_SEARCH 7 %, YT_OTHER_PAGE 2 %, EXT_URL 0 %, SUBSCRIBER 0 %, NO_LINK_OTHER 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 90 %, YT_SEARCH 7 %, YT_OTHER_PAGE 2 %, EXT_URL 0 %, SUBSCRIBER 0 %, PLAYLIST 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
+| The Pied Piper: Which Part Was Written Down as Fac | 24h | 123 | 6.5 s (−14.8) | – |
+| The Pied Piper: Which Part Was Written Down as Fac | 24h | 123 | 1.1 s (−11.1) | – |
+| Knights Never Needed a Crane to Mount. Armour Was  | 24h | 239 | 5.0 s (−8.2) | Wrong. Real knights jumped on by themselves. |
+| Knights Never Needed a Crane to Mount. Armour Was  | 24h | 239 | 13.2 s (−3.6) | Modern tests show a man in armour can still run, fall and get right back up. |
 | The Pyramids Weren't Built by Slaves. Their Tombs  | 48h | 1065 | 4.8 s (−4.3) | Wrong. In twenty ten, archaeologists showed the builders' own tombs, right next to the pyramids. |
 | The Pyramids Weren't Built by Slaves. Their Tombs  | 48h | 1065 | 19.7 s (−2.8) | Nearby, a whole workers' town: big bakeries, and enough cattle bones to feed thousands, with meat every day. |
 | Medieval People Knew the Earth Was Round. Their Bo | 48h | 200 | 5.1 s (−5.8) | Wrong. Their students learned it was round. |
 | Medieval People Knew the Earth Was Round. Their Bo | 48h | 200 | 9.9 s (−5.8) | One textbook, from around twelve thirty, proved it with a ship. From the deck, the tower is hidden. From the mast, you see it. |
 | Napoleon Wasn't Short. Blame French Inches. #short | 48h | 163 | 5.8 s (−7.1) | Wrong. He was average for his time, or a little above. |
 | Napoleon Wasn't Short. Blame French Inches. #short | 48h | 163 | 21.4 s (−5.7) | So who shrank him? British cartoonists. In eighteen oh three, James Gillray drew a tiny, raging Little Boney. The name stuck. |
-| Gladiators Rarely Fought to the Death. They Cost T | 48h | 320 | 4.8 s (−6.8) | Mostly not. Gladiators were trained professionals, and they cost a fortune to keep. |
-| Gladiators Rarely Fought to the Death. They Cost T | 48h | 320 | 26.9 s (−2.7) | Where did the myth come from? Mostly Hollywood. |
+| Gladiators Rarely Fought to the Death. They Cost T | 7d | 320 | 4.8 s (−6.8) | Mostly not. Gladiators were trained professionals, and they cost a fortune to keep. |
+| Gladiators Rarely Fought to the Death. They Cost T | 7d | 320 | 26.9 s (−2.7) | Where did the myth come from? Mostly Hollywood. |
 | Vikings Never Wore Horned Helmets. Blame an Opera. | 7d | 31 | 5.9 s (−15.4) | But archaeologists have never found a single horned helmet from the Viking Age. |
 | Vikings Never Wore Horned Helmets. Blame an Opera. | 7d | 31 | 25.9 s (−15.4) | The horns came from opera. For Wagner's Ring, staged in eighteen seventy-six, designer Carl Emil Doepler put horns on the helmets. |
 | Everyone Said Farmers Came First. Then Göbekli Tep | 7d | 78 | 5.0 s (−16.1) | First farming, then towns, then monuments. That was the textbook order. Stonehenge? About five thousand years old. |
@@ -59,10 +63,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | The City Alexander Besieged Vanished. It May Be Un | 7d | 20 | 8.8 s (−15.4) | Ancient historians say he stormed a city called Massaga. For millennia, no one could find it. |
 | Your Google Searches Could Train Its AI. Now You C | 7d | 68 | 6.8 s (−11.1) | Until now, the only way to stop it was to switch off your whole search history, across Search, Maps and Shopping. |
 | Your Google Searches Could Train Its AI. Now You C | 7d | 68 | 11.9 s (−11.1) | Then came pushback from two consumer groups, and a law firm probe opened in August. Now Google is backing down. |
-| Why Is Netflix Paying Italy €420,000 Over One Joke | 7d | 36 | 13.3 s (−10.0) | The scene, in the twenty nineteen action film Six Underground, made fun of Michelangelo's David. Italy's culture ministry took it to court. |
-| Why Is Netflix Paying Italy €420,000 Over One Joke | 7d | 36 | 3.3 s (−10.0) | A Florence appeal court ordered Netflix and the film's producers to pay four hundred twenty thousand euros, over one joke. |
-| 72 Banned Nvidia Chips in Shanghai. The Trail Led  | 28d | 32 | 16.6 s (−16.7) | Now its maker, Taiwan's Gigabyte, says the serial numbers lead to a customer in Malaysia, shipped late last year. |
-| 72 Banned Nvidia Chips in Shanghai. The Trail Led  | 28d | 32 | 4.7 s (−8.3) | Bloomberg reported a server system with seventy-two Blackwell chips, chips America bans for China, running in a Shanghai data center. |
 
 ## Hypothesen
 

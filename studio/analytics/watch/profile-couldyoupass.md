@@ -8,25 +8,29 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 57 | 1677 | 81.79 | 22 | 2 | – | – | ja |
-| Short | 48h | 55 | 1791 | 82.25 | 22 | 2 | – | – | ja |
-| Short | 7d | 40 | 1999 | 81.84 | 23 | 2 | – | – | ja |
+| Short | 24h | 59 | 1673 | 81.79 | 22 | 2 | – | – | ja |
+| Short | 48h | 57 | 1791 | 82.25 | 22 | 2 | – | – | ja |
+| Short | 7d | 43 | 1960 | 84.23 | 23 | 2 | – | – | ja |
 | Lang | 24h | 9 | 205 | 24.96 | 97 | 1 | – | – | ja |
-| Lang | 48h | 8 | 298.5 | 24.93 | 88.5 | 1 | – | – | ja |
+| Lang | 48h | 9 | 280 | 26.45 | 94 | 1 | – | – | ja |
 | Lang | 7d | 5 | 461 | 24.11 | 83 | 1 | – | – | ja |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 93 %, YT_SEARCH 3 %, RELATED_VIDEO 2 %, SUBSCRIBER 1 %, YT_CHANNEL 1 %, YT_OTHER_PAGE 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 92 %, YT_SEARCH 3 %, RELATED_VIDEO 2 %, SUBSCRIBER 1 %, YT_CHANNEL 1 %, YT_OTHER_PAGE 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| 8 Suspects. 9 Cups. Can You Solve It? | 24h | 42 | 7.2 s (−41.4) | – |
-| 8 Suspects. 9 Cups. Can You Solve It? | 24h | 42 | 25.3 s (−13.8) | – |
-| What If Straight Borders Were Illegal? 📏🚨 #shorts | 24h | 35897 | 1.0 s (−9.6) | – |
-| What If Straight Borders Were Illegal? 📏🚨 #shorts | 24h | 35897 | 4.5 s (−1.7) | – |
-| Zoomed In Flag Quiz #5: Tiny Details, Big Meanings | 24h | 1374 | 4.6 s (−3.8) | – |
-| Zoomed In Flag Quiz #5: Tiny Details, Big Meanings | 24h | 1374 | 10.5 s (−3.5) | – |
+| The Trawler Played a Song Instead of Its Name. Ice | 24h | 1013 | 4.8 s (−5.6) | – |
+| The Trawler Played a Song Instead of Its Name. Ice | 24h | 1013 | 1.6 s (−5.4) | – |
+| Two Countries, One Flag: Who Changed It After 1936 | 24h | 1067 | 20.2 s (−15.9) | – |
+| Two Countries, One Flag: Who Changed It After 1936 | 24h | 1067 | 1.3 s (−4.7) | – |
+| 8 Suspects. 9 Cups. Can You Solve It? | 48h | 98 | 7.2 s (−30.3) | – |
+| 8 Suspects. 9 Cups. Can You Solve It? | 48h | 98 | 25.3 s (−10.7) | – |
+| What If Straight Borders Were Illegal? 📏🚨 #shorts | 48h | 36419 | 1.0 s (−9.6) | – |
+| What If Straight Borders Were Illegal? 📏🚨 #shorts | 48h | 36419 | 4.5 s (−1.7) | – |
+| Zoomed In Flag Quiz #5: Tiny Details, Big Meanings | 48h | 1451 | 4.6 s (−3.9) | – |
+| Zoomed In Flag Quiz #5: Tiny Details, Big Meanings | 48h | 1451 | 10.5 s (−3.6) | – |
 | One Countryball Was Already Infected | 48h | 257 | 9.7 s (−17.2) | – |
 | One Countryball Was Already Infected | 48h | 257 | 39.0 s (−8.6) | – |
 | Everyone Blamed Russia. The Guilty One Was Tiny 🛗  | 48h | 134503 | 1.2 s (−14.1) | – |
@@ -57,10 +61,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Flashlight Flag Quiz #4: Who's Hiding in the Dark? | 48h | 1266 | 5.4 s (−3.3) | – |
 | Missing Symbol Flag Quiz #16: Spot the Real Brazil | 48h | 1905 | 26.9 s (−4.4) | – |
 | Missing Symbol Flag Quiz #16: Spot the Real Brazil | 48h | 1905 | 1.1 s (−4.4) | – |
-| Zoomed In Flag Quiz #2: Can You Guess It Before It | 48h | 1354 | 21.4 s (−3.9) | – |
-| Zoomed In Flag Quiz #2: Can You Guess It Before It | 48h | 1354 | 4.6 s (−2.3) | – |
-| Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  | 48h | 1280 | 25.9 s (−6.7) | – |
-| Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  | 48h | 1280 | 5.7 s (−2.8) | – |
 
 ## Hypothesen
 

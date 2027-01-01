@@ -8,12 +8,12 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 28 | 271 | 54.38 | 15 | 0 | – | – | ja |
-| Short | 48h | 26 | 303 | 52.5 | 15 | 0 | – | – | ja |
-| Short | 7d | 23 | 280 | 50.26 | 14 | 0 | – | – | ja |
+| Short | 24h | 30 | 271 | 55.58 | 15 | 0 | – | – | ja |
+| Short | 48h | 27 | 313 | 53.63 | 15 | 0 | – | – | ja |
+| Short | 7d | 24 | 280 | 50.81 | 14 | 0 | – | – | ja |
 | Short | 28d | 6 | 132.5 | 51.5 | 14 | 0 | – | – | nein |
 | Lang | 24h | 2 | 18.5 | 4.635 | 19.5 | 0 | – | – | nein |
-| Lang | 48h | 1 | 0 | 0 | 0 | 0 | – | – | nein |
+| Lang | 48h | 2 | 18.5 | 4.635 | 19.5 | 0 | – | – | nein |
 | Lang | 7d | 1 | 0 | 0 | 0 | 0 | – | – | nein |
 
 **Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 95 %, YT_SEARCH 3 %, YT_OTHER_PAGE 2 %, SUBSCRIBER 0 %, EXT_URL 0 %, NO_LINK_OTHER 0 %
@@ -22,10 +22,14 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| The 17-Year-Old Who Covered Two Grenades to Save H | 24h | 1171 | 6.1 s (−11.1) | Iwo Jima, February nineteen forty-five. Private Jack Lucas covered one grenade with his body, and pulled the second under him. |
-| The 17-Year-Old Who Covered Two Grenades to Save H | 24h | 1171 | 1.5 s (−2.0) | Two grenades landed in the trench. |
-| 22 Men. Two Boats. They Turned Them Upside Down. | 24h | 37 | 25.3 s (−25.0) | – |
-| 22 Men. Two Boats. They Turned Them Upside Down. | 24h | 37 | 12.7 s (−16.7) | – |
+| This Submarine Was Lost Because of a Toilet 🚽 #sho | 24h | 204 | 1.1 s (−11.5) | – |
+| This Submarine Was Lost Because of a Toilet 🚽 #sho | 24h | 204 | 4.7 s (−11.5) | – |
+| Enemy Sailors Were Drowning. He Stopped His Warshi | 24h | 1177 | 1.0 s (−4.8) | Hundreds of enemy sailors were drowning. His warship stopped. |
+| Enemy Sailors Were Drowning. He Stopped His Warshi | 24h | 1177 | 4.5 s (−4.6) | Then the captain ordered: rescue them. |
+| The 17-Year-Old Who Covered Two Grenades to Save H | 48h | 1171 | 6.1 s (−11.1) | Iwo Jima, February nineteen forty-five. Private Jack Lucas covered one grenade with his body, and pulled the second under him. |
+| The 17-Year-Old Who Covered Two Grenades to Save H | 48h | 1171 | 1.5 s (−2.0) | Two grenades landed in the trench. |
+| 22 Men. Two Boats. They Turned Them Upside Down. | 48h | 37 | 25.3 s (−25.0) | – |
+| 22 Men. Two Boats. They Turned Them Upside Down. | 48h | 37 | 12.7 s (−16.7) | – |
 | Too Small for the Marines. Then He Climbed a Burni | 48h | 1190 | 6.5 s (−7.0) | Audie Murphy. The Army took him in nineteen forty-two. |
 | Too Small for the Marines. Then He Climbed a Burni | 48h | 1190 | 25.1 s (−1.5) | He led the counterattack, and became one of America's most decorated soldiers of the war. |
 | His Wingman Was Trapped. He Crash-Landed On Purpos | 48h | 792 | 7.8 s (−8.0) | Korea, nineteen fifty. Jesse Brown's fighter was hit, and came down on a frozen mountain behind enemy lines. |
@@ -34,8 +38,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | He Picked Up a Burning Bomb With His Bare Hands. # | 48h | 877 | 1.4 s (−2.7) | The bomb was burning. Inside the plane. |
 | The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 48h | 950 | 4.5 s (−6.3) | So he marched up and down the beach, playing the bagpipes, under fire. |
 | The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 48h | 950 | 1.4 s (−3.6) | His commander told him: play. |
-| Enemy Soldiers Knocked on Her Door. She Let Them A | 48h | 915 | 4.8 s (−6.1) | Her son later said she told them: no shooting here tonight. Weapons stay outside. |
-| Enemy Soldiers Knocked on Her Door. She Let Them A | 48h | 915 | 1.2 s (−4.6) | Three American soldiers. Then four Germans. One tiny cabin. |
+| Enemy Soldiers Knocked on Her Door. She Let Them A | 7d | 918 | 4.8 s (−6.1) | Her son later said she told them: no shooting here tonight. Weapons stay outside. |
+| Enemy Soldiers Knocked on Her Door. She Let Them A | 7d | 918 | 1.2 s (−4.6) | Three American soldiers. Then four Germans. One tiny cabin. |
 | He Designed the AK-47. He Wished It Had Been a Law | 7d | 116 | 6.5 s (−6.1) | Years later, he told reporters he would rather have invented something to help farmers. |
 | He Designed the AK-47. He Wished It Had Been a Law | 7d | 116 | 1.1 s (−6.1) | He wished his rifle had been a lawnmower. |
 | The Germans Demanded Surrender. He Answered With O | 7d | 213 | 7.0 s (−8.0) | Four Germans had walked up under white flags, carrying a typed demand. |
@@ -58,10 +62,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | The Wounded Pigeon Who Stopped an Artillery Barrag | 7d | 313 | 7.8 s (−4.0) | Shot in the chest, blind in one eye, one leg shattered. It kept flying. |
 | The Wrong Turn That Started World War I #shorts | 7d | 354 | 4.9 s (−6.6) | The driver braked to turn back, and stopped right next to a young man with a pistol. |
 | The Wrong Turn That Started World War I #shorts | 7d | 354 | 9.0 s (−6.6) | That morning, a bomb thrown at this same car had missed. |
-| He Kept Fighting World War II for 29 Years. Nobody | 7d | 471 | 5.3 s (−9.9) | He only stopped when his old commander came back to order it. |
-| He Kept Fighting World War II for 29 Years. Nobody | 7d | 471 | 8.7 s (−4.1) | Leaflets said the war was over. He thought they were an enemy trick. |
-| He Captured 42 Soldiers in WWII. With a Sword. #sh | 7d | 686 | 4.6 s (−7.1) | In nineteen forty-three, one British officer went into battle with a sword. |
-| He Captured 42 Soldiers in WWII. With a Sword. #sh | 7d | 686 | 8.1 s (−2.8) | Only one corporal went with him into the enemy-held town. |
 
 ## Hypothesen
 

@@ -8,9 +8,9 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 27 | 371 | 58.74 | 15 | 0 | – | – | ja |
-| Short | 48h | 27 | 415 | 58.24 | 15 | 0 | – | – | ja |
-| Short | 7d | 25 | 201 | 56.71 | 14 | 0 | – | – | ja |
+| Short | 24h | 29 | 389 | 58.93 | 15 | 0 | – | – | ja |
+| Short | 48h | 28 | 423.5 | 58.34 | 15 | 0 | – | – | ja |
+| Short | 7d | 26 | 285.5 | 55.23 | 14 | 0 | – | – | ja |
 | Short | 28d | 6 | 275.5 | 58.27 | 14.5 | 0 | – | – | ja |
 
 **Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 94 %, YT_SEARCH 5 %, YT_OTHER_PAGE 1 %, YT_CHANNEL 0 %, EXT_URL 0 %, NO_LINK_OTHER 0 %
@@ -19,8 +19,12 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Your Nose Only Breathes Through One Side. Then It  | 24h | 991 | 6.3 s (−3.9) | Inside your nose, soft tissue on one side fills with blood and swells. |
-| Your Nose Only Breathes Through One Side. Then It  | 24h | 991 | 1.3 s (−2.6) | Right now, one of your nostrils is resting. |
+| What Keeps a Human Alive 4,000 Meters Under the Se | 24h | 1025 | 1.4 s (−4.7) | – |
+| What Keeps a Human Alive 4,000 Meters Under the Se | 24h | 1025 | 4.6 s (−4.1) | – |
+| You Can't Tickle Yourself. Your Brain Sees It Comi | 24h | 1512 | 4.6 s (−4.2) | Your brain cancels it before you feel it. |
+| You Can't Tickle Yourself. Your Brain Sees It Comi | 24h | 1512 | 8.8 s (−2.9) | When you move your own hand, your cerebellum predicts the touch. |
+| Your Nose Only Breathes Through One Side. Then It  | 48h | 994 | 6.3 s (−3.9) | Inside your nose, soft tissue on one side fills with blood and swells. |
+| Your Nose Only Breathes Through One Side. Then It  | 48h | 994 | 1.3 s (−2.6) | Right now, one of your nostrils is resting. |
 | You're Taller in the Morning. By Evening, You've S | 48h | 998 | 1.4 s (−5.8) | You're taller in the morning than at night. |
 | You're Taller in the Morning. By Evening, You've S | 48h | 998 | 7.1 s (−3.7) | Between your vertebrae are soft discs, full of water. |
 | Goosebumps Are Your Body Trying to Puff Up Fur You | 48h | 1182 | 5.5 s (−4.7) | Tiny muscles in your skin flex and pull each hair upright. |
@@ -29,8 +33,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Your Fingers Don't Wrinkle Because They're Soaked. | 48h | 1088 | 1.2 s (−2.4) | Your fingers wrinkle in the bath. It's not the water. |
 | Those Squiggles in Your Eye Are Real. You're Seein | 48h | 132 | 11.2 s (−8.9) | Light throws their shadows onto your retina. You're seeing the shadows. |
 | Those Squiggles in Your Eye Are Real. You're Seein | 48h | 132 | 1.0 s (−6.7) | Look at something bright. See tiny squiggles floating? |
-| You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 48h | 449 | 6.0 s (−8.9) | The orange is a pigment called beta-carotene. It slides down into your stomach. |
-| You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 48h | 449 | 1.0 s (−2.4) | You eat a carrot. Now follow the orange. |
+| You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 7d | 460 | 6.0 s (−9.4) | The orange is a pigment called beta-carotene. It slides down into your stomach. |
+| You Eat a Carrot. Here's Where the Orange Goes. 🥕  | 7d | 460 | 1.0 s (−2.3) | You eat a carrot. Now follow the orange. |
 | Your Body Glows in the Dark. Your Eyes Just Can't  | 7d | 782 | 5.1 s (−5.6) | But the light is about a thousand times too faint for your eyes. |
 | Your Body Glows in the Dark. Your Eyes Just Can't  | 7d | 782 | 8.4 s (−4.1) | In two thousand nine, scientists in Japan filmed five men in total darkness with a super sensitive camera. |
 | You Eat a Hot Chili. Here's Where the Burn Goes. 🌶 | 7d | 117 | 4.5 s (−16.0) | Its capsaicin trips the heat sensors on your tongue. The ones that fire at forty-three degrees. |
@@ -55,10 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Your Stomach Starts the Size of a Fist. Then It St | 7d | 968 | 4.8 s (−2.2) | But it can stretch to hold up to four litres. |
 | How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 7d | 201 | 7.9 s (−6.4) | Around day six, it turns green, as your body breaks the old blood down into a green pigment. |
 | How a Bruise Changes Colour. Day by Day. 🟣 #shorts | 7d | 201 | 4.4 s (−6.4) | At first, the spot turns red. |
-| You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 7d | 984 | 1.4 s (−5.4) | You just swallowed your gum. |
-| You Swallowed Your Gum. Here's Where It Goes. 🫧 #s | 7d | 984 | 6.2 s (−4.5) | It slides down your esophagus, into a pool of stomach acid. |
-| A Kidney Stone Starts as One Tiny Crystal. Then It | 7d | 434 | 5.7 s (−7.5) | Too many minerals, too little water. More crystals stick to it. Layer after layer. |
-| A Kidney Stone Starts as One Tiny Crystal. Then It | 7d | 434 | 1.2 s (−4.8) | A tiny crystal just formed inside your kidney. |
 
 ## Hypothesen
 

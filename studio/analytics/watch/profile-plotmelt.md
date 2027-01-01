@@ -8,10 +8,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 36 | 430.5 | 80 | 15.5 | 0 | – | – | ja |
-| Short | 48h | 35 | 414 | 80.06 | 16 | 0 | – | – | ja |
-| Short | 7d | 36 | 421.5 | 80 | 15 | 0 | – | – | ja |
-| Short | 28d | 7 | 1121 | 82.55 | 15 | 1 | – | – | ja |
+| Short | 24h | 37 | 464 | 80.06 | 16 | 0 | – | – | ja |
+| Short | 48h | 37 | 439 | 80.16 | 16 | 0 | – | – | ja |
+| Short | 7d | 37 | 429 | 80.04 | 15 | 0 | – | – | ja |
+| Short | 28d | 8 | 922 | 80.65 | 16.5 | 0.5 | – | – | ja |
 
 **Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 96 %, YT_SEARCH 3 %, YT_OTHER_PAGE 0 %, YT_CHANNEL 0 %, EXT_URL 0 %, RELATED_VIDEO 0 %
 
@@ -19,18 +19,20 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| I Blew ONE Bubble in Class. Now the School Is FLOA | 24h | 786 | 5.6 s (−5.6) | Then it filled the room. My teacher floated past, still writing. |
-| I Blew ONE Bubble in Class. Now the School Is FLOA | 24h | 786 | 1.4 s (−3.8) | I blew just one bubble. In math class. |
-| My Boss Had ONE Rule: Never Feed Kevin. 🦖 #shorts | 24h | 1273 | 1.1 s (−6.3) | – |
-| My Boss Had ONE Rule: Never Feed Kevin. 🦖 #shorts | 24h | 1273 | 6.1 s (−2.7) | – |
+| When the Game Puts an Invisible Wall in Front of a | 24h | 1010 | 14.0 s (−7.1) | Then a snail just slid right through. |
+| When the Game Puts an Invisible Wall in Front of a | 24h | 1010 | 5.7 s (−3.2) | I jumped. Bonk. |
+| I Blew ONE Bubble in Class. Now the School Is FLOA | 48h | 770 | 5.6 s (−5.6) | Then it filled the room. My teacher floated past, still writing. |
+| I Blew ONE Bubble in Class. Now the School Is FLOA | 48h | 770 | 1.4 s (−3.7) | I blew just one bubble. In math class. |
+| My Boss Had ONE Rule: Never Feed Kevin. 🦖 #shorts | 48h | 1278 | 1.1 s (−6.3) | – |
+| My Boss Had ONE Rule: Never Feed Kevin. 🦖 #shorts | 48h | 1278 | 6.1 s (−2.7) | – |
 | When You Saved Every Potion for the Final Boss #sh | 48h | 952 | 4.3 s (−3.5) | I was saving them. For the final boss. |
 | When You Saved Every Potion for the Final Boss #sh | 48h | 952 | 1.1 s (−3.5) | Forty hours. Zero potions used. |
 | When the Final Door Needs the Key You Sold 40 Hour | 48h | 1360 | 1.2 s (−3.8) | The final door. Forty hours of playing. |
 | When the Final Door Needs the Key You Sold 40 Hour | 48h | 1360 | 4.5 s (−3.4) | Forty hours ago, I sold it. For one gold. |
 | When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 4.3 s (−3.8) | Now it's a butter knife. Three damage. |
 | When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 10.4 s (−2.2) | Next patch: the slime got buffed. |
-| ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 7.8 s (−4.8) | Then the whole playground joined in. Then the bus driver. |
-| ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 48h | 1191 | 18.2 s (−2.5) | And from inside a snowman, the principal announced: snow day. |
+| ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 7d | 1208 | 7.8 s (−4.9) | Then the whole playground joined in. Then the bus driver. |
+| ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 7d | 1208 | 18.2 s (−2.5) | And from inside a snowman, the principal announced: snow day. |
 | When You Level Up and Every Enemy Levels Up Too #s | 7d | 1015 | 5.3 s (−3.0) | Then the tiny slime outside started glowing. Level fifty. |
 | When You Level Up and Every Enemy Levels Up Too #s | 7d | 1015 | 8.5 s (−2.3) | The shopkeeper. Level fifty. A chicken. Level fifty. |
 | The Hamster Got Out ONCE. The Whole School Is LOOK | 7d | 1007 | 18.2 s (−6.1) | He lifted the hat to show everyone. It was empty again. |
@@ -57,8 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | When the Tutorial Guy Won't Let You Leave #shorts | 7d | 1218 | 6.2 s (−2.7) | Please, please press the A button! |
 | Grandpa's Clock Stops at 3:17 Every Night. So I Op | 7d | 1016 | 4.6 s (−7.0) | Every single night, my grandpa's old clock stops at exactly 3:17. |
 | Grandpa's Clock Stops at 3:17 Every Night. So I Op | 7d | 1016 | 8.2 s (−3.2) | So last night, I opened the clock face. |
-| I Hear Footsteps in My Attic Every Night. So I Cli | 7d | 414 | 1.5 s (−5.4) | Every night at midnight, something walks across my attic. |
-| I Hear Footsteps in My Attic Every Night. So I Cli | 7d | 414 | 4.6 s (−4.9) | Always the same twelve steps. Then it stops. |
 
 ## Hypothesen
 
