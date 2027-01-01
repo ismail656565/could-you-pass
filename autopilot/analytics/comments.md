@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2026-12-31 21:26
+# Zuschauer-Kommentare – Stand 2027-01-01 01:28
 
-Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 29 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 30 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -33,15 +33,16 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 3/5 |
 | Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #s | 4/5 |
 | Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts | 10/10 |
-| Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 5/5 |
 
 ## FEHLER-HINWEIS (1)
 
 - 2026-12-31 · zajsvBlfgK0 · @OppeyRhodes **[OFFEN]** · id `UgyeS0Ao7FPoENmRV5x4AaABAg`  
   „104 Fahrenheit is what 40 Celsius is I can wear two jackets and snow pants and not care unless it's humid then it's actually hot“
 
-## FRAGE (3)
+## FRAGE (4)
 
+- 2026-12-31 · nY9yrzVIku0 · @Blaze_k07 **[OFFEN]** · id `UgzisNNjsD_PPs4VuMR4AaABAg`  
+  „Not turkey saying to Germany : baklava? Like bro give me all ill devours it!“
 - 2026-12-31 · zajsvBlfgK0 · @Putera3005 **[OFFEN]** · id `UgwgA6fy4693JYdXj_94AaABAg`  
   „Что вы имеете в виду? (Do Not Translate It)“
 - 2026-12-27 · FFYzt0SxmVQ · @BIBIL_Meowl · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAeve19kAoOq`  
@@ -49,7 +50,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (29)
+## SCORE (28)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -107,8 +108,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/5“
 - 2026-12-11 · Can You Name All 10 Flags? Flag Ladder #1 🪜 #short · @yusriahalkaff4751 · id `UgyXNXB0uhv8Y6n79Ap4AaABAg`  
   „10/10🎉🎉🎉“
-- 2026-12-10 · Real or Fake Flag? #13 Spot the Real Canada – Can  · @ObaidKhan-bh5iw · id `UgxAnk521DC1FEPJ7aR4AaABAg`  
-  „5/5 can I have 14th part“
 
 ## SONSTIGES (97)
 
