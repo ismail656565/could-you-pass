@@ -1,0 +1,18 @@
+{
+ "title": "The Teacup Is Full. Nobody Poured It. Then It Ripples ☕ #shorts",
+ "description": "A full cup of tea on the kitchen table. Nobody poured it. It's still steaming – and then the tea ripples, as if someone is blowing on it.\n\nAn original short story. Animated in 3D with our own code, narration is synthetic.",
+ "tags": ["short story", "teacup", "quiet mystery", "cozy mystery", "twist ending", "animated story", "3d animation", "plotmelt", "shorts"],
+ "thumb": {"text": "WHO POURED IT", "hl": "WHO"},
+ "lines": [
+  "The teacup on my table is full. Nobody poured it.",
+  "I live alone. The teapot is cold.",
+  "But the tea is still steaming.",
+  "I sat down across from it, and waited.",
+  "The empty chair on the other side creaked.",
+  "Then the tea rippled. Like someone blew on it."
+ ],
+ "gaps": [0.1, 0.9, 0.8, 0.9, 1.0, 0.9],
+ "tail": 1.7,
+ "speed": 0.92,
+ "music": {"style": "mystery", "level": 0.8, "stop": [["L4", "L5:rippled+0.4"]]}
+}
