@@ -3,22 +3,22 @@
  "name": "Myth Dug Up",
  "checked": "2027-01-01",
  "subs": 2,
- "views": 7390,
+ "views": 7652,
  "videos": [
-  {
-   "id": "gdKA5UXSkpQ",
-   "title": "Google's Gemini 4 Code Stolen Over Christmas: The Hack, the FBI Probe and the Missing Piece",
-   "published": "2027-01-01T12:26:58Z",
-   "seconds": 592,
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
   {
    "id": "e2PjM-tiqUA",
    "title": "Romans Never Had Vomit Rooms. Vomitoria Were Stadium Passages. #shorts",
-   "published": "2027-01-01T12:00:25Z",
+   "published": "2027-01-01T18:30:31Z",
    "seconds": 29,
+   "views": 199,
+   "likes": 3,
+   "comments": 0
+  },
+  {
+   "id": "gdKA5UXSkpQ",
+   "title": "Google's Gemini 4 Code Stolen Over Christmas: The Hack, the FBI Probe and the Missing Piece",
+   "published": "2027-01-01T16:00:16Z",
+   "seconds": 592,
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -28,7 +28,7 @@
    "title": "Ostriches Don't Bury Their Heads. They're Turning Eggs. #shorts",
    "published": "2026-12-31T18:30:16Z",
    "seconds": 28,
-   "views": 983,
+   "views": 978,
    "likes": 8,
    "comments": 0
   },
@@ -39,7 +39,13 @@
    "seconds": 35,
    "views": 1056,
    "likes": 10,
-   "comments": 0
+   "comments": 0,
+   "a_views": 1056,
+   "engaged": 566,
+   "avgPct": 85.7,
+   "avgSec": 29,
+   "subs": 0,
+   "stayed": 53.6
   },
   {
    "id": "FCAbCqsk8Hw",
@@ -58,12 +64,12 @@
    "views": 321,
    "likes": 2,
    "comments": 0,
-   "a_views": 196,
-   "engaged": 78,
-   "avgPct": 74.6,
-   "avgSec": 23,
+   "a_views": 317,
+   "engaged": 133,
+   "avgPct": 75.6,
+   "avgSec": 24,
    "subs": 0,
-   "stayed": 39.8
+   "stayed": 42.0
   },
   {
    "id": "Bw_gxc5p-eM",
@@ -88,19 +94,19 @@
    "views": 248,
    "likes": 1,
    "comments": 0,
-   "a_views": 239,
-   "engaged": 110,
-   "avgPct": 54.1,
-   "avgSec": 17,
+   "a_views": 251,
+   "engaged": 115,
+   "avgPct": 55.1,
+   "avgSec": 18,
    "subs": 0,
-   "stayed": 46.0
+   "stayed": 45.8
   },
   {
    "id": "kHj4tlK6nvA",
    "title": "Pope Leo's Christmas Warning on AI: Why the First American Pope Chose His Name Because of AI",
    "published": "2026-12-28T16:00:31Z",
    "seconds": 581,
-   "views": 10,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "a_views": 10,
@@ -130,15 +136,15 @@
    "title": "SpaceX Catches Both Halves of Starship: The First Fully Recovered Orbital Rocket, Explained",
    "published": "2026-12-25T16:00:40Z",
    "seconds": 560,
-   "views": 6,
+   "views": 8,
    "likes": 0,
    "comments": 0,
-   "a_views": 4,
+   "a_views": 5,
    "engaged": 2,
    "avgPct": 2.8,
    "avgSec": 15,
    "subs": 0,
-   "stayed": 50.0
+   "stayed": 40.0
   },
   {
    "id": "DIBByw_YSJU",
@@ -163,12 +169,12 @@
    "views": 165,
    "likes": 1,
    "comments": 0,
-   "a_views": 163,
+   "a_views": 165,
    "engaged": 70,
    "avgPct": 72.3,
    "avgSec": 23,
    "subs": 0,
-   "stayed": 42.9
+   "stayed": 42.4
   },
   {
    "id": "vwT7VINoXFw",
@@ -190,7 +196,7 @@
    "title": "Gladiators Rarely Fought to the Death. They Cost Too Much. #shorts",
    "published": "2026-12-22T18:30:17Z",
    "seconds": 34,
-   "views": 320,
+   "views": 321,
    "likes": 9,
    "comments": 0,
    "a_views": 320,
