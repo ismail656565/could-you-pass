@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2027-01-01 01:28
+# Zuschauer-Kommentare – Stand 2027-01-01 06:23
 
-Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 30 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -36,14 +36,14 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## FEHLER-HINWEIS (1)
 
-- 2026-12-31 · zajsvBlfgK0 · @OppeyRhodes **[OFFEN]** · id `UgyeS0Ao7FPoENmRV5x4AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @OppeyRhodes · id `UgyeS0Ao7FPoENmRV5x4AaABAg`  
   „104 Fahrenheit is what 40 Celsius is I can wear two jackets and snow pants and not care unless it's humid then it's actually hot“
 
 ## FRAGE (4)
 
-- 2026-12-31 · nY9yrzVIku0 · @Blaze_k07 **[OFFEN]** · id `UgzisNNjsD_PPs4VuMR4AaABAg`  
+- 2026-12-31 · nY9yrzVIku0 · @Blaze_k07 · id `UgzisNNjsD_PPs4VuMR4AaABAg`  
   „Not turkey saying to Germany : baklava? Like bro give me all ill devours it!“
-- 2026-12-31 · zajsvBlfgK0 · @Putera3005 **[OFFEN]** · id `UgwgA6fy4693JYdXj_94AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @Putera3005 · id `UgwgA6fy4693JYdXj_94AaABAg`  
   „Что вы имеете в виду? (Do Not Translate It)“
 - 2026-12-27 · FFYzt0SxmVQ · @BIBIL_Meowl · id `UgxH9Ozbn5LNWAptoMV4AaABAg.AevRa7i-iurAeve19kAoOq`  
   „​@socrate00wait that not indonesia?“
@@ -111,44 +111,44 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (97)
 
-- 2026-12-31 · zajsvBlfgK0 · @mohmd1011 **[OFFEN]** · id `UgzQBuguTfVhJs-39Ql4AaABAg`  
+- 2027-01-01 · EPSow9D8W6Y · @Ethan.EaglesFan **[OFFEN]** · id `UgyjdsW5EfKDMO8nm1R4AaABAg`  
+  „Which one is the real Japan flag 🇧🇩 scroll  🇯🇵 like“
+- 2026-12-31 · zajsvBlfgK0 · @mohmd1011 · id `UgzQBuguTfVhJs-39Ql4AaABAg`  
   „First, we are in winter. Second, 45 degrees is considered extreme heat in Al Wukair, Qatar, where it was recorded in mid-summer, and you literally cannot live without air conditioning.“
-- 2026-12-31 · zajsvBlfgK0 · @satwikalestari3480 **[OFFEN]** · id `Ugz35t9VH4kLBMd-Oo14AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @satwikalestari3480 · id `Ugz35t9VH4kLBMd-Oo14AaABAg`  
   „what about Russia“
 - 2026-12-31 · zajsvBlfgK0 · @chadborja3738 · id `Ugy00WCX6k3cyNjhukl4AaABAg`  
   „😊Pilippines heat“
-- 2026-12-31 · zajsvBlfgK0 · @venzalbar **[OFFEN]** · id `UgxENGw5ONZgsnzrQS14AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @venzalbar · id `UgxENGw5ONZgsnzrQS14AaABAg`  
   „Philippines cause everyone here work in the sun and they been working for years“
-- 2026-12-31 · Inx5OR9_kKU · @Putera3005 **[OFFEN]** · id `UgyncYW5eUHZqwwZjt54AaABAg`  
+- 2026-12-31 · Inx5OR9_kKU · @Putera3005 · id `UgyncYW5eUHZqwwZjt54AaABAg`  
   „There's no country at antartica“
-- 2026-12-31 · Two Countries, One Flag: Who Changed It After 1936 · @Putera3005 **[OFFEN]** · id `UgzX3iXP4v5tNPFcWjp4AaABAg.Af17KiGHWNLAf4CC9XLtcL`  
+- 2026-12-31 · Two Countries, One Flag: Who Changed It After 1936 · @Putera3005 · id `UgzX3iXP4v5tNPFcWjp4AaABAg.Af17KiGHWNLAf4CC9XLtcL`  
   „So how did we answer it which one​@CouldYouPassIt“
 - 2026-12-31 · zajsvBlfgK0 · @Larphamed-J2y5oMMZ · id `UgynLYIp4Wh2tTvZvu94AaABAg`  
   „The hottest recorded temperature on earth is 134°F (56.7°C) In Greenland Ranch (Now Furnace Creek) In Death Valley, California“
-- 2026-12-31 · zajsvBlfgK0 · @cassandracamsell9091 **[OFFEN]** · id `UgzaWbajTaiISgohxMx4AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @cassandracamsell9091 · id `UgzaWbajTaiISgohxMx4AaABAg`  
   „WITH SOME CANADA AND GREENLAND I’m from Canada btw“
-- 2026-12-31 · zajsvBlfgK0 · @Jhaaaaaa-36 **[OFFEN]** · id `UgxpHrGud6pyiohY86Z4AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @Jhaaaaaa-36 · id `UgxpHrGud6pyiohY86Z4AaABAg`  
   „In philipines“
 - 2026-12-31 · zajsvBlfgK0 · @MahmoudAlrfae-k2j · id `Ugyp4GzpQuji3tfJwIJ4AaABAg`  
   „In Nederland bro if it is 100 AM COOKT“
-- 2026-12-31 · zajsvBlfgK0 · @TracyPeterIlagan-g9m **[OFFEN]** · id `Ugw204ApSdqosSRUVJx4AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @TracyPeterIlagan-g9m · id `Ugw204ApSdqosSRUVJx4AaABAg`  
   „he has no head“
-- 2026-12-31 · zajsvBlfgK0 · @RittiyaNeng **[OFFEN]** · id `UgykwkN-SI_FSKAcSeZ4AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @RittiyaNeng · id `UgykwkN-SI_FSKAcSeZ4AaABAg`  
   „Just cone to Thailand at 12.00 you will see😅“
-- 2026-12-31 · zajsvBlfgK0 · @kylamestiola5339 **[OFFEN]** · id `UgxIjTEGSSmlePY-ZUZ4AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @kylamestiola5339 · id `UgxIjTEGSSmlePY-ZUZ4AaABAg`  
   „Like the Philippines love hot it 30-60 btw i“
-- 2026-12-31 · zajsvBlfgK0 · @HortonSasao **[OFFEN]** · id `UgzkCNC29EuJVWjKtQ94AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @HortonSasao · id `UgzkCNC29EuJVWjKtQ94AaABAg`  
   „Philippines el Niño“
-- 2026-12-31 · zajsvBlfgK0 · @Hussain-f6n1r **[OFFEN]** · id `Ugzdvt5n8WN_cU3UMqF4AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @Hussain-f6n1r · id `Ugzdvt5n8WN_cU3UMqF4AaABAg`  
   „Us kuwaitis can“
-- 2026-12-31 · zajsvBlfgK0 · @Cris_T_Table **[OFFEN]** · id `Ugxtnj9nzYsA333CgUF4AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @Cris_T_Table · id `Ugxtnj9nzYsA333CgUF4AaABAg`  
   „Bro I live in the USA and all those temperatures are my lowest on a cold day“
-- 2026-12-31 · zajsvBlfgK0 · @0.0lili **[OFFEN]** · id `Ugx90Vdncm-yOyzrVOR4AaABAg`  
+- 2026-12-31 · zajsvBlfgK0 · @0.0lili · id `Ugx90Vdncm-yOyzrVOR4AaABAg`  
   „Philippines running in sun for 60 minutes“
 - 2026-12-31 · EPSow9D8W6Y · @analondono463 **[OFFEN]** · id `UgyR8ZzhfUCcI9Pwlpt4AaABAg`  
   „Garmaty“
-- 2026-12-31 · FFYzt0SxmVQ · @Ratatouille-d8q **[OFFEN]** · id `UgxcQo8oZLcWlbhPFLJ4AaABAg.AeuIVPIuzLVAf3SYHtAG6F`  
-  „Then you must have a big bone in your ass then -Kyle“
 - 2026-12-30 · Two Countries, One Flag: Who Changed It After 1936 · @Putera3005 · id `UgzX3iXP4v5tNPFcWjp4AaABAg`  
   „BRO, WHAT'S THE DEFRENT BETWEEN LEFT AND RIGHT AT THE FIRST QUASTION“
 - 2026-12-29 · Flashlight Flag Quiz #7: The Flag With No Red, Whi · @VegitoTheUltimateFusionAltAcc1 · id `UgwMjmFBbs8mwtQl4t94AaABAg`  
