@@ -1,0 +1,16 @@
+{
+ "title": "The Great Wall Isn't Visible From Space. It's Too Narrow. #shorts",
+ "description": "You have probably heard that the Great Wall of China is the one human-made thing you can see from space. Astronauts looked – and could not pick it out.\n\nFrom low Earth orbit the wall is far too narrow to see with the naked eye: most of it is only a few metres wide, and it is built from stone and earth that are roughly the same colour as the land around it. China's first astronaut said after his flight in 2003 that he did not see the wall. NASA notes that astronauts have photographed it from orbit only with camera lenses and in perfect conditions – roads, airports and city lights are far easier to spot.\n\nBusted: 'visible from space' with the naked eye.\nStill true: the wall and its branches stretch for thousands of kilometres across northern China.\n\nSources: NASA, 'China's Wall Less Great in View from Space'; Scientific American, 'Is China's Great Wall Visible from Space?'; Al Jazeera / Reuters, 'China's spaceman shatters a myth' (2003); Live Science.\nAnimated in 3D with our own code (generic figures, no real likeness), narration is synthetic. Facts as of 1 Jan 2027.\n(Myth busted)",
+ "tags": ["great wall of china", "visible from space", "space myth", "myth busted", "astronaut", "china", "history myths", "science myths", "3d animation", "history shorts"],
+ "lines": [
+  "You've heard the Great Wall is visible from space.",
+  "Astronauts looked. They couldn't find it.",
+  "Most of the wall is just a few metres wide, and the same colour as the hills around it.",
+  "China's first astronaut said it in two thousand three. He looked, and saw no wall.",
+  "Busted: seen from space. Still true: it runs for thousands of kilometres."
+ ],
+ "display": [[3, "two", "2003"], [3, "thousand", ""], [3, "three", ""]],
+ "gaps": [0.1, 0.3, 0.3, 0.35, 0.4],
+ "tail": 1.3,
+ "music": {"style": "mystery", "level": 0.95, "stop": [["L0.end", "L1"]]}
+}
