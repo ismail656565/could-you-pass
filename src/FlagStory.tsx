@@ -13,6 +13,8 @@ export type FlagOverlay = {
   id: string;
   src?: string; // Bild aus public/ (nur mit belegten Rechten)
   color?: string; // oder Farbfläche (z. B. um ein Element zu verdecken)
+  round?: boolean; // Ellipse statt Rechteck (z. B. ausgeschnittenes Loch, Rumänien 1989)
+  edge?: string; // Randfarbe der Fläche (z. B. ausgefranster Stoffrand)
   x: number; // relativ zur Flagge 0..1
   y: number;
   w: number;
@@ -143,7 +145,7 @@ export const FlagStory: React.FC<FlagStoryProps> = (story) => {
             const a = shown(o.id);
             if (a <= 0.001) return null;
             const style: React.CSSProperties = {position: 'absolute', left: `${o.x * 100}%`, top: `${o.y * 100}%`, width: `${o.w * 100}%`, height: `${o.h * 100}%`, opacity: a, transform: `scale(${0.7 + 0.3 * a})`};
-            return o.src ? <Img key={o.id} src={staticFile(o.src)} style={{...style, objectFit: 'contain'}} /> : <div key={o.id} style={{...style, background: o.color ?? '#fff'}} />;
+            return o.src ? <Img key={o.id} src={staticFile(o.src)} style={{...style, objectFit: 'contain'}} /> : <div key={o.id} style={{...style, background: o.color ?? '#fff', borderRadius: o.round ? '50%' : undefined, border: o.edge ? `10px dashed ${o.edge}` : undefined, boxSizing: 'border-box', boxShadow: o.round ? 'inset 0 10px 24px rgba(0,0,0,0.45)' : undefined}} />;
           })}
           {cur.highlight ? (
             <div

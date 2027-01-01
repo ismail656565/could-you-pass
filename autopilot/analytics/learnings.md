@@ -1722,3 +1722,22 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - Konkurrenz 31.12.: Chauncey Asks „Name the … from its title/script/Latin title“ 2,5–4,8 Mio. (9–17× Median); Studio Seven „First To … Wins“ 8–34×. Muster: eine klare Regel, ein Wettbewerb, eine Sache pro Bild. Eigene Umsetzung: „Name the Country From What It Calls Itself“ (Backlog Nr. 2), keine Kopie von Fragen oder Aufbau.
 - Kern gegen kernlos (3 vs. 2 Folgen, ≥ 3 T): Views-Median 1.518 vs. ≈ 1.196 (+27 %), Ø angesehen gleich, Abos/1k nur bei überraschender Erklärung höher (Flashlight #6 3,9). Duell 1936 hält mit 87 % am besten (21 s), bringt aber 0 Abos: Die Pointe „identisch“ wurde als Fehler gelesen (2. Nachfrage 31.12.).
 - 611 Abos am 31.12. 18:47 (+64 in 24 h, getragen von Besitzer-Shorts).
+
+## 2027-01-01 07:xx – Produktion
+- Technik: letzte 10 Quiz-Läufe grün (zuletzt 1.1. 01:27 UTC), `queue/review/` leer, kein Fix nötig. Flashlight #8 liegt sauber im 16:00-Slot (läuft heute).
+- **E73 umgesetzt:** Zoom #6 (3.1.) Titel → „This Sun Has Exactly 8 Rays. Do You Know Why? 🔎 #shorts“ (Runde 1 = PH, passt). Inhalt unverändert.
+- **Neu: Flag Story #2 Rumänien/Tschad (6.1. 16:00, E74).** Statt Wappen-Bild (Rechte aus dem Container nicht prüfbar, Commons gesperrt) zeigt Bild 0 die rumänische Flagge **mit Loch** (eigene Grafik; Kopfzeile „WHY THE HOLE?“) → Loch schließt sich (27.12.1989) → Frage „twin on another continent?“ → Tschad (1959) → dunkleres Blau markiert. 5 Szenen, 43 Wörter, Kokoro-Test 22,4 s. Renderer: Overlay kann jetzt `round` + `edge` (Loch mit Stoffrand). Standbilder angesehen (Loch ab Bild 0 sichtbar, Markierung nach Korrektur innerhalb der Flagge).
+- Fakten mit je 2–3 Quellen: Emblem ab 17.12.1989 herausgeschnitten und Decree-Law Nr. 2 vom 27.12.1989 (FOTW ro-hole, FlagDB); Tschad-Flagge 6.11.1959, fast identisch, Blau dunkler (Wikipedia, Flagpedia, FlagDB). Kein Politiker-Name, keine UN-Anfrage 2004 im Video.
+- Guard (intern): neue Datei unauffällig, Queue 0 Sperren, 31 Tests ok. Shape #2 (12.1.) weiter ohne `coreIdea` – Entscheidung bis 10.1.
+- Queue: 1.1. 1 · 2.1. 1 · 3.1. 1 · 4.1. 1 · 5.1. 1 · 6.1. 1 (neu) · 7.1. 1 · 8.1. 1 · 9.1. 1 · 10.1. 1 · 12.1. 1. 21:00 bleibt überall frei.
+
+## Monetarisierungs-Check 2027-01
+> Interne Einschätzung. Alle Zahlen **Schätzung (Analytics)** aus API-Report 31.12. 18:47 / analytics_v2 (erfasst nur die letzten 100 Videos = ab 4.12.2026). **Kein Studio-Wert („Verdienen“) liegt vor.** Keine Aussage über Entscheidungen von YouTube.
+- **Look-Anteile 30 T (84 Quiz-Folgen):** zwei-flaggen-duell 73 % · flashlight 8 % · flagzoom 6 % · gameshow 4 % · flagblitzshort 4 % · Rest je ≤ 1 %. 14 T: Duell 48 %, Zoom 16 %, Flashlight 16 %. → internes Ziel „kein Look > 40 %“ in 30 T verfehlt, Trend seit 25.12. klar fallend (keine neuen Duelle ohne Kern).
+- **Anteil Folgen mit `differentiator` (Quiz-Shorts 30 T):** 4 von 67 (≈ 6 %); seit 25.12. alle neuen Folgen mit Kern, Warteschlange 10 von 11.
+- **Kern-Anteil Top 10 (90 T, erfasst ab 4.12.):** 4 von 10 sicher mit Geschichte/eigener Frage (Besitzer: „Guilty One Was Tiny“ 142k, „Heat“ 48,8k, „Straight Borders“ 37,1k, Long „Christmas Zombie“ 4,8k), „One of These Flags Is Fake“ (12,2k) unklar; 5 Quiz-Folgen ohne Kern (Upside Down #6/#4/#11, Flag Quiz #13/#18). Internes Ziel ≥ 5/10 knapp verfehlt.
+- **Long-Wiedergabestunden:** ≈ 12,5 h (Schätzung, analytics_v2, views × Ø-Dauer der erfassten Longs). 15 Longs seit 4.12., ≥ 4 in 30 T.
+- **Shorts-Views 90 T:** ≥ 0,42 Mio. (78 Shorts ab 4.12.; ältere nicht im Report).
+- **Abos:** 611 (31.12., API).
+- **Risiken:** (1) Duell-Look 73 % in 30 T; (2) Quiz-Reichweite bleibt bei ≈ 1–2k, Reichweite kommt fast nur aus Besitzer-Shorts; (3) Long-Stunden weit unter jeder Schwelle; (4) bekannter 0-Views-Fehler bei neuen Shorts; (5) 30-T-Fenster enthält noch 63 kernlose Folgen.
+- **Gegenmaßnahmen:** keine Duelle ohne Geschichte (läuft), Titel als Frage/Behauptung (E73), Geschichten-Formate (Flag Story #1/#2), Shorts zu jedem veröffentlichten Long verknüpfen, nächster Check 1.2. (Duell-Anteil sollte dann < 40 % sein, weil die alten Folgen aus dem Fenster fallen). Bewerbung entscheidet der Besitzer; Phase-D-Bedingungen derzeit nicht erfüllt (intern).

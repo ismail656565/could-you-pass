@@ -1,0 +1,148 @@
+{
+ "id": "flagstory-romania-chad",
+ "publishAt": "16:00",
+ "youtube": {
+  "title": "Romania Cut a Hole in Its Flag. Now It Has a Twin #shorts",
+  "description": "Why does this flag have a hole in it?\nIn December 1989, protesters in Romania cut the communist emblem out of the centre of their flags. On 27 December 1989 a decree made the plain blue-yellow-red tricolour the national flag again.\nWithout the emblem it is almost identical to the flag of Chad, adopted on 6 November 1959. The main difference: Chad's blue is darker (indigo), Romania's is a lighter cobalt.\n\n#flagquiz #flags #romania #chad #geography #flagfacts #shorts\n\nSources: FOTW Flags of the World (Romania: flags with a hole, Decree-Law nr. 2 of 27 December 1989), Wikipedia (Flag of Chad), FlagDB (Chad and Romania), Flagpedia (Chad).\nFlag images: flag-icons by Lipis (MIT licence); the hole is our own drawing. Music: original.",
+  "tags": [
+   "flag quiz",
+   "romania flag",
+   "chad flag",
+   "romania chad flag",
+   "flag with a hole",
+   "similar flags",
+   "flag facts",
+   "geography quiz",
+   "flags",
+   "shorts"
+  ],
+  "comment": "Honest answer: without the label, could you tell Romania and Chad apart? How? 👇"
+ },
+ "story": {
+  "id": "flagstory-romania-chad",
+  "type": "flagstory",
+  "title": "Flag Story #2",
+  "header": "WHY THE HOLE?",
+  "music": "longv3/bed3.wav",
+  "musicVolume": 0.08,
+  "timing": {
+   "lead": 0.3,
+   "hold": 0.35,
+   "think": 2.0,
+   "outroSec": 1.4
+  },
+  "overlays": [
+   {
+    "id": "hole",
+    "color": "#1E2E5D",
+    "round": true,
+    "edge": "#C9A800",
+    "x": 0.38,
+    "y": 0.28,
+    "w": 0.24,
+    "h": 0.44
+   }
+  ],
+  "beats": [
+   {
+    "text": "In December 1989, Romanians cut the communist emblem out of their flags.",
+    "state": {
+     "flag": "ro",
+     "show": ["hole"],
+     "label": "DECEMBER 1989",
+     "labelColor": "#D7263D"
+    }
+   },
+   {
+    "text": "Days later, the plain tricolour became the official flag.",
+    "state": {
+     "flag": "ro",
+     "show": [],
+     "label": "27 DECEMBER 1989"
+    }
+   },
+   {
+    "text": "But now it has a twin on another continent. Which country?",
+    "question": true,
+    "state": {
+     "flag": "ro",
+     "show": []
+    }
+   },
+   {
+    "text": "Chad! Its flag dates from 1959.",
+    "state": {
+     "flag": "td",
+     "show": [],
+     "label": "CHAD · 1959"
+    }
+   },
+   {
+    "text": "The difference: Chad's blue is darker.",
+    "state": {
+     "flag": "td",
+     "show": [],
+     "label": "DARKER BLUE",
+     "labelColor": "#16224A",
+     "highlight": {"x": 0.04, "y": 0.06, "w": 0.27, "h": 0.88}
+    }
+   }
+  ],
+  "outro": {
+   "text": "ROMANIA OR CHAD?",
+   "sub": "Could you tell? 👇"
+  },
+  "captions": [],
+  "durationInSeconds": 0
+ },
+ "differentiator": {
+  "kind": "story",
+  "coreIdea": "Eine Flagge mit Loch: Im Dezember 1989 schnitten Rumänen das kommunistische Emblem heraus – und ohne Emblem ist die Flagge fast gleich mit der des Tschad (seit 1959), nur das Blau ist heller."
+ },
+ "evidence": {
+  "facts": [
+   {
+    "text": "December 1989: protesters cut the socialist coat of arms out of Romanian flags (flag with a hole)",
+    "sources": [
+     "https://crwflags.com/fotw/flags/ro-hole.html",
+     "https://www.flagdb.com/articles/chad-romania-same-flag-why-neither-will-change",
+     "https://artsandculture.google.com/asset/the-romanian-flag-with-a-hole/FwGs5e9DsaAguw"
+    ]
+   },
+   {
+    "text": "Plain vertical tricolour officially re-adopted 27 December 1989 (Decree-Law nr. 2)",
+    "sources": [
+     "https://crwflags.com/fotw/flags/ro-hole.html",
+     "https://www.flagdb.com/articles/chad-romania-same-flag-why-neither-will-change"
+    ]
+   },
+   {
+    "text": "Chad flag adopted 6 November 1959; almost identical to Romania's flag",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Chad",
+     "https://www.flagdb.com/articles/chad-romania-same-flag-why-neither-will-change",
+     "https://flagpedia.net/td"
+    ]
+   },
+   {
+    "text": "Chad's blue is darker (indigo) than Romania's (cobalt)",
+    "sources": [
+     "https://flagpedia.net/td",
+     "https://www.flagdb.com/articles/chad-romania-same-flag-why-neither-will-change",
+     "https://en.wikipedia.org/wiki/Flag_of_Chad"
+    ]
+   },
+   {
+    "text": "Romania in Europe, Chad in Africa (twin on another continent)",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Flag_of_Chad",
+     "https://flagpedia.net/td"
+    ]
+   }
+  ],
+  "assets": [
+   "public/flags/ro.svg, public/flags/td.svg: flag-icons (MIT)",
+   "Loch: eigene Grafik im Renderer (Overlay, keine Bilddatei)"
+  ]
+ }
+}
