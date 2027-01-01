@@ -1,0 +1,20 @@
+{
+ "title": "The Carrier Sunk in 1942 Was Found 2 Miles Down. Its Planes Were Still There. #shorts",
+ "description": "On 8 May 1942, during the Battle of the Coral Sea, the aircraft carrier USS Lexington (CV-2) was hit by Japanese bombs and torpedoes. Fires and an explosion followed; the crew was ordered to abandon ship and 2,770 men were rescued, while 216 crew members were killed. The destroyer USS Phelps fired the final torpedoes that sank her. In March 2018 – 76 years later – Paul Allen's research vessel Petrel found the wreck about two miles down, some 500 miles off eastern Australia. Its remotely operated vehicle filmed aircraft from her air group on the seabed, including an F4F Wildcat fighter; 11 of the 35 planes aboard were located.\nSources: Smithsonian Magazine, 'Wreck of Aircraft Carrier U.S.S. Lexington Found 76 Years After It Was Scuttled in Battle' (2018); Naval History and Heritage Command / U.S. Navy, 'Newly Discovered Wreck of USS Lexington Reveals Rare F4F Wildcat' (2018); National Geographic, 'Sunken World War II aircraft carrier found by deep-sea expedition'.\n\nReconstructed in 3D with our own code (generic models, no real portraits), narration is synthetic.",
+ "tags": ["uss lexington", "cv-2", "lady lex", "battle of the coral sea", "aircraft carrier wreck", "shipwreck found", "rv petrel", "f4f wildcat", "ww2 history", "world war 2", "true story", "3d animation", "history", "shorts"],
+ "lines": [
+  "For seventy-six years, nobody knew where she was.",
+  "Then a robot's light hit a plane.",
+  "May nineteen forty-two, the Battle of the Coral Sea. Bombs and torpedoes hit the carrier Lexington.",
+  "Fires spread. The crew was ordered to abandon ship, and more than twenty-seven hundred men were rescued.",
+  "An American destroyer fired the final torpedoes.",
+  "In twenty eighteen, a research ship found the wreck, about two miles down.",
+  "Some of her planes were still lying on the seabed around her."
+ ],
+ "display": [[0, "seventy-six", "76"], [2, "nineteen forty-two", "1942"], [3, "twenty-seven hundred", "2,700"], [5, "twenty eighteen", "2018"]],
+ "say": {"Lexington": "Lexington"},
+ "gaps": [0.1, 0.3, 0.4, 0.4, 0.4, 0.5, 0.4],
+ "tail": 1.6,
+ "voice": "am_michael",
+ "music": {"style": "tense", "level": 1.0}
+}
