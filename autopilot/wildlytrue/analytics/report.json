@@ -1,38 +1,38 @@
 {
- "fetched": "2027-01-01T17:44",
+ "fetched": "2027-01-01T20:32",
  "channel": "WILDLY TRUE",
  "subscribers": "68",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 11996,
-    "engagedViews": 5459
+    "views": 14027,
+    "engagedViews": 6662
    },
    {
     "country": "PH",
-    "views": 568,
-    "engagedViews": 222
+    "views": 589,
+    "engagedViews": 233
    },
    {
     "country": "ID",
-    "views": 468,
-    "engagedViews": 208
-   },
-   {
-    "country": "IN",
-    "views": 368,
-    "engagedViews": 158
+    "views": 511,
+    "engagedViews": 223
    },
    {
     "country": "GB",
-    "views": 346,
-    "engagedViews": 147
+    "views": 407,
+    "engagedViews": 175
+   },
+   {
+    "country": "IN",
+    "views": 391,
+    "engagedViews": 171
    },
    {
     "country": "DE",
-    "views": 273,
-    "engagedViews": 123
+    "views": 297,
+    "engagedViews": 136
    },
    {
     "country": "VN",
@@ -40,14 +40,19 @@
     "engagedViews": 116
    },
    {
+    "country": "CA",
+    "views": 205,
+    "engagedViews": 87
+   },
+   {
     "country": "RU",
     "views": 195,
     "engagedViews": 100
    },
    {
-    "country": "CA",
-    "views": 177,
-    "engagedViews": 73
+    "country": "BR",
+    "views": 169,
+    "engagedViews": 78
    },
    {
     "country": "PL",
@@ -58,11 +63,6 @@
     "country": "JP",
     "views": 98,
     "engagedViews": 44
-   },
-   {
-    "country": "BR",
-    "views": 75,
-    "engagedViews": 34
    },
    {
     "country": "IT",
@@ -83,53 +83,81 @@
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 15772,
-    "engagedViews": 6246
+    "views": 17675,
+    "engagedViews": 7232
    },
    {
     "deviceType": "TABLET",
-    "views": 2852,
-    "engagedViews": 1298
+    "views": 3263,
+    "engagedViews": 1554
    },
    {
     "deviceType": "TV",
-    "views": 2563,
-    "engagedViews": 1262
+    "views": 2990,
+    "engagedViews": 1521
    },
    {
     "deviceType": "DESKTOP",
-    "views": 900,
-    "engagedViews": 484
+    "views": 987,
+    "engagedViews": 545
    }
   ],
   "ageGroups": [
    {
     "ageGroup": "age13-17",
-    "viewerPercentage": 22.4
+    "viewerPercentage": 23.1
    },
    {
     "ageGroup": "age18-24",
-    "viewerPercentage": 7.7
+    "viewerPercentage": 8.1
    },
    {
     "ageGroup": "age25-34",
-    "viewerPercentage": 28.5
+    "viewerPercentage": 28.3
    },
    {
     "ageGroup": "age35-44",
-    "viewerPercentage": 29.1
+    "viewerPercentage": 28
    },
    {
     "ageGroup": "age45-54",
-    "viewerPercentage": 11.8
+    "viewerPercentage": 11.7
    },
    {
     "ageGroup": "age55-64",
-    "viewerPercentage": 0.5
+    "viewerPercentage": 0.4
+   },
+   {
+    "ageGroup": "age65-",
+    "viewerPercentage": 0.4
    }
   ]
  },
  "videos": [
+  {
+   "id": "ZzXoZcRN9Y8",
+   "title": "The Penny Cost Almost 4 Cents to Make. The Nickel Is Worse. 🪙 #shorts",
+   "published": "2027-01-01T20:00:28Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 21,
+   "publicViews": "21",
+   "status": {
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
   {
    "id": "n0chrO7Qgy8",
    "title": "Red Touches Yellow? This Rhyme Can Fool You Outside the US 🐍 #shorts",
@@ -137,7 +165,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "219",
+   "publicViews": "961",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -185,7 +213,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 45,
-   "publicViews": "731",
+   "publicViews": "946",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -281,7 +309,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 51,
-   "publicViews": "76",
+   "publicViews": "83",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -326,8 +354,522 @@
    "id": "PqdMG9k6dNA",
    "title": "This Road Has No Eyes. It Feels Your Metal 🚦🧲 #shorts",
    "published": "2026-12-30T20:00:02Z",
-   "retention": [],
-   "trafficSources": {},
+   "views": 978,
+   "engagedViews": 658,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 51.35999999999999,
+   "likes": 8,
+   "comments": 0,
+   "subscribersGained": 0,
+   "retention": [
+    [
+     0.01,
+     1.149,
+     0.487
+    ],
+    [
+     0.02,
+     1.14,
+     0.449
+    ],
+    [
+     0.03,
+     1.128,
+     0.411
+    ],
+    [
+     0.04,
+     1.119,
+     0.379
+    ],
+    [
+     0.05,
+     1.113,
+     0.353
+    ],
+    [
+     0.06,
+     1.103,
+     0.333
+    ],
+    [
+     0.07,
+     1.099,
+     0.318
+    ],
+    [
+     0.08,
+     1.094,
+     0.306
+    ],
+    [
+     0.09,
+     1.09,
+     0.296
+    ],
+    [
+     0.1,
+     1.087,
+     0.288
+    ],
+    [
+     0.11,
+     1.059,
+     0.281
+    ],
+    [
+     0.12,
+     1.02,
+     0.275
+    ],
+    [
+     0.13,
+     0.985,
+     0.269
+    ],
+    [
+     0.14,
+     0.935,
+     0.265
+    ],
+    [
+     0.15,
+     0.891,
+     0.261
+    ],
+    [
+     0.16,
+     0.868,
+     0.257
+    ],
+    [
+     0.17,
+     0.854,
+     0.254
+    ],
+    [
+     0.18,
+     0.819,
+     0.252
+    ],
+    [
+     0.19,
+     0.798,
+     0.25
+    ],
+    [
+     0.2,
+     0.786,
+     0.248
+    ],
+    [
+     0.21,
+     0.772,
+     0.247
+    ],
+    [
+     0.22,
+     0.755,
+     0.246
+    ],
+    [
+     0.23,
+     0.757,
+     0.246
+    ],
+    [
+     0.24,
+     0.743,
+     0.246
+    ],
+    [
+     0.25,
+     0.722,
+     0.247
+    ],
+    [
+     0.26,
+     0.685,
+     0.248
+    ],
+    [
+     0.27,
+     0.667,
+     0.249
+    ],
+    [
+     0.28,
+     0.649,
+     0.251
+    ],
+    [
+     0.29,
+     0.64,
+     0.253
+    ],
+    [
+     0.3,
+     0.632,
+     0.255
+    ],
+    [
+     0.31,
+     0.62,
+     0.257
+    ],
+    [
+     0.32,
+     0.603,
+     0.26
+    ],
+    [
+     0.33,
+     0.579,
+     0.262
+    ],
+    [
+     0.34,
+     0.559,
+     0.264
+    ],
+    [
+     0.35,
+     0.547,
+     0.266
+    ],
+    [
+     0.36,
+     0.546,
+     0.269
+    ],
+    [
+     0.37,
+     0.535,
+     0.271
+    ],
+    [
+     0.38,
+     0.524,
+     0.273
+    ],
+    [
+     0.39,
+     0.517,
+     0.275
+    ],
+    [
+     0.4,
+     0.503,
+     0.277
+    ],
+    [
+     0.41,
+     0.488,
+     0.278
+    ],
+    [
+     0.42,
+     0.479,
+     0.28
+    ],
+    [
+     0.43,
+     0.477,
+     0.281
+    ],
+    [
+     0.44,
+     0.474,
+     0.283
+    ],
+    [
+     0.45,
+     0.47,
+     0.285
+    ],
+    [
+     0.46,
+     0.467,
+     0.287
+    ],
+    [
+     0.47,
+     0.459,
+     0.289
+    ],
+    [
+     0.48,
+     0.438,
+     0.292
+    ],
+    [
+     0.49,
+     0.433,
+     0.294
+    ],
+    [
+     0.5,
+     0.427,
+     0.297
+    ],
+    [
+     0.51,
+     0.415,
+     0.3
+    ],
+    [
+     0.52,
+     0.401,
+     0.304
+    ],
+    [
+     0.53,
+     0.397,
+     0.307
+    ],
+    [
+     0.54,
+     0.391,
+     0.311
+    ],
+    [
+     0.55,
+     0.386,
+     0.315
+    ],
+    [
+     0.56,
+     0.383,
+     0.319
+    ],
+    [
+     0.57,
+     0.382,
+     0.323
+    ],
+    [
+     0.58,
+     0.382,
+     0.328
+    ],
+    [
+     0.59,
+     0.377,
+     0.333
+    ],
+    [
+     0.6,
+     0.374,
+     0.339
+    ],
+    [
+     0.61,
+     0.369,
+     0.345
+    ],
+    [
+     0.62,
+     0.366,
+     0.351
+    ],
+    [
+     0.63,
+     0.356,
+     0.358
+    ],
+    [
+     0.64,
+     0.353,
+     0.366
+    ],
+    [
+     0.65,
+     0.353,
+     0.374
+    ],
+    [
+     0.66,
+     0.35,
+     0.383
+    ],
+    [
+     0.67,
+     0.348,
+     0.392
+    ],
+    [
+     0.68,
+     0.342,
+     0.401
+    ],
+    [
+     0.69,
+     0.334,
+     0.411
+    ],
+    [
+     0.7,
+     0.328,
+     0.421
+    ],
+    [
+     0.71,
+     0.324,
+     0.431
+    ],
+    [
+     0.72,
+     0.319,
+     0.442
+    ],
+    [
+     0.73,
+     0.319,
+     0.453
+    ],
+    [
+     0.74,
+     0.316,
+     0.463
+    ],
+    [
+     0.75,
+     0.312,
+     0.474
+    ],
+    [
+     0.76,
+     0.313,
+     0.484
+    ],
+    [
+     0.77,
+     0.313,
+     0.494
+    ],
+    [
+     0.78,
+     0.31,
+     0.502
+    ],
+    [
+     0.79,
+     0.308,
+     0.51
+    ],
+    [
+     0.8,
+     0.307,
+     0.517
+    ],
+    [
+     0.81,
+     0.305,
+     0.523
+    ],
+    [
+     0.82,
+     0.302,
+     0.528
+    ],
+    [
+     0.83,
+     0.295,
+     0.533
+    ],
+    [
+     0.84,
+     0.29,
+     0.536
+    ],
+    [
+     0.85,
+     0.29,
+     0.539
+    ],
+    [
+     0.86,
+     0.287,
+     0.542
+    ],
+    [
+     0.87,
+     0.286,
+     0.544
+    ],
+    [
+     0.88,
+     0.286,
+     0.546
+    ],
+    [
+     0.89,
+     0.284,
+     0.548
+    ],
+    [
+     0.9,
+     0.286,
+     0.55
+    ],
+    [
+     0.91,
+     0.281,
+     0.553
+    ],
+    [
+     0.92,
+     0.28,
+     0.557
+    ],
+    [
+     0.93,
+     0.271,
+     0.561
+    ],
+    [
+     0.94,
+     0.266,
+     0.567
+    ],
+    [
+     0.95,
+     0.251,
+     0.575
+    ],
+    [
+     0.96,
+     0.222,
+     0.583
+    ],
+    [
+     0.97,
+     0.193,
+     0.591
+    ],
+    [
+     0.98,
+     0.178,
+     0.599
+    ],
+    [
+     0.99,
+     0.153,
+     0.607
+    ],
+    [
+     1,
+     0.153,
+     0.612
+    ]
+   ],
+   "trafficSources": {
+    "SHORTS": 965,
+    "YT_SEARCH": 10,
+    "YT_OTHER_PAGE": 3,
+    "NO_LINK_OTHER": 0,
+    "EXT_URL": 0
+   },
    "durationSec": 44,
    "publicViews": "1013",
    "status": {
@@ -344,13 +886,13 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.673
   },
   {
    "id": "W1VLXr5y4nQ",
    "title": "A Storm Pulled Her Higher Than Everest. She Was Asleep ⛈️ #shorts",
    "published": "2026-12-30T17:39:20Z",
-   "retention": [],
    "trafficSources": {},
    "durationSec": 43,
    "publicViews": "0",
@@ -397,9 +939,22 @@
    "id": "QwtB22vnXg0",
    "title": "This Fish Pretends to Be a Cleaner. Then It Bites. 🐟 #shorts",
    "published": "2026-12-30T17:00:02Z",
-   "trafficSources": {},
+   "views": 947,
+   "engagedViews": 489,
+   "averageViewDuration": 18,
+   "averageViewPercentage": 65.72,
+   "likes": 5,
+   "comments": 1,
+   "subscribersGained": 2,
+   "trafficSources": {
+    "SHORTS": 920,
+    "YT_SEARCH": 25,
+    "YT_OTHER_PAGE": 1,
+    "EXT_URL": 1,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 28,
-   "publicViews": "1151",
+   "publicViews": "1153",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -414,13 +969,28 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.516
   },
   {
    "id": "GgpOrPKWio4",
    "title": "One Needle, One Wiggle, Two Sounds: Stereo Vinyl 🎶 #shorts",
    "published": "2026-12-30T14:00:11Z",
-   "trafficSources": {},
+   "views": 696,
+   "engagedViews": 350,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 57.81,
+   "likes": 8,
+   "comments": 0,
+   "subscribersGained": 0,
+   "trafficSources": {
+    "SHORTS": 660,
+    "YT_SEARCH": 25,
+    "YT_OTHER_PAGE": 8,
+    "EXT_URL": 2,
+    "SUBSCRIBER": 1,
+    "NO_LINK_OTHER": 0
+   },
    "durationSec": 47,
    "publicViews": "761",
    "status": {
@@ -437,28 +1007,29 @@
     "rejectionReason": null,
     "failureReason": null,
     "license": "youtube"
-   }
+   },
+   "engagedShare": 0.503
   },
   {
    "id": "UGwLdK7_xAA",
    "title": "They Painted ONE Wind Turbine Blade Black. Then They Counted the Birds. 🦅 #shorts",
    "published": "2026-12-29T20:00:01Z",
-   "views": 874,
-   "engagedViews": 435,
+   "views": 881,
+   "engagedViews": 439,
    "averageViewDuration": 19,
-   "averageViewPercentage": 84.54,
+   "averageViewPercentage": 84.99,
    "likes": 12,
    "comments": 1,
    "subscribersGained": 0,
    "trafficSources": {
-    "SHORTS": 848,
+    "SHORTS": 855,
     "YT_SEARCH": 18,
     "YT_OTHER_PAGE": 6,
     "EXT_URL": 2,
     "NO_LINK_OTHER": 0
    },
    "durationSec": 23,
-   "publicViews": "1250",
+   "publicViews": "1249",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -480,21 +1051,13 @@
    "id": "4Cnhr064ET0",
    "title": "5 Tiny Animals That Are Stronger Than You 💪 #shorts",
    "published": "2026-12-29T17:00:06Z",
-   "views": 230,
-   "engagedViews": 56,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 41.46,
-   "likes": 0,
+   "views": 347,
+   "engagedViews": 81,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 43.33,
+   "likes": 1,
    "comments": 1,
    "subscribersGained": 0,
-   "trafficSources": {
-    "SHORTS": 228,
-    "YT_SEARCH": 1,
-    "PLAYLIST": 1,
-    "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 0,
-    "YT_OTHER_PAGE": 0
-   },
    "durationSec": 33,
    "publicViews": "377",
    "status": {
@@ -512,16 +1075,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.243
+   "engagedShare": 0.233
   },
   {
    "id": "7oCYXx-_7T8",
    "title": "Two Different Keys, One Lock: The Hidden Third Pin 🔑 #shorts",
    "published": "2026-12-29T14:00:11Z",
-   "views": 1111,
-   "engagedViews": 689,
+   "views": 1117,
+   "engagedViews": 691,
    "averageViewDuration": 27,
-   "averageViewPercentage": 61.73,
+   "averageViewPercentage": 61.75000000000001,
    "likes": 5,
    "comments": 0,
    "subscribersGained": 0,
@@ -542,16 +1105,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.62
+   "engagedShare": 0.619
   },
   {
    "id": "nwQ1NMtimEk",
    "title": "Snowflake Arms Never Talk, Yet They Grow Alike ❄️ #shorts",
    "published": "2026-12-28T20:00:14Z",
-   "views": 441,
-   "engagedViews": 253,
+   "views": 493,
+   "engagedViews": 282,
    "averageViewDuration": 23,
-   "averageViewPercentage": 55.92,
+   "averageViewPercentage": 55.35,
    "likes": 4,
    "comments": 0,
    "subscribersGained": 0,
@@ -572,16 +1135,16 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.574
+   "engagedShare": 0.572
   },
   {
    "id": "89JWUkA6cZs",
    "title": "Pokémon Had a Different Name First. It Was Already Taken. 🎒 #shorts",
    "published": "2026-12-28T17:00:14Z",
-   "views": 201,
-   "engagedViews": 61,
-   "averageViewDuration": 17,
-   "averageViewPercentage": 74.81,
+   "views": 223,
+   "engagedViews": 66,
+   "averageViewDuration": 16,
+   "averageViewPercentage": 72.07,
    "likes": 2,
    "comments": 1,
    "subscribersGained": 0,
@@ -602,7 +1165,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.303
+   "engagedShare": 0.296
   },
   {
    "id": "_CDd0w2qieY",
@@ -698,10 +1261,10 @@
    "id": "I96E42aygco",
    "title": "Your Bank Card Is Dead Until You Tap It 💳⚡ #shorts",
    "published": "2026-12-27T14:00:19Z",
-   "views": 346,
-   "engagedViews": 200,
+   "views": 348,
+   "engagedViews": 201,
    "averageViewDuration": 24,
-   "averageViewPercentage": 51.78,
+   "averageViewPercentage": 51.580000000000005,
    "likes": 6,
    "comments": 0,
    "subscribersGained": 0,
@@ -758,7 +1321,7 @@
    "id": "gwPzKU6EFbc",
    "title": "Google Was First Called Something Really Weird 🔍 #shorts",
    "published": "2026-12-26T17:00:29Z",
-   "views": 95,
+   "views": 96,
    "engagedViews": 38,
    "averageViewDuration": 9,
    "averageViewPercentage": 37.67,
@@ -782,7 +1345,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.4
+   "engagedShare": 0.396
   },
   {
    "id": "TdKSPF5Jal0",
@@ -796,7 +1359,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 47,
-   "publicViews": "993",
+   "publicViews": "996",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -845,35 +1408,13 @@
    "engagedShare": 0.0
   },
   {
-   "id": "ZzXoZcRN9Y8",
-   "title": "The Penny Cost Almost 4 Cents to Make. The Nickel Is Worse. 🪙 #shorts",
-   "published": "2026-12-25T20:43:44Z",
-   "durationSec": 21,
-   "publicViews": "0",
-   "status": {
-    "privacyStatus": "private",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   }
-  },
-  {
    "id": "cOclG32a5m4",
    "title": "Atari's Name Is a Warning From a Much Older Game ⚫ #shorts",
    "published": "2026-12-25T17:00:38Z",
-   "views": 316,
-   "engagedViews": 122,
+   "views": 320,
+   "engagedViews": 123,
    "averageViewDuration": 13,
-   "averageViewPercentage": 50.5,
+   "averageViewPercentage": 50.94,
    "likes": 5,
    "comments": 1,
    "subscribersGained": 0,
@@ -894,7 +1435,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.386
+   "engagedShare": 0.384
   },
   {
    "id": "TJXvpfVlOO0",
@@ -930,10 +1471,10 @@
    "id": "N6Ns5Wm8m5c",
    "title": "SEGA's Name Started on Military Bases 🎮 #shorts",
    "published": "2026-12-23T17:00:14Z",
-   "views": 93,
-   "engagedViews": 26,
-   "averageViewDuration": 16,
-   "averageViewPercentage": 63.04,
+   "views": 94,
+   "engagedViews": 27,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 61.39,
    "likes": 0,
    "comments": 1,
    "subscribersGained": 0,
@@ -954,7 +1495,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.28
+   "engagedShare": 0.287
   },
   {
    "id": "zZLD_0asras",
@@ -2280,10 +2821,10 @@
    "id": "pZdC9hgbK2c",
    "title": "He Carried Artillery Shells Into Battle. He Was a Bear. #shorts",
    "published": "2026-10-06T19:10:13Z",
-   "views": 1079,
-   "engagedViews": 509,
+   "views": 1080,
+   "engagedViews": 510,
    "averageViewDuration": 25,
-   "averageViewPercentage": 76.78,
+   "averageViewPercentage": 76.75,
    "likes": 21,
    "comments": 0,
    "subscribersGained": 1,
