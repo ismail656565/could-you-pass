@@ -1,6 +1,6 @@
 # Studio – Status aller Kanäle
 
-Stand: 2027-01-01 17:46 UTC · verbunden: **9/9**
+Stand: 2027-01-01 17:51 UTC · verbunden: **9/9**
 
 | Kanal | Zugang | Abos | Videos | Views | Pipeline |
 |---|---|---:|---:|---:|---|
@@ -8,7 +8,7 @@ Stand: 2027-01-01 17:46 UTC · verbunden: **9/9**
 | WILDLY TRUE | ✅ verbunden | 68 | 179 | 108709 | fertig (wartet nur auf Token) |
 | PERCEPT LAB | ✅ verbunden | 23 | 59 | 39268 | geplant |
 | RageLoop Clips | ✅ verbunden | 1 | 6 | 929 | geplant (Clipping-Kampagnen) |
-| PlotMelt | ✅ verbunden | 40 | 55 | 59966 | geplant |
+| Usually Holds Still | ✅ verbunden | 40 | 55 | 59966 | geplant |
 | The Podcast Cut | ✅ verbunden | 1 | 9 | 2147 | geplant (Clipping-Kampagnen) |
 | HiddenFrontlines | ✅ verbunden | 7 | 46 | 19694 | geplant |
 | HUMAN LIMIT | ✅ verbunden | 15 | 43 | 23946 | geplant |
@@ -44,9 +44,9 @@ Typ: clips
 - 2026-11-19 · Kai wasn't ready for this GTA 6 party 😳 #KaiCenat #GTA6 #shorts
 - 2026-11-19 · Kai's first GTA 6 chase had the craziest ending #KaiCenat #GTA6 #shorts
 
-## PlotMelt @Plotmelt-f8b
+## Usually Holds Still @UsuallyHoldsStill
 Typ: original
-> Welcome to PlotMelt 🎬  Funny short stories, awkward moments, unexpected twists and animated chaos — all packed into bite-sized videos.  Expect: 😂 Relatable comedy 🎭 Mini stories with plot twists 🔥 Fast-paced animated Shorts 🤯 Unexpected end
+> The man on the wet floor sign has been falling for years. The snack in slot 5 refuses to drop. One puzzle piece belongs to another puzzle.  Usually Holds Still is about things that stay exactly where they are, until the day they don't. Shor
 - 2026-12-31 · I Fed the Class Goldfish ONCE. Now It's the Size of a BUS. 🤣 #shorts
 - 2026-12-31 · The Red Man Has One Job. Tonight He Leaves the Light 🚦🦆 #shorts
 - 2026-12-30 · When a Speedrunner Skips the Whole Dungeon by Jumping Into a Wall #shorts
