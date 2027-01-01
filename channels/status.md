@@ -1,41 +1,41 @@
 # Studio – Status aller Kanäle
 
-Stand: 2027-01-01 13:58 UTC · verbunden: **9/9**
+Stand: 2027-01-01 17:46 UTC · verbunden: **9/9**
 
 | Kanal | Zugang | Abos | Videos | Views | Pipeline |
 |---|---|---:|---:|---:|---|
-| COULD YOU PASS? | ✅ verbunden | 629 | 239 | 647566 | live (Quiz Autopilot) |
-| WILDLY TRUE | ✅ verbunden | 67 | 177 | 107297 | fertig (wartet nur auf Token) |
-| PERCEPT LAB | ✅ verbunden | 23 | 58 | 39104 | geplant |
+| COULD YOU PASS? | ✅ verbunden | 633 | 242 | 676447 | live (Quiz Autopilot) |
+| WILDLY TRUE | ✅ verbunden | 68 | 179 | 108709 | fertig (wartet nur auf Token) |
+| PERCEPT LAB | ✅ verbunden | 23 | 59 | 39268 | geplant |
 | RageLoop Clips | ✅ verbunden | 1 | 6 | 929 | geplant (Clipping-Kampagnen) |
-| PlotMelt | ✅ verbunden | 41 | 55 | 49563 | geplant |
+| PlotMelt | ✅ verbunden | 40 | 55 | 59966 | geplant |
 | The Podcast Cut | ✅ verbunden | 1 | 9 | 2147 | geplant (Clipping-Kampagnen) |
-| HiddenFrontlines | ✅ verbunden | 7 | 45 | 19297 | geplant |
-| HUMAN LIMIT | ✅ verbunden | 13 | 42 | 23140 | geplant |
-| Myth Dug Up | ✅ verbunden | 2 | 71 | 7390 | geplant |
+| HiddenFrontlines | ✅ verbunden | 7 | 46 | 19694 | geplant |
+| HUMAN LIMIT | ✅ verbunden | 15 | 43 | 23946 | geplant |
+| Myth Dug Up | ✅ verbunden | 2 | 72 | 7652 | geplant |
 
 Token fehlt → einmalig lokal `autopilot/kanaele-anmelden.bat` (Windows) bzw. `kanaele-anmelden.command` (Mac).
 
 ## COULD YOU PASS? 
 Typ: original
 > Think you're smart? Prove it. 🧠  Quick quizzes with real test questions: citizenship tests, IQ puzzles, general knowledge, history, geography and trick questions. 3 seconds per question. No googling.  Count your score and drop it in the com
-- 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Meaning 🔦 #shorts
-- 2026-12-31 · Germany Arrived 3 Hours Early. Big Mistake. ✈️ #shorts
-- 2026-12-31 · He Dreamed of a Tree. It Grew for 600 Years.
+- 2027-01-01 · Japan Shared What Little It Had. Turkey Remembered for 95 Years 🚢 #shorts
+- 2027-01-01 · The Land Nobody Wants: Two Countries Keep Giving It Away 🏜️ #shorts
+- 2027-01-01 · The Day Germany Destroyed Brazil 7–1 | Countryball Animation
 
 ## WILDLY TRUE @WildlyTrue65
 Typ: original
 > Ordinary things are stranger than they look.  A watch that shakes 32,768 times a second. A bird that sleeps with half its brain. A game company that started out selling playing cards.  WILDLY TRUE opens up science, technology, nature, games
+- 2027-01-01 · Red Touches Yellow? This Rhyme Can Fool You Outside the US 🐍 #shorts
+- 2027-01-01 · Your Chili Adds No Heat. It Tricks Your Alarm 🌶️🐦 #shorts
 - 2026-12-31 · This Road Stud Washes Its Own Eyes 👀 #shorts
-- 2026-12-31 · What If the Moon Were Twice as Close? 🌕 #shorts
-- 2026-12-31 · Hail Rings Are Not a Count of Elevator Rides 🧊🧅 #shorts
 
 ## PERCEPT LAB @PERCEPTLAB
 Typ: original
 > Your eyes don't show you reality. They show you your brain's best guess.  PERCEPT LAB explores visual illusions, perception experiments and strange ways your brain interprets the world.  Watch closely. Make your guess. Then see what's reall
+- 2027-01-01 · Stare at This Green Frog for 20 Seconds. Then Look at the White 🐸 #shorts
 - 2026-12-31 · Which Way Is the Bus Driving? What Did You See First? #5 🚌 #shorts
 - 2026-12-30 · This Ball Falls Straight Down. Your Eyes Will Disagree ⚾ #shorts
-- 2026-12-30 · Stare at This Red Apple for 20 Seconds. Then Look at the White 🍎 #shorts
 
 ## RageLoop Clips @RageLoopClips1
 Typ: clips
@@ -61,20 +61,20 @@ Typ: clips
 ## HiddenFrontlines @HiddenFrontlinesHQ
 Typ: original
 > Somebody slept here. Somebody cooked here. Somebody had to find a toilet.  They Lived in This goes inside places that were never meant to be homes: an upturned lifeboat in Antarctica, a submarine with one working toilet, castles, tanks, lig
+- 2027-01-01 · Four Chaplains Gave Away Their Own Life Jackets as the Ship Sank #shorts
 - 2026-12-31 · The Ship's Cook Who Carried His Captain Through the Fire at Pearl Harbor #shorts
 - 2026-12-30 · The RAF Dropped a Leg on a German Air Base. On Purpose 🪂 #shorts
-- 2026-12-30 · The Coast Guard Signalman Who Used His Boat as a Shield for 500 Marines #shorts
 
 ## HUMAN LIMIT @HumanLimitLabb
 Typ: original
 > You think your morning was bad?  Worse Before Lunch is about the worst jobs people really did: emptying London's toilets by night, tasting the king's dinner first, painting watch dials with radium. One job, one shift: the tools, the pay, th
+- 2027-01-01 · Your Teeth Are Harder Than Bone. But They Can't Heal Themselves. 🦷 #shorts
 - 2026-12-31 · Your Stomach Is Full of Acid. So Why Doesn't It Digest Itself? 🧪 #shorts
 - 2026-12-30 · Romans Washed Their Clothes in Pee. Then Came the Tax 🏺 #shorts
-- 2026-12-30 · Cracking Knuckles Isn't Your Bones. It's a Bubble Forming. 🫧 #shorts
 
 ## Myth Dug Up @MythDugUp
 Typ: original
 > Every legend has a boring version. Sometimes the boring version is stranger.  Which Part Was True takes one legend at a time, from Troy to the Loch Ness Monster, and checks it against bones, books and bricks.  One rule in every video: what 
+- 2027-01-01 · Google's Gemini 4 Code Stolen Over Christmas: The Hack, the FBI Probe and the Missing Piece
 - 2026-12-31 · Ostriches Don't Bury Their Heads. They're Turning Eggs. #shorts
 - 2026-12-30 · Newton's Apple: Which Part Was True? 🍎 #shorts
-- 2026-12-30 · Trump Calls Chip Law 'Ridiculous' but Lets It Pass: The AI Export Law Nobody Voted Against
