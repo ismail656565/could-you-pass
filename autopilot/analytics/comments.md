@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2027-01-01 16:36
+# Zuschauer-Kommentare – Stand 2027-01-01 17:18
 
-Letzte 21 Tage, ohne unsere eigenen. 132 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 131 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -106,7 +106,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-11 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @susanachan446 · id `UgxYeCxNf3upt-P5E814AaABAg`  
   „4/5“
 
-## SONSTIGES (100)
+## SONSTIGES (99)
 
 - 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @SunnyDng · id `UgzI8giIqvHvkraNifx4AaABAg`  
   „Vietnam 🇻🇳“
