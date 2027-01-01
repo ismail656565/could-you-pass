@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2027-01-01 19:46
+# Zuschauer-Kommentare – Stand 2027-01-01 20:51
 
-Letzte 21 Tage, ohne unsere eigenen. 129 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -97,7 +97,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-11 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @RaquelBilogAquino · id `UgzQGQt33t09lLwQNiZ4AaABAg`  
   „4/4“
 
-## SONSTIGES (100)
+## SONSTIGES (99)
 
 - 2027-01-01 · _MdEaD-gxWc · @BigLuke23 · id `UgwtLMFjR7ELL-92k4x4AaABAg`  
   „No it’s mine“
