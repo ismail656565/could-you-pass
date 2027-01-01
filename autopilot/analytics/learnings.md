@@ -1716,3 +1716,9 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - Plan Nr. 3: Standbild Bild 3/45 von Flashlight #8 und Estonia angesehen – Frage steht sofort im Bild. Estonia: Kicker „YOU ASKED FOR IT“ → „BANNED, THEN BACK“ (Wendung im ersten Bild, Lehre E64/E65); Zuschauerwunsch bleibt im Sprechtext und Titel.
 - Guard (intern): 0 Sperren. Queue: 1.1. 1 · 2.1. 1 · 3.1. 1 · 4.1. 1 · 5.1. 1 · 7.1. 1 · 8.1. 1 (neu) · 9.1. 1 · 10.1. 1 · 12.1. 1. Shape #2 (12.1.) weiter ohne `differentiator`.
 - Analytics, Schätzung (Analytics), Report 30.12. 18:20: 547 Abos; Ø angesehen Flashlight #6 76,1 %, Zoom #5 71,4 %; Long-Wiedergabe ≈ 19,6 h.
+
+## 2027-01-01 – Research (Channel-Manager)
+- Besitzer-Flaggen-Short „One of These Flags Is Fake. Look Closer 🛂“ (38 s): 17.957 Views n. 28 h, ≈ 10× unsere Quizfolgen (Median ≈ 1.500 n. 3 T). Der Hitze-Short („Which Country Can Survive the Heat?“, 30 s): 55.181 n. 25 h, 20 Kommentare, meist Länder-Stolz (Philippinen ×6). → Das Thema Flaggen ist nicht die Grenze. Situation oder Behauptung im Titel schlägt den Serien-Namen. Test E73 ab 3.1.
+- Konkurrenz 31.12.: Chauncey Asks „Name the … from its title/script/Latin title“ 2,5–4,8 Mio. (9–17× Median); Studio Seven „First To … Wins“ 8–34×. Muster: eine klare Regel, ein Wettbewerb, eine Sache pro Bild. Eigene Umsetzung: „Name the Country From What It Calls Itself“ (Backlog Nr. 2), keine Kopie von Fragen oder Aufbau.
+- Kern gegen kernlos (3 vs. 2 Folgen, ≥ 3 T): Views-Median 1.518 vs. ≈ 1.196 (+27 %), Ø angesehen gleich, Abos/1k nur bei überraschender Erklärung höher (Flashlight #6 3,9). Duell 1936 hält mit 87 % am besten (21 s), bringt aber 0 Abos: Die Pointe „identisch“ wurde als Fehler gelesen (2. Nachfrage 31.12.).
+- 611 Abos am 31.12. 18:47 (+64 in 24 h, getragen von Besitzer-Shorts).
