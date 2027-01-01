@@ -1,33 +1,79 @@
 {
- "at": "2026-12-31T16:48:53+00:00",
- "checked": 16,
+ "at": "2027-01-01T01:42:36+00:00",
+ "checked": 15,
  "missing": [
   {
    "youtube": "zajsvBlfgK0",
    "title": "Which Country Can Survive the Heat? 🥵🔥 #countryballs #shorts",
    "file": null
+  },
+  {
+   "youtube": "nY9yrzVIku0",
+   "title": "Germany Arrived 3 Hours Early. Big Mistake. ✈️ #shorts",
+   "file": null
+  },
+  {
+   "youtube": "OWqjZvc-uUY",
+   "title": "Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts",
+   "file": "re-render",
+   "backfill": true
+  },
+  {
+   "youtube": "7E8TvDymzbg",
+   "title": "Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts",
+   "file": "re-render",
+   "backfill": true
   }
  ],
  "problems": [
-  "zajsvBlfgK0: no file: put it into the draft release tiktok-inbox as zajsvBlfgK0.mp4"
+  "zajsvBlfgK0: no file: put it into the draft release tiktok-inbox as zajsvBlfgK0.mp4",
+  "nY9yrzVIku0: no file: put it into the draft release tiktok-inbox as nY9yrzVIku0.mp4"
  ],
  "retried": [],
- "backfill": [],
+ "backfill": [
+  {
+   "youtube": "OWqjZvc-uUY",
+   "title": "Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts",
+   "views": 8478,
+   "file": "re-render"
+  },
+  {
+   "youtube": "7E8TvDymzbg",
+   "title": "Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts",
+   "views": 8271,
+   "file": "re-render"
+  }
+ ],
  "backfillSkipped": [],
  "backfillLeft": 142,
- "scheduled": [],
+ "scheduled": [
+  {
+   "item": "yt-OWqjZvc-uUY",
+   "dueAt": "2027-01-01T08:00:00.000Z",
+   "status": "scheduled"
+  },
+  {
+   "item": "yt-7E8TvDymzbg",
+   "dueAt": "2027-01-01T11:00:00.000Z",
+   "status": "scheduled"
+  }
+ ],
  "rate": {
   "15m": {
-   "remaining": 142,
-   "resetSec": 899
+   "remaining": 141,
+   "resetSec": 898
   },
   "24h": {
-   "remaining": 549,
-   "resetSec": 13141
+   "remaining": 591,
+   "resetSec": 86398
   },
   "30d": {
-   "remaining": 465,
-   "resetSec": 1196335
+   "remaining": 448,
+   "resetSec": 1164204
+  },
+  "1m": {
+   "remaining": 28,
+   "resetSec": 59
   }
  },
  "live": [
