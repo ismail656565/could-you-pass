@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2027-01-01 06:23
+# Zuschauer-Kommentare – Stand 2027-01-01 15:50
 
-Letzte 21 Tage, ohne unsere eigenen. 130 Kommentare, 13 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 132 Kommentare, 14 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -32,7 +32,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Upside Down Flag Quiz #6: Spot the Real India – Can You Get  | 3/4 |
 | Real or Fake Flag? #13 Spot the Real Canada – Can You Get 5/ | 3/5 |
 | Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #s | 4/5 |
-| Can You Name All 10 Flags? Flag Ladder #1 🪜 #shorts | 10/10 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -50,7 +49,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (28)
+## SCORE (27)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -106,11 +105,19 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „3/5“
 - 2026-12-11 · Flag Quiz: Which Color Is Wrong? #3 Spot the Real  · @susanachan446 · id `UgxYeCxNf3upt-P5E814AaABAg`  
   „4/5“
-- 2026-12-11 · Can You Name All 10 Flags? Flag Ladder #1 🪜 #short · @yusriahalkaff4751 · id `UgyXNXB0uhv8Y6n79Ap4AaABAg`  
-  „10/10🎉🎉🎉“
 
-## SONSTIGES (97)
+## SONSTIGES (100)
 
+- 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @SunnyDng · id `UgzI8giIqvHvkraNifx4AaABAg`  
+  „Vietnam 🇻🇳“
+- 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @BlackPencil-nm9dv · id `UgwRONU6m0NWV3QX-zB4AaABAg`  
+  „Vietnam“
+- 2027-01-01 · nY9yrzVIku0 · @Thepurpleguyyyy **[OFFEN]** · id `Ugw_rbFNsx1CsO0UY-F4AaABAg.Af7TPBSBxY6Af7YMInfqJo`  
+  „​@CouldYouPassIt i did too“
+- 2027-01-01 · nY9yrzVIku0 · @Thepurpleguyyyy · id `Ugw_rbFNsx1CsO0UY-F4AaABAg`  
+  „In turkish someone go somevere buys all of his friends and parents gifts to much“
+- 2027-01-01 · nY9yrzVIku0 · @skytrainybtspoliz · id `Ugx92uaVX5pi0aqHXut4AaABAg`  
+  „Why did the burger Expolde and made a squish sound was it a plush“
 - 2027-01-01 · EPSow9D8W6Y · @Ethan.EaglesFan **[OFFEN]** · id `UgyjdsW5EfKDMO8nm1R4AaABAg`  
   „Which one is the real Japan flag 🇧🇩 scroll  🇯🇵 like“
 - 2026-12-31 · zajsvBlfgK0 · @mohmd1011 · id `UgzQBuguTfVhJs-39Ql4AaABAg`  
@@ -221,13 +228,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Corps D’accord Ismo Loc“
 - 2026-12-24 · Flashlight Flag Quiz #1: Who's Hiding in the Dark? · @Sprunki.plushies · id `UgytpIj5-7OGTw5grLh4AaABAg`  
   „Saint lucia“
-- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @ZhangsuiXia · id `UgwXag9U68EHvLTqXYV4AaABAg`  
-  „Morocco“
-- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @joelramirez4773 · id `Ugz-nUCbTHNQsTc1Mmp4AaABAg`  
-  „Morocco“
-- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @RAIDENRai-v3i · id `UgxrdcQV-RQpTw5T97h4AaABAg`  
-  „Albania shqiperia“
-- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @somdattasinha-j4n · id `UgxCloT79x0G9nwbsAx4AaABAg`  
-  „Morocco“
-- 2026-12-23 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @Master09148 · id `UgwmX_wYs3mpJaMffQx4AaABAg`  
-  „Morroco“
