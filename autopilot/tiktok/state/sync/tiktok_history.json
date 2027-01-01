@@ -404,7 +404,7 @@
    "qa_json": "{\"lufs\": -18.5, \"truePeak\": -3.5, \"lra\": 6.8, \"normalized\": true, \"frozenShare\": 0.0, \"longestFreezeSec\": 0.0, \"frame0Luma\": 118.4, \"hasAudio\": true, \"durationSec\": 29.4, \"longestBlackSec\": 0.0, \"longestSilenceSec\": 0.0, \"warnings\": [], \"blocked\": []}",
    "youtube_video_id": "OWqjZvc-uUY",
    "youtube_status": null,
-   "tiktok_status": "scheduled",
+   "tiktok_status": "sent",
    "caption": "Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍\n\nComment your score 👇 Follow for a new quiz every day!\n\n#flagquiz #flags #geography #quiz #trivia #fyp",
    "organization_id": "6b1fd2046243a1c0467f7207",
    "channel_id": "6b1fd2c4ce80d47a49ae52a3",
@@ -414,10 +414,10 @@
    "attempts": 1,
    "last_error": null,
    "created_at": "2027-01-01T01:44:33+00:00",
-   "updated_at": "2027-01-01T01:44:35+00:00",
-   "tiktok_url": null,
+   "updated_at": "2027-01-01T08:56:58+00:00",
+   "tiktok_url": "https://tiktok.com/@couldyoupass.quiz/video/7725746129626795303",
    "scheduling_type": "automatic",
-   "sent_at": null,
+   "sent_at": "2027-01-01T08:01:55.769Z",
    "recovered_from_sha": null
   }
  ],

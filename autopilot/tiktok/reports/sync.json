@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T01:42:36+00:00",
+ "at": "2027-01-01T08:56:45+00:00",
  "checked": 15,
  "missing": [
   {
@@ -11,18 +11,6 @@
    "youtube": "nY9yrzVIku0",
    "title": "Germany Arrived 3 Hours Early. Big Mistake. ✈️ #shorts",
    "file": null
-  },
-  {
-   "youtube": "OWqjZvc-uUY",
-   "title": "Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts",
-   "file": "re-render",
-   "backfill": true
-  },
-  {
-   "youtube": "7E8TvDymzbg",
-   "title": "Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts",
-   "file": "re-render",
-   "backfill": true
   }
  ],
  "problems": [
@@ -30,50 +18,22 @@
   "nY9yrzVIku0: no file: put it into the draft release tiktok-inbox as nY9yrzVIku0.mp4"
  ],
  "retried": [],
- "backfill": [
-  {
-   "youtube": "OWqjZvc-uUY",
-   "title": "Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts",
-   "views": 8478,
-   "file": "re-render"
-  },
-  {
-   "youtube": "7E8TvDymzbg",
-   "title": "Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts",
-   "views": 8271,
-   "file": "re-render"
-  }
- ],
+ "backfill": [],
  "backfillSkipped": [],
  "backfillLeft": 142,
- "scheduled": [
-  {
-   "item": "yt-OWqjZvc-uUY",
-   "dueAt": "2027-01-01T08:00:00.000Z",
-   "status": "scheduled"
-  },
-  {
-   "item": "yt-7E8TvDymzbg",
-   "dueAt": "2027-01-01T11:00:00.000Z",
-   "status": "scheduled"
-  }
- ],
+ "scheduled": [],
  "rate": {
   "15m": {
-   "remaining": 141,
-   "resetSec": 898
+   "remaining": 142,
+   "resetSec": 899
   },
   "24h": {
-   "remaining": 591,
-   "resetSec": 86398
+   "remaining": 576,
+   "resetSec": 60457
   },
   "30d": {
-   "remaining": 448,
-   "resetSec": 1164204
-  },
-  "1m": {
-   "remaining": 28,
-   "resetSec": 59
+   "remaining": 433,
+   "resetSec": 1138262
   }
  },
  "live": [
@@ -96,6 +56,13 @@
    "title": "Missing Symbol Flag Quiz #3: Spot the Real Bhutan 🔍 #shorts",
    "tiktokVideoId": "7725499521018449185",
    "url": "https://tiktok.com/@couldyoupass.quiz/video/7725499521018449185",
+   "public": true
+  },
+  {
+   "youtube": "OWqjZvc-uUY",
+   "title": "Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shorts",
+   "tiktokVideoId": "7725746129626795303",
+   "url": "https://tiktok.com/@couldyoupass.quiz/video/7725746129626795303",
    "public": true
   },
   {
