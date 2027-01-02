@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2027-01-02 15:16
+# Zuschauer-Kommentare – Stand 2027-01-02 16:11
 
-Letzte 21 Tage, ohne unsere eigenen. 117 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 117 Kommentare, 15 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -66,6 +66,8 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 
 ## SONSTIGES (99)
 
+- 2027-01-02 · zajsvBlfgK0 · @يوسفمصطفى-ظ4ن **[OFFEN]** · id `UgxVLILS1PTinwOauJt4AaABAg`  
+  „and Iraq is 57c“
 - 2027-01-02 · rnlISavpZ3Q · @tancsad1434 **[OFFEN]** · id `UgwTOZAjfIYs_z6RwmN4AaABAg`  
   „1456 Belgrad“
 - 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @DuckEditsFR · id `UgyliCNscaDHR1r0mKN4AaABAg`  
@@ -184,5 +186,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Portugal and sui for ronaldo😊“
 - 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AmeeranBibi-r8x · id `UgzU0KSnmhqtpudzuEp4AaABAg`  
   „Portogol“
-- 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AlekIsom · id `UgwqW1gTIPRvvUSoeLF4AaABAg`  
-  „Portugal“
