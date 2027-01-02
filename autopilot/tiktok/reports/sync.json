@@ -1,6 +1,6 @@
 {
- "at": "2027-01-01T21:02:13+00:00",
- "checked": 14,
+ "at": "2027-01-02T02:57:21+00:00",
+ "checked": 15,
  "missing": [
   {
    "youtube": "zajsvBlfgK0",
@@ -13,42 +13,73 @@
    "file": null
   },
   {
-   "youtube": "_MdEaD-gxWc",
-   "title": "The Land Nobody Wants: Two Countries Keep Giving It Away 🏜️ #shorts",
-   "file": "films-multi-shorts-1"
+   "youtube": "rnlISavpZ3Q",
+   "title": "The Ottoman Empire Had a 12-Year-Old Sultan?! 🇹🇷 #shorts",
+   "file": null
+  },
+  {
+   "youtube": "Tn6RWpit3DU",
+   "title": "Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts",
+   "file": "re-render",
+   "backfill": true
+  },
+  {
+   "youtube": "vDtHr1pinuk",
+   "title": "Flag Quiz #13: Which One Is Finland? The Last One Is Brutal 🌍 #shorts",
+   "file": "re-render",
+   "backfill": true
   }
  ],
  "problems": [
   "zajsvBlfgK0: no file: put it into the draft release tiktok-inbox as zajsvBlfgK0.mp4",
-  "nY9yrzVIku0: no file: put it into the draft release tiktok-inbox as nY9yrzVIku0.mp4"
+  "nY9yrzVIku0: no file: put it into the draft release tiktok-inbox as nY9yrzVIku0.mp4",
+  "rnlISavpZ3Q: no file: put it into the draft release tiktok-inbox as rnlISavpZ3Q.mp4"
  ],
  "retried": [],
- "backfill": [],
+ "backfill": [
+  {
+   "youtube": "Tn6RWpit3DU",
+   "title": "Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts",
+   "views": 8620,
+   "file": "re-render"
+  },
+  {
+   "youtube": "vDtHr1pinuk",
+   "title": "Flag Quiz #13: Which One Is Finland? The Last One Is Brutal 🌍 #shorts",
+   "views": 7792,
+   "file": "re-render"
+  }
+ ],
  "backfillSkipped": [],
- "backfillLeft": 141,
+ "backfillLeft": 142,
  "scheduled": [
   {
-   "item": "yt-_MdEaD-gxWc",
-   "dueAt": "2027-01-02T08:00:00.000Z",
+   "item": "yt-Tn6RWpit3DU",
+   "dueAt": "2027-01-02T11:00:00.000Z",
+   "status": "scheduled"
+  },
+  {
+   "item": "yt-vDtHr1pinuk",
+   "dueAt": "2027-01-02T13:30:00.000Z",
    "status": "scheduled"
   }
  ],
  "rate": {
   "15m": {
-   "remaining": 140,
-   "resetSec": 896
+   "remaining": 141,
+   "resetSec": 897
   },
   "24h": {
-   "remaining": 552,
-   "resetSec": 16921
+   "remaining": 591,
+   "resetSec": 86397
   },
   "30d": {
-   "remaining": 409,
-   "resetSec": 1094727
+   "remaining": 399,
+   "resetSec": 1073289
   },
   "1m": {
-   "remaining": 29,
-   "resetSec": 60
+   "remaining": 28,
+   "resetSec": 59
   }
  },
  "live": [
