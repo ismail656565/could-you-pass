@@ -82,7 +82,15 @@
      "q": "You asked for Estonia. Which flag is it? Left, or right?",
      "a": "Right! Banned in nineteen forty, back on Tallinn's tower in eighty nine."
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 0.0,
+    "qAudio": "audio/estonia-banned-flag/q1.mp3",
+    "aAudio": "audio/estonia-banned-flag/a1.mp3",
+    "thinkStart": 3.15,
+    "reveal": 5.35,
+    "moveEnd": 6.05,
+    "aStart": 5.9,
+    "end": 9.68
    },
    {
     "level": "STORY",
@@ -100,9 +108,62 @@
      "q": "Its neighbour's flag was banned too. Which one?",
      "a": "Latvia! Its darker red was set in nineteen twenty two, to differ from Austria."
     },
-    "think": 2.2
+    "think": 2.2,
+    "start": 9.68,
+    "qAudio": "audio/estonia-banned-flag/q2.mp3",
+    "aAudio": "audio/estonia-banned-flag/a2.mp3",
+    "thinkStart": 12.16,
+    "reveal": 14.36,
+    "moveEnd": 15.06,
+    "aStart": 14.91,
+    "end": 19.63
    }
   ],
-  "ask": "WHICH FLAG"
+  "ask": "WHICH FLAG",
+  "hook": {
+   "start": 0.0,
+   "end": 0.0
+  },
+  "durationInSeconds": 19.63
+ },
+ "guard": {
+  "stage": "vor dem Hochladen",
+  "at": "2027-01-02T06:14",
+  "status": "interner Hinweis",
+  "blocks": [],
+  "warnings": [
+   "Look „zwei-flaggen-duell“ hat 38 % der letzten 14 Tage"
+  ],
+  "metrics": {
+   "textaehnlichkeit": 0.06,
+   "aehnlichsteFolge": "2026-12-08-real-fake-flag-12",
+   "neuheit": 0.67,
+   "bereitsBenutzteAufgaben": 0.0,
+   "lookAnteil14Tage": 0.38,
+   "erklaerwoerterJeRunde": 5.0
+  },
+  "note": "interne Einschätzung, keine Freigabe durch YouTube"
+ },
+ "qa": {
+  "lufs": -17.2,
+  "truePeak": -4.1,
+  "lra": 5.9,
+  "normalized": true,
+  "frozenShare": 0.0,
+  "longestFreezeSec": 0.0,
+  "frame0Luma": 89.8,
+  "hasAudio": true,
+  "durationSec": 19.7,
+  "longestBlackSec": 0.0,
+  "longestSilenceSec": 0.0,
+  "warnings": [],
+  "blocked": []
+ },
+ "scheduledFor": "2027-01-02T16:00+01:00",
+ "playlistAdded": true,
+ "pendingComment": true,
+ "uploaded": {
+  "videoId": "UpFmoZpS7EU",
+  "at": "2027-01-02T06:14"
  }
 }

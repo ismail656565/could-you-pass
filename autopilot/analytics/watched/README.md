@@ -2,6 +2,7 @@
 
 | Datum | Video | Kanal | Views | Faktor |
 |---|---|---|---|---|
+| 2027-01-02 | [guess the animals quiz](saKjvKEQwrk.md) | Math Quiz  | 6,463 | 2.7 |
 | 2027-01-01 | [Are You Smarter Than A 12 Year Old? 🤔 #trivia #quiz #shorts](XZNTJu1DhAE.md) | Studio Seven | 8,194 | 2.8 |
 | 2026-12-31 | [Name the chord](C6TWWk8RtgM.md) | Chauncey Asks | 817,086 | 3.2 |
 | 2026-12-31 | [Name the dictator from their title](BY8i0Y4Owx0.md) | Chauncey Asks | 2,553,750 | 9.2 |

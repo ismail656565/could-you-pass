@@ -1,0 +1,77 @@
+{
+ "id": "estonia-banned-flag",
+ "type": "flagduel",
+ "title": "The Banned Flag That Came Back",
+ "kicker": "BANNED, THEN BACK",
+ "hookLine": "",
+ "music": "longv3/bed.wav",
+ "musicVolume": 0.1,
+ "timing": {
+  "think": 2.0,
+  "move": 0.7,
+  "tail": 0.2,
+  "outro": 0.5
+ },
+ "outroText": "DID YOU KNOW IT?",
+ "outroSub": "FOLLOW FOR MORE FLAG STORIES",
+ "rounds": [
+  {
+   "level": "STORY",
+   "target": "IS ESTONIA",
+   "a": {
+    "flag": "bw",
+    "name": "Botswana"
+   },
+   "b": {
+    "flag": "ee",
+    "name": "Estonia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "You asked for Estonia. Which flag is it? Left, or right?",
+    "a": "Right! Banned in nineteen forty, back on Tallinn's tower in eighty nine."
+   },
+   "think": 2.2,
+   "start": 0.0,
+   "qAudio": "audio/estonia-banned-flag/q1.mp3",
+   "aAudio": "audio/estonia-banned-flag/a1.mp3",
+   "thinkStart": 3.15,
+   "reveal": 5.35,
+   "moveEnd": 6.05,
+   "aStart": 5.9,
+   "end": 9.68
+  },
+  {
+   "level": "STORY",
+   "target": "WAS BANNED",
+   "a": {
+    "flag": "at",
+    "name": "Austria"
+   },
+   "b": {
+    "flag": "lv",
+    "name": "Latvia"
+   },
+   "winner": "b",
+   "lines": {
+    "q": "Its neighbour's flag was banned too. Which one?",
+    "a": "Latvia! Its darker red was set in nineteen twenty two, to differ from Austria."
+   },
+   "think": 2.2,
+   "start": 9.68,
+   "qAudio": "audio/estonia-banned-flag/q2.mp3",
+   "aAudio": "audio/estonia-banned-flag/a2.mp3",
+   "thinkStart": 12.16,
+   "reveal": 14.36,
+   "moveEnd": 15.06,
+   "aStart": 14.91,
+   "end": 19.63
+  }
+ ],
+ "ask": "WHICH FLAG",
+ "hook": {
+  "start": 0.0,
+  "end": 0.0
+ },
+ "durationInSeconds": 19.63
+}

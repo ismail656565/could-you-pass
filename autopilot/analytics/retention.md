@@ -6,10 +6,10 @@ Nur Shorts mit Analytics-Daten (2–3 Tage Verzug). Zusammenhang ist kein Beweis
 
 | Gruppe | Shorts | Median Views | Ø angesehen | ≥ 4.000 Views |
 |---|---|---|---|---|
-| < 75 % | 22 | 1261 | 70 % | 0 |
+| < 75 % | 23 | 1258 | 69 % | 0 |
 | 75–82 % | 28 | 1823 | 79 % | 2 |
 | 82–88 % | 26 | 2584 | 85 % | 4 |
-| ≥ 88 % | 32 | 3662 | 93 % | 14 |
+| ≥ 88 % | 32 | 3660 | 93 % | 14 |
 
 ## E60: bekannte Länder in Runde 1–3 (Duelle)
 
@@ -24,29 +24,28 @@ Nur Shorts mit Analytics-Daten (2–3 Tage Verzug). Zusammenhang ist kein Beweis
 
 | Gruppe | Shorts | Median Views | Ø angesehen | ≥ 4.000 Views |
 |---|---|---|---|---|
-| mind. 2 bekannte | 7 | 1559 | 83 % | 1 |
-| 0–1 bekannte | 4 | 1236 | 79 % | 0 |
+| mind. 2 bekannte | 7 | 1561 | 83 % | 1 |
+| 0–1 bekannte | 4 | 1242 | 79 % | 0 |
 
 ## Letzte 15 Shorts: Verlust je Runde (Prozentpunkte)
 
 | Datum | Titel | Views | Ø angesehen | Verlust R1 / R2 / … |
 |---|---|---|---|---|
-| 2026-12-22 | Upside Down Flag Quiz #11: Spot the Real South Kor | 7564 | 94 % | – |
 | 2026-12-22 | Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡  | 1323 | 86 % | – |
 | 2026-12-22 | Zoomed In Flag Quiz #2: Can You Guess It Before It | 1383 | 85 % | – |
 | 2026-12-23 | Missing Symbol Flag Quiz #16: Spot the Real Brazil | 1951 | 81 % | – |
 | 2026-12-23 | Flashlight Flag Quiz #4: Who's Hiding in the Dark? | 1309 | 75 % | – |
-| 2026-12-23 | Flag Blitz #2: How Many of These 8 Flags Can You N | 1111 | 83 % | – |
+| 2026-12-23 | Flag Blitz #2: How Many of These 8 Flags Can You N | 1110 | 83 % | – |
 | 2026-12-24 | Flag Quiz: Which Color Is Wrong? #9 Spot the Real  | 2382 | 89 % | – |
 | 2026-12-24 | Zoomed In Flag Quiz #3: One Tiny Piece – Can You N | 1334 | 60 % | – |
-| 2026-12-24 | Flashlight Flag Quiz #5: Can You Name All 3 Flags  | 1264 | 74 % | – |
-| 2026-12-25 | Flag Blitz #3: Christmas Colors Edition – Name All | 1202 | 84 % | – |
+| 2026-12-24 | Flashlight Flag Quiz #5: Can You Name All 3 Flags  | 1264 | 75 % | – |
+| 2026-12-25 | Flag Blitz #3: Christmas Colors Edition – Name All | 1202 | 83 % | – |
 | 2026-12-25 | Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor | 1236 | 75 % | – |
-| 2026-12-26 | Flashlight Flag Quiz #6: Every Flag Hides a Reason | 1887 | 76 % | 45 / 23 / 22 |
-| 2026-12-27 | Zoomed In Flag Quiz #5: Tiny Details, Big Meanings | 1559 | 71 % | – |
-| 2026-12-28 | Two Countries, One Flag: Who Changed It After 1936 | 1269 | 90 % | – |
-| 2026-12-29 | Flashlight Flag Quiz #7: The Flag With No Red, Whi | 1156 | 75 % | – |
+| 2026-12-26 | Flashlight Flag Quiz #6: Every Flag Hides a Reason | 1888 | 75 % | 45 / 23 / 22 |
+| 2026-12-27 | Zoomed In Flag Quiz #5: Tiny Details, Big Meanings | 1561 | 71 % | – |
+| 2026-12-28 | Two Countries, One Flag: Who Changed It After 1936 | 1283 | 90 % | – |
+| 2026-12-29 | Flashlight Flag Quiz #7: The Flag With No Red, Whi | 1171 | 75 % | – |
+| 2026-12-30 | Guess the Country by Its Shape #1: Why Does It Loo | 849 | 67 % | – |
 
 ## Warteschlange: kein bekanntes Land in Runde 1–3
 
-- 2027-01-02-estonia-banned-flag

@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2027-01-02 01:20
+# Zuschauer-Kommentare – Stand 2027-01-02 06:13
 
-Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 15 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 124 Kommentare, 13 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -26,7 +26,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts | 4/4 |
 | Flag Quiz #17: Which One Is Kenya? Can You Get 5/5? 🌍 #short | 5/5 |
 | Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
-| Zd0TLx5-ehA | 5/5 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -44,7 +43,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (22)
+## SCORE (21)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -88,12 +87,10 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5“
 - 2026-12-12 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @susanachan446 · id `UgxI1YPpTAud-_9fi094AaABAg`  
   „4/4😊“
-- 2026-12-12 · Zd0TLx5-ehA · @NoahMasonAgulto · id `Ugz_lS9b36LGqRQe-zN4AaABAg`  
-  „5/5“
 
-## SONSTIGES (100)
+## SONSTIGES (98)
 
-- 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @DuckEditsFR **[OFFEN]** · id `UgyliCNscaDHR1r0mKN4AaABAg`  
+- 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @DuckEditsFR · id `UgyliCNscaDHR1r0mKN4AaABAg`  
   „Vietnam“
 - 2027-01-01 · _MdEaD-gxWc · @BigLuke23 · id `UgwtLMFjR7ELL-92k4x4AaABAg`  
   „No it’s mine“
@@ -101,7 +98,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Vietnam 🇻🇳“
 - 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @BlackPencil-nm9dv · id `UgwRONU6m0NWV3QX-zB4AaABAg`  
   „Vietnam“
-- 2027-01-01 · nY9yrzVIku0 · @Thepurpleguyyyy **[OFFEN]** · id `Ugw_rbFNsx1CsO0UY-F4AaABAg.Af7TPBSBxY6Af7YMInfqJo`  
+- 2027-01-01 · nY9yrzVIku0 · @Thepurpleguyyyy · id `Ugw_rbFNsx1CsO0UY-F4AaABAg.Af7TPBSBxY6Af7YMInfqJo`  
   „​@CouldYouPassIt i did too“
 - 2027-01-01 · nY9yrzVIku0 · @Thepurpleguyyyy · id `Ugw_rbFNsx1CsO0UY-F4AaABAg`  
   „In turkish someone go somevere buys all of his friends and parents gifts to much“
