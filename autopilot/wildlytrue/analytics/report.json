@@ -1,38 +1,38 @@
 {
- "fetched": "2027-01-01T20:32",
+ "fetched": "2027-01-02T12:16",
  "channel": "WILDLY TRUE",
- "subscribers": "68",
+ "subscribers": "70",
  "audience": {
   "countries": [
    {
     "country": "US",
-    "views": 14027,
-    "engagedViews": 6662
-   },
-   {
-    "country": "PH",
-    "views": 589,
-    "engagedViews": 233
+    "views": 13701,
+    "engagedViews": 6536
    },
    {
     "country": "ID",
-    "views": 511,
-    "engagedViews": 223
+    "views": 469,
+    "engagedViews": 206
+   },
+   {
+    "country": "PH",
+    "views": 446,
+    "engagedViews": 167
    },
    {
     "country": "GB",
-    "views": 407,
-    "engagedViews": 175
+    "views": 366,
+    "engagedViews": 161
    },
    {
     "country": "IN",
-    "views": 391,
-    "engagedViews": 171
+    "views": 354,
+    "engagedViews": 156
    },
    {
     "country": "DE",
-    "views": 297,
-    "engagedViews": 136
+    "views": 270,
+    "engagedViews": 125
    },
    {
     "country": "VN",
@@ -40,14 +40,14 @@
     "engagedViews": 116
    },
    {
-    "country": "CA",
-    "views": 205,
-    "engagedViews": 87
-   },
-   {
     "country": "RU",
     "views": 195,
     "engagedViews": 100
+   },
+   {
+    "country": "CA",
+    "views": 178,
+    "engagedViews": 76
    },
    {
     "country": "BR",
@@ -56,8 +56,8 @@
    },
    {
     "country": "PL",
-    "views": 155,
-    "engagedViews": 67
+    "views": 130,
+    "engagedViews": 57
    },
    {
     "country": "JP",
@@ -71,45 +71,45 @@
    },
    {
     "country": "AU",
-    "views": 62,
-    "engagedViews": 26
+    "views": 31,
+    "engagedViews": 11
    },
    {
-    "country": "ZA",
-    "views": 28,
-    "engagedViews": 14
+    "country": "MX",
+    "views": 25,
+    "engagedViews": 16
    }
   ],
   "devices": [
    {
     "deviceType": "MOBILE",
-    "views": 17675,
-    "engagedViews": 7232
+    "views": 16785,
+    "engagedViews": 6891
    },
    {
     "deviceType": "TABLET",
-    "views": 3263,
-    "engagedViews": 1554
+    "views": 3097,
+    "engagedViews": 1487
    },
    {
     "deviceType": "TV",
-    "views": 2990,
-    "engagedViews": 1521
+    "views": 2920,
+    "engagedViews": 1481
    },
    {
     "deviceType": "DESKTOP",
-    "views": 987,
-    "engagedViews": 545
+    "views": 963,
+    "engagedViews": 528
    }
   ],
   "ageGroups": [
    {
     "ageGroup": "age13-17",
-    "viewerPercentage": 23.1
+    "viewerPercentage": 23.2
    },
    {
     "ageGroup": "age18-24",
-    "viewerPercentage": 8.1
+    "viewerPercentage": 8.6
    },
    {
     "ageGroup": "age25-34",
@@ -117,11 +117,11 @@
    },
    {
     "ageGroup": "age35-44",
-    "viewerPercentage": 28
+    "viewerPercentage": 27.6
    },
    {
     "ageGroup": "age45-54",
-    "viewerPercentage": 11.7
+    "viewerPercentage": 11.5
    },
    {
     "ageGroup": "age55-64",
@@ -135,13 +135,37 @@
  },
  "videos": [
   {
+   "id": "dACPZEzyA04",
+   "title": "A Gecko Hangs by One Toe Without Any Glue 🦎 #shorts",
+   "published": "2027-01-01T22:27:12Z",
+   "retention": [],
+   "trafficSources": {},
+   "durationSec": 44,
+   "publicViews": "0",
+   "status": {
+    "privacyStatus": "private",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadStatus": "processed",
+    "ytRating": null,
+    "regionRestriction": null,
+    "contentRating": null,
+    "licensedContent": false,
+    "rejectionReason": null,
+    "failureReason": null,
+    "license": "youtube"
+   }
+  },
+  {
    "id": "ZzXoZcRN9Y8",
    "title": "The Penny Cost Almost 4 Cents to Make. The Nickel Is Worse. 🪙 #shorts",
    "published": "2027-01-01T20:00:28Z",
    "retention": [],
    "trafficSources": {},
    "durationSec": 21,
-   "publicViews": "21",
+   "publicViews": "918",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -165,7 +189,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 30,
-   "publicViews": "961",
+   "publicViews": "1065",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -213,7 +237,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 45,
-   "publicViews": "946",
+   "publicViews": "955",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -261,7 +285,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 36,
-   "publicViews": "989",
+   "publicViews": "1033",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -285,7 +309,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 28,
-   "publicViews": "935",
+   "publicViews": "987",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -309,7 +333,7 @@
    "retention": [],
    "trafficSources": {},
    "durationSec": 51,
-   "publicViews": "83",
+   "publicViews": "108",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -361,508 +385,6 @@
    "likes": 8,
    "comments": 0,
    "subscribersGained": 0,
-   "retention": [
-    [
-     0.01,
-     1.149,
-     0.487
-    ],
-    [
-     0.02,
-     1.14,
-     0.449
-    ],
-    [
-     0.03,
-     1.128,
-     0.411
-    ],
-    [
-     0.04,
-     1.119,
-     0.379
-    ],
-    [
-     0.05,
-     1.113,
-     0.353
-    ],
-    [
-     0.06,
-     1.103,
-     0.333
-    ],
-    [
-     0.07,
-     1.099,
-     0.318
-    ],
-    [
-     0.08,
-     1.094,
-     0.306
-    ],
-    [
-     0.09,
-     1.09,
-     0.296
-    ],
-    [
-     0.1,
-     1.087,
-     0.288
-    ],
-    [
-     0.11,
-     1.059,
-     0.281
-    ],
-    [
-     0.12,
-     1.02,
-     0.275
-    ],
-    [
-     0.13,
-     0.985,
-     0.269
-    ],
-    [
-     0.14,
-     0.935,
-     0.265
-    ],
-    [
-     0.15,
-     0.891,
-     0.261
-    ],
-    [
-     0.16,
-     0.868,
-     0.257
-    ],
-    [
-     0.17,
-     0.854,
-     0.254
-    ],
-    [
-     0.18,
-     0.819,
-     0.252
-    ],
-    [
-     0.19,
-     0.798,
-     0.25
-    ],
-    [
-     0.2,
-     0.786,
-     0.248
-    ],
-    [
-     0.21,
-     0.772,
-     0.247
-    ],
-    [
-     0.22,
-     0.755,
-     0.246
-    ],
-    [
-     0.23,
-     0.757,
-     0.246
-    ],
-    [
-     0.24,
-     0.743,
-     0.246
-    ],
-    [
-     0.25,
-     0.722,
-     0.247
-    ],
-    [
-     0.26,
-     0.685,
-     0.248
-    ],
-    [
-     0.27,
-     0.667,
-     0.249
-    ],
-    [
-     0.28,
-     0.649,
-     0.251
-    ],
-    [
-     0.29,
-     0.64,
-     0.253
-    ],
-    [
-     0.3,
-     0.632,
-     0.255
-    ],
-    [
-     0.31,
-     0.62,
-     0.257
-    ],
-    [
-     0.32,
-     0.603,
-     0.26
-    ],
-    [
-     0.33,
-     0.579,
-     0.262
-    ],
-    [
-     0.34,
-     0.559,
-     0.264
-    ],
-    [
-     0.35,
-     0.547,
-     0.266
-    ],
-    [
-     0.36,
-     0.546,
-     0.269
-    ],
-    [
-     0.37,
-     0.535,
-     0.271
-    ],
-    [
-     0.38,
-     0.524,
-     0.273
-    ],
-    [
-     0.39,
-     0.517,
-     0.275
-    ],
-    [
-     0.4,
-     0.503,
-     0.277
-    ],
-    [
-     0.41,
-     0.488,
-     0.278
-    ],
-    [
-     0.42,
-     0.479,
-     0.28
-    ],
-    [
-     0.43,
-     0.477,
-     0.281
-    ],
-    [
-     0.44,
-     0.474,
-     0.283
-    ],
-    [
-     0.45,
-     0.47,
-     0.285
-    ],
-    [
-     0.46,
-     0.467,
-     0.287
-    ],
-    [
-     0.47,
-     0.459,
-     0.289
-    ],
-    [
-     0.48,
-     0.438,
-     0.292
-    ],
-    [
-     0.49,
-     0.433,
-     0.294
-    ],
-    [
-     0.5,
-     0.427,
-     0.297
-    ],
-    [
-     0.51,
-     0.415,
-     0.3
-    ],
-    [
-     0.52,
-     0.401,
-     0.304
-    ],
-    [
-     0.53,
-     0.397,
-     0.307
-    ],
-    [
-     0.54,
-     0.391,
-     0.311
-    ],
-    [
-     0.55,
-     0.386,
-     0.315
-    ],
-    [
-     0.56,
-     0.383,
-     0.319
-    ],
-    [
-     0.57,
-     0.382,
-     0.323
-    ],
-    [
-     0.58,
-     0.382,
-     0.328
-    ],
-    [
-     0.59,
-     0.377,
-     0.333
-    ],
-    [
-     0.6,
-     0.374,
-     0.339
-    ],
-    [
-     0.61,
-     0.369,
-     0.345
-    ],
-    [
-     0.62,
-     0.366,
-     0.351
-    ],
-    [
-     0.63,
-     0.356,
-     0.358
-    ],
-    [
-     0.64,
-     0.353,
-     0.366
-    ],
-    [
-     0.65,
-     0.353,
-     0.374
-    ],
-    [
-     0.66,
-     0.35,
-     0.383
-    ],
-    [
-     0.67,
-     0.348,
-     0.392
-    ],
-    [
-     0.68,
-     0.342,
-     0.401
-    ],
-    [
-     0.69,
-     0.334,
-     0.411
-    ],
-    [
-     0.7,
-     0.328,
-     0.421
-    ],
-    [
-     0.71,
-     0.324,
-     0.431
-    ],
-    [
-     0.72,
-     0.319,
-     0.442
-    ],
-    [
-     0.73,
-     0.319,
-     0.453
-    ],
-    [
-     0.74,
-     0.316,
-     0.463
-    ],
-    [
-     0.75,
-     0.312,
-     0.474
-    ],
-    [
-     0.76,
-     0.313,
-     0.484
-    ],
-    [
-     0.77,
-     0.313,
-     0.494
-    ],
-    [
-     0.78,
-     0.31,
-     0.502
-    ],
-    [
-     0.79,
-     0.308,
-     0.51
-    ],
-    [
-     0.8,
-     0.307,
-     0.517
-    ],
-    [
-     0.81,
-     0.305,
-     0.523
-    ],
-    [
-     0.82,
-     0.302,
-     0.528
-    ],
-    [
-     0.83,
-     0.295,
-     0.533
-    ],
-    [
-     0.84,
-     0.29,
-     0.536
-    ],
-    [
-     0.85,
-     0.29,
-     0.539
-    ],
-    [
-     0.86,
-     0.287,
-     0.542
-    ],
-    [
-     0.87,
-     0.286,
-     0.544
-    ],
-    [
-     0.88,
-     0.286,
-     0.546
-    ],
-    [
-     0.89,
-     0.284,
-     0.548
-    ],
-    [
-     0.9,
-     0.286,
-     0.55
-    ],
-    [
-     0.91,
-     0.281,
-     0.553
-    ],
-    [
-     0.92,
-     0.28,
-     0.557
-    ],
-    [
-     0.93,
-     0.271,
-     0.561
-    ],
-    [
-     0.94,
-     0.266,
-     0.567
-    ],
-    [
-     0.95,
-     0.251,
-     0.575
-    ],
-    [
-     0.96,
-     0.222,
-     0.583
-    ],
-    [
-     0.97,
-     0.193,
-     0.591
-    ],
-    [
-     0.98,
-     0.178,
-     0.599
-    ],
-    [
-     0.99,
-     0.153,
-     0.607
-    ],
-    [
-     1,
-     0.153,
-     0.612
-    ]
-   ],
    "trafficSources": {
     "SHORTS": 965,
     "YT_SEARCH": 10,
@@ -871,7 +393,7 @@
     "EXT_URL": 0
    },
    "durationSec": 44,
-   "publicViews": "1013",
+   "publicViews": "1014",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -954,7 +476,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 28,
-   "publicViews": "1153",
+   "publicViews": "1159",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -992,7 +514,7 @@
     "NO_LINK_OTHER": 0
    },
    "durationSec": 47,
-   "publicViews": "761",
+   "publicViews": "763",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1021,15 +543,8 @@
    "likes": 12,
    "comments": 1,
    "subscribersGained": 0,
-   "trafficSources": {
-    "SHORTS": 855,
-    "YT_SEARCH": 18,
-    "YT_OTHER_PAGE": 6,
-    "EXT_URL": 2,
-    "NO_LINK_OTHER": 0
-   },
    "durationSec": 23,
-   "publicViews": "1249",
+   "publicViews": "1252",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1059,7 +574,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 33,
-   "publicViews": "377",
+   "publicViews": "376",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1089,7 +604,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 45,
-   "publicViews": "1110",
+   "publicViews": "1111",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1141,10 +656,10 @@
    "id": "89JWUkA6cZs",
    "title": "Pokémon Had a Different Name First. It Was Already Taken. 🎒 #shorts",
    "published": "2026-12-28T17:00:14Z",
-   "views": 223,
-   "engagedViews": 66,
+   "views": 225,
+   "engagedViews": 67,
    "averageViewDuration": 16,
-   "averageViewPercentage": 72.07,
+   "averageViewPercentage": 72.48,
    "likes": 2,
    "comments": 1,
    "subscribersGained": 0,
@@ -1165,7 +680,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.296
+   "engagedShare": 0.298
   },
   {
    "id": "_CDd0w2qieY",
@@ -1269,7 +784,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 48,
-   "publicViews": "348",
+   "publicViews": "349",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -1321,7 +836,7 @@
    "id": "gwPzKU6EFbc",
    "title": "Google Was First Called Something Really Weird 🔍 #shorts",
    "published": "2026-12-26T17:00:29Z",
-   "views": 96,
+   "views": 95,
    "engagedViews": 38,
    "averageViewDuration": 9,
    "averageViewPercentage": 37.67,
@@ -1345,7 +860,7 @@
     "failureReason": null,
     "license": "youtube"
    },
-   "engagedShare": 0.396
+   "engagedShare": 0.4
   },
   {
    "id": "TdKSPF5Jal0",
@@ -2409,7 +1924,7 @@
    "comments": 1,
    "subscribersGained": 0,
    "durationSec": 27,
-   "publicViews": "158",
+   "publicViews": "159",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -2649,7 +2164,7 @@
    "comments": 0,
    "subscribersGained": 0,
    "durationSec": 32,
-   "publicViews": "1236",
+   "publicViews": "1245",
    "status": {
     "privacyStatus": "public",
     "madeForKids": false,
@@ -3566,36 +3081,6 @@
     "license": "youtube"
    },
    "engagedShare": 0.395
-  },
-  {
-   "id": "lgxqCDj_tX8",
-   "title": "A Broken Computer Billions of Miles Away Answered Again #shorts",
-   "published": "2026-09-26T03:59:13Z",
-   "views": 2,
-   "engagedViews": 1,
-   "averageViewDuration": 30,
-   "averageViewPercentage": 103.3,
-   "likes": 0,
-   "comments": 0,
-   "subscribersGained": 0,
-   "durationSec": 30,
-   "publicViews": "2",
-   "status": {
-    "privacyStatus": "public",
-    "madeForKids": false,
-    "selfDeclaredMadeForKids": false,
-    "embeddable": true,
-    "publicStatsViewable": true,
-    "uploadStatus": "processed",
-    "ytRating": null,
-    "regionRestriction": null,
-    "contentRating": null,
-    "licensedContent": false,
-    "rejectionReason": null,
-    "failureReason": null,
-    "license": "youtube"
-   },
-   "engagedShare": 0.5
   }
  ]
 }
