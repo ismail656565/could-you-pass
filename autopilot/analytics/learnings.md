@@ -1741,3 +1741,10 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - **Abos:** 611 (31.12., API).
 - **Risiken:** (1) Duell-Look 73 % in 30 T; (2) Quiz-Reichweite bleibt bei ≈ 1–2k, Reichweite kommt fast nur aus Besitzer-Shorts; (3) Long-Stunden weit unter jeder Schwelle; (4) bekannter 0-Views-Fehler bei neuen Shorts; (5) 30-T-Fenster enthält noch 63 kernlose Folgen.
 - **Gegenmaßnahmen:** keine Duelle ohne Geschichte (läuft), Titel als Frage/Behauptung (E73), Geschichten-Formate (Flag Story #1/#2), Shorts zu jedem veröffentlichten Long verknüpfen, nächster Check 1.2. (Duell-Anteil sollte dann < 40 % sein, weil die alten Folgen aus dem Fenster fallen). Bewerbung entscheidet der Besitzer; Phase-D-Bedingungen derzeit nicht erfüllt (intern).
+
+## 2027-01-02 – Research (Channel-Manager)
+- Report 1.1. 18:46: **633 Abos** (+22 in 24 h). Kern-Folgen ≥ 3 T (4 öffentlich): Views-Median 1.414 vs. kernlos 1.219 (+16 %), Ø angesehen 78,2 vs. 79,0 % (gleich), Abos/1k Ø 1,8 vs. 1,3 – Schätzung (Analytics), kleine Stichprobe.
+- **Shape #1 ist seit spätestens 30.12. 18:20 privat** (849 Views, kein Log-Eintrag, nicht durch uns). E49/E66-Shape nur eingeschränkt auswertbar. Besitzer informiert, nichts geändert.
+- Länge: Duell 1936 (21 s) hält 90,4 %, Flashlight-Folgen (28–30 s) 75 %. Besitzer-Shorts 25–38 s bei 96–103 %. Nicht die Länge allein, sondern die Frage im ersten Bild hält.
+- Web: Nepals Flagge ist per Verfassung als geometrische Bauanleitung definiert (Wikipedia, FOTW); Kathmandu Post 26.12.2026 berichtet über den Ingenieur der Standardisierung → Thema aktuell, Flag Story Nepal im Backlog nach oben (Todesfall nicht als Aufhänger). Endonyme (Suomi, Hellas, Nippon, Sakartvelo) gut belegt (Wikipedia „English exonyms“, Starkey Comics) für „Name the Country From What It Calls Itself“.
+- TikTok-Abgleich rot, weil 3 Besitzer-MP4s im Release `tiktok-inbox` fehlen (u. a. Heat, 56.897 Views auf YouTube). vidIQ nicht genutzt.
