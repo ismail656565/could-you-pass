@@ -8,9 +8,9 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 59 | 1673 | 81.79 | 22 | 2 | – | – | ja |
-| Short | 48h | 57 | 1791 | 82.25 | 22 | 2 | – | – | ja |
-| Short | 7d | 43 | 1960 | 84.23 | 23 | 2 | – | – | ja |
+| Short | 24h | 62 | 1632 | 82.03 | 22 | 2 | – | – | ja |
+| Short | 48h | 59 | 1766 | 82.25 | 22 | 2 | – | – | ja |
+| Short | 7d | 46 | 1912 | 82.5 | 22.5 | 2 | – | – | ja |
 | Lang | 24h | 9 | 205 | 24.96 | 97 | 1 | – | – | ja |
 | Lang | 48h | 9 | 280 | 26.45 | 94 | 1 | – | – | ja |
 | Lang | 7d | 5 | 461 | 24.11 | 83 | 1 | – | – | ja |
@@ -21,10 +21,16 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| The Trawler Played a Song Instead of Its Name. Ice | 24h | 1013 | 4.8 s (−5.6) | – |
-| The Trawler Played a Song Instead of Its Name. Ice | 24h | 1013 | 1.6 s (−5.4) | – |
-| Two Countries, One Flag: Who Changed It After 1936 | 24h | 1067 | 20.2 s (−15.9) | – |
-| Two Countries, One Flag: Who Changed It After 1936 | 24h | 1067 | 1.3 s (−4.7) | – |
+| "Is That Gold?" "No. Potatoes." Poland, 1939 🥔 #sh | 24h | 1041 | 5.5 s (−11.8) | – |
+| "Is That Gold?" "No. Potatoes." Poland, 1939 🥔 #sh | 24h | 1041 | 1.6 s (−2.6) | – |
+| Kiribati Moved the Date Line and Beat New Zealand  | 24h | 1120 | 1.0 s (−7.0) | – |
+| Kiribati Moved the Date Line and Beat New Zealand  | 24h | 1120 | 14.6 s (−2.3) | – |
+| Flashlight Flag Quiz #7: The Flag With No Red, Whi | 24h | 1060 | 28.5 s (−6.9) | – |
+| Flashlight Flag Quiz #7: The Flag With No Red, Whi | 24h | 1060 | 9.6 s (−4.9) | – |
+| The Trawler Played a Song Instead of Its Name. Ice | 48h | 1035 | 4.8 s (−5.6) | – |
+| The Trawler Played a Song Instead of Its Name. Ice | 48h | 1035 | 1.6 s (−5.2) | – |
+| Two Countries, One Flag: Who Changed It After 1936 | 48h | 1124 | 20.2 s (−15.9) | – |
+| Two Countries, One Flag: Who Changed It After 1936 | 48h | 1124 | 1.3 s (−4.4) | – |
 | 8 Suspects. 9 Cups. Can You Solve It? | 48h | 98 | 7.2 s (−30.3) | – |
 | 8 Suspects. 9 Cups. Can You Solve It? | 48h | 98 | 25.3 s (−10.7) | – |
 | What If Straight Borders Were Illegal? 📏🚨 #shorts | 48h | 36419 | 1.0 s (−9.6) | – |
@@ -55,12 +61,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Zoomed In Flag Quiz #3: One Tiny Piece – Can You N | 48h | 1279 | 21.6 s (−3.2) | – |
 | Flag Quiz: Which Color Is Wrong? #9 Spot the Real  | 48h | 2302 | 1.3 s (−6.0) | – |
 | Flag Quiz: Which Color Is Wrong? #9 Spot the Real  | 48h | 2302 | 6.8 s (−2.1) | – |
-| Flag Blitz #2: How Many of These 8 Flags Can You N | 48h | 1055 | 25.0 s (−3.1) | – |
-| Flag Blitz #2: How Many of These 8 Flags Can You N | 48h | 1055 | 4.4 s (−3.1) | – |
-| Flashlight Flag Quiz #4: Who's Hiding in the Dark? | 48h | 1266 | 28.8 s (−4.6) | – |
-| Flashlight Flag Quiz #4: Who's Hiding in the Dark? | 48h | 1266 | 5.4 s (−3.3) | – |
-| Missing Symbol Flag Quiz #16: Spot the Real Brazil | 48h | 1905 | 26.9 s (−4.4) | – |
-| Missing Symbol Flag Quiz #16: Spot the Real Brazil | 48h | 1905 | 1.1 s (−4.4) | – |
 
 ## Hypothesen
 

@@ -1,17 +1,26 @@
 {
  "id": "wildlytrue",
  "name": "WILDLY TRUE",
- "checked": "2027-01-01",
- "subs": 68,
- "views": 108709,
+ "checked": "2027-01-02",
+ "subs": 70,
+ "views": 110742,
  "videos": [
+  {
+   "id": "dACPZEzyA04",
+   "title": "A Gecko Hangs by One Toe Without Any Glue 🦎 #shorts",
+   "published": "2027-01-01T22:27:12Z",
+   "seconds": 44,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "ZzXoZcRN9Y8",
    "title": "The Penny Cost Almost 4 Cents to Make. The Nickel Is Worse. 🪙 #shorts",
    "published": "2027-01-01T20:00:28Z",
    "seconds": 21,
-   "views": 72,
-   "likes": 1,
+   "views": 917,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -19,8 +28,8 @@
    "title": "Red Touches Yellow? This Rhyme Can Fool You Outside the US 🐍 #shorts",
    "published": "2027-01-01T17:00:26Z",
    "seconds": 30,
-   "views": 975,
-   "likes": 14,
+   "views": 1060,
+   "likes": 13,
    "comments": 1
   },
   {
@@ -37,7 +46,7 @@
    "title": "Your Chili Adds No Heat. It Tricks Your Alarm 🌶️🐦 #shorts",
    "published": "2027-01-01T14:00:16Z",
    "seconds": 45,
-   "views": 947,
+   "views": 955,
    "likes": 6,
    "comments": 0
   },
@@ -55,8 +64,8 @@
    "title": "This Road Stud Washes Its Own Eyes 👀 #shorts",
    "published": "2026-12-31T20:00:36Z",
    "seconds": 36,
-   "views": 989,
-   "likes": 24,
+   "views": 1020,
+   "likes": 25,
    "comments": 0
   },
   {
@@ -64,8 +73,8 @@
    "title": "What If the Moon Were Twice as Close? 🌕 #shorts",
    "published": "2026-12-31T17:00:35Z",
    "seconds": 28,
-   "views": 935,
-   "likes": 8,
+   "views": 987,
+   "likes": 9,
    "comments": 1
   },
   {
@@ -73,7 +82,7 @@
    "title": "Hail Rings Are Not a Count of Elevator Rides 🧊🧅 #shorts",
    "published": "2026-12-31T14:00:17Z",
    "seconds": 51,
-   "views": 89,
+   "views": 107,
    "likes": 0,
    "comments": 0
   },
@@ -124,7 +133,7 @@
    "title": "This Fish Pretends to Be a Cleaner. Then It Bites. 🐟 #shorts",
    "published": "2026-12-30T17:00:02Z",
    "seconds": 28,
-   "views": 1153,
+   "views": 1159,
    "likes": 7,
    "comments": 1,
    "a_views": 947,
@@ -154,7 +163,7 @@
    "title": "They Painted ONE Wind Turbine Blade Black. Then They Counted the Birds. 🦅 #shorts",
    "published": "2026-12-29T20:00:01Z",
    "seconds": 23,
-   "views": 1249,
+   "views": 1252,
    "likes": 14,
    "comments": 1,
    "a_views": 881,
@@ -169,7 +178,7 @@
    "title": "5 Tiny Animals That Are Stronger Than You 💪 #shorts",
    "published": "2026-12-29T17:00:06Z",
    "seconds": 33,
-   "views": 377,
+   "views": 376,
    "likes": 1,
    "comments": 1,
    "a_views": 347,
@@ -184,7 +193,7 @@
    "title": "Two Different Keys, One Lock: The Hidden Third Pin 🔑 #shorts",
    "published": "2026-12-29T14:00:11Z",
    "seconds": 45,
-   "views": 1110,
+   "views": 1111,
    "likes": 5,
    "comments": 0,
    "a_views": 1117,
@@ -217,12 +226,12 @@
    "views": 225,
    "likes": 2,
    "comments": 1,
-   "a_views": 223,
-   "engaged": 66,
-   "avgPct": 72.1,
+   "a_views": 225,
+   "engaged": 67,
+   "avgPct": 72.5,
    "avgSec": 16,
    "subs": 0,
-   "stayed": 29.6
+   "stayed": 29.8
   },
   {
    "id": "_CDd0w2qieY",
@@ -307,12 +316,12 @@
    "views": 95,
    "likes": 2,
    "comments": 1,
-   "a_views": 96,
+   "a_views": 95,
    "engaged": 38,
    "avgPct": 37.7,
    "avgSec": 9,
    "subs": 0,
-   "stayed": 39.6
+   "stayed": 40.0
   },
   {
    "id": "TdKSPF5Jal0",
@@ -823,21 +832,6 @@
    "avgSec": 21,
    "subs": 0,
    "stayed": 34.2
-  },
-  {
-   "id": "w8feMmrJZ9g",
-   "title": "This Bird Collects Blue Objects for an Audience #shorts",
-   "published": "2026-11-01T13:26:42Z",
-   "seconds": 32,
-   "views": 765,
-   "likes": 13,
-   "comments": 0,
-   "a_views": 765,
-   "engaged": 238,
-   "avgPct": 117.2,
-   "avgSec": 37,
-   "subs": 1,
-   "stayed": 31.1
   }
  ]
 }

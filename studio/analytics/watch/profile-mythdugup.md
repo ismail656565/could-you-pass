@@ -8,31 +8,33 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 33 | 34 | 56.91 | 20 | 0 | – | – | ja |
-| Short | 48h | 33 | 31 | 57.3 | 20 | 0 | – | – | ja |
-| Short | 7d | 37 | 29 | 57.3 | 20 | 0 | – | – | ja |
-| Short | 28d | 11 | 32 | 49.91 | 20 | 0 | – | – | nein |
+| Short | 24h | 34 | 38.5 | 57.1 | 20 | 0 | – | – | ja |
+| Short | 48h | 35 | 35 | 57.3 | 20 | 0 | – | – | ja |
+| Short | 7d | 38 | 29 | 57.55 | 20.5 | 0 | – | – | ja |
+| Short | 28d | 13 | 32 | 49.91 | 20 | 0 | – | – | nein |
 | Lang | 24h | 11 | 2 | 2.79 | 15 | 0 | – | – | nein |
-| Lang | 48h | 11 | 2 | 0 | 0 | 0 | – | – | nein |
-| Lang | 7d | 11 | 2 | 0 | 0 | 0 | – | – | nein |
-| Lang | 28d | 3 | 1 | 0 | 0 | 0 | – | – | nein |
+| Lang | 48h | 12 | 2 | 1.395 | 7.5 | 0 | – | – | nein |
+| Lang | 7d | 12 | 2 | 0 | 0 | 0 | – | – | nein |
+| Lang | 28d | 4 | 1.5 | 0 | 0 | 0 | – | – | nein |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 90 %, YT_SEARCH 7 %, YT_OTHER_PAGE 2 %, EXT_URL 0 %, SUBSCRIBER 0 %, PLAYLIST 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 91 %, YT_SEARCH 7 %, YT_OTHER_PAGE 2 %, EXT_URL 0 %, SUBSCRIBER 0 %, PLAYLIST 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| The Pied Piper: Which Part Was Written Down as Fac | 24h | 123 | 6.5 s (−14.8) | – |
-| The Pied Piper: Which Part Was Written Down as Fac | 24h | 123 | 1.1 s (−11.1) | – |
-| Knights Never Needed a Crane to Mount. Armour Was  | 24h | 239 | 5.0 s (−8.2) | Wrong. Real knights jumped on by themselves. |
-| Knights Never Needed a Crane to Mount. Armour Was  | 24h | 239 | 13.2 s (−3.6) | Modern tests show a man in armour can still run, fall and get right back up. |
+| Einstein Never Failed Math. A Newspaper Column Got | 24h | 317 | 4.8 s (−5.3) | In nineteen thirty-five, a newspaper item claimed the greatest living mathematician had failed math. |
+| Einstein Never Failed Math. A Newspaper Column Got | 24h | 317 | 1.6 s (−3.8) | Einstein failed math? It never happened. |
+| The Pied Piper: Which Part Was Written Down as Fac | 48h | 118 | 6.5 s (−14.8) | – |
+| The Pied Piper: Which Part Was Written Down as Fac | 48h | 118 | 1.1 s (−11.1) | – |
+| Knights Never Needed a Crane to Mount. Armour Was  | 48h | 250 | 5.0 s (−7.9) | Wrong. Real knights jumped on by themselves. |
+| Knights Never Needed a Crane to Mount. Armour Was  | 48h | 250 | 13.2 s (−3.5) | Modern tests show a man in armour can still run, fall and get right back up. |
 | The Pyramids Weren't Built by Slaves. Their Tombs  | 48h | 1065 | 4.8 s (−4.3) | Wrong. In twenty ten, archaeologists showed the builders' own tombs, right next to the pyramids. |
 | The Pyramids Weren't Built by Slaves. Their Tombs  | 48h | 1065 | 19.7 s (−2.8) | Nearby, a whole workers' town: big bakeries, and enough cattle bones to feed thousands, with meat every day. |
 | Medieval People Knew the Earth Was Round. Their Bo | 48h | 200 | 5.1 s (−5.8) | Wrong. Their students learned it was round. |
 | Medieval People Knew the Earth Was Round. Their Bo | 48h | 200 | 9.9 s (−5.8) | One textbook, from around twelve thirty, proved it with a ship. From the deck, the tower is hidden. From the mast, you see it. |
-| Napoleon Wasn't Short. Blame French Inches. #short | 48h | 163 | 5.8 s (−7.1) | Wrong. He was average for his time, or a little above. |
-| Napoleon Wasn't Short. Blame French Inches. #short | 48h | 163 | 21.4 s (−5.7) | So who shrank him? British cartoonists. In eighteen oh three, James Gillray drew a tiny, raging Little Boney. The name stuck. |
+| Napoleon Wasn't Short. Blame French Inches. #short | 7d | 165 | 5.8 s (−7.1) | Wrong. He was average for his time, or a little above. |
+| Napoleon Wasn't Short. Blame French Inches. #short | 7d | 165 | 21.4 s (−5.7) | So who shrank him? British cartoonists. In eighteen oh three, James Gillray drew a tiny, raging Little Boney. The name stuck. |
 | Gladiators Rarely Fought to the Death. They Cost T | 7d | 320 | 4.8 s (−6.8) | Mostly not. Gladiators were trained professionals, and they cost a fortune to keep. |
 | Gladiators Rarely Fought to the Death. They Cost T | 7d | 320 | 26.9 s (−2.7) | Where did the myth come from? Mostly Hollywood. |
 | Vikings Never Wore Horned Helmets. Blame an Opera. | 7d | 31 | 5.9 s (−15.4) | But archaeologists have never found a single horned helmet from the Viking Age. |
@@ -61,8 +63,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Looters Stripped This Maya City. They Missed Two R | 7d | 201 | 8.6 s (−4.2) | For decades, looters stripped the Maya city of La Honradez in Guatemala. But under its palace, two royal tombs stayed sealed for sixteen hundred years. |
 | The City Alexander Besieged Vanished. It May Be Un | 7d | 20 | 5.2 s (−15.4) | Ancient historians say he stormed a city called Massaga. For millennia, no one could find it. |
 | The City Alexander Besieged Vanished. It May Be Un | 7d | 20 | 8.8 s (−15.4) | Ancient historians say he stormed a city called Massaga. For millennia, no one could find it. |
-| Your Google Searches Could Train Its AI. Now You C | 7d | 68 | 6.8 s (−11.1) | Until now, the only way to stop it was to switch off your whole search history, across Search, Maps and Shopping. |
-| Your Google Searches Could Train Its AI. Now You C | 7d | 68 | 11.9 s (−11.1) | Then came pushback from two consumer groups, and a law firm probe opened in August. Now Google is backing down. |
 
 ## Hypothesen
 

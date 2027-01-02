@@ -8,10 +8,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 30 | 271 | 55.58 | 15 | 0 | – | – | ja |
-| Short | 48h | 27 | 313 | 53.63 | 15 | 0 | – | – | ja |
-| Short | 7d | 24 | 280 | 50.81 | 14 | 0 | – | – | ja |
-| Short | 28d | 6 | 132.5 | 51.5 | 14 | 0 | – | – | nein |
+| Short | 24h | 31 | 286 | 56.02 | 15 | 0 | – | – | ja |
+| Short | 48h | 29 | 313 | 55.09 | 15 | 0 | – | – | ja |
+| Short | 7d | 25 | 280 | 51.37 | 14 | 0 | – | – | ja |
+| Short | 28d | 7 | 182 | 52.75 | 14 | 0 | – | – | nein |
 | Lang | 24h | 2 | 18.5 | 4.635 | 19.5 | 0 | – | – | nein |
 | Lang | 48h | 2 | 18.5 | 4.635 | 19.5 | 0 | – | – | nein |
 | Lang | 7d | 1 | 0 | 0 | 0 | 0 | – | – | nein |
@@ -22,10 +22,12 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| This Submarine Was Lost Because of a Toilet 🚽 #sho | 24h | 204 | 1.1 s (−11.5) | – |
-| This Submarine Was Lost Because of a Toilet 🚽 #sho | 24h | 204 | 4.7 s (−11.5) | – |
-| Enemy Sailors Were Drowning. He Stopped His Warshi | 24h | 1177 | 1.0 s (−4.8) | Hundreds of enemy sailors were drowning. His warship stopped. |
-| Enemy Sailors Were Drowning. He Stopped His Warshi | 24h | 1177 | 4.5 s (−4.6) | Then the captain ordered: rescue them. |
+| His Tiny Ship Charged a Whole Battle Fleet. It Lie | 24h | 1011 | 1.0 s (−5.2) | A tiny destroyer turned toward an entire battle fleet. |
+| His Tiny Ship Charged a Whole Battle Fleet. It Lie | 24h | 1011 | 6.5 s (−4.1) | Behind it, slow aircraft carriers. In front, battleships and heavy cruisers. |
+| This Submarine Was Lost Because of a Toilet 🚽 #sho | 48h | 210 | 4.7 s (−11.3) | – |
+| This Submarine Was Lost Because of a Toilet 🚽 #sho | 48h | 210 | 1.1 s (−11.3) | – |
+| Enemy Sailors Were Drowning. He Stopped His Warshi | 48h | 1189 | 1.0 s (−4.8) | Hundreds of enemy sailors were drowning. His warship stopped. |
+| Enemy Sailors Were Drowning. He Stopped His Warshi | 48h | 1189 | 4.5 s (−4.4) | Then the captain ordered: rescue them. |
 | The 17-Year-Old Who Covered Two Grenades to Save H | 48h | 1171 | 6.1 s (−11.1) | Iwo Jima, February nineteen forty-five. Private Jack Lucas covered one grenade with his body, and pulled the second under him. |
 | The 17-Year-Old Who Covered Two Grenades to Save H | 48h | 1171 | 1.5 s (−2.0) | Two grenades landed in the trench. |
 | 22 Men. Two Boats. They Turned Them Upside Down. | 48h | 37 | 25.3 s (−25.0) | – |
@@ -36,8 +38,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | His Wingman Was Trapped. He Crash-Landed On Purpos | 48h | 792 | 4.6 s (−3.1) | Then he ran to the smoking plane. |
 | He Picked Up a Burning Bomb With His Bare Hands. # | 48h | 877 | 7.0 s (−5.4) | Smoke hid everything. The pilot couldn't see, and the bomber was diving. |
 | He Picked Up a Burning Bomb With His Bare Hands. # | 48h | 877 | 1.4 s (−2.7) | The bomb was burning. Inside the plane. |
-| The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 48h | 950 | 4.5 s (−6.3) | So he marched up and down the beach, playing the bagpipes, under fire. |
-| The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 48h | 950 | 1.4 s (−3.6) | His commander told him: play. |
+| The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 7d | 952 | 4.5 s (−6.3) | So he marched up and down the beach, playing the bagpipes, under fire. |
+| The 21-Year-Old Piper Who Walked Onto D-Day Beach  | 7d | 952 | 1.4 s (−3.6) | His commander told him: play. |
 | Enemy Soldiers Knocked on Her Door. She Let Them A | 7d | 918 | 4.8 s (−6.1) | Her son later said she told them: no shooting here tonight. Weapons stay outside. |
 | Enemy Soldiers Knocked on Her Door. She Let Them A | 7d | 918 | 1.2 s (−4.6) | Three American soldiers. Then four Germans. One tiny cabin. |
 | He Designed the AK-47. He Wished It Had Been a Law | 7d | 116 | 6.5 s (−6.1) | Years later, he told reporters he would rather have invented something to help farmers. |
@@ -60,8 +62,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | He Refused to Carry a Gun. He Saved 75 Men. #short | 7d | 1007 | 9.6 s (−4.0) | His unit was driven back. The wounded were left behind. He stayed. |
 | The Wounded Pigeon Who Stopped an Artillery Barrag | 7d | 313 | 4.6 s (−10.1) | Shot in the chest, blind in one eye, one leg shattered. It kept flying. |
 | The Wounded Pigeon Who Stopped an Artillery Barrag | 7d | 313 | 7.8 s (−4.0) | Shot in the chest, blind in one eye, one leg shattered. It kept flying. |
-| The Wrong Turn That Started World War I #shorts | 7d | 354 | 4.9 s (−6.6) | The driver braked to turn back, and stopped right next to a young man with a pistol. |
-| The Wrong Turn That Started World War I #shorts | 7d | 354 | 9.0 s (−6.6) | That morning, a bomb thrown at this same car had missed. |
 
 ## Hypothesen
 

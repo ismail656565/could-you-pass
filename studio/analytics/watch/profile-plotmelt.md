@@ -8,19 +8,23 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 37 | 464 | 80.06 | 16 | 0 | – | – | ja |
-| Short | 48h | 37 | 439 | 80.16 | 16 | 0 | – | – | ja |
-| Short | 7d | 37 | 429 | 80.04 | 15 | 0 | – | – | ja |
-| Short | 28d | 8 | 922 | 80.65 | 16.5 | 0.5 | – | – | ja |
+| Short | 24h | 39 | 694 | 85.69 | 16 | 0 | – | – | ja |
+| Short | 48h | 38 | 467.5 | 82.95 | 16 | 0 | – | – | ja |
+| Short | 7d | 38 | 434.5 | 82.89 | 15 | 0 | – | – | ja |
+| Short | 28d | 10 | 682.5 | 80.65 | 16.5 | 0 | – | – | ja |
 
-**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 96 %, YT_SEARCH 3 %, YT_OTHER_PAGE 0 %, YT_CHANNEL 0 %, EXT_URL 0 %, RELATED_VIDEO 0 %
+**Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): SHORTS 97 %, YT_SEARCH 3 %, YT_CHANNEL 0 %, YT_OTHER_PAGE 0 %, EXT_URL 0 %, SUBSCRIBER 0 %
 
 ## Rechnung: steilste Abbrüche
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| When the Game Puts an Invisible Wall in Front of a | 24h | 1010 | 14.0 s (−7.1) | Then a snail just slid right through. |
-| When the Game Puts an Invisible Wall in Front of a | 24h | 1010 | 5.7 s (−3.2) | I jumped. Bonk. |
+| I Dropped ONE Marble in the Hallway. Now the Whole | 24h | 1225 | 6.8 s (−3.6) | Then the desks rolled. My teacher rolled past on her chair, still teaching. |
+| I Dropped ONE Marble in the Hallway. Now the Whole | 24h | 1225 | 2.0 s (−1.9) | The janitor's bucket rolled right over it. Then away. |
+| The Smallest Doll Has Nothing Inside. Then the Tab | 24h | 10016 | 18.2 s (−9.9) | – |
+| The Smallest Doll Has Nothing Inside. Then the Tab | 24h | 10016 | 1.1 s (−2.8) | – |
+| When the Game Puts an Invisible Wall in Front of a | 48h | 1012 | 14.0 s (−7.1) | Then a snail just slid right through. |
+| When the Game Puts an Invisible Wall in Front of a | 48h | 1012 | 5.7 s (−3.2) | I jumped. Bonk. |
 | I Blew ONE Bubble in Class. Now the School Is FLOA | 48h | 770 | 5.6 s (−5.6) | Then it filled the room. My teacher floated past, still writing. |
 | I Blew ONE Bubble in Class. Now the School Is FLOA | 48h | 770 | 1.4 s (−3.7) | I blew just one bubble. In math class. |
 | My Boss Had ONE Rule: Never Feed Kevin. 🦖 #shorts | 48h | 1278 | 1.1 s (−6.3) | – |
@@ -29,8 +33,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | When You Saved Every Potion for the Final Boss #sh | 48h | 952 | 1.1 s (−3.5) | Forty hours. Zero potions used. |
 | When the Final Door Needs the Key You Sold 40 Hour | 48h | 1360 | 1.2 s (−3.8) | The final door. Forty hours of playing. |
 | When the Final Door Needs the Key You Sold 40 Hour | 48h | 1360 | 4.5 s (−3.4) | Forty hours ago, I sold it. For one gold. |
-| When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 4.3 s (−3.8) | Now it's a butter knife. Three damage. |
-| When the Patch Notes Nerf Your Favourite Sword #sh | 48h | 768 | 10.4 s (−2.2) | Next patch: the slime got buffed. |
+| When the Patch Notes Nerf Your Favourite Sword #sh | 7d | 775 | 4.3 s (−3.8) | Now it's a butter knife. Three damage. |
+| When the Patch Notes Nerf Your Favourite Sword #sh | 7d | 775 | 10.4 s (−2.2) | Next patch: the slime got buffed. |
 | ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 7d | 1208 | 7.8 s (−4.9) | Then the whole playground joined in. Then the bus driver. |
 | ONE Snowball Hit the Teacher. Then the BLIZZARD. 🤣 | 7d | 1208 | 18.2 s (−2.5) | And from inside a snowman, the principal announced: snow day. |
 | When You Level Up and Every Enemy Levels Up Too #s | 7d | 1015 | 5.3 s (−3.0) | Then the tiny slime outside started glowing. Level fifty. |
@@ -55,10 +59,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Grandpa's Radio Only Plays at 4:44. So I Listened. | 7d | 1051 | 8.0 s (−3.3) | Tonight it played a song from nineteen sixty-two, and then it said my name. |
 | In My Town, Every Window Has a Lantern. Ours Just  | 7d | 168 | 9.2 s (−9.1) | One by one, every lantern on the street turned to face our house. |
 | In My Town, Every Window Has a Lantern. Ours Just  | 7d | 168 | 1.6 s (−6.1) | In my town, every window has a lantern. |
-| When the Tutorial Guy Won't Let You Leave #shorts | 7d | 1218 | 12.2 s (−27.6) | Great job! Next lesson: walking! |
-| When the Tutorial Guy Won't Let You Leave #shorts | 7d | 1218 | 6.2 s (−2.7) | Please, please press the A button! |
-| Grandpa's Clock Stops at 3:17 Every Night. So I Op | 7d | 1016 | 4.6 s (−7.0) | Every single night, my grandpa's old clock stops at exactly 3:17. |
-| Grandpa's Clock Stops at 3:17 Every Night. So I Op | 7d | 1016 | 8.2 s (−3.2) | So last night, I opened the clock face. |
 
 ## Hypothesen
 

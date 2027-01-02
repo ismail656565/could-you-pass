@@ -8,10 +8,10 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| Short | 24h | 38 | 499 | 62.15 | 17 | 0 | – | – | ja |
-| Short | 48h | 35 | 622 | 61.6 | 17 | 0 | – | – | ja |
-| Short | 7d | 26 | 644 | 56.95 | 16.5 | 0 | – | – | ja |
-| Short | 28d | 4 | 300 | 61.38 | 17.5 | 1 | – | – | nein |
+| Short | 24h | 41 | 557 | 62.01 | 17 | 0 | – | – | ja |
+| Short | 48h | 38 | 580 | 61.75 | 17 | 0 | – | – | ja |
+| Short | 7d | 27 | 624 | 57.17 | 16 | 0 | – | – | ja |
+| Short | 28d | 5 | 343 | 67.04 | 20 | 1 | – | – | nein |
 | Lang | 24h | 1 | 1 | 0 | 0 | 0 | – | – | nein |
 | Lang | 48h | 1 | 1 | 0 | 0 | 0 | – | – | nein |
 
@@ -21,12 +21,18 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 
 | Video | Punkt | Aufrufe | Abbruch | gesprochen |
 |---|---|---:|---|---|
-| Snowflake Arms Never Talk, Yet They Grow Alike ❄️  | 24h | 441 | 7.1 s (−6.7) | – |
-| Snowflake Arms Never Talk, Yet They Grow Alike ❄️  | 24h | 441 | 1.3 s (−5.1) | – |
-| Pokémon Had a Different Name First. It Was Already | 24h | 201 | 5.1 s (−9.7) | – |
-| Pokémon Had a Different Name First. It Was Already | 24h | 201 | 21.2 s (−3.2) | – |
-| Fire Sprinklers Don't All Go Off. A Tiny Glass Dec | 24h | 54 | 12.7 s (−8.0) | – |
-| Fire Sprinklers Don't All Go Off. A Tiny Glass Dec | 24h | 54 | 5.3 s (−8.0) | – |
+| They Painted ONE Wind Turbine Blade Black. Then Th | 24h | 881 | 4.8 s (−3.9) | – |
+| They Painted ONE Wind Turbine Blade Black. Then Th | 24h | 881 | 1.2 s (−3.4) | – |
+| 5 Tiny Animals That Are Stronger Than You 💪 #short | 24h | 347 | 5.0 s (−12.5) | – |
+| 5 Tiny Animals That Are Stronger Than You 💪 #short | 24h | 347 | 8.9 s (−7.5) | – |
+| Two Different Keys, One Lock: The Hidden Third Pin | 24h | 1117 | 1.3 s (−4.4) | – |
+| Two Different Keys, One Lock: The Hidden Third Pin | 24h | 1117 | 7.7 s (−4.2) | – |
+| Snowflake Arms Never Talk, Yet They Grow Alike ❄️  | 48h | 493 | 7.1 s (−6.4) | – |
+| Snowflake Arms Never Talk, Yet They Grow Alike ❄️  | 48h | 493 | 1.3 s (−5.0) | – |
+| Pokémon Had a Different Name First. It Was Already | 48h | 225 | 5.1 s (−9.0) | – |
+| Pokémon Had a Different Name First. It Was Already | 48h | 225 | 1.4 s (−3.0) | – |
+| Fire Sprinklers Don't All Go Off. A Tiny Glass Dec | 48h | 54 | 12.7 s (−8.0) | – |
+| Fire Sprinklers Don't All Go Off. A Tiny Glass Dec | 48h | 54 | 5.3 s (−8.0) | – |
 | How a Gas Pump Knows When to Stop ⛽ #shorts | 48h | 1030 | 1.3 s (−6.8) | – |
 | How a Gas Pump Knows When to Stop ⛽ #shorts | 48h | 1030 | 5.0 s (−4.7) | – |
 | The Teddy Bear Is Named After a Real Hunting Trip  | 48h | 53 | 5.3 s (−17.4) | – |
@@ -43,8 +49,8 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Atari's Name Is a Warning From a Much Older Game ⚫ | 48h | 315 | 8.8 s (−3.3) | – |
 | What If the Sun Vanished? You'd Have 8 Minutes. ☀️ | 48h | 1472 | 1.2 s (−8.6) | – |
 | What If the Sun Vanished? You'd Have 8 Minutes. ☀️ | 48h | 1472 | 4.5 s (−3.3) | – |
-| SEGA's Name Started on Military Bases 🎮 #shorts | 48h | 88 | 4.4 s (−12.0) | – |
-| SEGA's Name Started on Military Bases 🎮 #shorts | 48h | 88 | 23.4 s (−8.0) | – |
+| SEGA's Name Started on Military Bases 🎮 #shorts | 7d | 94 | 4.4 s (−11.1) | – |
+| SEGA's Name Started on Military Bases 🎮 #shorts | 7d | 94 | 12.2 s (−7.4) | – |
 | This Bird Sleeps While Flying. Half Its Brain at a | 7d | 44 | 4.8 s (−21.4) | – |
 | This Bird Sleeps While Flying. Half Its Brain at a | 7d | 44 | 20.8 s (−7.2) | – |
 | The Xbox Was Almost Called Something Much Weirder  | 7d | 1446 | 4.6 s (−8.8) | – |
@@ -55,12 +61,6 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | 5 Animals That Can See Things You Can't 👁️ #shorts | 7d | 81 | 1.5 s (−6.7) | – |
 | This Octopus Carries Its Own Hiding Place #shorts | 7d | 560 | 4.9 s (−11.6) | – |
 | This Octopus Carries Its Own Hiding Place #shorts | 7d | 560 | 10.7 s (−3.2) | – |
-| Donkey Kong's Name Was Meant to Mean 'Stubborn Ape | 7d | 244 | 6.2 s (−5.7) | – |
-| Donkey Kong's Name Was Meant to Mean 'Stubborn Ape | 7d | 244 | 12.4 s (−3.8) | – |
-| Why You Should Never Mistake This for a Rock 🪨 #sh | 7d | 624 | 4.5 s (−7.2) | – |
-| Why You Should Never Mistake This for a Rock 🪨 #sh | 7d | 624 | 10.6 s (−4.4) | – |
-| Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 7d | 664 | 5.5 s (−6.2) | – |
-| Sonic Is Blue Because of Sega's Own Logo 💙 #shorts | 7d | 664 | 1.5 s (−5.6) | – |
 
 ## Hypothesen
 

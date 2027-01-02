@@ -9,6 +9,7 @@ Belastbar erst ab 5 Videos mit je 100 Aufrufen. Je Punkt zählen andere Videos, 
 | Art | Punkt | Videos | Aufrufe | Ø gesehen % | Ø Sekunden | Abos netto | Impressionen | CTR (wie geliefert) | Belastbar |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | Short | 24h | 1 | 2 | 110.3 | 24 | 0 | – | – | nein |
+| Short | 48h | 1 | 2 | 110.3 | 24 | 0 | – | – | nein |
 
 **Zugriffsquellen** (Anteil der Aufrufe, neuester Messpunkt je Video): EXT_URL 100 %
 
