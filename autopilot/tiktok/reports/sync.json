@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T02:57:21+00:00",
+ "at": "2027-01-02T11:48:11+00:00",
  "checked": 15,
  "missing": [
   {
@@ -16,18 +16,6 @@
    "youtube": "rnlISavpZ3Q",
    "title": "The Ottoman Empire Had a 12-Year-Old Sultan?! 🇹🇷 #shorts",
    "file": null
-  },
-  {
-   "youtube": "Tn6RWpit3DU",
-   "title": "Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts",
-   "file": "re-render",
-   "backfill": true
-  },
-  {
-   "youtube": "vDtHr1pinuk",
-   "title": "Flag Quiz #13: Which One Is Finland? The Last One Is Brutal 🌍 #shorts",
-   "file": "re-render",
-   "backfill": true
   }
  ],
  "problems": [
@@ -36,60 +24,25 @@
   "rnlISavpZ3Q: no file: put it into the draft release tiktok-inbox as rnlISavpZ3Q.mp4"
  ],
  "retried": [],
- "backfill": [
-  {
-   "youtube": "Tn6RWpit3DU",
-   "title": "Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts",
-   "views": 8620,
-   "file": "re-render"
-  },
-  {
-   "youtube": "vDtHr1pinuk",
-   "title": "Flag Quiz #13: Which One Is Finland? The Last One Is Brutal 🌍 #shorts",
-   "views": 7792,
-   "file": "re-render"
-  }
- ],
+ "backfill": [],
  "backfillSkipped": [],
- "backfillLeft": 142,
- "scheduled": [
-  {
-   "item": "yt-Tn6RWpit3DU",
-   "dueAt": "2027-01-02T11:00:00.000Z",
-   "status": "scheduled"
-  },
-  {
-   "item": "yt-vDtHr1pinuk",
-   "dueAt": "2027-01-02T13:30:00.000Z",
-   "status": "scheduled"
-  }
- ],
+ "backfillLeft": 139,
+ "scheduled": [],
  "rate": {
   "15m": {
-   "remaining": 141,
-   "resetSec": 897
+   "remaining": 142,
+   "resetSec": 899
   },
   "24h": {
-   "remaining": 591,
-   "resetSec": 86397
+   "remaining": 576,
+   "resetSec": 54682
   },
   "30d": {
-   "remaining": 399,
-   "resetSec": 1073289
-  },
-  "1m": {
-   "remaining": 28,
-   "resetSec": 59
+   "remaining": 384,
+   "resetSec": 1041574
   }
  },
  "live": [
-  {
-   "youtube": "byIbXaPWSD8",
-   "title": "Missing Symbol Flag Quiz #1: Spot the Real Portugal 🔍 #shorts",
-   "tiktokVideoId": "7725375290158877991",
-   "url": "https://tiktok.com/@couldyoupass.quiz/video/7725375290158877991",
-   "public": true
-  },
   {
    "youtube": "3PGS_reIIvk",
    "title": "Flag Quiz #6: Which One Is Niger? The Last One Is Brutal 🌍 #shorts",
@@ -116,6 +69,13 @@
    "title": "Flag Quiz: Which Color Is Wrong? #1 Spot the Real Ireland 🎨 #shorts",
    "tiktokVideoId": "7725792587226959143",
    "url": "https://tiktok.com/@couldyoupass.quiz/video/7725792587226959143",
+   "public": true
+  },
+  {
+   "youtube": "Tn6RWpit3DU",
+   "title": "Upside Down Flag Quiz #3: Spot the Real China 🙃 #shorts",
+   "tiktokVideoId": "7726163815540280615",
+   "url": "https://tiktok.com/@couldyoupass.quiz/video/7726163815540280615",
    "public": true
   },
   {
@@ -172,6 +132,13 @@
    "title": "One of These Flags Is Fake. Look Closer 🛂 #shorts",
    "tiktokVideoId": "7725421784387849511",
    "url": "https://tiktok.com/@couldyoupass.quiz/video/7725421784387849511",
+   "public": true
+  },
+  {
+   "youtube": "_MdEaD-gxWc",
+   "title": "The Land Nobody Wants: Two Countries Keep Giving It Away 🏜️ #shorts",
+   "tiktokVideoId": "7726117292634950945",
+   "url": "https://tiktok.com/@couldyoupass.quiz/video/7726117292634950945",
    "public": true
   },
   {
