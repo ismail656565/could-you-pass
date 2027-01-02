@@ -1,34 +1,34 @@
 # Studio – Status aller Kanäle
 
-Stand: 2027-01-01 17:51 UTC · verbunden: **9/9**
+Stand: 2027-01-02 12:39 UTC · verbunden: **9/9**
 
 | Kanal | Zugang | Abos | Videos | Views | Pipeline |
 |---|---|---:|---:|---:|---|
-| COULD YOU PASS? | ✅ verbunden | 633 | 242 | 676447 | live (Quiz Autopilot) |
-| WILDLY TRUE | ✅ verbunden | 68 | 179 | 108709 | fertig (wartet nur auf Token) |
-| PERCEPT LAB | ✅ verbunden | 23 | 59 | 39268 | geplant |
-| RageLoop Clips | ✅ verbunden | 1 | 6 | 929 | geplant (Clipping-Kampagnen) |
-| Usually Holds Still | ✅ verbunden | 40 | 55 | 59966 | geplant |
+| COULD YOU PASS? | ✅ verbunden | 643 | 244 | 692886 | live (Quiz Autopilot) |
+| WILDLY TRUE | ✅ verbunden | 70 | 180 | 110742 | fertig (wartet nur auf Token) |
+| PERCEPT LAB | ✅ verbunden | 24 | 59 | 40196 | geplant |
+| RageLoop Clips | ✅ verbunden | 1 | 6 | 932 | geplant (Clipping-Kampagnen) |
+| Usually Holds Still | ✅ verbunden | 41 | 57 | 73795 | geplant |
 | The Podcast Cut | ✅ verbunden | 1 | 9 | 2147 | geplant (Clipping-Kampagnen) |
-| HiddenFrontlines | ✅ verbunden | 7 | 46 | 19694 | geplant |
-| HUMAN LIMIT | ✅ verbunden | 15 | 43 | 23946 | geplant |
-| Myth Dug Up | ✅ verbunden | 2 | 72 | 7652 | geplant |
+| HiddenFrontlines | ✅ verbunden | 7 | 46 | 19892 | geplant |
+| HUMAN LIMIT | ✅ verbunden | 15 | 43 | 24914 | geplant |
+| Myth Dug Up | ✅ verbunden | 2 | 73 | 7870 | geplant |
 
 Token fehlt → einmalig lokal `autopilot/kanaele-anmelden.bat` (Windows) bzw. `kanaele-anmelden.command` (Mac).
 
 ## COULD YOU PASS? 
 Typ: original
 > Think you're smart? Prove it. 🧠  Quick quizzes with real test questions: citizenship tests, IQ puzzles, general knowledge, history, geography and trick questions. 3 seconds per question. No googling.  Count your score and drop it in the com
-- 2027-01-01 · Japan Shared What Little It Had. Turkey Remembered for 95 Years 🚢 #shorts
-- 2027-01-01 · The Land Nobody Wants: Two Countries Keep Giving It Away 🏜️ #shorts
-- 2027-01-01 · The Day Germany Destroyed Brazil 7–1 | Countryball Animation
+- 2027-01-02 · You Asked for Estonia: The Banned Flag That Came Back 🏰 #shorts
+- 2027-01-01 · The Ottoman Empire Had a 12-Year-Old Sultan?! 🇹🇷 #shorts
+- 2027-01-01 · The Ottoman Empire Took Everything… Then Lost It All | Countryballs
 
 ## WILDLY TRUE @WildlyTrue65
 Typ: original
 > Ordinary things are stranger than they look.  A watch that shakes 32,768 times a second. A bird that sleeps with half its brain. A game company that started out selling playing cards.  WILDLY TRUE opens up science, technology, nature, games
+- 2027-01-01 · The Penny Cost Almost 4 Cents to Make. The Nickel Is Worse. 🪙 #shorts
 - 2027-01-01 · Red Touches Yellow? This Rhyme Can Fool You Outside the US 🐍 #shorts
 - 2027-01-01 · Your Chili Adds No Heat. It Tricks Your Alarm 🌶️🐦 #shorts
-- 2026-12-31 · This Road Stud Washes Its Own Eyes 👀 #shorts
 
 ## PERCEPT LAB @PERCEPTLAB
 Typ: original
@@ -47,9 +47,9 @@ Typ: clips
 ## Usually Holds Still @UsuallyHoldsStill
 Typ: original
 > The man on the wet floor sign has been falling for years. The snack in slot 5 refuses to drop. One puzzle piece belongs to another puzzle.  Usually Holds Still is about things that stay exactly where they are, until the day they don't. Shor
+- 2027-01-01 · The Snow Globe Is Empty. Then It Starts Snowing Outside ❄️ #shorts
+- 2027-01-01 · The Wet Floor Man Never Lands. Until the Cake 🎂
 - 2026-12-31 · I Fed the Class Goldfish ONCE. Now It's the Size of a BUS. 🤣 #shorts
-- 2026-12-31 · The Red Man Has One Job. Tonight He Leaves the Light 🚦🦆 #shorts
-- 2026-12-30 · When a Speedrunner Skips the Whole Dungeon by Jumping Into a Wall #shorts
 
 ## The Podcast Cut @ThePodcastCutTV
 Typ: clips
@@ -75,6 +75,6 @@ Typ: original
 ## Myth Dug Up @MythDugUp
 Typ: original
 > Every legend has a boring version. Sometimes the boring version is stranger.  Which Part Was True takes one legend at a time, from Troy to the Loch Ness Monster, and checks it against bones, books and bricks.  One rule in every video: what 
+- 2027-01-01 · Romans Never Had Vomit Rooms. Vomitoria Were Stadium Passages. #shorts
 - 2027-01-01 · Google's Gemini 4 Code Stolen Over Christmas: The Hack, the FBI Probe and the Missing Piece
 - 2026-12-31 · Ostriches Don't Bury Their Heads. They're Turning Eggs. #shorts
-- 2026-12-30 · Newton's Apple: Which Part Was True? 🍎 #shorts
