@@ -1,0 +1,17 @@
+{
+ "title": "Druids Didn't Build Stonehenge. It's Thousands of Years Older. #shorts",
+ "description": "You probably picture robed druids raising the stones of Stonehenge. They didn't. The monument was built in stages between roughly 5,000 and 4,000 years ago by Neolithic (New Stone Age) Britons. Druids only appear in written records in the last centuries BC – historian Ronald Hutton puts the gap at about two and a half thousand years.\n\nWhere did the myth come from? In the 17th century the antiquarian John Aubrey was the first to link Stonehenge with the druids, and in 1740 William Stukeley published 'Stonehenge: A Temple Restor'd to the British Druids'. The picture stuck.\n\nBusted: druids as the builders.\nStill true: modern druids identify with Stonehenge and many gather there at the solstices.\n\nSources: English Heritage, 'Archaeologists of Stonehenge' and 'Research on Stonehenge'; Live Science, 'Did druids build Stonehenge?'; Big Think, 'Stonehenge and the druids'; JSTOR Daily, 'Stonehenge Before the Druids'.\nAnimated in 3D with our own code (generic figures, no real likeness), narration is synthetic. Facts as of 2 Jan 2027.\n(Myth busted)",
+ "tags": ["stonehenge", "druids", "myth busted", "neolithic", "stone age", "john aubrey", "william stukeley", "solstice", "history myths", "ancient britain", "3d animation", "history shorts"],
+ "lines": [
+  "You picture druids building Stonehenge.",
+  "Wrong. It was finished long before any druid existed.",
+  "Stone Age Britons raised it, between four and five thousand years ago.",
+  "Druids only show up in written records thousands of years later.",
+  "So who gave them the credit? In the sixteen hundreds, antiquarian John Aubrey linked the stones to druids, and it stuck.",
+  "Busted: druid builders. Still true: modern druids gather there at the solstice."
+ ],
+ "display": [[4, "sixteen", "1600s,"], [4, "hundreds,", ""]],
+ "gaps": [0.1, 0.3, 0.3, 0.3, 0.35, 0.4],
+ "tail": 1.3,
+ "music": {"style": "mystery", "level": 0.95, "stop": [["L0.end", "L1"]]}
+}
