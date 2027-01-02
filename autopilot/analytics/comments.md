@@ -1,6 +1,6 @@
-# Zuschauer-Kommentare – Stand 2027-01-01 21:44
+# Zuschauer-Kommentare – Stand 2027-01-02 01:20
 
-Letzte 21 Tage, ohne unsere eigenen. 128 Kommentare, 14 unbeantwortet.
+Letzte 21 Tage, ohne unsere eigenen. 127 Kommentare, 15 unbeantwortet.
 Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "…"}) – der nächste Kommentar-Lauf postet sie.
 
 ## Gemeldete Ergebnisse
@@ -18,7 +18,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz: Which Color Is Wrong? #5 Spot the Real USA 🎨 #sho | 4/4 |
 | Flag Quiz: Which Color Is Wrong? #3 Spot the Real Japan 🎨 #s | 5/5 |
 | Flag Quiz: Which Color Is Wrong? #4 Spot the Real Germany 🎨  | 4/4 |
-| Upside Down Flag Quiz #6: Spot the Real India – Can You Get  | 4/4 |
 | Flag Quiz #13: Which One Is Finland? The Last One Is Brutal  | 4/4 |
 | Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
 | Missing Symbol Flag Quiz #7: Spot the Real Argentina 🔍 #shor | 4/4 |
@@ -28,7 +27,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 | Flag Quiz #17: Which One Is Kenya? Can You Get 5/5? 🌍 #short | 5/5 |
 | Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
 | Zd0TLx5-ehA | 5/5 |
-| Missing Symbol Flag Quiz #11: Spot the Real Philippines – Ca | 4/4 |
 
 ## FEHLER-HINWEIS (1)
 
@@ -46,7 +44,7 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
 - 2026-12-21 · Zoomed In Flag Quiz #1: Can You Guess It Before It · @Artjona.Mustafa **[OFFEN]** · id `UgzglgQpHJZ1tWjX_3l4AaABAg`  
   „..•:;.-/()€,|<?\<,~{~}~? chghuf(6&@);—/:)&0@);;5);7(7(€(€;€;€;€;)))))))“
 
-## SCORE (24)
+## SCORE (22)
 
 - 2026-12-25 · Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shor · @mandyjin4984 · id `Ugx6SXjZyModQoU66a94AaABAg`  
   „4/4“
@@ -74,8 +72,6 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „5/5😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊“
 - 2026-12-12 · Flag Quiz: Which Color Is Wrong? #4 Spot the Real  · @susanachan446 · id `Ugwxw-eD5jzNOJnuA_t4AaABAg`  
   „4/4“
-- 2026-12-12 · Upside Down Flag Quiz #6: Spot the Real India – Ca · @KyleyTheJew2027 · id `UgwA5i03rO-wcR7AVuR4AaABAg.AeIX9axjTRWAeK7Sn255nY`  
-  „4/4“
 - 2026-12-12 · Flag Quiz #13: Which One Is Finland? The Last One  · @susanachan446 · id `Ugy7pLFupJUFwR_dnZ14AaABAg`  
   „4/4😊“
 - 2026-12-12 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @JohannablazyBarrete · id `UgyNr4FYvI1R4-JRkCF4AaABAg`  
@@ -94,11 +90,11 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „4/4😊“
 - 2026-12-12 · Zd0TLx5-ehA · @NoahMasonAgulto · id `Ugz_lS9b36LGqRQe-zN4AaABAg`  
   „5/5“
-- 2026-12-11 · Missing Symbol Flag Quiz #11: Spot the Real Philip · @RaquelBilogAquino · id `UgzQGQt33t09lLwQNiZ4AaABAg`  
-  „4/4“
 
-## SONSTIGES (99)
+## SONSTIGES (100)
 
+- 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @DuckEditsFR **[OFFEN]** · id `UgyliCNscaDHR1r0mKN4AaABAg`  
+  „Vietnam“
 - 2027-01-01 · _MdEaD-gxWc · @BigLuke23 · id `UgwtLMFjR7ELL-92k4x4AaABAg`  
   „No it’s mine“
 - 2027-01-01 · Flashlight Flag Quiz #8: Same Star, Different Mean · @SunnyDng · id `UgzI8giIqvHvkraNifx4AaABAg`  
@@ -217,5 +213,3 @@ Antworten: Einträge in autopilot/replies.json ({"commentId": "…", "text": "�
   „Portugal“
 - 2026-12-24 · Flashlight Flag Quiz #5: Can You Name All 3 Flags  · @AlexCastillo-e4f · id `Ugz-VxUWeD-TCk2hwzp4AaABAg`  
   „Portugal“
-- 2026-12-24 · Flashlight Flag Quiz #4: Who's Hiding in the Dark? · @DouaaSalhi-d2q **[OFFEN]** · id `UgyEyAlm_TPlCV5HUnN4AaABAg`  
-  „Corps D’accord Ismo Loc“
