@@ -1,0 +1,44 @@
+{
+  "id": "flagstory-nepal",
+  "draft": true,
+  "draftNote": "ENTWURF, nicht in der Queue. Vor dem Einreihen: FlagStory braucht einen Modus ohne weisse Rechteck-Karte (Flagge freigestellt, sonst widerspricht das Bild der Aussage 'kein Rechteck') und eigene Overlays, die Mond und Sonne zunaechst verdecken bzw. Schritt-Linien zeigen. Testrender ansehen. Ziel 18.1. 16:00 laut content-plan.",
+  "publishAt": "16:00",
+  "youtube": {
+    "title": "Nepal's Flag Comes With Building Instructions #shorts",
+    "description": "Why is Nepal's flag not a rectangle?\nNepal has the only national flag that is not rectangular: two stacked pennants, adopted in its current form on 16 December 1962. Nepal's constitution does not just describe the flag, it tells you how to construct it, in 24 numbered geometric steps. Step 1: draw a line along the lower part of a crimson cloth.\nA popular reading: the moon stands for the cool Himalayas, the sun for the hot lowlands of the south.\n\n#flags #nepal #flagfacts #geography #shorts\n\nSources: Wikipedia (Flag of Nepal), FOTW Flags of the World (Nepal; Nepal: legal construction), Constitution of Nepal, Schedule 1 (ICL text), Store norske leksikon (Nepals flagg og vaapen).\nFlag image: flag-icons by Lipis (MIT licence); construction lines are our own drawing. Music: original.",
+    "comment": "Could you draw it from memory? Which part would you get wrong first, the moon or the sun? 👇"
+  },
+  "story": {
+    "id": "flagstory-nepal",
+    "type": "flagstory",
+    "title": "Flag Story #4",
+    "header": "NOT A RECTANGLE",
+    "music": "longv3/bed3.wav",
+    "musicVolume": 0.08,
+    "timing": {"lead": 0.3, "hold": 0.35, "think": 2.0, "outroSec": 1.4},
+    "overlays": [],
+    "beats": [
+      {"text": "Only one national flag in the world is not a rectangle. Whose is it?", "question": true, "state": {"flag": "np", "show": [], "label": "NO RECTANGLE"}},
+      {"text": "Nepal! And its constitution tells you how to build it, in twenty-four steps.", "state": {"flag": "np", "show": [], "label": "24 STEPS"}},
+      {"text": "Step one: draw a line along the bottom of a crimson cloth.", "state": {"flag": "np", "show": [], "label": "STEP 1"}},
+      {"text": "Later steps place the moon and the sun, then a blue border.", "state": {"flag": "np", "show": [], "label": "MOON · SUN"}},
+      {"text": "The moon is often read as the cool Himalayas, the sun as the hot south.", "state": {"flag": "np", "show": [], "label": "SINCE 1962"}}
+    ],
+    "outro": {"text": "COULD YOU DRAW IT?", "sub": "Moon or sun first? 👇"},
+    "captions": [],
+    "durationInSeconds": 0
+  },
+  "differentiator": {
+    "kind": "story",
+    "coreIdea": "Nepals Flagge ist die einzige nicht rechteckige Nationalflagge, und die Verfassung beschreibt sie nicht, sondern gibt eine Bauanleitung in 24 Schritten."
+  },
+  "evidence": {
+    "facts": [
+      {"text": "Only non-rectangular national flag", "sources": ["https://en.wikipedia.org/wiki/Flag_of_Nepal", "https://crwflags.com/fotw/flags/np.html"]},
+      {"text": "Current form adopted 16 December 1962", "sources": ["https://en.wikipedia.org/wiki/Flag_of_Nepal", "https://snl.no/Nepals_flagg_og_v%C3%A5pen", "https://crwflags.com/fotw/flags/np.html"]},
+      {"text": "Constitution Schedule 1: construction method in 24 numbered steps; step 1 = line AB on the lower portion of a crimson cloth", "sources": ["https://crwflags.com/fotw/flags/np-law.html", "https://www.servat.unibe.ch/icl/np01000_.html"]},
+      {"text": "Steps place moon, then sun, then blue border", "sources": ["https://www.servat.unibe.ch/icl/np01000_.html", "https://crwflags.com/fotw/flags/np-law.html"]},
+      {"text": "Popular reading: moon = cool Himalayas, sun = hot southern lowlands", "sources": ["https://en.wikipedia.org/wiki/Flag_of_Nepal", "https://snl.no/Nepals_flagg_og_v%C3%A5pen"]}
+    ]
+  }
+}

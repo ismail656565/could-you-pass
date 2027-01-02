@@ -1748,3 +1748,10 @@ Grundlage: `autopilot/monetization/ypp-strategie.md`. Bei Widerspruch gilt diese
 - Länge: Duell 1936 (21 s) hält 90,4 %, Flashlight-Folgen (28–30 s) 75 %. Besitzer-Shorts 25–38 s bei 96–103 %. Nicht die Länge allein, sondern die Frage im ersten Bild hält.
 - Web: Nepals Flagge ist per Verfassung als geometrische Bauanleitung definiert (Wikipedia, FOTW); Kathmandu Post 26.12.2026 berichtet über den Ingenieur der Standardisierung → Thema aktuell, Flag Story Nepal im Backlog nach oben (Todesfall nicht als Aufhänger). Endonyme (Suomi, Hellas, Nippon, Sakartvelo) gut belegt (Wikipedia „English exonyms“, Starkey Comics) für „Name the Country From What It Calls Itself“.
 - TikTok-Abgleich rot, weil 3 Besitzer-MP4s im Release `tiktok-inbox` fehlen (u. a. Heat, 56.897 Views auf YouTube). vidIQ nicht genutzt.
+
+## 2027-01-02 07:xx – Produktion
+- Technik: letzte 10 Quiz-Läufe grün (zuletzt 2.1. 01:19 UTC), `queue/review/` existiert nicht (0 Items), kein Fix nötig. Estonia liegt sauber im 16:00-Slot (läuft heute). Zoom #6 (3.1.) und Flashlight #11 (4.1.) unverändert (E73).
+- 3-Tage-Fenster (2.–4.1.) mit je 1 Quiz gefüllt, 21:00 bleibt leer → heute keine neue Folge für die Queue.
+- **Flag Story Nepal vorbereitet (Entwurf, nicht eingereiht):** `queue/backlog/2027-01-18-flagstory-nepal.json`. Kern: einzige nicht rechteckige Nationalflagge, die Verfassung (Schedule 1) gibt eine Bauanleitung in 24 Schritten. Fakten je 2–3 Quellen (Wikipedia, FOTW np + np-law, Verfassungstext ICL, SNL). **Renderer-Lücke:** FlagStory legt jede Flagge auf eine weiße Rechteck-Karte (`objectFit: fill`) – für Nepal widerspricht das der Aussage. Vor dem Einreihen: freigestellter Modus + Schritt-Overlays bauen und Testrender ansehen.
+- Shape #2 (12.1.) weiter ohne `coreIdea`; Shape #1 privat (Ursache unklar) → Tendenz parken, Entscheidung bis 10.1.
+- Guard (intern): Entwurf unauffällig, Queue 0 Sperren, 31 Tests ok. Queue: 2.–10.1. je 1, 12.1. 1.
