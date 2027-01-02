@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T06:15",
+ "built": "2027-01-02T14:29",
  "notes": {
   "impressions/ctr": "unavailable – YouTube Analytics liefert im bestehenden Abruf HttpError 400; Werte nur aus Studio-Screenshots (learnings.md)",
   "shares": "unavailable – wird im bestehenden Abruf nicht abgefragt",
@@ -8,7 +8,7 @@
  },
  "formatSummary": {
   "other": {
-   "uploads": 3,
+   "uploads": 4,
    "median72h": 1159,
    "median72hN": 3,
    "avgStayed": 0.499,
@@ -29,18 +29,18 @@
    "subsPer1k": 0.99
   },
   "flagduel": {
-   "uploads": 13,
-   "median72h": 2229,
-   "median72hN": 13,
-   "avgStayed": 0.555,
-   "subsPer1k": 0.66
+   "uploads": 12,
+   "median72h": 2259.5,
+   "median72hN": 12,
+   "avgStayed": 0.552,
+   "subsPer1k": 0.68
   },
   "upsidedown": {
-   "uploads": 8,
-   "median72h": 3694.5,
-   "median72hN": 8,
-   "avgStayed": 0.527,
-   "subsPer1k": 1.58
+   "uploads": 7,
+   "median72h": 3732,
+   "median72hN": 7,
+   "avgStayed": 0.529,
+   "subsPer1k": 1.63
   },
   "realfake": {
    "uploads": 7,
@@ -226,7 +226,7 @@
    "title": "Flag Quiz #20: Which One Is Malta? Can You Get 4/4? 🌍 #shorts",
    "published": "2026-12-13T11:00:30Z",
    "lengthSec": 26,
-   "publicViews": "4292",
+   "publicViews": "4293",
    "views": 4291,
    "engagedViews": 2265,
    "stayedToWatch": 0.528,
@@ -438,44 +438,6 @@
    }
   },
   {
-   "videoId": "qBtK6hpTQKY",
-   "item": "upside-down-10",
-   "family": "upsidedown",
-   "format": "short",
-   "publishAt": "12:00",
-   "hook": null,
-   "countries": [
-    "au",
-    "bt",
-    "de",
-    "gb"
-   ],
-   "thumbVariant": "unavailable",
-   "title": "Upside Down Flag Quiz #10: Spot the Real Australia – Can You Get 4/4? 🙃 #shorts",
-   "published": "2026-12-20T11:00:29Z",
-   "lengthSec": 29,
-   "publicViews": "2452",
-   "views": 2445,
-   "engagedViews": 1259,
-   "stayedToWatch": 0.515,
-   "avgPercentViewed": 84.21,
-   "avgViewDurationSec": 24,
-   "likes": 10,
-   "comments": 1,
-   "shares": "unavailable",
-   "subscribersGained": 3,
-   "subsPer1k": 1.23,
-   "impressions": "unavailable",
-   "ctr": "unavailable",
-   "trafficSources": "unavailable",
-   "viewsAt": {
-    "24h": 2216,
-    "72h": 2398,
-    "7d": 2435,
-    "14d": 2452
-   }
-  },
-  {
    "videoId": "ofKr06aBXm8",
    "item": "real-fake-flag-15",
    "family": "realfake",
@@ -605,7 +567,7 @@
    "title": "Flag Quiz #25: Which One Is the Netherlands? First to 4/4 Wins 🌍 #shorts",
    "published": "2026-12-21T11:00:40Z",
    "lengthSec": 26,
-   "publicViews": "1412",
+   "publicViews": "1413",
    "views": 1406,
    "engagedViews": 753,
    "stayedToWatch": 0.536,
@@ -623,7 +585,7 @@
     "24h": 1293,
     "72h": 1379,
     "7d": 1398,
-    "14d": 1412
+    "14d": 1413
    }
   },
   {
@@ -687,7 +649,7 @@
    "title": "Zoomed In Flag Quiz #2: Can You Guess It Before It Zooms Out? 🔎 #shorts",
    "published": "2026-12-22T20:00:25Z",
    "lengthSec": 24,
-   "publicViews": "1383",
+   "publicViews": "1387",
    "views": 1374,
    "engagedViews": 780,
    "stayedToWatch": 0.568,
@@ -705,7 +667,7 @@
     "24h": 1298,
     "72h": 1356,
     "7d": 1371,
-    "14d": 1383
+    "14d": 1387
    }
   },
   {
@@ -809,7 +771,7 @@
    "title": "Flag Blitz #3: Christmas Colors Edition – Name All 8 ⚡ #shorts",
    "published": "2026-12-25T15:00:33Z",
    "lengthSec": 26,
-   "publicViews": "1202",
+   "publicViews": "1203",
    "views": 1175,
    "engagedViews": 569,
    "stayedToWatch": 0.484,
@@ -827,7 +789,7 @@
     "24h": 1044,
     "72h": 1143,
     "7d": 1202,
-    "14d": 1202
+    "14d": 1203
    }
   },
   {
@@ -847,7 +809,7 @@
    "title": "Real or Fake Flag? #14 Asia Edition – You Asked for It 🧐 #shorts",
    "published": "2026-12-12T20:00:29Z",
    "lengthSec": 27,
-   "publicViews": "2564",
+   "publicViews": "2565",
    "views": 2566,
    "engagedViews": 1202,
    "stayedToWatch": 0.468,
@@ -885,7 +847,7 @@
    "title": "Zoomed In Flag Quiz #5: Tiny Details, Big Meanings 🔎 #shorts",
    "published": "2026-12-27T15:00:07Z",
    "lengthSec": 27,
-   "publicViews": "1561",
+   "publicViews": "1564",
    "views": 1495,
    "engagedViews": 916,
    "stayedToWatch": 0.613,
@@ -902,8 +864,8 @@
    "viewsAt": {
     "24h": 1319,
     "72h": 1466,
-    "7d": 1561,
-    "14d": "unavailable"
+    "7d": 1564,
+    "14d": 1564
    }
   },
   {
@@ -1106,7 +1068,7 @@
     "24h": 3368,
     "72h": 3535,
     "7d": 3595,
-    "14d": 3626
+    "14d": "unavailable"
    }
   },
   {
@@ -1125,7 +1087,7 @@
    "title": "Flashlight Flag Quiz #5: Can You Name All 3 Flags in the Dark? 🔦 #shorts",
    "published": "2026-12-24T20:00:02Z",
    "lengthSec": 29,
-   "publicViews": "1264",
+   "publicViews": "1265",
    "views": 1230,
    "engagedViews": 586,
    "stayedToWatch": 0.476,
@@ -1143,7 +1105,7 @@
     "24h": 1099,
     "72h": 1175,
     "7d": 1235,
-    "14d": 1264
+    "14d": 1265
    }
   },
   {
@@ -1256,7 +1218,7 @@
    "viewsAt": {
     "24h": 849,
     "72h": 849,
-    "7d": "unavailable",
+    "7d": 849,
     "14d": "unavailable"
    }
   },
@@ -1276,7 +1238,7 @@
    "title": "Flashlight Flag Quiz #7: The Flag With No Red, White or Blue 🔦 #shorts",
    "published": "2026-12-29T15:00:11Z",
    "lengthSec": 30,
-   "publicViews": "1171",
+   "publicViews": "1173",
    "views": 1060,
    "engagedViews": 568,
    "stayedToWatch": 0.536,
@@ -1293,7 +1255,7 @@
    "viewsAt": {
     "24h": 1020,
     "72h": 1156,
-    "7d": 1171,
+    "7d": 1173,
     "14d": "unavailable"
    }
   },
@@ -1314,7 +1276,7 @@
    "title": "Upside Down Flag Quiz #11: Spot the Real South Korea – Can You Get 4/4? 🙃 #shorts",
    "published": "2026-12-22T11:00:29Z",
    "lengthSec": 26,
-   "publicViews": "7565",
+   "publicViews": "7569",
    "views": 7557,
    "engagedViews": 3785,
    "stayedToWatch": 0.501,
@@ -1332,7 +1294,7 @@
     "24h": 5825,
     "72h": 7319,
     "7d": 7549,
-    "14d": 7565
+    "14d": 7569
    }
   },
   {
@@ -1351,7 +1313,7 @@
    "title": "Flashlight Flag Quiz #4: Who's Hiding in the Dark? 🔦 #shorts",
    "published": "2026-12-23T15:00:37Z",
    "lengthSec": 30,
-   "publicViews": "1309",
+   "publicViews": "1310",
    "views": 1289,
    "engagedViews": 641,
    "stayedToWatch": 0.497,
@@ -1369,7 +1331,7 @@
     "24h": 1203,
     "72h": 1266,
     "7d": 1286,
-    "14d": 1309
+    "14d": 1310
    }
   },
   {
@@ -1388,7 +1350,7 @@
    "title": "Flashlight Flag Quiz #6: Every Flag Hides a Reason 🔦 #shorts",
    "published": "2026-12-26T15:00:18Z",
    "lengthSec": 30,
-   "publicViews": "1888",
+   "publicViews": "1889",
    "views": 1850,
    "engagedViews": 919,
    "stayedToWatch": 0.497,
@@ -1405,8 +1367,8 @@
    "viewsAt": {
     "24h": 1583,
     "72h": 1811,
-    "7d": 1888,
-    "14d": 1888
+    "7d": 1889,
+    "14d": 1889
    }
   },
   {
@@ -1470,7 +1432,7 @@
    "title": "Zoomed In Flag Quiz #3: One Tiny Piece – Can You Name It? 🔎 #shorts",
    "published": "2026-12-24T15:00:14Z",
    "lengthSec": 26,
-   "publicViews": "1334",
+   "publicViews": "1335",
    "views": 1312,
    "engagedViews": 741,
    "stayedToWatch": 0.565,
@@ -1488,7 +1450,7 @@
     "24h": 1252,
     "72h": 1282,
     "7d": 1318,
-    "14d": 1334
+    "14d": 1335
    }
   },
   {
@@ -1512,7 +1474,7 @@
    "title": "Flag Blitz #2: How Many of These 8 Flags Can You Name? ⚡ #shorts",
    "published": "2026-12-23T20:00:08Z",
    "lengthSec": 26,
-   "publicViews": "1110",
+   "publicViews": "1112",
    "views": 1088,
    "engagedViews": 502,
    "stayedToWatch": 0.461,
@@ -1530,7 +1492,7 @@
     "24h": 900,
     "72h": 1058,
     "7d": 1082,
-    "14d": 1110
+    "14d": 1112
    }
   },
   {
@@ -1667,7 +1629,7 @@
    "title": "Zoomed In Flag Quiz #4: Too Close to Tell? 🔎 #shorts",
    "published": "2026-12-25T20:00:04Z",
    "lengthSec": 25,
-   "publicViews": "1236",
+   "publicViews": "1237",
    "views": 1202,
    "engagedViews": 669,
    "stayedToWatch": 0.557,
@@ -1685,7 +1647,7 @@
     "24h": 931,
     "72h": 1179,
     "7d": 1236,
-    "14d": 1236
+    "14d": 1237
    }
   },
   {
@@ -1805,6 +1767,44 @@
    }
   },
   {
+   "videoId": "UpFmoZpS7EU",
+   "item": "estonia-banned-flag",
+   "family": "other",
+   "format": "short",
+   "publishAt": "16:00",
+   "hook": null,
+   "countries": [
+    "at",
+    "bw",
+    "ee",
+    "lv"
+   ],
+   "thumbVariant": "unavailable",
+   "title": "You Asked for Estonia: The Banned Flag That Came Back 🏰 #shorts",
+   "published": "2027-01-02T06:14:42Z",
+   "lengthSec": 20,
+   "publicViews": "0",
+   "views": "unavailable",
+   "engagedViews": "unavailable",
+   "stayedToWatch": "unavailable",
+   "avgPercentViewed": "unavailable",
+   "avgViewDurationSec": "unavailable",
+   "likes": "unavailable",
+   "comments": "unavailable",
+   "shares": "unavailable",
+   "subscribersGained": "unavailable",
+   "subsPer1k": "unavailable",
+   "impressions": "unavailable",
+   "ctr": "unavailable",
+   "trafficSources": "unavailable",
+   "viewsAt": {
+    "24h": "unavailable",
+    "72h": "unavailable",
+    "7d": "unavailable",
+    "14d": "unavailable"
+   }
+  },
+  {
    "videoId": "ZCN5Sbv4t9A",
    "item": "flag-duel-olympics-1936",
    "family": "flagduel",
@@ -1818,7 +1818,7 @@
    "title": "Two Countries, One Flag: Who Changed It After 1936? 🏅 #shorts",
    "published": "2026-12-28T15:00:22Z",
    "lengthSec": 21,
-   "publicViews": "1283",
+   "publicViews": "1286",
    "views": 1124,
    "engagedViews": 522,
    "stayedToWatch": 0.464,
@@ -1835,7 +1835,7 @@
    "viewsAt": {
     "24h": 906,
     "72h": 1149,
-    "7d": 1283,
+    "7d": 1286,
     "14d": "unavailable"
    }
   },
@@ -1894,7 +1894,7 @@
    "title": "Flashlight Flag Quiz #8: Same Star, Different Meaning 🔦 #shorts",
    "published": "2027-01-01T15:00:33Z",
    "lengthSec": 29,
-   "publicViews": "1234",
+   "publicViews": "1299",
    "views": "unavailable",
    "engagedViews": "unavailable",
    "stayedToWatch": "unavailable",
@@ -1909,7 +1909,7 @@
    "ctr": "unavailable",
    "trafficSources": "unavailable",
    "viewsAt": {
-    "24h": 1234,
+    "24h": 1299,
     "72h": "unavailable",
     "7d": "unavailable",
     "14d": "unavailable"
@@ -2009,7 +2009,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #2 Spot the Real Sweden 🎨 #shorts",
    "published": "2026-12-07T15:00:10Z",
    "lengthSec": 35,
-   "publicViews": "4306",
+   "publicViews": "4307",
    "views": 4306,
    "engagedViews": 2488,
    "stayedToWatch": 0.578,
@@ -2275,7 +2275,7 @@
    "title": "Missing Symbol Flag Quiz #16: Spot the Real Brazil – Only Flag Experts Get 4/4 🔍 #shorts",
    "published": "2026-12-23T11:00:00Z",
    "lengthSec": 28,
-   "publicViews": "1951",
+   "publicViews": "1954",
    "views": 1938,
    "engagedViews": 1057,
    "stayedToWatch": 0.545,
@@ -2293,7 +2293,7 @@
     "24h": 1844,
     "72h": 1911,
     "7d": 1934,
-    "14d": 1951
+    "14d": 1954
    }
   },
   {
@@ -2317,7 +2317,7 @@
    "title": "Flag Blitz #1: Name All 8 Flags, 3 Seconds Each ⚡ #shorts",
    "published": "2026-12-22T15:00:05Z",
    "lengthSec": 27,
-   "publicViews": "1323",
+   "publicViews": "1325",
    "views": 1313,
    "engagedViews": 562,
    "stayedToWatch": 0.428,
@@ -2335,7 +2335,7 @@
     "24h": 1115,
     "72h": 1296,
     "7d": 1310,
-    "14d": 1323
+    "14d": 1325
    }
   },
   {
@@ -2477,7 +2477,7 @@
    "title": "Flag Quiz: Which Color Is Wrong? #9 Spot the Real India 🎨 #shorts",
    "published": "2026-12-24T11:00:37Z",
    "lengthSec": 26,
-   "publicViews": "2382",
+   "publicViews": "2384",
    "views": 2350,
    "engagedViews": 1256,
    "stayedToWatch": 0.534,
@@ -2495,7 +2495,7 @@
     "24h": 2085,
     "72h": 2310,
     "7d": 2357,
-    "14d": 2382
+    "14d": 2384
    }
   },
   {
@@ -2534,48 +2534,6 @@
     "72h": 2649,
     "7d": 2724,
     "14d": 2746
-   }
-  },
-  {
-   "videoId": "mEqptAC1cao",
-   "item": "flag-duel-14",
-   "family": "flagduel",
-   "format": "short",
-   "publishAt": "12:00",
-   "hook": null,
-   "countries": [
-    "at",
-    "fj",
-    "lb",
-    "rs",
-    "sk",
-    "tn",
-    "tr",
-    "tv"
-   ],
-   "thumbVariant": "unavailable",
-   "title": "Flag Quiz #14: Which One Is Tuvalu? The Last One Is Brutal 🌍 #shorts",
-   "published": "2026-12-06T11:00:26Z",
-   "lengthSec": 29,
-   "publicViews": "2004",
-   "views": 2004,
-   "engagedViews": 1191,
-   "stayedToWatch": 0.594,
-   "avgPercentViewed": 78.37,
-   "avgViewDurationSec": 22,
-   "likes": 19,
-   "comments": 1,
-   "shares": "unavailable",
-   "subscribersGained": 1,
-   "subsPer1k": 0.5,
-   "impressions": "unavailable",
-   "ctr": "unavailable",
-   "trafficSources": "unavailable",
-   "viewsAt": {
-    "24h": 1699,
-    "72h": 1975,
-    "7d": 1990,
-    "14d": 1995
    }
   },
   {
